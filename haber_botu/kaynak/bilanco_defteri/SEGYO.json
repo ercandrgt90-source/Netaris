@@ -1,6 +1,6 @@
 {
  "kod": "SEGYO",
- "cekildi": "2026-11-24T18:22:35Z",
+ "cekildi": "2026-11-28T22:10:54Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,10 +16,10 @@
    "Operating Cash Flow": 98670000.0
   },
   "gelir_onceki": {
-   "Revenue": 41050000.0,
-   "Net Income": -105940000.0,
+   "Revenue": 53250000.0,
+   "Net Income": -137430000.0,
    "Net Cash (Debt)": -181470000.0,
-   "Operating Cash Flow": 122770000.0
+   "Operating Cash Flow": 178190000.0
   },
   "_donem": {
    "gelir": [
@@ -94,13 +94,14 @@
   "nakit": {
    "Net Income": -90740000.0,
    "Depreciation & Amortization": 3100000.0,
-   "Operating Cash Flow": 98670000.0
+   "Operating Cash Flow": 98670000.0,
+   "Cash Interest Paid": 15340000.0
   },
   "nakit_onceki": {
-   "Net Income": -126900000.0,
-   "Depreciation & Amortization": 2140000.0,
-   "Operating Cash Flow": 122770000.0,
-   "Cash Interest Paid": 9470000.0
+   "Net Income": -157980000.0,
+   "Depreciation & Amortization": 2680000.0,
+   "Operating Cash Flow": 178190000.0,
+   "Cash Interest Paid": 13310000.0
   },
   "nakit_g1": {
    "Net Income": -232750000.0,

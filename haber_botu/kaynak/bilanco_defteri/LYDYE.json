@@ -1,0 +1,145 @@
+{
+ "kod": "LYDYE",
+ "cekildi": "2026-11-28T22:23:38Z",
+ "ceyrek": 1,
+ "sema": "cd5f150b28ca53cb",
+ "bitis": "2026-09-30",
+ "tablolar": {
+  "_mali": {
+   "yil_sonu_ayi": 12,
+   "son_bitis": "2026-09-30"
+  },
+  "gelir": {
+   "Revenue": 18020000.0,
+   "Gross Profit": -11420000.0,
+   "Operating Income": -22590000.0,
+   "Net Income": -2381000000.0,
+   "Net Cash (Debt)": 31590000.0,
+   "Operating Cash Flow": 80000.0,
+   "Capital Expenditures": 50000.0
+  },
+  "gelir_onceki": {
+   "Revenue": 20160000.0,
+   "Gross Profit": 6280000.0,
+   "Operating Income": 3940000.0,
+   "Net Income": -163220000.0,
+   "Net Cash (Debt)": 19520000.0,
+   "Operating Cash Flow": -870490000.0,
+   "Capital Expenditures": 849730000.0
+  },
+  "_donem": {
+   "gelir": [
+    "Q3 2026"
+   ],
+   "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
+    "Q3 2026"
+   ]
+  },
+  "gelir_g1": {
+   "Revenue": 16970000.0,
+   "Gross Profit": -36480000.0,
+   "Operating Income": -65870000.00000001,
+   "Net Income": -72360000.0,
+   "Net Cash (Debt)": 29440000.0
+  },
+  "gelir_g2": {
+   "Revenue": 10730000.0,
+   "Gross Profit": -20670000.0,
+   "Operating Income": -22740000.0,
+   "Net Income": -657200000.0,
+   "Net Cash (Debt)": 25330000.0
+  },
+  "gelir_g3": {
+   "Revenue": 10420000.0,
+   "Gross Profit": 2630000.0,
+   "Operating Income": -11640000.0,
+   "Net Income": 1537000000.0,
+   "Net Cash (Debt)": 21520000.0,
+   "Operating Cash Flow": -37110000.0,
+   "Capital Expenditures": -10000.0
+  },
+  "_seri_bitis": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "bilanco": {
+   "Accounts Receivable": 12860000.0,
+   "Total Current Assets": 49140000.0,
+   "Total Assets": 1539000000.0,
+   "Total Current Liabilities": 5190000.0,
+   "Total Liabilities": 237990000.0,
+   "Shareholders' Equity": 1301000000.0,
+   "Total Liabilities & Equity": 1539000000.0,
+   "Net Cash (Debt)": 31590000.0,
+   "Working Capital": 43950000.0
+  },
+  "bilanco_onceki": {
+   "Accounts Receivable": 11840000.0,
+   "Total Current Assets": 44510000.0,
+   "Total Assets": 3074000000.0,
+   "Total Current Liabilities": 8300000.000000001,
+   "Total Liabilities": 724090000.0,
+   "Shareholders' Equity": 2350000000.0,
+   "Total Liabilities & Equity": 3074000000.0,
+   "Net Cash (Debt)": 19520000.0,
+   "Working Capital": 36200000.0
+  },
+  "bilanco_g1": {
+   "Accounts Receivable": 11110000.0,
+   "Total Current Assets": 45460000.0,
+   "Total Assets": 4593000000.0,
+   "Total Current Liabilities": 5330000.0,
+   "Total Liabilities": 1105000000.0,
+   "Shareholders' Equity": 3488000000.0,
+   "Total Liabilities & Equity": 4593000000.0,
+   "Net Cash (Debt)": 29440000.0,
+   "Working Capital": 40130000.0
+  },
+  "bilanco_g2": {
+   "Accounts Receivable": 8230000.0,
+   "Total Current Assets": 38970000.0,
+   "Total Assets": 4314000000.0,
+   "Total Current Liabilities": 3830000.0,
+   "Total Liabilities": 1035000000.0,
+   "Shareholders' Equity": 3280000000.0,
+   "Total Liabilities & Equity": 4314000000.0,
+   "Net Cash (Debt)": 25330000.0,
+   "Working Capital": 35140000.0
+  },
+  "bilanco_g3": {
+   "Accounts Receivable": 6620000.0,
+   "Total Current Assets": 33320000.0,
+   "Total Assets": 4613000000.0,
+   "Total Current Liabilities": 3430000.0,
+   "Total Liabilities": 1065000000.0,
+   "Shareholders' Equity": 3548000000.0,
+   "Total Liabilities & Equity": 4613000000.0,
+   "Net Cash (Debt)": 21520000.0,
+   "Working Capital": 29900000.0
+  },
+  "nakit": {
+   "Net Income": -2419000000.0,
+   "Depreciation & Amortization": 33900000.0,
+   "Operating Cash Flow": 80000.0,
+   "Capital Expenditures": 50000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -119140000.0,
+   "Depreciation & Amortization": 4630000.0,
+   "Operating Cash Flow": -870490000.0,
+   "Capital Expenditures": 849730000.0
+  },
+  "nakit_g3": {
+   "Net Income": 1537000000.0,
+   "Depreciation & Amortization": 3810000.0,
+   "Operating Cash Flow": -37110000.0,
+   "Capital Expenditures": -10000.0,
+   "Cash Interest Paid": 16020000.0
+  }
+ }
+}

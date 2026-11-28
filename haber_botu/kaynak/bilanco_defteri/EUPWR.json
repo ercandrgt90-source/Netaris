@@ -1,6 +1,6 @@
 {
  "kod": "EUPWR",
- "cekildi": "2026-11-24T18:45:22Z",
+ "cekildi": "2026-11-28T22:38:11Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,20 +12,20 @@
   "gelir": {
    "Revenue": 4195000000.0,
    "Gross Profit": 355920000.0,
-   "Operating Income": -35260000.0,
+   "Operating Income": -43690000.0,
    "Net Income": 240400000.0,
    "Net Cash (Debt)": -3224000000.0,
    "Operating Cash Flow": 366530000.0,
    "Capital Expenditures": -475320000.0
   },
   "gelir_onceki": {
-   "Revenue": 3659000000.0,
-   "Gross Profit": 1141000000.0,
-   "Operating Income": 890760000.0,
-   "Net Income": 400140000.0,
+   "Revenue": 4747000000.0,
+   "Gross Profit": 1480000000.0,
+   "Operating Income": 1152000000.0,
+   "Net Income": 519080000.00000006,
    "Net Cash (Debt)": -1468000000.0,
-   "Operating Cash Flow": -269300000.0,
-   "Capital Expenditures": -513630000.0
+   "Operating Cash Flow": -379240000.0,
+   "Capital Expenditures": -654900000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 1863000000.0,
    "Gross Profit": 523500000.0,
-   "Operating Income": 196320000.0,
+   "Operating Income": 473010000.0,
    "Net Income": 167560000.0,
    "Net Cash (Debt)": -2938000000.0,
    "Operating Cash Flow": 148250000.0,
@@ -145,14 +145,15 @@
    "Net Income": 273430000.0,
    "Depreciation & Amortization": 100820000.0,
    "Operating Cash Flow": 366530000.0,
-   "Capital Expenditures": -475320000.0
+   "Capital Expenditures": -475320000.0,
+   "Cash Interest Paid": 20970000.0
   },
   "nakit_onceki": {
-   "Net Income": 416380000.0,
-   "Depreciation & Amortization": 105670000.0,
-   "Operating Cash Flow": -269300000.0,
-   "Capital Expenditures": -513630000.0,
-   "Cash Interest Paid": 13310000.0
+   "Net Income": 535000000.0,
+   "Depreciation & Amortization": 133199999.99999999,
+   "Operating Cash Flow": -379240000.0,
+   "Capital Expenditures": -654900000.0,
+   "Cash Interest Paid": 17100000.0
   },
   "nakit_g1": {
    "Net Income": 164610000.0,

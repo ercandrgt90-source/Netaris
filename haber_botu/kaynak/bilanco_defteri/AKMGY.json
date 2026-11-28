@@ -1,6 +1,6 @@
 {
  "kod": "AKMGY",
- "cekildi": "2026-11-24T18:16:38Z",
+ "cekildi": "2026-11-28T22:08:24Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,10 +16,10 @@
    "Operating Cash Flow": 7440000.0
   },
   "gelir_onceki": {
-   "Revenue": 256209999.99999997,
-   "Net Income": 109640000.0,
+   "Revenue": 332380000.0,
+   "Net Income": 142240000.0,
    "Net Cash (Debt)": 436580000.0,
-   "Operating Cash Flow": 124880000.0
+   "Operating Cash Flow": 99310000.0
   },
   "_donem": {
    "gelir": [
@@ -57,7 +57,7 @@
    "2025-12-31"
   ],
   "bilanco": {
-   "Accounts Receivable": 84120000.0,
+   "Accounts Receivable": 87060000.0,
    "Total Assets": 14545000000.0,
    "Total Liabilities": 2780000000.0,
    "Shareholders' Equity": 11765000000.0,
@@ -102,9 +102,9 @@
    "Operating Cash Flow": 7440000.0
   },
   "nakit_onceki": {
-   "Net Income": 124620000.0,
-   "Depreciation & Amortization": 640000.0,
-   "Operating Cash Flow": 124880000.0
+   "Net Income": 156920000.0,
+   "Depreciation & Amortization": 830000.0,
+   "Operating Cash Flow": 99310000.0
   },
   "nakit_g1": {
    "Net Income": 283820000.0,

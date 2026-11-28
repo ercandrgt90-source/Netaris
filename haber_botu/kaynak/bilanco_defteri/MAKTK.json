@@ -1,6 +1,6 @@
 {
  "kod": "MAKTK",
- "cekildi": "2026-11-24T18:49:20Z",
+ "cekildi": "2026-11-28T22:44:36Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,13 +19,13 @@
    "Capital Expenditures": -10170000.0
   },
   "gelir_onceki": {
-   "Revenue": 226400000.0,
-   "Gross Profit": 62560000.0,
-   "Operating Income": 25600000.0,
-   "Net Income": 8970000.0,
+   "Revenue": 293710000.0,
+   "Gross Profit": 81160000.0,
+   "Operating Income": 33210000.0,
+   "Net Income": 11640000.0,
    "Net Cash (Debt)": -86590000.0,
-   "Operating Cash Flow": -94460000.0,
-   "Capital Expenditures": -1270000.0
+   "Operating Cash Flow": -46270000.0,
+   "Capital Expenditures": -2260000.0
   },
   "_donem": {
    "gelir": [
@@ -140,13 +140,14 @@
    "Net Income": -5230000.0,
    "Depreciation & Amortization": 36720000.0,
    "Operating Cash Flow": -147410000.0,
-   "Capital Expenditures": -10170000.0
+   "Capital Expenditures": -10170000.0,
+   "Cash Interest Paid": 8350000.0
   },
   "nakit_onceki": {
-   "Net Income": 17270000.0,
-   "Depreciation & Amortization": 24370000.0,
-   "Operating Cash Flow": -94460000.0,
-   "Capital Expenditures": -1270000.0
+   "Net Income": 19770000.0,
+   "Depreciation & Amortization": 31190000.0,
+   "Operating Cash Flow": -46270000.0,
+   "Capital Expenditures": -2260000.0
   },
   "nakit_g1": {
    "Net Income": 16160000.0,

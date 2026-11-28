@@ -1,0 +1,146 @@
+{
+ "kod": "LXGYO",
+ "cekildi": "2026-11-28T22:10:32Z",
+ "ceyrek": 1,
+ "sema": "cd5f150b28ca53cb",
+ "bitis": "2026-09-30",
+ "tablolar": {
+  "_mali": {
+   "yil_sonu_ayi": 12,
+   "son_bitis": "2026-09-30"
+  },
+  "gelir": {
+   "Revenue": 75810000.0,
+   "Gross Profit": -12940000.0,
+   "Operating Income": -91870000.0,
+   "Net Income": -88150000.0,
+   "Net Cash (Debt)": 323460000.0,
+   "Operating Cash Flow": -635840000.0,
+   "Capital Expenditures": -12490000.0
+  },
+  "gelir_onceki": {
+   "Revenue": 93340000.0,
+   "Gross Profit": 14930000.0,
+   "Operating Income": -14990000.0,
+   "Net Income": -34950000.0,
+   "Operating Cash Flow": -20600000.0,
+   "Capital Expenditures": -10040000.0
+  },
+  "_donem": {
+   "gelir": [
+    "Q3 2026"
+   ],
+   "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
+    "Q3 2026"
+   ]
+  },
+  "gelir_g1": {
+   "Revenue": 24890000.0,
+   "Gross Profit": 7790000.0,
+   "Operating Income": 5740000.0,
+   "Net Income": 19020000.0,
+   "Net Cash (Debt)": 572780000.0,
+   "Operating Cash Flow": -120060000.0,
+   "Capital Expenditures": -41830000.0
+  },
+  "gelir_g2": {
+   "Revenue": 21410000.0,
+   "Gross Profit": 2480000.0,
+   "Operating Income": -56050000.0,
+   "Net Income": -76480000.0,
+   "Net Cash (Debt)": 741810000.0,
+   "Operating Cash Flow": -694300000.0,
+   "Capital Expenditures": -13780000.0
+  },
+  "gelir_g3": {
+   "Revenue": 93340000.0,
+   "Gross Profit": 14930000.0,
+   "Operating Income": -14990000.0,
+   "Net Income": -34950000.0,
+   "Operating Cash Flow": -20600000.0,
+   "Capital Expenditures": -10040000.0
+  },
+  "_seri_bitis": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-09-30"
+  ],
+  "bilanco": {
+   "Accounts Receivable": 45380000.0,
+   "Inventory": 5486000000.0,
+   "Total Current Assets": 7558000000.0,
+   "Total Assets": 11260000000.0,
+   "Total Current Liabilities": 6236000000.0,
+   "Total Liabilities": 8401000000.0,
+   "Total Common Equity": 2020000000.0,
+   "Minority Interest": 838480000.0,
+   "Shareholders' Equity": 2859000000.0,
+   "Total Liabilities & Equity": 11260000000.0,
+   "Net Cash (Debt)": 323460000.0,
+   "Working Capital": 1322000000.0
+  },
+  "bilanco_onceki": {},
+  "bilanco_g1": {
+   "Accounts Receivable": 105270000.0,
+   "Inventory": 4651000000.0,
+   "Total Current Assets": 6574000000.0,
+   "Total Assets": 9446000000.0,
+   "Total Current Liabilities": 5388000000.0,
+   "Total Liabilities": 6566000000.0,
+   "Total Common Equity": 2083000000.0,
+   "Minority Interest": 796870000.0,
+   "Shareholders' Equity": 2880000000.0,
+   "Total Liabilities & Equity": 9446000000.0,
+   "Net Cash (Debt)": 572780000.0,
+   "Working Capital": 1186000000.0
+  },
+  "bilanco_g2": {
+   "Accounts Receivable": 50330000.0,
+   "Inventory": 4090000000.0,
+   "Total Current Assets": 5427000000.0,
+   "Total Assets": 7898000000.0,
+   "Total Current Liabilities": 4525000000.0,
+   "Total Liabilities": 5156000000.0,
+   "Total Common Equity": 1994000000.0,
+   "Minority Interest": 747830000.0,
+   "Shareholders' Equity": 2742000000.0,
+   "Total Liabilities & Equity": 7898000000.0,
+   "Net Cash (Debt)": 741810000.0,
+   "Working Capital": 902100000.0
+  },
+  "nakit": {
+   "Net Income": -91340000.0,
+   "Depreciation & Amortization": 10980000.0,
+   "Operating Cash Flow": -635840000.0,
+   "Capital Expenditures": -12490000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -44910000.0,
+   "Depreciation & Amortization": 6450000.0,
+   "Operating Cash Flow": -20600000.0,
+   "Capital Expenditures": -10040000.0
+  },
+  "nakit_g1": {
+   "Net Income": 14020000.0,
+   "Depreciation & Amortization": 11100000.0,
+   "Operating Cash Flow": -120060000.0,
+   "Capital Expenditures": -41830000.0
+  },
+  "nakit_g2": {
+   "Net Income": -71470000.0,
+   "Depreciation & Amortization": 4360000.0,
+   "Operating Cash Flow": -694300000.0,
+   "Capital Expenditures": -13780000.0
+  },
+  "nakit_g3": {
+   "Net Income": -44910000.0,
+   "Depreciation & Amortization": 6450000.0,
+   "Operating Cash Flow": -20600000.0,
+   "Capital Expenditures": -10040000.0
+  }
+ }
+}

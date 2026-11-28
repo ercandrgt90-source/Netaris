@@ -5065,7 +5065,10 @@
    "kap_kimlik": "4028e4a240f2ef4701411763ed38047c",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Conglomerates"
   },
   "LYDYE": {
    "kod": "LYDYE",
@@ -5073,7 +5076,10 @@
    "kap_kimlik": "4028e4a241a25fcb0141a7c3f3302405",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "MAALT": {
    "kod": "MAALT",
@@ -5081,7 +5087,10 @@
    "kap_kimlik": "4028e4a140f2ed710141179bf0630308",
    "sehir": "ANTALYA",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Lodging"
   },
   "MACKO": {
    "kod": "MACKO",

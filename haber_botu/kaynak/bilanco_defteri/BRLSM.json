@@ -1,6 +1,6 @@
 {
  "kod": "BRLSM",
- "cekildi": "2026-11-27T23:30:43Z",
+ "cekildi": "2026-11-28T22:35:50Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,13 +19,13 @@
    "Capital Expenditures": -9510000.0
   },
   "gelir_onceki": {
-   "Revenue": 1181000000.0,
-   "Gross Profit": 176120000.0,
-   "Operating Income": 227130000.0,
-   "Net Income": -3280000.0,
+   "Revenue": 1532000000.0,
+   "Gross Profit": 228490000.0,
+   "Operating Income": 294650000.0,
+   "Net Income": -4260000.0,
    "Net Cash (Debt)": -971950000.0,
-   "Operating Cash Flow": -306670000.0,
-   "Capital Expenditures": -18380000.0
+   "Operating Cash Flow": -402170000.0,
+   "Capital Expenditures": -23750000.0
   },
   "_donem": {
    "gelir": [
@@ -72,7 +72,7 @@
    "2025-12-31"
   ],
   "bilanco": {
-   "Accounts Receivable": 5034000000.0,
+   "Accounts Receivable": 5191000000.0,
    "Inventory": 496020000.0,
    "Total Current Assets": 7562000000.0,
    "Total Assets": 8546000000.0,

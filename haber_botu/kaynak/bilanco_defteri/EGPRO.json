@@ -1,6 +1,6 @@
 {
  "kod": "EGPRO",
- "cekildi": "2026-11-24T18:40:21Z",
+ "cekildi": "2026-11-28T22:37:37Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,20 +12,20 @@
   "gelir": {
    "Revenue": 3936000000.0,
    "Gross Profit": 1755000000.0,
-   "Operating Income": 997090000.0,
+   "Operating Income": 992760000.0,
    "Net Income": 902410000.0,
    "Net Cash (Debt)": 403270000.0,
    "Operating Cash Flow": 530820000.00000006,
-   "Capital Expenditures": -64959999.99999999
+   "Capital Expenditures": -62520000.0
   },
   "gelir_onceki": {
-   "Revenue": 3081000000.0,
-   "Gross Profit": 1041000000.0,
-   "Operating Income": 497720000.0,
-   "Net Income": 365400000.0,
+   "Revenue": 3997000000.0,
+   "Gross Profit": 1350000000.0,
+   "Operating Income": 645700000.0,
+   "Net Income": 474030000.0,
    "Net Cash (Debt)": 174160000.0,
-   "Operating Cash Flow": -77270000.0,
-   "Capital Expenditures": -99320000.0
+   "Operating Cash Flow": -117670000.0,
+   "Capital Expenditures": -126790000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 4326000000.0,
    "Gross Profit": 1375000000.0,
-   "Operating Income": 598810000.0,
+   "Operating Income": 676280000.0,
    "Net Income": 545040000.0,
    "Net Cash (Debt)": 430790000.0,
    "Operating Cash Flow": 107860000.0,
@@ -140,14 +140,15 @@
    "Net Income": 947800000.0,
    "Depreciation & Amortization": 102580000.0,
    "Operating Cash Flow": 530820000.00000006,
-   "Capital Expenditures": -64959999.99999999
+   "Capital Expenditures": -62520000.0,
+   "Cash Interest Paid": 121110000.0
   },
   "nakit_onceki": {
-   "Net Income": 392530000.0,
-   "Depreciation & Amortization": 169670000.0,
-   "Operating Cash Flow": -77270000.0,
-   "Capital Expenditures": -99320000.0,
-   "Cash Interest Paid": 34870000.0
+   "Net Income": 500640000.0,
+   "Depreciation & Amortization": 213830000.0,
+   "Operating Cash Flow": -117670000.0,
+   "Capital Expenditures": -126790000.0,
+   "Cash Interest Paid": 44170000.0
   },
   "nakit_g1": {
    "Net Income": 520330000.00000006,

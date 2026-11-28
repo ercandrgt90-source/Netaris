@@ -1,6 +1,6 @@
 {
  "kod": "GSDDE",
- "cekildi": "2026-11-24T18:47:50Z",
+ "cekildi": "2026-11-28T22:38:58Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,9 +32,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -130,40 +127,6 @@
    "Total Liabilities & Equity": 4219000000.0,
    "Net Cash (Debt)": -61100000.0,
    "Working Capital": 1064000000.0
-  },
-  "nakit": {
-   "Net Income": 36800000.0,
-   "Depreciation & Amortization": 38210000.0,
-   "Operating Cash Flow": -29800000.0,
-   "Capital Expenditures": -187890000.0
-  },
-  "nakit_onceki": {
-   "Net Income": -37050000.0,
-   "Depreciation & Amortization": 28620000.0,
-   "Operating Cash Flow": 77810000.0,
-   "Capital Expenditures": -244730000.0,
-   "Cash Interest Paid": 26880000.0
-  },
-  "nakit_g1": {
-   "Net Income": 273980000.0,
-   "Depreciation & Amortization": 21780000.0,
-   "Operating Cash Flow": 104120000.0,
-   "Capital Expenditures": -1670000.0,
-   "Cash Interest Paid": 46750000.0
-  },
-  "nakit_g2": {
-   "Net Income": -64390000.0,
-   "Depreciation & Amortization": 25670000.0,
-   "Operating Cash Flow": -96810000.0,
-   "Capital Expenditures": -1600000.0,
-   "Cash Interest Paid": 3690000.0
-  },
-  "nakit_g3": {
-   "Net Income": 330070000.0,
-   "Depreciation & Amortization": 21470000.0,
-   "Operating Cash Flow": 154670000.0,
-   "Capital Expenditures": -16050000.0,
-   "Cash Interest Paid": 13820000.0
   }
  }
 }

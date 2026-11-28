@@ -1,6 +1,6 @@
 {
  "kod": "IZINV",
- "cekildi": "2026-11-24T18:48:57Z",
+ "cekildi": "2026-11-28T22:42:39Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,17 +12,18 @@
   "gelir": {
    "Revenue": 11920000.0,
    "Gross Profit": 4120000.0,
-   "Operating Income": -4790000.0,
+   "Operating Income": -4300000.0,
    "Net Income": -14660000.0,
-   "Net Cash (Debt)": -45540000.0
+   "Net Cash (Debt)": -45540000.0,
+   "Operating Cash Flow": 7520000.0
   },
   "gelir_onceki": {
-   "Revenue": 27150000.0,
-   "Gross Profit": 8590000.0,
-   "Operating Income": -580000.0,
-   "Net Income": -6250000.0,
+   "Revenue": 35220000.0,
+   "Gross Profit": 11150000.0,
+   "Operating Income": -760000.0,
+   "Net Income": -8109999.999999999,
    "Net Cash (Debt)": 11990000.0,
-   "Operating Cash Flow": 14580000.0,
+   "Operating Cash Flow": 18550000.0,
    "Capital Expenditures": 0.0
   },
   "_donem": {
@@ -33,14 +34,14 @@
     "Q3 2026"
    ],
    "nakit": [
-    "Q2 2026"
+    "Q3 2026"
    ]
   },
   "gelir_g1": {
-   "Revenue": 10390000.0,
-   "Gross Profit": 2110000.0,
-   "Operating Income": -5830000.0,
-   "Net Income": -17310000.0,
+   "Revenue": 12140000.0,
+   "Gross Profit": 2470000.0,
+   "Operating Income": -5310000.0,
+   "Net Income": -19790000.0,
    "Net Cash (Debt)": -49310000.0,
    "Operating Cash Flow": -3630000.0
   },
@@ -133,37 +134,36 @@
    "Working Capital": 120760000.0
   },
   "nakit": {
+   "Net Income": -17130000.0,
+   "Depreciation & Amortization": 6350000.0,
+   "Operating Cash Flow": 7520000.0,
+   "Cash Interest Paid": 2460000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -10870000.0,
+   "Depreciation & Amortization": 7300000.0,
+   "Operating Cash Flow": 18550000.0,
+   "Capital Expenditures": 0.0,
+   "Cash Interest Paid": 200000.0
+  },
+  "nakit_g1": {
    "Net Income": -19090000.0,
    "Depreciation & Amortization": 5970000.0,
    "Operating Cash Flow": -3630000.0,
    "Cash Interest Paid": 950000.0
   },
-  "nakit_onceki": {
-   "Net Income": -33790000.0,
-   "Depreciation & Amortization": 7100000.0,
-   "Operating Cash Flow": 9250000.0,
-   "Capital Expenditures": 0.0,
-   "Cash Interest Paid": 530000.0
-  },
-  "nakit_g1": {
+  "nakit_g2": {
    "Net Income": -25350000.0,
    "Depreciation & Amortization": 5250000.0,
    "Operating Cash Flow": -6580000.0,
    "Cash Interest Paid": 2040000.0
   },
-  "nakit_g2": {
+  "nakit_g3": {
    "Net Income": -9060000.0,
    "Depreciation & Amortization": 4450000.0,
    "Operating Cash Flow": -35510000.0,
    "Capital Expenditures": 0.0,
    "Cash Interest Paid": 2490000.0
-  },
-  "nakit_g3": {
-   "Net Income": -9070000.0,
-   "Depreciation & Amortization": 5820000.0,
-   "Operating Cash Flow": 14580000.0,
-   "Capital Expenditures": 0.0,
-   "Cash Interest Paid": 170000.0
   }
  }
 }

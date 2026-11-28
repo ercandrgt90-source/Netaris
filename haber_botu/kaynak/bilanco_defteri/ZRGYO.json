@@ -1,6 +1,6 @@
 {
  "kod": "ZRGYO",
- "cekildi": "2026-11-24T18:23:16Z",
+ "cekildi": "2026-11-28T22:11:20Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,10 +16,10 @@
    "Operating Cash Flow": 750340000.0
   },
   "gelir_onceki": {
-   "Revenue": 598230000.0,
-   "Net Income": 392590000.0,
+   "Revenue": 776090000.0,
+   "Net Income": 509310000.0,
    "Net Cash (Debt)": -6786000000.0,
-   "Operating Cash Flow": 102430000.0
+   "Operating Cash Flow": 109490000.0
   },
   "_donem": {
    "gelir": [
@@ -99,13 +99,14 @@
   "nakit": {
    "Net Income": 490830000.0,
    "Depreciation & Amortization": 980000.0,
-   "Operating Cash Flow": 750340000.0
+   "Operating Cash Flow": 750340000.0,
+   "Cash Interest Paid": 688350000.0
   },
   "nakit_onceki": {
-   "Net Income": 550830000.0,
-   "Depreciation & Amortization": 740000.0,
-   "Operating Cash Flow": 102430000.0,
-   "Cash Interest Paid": 561840000.0
+   "Net Income": 664430000.0,
+   "Depreciation & Amortization": 960000.0,
+   "Operating Cash Flow": 109490000.0,
+   "Cash Interest Paid": 705540000.0
   },
   "nakit_g1": {
    "Net Income": 560780000.0,
