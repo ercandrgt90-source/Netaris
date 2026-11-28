@@ -80,7 +80,7 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Husiler tarafından El-Şukayk'a fırlatılan balistik füze durduruldu ve etkisiz hale getirildi",
+      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Husiler tarafından El-Şukayk'a fırlatılan balistik füze önlendi ve etkisiz hâle getirildi",
       "baslik_kaynak": "Saudi-led coalition: intercepted and neutralized ballistic missile fired by Houthis toward Al-Shugaiq",
       "ozet": "",
       "cevrildi": true,
@@ -898,32 +898,6 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "Kamu işçileri ve memurların gözü 2027'de: Bakan Işıkhan'dan toplu sözleşme açıklaması",
-      "baslik_kaynak": "Kamu işçileri ve memurların gözü 2027'de: Bakan Işıkhan'dan toplu sözleşme açıklaması",
-      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılında kamu işçileri ve memurları ilgilendiren toplu sözleşme görüşmelerinin gerçekleştirileceğini açıkladı. Işıkhan, enflasyonla mücadelede elde edilecek kazanımların çalışanların hane ekonomilerine yansımaya devam edeceğini belirtti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/kamu-iscileri-ve-memurlarin-gozu-2027de-bakan-isikhandan-toplu-sozlesme-aciklamasi-haberi-849181",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-11-28",
-      "tarih_gorunur": "28 Kasım 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
-      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "GoGo AI Network, hisse birleştirme kararı aldı: Her 10 hisse 1 hisseye dönüşecek",
       "baslik_kaynak": "GoGo AI Network, hisse birleştirme kararı aldı: Her 10 hisse 1 hisseye dönüşecek",
       "ozet": "Kanada Menkul Kıymetler Borsası’nda \"GOGO\" ve ABD tezgah üstü piyasasında \"GOGAF\" koduyla işlem gören GoGo AI Network Inc., adi hisselerinde 10’a 1 oranında ters hisse bölünmesi (birleştirme) yapacağını resmen açıkladı.",
@@ -999,7 +973,7 @@
     {
       "baslik": "UBS’den yatırımcılara 2027 reçetesi: Teknoloji hisselerindeki riske karşı altın ve tahvil önerisi",
       "baslik_kaynak": "UBS’den yatırımcılara 2027 reçetesi: Teknoloji hisselerindeki riske karşı altın ve tahvil önerisi",
-      "ozet": "Küresel yatırım bankası UBS, 2027 yılına girerken piyasalarda artan oynaklık riskine karşı yatırımcıları tek yönlü pozisyonlardan uzaklaşarak portföylerini çoklu varlık sınıflarıyla çeşitlendirmeye çağırdı.",
+      "ozet": "Küresel yatırım bankası UBS, 2027 yılına girerken piyasalarda artan volatilite riskine karşı yatırımcıları tek yönlü pozisyonlardan uzaklaşarak portföylerini çoklu varlık sınıflarıyla çeşitlendirmeye çağırdı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
@@ -1129,6 +1103,31 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-8-740eb829.jpg",
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
+      "baslik": "Esteworld hedefine 'longevity turizmi'ni koydu",
+      "baslik_kaynak": "Esteworld hedefine 'longevity turizmi'ni koydu",
+      "ozet": "Esteworld, Well World Longevity Residence Club yatırımıyla Türkiye’de longevity turizminin öncülerinden olmayı hedefliyor.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/turizm/esteworld-hedefine-longevity-turizmi-ni-koydu-81418",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Turizm",
+      "tarih": "2026-11-28",
+      "tarih_gorunur": "28 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Turizm geliri en büyük net döviz kazandırıcı kalemlerden biridir ve cari açığı doğrudan azaltır.",
+      "kanallar": [
+        "Cari denge: turizm geliri hizmet ihracatı olarak cari işlemler hesabına artı yazılır.",
+        "Sektörel istihdam: konaklama, yeme-içme ve havayolu mevsimsel istihdamın büyük bölümünü taşır.",
+        "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/turizm-8-56f000e8.jpg",
+      "foto_atif": "Johann Jaritz · CC-BY-SA-4.0"
     },
     {
       "baslik": "Finansal İstikrar Raporu (Sayı:43, Kasım 2026)",
