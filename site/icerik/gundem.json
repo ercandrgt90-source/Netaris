@@ -30,8 +30,34 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 27,
+  "yorumlanan": 29,
   "haberler": [
+    {
+      "baslik": "İran ordusu, Hürmüz Boğazı yakınlarındaki izinsiz bir rotada mayına çarpan tankerde yangın çıktığını bildiriyor - İran haber ajansı ISNA",
+      "baslik_kaynak": "Iran’s army reports tanker fire after hitting mine on unauthorized route near Strait of Hormuz - Iranian news agency ISNA",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9871510/Irans-army-reports-tanker-fire-after-hitting-mine-on-unauthorized-route-near-Strait-of-Hormuz---Iranian-news-agency-ISNA.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
+      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
+    },
     {
       "baslik": "İran, ABD'ye yönelik saldırıları desteklemek için Elon Musk'ın Starlink'ini kullandı: Washington Post",
       "baslik_kaynak": "Iran employed Elon Musk’s Starlink to support attacks against U.S.: Washington Post",
@@ -52,6 +78,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-13-4ee7beec.jpg",
       "foto_atif": "Humphrey Bolton · CC-BY-SA-2.0"
+    },
+    {
+      "baslik": "TCMB Başkanı Karahan’dan enflasyon mesajı: İstikrar sağlanana kadar mücadeleye devam",
+      "baslik_kaynak": "TCMB Başkanı Karahan’dan enflasyon mesajı: İstikrar sağlanana kadar mücadeleye devam",
+      "ozet": "TCMB Başkanı Fatih Karahan, enerji fiyatlarındaki artışın enflasyonu yılın büyük bölümünde yüzde 30 civarında tuttuğunu söyledi. Kira ve hizmet enflasyonunda iyileşme gördüklerini belirten Karahan, beklentilerdeki düşüşün öngörülenden sınırlı kaldığını vurguladı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/tcmb-baskani-karahandan-enflasyon-mesaji-istikrar-saglanana-kadar-mucadeleye-devam-haberi-849207",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Para politikası",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
+      "kanallar": [
+        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
+        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
+        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
+        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
+      "foto_atif": "Daniel Schwen · CC-BY-SA-4.0"
     },
     {
       "baslik": "Boris Vujčić: Kurier'e Röportaj",
@@ -1223,27 +1275,6 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Rekabet Kurumu 55 uzman yardımcısı alacak. Başvuru şartları neler, başvurular ne zaman?",
-      "baslik_kaynak": "Rekabet Kurumu 55 uzman yardımcısı alacak! Başvuru şartları neler, başvurular ne zaman?",
-      "ozet": "Rekabet Kurumu, personel alımına ilişkin ilan yayımladı. Kurum bünyesinde görev yapmak üzere 55 rekabet uzman yardımcısı alınacak.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/haberler/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-sartlari-neler-basvurular-ne-zaman--81408",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Piyasa düzenlemesi",
-      "tarih": "2026-11-28",
-      "tarih_gorunur": "28 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/piyasa-duzenlemesi-7-24361cea.jpg",
-      "foto_atif": "Ank Kumar · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Finansal İstikrar Raporu (Sayı:43, Kasım 2026)",
       "baslik_kaynak": "Finansal İstikrar Raporu (Sayı:43, Kasım 2026)",
       "ozet": "",
@@ -2192,27 +2223,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "ECB'den Nagel: Enflasyon 2027'ye kadar zorlu olmaya devam edecek",
-      "baslik_kaynak": "ECB's Nagel: Inflation set to remain challenging into 2027.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9870607/ECBs-Nagel-Inflation-set-to-remain-challenging-into-2027.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enflasyon",
-      "tarih": "2026-11-27",
-      "tarih_gorunur": "27 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-8-4c01d687.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
       "baslik": "Türk Lirası Likidite Yönetimine İlişkin Basın Duyurusu (2026-51)",
