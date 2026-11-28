@@ -1,7 +1,7 @@
 ---
 slug: asuzu-2026-2-ceyrek
 baslik: ANADOLU ISUZU OTOMOTİV SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %18,5 artması, brüt kârın %28,5 düşmesiyle birlikte brüt kâr marjının %8,8 seviyesine gerilemesi, satışların artışının maliyetlerdeki yükselişten daha fazla etkilenmiş olduğunu gösteriyor; bu durum faaliyet kârının %264,5 düşerek negatif –0,32 milyar TL'ye, ardından FAVÖK ve net kârın da…
+ozet: Hasılatın %18,5 artması, brüt kârın %28,5 düşmesiyle birlikte brüt kâr marjının %8,8 seviyesine gerilemesi, satışların artışının maliyetlerdeki yükselişten daha fazla etkilenmiş olduğunu gösteriyor; bu durum faaliyet kârının düşerek negatif –0,32 milyar TL'ye, ardından FAVÖK ve net kârın da…
 sirket: ANADOLU ISUZU OTOMOTİV SANAYİ VE TİCARET A.Ş.
 kod: ASUZU
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,5 artması, brüt kârın %28,5 düşmesiyle birlikte brüt kâr marjının %8,8 seviyesine gerilemesi, satışların artışının maliyetlerdeki yükselişten daha fazla etkilenmiş olduğunu gösteriyor; bu durum faaliyet kârının %264,5 düşerek negatif –0,32 milyar TL'ye, ardından FAVÖK ve net kârın da sırasıyla %113,5 ve %1336,6 azalarak negatifleşmesine yol açtı. Özkaynakların %38,7 artması ve aktif toplamının %78,0 yükselmesi, net borcun %146,5 artışıyla birlikte borç/özkaynak oranının %0,19 sektör medyanının çok üzerindeki 0,78 seviyesine çıkmasına neden olurken, cari oran da %1,28 medyanın altında 1,16'ya geriledi. Faaliyet nakit akışının –2,93 milyar TL'ye (önceki –1,64 milyar TL) ve yatırım harcamasının %137,5 artarak 0,15 milyar TL'ye yükselmesi, artan likidite ihtiyacının ve sermaye harcamalarının şirketin kârlılık ve likidite göstergeleriyle ters yönde hareket ettiğini ortaya koyuyor.
+Hasılatın %18,5 artması, brüt kârın %28,5 düşmesiyle birlikte brüt kâr marjının %8,8 seviyesine gerilemesi, satışların artışının maliyetlerdeki yükselişten daha fazla etkilenmiş olduğunu gösteriyor; bu durum faaliyet kârının düşerek negatif –0,32 milyar TL'ye, ardından FAVÖK ve net kârın da sırasıyla %113,5 ve %1336,6 azalarak negatifleşmesine yol açtı. Özkaynakların %38,7 artması ve aktif toplamının %78,0 yükselmesi, net borcun %146,5 artışıyla birlikte borç/özkaynak oranının %0,19 sektör medyanının çok üzerindeki 0,78 seviyesine çıkmasına neden olurken, cari oran da %1,28 medyanın altında 1,16'ya geriledi. Faaliyet nakit akışının –2,93 milyar TL'ye (önceki –1,64 milyar TL) ve yatırım harcamasının %137,5 artarak 0,15 milyar TL'ye yükselmesi, artan likidite ihtiyacının ve sermaye harcamalarının şirketin kârlılık ve likidite göstergeleriyle ters yönde hareket ettiğini ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

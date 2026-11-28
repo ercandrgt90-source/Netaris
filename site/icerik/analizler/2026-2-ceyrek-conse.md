@@ -1,7 +1,7 @@
 ---
 slug: conse-2026-2-ceyrek
 baslik: CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %19,2 düşmesi net kârın %107,5 gerilemesine eşlik ederken, özkaynakların %50,8 artması aktif toplamındaki %30,0 yükselişi ve net borçtaki %138,4 artışı dengelemekte; bu durum özkaynak artışının borçlanma yoluyla finanse edildiğini gösterir.…
+ozet: Hasılatın %19,2 düşmesi net kârın gerilemesine eşlik ederken, özkaynakların %50,8 artması aktif toplamındaki %30,0 yükselişi ve net borçtaki %138,4 artışı dengelemekte; bu durum özkaynak artışının borçlanma yoluyla finanse edildiğini gösterir.…
 sirket: CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.
 kod: CONSE
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,2 düşmesi net kârın %107,5 gerilemesine eşlik ederken, özkaynakların %50,8 artması aktif toplamındaki %30,0 yükselişi ve net borçtaki %138,4 artışı dengelemekte; bu durum özkaynak artışının borçlanma yoluyla finanse edildiğini gösterir. Faaliyet nakit akışının %7775,0 artması yatırım harcamasındaki %993,8 artışla paralel seyretmiş, böylece artan likidite büyük ölçekli harcamaları karşılamış. Net kâr marjı ve özkaynak kârlılığı negatif kalırken cari oran %0,68 ve borç/özkaynak oranı 2,02, sektör medyanlarının altında ve çok üzerinde sırasıyla, likidite sıkışıklığı ve yüksek finansal kaldıraç arasında bir ilişki ortaya koyar.
+Hasılatın %19,2 düşmesi net kârın gerilemesine eşlik ederken, özkaynakların %50,8 artması aktif toplamındaki %30,0 yükselişi ve net borçtaki %138,4 artışı dengelemekte; bu durum özkaynak artışının borçlanma yoluyla finanse edildiğini gösterir. Faaliyet nakit akışının %7775,0 artması yatırım harcamasındaki %993,8 artışla paralel seyretmiş, böylece artan likidite büyük ölçekli harcamaları karşılamış. Net kâr marjı ve özkaynak kârlılığı negatif kalırken cari oran %0,68 ve borç/özkaynak oranı 2,02, sektör medyanlarının altında ve çok üzerinde sırasıyla, likidite sıkışıklığı ve yüksek finansal kaldıraç arasında bir ilişki ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

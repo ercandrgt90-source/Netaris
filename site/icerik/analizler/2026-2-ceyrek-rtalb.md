@@ -1,7 +1,7 @@
 ---
 slug: rtalb-2026-2-ceyrek
 baslik: RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %27,3 artması, brüt kârın %81 düşmesiyle birlikte brüt kâr marjının %5,4 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum faaliyet kârının ve FAVÖK'ün negatifleşmesine, net kârın ise %304,1 düşerek -0,25 milyar TL'ye inmesine yol…
+ozet: Hasılatın %27,3 artması, brüt kârın %81 düşmesiyle birlikte brüt kâr marjının %5,4 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum faaliyet kârının ve FAVÖK'ün negatifleşmesine, net kârın ise düşerek -0,25 milyar TL'ye inmesine yol…
 sirket: RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.
 kod: RTALB
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,3 artması, brüt kârın %81 düşmesiyle birlikte brüt kâr marjının %5,4 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum faaliyet kârının ve FAVÖK'ün negatifleşmesine, net kârın ise %304,1 düşerek -0,25 milyar TL'ye inmesine yol açtı. Özkaynakların %37,7 artması ve aktif toplamının %47,4 yükselmesi, net borcun -0,06 milyar TL'ye (nakit fazlası) dönüşmesiyle likidite pozisyonunun güçlenmesine, cari oranın sektör medyanının iki katı 4,80'e çıkmasına neden oldu. Ancak faaliyet nakit akışının %423 düşmesi ve negatif net kâr marjının -%295,3 olması, kârlılıkta yaşanan bozulmanın nakit üretim kapasitesini de erozyona uğrattığını ortaya koyuyor.
+Hasılatın %27,3 artması, brüt kârın %81 düşmesiyle birlikte brüt kâr marjının %5,4 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum faaliyet kârının ve FAVÖK'ün negatifleşmesine, net kârın ise düşerek -0,25 milyar TL'ye inmesine yol açtı. Özkaynakların %37,7 artması ve aktif toplamının %47,4 yükselmesi, net borcun -0,06 milyar TL'ye (nakit fazlası) dönüşmesiyle likidite pozisyonunun güçlenmesine, cari oranın sektör medyanının iki katı 4,80'e çıkmasına neden oldu. Ancak faaliyet nakit akışının düşmesi ve negatif net kâr marjının -%295,3 olması, kârlılıkta yaşanan bozulmanın nakit üretim kapasitesini de erozyona uğrattığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

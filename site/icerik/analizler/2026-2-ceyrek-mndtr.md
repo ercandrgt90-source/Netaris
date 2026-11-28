@@ -1,7 +1,7 @@
 ---
 slug: mndtr-2026-2-ceyrek
 baslik: MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %10,8 düşmesi brüt kârın %42,3 azalmasına eşlik eder; brüt kârdaki keskin gerileme ise faaliyet kârının %185,0 düşerek negatifleşmesine ve FAVÖK'ün %85,9 azalmasına yol açtı.…
+ozet: Hasılatın %10,8 düşmesi brüt kârın %42,3 azalmasına eşlik eder; brüt kârdaki keskin gerileme ise faaliyet kârının düşerek negatifleşmesine ve FAVÖK'ün %85,9 azalmasına yol açtı.…
 sirket: MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ A.Ş.
 kod: MNDTR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %10,8 düşmesi brüt kârın %42,3 azalmasına eşlik eder; brüt kârdaki keskin gerileme ise faaliyet kârının %185,0 düşerek negatifleşmesine ve FAVÖK'ün %85,9 azalmasına yol açtı. Net kârın -%10,6'lık negatif marjda hafif iyileşmesi, özkaynakların %7,0 artması ve borç/özkaynak oranının sektör ortalamasının altında (%0,13 vs %0,23) kalmasıyla desteklenirken, aktif toplamının %14,5 yükselmesi net borcun %89,9 artmasıyla birlikte likiditeyi sınırlı tutan cari oranı (1,35) sektör medyanının (1,28) üzerine çıkardı. Faaliyet nakit akışının %84,1 düşmesi yatırım harcamasının %89,2 artmasıyla dengelenmeye çalışıldı; bu da özkaynak kârlılığının sektör ortalamasının (%0,1) altında %-5,5 kalmasına yansıdı.
+Hasılatın %10,8 düşmesi brüt kârın %42,3 azalmasına eşlik eder; brüt kârdaki keskin gerileme ise faaliyet kârının düşerek negatifleşmesine ve FAVÖK'ün %85,9 azalmasına yol açtı. Net kârın -%10,6'lık negatif marjda hafif iyileşmesi, özkaynakların %7,0 artması ve borç/özkaynak oranının sektör ortalamasının altında (%0,13 vs %0,23) kalmasıyla desteklenirken, aktif toplamının %14,5 yükselmesi net borcun %89,9 artmasıyla birlikte likiditeyi sınırlı tutan cari oranı (1,35) sektör medyanının (1,28) üzerine çıkardı. Faaliyet nakit akışının %84,1 düşmesi yatırım harcamasının %89,2 artmasıyla dengelenmeye çalışıldı; bu da özkaynak kârlılığının sektör ortalamasının (%0,1) altında %-5,5 kalmasına yansıdı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

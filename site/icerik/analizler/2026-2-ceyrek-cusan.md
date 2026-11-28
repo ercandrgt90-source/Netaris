@@ -1,7 +1,7 @@
 ---
 slug: cusan-2026-2-ceyrek
 baslik: ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %43,4 düşmesi brüt kârın %108,1 gerilemesine yol açarak brüt kâr marjının –%1,6'dan negatif bir seviyeye kaymasına neden oldu; aynı anda faaliyet nakit akışının %261,4 artması, azalan net borç (%2,1 düşüş) ve sabit kalan FAVÖK ile net kârın (-%1,6) iyileşmesi, likiditeyi desteklerken…
+ozet: Hasılatın %43,4 düşmesi brüt kârın gerilemesine yol açarak brüt kâr marjının –%1,6'dan negatif bir seviyeye kaymasına neden oldu; aynı anda faaliyet nakit akışının %261,4 artması, azalan net borç (%2,1 düşüş) ve sabit kalan FAVÖK ile net kârın (-%1,6) iyileşmesi, likiditeyi desteklerken…
 sirket: ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş.
 kod: CUSAN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %43,4 düşmesi brüt kârın %108,1 gerilemesine yol açarak brüt kâr marjının –%1,6'dan negatif bir seviyeye kaymasına neden oldu; aynı anda faaliyet nakit akışının %261,4 artması, azalan net borç (%2,1 düşüş) ve sabit kalan FAVÖK ile net kârın (-%1,6) iyileşmesi, likiditeyi desteklerken özkaynak kârlılığının (-%1,4) ve cari oranın (0,48) sektör medyanlarının gerisinde kalmasına yol açtı. Aktif toplamının %26,6 artışı, yatırım harcamasının %84,6 düşmesiyle birlikte varlıkların büyümesinin sermaye verimliliği üzerindeki baskıyı artırdı. Borç/özkaynak oranının 3,48'e yükselmesi, sektör medyanı 0,17 iken, özkaynakların sadece %0,3 azalışı ve net borcun hafif düşüşü, finansal kaldıraçtaki artışın şirketin kârlılık ve likidite göstergeleriyle ters bir ilişki içinde olduğunu gösteriyor.
+Hasılatın %43,4 düşmesi brüt kârın gerilemesine yol açarak brüt kâr marjının –%1,6'dan negatif bir seviyeye kaymasına neden oldu; aynı anda faaliyet nakit akışının %261,4 artması, azalan net borç (%2,1 düşüş) ve sabit kalan FAVÖK ile net kârın (-%1,6) iyileşmesi, likiditeyi desteklerken özkaynak kârlılığının (-%1,4) ve cari oranın (0,48) sektör medyanlarının gerisinde kalmasına yol açtı. Aktif toplamının %26,6 artışı, yatırım harcamasının %84,6 düşmesiyle birlikte varlıkların büyümesinin sermaye verimliliği üzerindeki baskıyı artırdı. Borç/özkaynak oranının 3,48'e yükselmesi, sektör medyanı 0,17 iken, özkaynakların sadece %0,3 azalışı ve net borcun hafif düşüşü, finansal kaldıraçtaki artışın şirketin kârlılık ve likidite göstergeleriyle ters bir ilişki içinde olduğunu gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

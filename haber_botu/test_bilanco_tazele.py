@@ -732,6 +732,161 @@ def test_kirpma_BINLIK_AYRACLI_sayiyi_goruyor():
     assert n == 1, n
 
 
+def test_ozet_yuzdesi_SAYIYI_dusuruyor_cumleyi_birakmiyor():
+    """En kucuk dogru mudahale: sayi duser, cumle kalir.
+
+    OLCULDU (2026-11-28): `anlamsiz_satirlari_kirp` ozete bilerek
+    dokunmuyor (cumle kesmek dilbilgisini bozar) ve bu 31 sayfayi
+    onarilmamis birakti; 17'sinde yanlis sayi ON BILGIDEKI `ozet:`
+    alanindaydi, yani listelerde ve arama sonucunda GORUNUYOR.
+    """
+    once = "net kârın %164,9 gerilemesine paralel olarak yansımış"
+    sonra, n = T.anlamsiz_yuzdeyi_dus(once)
+    assert n == 1, n
+    assert sonra == "net kârın gerilemesine paralel olarak yansımış", sonra
+
+
+def test_ozet_yuzdesi_ISARETLI_bicimi_de_dusuruyor():
+    """`-%112,1` ve `−%112,1` (U+2212) ayni kume."""
+    for tire in ("-", chr(0x2212)):
+        sonra, n = T.anlamsiz_yuzdeyi_dus(
+            f"net kârın {tire}%112,1 düşerek negatifleşmesine")
+        assert n == 1, (tire, n)
+        assert sonra == "net kârın düşerek negatifleşmesine", sonra
+
+
+def test_ozet_yuzdesi_SIRALAMADA_dokunulmuyor():
+    """Sayisal siralamada silmek bagi KOPARIR.
+
+    OLCULDU: 59 gecisin 10'u boyle. Ucuncu sayiyi silmek
+    "... ve düşüşe neden olarak" biraktiriyor -- uc ozne, iki sayi.
+    """
+    once = ("FAVÖK ve net kârda sırasıyla %61,2, %61,0 ve %190,9 "
+            "düşüşe neden olarak")
+    sonra, n = T.anlamsiz_yuzdeyi_dus(once)
+    assert n == 0, n
+    assert sonra == once
+
+
+def test_ozet_yuzdesi_SIRASIYLA_olmadan_da_siralamayi_goruyor():
+    """Olcut yalnizca "sirasiyla" sozcugu DEGIL.
+
+    Hemen oncesinde "ve"/"," ve yakinda baska bir yuzde varsa yine
+    siralama sayiliyor; yoksa olcut tek bir sozcuge bagli kalirdi.
+    """
+    once = "brüt kâr %61,2, net kâr ve %190,9 düşüşe"
+    _sonra, n = T.anlamsiz_yuzdeyi_dus(once)
+    assert n == 0, n
+
+
+def test_ozet_yuzdesi_SIRASIYLA_tek_basina_da_koruyor():
+    """`sirasiyla` olcutu YALNIZ BASINA da bir durumu tutuyor.
+
+    Mutasyon ilk sinamalarin eksikligini gosterdi: `sirasiyla`
+    dali kaldirildiginda hepsi YESIL kaliyordu, cunku butun
+    ornekler ikinci olcutu (onunde "ve"/"," + yakinda yuzde) de
+    sagliyordu.
+
+    OLCULDU, GERCEK KULLIYAT (2026-11-28): 59 gecisten BIRI
+    yalnizca bu dalla yakalaniyor -- asagidaki metin ondan
+    alindi. Oncesinde "ve" ya da "," YOK, ama parantez icinde bir
+    siralama duruyor ve silme sonucu "akisindaki gerilemesi" gibi
+    sakat bir tamlama birakirdi.
+    """
+    once = ("faaliyet kârların (sırasıyla %50,7 ve %8,2) nakit "
+            "akışındaki %141,3 gerilemesi")
+    sonra, n = T.anlamsiz_yuzdeyi_dus(once)
+    assert n == 0, n
+    assert sonra == once
+    # Olcutun YONU: ayni metin siralama IZI disinda kalirsa
+    # dokunuluyor -- yani dal gercekten ELEMELI, hepsini
+    # reddetmiyor.
+    uzak = ("faaliyet kârların (sırasıyla %50,7 ve %8,2) " + "x" * 60
+            + " nakit akışındaki %141,3 gerilemesi")
+    _s2, n2 = T.anlamsiz_yuzdeyi_dus(uzak)
+    assert n2 == 1, n2
+
+
+def test_ozet_yuzdesi_MESRU_olani_birakiyor():
+    """%100 ve alti MESRU: deger sifira inmis olabilir."""
+    for t in ("Hasılatın %25,1 düşmesi", "net kârın %100,0 gerilemesi",
+              "FAVÖK %500,0 artarak"):
+        sonra, n = T.anlamsiz_yuzdeyi_dus(t)
+        assert n == 0, (t, n)
+        assert sonra == t
+
+
+def test_ozet_yuzdesi_ARTISA_hic_bakmiyor():
+    """Artis tarafi konu degil: %500 ARTIS olabilir.
+
+    Desen fiil bekliyor (`azal|geril|düş|daral`), yani artis
+    ifadeleri hic eslesmiyor. Bu iddia olcutun YONUNU tutuyor.
+    """
+    t = "yatırım harcamasının %882,8 artması"
+    sonra, n = T.anlamsiz_yuzdeyi_dus(t)
+    assert n == 0, n
+    assert sonra == t
+
+
+def test_ozet_yuzdesi_ON_BILGIYI_de_onariyor():
+    """`ozet:` alani listelerde gorunen parca -- ONARILMALI.
+
+    Burada `anlamsiz_satirlari_kirp`in TERSI geçerli: o on bilgiye
+    DOKUNMUYOR (satir silmek sayfayi bozar), bu onarici ise
+    yalnizca SAYIYI dusurdugu icin on bilgiyi de onariyor.
+    """
+    nl = chr(10)
+    sayfa = ("---" + nl + "kod: XXXX" + nl
+             + "ozet: net kârın %164,9 gerilemesi sürüyor" + nl
+             + "---" + nl + nl + "## Özet" + nl + nl
+             + "net kârın %164,9 gerilemesi sürüyor" + nl)
+    sonra, n = T.anlamsiz_yuzdeyi_dus(sayfa)
+    assert n == 2, n
+    assert "%164,9" not in sonra
+    assert "ozet: net kârın gerilemesi sürüyor" in sonra
+    # Yapisal satirlar YERINDE: hicbir satir silinmedi.
+    assert sonra.count(nl) == sayfa.count(nl)
+    assert sonra.startswith("---" + nl + "kod: XXXX")
+
+
+def test_ozet_yuzdesi_DEGISMEDIGINDE_metin_AYNEN_doner():
+    t = "Hasılat %5,4 geriledi, marj korundu."
+    sonra, n = T.anlamsiz_yuzdeyi_dus(t)
+    assert n == 0
+    assert sonra == t
+
+
+def test_iki_onarici_AYNI_metinde_catismiyor():
+    """Kirpici satir siler, ozet onaricisi sayi duser.
+
+    Ikisi ayni sayfada kosuyor; kirpici ozete dokunmuyor, ozet
+    onaricisi satir silmiyor. Bu iddia o is bolumunu tutuyor.
+    """
+    import uret_bilanco_sayfa as U
+    nl = chr(10)
+    sayfa = nl.join([
+        "---", "kod: XXXX", "ozet: net kârın %164,9 gerilemesi", "---", "",
+        U.OZET_BASLIGI, "", "net kârın %164,9 gerilemesi", "",
+        f"## 2026 2. çeyrek {U.DEGISIM_BASLIGI}", "",
+        "| Kalem | Reel değişim |", "| --- | ---: |",
+        "| Hasılat | -%5,4 |", "| Net kâr | -%282,7 |", "",
+    ])
+    a, n1 = T.anlamsiz_satirlari_kirp(sayfa)
+    b, n2 = T.anlamsiz_yuzdeyi_dus(a)
+    assert n1 == 1, n1          # yalnizca tablo satiri
+    assert n2 == 2, n2          # on bilgi + ozet
+    assert "-%282,7" not in b   # tablo satiri silindi
+    assert "%164,9" not in b    # ozetteki sayi dustu
+    assert "| Hasılat | -%5,4 |" in b
+    assert U.OZET_BASLIGI in b
+    assert "net kârın gerilemesi" in b
+    # SIRA ONEMSIZ olmali: ters sirada ayni sonuc.
+    c, m2 = T.anlamsiz_yuzdeyi_dus(sayfa)
+    d, m1 = T.anlamsiz_satirlari_kirp(c)
+    assert (m1, m2) == (n1, n2), (m1, m2)
+    assert d == b
+
+
 if __name__ == "__main__":
     n = 0
     for ad, f in sorted(globals().items()):

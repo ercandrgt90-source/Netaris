@@ -1,7 +1,7 @@
 ---
 slug: polho-2026-2-ceyrek
 baslik: POLİSAN HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %13,8 düşmesi brüt kârın %79,8 gerilemesine yol açmış; brüt kârdaki bu büyük azalma faaliyet kârının %190,9 düşerek negatif (-0,16 milyar TL) olmasına ve net kârın da –%65,1'lik negatif marj (%2,4 sektör medyanının çok altında) hâline gelmesine neden olmuştur.…
+ozet: Hasılatın %13,8 düşmesi brüt kârın %79,8 gerilemesine yol açmış; brüt kârdaki bu büyük azalma faaliyet kârının düşerek negatif (-0,16 milyar TL) olmasına ve net kârın da –%65,1'lik negatif marj (%2,4 sektör medyanının çok altında) hâline gelmesine neden olmuştur.…
 sirket: POLİSAN HOLDİNG A.Ş.
 kod: POLHO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,8 düşmesi brüt kârın %79,8 gerilemesine yol açmış; brüt kârdaki bu büyük azalma faaliyet kârının %190,9 düşerek negatif (-0,16 milyar TL) olmasına ve net kârın da –%65,1'lik negatif marj (%2,4 sektör medyanının çok altında) hâline gelmesine neden olmuştur. Özkaynakların %17,0 azalması aktif toplamındaki %6,1 düşüşle birlikte özkaynak kârlılığının –%7,5 (sektör medyanı %1,1) seviyesine gerilemesine, aynı zamanda cari oranın 0,60'a (sektör medyanı 1,36) ve borç/özkaynak oranının 0,14'e (sektör medyanı 0,19) düşmesine yol açmıştır. Net borçtaki %12,2 artış, likiditeyi zorlayan düşük cari oranla birlikte, özkaynakların azalması ve kârlılık düşüşleriyle birlikte şirketin finansal risk profilini artırmıştır.
+Hasılatın %13,8 düşmesi brüt kârın %79,8 gerilemesine yol açmış; brüt kârdaki bu büyük azalma faaliyet kârının düşerek negatif (-0,16 milyar TL) olmasına ve net kârın da –%65,1'lik negatif marj (%2,4 sektör medyanının çok altında) hâline gelmesine neden olmuştur. Özkaynakların %17,0 azalması aktif toplamındaki %6,1 düşüşle birlikte özkaynak kârlılığının –%7,5 (sektör medyanı %1,1) seviyesine gerilemesine, aynı zamanda cari oranın 0,60'a (sektör medyanı 1,36) ve borç/özkaynak oranının 0,14'e (sektör medyanı 0,19) düşmesine yol açmıştır. Net borçtaki %12,2 artış, likiditeyi zorlayan düşük cari oranla birlikte, özkaynakların azalması ve kârlılık düşüşleriyle birlikte şirketin finansal risk profilini artırmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

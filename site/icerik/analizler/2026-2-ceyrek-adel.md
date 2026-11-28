@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,7 artması, brüt kârın %3,8 düşmesine rağmen brüt kâr marjının %38,9 seviyesinde kalması, satış hacmindeki büyümenin maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum, faaliyet kârının %12,3 artması ve FAVÖK'ün %8,7 yükselmesiyle birlikte, sabit giderlerin daha düşük oranda artmasıyla ilişkilendirilebilir. Net kârın %123,2 gerilemesi, negatif net kâr marjı (%-1,5) ve özkaynak kârlılığının (%-1,1) sektör medyanının altında kalması, artan net borç (%83,8) ve yüksek borç/özkaynak oranı (1,91) nedeniyle finansal maliyetlerin kârlılığı erittiğini yansıtıyor. Aktif toplamının %38,9 artması, cari oranın (%0,97) sektör medyanının (%1,32) altında kalmasına rağmen, varlıkların büyümesinin likiditeyi yeterince desteklemediğini ve borç finansmanının varlık artışını yönlendirdiğini gösteriyor.
+Hasılatın %11,7 artması, brüt kârın %3,8 düşmesine rağmen brüt kâr marjının %38,9 seviyesinde kalması, satış hacmindeki büyümenin maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum, faaliyet kârının %12,3 artması ve FAVÖK'ün %8,7 yükselmesiyle birlikte, sabit giderlerin daha düşük oranda artmasıyla ilişkilendirilebilir. Net kârın gerilemesi, negatif net kâr marjı (%-1,5) ve özkaynak kârlılığının (%-1,1) sektör medyanının altında kalması, artan net borç (%83,8) ve yüksek borç/özkaynak oranı (1,91) nedeniyle finansal maliyetlerin kârlılığı erittiğini yansıtıyor. Aktif toplamının %38,9 artması, cari oranın (%0,97) sektör medyanının (%1,32) altında kalmasına rağmen, varlıkların büyümesinin likiditeyi yeterince desteklemediğini ve borç finansmanının varlık artışını yönlendirdiğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

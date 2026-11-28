@@ -716,6 +716,102 @@ def _hucre_anlamsiz(satir: str) -> bool:
     return False
 
 
+#: AI OZETINDEKI anlamsiz yuzde belirteci: isaret + yuzde + bosluk,
+#: ardindan bir AZALIS fiili. Fiil TUKETILMIYOR (ileriye bakis), yani
+#: yalnizca SAYI dusuyor, cumle oldugu gibi kaliyor.
+_OZET_YUZDE = re.compile(
+    r"[-−]?%([0-9][0-9.,]*)\s*(?=(?:azal|geril|düş|daral))")
+
+#: Guvensiz baglam: SAYISAL SIRALAMA. Silmek bagi koparir.
+#:
+#: OLCULDU (2026-11-28), 59 gecisin 10'u boyle:
+#:
+#:     "FAVÖK ve net kârda sırasıyla %61,2, %61,0 ve %190,9
+#:      düşüşe neden olarak"
+#:
+#: Ucuncu sayiyi silmek "... ve düşüşe neden olarak" biraktiriyor:
+#: uc ozne, iki sayi -- hem dilbilgisi hem esleme bozuluyor.
+#: Bu baglamda DOKUNULMUYOR.
+_SIRALAMA_IZI = 48
+
+
+def _ozet_yuzdesi_guvenli(metin: str, bas: int) -> bool:
+    """Bu konumdaki yuzdeyi silmek cumleyi bozar mi?
+
+    Olcut, sayinin SAYISAL BIR SIRALAMANIN parcasi olup olmadigi:
+    hemen oncesinde "ve" ya da "," var VE yakin gecmiste baska bir
+    yuzde geciyor; ya da "sirasiyla" sozcugu var.
+    """
+    onu = metin[max(0, bas - _SIRALAMA_IZI):bas]
+    if "sırasıyla" in onu:
+        return False
+    return not (onu.rstrip().endswith(("ve", ",")) and "%" in onu)
+
+
+def anlamsiz_yuzdeyi_dus(metin: str) -> tuple[str, int]:
+    """AI ozetindeki ANLAMSIZ yuzde sayisini siler. (yeni metin, sayi).
+
+    NEDEN CUMLE DEGIL SAYI
+    ----------------------
+    `anlamsiz_satirlari_kirp` deterministik bolumleri onariyor ama
+    `## Özet` ve ondan TURETILMIS `ozet:` on bilgi alanina
+    bilerek DOKUNMUYOR: bir cumleyi kesmek dilbilgisini bozar.
+
+    OLCULDU (2026-11-28): o karar 31 sayfayi onarilmamis birakti ve
+    17'sinde yanlis sayi ON BILGIDEKI `ozet:` alanindaydi -- yani
+    listelerde, arama sonucunda ve meta aciklamada GORUNUYOR.
+
+    Yeniden uretim cozum olurdu ama eski ceyrek sayfasinin verisi
+    elimizde yok; yuzdeden tersine cevirip onceki seviyeyi
+    TURETMEK ise yuvarlanmis bir sayidan olculmus deger uydurmak
+    olurdu.
+
+    COZUM EN KUCUK DOGRU MUDAHALE: yalnizca SAYI dusuyor, cumle
+    kaliyor.
+
+        "net kârın %164,9 gerilemesine paralel olarak"
+     -> "net kârın gerilemesine paralel olarak"
+
+    Kalan cumle DILBILGISEL ve DOGRU: net kâr gerçekten geriledi
+    (kardan zarara gecti). Dusen tek sey ANLAMSIZ olan buyukluk --
+    azalisin alt siniri %100'dur.
+
+    YON KESIN BILINIYOR. Yayimlanmis her >%100 azalis ESKI koddan
+    geliyor ve o kod yalnizca "kardan zarara" yonunde hesapliyordu
+    (`oranlar._yuzde_degisim` docstring'i: "zarardan kara ->
+    hesaplanmiyordu DOGRU / kardan zarara -> HESAPLANIYORDU
+    YANLIS"). Yani cumlenin "geriledi" demesi dogru.
+
+    SIRALAMA BAGLAMINDA DOKUNULMUYOR -- gerekcesi `_SIRALAMA_IZI`
+    uzerinde. Olculdu: 59 gecisin 49'u guvenli, 10'u siralama.
+    Guvenli olmayan 10 gecis 6 sayfada; 3 sayfa YALNIZCA onlardan
+    olusuyor ve bu onaricidan etkilenmiyor. Sayi burada yazili,
+    kapatilmis gibi yapilmiyor.
+    """
+    cikti = []
+    son = 0
+    dusen = 0
+    for mm in _OZET_YUZDE.finditer(metin):
+        try:
+            if float(mm.group(1).replace(".", "").replace(",", ".")) <= 100:
+                continue
+        except ValueError:
+            continue
+        if not _ozet_yuzdesi_guvenli(metin, mm.start()):
+            continue
+        cikti.append(metin[son:mm.start()])
+        son = mm.end()
+        dusen += 1
+    # ESDEGER MUTANT: bu erken donus bir OPTIMIZASYON.
+    # Kaldirildiginda 710 gercek sayfada cikti BIREBIR AYNI
+    # (49 sayi, ayni sha256) -- sinama boslugu DEGIL.
+    # Ayni not `anlamsiz_satirlari_kirp` icinde de var.
+    if not dusen:
+        return metin, 0
+    cikti.append(metin[son:])
+    return "".join(cikti), dusen
+
+
 def anlamsiz_satirlari_kirp(metin: str) -> tuple[str, int]:
     """Uretici bugun BASMAYACAGI satirlari siler. (yeni metin, sayi).
 
@@ -909,7 +1005,17 @@ def main() -> int:
             _m = _p.read_text(encoding='utf-8')
             if not bd.bilanco_sayfasi(_m):
                 continue
+            # IKI ONARICI, TEK GECIS.
+            #
+            # Kirpici deterministik bolumlerin SATIRLARINI
+            # siliyor; ozet onaricisi AI metnindeki SAYIYI
+            # dusuruyor. Ikisi ayri yerlere dokunuyor ve
+            # sirasi onemsiz (sinamayla tutuluyor), ama ayni
+            # gecisde kosmalari sart: iki ayri adim olsaydi
+            # biri eklenip oteki unutulabilirdi.
             _y, _n = anlamsiz_satirlari_kirp(_m)
+            _y, _n2 = anlamsiz_yuzdeyi_dus(_y)
+            _n += _n2
             if not _n:
                 continue
             _degisen += 1

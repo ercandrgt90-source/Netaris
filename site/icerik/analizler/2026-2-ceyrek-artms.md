@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %67,9 düşmesi brüt kârın %56,5 azalmasına yol açmış; brüt kârın hâlâ %45,4 oranındaki yüksek marjı, gelir kaybına rağmen maliyet yapısının bir kısmını koruduğunu gösteriyor. Brüt kârdaki azalma ve faaliyet kârının %107,5 gerilemesi net kârın -%112,1 düşerek negatifleşmesine ve faaliyet nakit akışının hafifçe iyileşmesine (-%0,03'dan -%0,04'e) neden olmuş. Özkaynak ve aktif toplamının sırasıyla %26,4 ve %38,3 artması, cari oranı %4,37'ye (sektör medyanı 1,28) yükseltirken borç/özkaynak oranını %0,13'e (sektör medyanı 0,19) indirerek likidite ve finansal yapıdaki iyileşmeyi yansıtıyor.
+Hasılatın %67,9 düşmesi brüt kârın %56,5 azalmasına yol açmış; brüt kârın hâlâ %45,4 oranındaki yüksek marjı, gelir kaybına rağmen maliyet yapısının bir kısmını koruduğunu gösteriyor. Brüt kârdaki azalma ve faaliyet kârının gerilemesi net kârın düşerek negatifleşmesine ve faaliyet nakit akışının hafifçe iyileşmesine (-%0,03'dan -%0,04'e) neden olmuş. Özkaynak ve aktif toplamının sırasıyla %26,4 ve %38,3 artması, cari oranı %4,37'ye (sektör medyanı 1,28) yükseltirken borç/özkaynak oranını %0,13'e (sektör medyanı 0,19) indirerek likidite ve finansal yapıdaki iyileşmeyi yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

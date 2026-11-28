@@ -1,7 +1,7 @@
 ---
 slug: cgcam-2026-2-ceyrek
 baslik: ÇAĞDAŞ CAM SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %5,4 düşmesi brüt kârın %78,4 gerilemesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %91,4 ve %157,4 azalmasına yol açtığı görülür; bu kâr kayıpları net kârın %410,1 düşerek negatifleşmesine neden olmuştur.…
+ozet: Hasılatın %5,4 düşmesi brüt kârın %78,4 gerilemesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %91,4 ve %157,4 azalmasına yol açtığı görülür; bu kâr kayıpları net kârın düşerek negatifleşmesine neden olmuştur.…
 sirket: ÇAĞDAŞ CAM SANAYİ VE TİCARET A.Ş.
 kod: CGCAM
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5,4 düşmesi brüt kârın %78,4 gerilemesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %91,4 ve %157,4 azalmasına yol açtığı görülür; bu kâr kayıpları net kârın %410,1 düşerek negatifleşmesine neden olmuştur. Özkaynak ve aktif toplamının %38,7 ve %44,3 artması, cari oranın %1,36'dan 2,71'e yükselmesiyle birlikte net borcun -0,18 milyar TL'ye (daha az negatif) gerilemesi, likidite ve özkaynak temelli finansal yapanın güçlendiğini gösterir. Brüt kâr marjı %6,1 ve net kâr marjı -%31,7 gibi sektör medyanının altında kalırken, özkaynak kârlılığı -%4,2 ve borç/özkaynak -%0,03 gibi göstergeler kâr kaybının özkaynak verimliliğini ve kâr dağılımını olumsuz etkilediğini ortaya koyar.
+Hasılatın %5,4 düşmesi brüt kârın %78,4 gerilemesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %91,4 ve %157,4 azalmasına yol açtığı görülür; bu kâr kayıpları net kârın düşerek negatifleşmesine neden olmuştur. Özkaynak ve aktif toplamının %38,7 ve %44,3 artması, cari oranın %1,36'dan 2,71'e yükselmesiyle birlikte net borcun -0,18 milyar TL'ye (daha az negatif) gerilemesi, likidite ve özkaynak temelli finansal yapanın güçlendiğini gösterir. Brüt kâr marjı %6,1 ve net kâr marjı -%31,7 gibi sektör medyanının altında kalırken, özkaynak kârlılığı -%4,2 ve borç/özkaynak -%0,03 gibi göstergeler kâr kaybının özkaynak verimliliğini ve kâr dağılımını olumsuz etkilediğini ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

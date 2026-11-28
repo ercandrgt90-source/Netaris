@@ -1,7 +1,7 @@
 ---
 slug: bmsch-2026-2-ceyrek
 baslik: BMS ÇELİK HASIR SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %13,2 düşmesi brüt kârın %40,0 gerilemesine ve faaliyet kârının %497,7 azalmasına yol açarak FAVÖK'ün %106,4 düşmesine neden olurken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %26,1 ve %23,0 artması net borcun %62,0 yükselmesiyle birlikte cari oranı %0,74 seviyesine, sektör…
+ozet: Hasılatın %13,2 düşmesi brüt kârın %40,0 gerilemesine ve faaliyet kârının azalmasına yol açarak FAVÖK'ün düşmesine neden olurken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %26,1 ve %23,0 artması net borcun %62,0 yükselmesiyle birlikte cari oranı %0,74 seviyesine, sektör…
 sirket: BMS ÇELİK HASIR SANAYİ VE TİCARET A.Ş.
 kod: BMSCH
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,2 düşmesi brüt kârın %40,0 gerilemesine ve faaliyet kârının %497,7 azalmasına yol açarak FAVÖK'ün %106,4 düşmesine neden olurken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %26,1 ve %23,0 artması net borcun %62,0 yükselmesiyle birlikte cari oranı %0,74 seviyesine, sektör medyanı 1,36'nın altında tutmuştur; bu likidite gerilemesi, brüt kâr marjının %6,1 (sektör medyanı %14,1) ve net kâr marjının -%2,7 (sektör medyanı %2,4) olarak düşük kalmasına, özkaynak kârlılığının -%1,2 (sektör medyanı %1,1) negatif seyretmesine yansımıştır.
+Hasılatın %13,2 düşmesi brüt kârın %40,0 gerilemesine ve faaliyet kârının azalmasına yol açarak FAVÖK'ün düşmesine neden olurken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %26,1 ve %23,0 artması net borcun %62,0 yükselmesiyle birlikte cari oranı %0,74 seviyesine, sektör medyanı 1,36'nın altında tutmuştur; bu likidite gerilemesi, brüt kâr marjının %6,1 (sektör medyanı %14,1) ve net kâr marjının -%2,7 (sektör medyanı %2,4) olarak düşük kalmasına, özkaynak kârlılığının -%1,2 (sektör medyanı %1,1) negatif seyretmesine yansımıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

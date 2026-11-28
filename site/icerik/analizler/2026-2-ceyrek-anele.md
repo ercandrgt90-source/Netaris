@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %86,3 düşmesi brüt kârın %42,4 gibi yüksek bir marjda kalmasına rağmen brüt kâr tutarının azalmasına yol açtı; bu düşüş faaliyet kârının ve FAVÖK'ün de önceki döneme göre daha fazla negatifleşmesini, net kârın ise -%606,5 seviyesine çıkmasını tetikledi. Özkaynakların %71,7 azalması bilanço toplamının %20,1 düşmesiyle paralel seyredirken, net borcun %98,7 azalması cari oranı 1,06'ya, borç/özkaynak oranını ise sektör medyanının çok altında %0,03 seviyesine indirdi. Faaliyet nakit akışının %141,3 gerilemesi, negatif faaliyet kârı ve FAVÖK ile birlikte şirketin likidite ve özkaynak kârlılığı gibi performans göstergelerinin sektör medyanlarının çok altında kalmasına neden oldu.
+Hasılatın %86,3 düşmesi brüt kârın %42,4 gibi yüksek bir marjda kalmasına rağmen brüt kâr tutarının azalmasına yol açtı; bu düşüş faaliyet kârının ve FAVÖK'ün de önceki döneme göre daha fazla negatifleşmesini, net kârın ise -%606,5 seviyesine çıkmasını tetikledi. Özkaynakların %71,7 azalması bilanço toplamının %20,1 düşmesiyle paralel seyredirken, net borcun %98,7 azalması cari oranı 1,06'ya, borç/özkaynak oranını ise sektör medyanının çok altında %0,03 seviyesine indirdi. Faaliyet nakit akışının gerilemesi, negatif faaliyet kârı ve FAVÖK ile birlikte şirketin likidite ve özkaynak kârlılığı gibi performans göstergelerinin sektör medyanlarının çok altında kalmasına neden oldu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

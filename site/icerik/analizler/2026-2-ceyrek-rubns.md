@@ -1,7 +1,7 @@
 ---
 slug: rubns-2026-2-ceyrek
 baslik: RUBENİS TEKSTİL SANAYİ TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %20,4 artması brüt kârın %263,0 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjının %52,6 seviyesinde kalması özkaynakların %52,2 artışı ve aktif toplamının %44,8 büyümesiyle desteklenmiş; bu büyüme net kârın -%5,2'ye gerilemesi ve faaliyet kârının -%666,9 düşmesiyle birlikte…
+ozet: Hasılatın %20,4 artması brüt kârın %263,0 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjının %52,6 seviyesinde kalması özkaynakların %52,2 artışı ve aktif toplamının %44,8 büyümesiyle desteklenmiş; bu büyüme net kârın -%5,2'ye gerilemesi ve faaliyet kârının düşmesiyle birlikte…
 sirket: RUBENİS TEKSTİL SANAYİ TİCARET A.Ş.
 kod: RUBNS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,4 artması brüt kârın %263,0 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjının %52,6 seviyesinde kalması özkaynakların %52,2 artışı ve aktif toplamının %44,8 büyümesiyle desteklenmiş; bu büyüme net kârın -%5,2'ye gerilemesi ve faaliyet kârının -%666,9 düşmesiyle birlikte, faaliyet nakit akışının -%274,0 gerilemesi ve yatırım harcamasının %5852,9 artmasıyla da ilişkilidir. Özkaynakların %52,2 artması özkaynak/kârlılık oranının -%0,5'ye düşmesine rağmen, borç/özkaynak oranının %0,06'da kalması ve cari oranın 6,16'ya yükselmesiyle likidite pozisyonunun sektör medyanının (1,28 ve 0,23) çok üzerinde olduğunu gösterir. Net borcun %16,9 azalması, artan özkaynak ve aktif toplamına rağmen, negatif faaliyet nakit akışı ve yüksek yatırım harcaması nedeniyle şirketin sermaye yapısında borç kullanımının sınırlı kalmasını desteklemiştir.
+Hasılatın %20,4 artması brüt kârın %263,0 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjının %52,6 seviyesinde kalması özkaynakların %52,2 artışı ve aktif toplamının %44,8 büyümesiyle desteklenmiş; bu büyüme net kârın -%5,2'ye gerilemesi ve faaliyet kârının düşmesiyle birlikte, faaliyet nakit akışının gerilemesi ve yatırım harcamasının %5852,9 artmasıyla da ilişkilidir. Özkaynakların %52,2 artması özkaynak/kârlılık oranının -%0,5'ye düşmesine rağmen, borç/özkaynak oranının %0,06'da kalması ve cari oranın 6,16'ya yükselmesiyle likidite pozisyonunun sektör medyanının (1,28 ve 0,23) çok üzerinde olduğunu gösterir. Net borcun %16,9 azalması, artan özkaynak ve aktif toplamına rağmen, negatif faaliyet nakit akışı ve yüksek yatırım harcaması nedeniyle şirketin sermaye yapısında borç kullanımının sınırlı kalmasını desteklemiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

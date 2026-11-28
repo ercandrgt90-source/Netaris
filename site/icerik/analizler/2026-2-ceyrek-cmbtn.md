@@ -1,7 +1,7 @@
 ---
 slug: cmbtn-2026-2-ceyrek
 baslik: ÇİMBETON HAZIRBETON VE PREFABRİK YAPI ELEMANLARI SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %14,2 düşmesi brüt kârın %155,7 gerilemesine eşlik ederken, aynı dönemde FAVÖK %332,4 artmış ve faaliyet nakit akışı %54,3 yükselmiştir; bu, düşük satıştan kaynaklanan kâr erozyonunun operasyonel verimlilikteki iyileşme ve nakit üretimindeki artışla kısmen telafi edildiğini gösterir.…
+ozet: Hasılatın %14,2 düşmesi brüt kârın gerilemesine eşlik ederken, aynı dönemde FAVÖK %332,4 artmış ve faaliyet nakit akışı %54,3 yükselmiştir; bu, düşük satıştan kaynaklanan kâr erozyonunun operasyonel verimlilikteki iyileşme ve nakit üretimindeki artışla kısmen telafi edildiğini gösterir.…
 sirket: ÇİMBETON HAZIRBETON VE PREFABRİK YAPI ELEMANLARI SANAYİ VE TİCARET A.Ş.
 kod: CMBTN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,2 düşmesi brüt kârın %155,7 gerilemesine eşlik ederken, aynı dönemde FAVÖK %332,4 artmış ve faaliyet nakit akışı %54,3 yükselmiştir; bu, düşük satıştan kaynaklanan kâr erozyonunun operasyonel verimlilikteki iyileşme ve nakit üretimindeki artışla kısmen telafi edildiğini gösterir. Özkaynakların %39,6 azalması ve cari oranın 0,67'ye düşmesi, aktif toplamının %35,1 artışı ve net borcun %17,0 yükselmesiyle birlikte likidite ve sermaye yapısının zayıfladığını, borç/özkaynak oranının sektör medyanının %0,19'dan %0,81'e çıkmasıyla finansal riskin arttığını ortaya koyar. Brüt ve net kâr marjlarının –%0,3 seviyesinde kalması, sektör medyanı %14,1 ve %2,4'ten çok daha düşük olup, özkaynak kârlılığının –%1,9 olması da şirketin kârlılık açısından sektörde geride kaldığını işaret eder.
+Hasılatın %14,2 düşmesi brüt kârın gerilemesine eşlik ederken, aynı dönemde FAVÖK %332,4 artmış ve faaliyet nakit akışı %54,3 yükselmiştir; bu, düşük satıştan kaynaklanan kâr erozyonunun operasyonel verimlilikteki iyileşme ve nakit üretimindeki artışla kısmen telafi edildiğini gösterir. Özkaynakların %39,6 azalması ve cari oranın 0,67'ye düşmesi, aktif toplamının %35,1 artışı ve net borcun %17,0 yükselmesiyle birlikte likidite ve sermaye yapısının zayıfladığını, borç/özkaynak oranının sektör medyanının %0,19'dan %0,81'e çıkmasıyla finansal riskin arttığını ortaya koyar. Brüt ve net kâr marjlarının –%0,3 seviyesinde kalması, sektör medyanı %14,1 ve %2,4'ten çok daha düşük olup, özkaynak kârlılığının –%1,9 olması da şirketin kârlılık açısından sektörde geride kaldığını işaret eder.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

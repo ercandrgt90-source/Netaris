@@ -1,7 +1,7 @@
 ---
 slug: akcns-2026-2-ceyrek
 baslik: AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %9,3 artması, brüt kârın %62,6 düşmesiyle birlikte brüt kâr marjının %4,2'ye gerilemesi, satış hacmindeki artışın maliyet yapısındaki olumsuzlukları yansıttığını gösteriyor; bu durum faaliyet kârının %150,9 düşerek negatifleşmesi ve FAVÖK'ün %66,6 azalmasıyla da tutarlı.…
+ozet: Hasılatın %9,3 artması, brüt kârın %62,6 düşmesiyle birlikte brüt kâr marjının %4,2'ye gerilemesi, satış hacmindeki artışın maliyet yapısındaki olumsuzlukları yansıttığını gösteriyor; bu durum faaliyet kârının düşerek negatifleşmesi ve FAVÖK'ün %66,6 azalmasıyla da tutarlı.…
 sirket: AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: AKCNS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,3 artması, brüt kârın %62,6 düşmesiyle birlikte brüt kâr marjının %4,2'ye gerilemesi, satış hacmindeki artışın maliyet yapısındaki olumsuzlukları yansıttığını gösteriyor; bu durum faaliyet kârının %150,9 düşerek negatifleşmesi ve FAVÖK'ün %66,6 azalmasıyla da tutarlı. Net kâr marjının %3,3 olması sektör medyanı %2,4'ün üzerindeyken özkaynak kârlılığı %0,9 ile medyan %1,1'in altında kalması, kârlılık artışının özkaynak büyümesinden (%28,2) daha sınırlı kaldığını işaret ediyor. Aktif toplamının %29,1 artması ve net borcun %52,4 düşmesi, cari oranı %1,51 (medyan 1,36) ve borç/özkaynak oranını %0,02 (medyan 0,19) ile destekleyerek likidite ve finansal riskin iyileştiğini, ancak faaliyet nakit akışının önceki dönemdeki negatiften pozitif 0,42 milyar TL'ye dönmesiyle operasyonel nakit üretiminin de güçlendiğini ortaya koyuyor.
+Hasılatın %9,3 artması, brüt kârın %62,6 düşmesiyle birlikte brüt kâr marjının %4,2'ye gerilemesi, satış hacmindeki artışın maliyet yapısındaki olumsuzlukları yansıttığını gösteriyor; bu durum faaliyet kârının düşerek negatifleşmesi ve FAVÖK'ün %66,6 azalmasıyla da tutarlı. Net kâr marjının %3,3 olması sektör medyanı %2,4'ün üzerindeyken özkaynak kârlılığı %0,9 ile medyan %1,1'in altında kalması, kârlılık artışının özkaynak büyümesinden (%28,2) daha sınırlı kaldığını işaret ediyor. Aktif toplamının %29,1 artması ve net borcun %52,4 düşmesi, cari oranı %1,51 (medyan 1,36) ve borç/özkaynak oranını %0,02 (medyan 0,19) ile destekleyerek likidite ve finansal riskin iyileştiğini, ancak faaliyet nakit akışının önceki dönemdeki negatiften pozitif 0,42 milyar TL'ye dönmesiyle operasyonel nakit üretiminin de güçlendiğini ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
