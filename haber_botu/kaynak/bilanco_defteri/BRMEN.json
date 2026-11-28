@@ -1,6 +1,6 @@
 {
  "kod": "BRMEN",
- "cekildi": "2026-11-25T04:58:29Z",
+ "cekildi": "2026-11-28T15:43:54Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -14,18 +14,18 @@
    "Gross Profit": 31410000.0,
    "Operating Income": -9190000.0,
    "Net Income": -20050000.0,
-   "Net Cash (Debt)": -1920000.0,
+   "Net Cash (Debt)": -130539999.99999999,
    "Operating Cash Flow": -21730000.0,
    "Capital Expenditures": -17660000.0
   },
   "gelir_onceki": {
-   "Revenue": 48120000.0,
-   "Gross Profit": 21770000.0,
-   "Operating Income": -600000.0,
-   "Net Income": -5870000.0,
+   "Revenue": 62430000.0,
+   "Gross Profit": 28250000.0,
+   "Operating Income": -780000.0,
+   "Net Income": -7620000.0,
    "Net Cash (Debt)": -55160000.0,
-   "Operating Cash Flow": -960000.0,
-   "Capital Expenditures": -70000.0
+   "Operating Cash Flow": -1020000.0,
+   "Capital Expenditures": -80000.0
   },
   "_donem": {
    "gelir": [
@@ -81,7 +81,7 @@
    "Minority Interest": 10000.0,
    "Shareholders' Equity": -6940000.0,
    "Total Liabilities & Equity": 174060000.0,
-   "Net Cash (Debt)": -1920000.0,
+   "Net Cash (Debt)": -130539999.99999999,
    "Working Capital": -64349999.99999999
   },
   "bilanco_onceki": {
@@ -142,16 +142,17 @@
   },
   "nakit": {
    "Net Income": -21290000.0,
-   "Depreciation & Amortization": 340000.0,
+   "Depreciation & Amortization": 500000.0,
    "Operating Cash Flow": -21730000.0,
-   "Capital Expenditures": -17660000.0
+   "Capital Expenditures": -17660000.0,
+   "Cash Interest Paid": 11660000.0
   },
   "nakit_onceki": {
-   "Net Income": -7290000.0,
-   "Depreciation & Amortization": 430000.0,
-   "Operating Cash Flow": -960000.0,
-   "Capital Expenditures": -70000.0,
-   "Cash Interest Paid": 6960000.0
+   "Net Income": -9010000.0,
+   "Depreciation & Amortization": 540000.0,
+   "Operating Cash Flow": -1020000.0,
+   "Capital Expenditures": -80000.0,
+   "Cash Interest Paid": 8600000.0
   },
   "nakit_g1": {
    "Net Income": -14690000.0,

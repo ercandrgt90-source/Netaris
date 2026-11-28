@@ -5032,7 +5032,10 @@
    "kap_kimlik": "4028e4a140f2ed7101411799cb9b02fc",
    "sehir": "KONYA",
    "uye_turu": "IGS",
-   "denetci": "TTK BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "TTK BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Conglomerates"
   },
   "LUKSK": {
    "kod": "LUKSK",
@@ -5040,7 +5043,10 @@
    "kap_kimlik": "4028e4a140f2ed720140f31ed775014f",
    "sehir": "KAYSERİ",
    "uye_turu": "IGS",
-   "denetci": "ARILAR BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ARILAR BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Textile Manufacturing"
   },
   "LXGYO": {
    "kod": "LXGYO",
@@ -5048,7 +5054,10 @@
    "kap_kimlik": "8acae2c59b85fa03019c74a891e94f5d",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş."
+   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Diversified"
   },
   "LYDHO": {
    "kod": "LYDHO",

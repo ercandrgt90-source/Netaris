@@ -1,6 +1,6 @@
 {
  "kod": "BIZIM",
- "cekildi": "2026-11-25T04:58:01Z",
+ "cekildi": "2026-11-28T15:43:28Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,7 +12,7 @@
   "gelir": {
    "Revenue": 10191000000.0,
    "Gross Profit": 1823000000.0,
-   "Operating Income": -379770000.0,
+   "Operating Income": 650830000.0,
    "Net Income": -165600000.0,
    "Net Cash (Debt)": -1571000000.0
   },
