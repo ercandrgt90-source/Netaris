@@ -30,7 +30,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 29,
+  "yorumlanan": 28,
   "haberler": [
     {
       "baslik": "Boris Vujčić: Kurier'e Röportaj",
@@ -80,7 +80,7 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "Yemen'deki Husiler, Suudi Arabistan'ın Cazan rafinerisini vurduklarını söylüyor",
+      "baslik": "Yemen'deki Husiler, Suudi Arabistan'ın Cizan rafinerisine saldırdıklarını açıkladı",
       "baslik_kaynak": "Yemen's Houthis say they struck Saudi Arabia's Jazan refinery",
       "ozet": "",
       "cevrildi": true,
@@ -588,7 +588,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Letonya Merkez Bankası, Bitcoin rezervi planlarına karşı çıkıyor ve tokenizasyon konusunda temkinli bir tutum sergiliyor",
+      "baslik": "Letonya Merkez Bankası, Bitcoin rezervi planlarını geri çekiyor ve tokenizasyon konusunda temkinli bir tutum benimsiyor",
       "baslik_kaynak": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "ozet": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
       "cevrildi": true,
@@ -824,6 +824,27 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
+      "baslik": "Yapay zekâya milyarlar akıyor: Fed faiz artırırsa borç faturası kabarabilir",
+      "baslik_kaynak": "Yapay zekâya milyarlar akıyor: Fed faiz artırırsa borç faturası kabarabilir",
+      "ozet": "Yapay zekâ altyapısına milyarlarca dolar ayıran teknoloji şirketleri için Fed’in faiz politikası yeni yatırımların maliyetini belirleyebilir. Yatırımcılar, aralık kararı öncesinde şirketlerin borçlanma koşullarına ve bu harcamaların ne zaman gelire dönüşeceğine odaklanıyor.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.dunya.com/ekonomi/yapay-zekaya-milyarlar-akiyor-fed-faiz-artirirsa-borc-faturasi-kabarabilir-haberi-849205",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Para politikası",
+      "tarih": "2026-11-28",
+      "tarih_gorunur": "28 Kasım 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Fransa'nın kredi notunda indirim riski: Hükümete 2027 bütçesi uyarısı",
       "baslik_kaynak": "Fransa'nın kredi notunda indirim riski: Hükümete 2027 bütçesi uyarısı",
       "ozet": "Fransa'nın kredi notunu A+ seviyesinde tutan S&P, görünümü negatife çevirerek olası bir indirimin sinyalini verdi. Ekonomi Bakanı Roland Lescure, 2027 bütçesinin gecikmemesi gerektiğini vurgularken kamu açığına ilişkin tahminler baskıyı artırdı.",
@@ -847,6 +868,27 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/vergi-ve-kamu-maliyesi-9-96673ab0.jpg",
       "foto_atif": "RegionalQueenslander · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Bakan Yumaklı'dan Özlale'nin iddialara yanıt: Hakkımda SPK cezası veya suç duyurusu yoktur",
+      "baslik_kaynak": "Bakan Yumaklı'dan Özlale'nin iddialara yanıt: Hakkımda SPK cezası veya suç duyurusu yoktur",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, Gübretaş Genel Müdürü olduğu döneme yönelik iddialara ilişkin, \"Gübretaş'ta görev yaptığım Ekim 2016-Nisan 2022 döneminin tamamında şahsıma, şirket yönetimine veya şirkete yönelik hisse manipülasyonu veya başka herhangi bir gerekçeyle verilmiş tek bir SPK cezası veya suç duyurusu…",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/gundem/bakan-yumaklidan-ozlalenin-iddialara-yanit-hakkimda-spk-cezasi-veya-suc-duyurusu-yoktur-haberi-934068",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Piyasa düzenlemesi",
+      "tarih": "2026-11-28",
+      "tarih_gorunur": "28 Kasım 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/piyasa-duzenlemesi-8-b7ff5815.jpg",
+      "foto_atif": "Lars Plougmann from United States · CC-BY-SA-2.0"
     },
     {
       "baslik": "Türkiye'nin 5 F-16 savaş uçağı Romanya'da NATO görevini devaldı",
@@ -1184,53 +1226,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
-      "baslik": "Fed’den 2027 sinyali: Wall Street’te hangi hisseler ilk darbeyi yiyecek?",
-      "baslik_kaynak": "Fed’den 2027 sinyali: Wall Street’te hangi hisseler ilk darbeyi yiyecek?",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/fedden-2027-sinyali-wall-streette-hangi-hisseler-ilk-darbeyi-yiyecek-4175083",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-11-28",
-      "tarih_gorunur": "28 Kasım 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
-      "kanallar": [
-        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
-        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
-        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
-        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "Fransa’nın kredi görünümü bütçe baskılarıyla negatife döndü",
-      "baslik_kaynak": "Fransa’nın kredi görünümü bütçe baskılarıyla negatife döndü",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/fransann-kredi-gorunumu-butce-basklaryla-negatife-dondu-4175075",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2026-11-28",
-      "tarih_gorunur": "28 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-eb2911ed.jpg",
-      "foto_atif": "RegionalQueenslander · CC-BY-SA-4.0"
     },
     {
       "baslik": "Finansal İstikrar Raporu (Sayı:43, Kasım 2026)",
