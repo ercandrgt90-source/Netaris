@@ -5239,7 +5239,8 @@
    "kap_kimlik": "8acae2c4782a4d580178a723f5383685",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-29"
   },
   "MDIAZ": {
    "kod": "MDIAZ",
@@ -5247,7 +5248,8 @@
    "kap_kimlik": "8acae2c49c81f743019d2defe3ba3d95",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "CNS BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "CNS BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-29"
   },
   "MDS": {
    "kod": "MDS",
@@ -5255,7 +5257,8 @@
    "kap_kimlik": "8acae2c4782a4d580178a723f5383685",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-29"
   },
   "MEDTR": {
    "kod": "MEDTR",

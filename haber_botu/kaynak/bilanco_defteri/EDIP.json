@@ -1,6 +1,6 @@
 {
  "kod": "EDIP",
- "cekildi": "2026-11-24T18:18:27Z",
+ "cekildi": "2026-11-29T15:45:42Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,10 +16,10 @@
    "Operating Cash Flow": -30810000.0
   },
   "gelir_onceki": {
-   "Revenue": 183620000.0,
-   "Net Income": -41250000.0,
+   "Revenue": 238220000.0,
+   "Net Income": -53510000.0,
    "Net Cash (Debt)": -1181000000.0,
-   "Operating Cash Flow": -34150000.0
+   "Operating Cash Flow": -49380000.0
   },
   "_donem": {
    "gelir": [
@@ -107,10 +107,10 @@
    "Operating Cash Flow": -30810000.0
   },
   "nakit_onceki": {
-   "Net Income": -7090000.0,
-   "Depreciation & Amortization": 3050000.0,
-   "Operating Cash Flow": -34150000.0,
-   "Cash Interest Paid": 21090000.0
+   "Net Income": -20060000.0,
+   "Depreciation & Amortization": 3850000.0,
+   "Operating Cash Flow": -49380000.0,
+   "Cash Interest Paid": 25680000.0
   },
   "nakit_g1": {
    "Net Income": 50530000.0,

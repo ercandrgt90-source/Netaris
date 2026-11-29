@@ -1,6 +1,6 @@
 {
  "kod": "ATAGY",
- "cekildi": "2026-11-24T18:16:55Z",
+ "cekildi": "2026-11-29T15:45:12Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -13,13 +13,13 @@
    "Revenue": 13660000.0,
    "Net Income": -9930000.0,
    "Net Cash (Debt)": 13450000.0,
-   "Operating Cash Flow": 1410000.0
+   "Operating Cash Flow": -160000.0
   },
   "gelir_onceki": {
-   "Revenue": 10300000.0,
-   "Net Income": -3700000.0,
+   "Revenue": 13360000.0,
+   "Net Income": -4800000.0,
    "Net Cash (Debt)": 43210000.0,
-   "Operating Cash Flow": 5790000.0
+   "Operating Cash Flow": 83210000.0
   },
   "_donem": {
    "gelir": [
@@ -99,13 +99,14 @@
   "nakit": {
    "Net Income": -10840000.0,
    "Depreciation & Amortization": 600000.0,
-   "Operating Cash Flow": 1410000.0
+   "Operating Cash Flow": -160000.0,
+   "Cash Interest Paid": 760000.0
   },
   "nakit_onceki": {
-   "Net Income": -3350000.0,
-   "Depreciation & Amortization": 230000.0,
-   "Operating Cash Flow": 5790000.0,
-   "Cash Interest Paid": 250000.0
+   "Net Income": -4450000.0,
+   "Depreciation & Amortization": 290000.0,
+   "Operating Cash Flow": 83210000.0,
+   "Cash Interest Paid": 310000.0
   },
   "nakit_g1": {
    "Net Income": -4740000.0,
