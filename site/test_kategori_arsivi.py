@@ -61,6 +61,7 @@ from __future__ import annotations
 
 import pathlib
 import re
+import jinja2
 import sys
 
 _SITE = pathlib.Path(__file__).resolve().parent
@@ -421,5 +422,77 @@ for _slug in _sluglar:
     esit(_n - _ham, _PAY, f"/{_slug}/arsiv/ karsilastirilan sayi "
                           f"betik payini ICERIYOR")
     esit(_n < _ESIK, True, f"/{_slug}/arsiv/ esigin altinda")
+
+print("\n5) SAYFALANMIS ARSIV BASLIKLARI AYIRT EDICI")
+
+# OLCULDU (2026-11-29). Onceki tur arsivi sayfalamisti ve 10 sayfa
+# BIRINCI SAYFAYLA AYNI <title>'i tasiyordu -- sayfalanmis arsiv
+# basligi birinci sayfadan ayirt EDILEMIYORDU:
+#
+#     /bilancolar/arsiv/        3 sayfa, ayni baslik
+#     /konu/jeopolitik/arsiv/   3 sayfa, ayni baslik
+#     /makro/arsiv/             4 sayfa, ayni baslik
+#
+# `denetim.py` bunu YAKALADI ("3 sayfada ayni <title>") ve yayin
+# karari 🟡'ye dustu. Sayfalama YENI bir cikti turu uretti ve o tur
+# baslik tekilligi kuralinin DISINDA dogdu.
+#
+# OLCUT SABLON METNI DEGIL, URETILEN BASLIK: blok dogrudan render
+# ediliyor. Sablona kosul yazip degiskeni yanlis baglamak bir metin
+# aramasini GECERDI.
+_ORT = jinja2.Environment(loader=jinja2.FileSystemLoader(
+    str(_SITE / "sablonlar")), autoescape=True)
+
+
+def _blok(sablon: str, ad: str, **baglam) -> str:
+    """Tek bir Jinja blogunu render eder (tam sayfa baglami gereksiz)."""
+    t = _ORT.get_template(sablon)
+    return "".join(t.blocks[ad](t.new_context(baglam))).strip()
+
+
+_ORNEK = [
+    ("konu_arsiv.html", {"konu": {"ad": "Jeopolitik", "toplam": 653,
+                                  "yol": "/konu/jeopolitik/"},
+                         "site": {"ad": "Netaris", "adres": ""}},
+     ("Jeopolitik arşivi — tüm haberler (2. sayfa) — Netaris",
+      "Jeopolitik arşivi — tüm haberler (4. sayfa) — Netaris")),
+    ("kategori_arsiv.html", {"kategori_baslik": "Makro",
+                             "analiz_toplam": 712,
+                             "site": {"ad": "Netaris", "adres": ""}},
+     ("Makro arşivi — tüm analizler (2. sayfa) — Netaris",
+      "Makro arşivi — tüm analizler (4. sayfa) — Netaris")),
+]
+for _sab, _bg, _bekleme in _ORNEK:
+    _basliklar = [_blok(_sab, "baslik", sayfa={"no": i, "adet": 4}, **_bg)
+                  for i in (1, 2, 3, 4)]
+    esit(len(set(_basliklar)), 4, f"{_sab}: dort sayfa DORT AYRI baslik")
+    _acik = [_blok(_sab, "aciklama", sayfa={"no": i, "adet": 4}, **_bg)
+             for i in (1, 2, 3, 4)]
+    esit(len(set(_acik)), 4, f"{_sab}: dort sayfa DORT AYRI aciklama")
+
+    # ILK SAYFANIN BASLIGI DEGISMIYOR -- disaridan baglanti aliyor,
+    # arama motorlarinda kayitli ve bu depoda toplu baslik
+    # degisikligi YASAK.
+    _tek = _blok(_sab, "baslik", **_bg)
+    esit(_basliklar[0], _tek,
+         f"{_sab}: ILK sayfanin basligi sayfalanmamis haliyle AYNI")
+    esit(_blok(_sab, "aciklama", **_bg), _acik[0],
+         f"{_sab}: ILK sayfanin aciklamasi sayfalanmamis haliyle AYNI")
+
+    # TEK SAYFALIK ARSIVDE EK YOK: sayfalayici gizliyken
+    # "1. sayfa" yazmak anlamsiz olurdu.
+    esit(_blok(_sab, "baslik", sayfa={"no": 1, "adet": 1}, **_bg), _tek,
+         f"{_sab}: tek sayfalik arsivde baslik EK ALMIYOR")
+
+    # BASLIGIN BICIMI TAM OLARAK TUTULUYOR. Yukaridaki tekillik
+    # iddiasi, basliklar BASKA bir sebeple (toplam sayi, rastgele
+    # ek) farklilassa da gecerdi; okurun gordugu bicimi yalnizca bu
+    # iddia tutuyor.
+    #
+    # BEKLENEN DEGER SABLONDAN TURETILMIYOR, elle yaziliyor: ek
+    # sablondan okunursa iddia KORUDUGU koddan beklentisini alir ve
+    # mutasyonu sessizce yesil birakir.
+    esit(_basliklar[1], _bekleme[0], f"{_sab}: ikinci sayfanin basligi")
+    esit(_basliklar[3], _bekleme[1], f"{_sab}: dorduncu sayfanin basligi")
 
 print(f"\nTUM TESTLER GECTI ({_gecti})")

@@ -59,8 +59,8 @@
    bicimlendirici yazmak, bu depoda defalarca yasanan "ayni seyi iki
    yer biciyor" kusuru olurdu. `gun_etiketi` TEK bicimlendirici. #}
 
-{% block baslik %}{{ konu.ad }} arşivi — tüm haberler — {{ site.ad }}{% endblock %}
-{% block aciklama %}{{ konu.ad }} konusunda yayımlanan {{ konu.toplam }} haberin tarihe göre tam listesi.{% endblock %}
+{% block baslik %}{{ konu.ad }} arşivi — tüm haberler{% if sayfa and sayfa.no > 1 %} ({{ sayfa.no }}. sayfa){% endif %} — {{ site.ad }}{% endblock %}
+{% block aciklama %}{{ konu.ad }} konusunda yayımlanan {{ konu.toplam }} haberin tarihe göre tam listesi.{% if sayfa and sayfa.no > 1 %} Sayfa {{ sayfa.no }}/{{ sayfa.adet }}.{% endif %}{% endblock %}
 
 {% block yapisal_veri %}
 {# ItemList BASILMIYOR: 572 ogelik bir JSON-LD blogu sayfanin kendi
