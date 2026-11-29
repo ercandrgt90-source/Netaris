@@ -1,6 +1,6 @@
 {
  "kod": "ALKLC",
- "cekildi": "2026-11-25T01:23:56Z",
+ "cekildi": "2026-11-29T03:07:03Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -11,21 +11,21 @@
   },
   "gelir": {
    "Revenue": 2164000000.0,
-   "Gross Profit": 549130000.0,
+   "Gross Profit": 546100000.0,
    "Operating Income": 224280000.0,
    "Net Income": -281040000.0,
-   "Net Cash (Debt)": -3394000000.0,
+   "Net Cash (Debt)": -3644000000.0,
    "Operating Cash Flow": -69320000.0,
    "Capital Expenditures": -204260000.0
   },
   "gelir_onceki": {
-   "Revenue": 1222000000.0,
-   "Gross Profit": 432110000.0,
-   "Operating Income": 264740000.0,
-   "Net Income": -30000.0,
+   "Revenue": 1585000000.0,
+   "Gross Profit": 560590000.0,
+   "Operating Income": 343450000.0,
+   "Net Income": -40000.0,
    "Net Cash (Debt)": -2001000000.0,
-   "Operating Cash Flow": -261700000.0,
-   "Capital Expenditures": -122000000.0
+   "Operating Cash Flow": -341410000.0,
+   "Capital Expenditures": -154950000.0
   },
   "_donem": {
    "gelir": [
@@ -40,7 +40,7 @@
   },
   "gelir_g1": {
    "Revenue": 1932000000.0,
-   "Gross Profit": 462380000.0,
+   "Gross Profit": 452770000.0,
    "Operating Income": 142280000.0,
    "Net Income": -107680000.0,
    "Net Cash (Debt)": -3245000000.0,
@@ -80,7 +80,7 @@
    "Total Liabilities": 5725000000.0,
    "Shareholders' Equity": 2861000000.0,
    "Total Liabilities & Equity": 8585000000.0,
-   "Net Cash (Debt)": -3394000000.0,
+   "Net Cash (Debt)": -3644000000.0,
    "Working Capital": -508370000.0
   },
   "bilanco_onceki": {
@@ -138,10 +138,10 @@
    "Capital Expenditures": -204260000.0
   },
   "nakit_onceki": {
-   "Net Income": 5410000.0,
-   "Depreciation & Amortization": 31290000.0,
-   "Operating Cash Flow": -261700000.0,
-   "Capital Expenditures": -122000000.0
+   "Net Income": 5300000.0,
+   "Depreciation & Amortization": 39530000.0,
+   "Operating Cash Flow": -341410000.0,
+   "Capital Expenditures": -154950000.0
   },
   "nakit_g1": {
    "Net Income": -102740000.0,

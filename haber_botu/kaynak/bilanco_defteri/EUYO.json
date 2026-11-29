@@ -1,6 +1,6 @@
 {
  "kod": "EUYO",
- "cekildi": "2026-11-28T21:51:19Z",
+ "cekildi": "2026-11-29T03:52:03Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,6 +32,9 @@
     "Q3 2026"
    ],
    "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
     "Q3 2026"
    ]
   },
@@ -118,6 +121,36 @@
    "Total Liabilities & Equity": 84650000.0,
    "Net Cash (Debt)": 71470000.0,
    "Working Capital": 72280000.0
+  },
+  "nakit": {
+   "Net Income": -10380000.0,
+   "Depreciation & Amortization": 1840000.0,
+   "Operating Cash Flow": -4139999.9999999995,
+   "Capital Expenditures": -11710000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -2200000.0,
+   "Depreciation & Amortization": 1320000.0,
+   "Operating Cash Flow": 940000.0,
+   "Capital Expenditures": -20000.0,
+   "Cash Interest Paid": 60000.0
+  },
+  "nakit_g1": {
+   "Net Income": -7080000.0,
+   "Depreciation & Amortization": 1330000.0,
+   "Operating Cash Flow": -4720000.0,
+   "Capital Expenditures": -250000.0
+  },
+  "nakit_g2": {
+   "Net Income": -4820000.0,
+   "Depreciation & Amortization": 1170000.0,
+   "Operating Cash Flow": -1690000.0
+  },
+  "nakit_g3": {
+   "Net Income": -3520000.0,
+   "Depreciation & Amortization": 1180000.0,
+   "Operating Cash Flow": 430000.0,
+   "Capital Expenditures": -110000.0
   }
  }
 }

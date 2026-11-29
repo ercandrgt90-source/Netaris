@@ -2,13 +2,13 @@
  "Bilişim": {
   "sektor": "Bilişim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 25,
+  "sirket_sayisi": 26,
   "medyan": {
-   "brut_marj": 19.43262750346542,
-   "net_marj": 0.5087281795511222,
-   "roe": 1.9967327379655848,
-   "cari_oran": 1.2677878395860285,
-   "borc_ozkaynak": -0.0002570246133739926
+   "brut_marj": 19.876668781318507,
+   "net_marj": 0.5123175500962125,
+   "roe": 2.0728979297490437,
+   "cari_oran": 1.2586022045071332,
+   "borc_ozkaynak": -0.003878682768980737
   },
   "sirket": {
    "ALCTL": {
@@ -188,6 +188,13 @@
     "roe": 6.277834525025535,
     "cari_oran": 0.7954478273721549,
     "borc_ozkaynak": -0.21491317671092952
+   },
+   "MCARD": {
+    "brut_marj": 41.4810743391081,
+    "net_marj": 16.480810088048454,
+    "roe": 5.041060459101196,
+    "cari_oran": 1.150817341862118,
+    "borc_ozkaynak": -1.4306498545101842
    }
   },
   "atlanan": [
@@ -223,7 +230,8 @@
    "KLYPV": "2026-09-30",
    "KRONT": "2026-09-30",
    "LINK": "2026-09-30",
-   "LOGO": "2026-09-30"
+   "LOGO": "2026-09-30",
+   "MCARD": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -252,6 +260,7 @@
    "KRONT",
    "LINK",
    "LOGO",
+   "MCARD",
    "NETAS",
    "PATEK"
   ],
@@ -268,7 +277,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-28T21:49:34+00:00"
+  "tazelendi": "2026-11-29T03:40:12+00:00"
  },
  "Enerji": {
   "sektor": "Enerji",
@@ -598,14 +607,10 @@
   "atlanan": [
    [
     "MARKA",
-    "eksik: hasilat"
-   ],
-   [
-    "ISBTR",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "KTLEV",
+    "ISBTR",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -701,6 +706,7 @@
    "ISFIN",
    "ISMEN",
    "KLNMA",
+   "KTLEV",
    "LIDFA",
    "PRDGS",
    "SAHOL",
@@ -728,7 +734,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-28T22:03:56+00:00"
+  "tazelendi": "2026-11-29T03:54:30+00:00"
  },
  "Gayrimenkul": {
   "sektor": "Gayrimenkul",
@@ -3088,11 +3094,11 @@
     "borc_ozkaynak": 0.1791013201959139
    },
    "ALKLC": {
-    "brut_marj": 25.375693160813306,
+    "brut_marj": 25.235674676524955,
     "net_marj": -12.98706099815157,
     "roe": -9.823138762670396,
     "cari_oran": 0.8964110929853181,
-    "borc_ozkaynak": 1.186298497029011
+    "borc_ozkaynak": 1.2736805312827684
    },
    "ARMGD": {
     "brut_marj": 20.080167597765364,
@@ -3392,7 +3398,7 @@
     "borc_ozkaynak": 0.5701715794104707
    },
    "KUVVA": {
-    "brut_marj": -38.44282238442822,
+    "brut_marj": -48.17518248175182,
     "net_marj": -1637.956204379562,
     "roe": -14.701578912886811,
     "cari_oran": 0.3045694603903559,
@@ -3410,6 +3416,10 @@
    [
     "EKIZ",
     "eksik: stoklar"
+   ],
+   [
+    "VKING",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
   "ana_donem": "2026-09-30",
@@ -3510,7 +3520,6 @@
    "SANFM",
    "SEGMN",
    "TUKAS",
-   "VKING",
    "YAPRK"
   ],
   "mali": {
@@ -3545,7 +3554,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-28T04:03:44+00:00"
+  "tazelendi": "2026-11-29T03:11:58+00:00"
  },
  "İletişim": {
   "sektor": "İletişim",
@@ -3688,13 +3697,13 @@
  "İsteğe bağlı tüketim": {
   "sektor": "İsteğe bağlı tüketim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 69,
+  "sirket_sayisi": 73,
   "medyan": {
    "brut_marj": 16.911461766644695,
-   "net_marj": -1.624963202826023,
-   "roe": -0.4060475161987041,
-   "cari_oran": 1.3068838675775092,
-   "borc_ozkaynak": 0.23617837449052984
+   "net_marj": -1.6968302553462478,
+   "roe": -0.3034533431300514,
+   "cari_oran": 1.3164404223227752,
+   "borc_ozkaynak": 0.1971569634514066
   },
   "sirket": {
    "AKSA": {
@@ -4189,6 +4198,41 @@
     "roe": -9.973084544253632,
     "cari_oran": 0.9435308545626847,
     "borc_ozkaynak": 1.5861955085865258
+   },
+   "KRTEK": {
+    "brut_marj": 15.080710042965473,
+    "net_marj": -6.9925880278676456,
+    "roe": -1.9782082324455206,
+    "cari_oran": 1.3442709711563905,
+    "borc_ozkaynak": 0.3028716707021792
+   },
+   "KSTUR": {
+    "brut_marj": -61.0872074719278,
+    "net_marj": -116.83282610977017,
+    "roe": -13.787679885071707,
+    "cari_oran": 2.265217716035552,
+    "borc_ozkaynak": -0.23987565947539197
+   },
+   "KUTPO": {
+    "brut_marj": 30.908605353437828,
+    "net_marj": -1.6968302553462478,
+    "roe": -0.3034533431300514,
+    "cari_oran": 3.4068109467376475,
+    "borc_ozkaynak": -0.02280308596620132
+   },
+   "LUKSK": {
+    "brut_marj": 15.00280601109933,
+    "net_marj": -1.6960778200411548,
+    "roe": -0.14953271028037382,
+    "cari_oran": 2.2306742695902653,
+    "borc_ozkaynak": 0.016756459593183066
+   },
+   "MAALT": {
+    "brut_marj": 45.139283683911316,
+    "net_marj": -38.772029562251284,
+    "roe": -0.11241140596670512,
+    "cari_oran": 0.5429413819317458,
+    "borc_ozkaynak": 0.0833558595681556
    }
   },
   "atlanan": [
@@ -4209,135 +4253,11 @@
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
-    "IEYHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "IHEVA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "INTEM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ISBIR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ISSEN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "JANTS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
     "KAPLM",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "KARTN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KLSYN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KORDS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KOTON",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KRTEK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KSTUR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KUTPO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "LUKSK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MARTI",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MAVI",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MNDTR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PARSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PKENT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "RODRG",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "RUBNS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SAFKR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SANKO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SASA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SKTAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SUNTK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SUWEN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TABGD",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TOASO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "VESBE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "VESTL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "YATAS",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -4413,7 +4333,12 @@
    "IHEVA": "2026-09-30",
    "ISBIR": "2026-06-30",
    "KLSYN": "2026-09-30",
-   "KOTON": "2026-09-30"
+   "KOTON": "2026-09-30",
+   "KRTEK": "2026-09-30",
+   "KSTUR": "2026-06-30",
+   "KUTPO": "2026-09-30",
+   "LUKSK": "2026-09-30",
+   "MAALT": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -4459,7 +4384,39 @@
    "GIPTA",
    "GOODY",
    "GZNMI",
-   "HATEK"
+   "HATEK",
+   "IEYHO",
+   "IHEVA",
+   "INTEM",
+   "ISBIR",
+   "ISSEN",
+   "JANTS",
+   "KLSYN",
+   "KORDS",
+   "KOTON",
+   "KRTEK",
+   "KSTUR",
+   "KUTPO",
+   "LUKSK",
+   "MAALT",
+   "MARTI",
+   "MAVI",
+   "MNDTR",
+   "PARSN",
+   "PKENT",
+   "RODRG",
+   "RUBNS",
+   "SAFKR",
+   "SANKO",
+   "SASA",
+   "SKTAS",
+   "SUNTK",
+   "SUWEN",
+   "TABGD",
+   "TOASO",
+   "VESBE",
+   "VESTL",
+   "YATAS"
   ],
   "mali": {
    "MAVI": 1,
@@ -4476,13 +4433,14 @@
    },
    "2026-06-30": {
     "donem": "2026 2. çeyrek",
-    "sirket_sayisi": 1,
+    "sirket_sayisi": 2,
     "medyan": {},
     "kodlar": [
-     "ISBIR"
+     "ISBIR",
+     "KSTUR"
     ]
    }
   },
-  "tazelendi": "2026-11-28T15:47:31+00:00"
+  "tazelendi": "2026-11-29T03:37:52+00:00"
  }
 }

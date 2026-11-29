@@ -5197,7 +5197,10 @@
    "kap_kimlik": "8acae2c49f52d9d8019f708c67a5106a",
    "sehir": "ISPARTA",
    "uye_turu": "IGS",
-   "denetci": "REFORM BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "REFORM BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "MAVI": {
    "kod": "MAVI",
@@ -5216,7 +5219,8 @@
    "kap_kimlik": "4028e4a241733d420141744bc087317b",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor_bulunamadi": "2026-11-29"
   },
   "MCARD": {
    "kod": "MCARD",
@@ -5224,7 +5228,10 @@
    "kap_kimlik": "8acae2c59c81f7f7019c98b19b8c0af5",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Software - Infrastructure"
   },
   "MDASM": {
    "kod": "MDASM",

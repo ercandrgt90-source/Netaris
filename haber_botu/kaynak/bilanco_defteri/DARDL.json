@@ -1,6 +1,6 @@
 {
  "kod": "DARDL",
- "cekildi": "2026-11-25T01:24:50Z",
+ "cekildi": "2026-11-29T03:07:57Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,20 +12,20 @@
   "gelir": {
    "Revenue": 4961000000.0,
    "Gross Profit": 1859000000.0,
-   "Operating Income": 209160000.0,
+   "Operating Income": 76540000.0,
    "Net Income": -805250000.0,
    "Net Cash (Debt)": -6091000000.0,
    "Operating Cash Flow": 2404000000.0,
-   "Capital Expenditures": -137550000.0
+   "Capital Expenditures": -134070000.0
   },
   "gelir_onceki": {
-   "Revenue": 3702000000.0,
-   "Gross Profit": 982980000.0,
-   "Operating Income": -63230000.0,
-   "Net Income": -309540000.0,
+   "Revenue": 4802000000.0,
+   "Gross Profit": 1275000000.0,
+   "Operating Income": -93470000.0,
+   "Net Income": -401570000.0,
    "Net Cash (Debt)": -4085000000.0,
-   "Operating Cash Flow": 506020000.0,
-   "Capital Expenditures": -154750000.0
+   "Operating Cash Flow": 626800000.0,
+   "Capital Expenditures": -194160000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 4308000000.0,
    "Gross Profit": 1031000000.0,
-   "Operating Income": -30730000.0,
+   "Operating Income": -211140000.0,
    "Net Income": -1008000000.0,
    "Net Cash (Debt)": -5856000000.0,
    "Operating Cash Flow": -264089999.99999997,
@@ -133,16 +133,17 @@
   },
   "nakit": {
    "Net Income": -871020000.0,
-   "Depreciation & Amortization": 143560000.0,
+   "Depreciation & Amortization": 136530000.0,
    "Operating Cash Flow": 2404000000.0,
-   "Capital Expenditures": -137550000.0
+   "Capital Expenditures": -134070000.0,
+   "Cash Interest Paid": 740380000.0
   },
   "nakit_onceki": {
-   "Net Income": -365820000.0,
-   "Depreciation & Amortization": 96050000.0,
-   "Operating Cash Flow": 506020000.0,
-   "Capital Expenditures": -154750000.0,
-   "Cash Interest Paid": 472330000.0
+   "Net Income": -456760000.0,
+   "Depreciation & Amortization": 119790000.0,
+   "Operating Cash Flow": 626800000.0,
+   "Capital Expenditures": -194160000.0,
+   "Cash Interest Paid": 595630000.0
   },
   "nakit_g1": {
    "Net Income": -957760000.0,

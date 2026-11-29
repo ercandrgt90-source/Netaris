@@ -1,6 +1,6 @@
 {
  "kod": "HATEK",
- "cekildi": "2026-11-27T16:55:07Z",
+ "cekildi": "2026-11-29T03:23:49Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,6 +32,9 @@
     "Q3 2026"
    ],
    "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
     "Q3 2026"
    ]
   },
@@ -137,6 +140,36 @@
    "Total Liabilities & Equity": 3506000000.0,
    "Net Cash (Debt)": -1470000000.0,
    "Working Capital": 120170000.0
+  },
+  "nakit": {
+   "Net Income": -37960000.0,
+   "Depreciation & Amortization": 37800000.0,
+   "Operating Cash Flow": 39000000.0,
+   "Capital Expenditures": -43500000.0
+  },
+  "nakit_onceki": {
+   "Net Income": 406050000.0,
+   "Depreciation & Amortization": 36570000.0,
+   "Operating Cash Flow": 363800000.0,
+   "Capital Expenditures": -22980000.0
+  },
+  "nakit_g1": {
+   "Net Income": -125570000.0,
+   "Depreciation & Amortization": 33110000.0,
+   "Operating Cash Flow": -111870000.0,
+   "Capital Expenditures": -3260000.0
+  },
+  "nakit_g2": {
+   "Net Income": -8900000.0,
+   "Depreciation & Amortization": 28950000.0,
+   "Operating Cash Flow": 242030000.0,
+   "Capital Expenditures": -11580000.0
+  },
+  "nakit_g3": {
+   "Net Income": -73370000.0,
+   "Depreciation & Amortization": 29330000.0,
+   "Operating Cash Flow": -155520000.0,
+   "Capital Expenditures": -25810000.0
   }
  }
 }

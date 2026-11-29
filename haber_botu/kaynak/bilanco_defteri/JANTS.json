@@ -1,6 +1,6 @@
 {
  "kod": "JANTS",
- "cekildi": "2026-11-26T17:50:09Z",
+ "cekildi": "2026-11-29T03:24:28Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,9 +32,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -137,41 +134,6 @@
    "Total Liabilities & Equity": 9252000000.0,
    "Net Cash (Debt)": -2450000.0,
    "Working Capital": 1177000000.0
-  },
-  "nakit": {
-   "Net Income": 23170000.0,
-   "Depreciation & Amortization": 114090000.0,
-   "Operating Cash Flow": 238880000.0,
-   "Capital Expenditures": -113290000.0,
-   "Cash Interest Paid": 95530000.0
-  },
-  "nakit_onceki": {
-   "Net Income": 23530000.0,
-   "Depreciation & Amortization": 114190000.0,
-   "Operating Cash Flow": 88440000.0,
-   "Capital Expenditures": -209170000.0,
-   "Cash Interest Paid": 54830000.0
-  },
-  "nakit_g1": {
-   "Net Income": 762910000.0,
-   "Depreciation & Amortization": 98420000.0,
-   "Operating Cash Flow": 5220000.0,
-   "Capital Expenditures": -119780000.0,
-   "Cash Interest Paid": 65000000.0
-  },
-  "nakit_g2": {
-   "Net Income": -117350000.0,
-   "Depreciation & Amortization": 87320000.0,
-   "Operating Cash Flow": -33520000.000000004,
-   "Capital Expenditures": -72000000.0,
-   "Cash Interest Paid": 32119999.999999996
-  },
-  "nakit_g3": {
-   "Net Income": -44540000.0,
-   "Depreciation & Amortization": 87590000.0,
-   "Operating Cash Flow": 874080000.0,
-   "Capital Expenditures": -598400000.0,
-   "Cash Interest Paid": 37950000.0
   }
  }
 }

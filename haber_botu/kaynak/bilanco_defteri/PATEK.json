@@ -1,6 +1,6 @@
 {
  "kod": "PATEK",
- "cekildi": "2026-11-26T23:07:27Z",
+ "cekildi": "2026-11-29T03:40:12Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,9 +32,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -140,39 +137,6 @@
    "Total Liabilities & Equity": 9690000000.0,
    "Net Cash (Debt)": 3741000000.0,
    "Working Capital": 4581000000.0
-  },
-  "nakit": {
-   "Net Income": -1234000000.0,
-   "Depreciation & Amortization": -31230000.0,
-   "Operating Cash Flow": -1158000000.0,
-   "Capital Expenditures": -25930000.0
-  },
-  "nakit_onceki": {
-   "Net Income": 849620000.0,
-   "Depreciation & Amortization": 37660000.0,
-   "Operating Cash Flow": 176730000.0,
-   "Capital Expenditures": -960000.0,
-   "Cash Interest Paid": 117220000.0
-  },
-  "nakit_g1": {
-   "Net Income": -501610000.0,
-   "Depreciation & Amortization": 34070000.0,
-   "Operating Cash Flow": -1755000000.0,
-   "Capital Expenditures": 216350000.0,
-   "Cash Interest Paid": 299990000.0
-  },
-  "nakit_g2": {
-   "Net Income": -704350000.0,
-   "Depreciation & Amortization": 73790000.0,
-   "Operating Cash Flow": 410510000.0,
-   "Capital Expenditures": -235390000.0,
-   "Cash Interest Paid": 11150000.0
-  },
-  "nakit_g3": {
-   "Net Income": 130419999.99999999,
-   "Depreciation & Amortization": 97290000.0,
-   "Operating Cash Flow": -1269000000.0,
-   "Capital Expenditures": -577390000.0
   }
  }
 }
