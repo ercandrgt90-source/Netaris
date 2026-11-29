@@ -5310,7 +5310,8 @@
    "kap_kimlik": "4028e4a24184e9e50141981faaf249d3",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-29"
   },
   "MEPET": {
    "kod": "MEPET",
@@ -5318,7 +5319,10 @@
    "kap_kimlik": "4028e4a1416e696301416ea253f418ae",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Energy",
+   "sektor_tr": "Enerji",
+   "alt_sektor": "Oil & Gas Refining & Marketing"
   },
   "MERCN": {
    "kod": "MERCN",
@@ -5326,7 +5330,10 @@
    "kap_kimlik": "8acae2c4782a4d580178ee32b32864d5",
    "sehir": "DENİZLİ",
    "uye_turu": "IGS",
-   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş."
+   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş.",
+   "sektor": "Materials",
+   "sektor_tr": "Temel malzeme",
+   "alt_sektor": "Specialty Chemicals"
   },
   "MERIT": {
    "kod": "MERIT",
