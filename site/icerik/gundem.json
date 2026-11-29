@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28",
+  "guncelleme": "2026-11-29",
   "kaynaklar": [
     "AA",
     "BloombergHT",
@@ -33,7 +33,33 @@
   "yorumlanan": 29,
   "haberler": [
     {
-      "baslik": "Suudi Arabistan Sivil Savunma Teşkilatı, Riyad şehrindeki potansiyel riskle ilgili uyarıda bulundu - X'te yayımlanan gönderi",
+      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Yemen'deki Husiler tarafından Riyad'a fırlatılan balistik füze önlendi ve imha edildi",
+      "baslik_kaynak": "Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis toward Riyadh",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9871544/Saudi-led-coalition-intercepts-and-destroys-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
+    },
+    {
+      "baslik": "Suudi Arabistan Sivil Savunma Teşkilatı, Riyad şehrinde olası bir riskle ilgili uyarıda bulundu - X'te yayımlanan gönderi",
       "baslik_kaynak": "Saudi civil defense issues warning over potential risk in Riyadh city - post on X",
       "ozet": "",
       "cevrildi": true,
@@ -52,32 +78,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-16-dfb346f6.jpg",
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
-    },
-    {
-      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Yemen'in Saada kentinde Husiler'in Cazan'a saldırıda kullanmak üzere kullandığı balistik füze rampası imha edildi",
-      "baslik_kaynak": "Saudi-led coalition: destroyed ballistic missile launcher in Yemen’s Saada used by Houthis to attack Jazan",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9871539/Saudi-led-coalition-destroyed-ballistic-missile-launcher-in-Yemens-Saada-used-by-Houthis-to-attack-Jazan.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-11-29",
-      "tarih_gorunur": "29 Kasım 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Suudi Arabistan Sivil Savunma Teşkilatı: El-Ahsa ve Abkayk vilayetlerindeki tehlike geçti",
@@ -198,6 +198,27 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
       "foto_atif": "Daniel Schwen · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Horizon Kinetics, RENN Fund hisselerinden 2.252 dolar değerinde alım yaptı",
+      "baslik_kaynak": "Horizon Kinetics, RENN Fund hisselerinden 2.252 dolar değerinde alım yaptı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/horizon-kinetics-renn-fund-hisselerinden-2252-dolar-degerinde-alm-yapt-93CH-4175101",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Boris Vujčić: Kurier'e Röportaj",
@@ -1320,27 +1341,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-9-78cc676a.jpg",
       "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "Rekabet Kurumu 55 uzman yardımcısı alacak. Başvuru şartları neler, başvurular ne zaman?",
-      "baslik_kaynak": "Rekabet Kurumu 55 uzman yardımcısı alacak! Başvuru şartları neler, başvurular ne zaman?",
-      "ozet": "Rekabet Kurumu, personel alımına ilişkin ilan yayımladı. Kurum bünyesinde görev yapmak üzere 55 rekabet uzman yardımcısı alınacak.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/haberler/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-sartlari-neler-basvurular-ne-zaman--81408",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Piyasa düzenlemesi",
-      "tarih": "2026-11-28",
-      "tarih_gorunur": "28 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/piyasa-duzenlemesi-7-24361cea.jpg",
-      "foto_atif": "Ank Kumar · CC-BY-SA-4.0"
     },
     {
       "baslik": "Finansal İstikrar Raporu (Sayı:43, Kasım 2026)",
