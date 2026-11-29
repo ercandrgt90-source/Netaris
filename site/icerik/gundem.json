@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 39,
+  "yorumlanan": 40,
   "haberler": [
     {
       "baslik": "Suudi Arabistan liderliğindeki koalisyon: Yemen'deki Husiler tarafından Riyad'a fırlatılan balistik füze önlendi ve imha edildi",
@@ -262,27 +262,6 @@
       "foto_atif": "Matti Blume · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Emtia piyasalarında dalgalı bir seyir izlendi",
-      "baslik_kaynak": "Emtia piyasalarında dalgalı bir seyir izlendi",
-      "ozet": "Emtia piyasalarında tamamlanan haftada dalgalı bir seyir izlenirken, ABD’de faiz artırım beklentileriyle hafta ortasında gerileyen altın ve gümüş fiyatları cuma günü gelen alımlarla toparlandı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-dalgali-bir-seyir-izlendi/4141849",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-11-29",
-      "tarih_gorunur": "29 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/altin-ve-emtia-8-882b68ff.jpg",
-      "foto_atif": "Stevebidmead · CC0"
-    },
-    {
       "baslik": "Karahan'dan rezervlerdeki düşüşe ilişkin açıklama",
       "baslik_kaynak": "Karahan'dan rezervlerdeki düşüşe ilişkin açıklama",
       "ozet": "TCMB Başkanı Fatih Karahan, rezervlerdeki gerilemede altın fiyatlarındaki düşüşün ve küresel portföy hareketlerinin etkili olduğunu söyledi. Türk lirasına talebin güçlü seyrettiğini belirten Karahan, küresel oynaklığa karşı destekleyici adımlar attıklarını bildirdi.",
@@ -386,6 +365,27 @@
       "foto_atif": "KOMUnews · CC-BY-2.0"
     },
     {
+      "baslik": "TCMB Başkanı Karahan rezervlerdeki kaybın kaynaklarını anlattı: Makroekonomik temellerimiz sağlam",
+      "baslik_kaynak": "TCMB Başkanı Karahan rezervlerdeki kaybın kaynaklarını anlattı: Makroekonomik temellerimiz sağlam",
+      "ozet": "TCMB Başkanı Fatih Karahan, rezervlerdeki gerilemede altın fiyatlarındaki düşüşün, küresel portföy hareketlerinin ve firmaların döviz talebinin etkili olduğunu belirtti. Enflasyonun ana eğilimindeki düşüşün sürdüğünü vurgulayan Karahan, Türk lirasına talebin güçlü ve istikrarlı seyrini koruduğunu ifade etti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/tcmb-baskani-karahan-rezervlerdeki-kaybin-kaynaklarini-anlatti-makroekonomik-temellerimiz-saglam-haberi-934124",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Para politikası",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
+      "foto_atif": "Tony Webster · CC-BY-2.0"
+    },
+    {
       "baslik": "Bankaların mevduat faizlerinde yükseliş beklentisi: 2 milyon TL'nin aylık kazancı ne kadar oldu?",
       "baslik_kaynak": "Bankaların mevduat faizlerinde yükseliş beklentisi: 2 milyon TL'nin aylık kazancı ne kadar oldu?",
       "ozet": "TCMB'nin bir hafta vadeli repo ihalelerine geçici süreyle ara verme kararı, mevduat faizlerinde artış beklentisini gündeme taşıdı. Bankaların fonlama maliyetinin yüzde 36'dan yüzde 39'a yükselmesiyle mevduat faizlerinin de yüzde 39-40 bandına çıkabileceği tahmin ediliyor.",
@@ -410,27 +410,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Altın ve gümüş dahil dört metalde dengeler değişiyor: Fiziki talep fiyatları uçurabilir",
-      "baslik_kaynak": "Altın ve gümüş dahil dört metalde dengeler değişiyor: Fiziki talep fiyatları uçurabilir",
-      "ozet": "Altın, gümüş, platin ve paladyumda spot fiyatların vadeli işlem fiyatlarının üzerine çıkması, fiziki arz sıkıntısına yönelik kaygıları artırdı. Analist David Jensen, yükselen talep ve küresel finans sistemindeki belirsizliklerin dört değerli metalde yeni fiyat artışlarını beraberinde getirebileceğini ifade etti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/finans/haberler/altin-ve-gumus-dahil-dort-metalde-dengeler-degisiyor-fiziki-talep-fiyatlari-ucurabilir-haberi-934111",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-11-29",
-      "tarih_gorunur": "29 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/altin-ve-emtia-8-0eb87a46.jpg",
-      "foto_atif": "Osmar Valdebenito from Santiago, Chile · CC-BY-SA-2.0"
     },
     {
       "baslik": "Google, SpaceX'ten daha fazla işlem kapasitesi kiralayabilir",
@@ -551,6 +530,32 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
       "foto_atif": "United Nation · PDM"
+    },
+    {
+      "baslik": "İngiltere-AB anlaşması beklentinin altında: Deutsche Bank tahmini %0,33’ten %0,13’",
+      "baslik_kaynak": "İngiltere-AB anlaşması beklentinin altında: Deutsche Bank tahmini %0,33’ten %0,13’",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/stock-market-news/ingiltereab-anlasmasnn-gsyihye-etkisi-ne-kadar-olacak-4175131",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Bankacılık",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Bankacılık kararları kredi kanalının genişliğini belirler; etki önce fonlama maliyetinde, sonra kredi hacminde görünür.",
+      "kanallar": [
+        "Fonlama maliyeti: mevduat ve tahvil faizindeki değişim net faiz marjına yazılır.",
+        "Sermaye yeterliliği: rasyo üzerindeki baskı kredi büyümesini sınırlar.",
+        "Aktif kalitesi: takipteki kredi oranı, karşılık giderleri üzerinden kârlılığa geçer.",
+        "Yayılım: bankacılık sistemi ekonominin geri kalanına kredi kanalıyla bağlı olduğu için etki sektörle sınırlı kalmaz."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
+      "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
       "baslik": "Güney Kore hisse senedi kurtarma fonunu 15 milyar dolara çıkarabilir",
@@ -814,6 +819,32 @@
       "foto_atif": "Bill Holler · CC-BY-SA-2.0"
     },
     {
+      "baslik": "Emtia piyasalarında dalgalı seyir: Altın ve gümüş yükselişe geçti",
+      "baslik_kaynak": "Emtia piyasalarında dalgalı seyir: Altın ve gümüş yükselişe geçti",
+      "ozet": "Emtia piyasaları tamamlanan hafta boyunca hareketli bir seyir izledi. Altının ons fiyatı son 15 ayın en düşük seviyesinden dönerek haftayı yükselişle tamamladı. Değerli metaller üzerindeki satış baskısı... Devamı için tıklayınız",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.sabah.com.tr/ekonomi/emtia-piyasalarinda-dalgali-seyir-altin-ve-gumus-yukselise-gecti-7711792",
+      "kurum": "Sabah",
+      "kurum_tam": "Sabah",
+      "konu": "Altın ve emtia",
+      "tarih": "2026-11-29",
+      "tarih_gorunur": "29 Kasım 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Emtia fiyatı reel faiz, dolar endeksi ve fiziki arz-talep dengesinin bileşkesidir; bir habere verilen tepki bu üçünden hangisini değiştirdiğine bağlıdır.",
+      "kanallar": [
+        "Reel faiz: getirisi olmayan varlıkların alternatif maliyeti reel faizle belirlenir.",
+        "Dolar endeksi: emtia dolarla fiyatlandığı için doların kendi değeri fiyata doğrudan yazılır.",
+        "Fiziki denge: stok, üretim kesintisi ve sanayi talebi kısa vadeli fiyatın ana sürücüsüdür.",
+        "Resmi rezerv talebi: merkez bankası alımları uzun vadeli talep tabanını değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/altin-ve-emtia-9-96578871.jpg",
+      "foto_atif": "Bill Holler · CC-BY-SA-2.0"
+    },
+    {
       "baslik": "Gümüş fiyatları toparlandı. Gram gümüş kaç TL oldu?",
       "baslik_kaynak": "Gümüş fiyatları toparlandı! Gram gümüş kaç TL oldu?",
       "ozet": "Gümüş fiyatları, geçtiğimiz hafta en düşük seviyelerinde toparlanarak ons başına 43 doların üzerine çıktı. Küresel gümüş fiyatlarındaki toparlanma yurt içinde gram gümüş fiyatlarına da yansıdı. Gram gümüş... Devamı için tıklayınız",
@@ -833,32 +864,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/altin-ve-emtia-7-5b638b57.jpg",
       "foto_atif": "Joyofmuseums · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Aralıkta faiz indirimi hayal oldu",
-      "baslik_kaynak": "Aralıkta faiz indirimi hayal oldu",
-      "ozet": "Fon türbülansının ardından TL varlıklara yönelik güven kaybı yaşandı. Küresel ve yurtiçi piyasalarda yaşanan tüm gelişmeler, finansçıların tabiriyle adeta bir “kusursuz fırtına” oluşturdu. Merkez Bankası’ndan... Devamı için tıklayınız",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.sabah.com.tr/yazarlar/nurullah-gur/2026/11/29/aralikta-faiz-indirimi-hayal-oldu",
-      "kurum": "Sabah",
-      "kurum_tam": "Sabah",
-      "konu": "Para politikası",
-      "tarih": "2026-11-29",
-      "tarih_gorunur": "29 Kasım 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
-      "kanallar": [
-        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
-        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
-        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
-        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
       "baslik": "Boris Vujčić: Kurier'e Röportaj",
