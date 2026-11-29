@@ -2267,13 +2267,13 @@
  "Sağlık": {
   "sektor": "Sağlık",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 9,
+  "sirket_sayisi": 10,
   "medyan": {
-   "brut_marj": 36.23041243575279,
-   "net_marj": 2.116213847502191,
-   "roe": 0.483526268922529,
-   "cari_oran": 2.3576793576793578,
-   "borc_ozkaynak": -0.01960485268630849
+   "brut_marj": 34.539395525501284,
+   "net_marj": 3.5187824388464612,
+   "roe": 0.6793492163750013,
+   "cari_oran": 1.9046584038269965,
+   "borc_ozkaynak": 0.003270239648495892
   },
   "sirket": {
    "ANGEN": {
@@ -2338,6 +2338,13 @@
     "roe": 0.483526268922529,
     "cari_oran": 2.641686182669789,
     "borc_ozkaynak": -0.08760166221430692
+   },
+   "LKMNH": {
+    "brut_marj": 14.92831541218638,
+    "net_marj": 55.37060931899641,
+    "roe": 19.654452926208652,
+    "cari_oran": 1.1497782326850905,
+    "borc_ozkaynak": 0.43282442748091604
    }
   },
   "atlanan": [],
@@ -2351,7 +2358,8 @@
    "GENIL": "2026-09-30",
    "MEDTR": "2026-09-30",
    "RTALB": "2026-09-30",
-   "TNZTP": "2026-09-30"
+   "TNZTP": "2026-09-30",
+   "LKMNH": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -2362,13 +2370,14 @@
    "EGEPO",
    "FONET",
    "GENIL",
+   "LKMNH",
    "MEDTR",
    "RTALB",
    "TNZTP"
   ],
   "mali": {},
   "donem_gruplari": {},
-  "tazelendi": "2026-11-28T01:24:22+00:00"
+  "tazelendi": "2026-11-29T01:24:18+00:00"
  },
  "Temel malzeme": {
   "sektor": "Temel malzeme",
@@ -2453,7 +2462,7 @@
     "borc_ozkaynak": 0.05708702064896755
    },
    "BMSCH": {
-    "brut_marj": 3.101748211027575,
+    "brut_marj": 3.0525757320876306,
     "net_marj": -17.31777067508638,
     "roe": -10.40668740279938,
     "cari_oran": 1.612229151932103,
@@ -2586,7 +2595,7 @@
     "borc_ozkaynak": 0.11402079235740377
    },
    "ERCB": {
-    "brut_marj": -5.021718602455146,
+    "brut_marj": -6.992445703493861,
     "net_marj": -25.143531633616618,
     "roe": -5.006957502820609,
     "cari_oran": 1.8644843962008142,
@@ -2813,8 +2822,12 @@
     "eksik: brut_kar, faaliyet_kari"
    ],
    [
-    "GOLTS",
+    "GENKM",
     "eksik: aktif_toplami, ozkaynak, stoklar"
+   ],
+   [
+    "GOLTS",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "GUBRF",
@@ -2874,6 +2887,10 @@
    ],
    [
     "KRDMA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LMKDC",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -3019,8 +3036,7 @@
    "ERCB",
    "EREGL",
    "FRMPL",
-   "GEDZA",
-   "GENKM"
+   "GEDZA"
   ],
   "mali": {},
   "donem_gruplari": {
@@ -3050,7 +3066,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-28T01:29:05+00:00"
+  "tazelendi": "2026-11-29T01:28:50+00:00"
  },
  "Temel tüketim": {
   "sektor": "Temel tüketim",

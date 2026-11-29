@@ -1,6 +1,6 @@
 {
  "kod": "BMSCH",
- "cekildi": "2026-11-24T23:33:54Z",
+ "cekildi": "2026-11-29T01:25:15Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -11,21 +11,21 @@
   },
   "gelir": {
    "Revenue": 772790000.0,
-   "Gross Profit": 23970000.0,
-   "Operating Income": -17410000.0,
+   "Gross Profit": 23590000.0,
+   "Operating Income": -42880000.0,
    "Net Income": -133830000.00000001,
    "Net Cash (Debt)": -723320000.0,
    "Operating Cash Flow": -1460000.0,
-   "Capital Expenditures": 36410000.0
+   "Capital Expenditures": 36130000.0
   },
   "gelir_onceki": {
-   "Revenue": 720820000.0,
-   "Gross Profit": 61150000.0,
-   "Operating Income": 4040000.0,
-   "Net Income": 12670000.0,
+   "Revenue": 935140000.0,
+   "Gross Profit": 79330000.0,
+   "Operating Income": 5240000.0,
+   "Net Income": 16430000.0,
    "Net Cash (Debt)": -463880000.0,
-   "Operating Cash Flow": -80740000.0,
-   "Capital Expenditures": -5290000.0
+   "Operating Cash Flow": -128070000.0,
+   "Capital Expenditures": -6580000.0
   },
   "_donem": {
    "gelir": [
@@ -40,8 +40,8 @@
   },
   "gelir_g1": {
    "Revenue": 635640000.0,
-   "Gross Profit": 41060000.0,
-   "Operating Income": -31220000.0,
+   "Gross Profit": 39960000.0,
+   "Operating Income": -25140000.0,
    "Net Income": -15630000.0,
    "Net Cash (Debt)": -649870000.0,
    "Operating Cash Flow": -159200000.0,
@@ -135,14 +135,15 @@
    "Net Income": -133750000.0,
    "Depreciation & Amortization": 24080000.0,
    "Operating Cash Flow": -1460000.0,
-   "Capital Expenditures": 36410000.0
+   "Capital Expenditures": 36130000.0,
+   "Cash Interest Paid": 76870000.0
   },
   "nakit_onceki": {
-   "Net Income": 8430000.0,
-   "Depreciation & Amortization": 15070000.0,
-   "Operating Cash Flow": -80740000.0,
-   "Capital Expenditures": -5290000.0,
-   "Cash Interest Paid": 25370000.0
+   "Net Income": 12280000.0,
+   "Depreciation & Amortization": 19010000.0,
+   "Operating Cash Flow": -128070000.0,
+   "Capital Expenditures": -6580000.0,
+   "Cash Interest Paid": 31860000.0
   },
   "nakit_g1": {
    "Net Income": -14590000.0,

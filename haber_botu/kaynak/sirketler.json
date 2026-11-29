@@ -5098,7 +5098,10 @@
    "kap_kimlik": "8acae2c48304fe9e0183694124c82d0a",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "RAM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "RAM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Communication Services",
+   "sektor_tr": "İletişim",
+   "alt_sektor": "Internet Content & Information"
   },
   "MAGEN": {
    "kod": "MAGEN",
@@ -5106,7 +5109,10 @@
    "kap_kimlik": "8acae2c47afb298a017bf270b76b78f1",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "MAKIM": {
    "kod": "MAKIM",
@@ -5169,7 +5175,10 @@
    "kap_kimlik": "8acae2c5991b90b001993ca6c1951026",
    "sehir": "KOCAELİ",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Conglomerates"
   },
   "MARTI": {
    "kod": "MARTI",
