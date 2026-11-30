@@ -65,32 +65,32 @@
       "deger": "%3,88",
       "fark": "0 bp",
       "yon": "yatay",
-      "tarih": "2026-11-26",
+      "tarih": "2026-11-27",
       "birim": "%",
-      "gun": 2,
+      "gun": 1,
       "bayat": false
     },
     {
       "kod": "DGS2",
       "ad": "ABD 2Y",
-      "deger": "%4,61",
-      "fark": "-2 bp",
-      "yon": "azalis",
-      "tarih": "2026-11-25",
+      "deger": "%4,69",
+      "fark": "+8 bp",
+      "yon": "artis",
+      "tarih": "2026-11-27",
       "birim": "%",
-      "gun": 3,
-      "bayat": true
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DGS10",
       "ad": "ABD 10Y",
-      "deger": "%4,85",
-      "fark": "-6 bp",
-      "yon": "azalis",
-      "tarih": "2026-11-25",
+      "deger": "%4,94",
+      "fark": "+9 bp",
+      "yon": "artis",
+      "tarih": "2026-11-27",
       "birim": "%",
-      "gun": 3,
-      "bayat": true
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "T10Y2Y",
@@ -106,14 +106,13 @@
     {
       "kod": "DTWEXBGS",
       "ad": "DXY",
-      "deger": "123,60",
-      "fark": "+%0,06",
-      "yon": "artis",
-      "tarih": "2026-11-20",
+      "deger": "123,99",
+      "fark": "-%0,09",
+      "yon": "azalis",
+      "tarih": "2026-11-27",
       "birim": "endeks",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "Fed bu endeksi haftalık yayımlıyor"
+      "gun": 1,
+      "bayat": false
     }
   ],
   "gruplar": [
@@ -155,32 +154,32 @@
           "deger": "%3,88",
           "fark": "0 bp",
           "yon": "yatay",
-          "tarih": "2026-11-26",
+          "tarih": "2026-11-27",
           "birim": "%",
-          "gun": 2,
+          "gun": 1,
           "bayat": false
         },
         {
           "kod": "DGS2",
           "ad": "ABD 2 yıllık",
-          "deger": "%4,61",
-          "fark": "-2 bp",
-          "yon": "azalis",
-          "tarih": "2026-11-25",
+          "deger": "%4,69",
+          "fark": "+8 bp",
+          "yon": "artis",
+          "tarih": "2026-11-27",
           "birim": "%",
-          "gun": 3,
-          "bayat": true
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "DGS10",
           "ad": "ABD 10 yıllık",
-          "deger": "%4,85",
-          "fark": "-6 bp",
-          "yon": "azalis",
-          "tarih": "2026-11-25",
+          "deger": "%4,94",
+          "fark": "+9 bp",
+          "yon": "artis",
+          "tarih": "2026-11-27",
           "birim": "%",
-          "gun": 3,
-          "bayat": true
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "T10Y2Y",
@@ -201,14 +200,13 @@
         {
           "kod": "DTWEXBGS",
           "ad": "Dolar endeksi",
-          "deger": "123,60",
-          "fark": "+%0,06",
-          "yon": "artis",
-          "tarih": "2026-11-20",
+          "deger": "123,99",
+          "fark": "-%0,09",
+          "yon": "azalis",
+          "tarih": "2026-11-27",
           "birim": "endeks",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "Fed bu endeksi haftalık yayımlıyor"
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "ECB_EURUSD",

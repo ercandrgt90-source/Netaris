@@ -30,8 +30,76 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 8,
+  "yorumlanan": 10,
   "haberler": [
+    {
+      "baslik": "Kuzey Kore lideri Kim Jong Un Çin ziyaretine çıktı - KCNA",
+      "baslik_kaynak": "North Korean leader Kim Jong Un departed for his visit to China - KCNA",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9873420/North-Korean-leader-Kim-Jong-Un-departed-for-his-visit-to-China---KCNA.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-14-ebd53a63.jpg",
+      "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "ECB Başkanı Lagarde'dan enflasyon ve büyüme uyarısı",
+      "baslik_kaynak": "ECB Başkanı Lagarde'dan enflasyon ve büyüme uyarısı",
+      "ozet": "Avrupa Merkez Bankası (ECB) Başkanı Christine Lagarde, Avro Bölgesi ekonomisine ilişkin görünümün belirsizliğini koruduğunu belirterek, enflasyonda yukarı yönlü, ekonomik büyümede ise aşağı yönlü risklerin bulunduğunu bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-enflasyon-ve-buyume-uyarisi/4143358",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
+      "kanallar": [
+        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
+        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
+        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
+        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
+      "foto_atif": "ArticCynda · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Borsa İstanbul’da 6,5 yıl sonra yukarı yönlü devre kesici geri döndü",
+      "baslik_kaynak": "Borsa İstanbul’da 6,5 yıl sonra yukarı yönlü devre kesici geri döndü",
+      "ozet": "Borsa İstanbul, Mart 2020’de askıya aldığı pay bazında yukarı yönlü devre kesiciyi 1 Aralık 2026 itibarıyla yeniden uygulamaya aldı. Pay Piyasası’nda sürekli işlem gören hisseler için tetikleme oranı yüzde 5 olarak belirlendi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/borsa-istanbulda-65-yil-sonra-yukari-yonlu-devre-kesici-geri-dondu-haberi-849425",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Borsa",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
+      "foto_atif": "User:A,Ocram · PDM"
+    },
     {
       "baslik": "Elektrikli araçlar için UTTS benzeri sistem önerisi",
       "baslik_kaynak": "Elektrikli araçlar için UTTS benzeri sistem önerisi",
@@ -96,6 +164,32 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
+      "baslik": "En düşük emekli aylığı yargıya taşınmıştı: AYM kararını verdi",
+      "baslik_kaynak": "En düşük emekli aylığı yargıya taşınmıştı: AYM kararını verdi",
+      "ozet": "Anayasa Mahkemesi (AYM), en düşük emekli maaşının ocak ayında 20 bin TL'ye yükseltilmesine ilişkin düzenlemenin iptali istemiyle açılan davada, temmuz ayında yapılan yeni artış nedeniyle karar verilmesine yer olmadığına hükmetti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/en-dusuk-emekli-ayligi-yargiya-tasinmisti-aym-kararini-verdi-haberi-934433",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
+      "kanallar": [
+        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
+        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
+        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
+        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/istihdam-ve-ucret-9-3b6311d7.jpg",
+      "foto_atif": "YeraC · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Bu yıl halka arz edilen 36 hissenin 25'i ekside",
       "baslik_kaynak": "Bu yıl halka arz edilen 36 hissenin 25'i ekside",
       "ozet": "2026 yılının son ayının ilk gününde halka arzlar geçmiş yılların performansından çok uzakta bulunuyor. SPK fon krizinden bu yana halka arz izni vermiyor, bu yıl gerçekleştirilen 36 şirket halka arzının 25'inin fiyatı halka arz fiyatının altında kaldı.",
@@ -141,48 +235,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
       "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Mersin merkezli Yörüksüt ABD'de süt fabrikası satın aldı",
-      "baslik_kaynak": "Mersin merkezli Yörüksüt ABD'de süt fabrikası satın aldı",
-      "ozet": "Süt ve süt ürünleri sektöründe son dönemin hızlı büyüyen şirketlerinden Mersin merkezli Yörüksüt, ABD'de süt fabrikası satın aldı. Mersin'in yanı sıra Irak'ın Zaho ve Erbil kentlerinde üretim tesisleri bulunan Yörüksüt, Wisconsin eyaleti Lancaster kentinde satın aldığı eski Saputo süt ürünleri fabrikasında yoğurt ve…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/mersin-merkezli-yoruksut-abdde-sut-fabrikasi-satin-aldi-haberi-934410",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-10-72a9566a.jpg",
-      "foto_atif": "Larry D. Moore · CC-BY-4.0"
-    },
-    {
-      "baslik": "Okul Binaları İnşaatı İşleri Yaptırılacaktır",
-      "baslik_kaynak": "OKUL BİNALARI İNŞAATI İŞLERİ YAPTIRILACAKTIR",
-      "ozet": "OKUL BİNALARI İNŞAATI İŞLERİ YAPTIRILACAKTIR İSTANBUL MEM 2026/52 GRUP OKUL/KURUM ONARIM İŞİ ( 2026/23 GRUP FESHEDİLEN ONARIM İŞİNDEN KALAN EKSİK /HATALI İMALATLARIN TAMAMLANMASI İŞİ ) yapım işi 4734... Devamı için tıklayınız",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.sabah.com.tr/resmi-ilan/2026/11/30/okul-binalari-insaati-isleri-yaptirilacaktir",
-      "kurum": "Sabah",
-      "kurum_tam": "Sabah",
-      "konu": "Konut ve kira",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/konut-ve-kira-7-34f1cc1a.jpg",
-      "foto_atif": "Matti Blume · CC-BY-SA-4.0"
     },
     {
       "baslik": "Aylık Para ve Banka İstatistikleri ve Parasal Gelişmeler (Ekim 2026)",
@@ -437,7 +489,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "BofA, dünya rezervlerini doldururken 2027'de petrol fiyatlarında 10 ila 20 dolar prim bekliyor $BAC",
+      "baslik": "BofA, dünya rezervlerini doldururken 2027'de petrol fiyatlarında 10 ila 20 dolar arasında bir prim bekliyor $BAC",
       "baslik_kaynak": "BofA sees $10-to-$20 oil premium in 2027 as world refills tanks $BAC",
       "ozet": "",
       "cevrildi": true,
@@ -479,7 +531,7 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ABD Hazine Bakanı Bessent ve Birleşik Krallık Maliye Bakanı Healey, ortak ekonomik öncelikleri ilerletmeyi görüştü",
+      "baslik": "ABD Hazine Bakanı Bessent ve Birleşik Krallık Maliye Bakanı Healey, ortak ekonomik önceliklerin ilerletilmesini görüştü",
       "baslik_kaynak": "US Treasury Secretary Bessent UK's Chancellor Healey discussed advancing shared economic priorities",
       "ozet": "",
       "cevrildi": true,
@@ -521,7 +573,7 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "ABD'li Yetkili: Çin'in getirdiği her yeni kısıtlama, şirketlerimize Çin'e maruz kalmayı yeniden gözden geçirmeleri için bir neden daha veriyor",
+      "baslik": "ABD'li Yetkili: Çin'in getirdiği her yeni kısıtlama, şirketlerimize Çin'e maruz kalmayı yeniden düşünmeleri için bir neden daha veriyor",
       "baslik_kaynak": "US Official: Every new Chinese restriction gives us companies another reason to reconsider exposure to China",
       "ozet": "",
       "cevrildi": true,
@@ -589,7 +641,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ABD Dışişleri Bakanlığı'ndan Üst Düzey Yetkili: ABD'li firmalar ve yöneticiler, ABD yaptırımlarına uymaları nedeniyle cezalar da dâhil olmak üzere Çin'in birikimli kararnamelerinden kaynaklanan daha büyük risklerle karşı karşıya",
+      "baslik": "ABD Dışişleri Bakanlığı'ndan Üst Düzey Yetkili: ABD'li firmalar ve yöneticiler, ABD yaptırımlarına uymaları nedeniyle cezalar da dâhil olmak üzere Çin'in birikimli kararları nedeniyle daha büyük risklerle karşı karşıya",
       "baslik_kaynak": "Senior US State Department Official: US firms, executives face greater risks from cumulative China decrees, including penalties for complying with US sanctions",
       "ozet": "",
       "cevrildi": true,
@@ -678,7 +730,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ABD Uyarısı: Çin, bazı yabancı yöneticiler ve çalışanlar için giriş veya çıkış kısıtlamaları uygulayabilir",
+      "baslik": "ABD Uyarısı: Çin, bazı yabancı yöneticilere ve çalışanlara giriş veya çıkış kısıtlamaları uygulayabilir",
       "baslik_kaynak": "US Advisory: China could impose entry or exit restrictions on some foreign executives and employees.",
       "ozet": "",
       "cevrildi": true,
@@ -699,7 +751,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ABD Uyarısı: Çin'in çıkardığı kararnameler, yabancı firmaların Çin'deki varlıklarının haczedilmesine veya dondurulmasına neden olabilir",
+      "baslik": "ABD Uyarısı: Çin'in kararnameleri, yabancı firmaların Çin'deki varlıklarının haczedilmesine veya dondurulmasına neden olabilir",
       "baslik_kaynak": "US Advisory: China decrees could subject foreign firms' Chinese assets to seizure or freeze",
       "ozet": "",
       "cevrildi": true,
@@ -1685,27 +1737,6 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "AB'den Šefčovič: Avrupa'nın fazla kapasite kaynağı olduğu varsayımını reddedin",
-      "baslik_kaynak": "EU's Sefcovic: Reject premise that Europe is a source of overcapacity.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9872964/EUs-Sefcovic-Reject-premise-that-Europe-is-a-source-of-overcapacity.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-11-30",
-      "tarih_gorunur": "30 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-15-c1626940.jpg",
-      "foto_atif": "Gkbediako · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Bitcoin 60.000 doların altında işlem görürken kripto madenciliği ve yapay zekâ ile ilgili hisse senetleri yükseliyor",
       "baslik_kaynak": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
       "ozet": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
@@ -2042,9 +2073,9 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "Anlık güncellemeler: Bitcoin 58.000 $'a geriledi, Kasım ayında %25'lik bir kayıp bekleniyor",
-      "baslik_kaynak": "Live updates: Bitcoin slips to $58,000, eyeing a 25% loss for November",
-      "ozet": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto.",
+      "baslik": "Canlı güncellemeler: Bitcoin Kasım ayını dip seviyelere yakın bir yerde kapatarak yaklaşık %25 değer kaybetti",
+      "baslik_kaynak": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+      "ozet": "Stocks continue in recovery mode, the Nasdaq gaining nearly 1.5% Monday and trimming its loss for the month to less than 3%.",
       "cevrildi": true,
       "dil": "en",
       "ticari": true,
@@ -2166,27 +2197,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
-    },
-    {
-      "baslik": "Binance, Hong Kong borsasında işlem gören 1.000'den fazla hisse senedi ve ETF'de işlem yapma olanağı sunuyor",
-      "baslik_kaynak": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-      "ozet": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-11-30",
-      "tarih_gorunur": "30 Kasım 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
-      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
       "baslik": "Başkan Fatih Karahan’ın “Türkiye’de Makroekonomik Görünüm ve Para Politikası” Başlıklı Sunumu (Londra)",
