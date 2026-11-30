@@ -1,0 +1,166 @@
+{
+ "kod": "OBAMS",
+ "cekildi": "2026-11-30T20:17:36Z",
+ "ceyrek": 1,
+ "sema": "cd5f150b28ca53cb",
+ "bitis": "2026-09-30",
+ "tablolar": {
+  "_mali": {
+   "yil_sonu_ayi": 12,
+   "son_bitis": "2026-09-30"
+  },
+  "gelir": {
+   "Revenue": 6274000000.0,
+   "Gross Profit": 636780000.0,
+   "Operating Income": 219790000.0,
+   "Net Income": -662680000.0,
+   "Net Cash (Debt)": 3019000000.0,
+   "Operating Cash Flow": -575910000.0,
+   "Capital Expenditures": -276840000.0
+  },
+  "gelir_onceki": {
+   "Revenue": 6647000000.0,
+   "Gross Profit": 836400000.0,
+   "Operating Income": 220680000.0,
+   "Net Income": -1156000000.0,
+   "Net Cash (Debt)": 3450000000.0,
+   "Operating Cash Flow": 399860000.0,
+   "Capital Expenditures": -17100000.0
+  },
+  "_donem": {
+   "gelir": [
+    "Q3 2026"
+   ],
+   "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
+    "Q3 2026"
+   ]
+  },
+  "gelir_g1": {
+   "Revenue": 8065000000.0,
+   "Gross Profit": 776120000.0,
+   "Operating Income": 168560000.0,
+   "Net Income": 931600000.0,
+   "Net Cash (Debt)": 3804000000.0,
+   "Operating Cash Flow": 1336000000.0,
+   "Capital Expenditures": -141470000.0
+  },
+  "gelir_g2": {
+   "Revenue": 5166000000.0,
+   "Gross Profit": 561970000.0,
+   "Operating Income": 117380000.0,
+   "Net Income": -941730000.0,
+   "Net Cash (Debt)": 2659000000.0,
+   "Operating Cash Flow": -939360000.0,
+   "Capital Expenditures": -191380000.0
+  },
+  "gelir_g3": {
+   "Revenue": 6337000000.0,
+   "Gross Profit": 124260000.0,
+   "Operating Income": -503610000.0,
+   "Net Income": -894740000.0,
+   "Net Cash (Debt)": 3721000000.0,
+   "Operating Cash Flow": 748650000.0,
+   "Capital Expenditures": -300520000.0
+  },
+  "_seri_bitis": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-12-31"
+  ],
+  "bilanco": {
+   "Accounts Receivable": 2893000000.0,
+   "Inventory": 3440000000.0,
+   "Total Current Assets": 9625000000.0,
+   "Total Assets": 15411000000.0,
+   "Total Current Liabilities": 2056000000.0,
+   "Total Liabilities": 2450000000.0,
+   "Shareholders' Equity": 12961000000.0,
+   "Total Liabilities & Equity": 15411000000.0,
+   "Net Cash (Debt)": 3019000000.0,
+   "Working Capital": 7568000000.0
+  },
+  "bilanco_onceki": {
+   "Accounts Receivable": 2251000000.0,
+   "Inventory": 2113000000.0,
+   "Total Current Assets": 8174000000.0,
+   "Total Assets": 13135000000.0,
+   "Total Current Liabilities": 1759000000.0,
+   "Total Liabilities": 1955000000.0,
+   "Shareholders' Equity": 11180000000.0,
+   "Total Liabilities & Equity": 13135000000.0,
+   "Net Cash (Debt)": 3450000000.0,
+   "Working Capital": 6415000000.0
+  },
+  "bilanco_g1": {
+   "Accounts Receivable": 3120000000.0,
+   "Inventory": 2643000000.0,
+   "Total Current Assets": 9840000000.0,
+   "Total Assets": 15678000000.0,
+   "Total Current Liabilities": 2681000000.0,
+   "Total Liabilities": 2768000000.0,
+   "Shareholders' Equity": 12910000000.0,
+   "Total Liabilities & Equity": 15678000000.0,
+   "Net Cash (Debt)": 3804000000.0,
+   "Working Capital": 7159000000.0
+  },
+  "bilanco_g2": {
+   "Accounts Receivable": 2707000000.0,
+   "Inventory": 2754000000.0,
+   "Total Current Assets": 8410000000.0,
+   "Total Assets": 13418000000.0,
+   "Total Current Liabilities": 1733000000.0,
+   "Total Liabilities": 2216000000.0,
+   "Shareholders' Equity": 11202000000.0,
+   "Total Liabilities & Equity": 13418000000.0,
+   "Net Cash (Debt)": 2659000000.0,
+   "Working Capital": 6677000000.0
+  },
+  "bilanco_g3": {
+   "Accounts Receivable": 2658000000.0,
+   "Inventory": 1355000000.0,
+   "Total Current Assets": 7973000000.0,
+   "Total Assets": 12654000000.0,
+   "Total Current Liabilities": 1598000000.0,
+   "Total Liabilities": 1667000000.0,
+   "Shareholders' Equity": 10987000000.0,
+   "Total Liabilities & Equity": 12654000000.0,
+   "Net Cash (Debt)": 3721000000.0,
+   "Working Capital": 6376000000.0
+  },
+  "nakit": {
+   "Net Income": -663210000.0,
+   "Depreciation & Amortization": 188040000.0,
+   "Operating Cash Flow": -575910000.0,
+   "Capital Expenditures": -276840000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -1182000000.0,
+   "Depreciation & Amortization": 176160000.0,
+   "Operating Cash Flow": 399860000.0,
+   "Capital Expenditures": -17100000.0
+  },
+  "nakit_g1": {
+   "Net Income": 870410000.0,
+   "Depreciation & Amortization": 161380000.0,
+   "Operating Cash Flow": 1336000000.0,
+   "Capital Expenditures": -141470000.0
+  },
+  "nakit_g2": {
+   "Net Income": -880000000.0,
+   "Depreciation & Amortization": 118130000.0,
+   "Operating Cash Flow": -939360000.0,
+   "Capital Expenditures": -191380000.0
+  },
+  "nakit_g3": {
+   "Net Income": -894740000.0,
+   "Depreciation & Amortization": 149540000.0,
+   "Operating Cash Flow": 748650000.0,
+   "Capital Expenditures": -300520000.0,
+   "Cash Interest Paid": 10000.0
+  }
+ }
+}

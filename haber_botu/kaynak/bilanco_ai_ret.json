@@ -946,6 +946,26 @@
    "ham": "",
    "an": "2026-11-30T03:59:04+00:00",
    "yakin": {}
+  },
+  {
+   "kod": "MPARK",
+   "unvan": "MLP SAĞLIK HİZMETLERİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-11-30T19:33:46+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ONCSM",
+   "unvan": "ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-11-30T19:54:28+00:00",
+   "yakin": {}
   }
  ]
 }

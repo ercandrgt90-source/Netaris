@@ -1,6 +1,6 @@
 {
  "kod": "AVOD",
- "cekildi": "2026-11-25T01:24:09Z",
+ "cekildi": "2026-11-30T20:14:59Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -11,21 +11,21 @@
   },
   "gelir": {
    "Revenue": 388440000.0,
-   "Gross Profit": 38220000.0,
-   "Operating Income": 4320000.0,
+   "Gross Profit": 37470000.0,
+   "Operating Income": 790000.0,
    "Net Income": -55300000.0,
-   "Net Cash (Debt)": -543200000.0,
+   "Net Cash (Debt)": -849470000.0,
    "Operating Cash Flow": 207260000.0,
    "Capital Expenditures": -10810000.0
   },
   "gelir_onceki": {
-   "Revenue": 374960000.0,
-   "Gross Profit": 17980000.0,
-   "Operating Income": -25340000.0,
-   "Net Income": -23110000.0,
+   "Revenue": 486440000.0,
+   "Gross Profit": 23330000.0,
+   "Operating Income": -32869999.999999996,
+   "Net Income": -29980000.0,
    "Net Cash (Debt)": -872600000.0,
-   "Operating Cash Flow": 168220000.0,
-   "Capital Expenditures": -42480000.0
+   "Operating Cash Flow": 219430000.0,
+   "Capital Expenditures": -54750000.0
   },
   "_donem": {
    "gelir": [
@@ -40,8 +40,8 @@
   },
   "gelir_g1": {
    "Revenue": 371350000.0,
-   "Gross Profit": 13690000.0,
-   "Operating Income": -41100000.0,
+   "Gross Profit": 12950000.0,
+   "Operating Income": -44610000.0,
    "Net Income": -139280000.0,
    "Net Cash (Debt)": -862210000.0,
    "Operating Cash Flow": 262579999.99999997,
@@ -72,7 +72,7 @@
    "2025-12-31"
   ],
   "bilanco": {
-   "Accounts Receivable": 58890000.0,
+   "Accounts Receivable": 365160000.0,
    "Inventory": 693640000.0,
    "Total Current Assets": 1631000000.0,
    "Total Assets": 3250000000.0,
@@ -82,7 +82,7 @@
    "Minority Interest": 375070000.0,
    "Shareholders' Equity": 1653000000.0,
    "Total Liabilities & Equity": 3250000000.0,
-   "Net Cash (Debt)": -543200000.0,
+   "Net Cash (Debt)": -849470000.0,
    "Working Capital": 246890000.0
   },
   "bilanco_onceki": {
@@ -145,14 +145,15 @@
    "Net Income": -65660000.0,
    "Depreciation & Amortization": 22500000.0,
    "Operating Cash Flow": 207260000.0,
-   "Capital Expenditures": -10810000.0
+   "Capital Expenditures": -10810000.0,
+   "Cash Interest Paid": 57110000.0
   },
   "nakit_onceki": {
-   "Net Income": -33259999.999999996,
-   "Depreciation & Amortization": 17770000.0,
-   "Operating Cash Flow": 168220000.0,
-   "Capital Expenditures": -42480000.0,
-   "Cash Interest Paid": 107520000.0
+   "Net Income": -39940000.0,
+   "Depreciation & Amortization": 22420000.0,
+   "Operating Cash Flow": 219430000.0,
+   "Capital Expenditures": -54750000.0,
+   "Cash Interest Paid": 136730000.0
   },
   "nakit_g1": {
    "Net Income": -132669999.99999999,
