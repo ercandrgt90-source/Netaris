@@ -1,6 +1,6 @@
 {
  "kod": "ARSAN",
- "cekildi": "2026-11-27T23:30:05Z",
+ "cekildi": "2026-11-30T01:25:51Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,9 +32,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -140,41 +137,6 @@
    "Total Liabilities & Equity": 12866000000.0,
    "Net Cash (Debt)": 1648000000.0,
    "Working Capital": 2156000000.0
-  },
-  "nakit": {
-   "Net Income": -78000000.0,
-   "Depreciation & Amortization": 22030000.0,
-   "Operating Cash Flow": 109250000.0,
-   "Capital Expenditures": 17610000.0,
-   "Cash Interest Paid": 21190000.0
-  },
-  "nakit_onceki": {
-   "Net Income": -367720000.0,
-   "Depreciation & Amortization": 32810000.000000004,
-   "Operating Cash Flow": 365560000.0,
-   "Capital Expenditures": -278260000.0,
-   "Cash Interest Paid": 9320000.0
-  },
-  "nakit_g1": {
-   "Net Income": 419880000.0,
-   "Depreciation & Amortization": 22220000.0,
-   "Operating Cash Flow": 309160000.0,
-   "Capital Expenditures": 48420000.0,
-   "Cash Interest Paid": 24080000.0
-  },
-  "nakit_g2": {
-   "Net Income": 530000000.0,
-   "Depreciation & Amortization": 23000000.0,
-   "Operating Cash Flow": 391260000.0,
-   "Capital Expenditures": -164420000.0,
-   "Cash Interest Paid": 20700000.0
-  },
-  "nakit_g3": {
-   "Net Income": -237920000.0,
-   "Depreciation & Amortization": 26060000.0,
-   "Operating Cash Flow": -1970000.0,
-   "Capital Expenditures": -353770000.0,
-   "Cash Interest Paid": 1300000.0
   }
  }
 }

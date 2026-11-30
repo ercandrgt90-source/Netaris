@@ -5341,7 +5341,10 @@
    "kap_kimlik": "4028e4a140f2ed7101412b9f84390347",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Resorts & Casinos"
   },
   "MERKO": {
    "kod": "MERKO",
@@ -5349,7 +5352,10 @@
    "kap_kimlik": "4028e4a240f2ef4701412bf3fc980553",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "METEN": {
    "kod": "METEN",
@@ -5357,7 +5363,10 @@
    "kap_kimlik": "8acae2c49b85f8cf019c0470c53c6a68",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "METRO": {
    "kod": "METRO",
@@ -5365,7 +5374,10 @@
    "kap_kimlik": "4028e4a1416e696301416e9a320e1649",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Asset Management"
   },
   "MEYSU": {
    "kod": "MEYSU",
@@ -5373,7 +5385,9 @@
    "kap_kimlik": "8acae2c5998f25d7019b59665bd030f1",
    "sehir": "KAYSERİ",
    "uye_turu": "IGS",
-   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş."
+   "denetci": "VİZYON GRUP BAĞIMSIZ DENETİM.A.Ş.",
+   "sektor_bulunamadi": "2026-11-30",
+   "sektor_sebep": "sektor alani yok"
   },
   "MGROS": {
    "kod": "MGROS",
@@ -5381,7 +5395,10 @@
    "kap_kimlik": "4028e4a141462df2014150162e1c3424",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Grocery Stores"
   },
   "MHRGY": {
    "kod": "MHRGY",
@@ -5389,7 +5406,10 @@
    "kap_kimlik": "8acae2c486d22a3a018b03ad439129a9",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş."
+   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Office"
   },
   "MIATK": {
    "kod": "MIATK",
@@ -5397,7 +5417,10 @@
    "kap_kimlik": "8acae2c47afb298a017cbcef284245ba",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "KARAR BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "KARAR BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Information Technology Services"
   },
   "MILKS": {
    "kod": "MILKS",
@@ -5405,7 +5428,8 @@
    "kap_kimlik": "8acae2c59b85fa03019beb0e0c8b5999",
    "sehir": "BURSA",
    "uye_turu": "IGS",
-   "denetci": ""
+   "denetci": "",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MINTF": {
    "kod": "MINTF",
@@ -5413,7 +5437,8 @@
    "kap_kimlik": "8acae2c4998f24d8019a0586000256ef",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "HSY DANIŞMANLIK VE BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "HSY DANIŞMANLIK VE BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MMCAS": {
    "kod": "MMCAS",
@@ -5421,7 +5446,10 @@
    "kap_kimlik": "4028e4a1415f4d99014160040b8e3137",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ARILAR BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ARILAR BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Integrated Freight & Logistics"
   },
   "MNDRS": {
    "kod": "MNDRS",
@@ -5429,7 +5457,10 @@
    "kap_kimlik": "4028e4a1422d986e01425bfb19b05165",
    "sehir": "İZMİR",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Textile Manufacturing"
   },
   "MNDTR": {
    "kod": "MNDTR",
@@ -5448,7 +5479,8 @@
    "kap_kimlik": "4028e4a141462df201414b08fe4e1287",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MOBTL": {
    "kod": "MOBTL",
@@ -5456,7 +5488,10 @@
    "kap_kimlik": "8acae2c57afb2d70017d12c6d335669c",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Electronics & Computer Distribution"
   },
   "MOGAN": {
    "kod": "MOGAN",
@@ -5464,7 +5499,10 @@
    "kap_kimlik": "8acae2c473646c5e0173e77f33b35138",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "AS BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "AS BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "MOPAS": {
    "kod": "MOPAS",
@@ -5472,7 +5510,10 @@
    "kap_kimlik": "8acae2c49145e00d0194730c9f3e6d30",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş."
+   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "MPARK": {
    "kod": "MPARK",
@@ -5480,7 +5521,10 @@
    "kap_kimlik": "4028e4a1462cc5dd01465c9550782baa",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Healthcare",
+   "sektor_tr": "Sağlık",
+   "alt_sektor": "Medical Care Facilities"
   },
   "MRBAS": {
    "kod": "MRBAS",
@@ -5488,7 +5532,8 @@
    "kap_kimlik": "4028e4a140f2ed7101413af95c8c047c",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MRBKF": {
    "kod": "MRBKF",
@@ -5496,7 +5541,8 @@
    "kap_kimlik": "8acae2c48304fe9c0186986217ed49c5",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MRGYO": {
    "kod": "MRGYO",
@@ -5504,7 +5550,10 @@
    "kap_kimlik": "4028e4a1415f4d9b0141603d2b414108",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "TİTANYUM BAĞIMSIZ DENETİM HİZMETLERİ A.Ş."
+   "denetci": "TİTANYUM BAĞIMSIZ DENETİM HİZMETLERİ A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Diversified"
   },
   "MRMAG": {
    "kod": "MRMAG",
@@ -5512,7 +5561,8 @@
    "kap_kimlik": "4028e4a240f2ef470141166b45c0040d",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MRS": {
    "kod": "MRS",
@@ -5520,7 +5570,8 @@
    "kap_kimlik": "4028e4a140f2ed7101413af95c8c047c",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MRSHL": {
    "kod": "MRSHL",
@@ -5528,7 +5579,10 @@
    "kap_kimlik": "4028e4a140f2ed720140f325b12e0172",
    "sehir": "KOCAELİ",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Materials",
+   "sektor_tr": "Temel malzeme",
+   "alt_sektor": "Specialty Chemicals"
   },
   "MSA": {
    "kod": "MSA",
@@ -5536,7 +5590,8 @@
    "kap_kimlik": "4028e4a24184e9e50141981faaf249d3",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "YEDİTEPE BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MSGYO": {
    "kod": "MSGYO",
@@ -5544,7 +5599,10 @@
    "kap_kimlik": "8acae2c4540d444501545d374f8d070a",
    "sehir": "İZMİR",
    "uye_turu": "IGS",
-   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Diversified"
   },
   "MSY": {
    "kod": "MSY",

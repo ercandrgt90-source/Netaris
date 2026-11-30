@@ -2072,15 +2072,91 @@
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
-    "AGHOL",
+    "ASELS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ASTOR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BERA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BETAE",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "BEYAZ",
-    "özdeşlik: Isletme sermayesi: -33,600,000 != -33,00"
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BIENY",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BORLS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BRKSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BRLSM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BURCE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BURVA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BVSAN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CELHA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CEMAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CLEBI",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CUSAN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DMSAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "DOCO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DOGUB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DOHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EGGUB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EGPRO",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -2088,11 +2164,243 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "EKOS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EMKEL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ENKAI",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EPLAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ERBOS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ESCAR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EUPWR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EUREN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "FORMT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GEREL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GESAN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GLRMK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GLYHO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GRSEL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GSDDE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GSDHO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HATSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HKTM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HOROZ",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HRKET",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "IHLAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "IMASM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ISKPL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "IZINV",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KARSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KATMR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KCHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KLMSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KLRHO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KLSER",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KONTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LIDER",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LRSHO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "LYDHO",
-    "eksik: stoklar"
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MAKIM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MAKTK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MANAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MARMR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MEGMT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MMCAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "NIBAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OZYSR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PAPIL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PASEU",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PGSUS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PKART",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "PLTUR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PNLSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PRZMA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PSDTC",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "RYSAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SAMAT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SANEL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SAYAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SDTTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TMSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TTRAK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TUCLK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TUREX",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YIGIT",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -2192,6 +2500,7 @@
   "kirpilan": [],
   "taze_olculen": [
    "ADEL",
+   "AGHOL",
    "AGROT",
    "AKYHO",
    "ALARK",
@@ -2199,83 +2508,7 @@
    "ALTNY",
    "ALVES",
    "ANELE",
-   "ARSAN",
-   "ASELS",
-   "ASTOR",
-   "BERA",
-   "BETAE",
-   "BIENY",
-   "BORLS",
-   "BRKSN",
-   "BRLSM",
-   "BURCE",
-   "BURVA",
-   "BVSAN",
-   "CELHA",
-   "CEMAS",
-   "CLEBI",
-   "CUSAN",
-   "DMSAS",
-   "DOGUB",
-   "DOHOL",
-   "EGGUB",
-   "EGPRO",
-   "EKOS",
-   "EMKEL",
-   "ENKAI",
-   "EPLAS",
-   "ERBOS",
-   "ESCAR",
-   "EUPWR",
-   "EUREN",
-   "FORMT",
-   "GEREL",
-   "GESAN",
-   "GLRMK",
-   "GLYHO",
-   "GRSEL",
-   "GSDDE",
-   "GSDHO",
-   "HATSN",
-   "HKTM",
-   "HOROZ",
-   "HRKET",
-   "IHLAS",
-   "IMASM",
-   "ISKPL",
-   "IZINV",
-   "KARSN",
-   "KATMR",
-   "KCHOL",
-   "KLMSN",
-   "KLRHO",
-   "KLSER",
-   "KONTR",
-   "LIDER",
-   "LRSHO",
-   "MAKIM",
-   "MAKTK",
-   "MANAS",
-   "MEGMT",
-   "NIBAS",
-   "OZYSR",
-   "PAPIL",
-   "PASEU",
-   "PGSUS",
-   "PKART",
-   "PNLSN",
-   "PRZMA",
-   "PSDTC",
-   "RYSAS",
-   "SAMAT",
-   "SANEL",
-   "SAYAS",
-   "SDTTR",
-   "TMSN",
-   "TTRAK",
-   "TUCLK",
-   "TUREX",
-   "YIGIT"
+   "ARSAN"
   ],
   "mali": {},
   "donem_gruplari": {
@@ -2299,7 +2532,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-28T22:54:55+00:00"
+  "tazelendi": "2026-11-30T01:27:37+00:00"
  },
  "Sağlık": {
   "sektor": "Sağlık",
