@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-aralik-kira-artis-orani-hesaplama-2026-kira-artis-orani-e17151-2026-11-30
 baslik: ARALIK KİRA ARTIŞ ORANI HESAPLAMA 2026 | Kira artış oranı ne zaman belli olacak? Aralık ayı kira zammı ne kadar olacak? Gözler enflasyon rakamlarında!
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,11 geriledi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%0,59 yükseldi.
 sirket: Piyasa tepkisi: ARALIK KİRA ARTIŞ ORANI HESAPLAMA 2026 | Kira artış oranı ne zaman belli olacak? Aralık ayı kira zammı ne kadar olacak? Gözler enflasyon rakamlarında!
 kod: OLAY
 donem: 2026-11-30
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,11 (son 3680,25).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,08 (son 59282,30).
+- **Altın** 1 saat içinde yatay kaldı (son 3681,20).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,59 (son 59563,10).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
