@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-faiz-karari-ne-zaman-hangi-gun-aciklanacak-fed-faizi-35da86-2026-11-30
 baslik: Fed faiz kararı ne zaman, hangi gün açıklanacak? Fed faizi artıracak mı?
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,83 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,44 geriledi.
 sirket: Piyasa tepkisi: Fed faiz kararı ne zaman, hangi gün açıklanacak? Fed faizi artıracak mı?
 kod: OLAY
 donem: 2026-11-30
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,07 (son 3685,85).
-- **Bitcoin** 1 saat içinde geriledi: -%0,83 (son 59513,10).
+- **Altın** 1 saat içinde yatay kaldı (son 3682,35).
+- **Bitcoin** 1 saat içinde geriledi: -%0,44 (son 59700,20).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
