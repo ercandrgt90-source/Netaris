@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-merkez-bankasi-toplantisi-ne-zaman-mb-faiz-karari-hangi-bb1244-2026-11-30
 baslik: Merkez Bankası toplantısı ne zaman? MB faiz kararı hangi tarihte açıklanacak?
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,21 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,17 geriledi.
 sirket: Piyasa tepkisi: Merkez Bankası toplantısı ne zaman? MB faiz kararı hangi tarihte açıklanacak?
 kod: OLAY
 donem: 2026-11-30
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3680,55).
-- **Bitcoin** 1 saat içinde geriledi: -%0,21 (son 59512,20).
+- **Altın** 1 saat içinde yatay kaldı (son 3679,37).
+- **Bitcoin** 1 saat içinde geriledi: -%0,17 (son 59337,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
