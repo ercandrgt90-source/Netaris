@@ -5610,7 +5610,8 @@
    "kap_kimlik": "8acae2c482b7ea0b0182f949649916a8",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": ""
+   "denetci": "",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MSYBN": {
    "kod": "MSYBN",
@@ -5618,7 +5619,8 @@
    "kap_kimlik": "8acae2c482b7ea0b0182f949649916a8",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": ""
+   "denetci": "",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "MTRKS": {
    "kod": "MTRKS",
@@ -5626,7 +5628,10 @@
    "kap_kimlik": "8acae2c575a1b5b60177de29c7177130",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ÇÖZÜM ÜNLÜER BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Financial Data & Stock Exchanges"
   },
   "MTRYO": {
    "kod": "MTRYO",
@@ -5634,7 +5639,10 @@
    "kap_kimlik": "4028e4a14158e41f01415b1cecc4619f",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "BD BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Asset Management"
   },
   "MZHLD": {
    "kod": "MZHLD",
@@ -5642,7 +5650,10 @@
    "kap_kimlik": "4028e4a24158e42401415adbb0917e5e",
    "sehir": "İZMİR",
    "uye_turu": "IGS",
-   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Conglomerates"
   },
   "NATEN": {
    "kod": "NATEN",
@@ -5650,7 +5661,10 @@
    "kap_kimlik": "8acae2c469cee2a2016bb6c259155c47",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Renewable"
   },
   "NETAS": {
    "kod": "NETAS",
@@ -5669,7 +5683,10 @@
    "kap_kimlik": "8acae2c47f7cb492017fd60a82802767",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "VEZİN BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "VEZİN BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Software - Application"
   },
   "NIBAS": {
    "kod": "NIBAS",
@@ -5688,7 +5705,8 @@
    "kap_kimlik": "4028e4a1415f4d9901416dc894a66313",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "NTGAZ": {
    "kod": "NTGAZ",
@@ -5696,7 +5714,10 @@
    "kap_kimlik": "8acae2c4782a4d580178492e12820f4f",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Energy",
+   "sektor_tr": "Enerji",
+   "alt_sektor": "Oil & Gas Midstream"
   },
   "NTHOL": {
    "kod": "NTHOL",
@@ -5704,7 +5725,10 @@
    "kap_kimlik": "4028e4a140f2ed7101412ba0829f034d",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Travel Services"
   },
   "NUGYO": {
    "kod": "NUGYO",
@@ -5712,7 +5736,10 @@
    "kap_kimlik": "4028e4a1416e696301416f6100e76fb9",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Diversified"
   },
   "NUHCM": {
    "kod": "NUHCM",
@@ -5720,7 +5747,10 @@
    "kap_kimlik": "4028e4a141558bdd014156053d9f04b2",
    "sehir": "KOCAELİ",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Materials",
+   "sektor_tr": "Temel malzeme",
+   "alt_sektor": "Building Materials"
   },
   "NURVK": {
    "kod": "NURVK",
@@ -5728,7 +5758,8 @@
    "kap_kimlik": "8acae2c55d8500f8015ee16f113a0c19",
    "sehir": "",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "NYB": {
    "kod": "NYB",
@@ -5736,7 +5767,8 @@
    "kap_kimlik": "4028e4a1415f4d9901416dc894a66313",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "OBAMS": {
    "kod": "OBAMS",
@@ -5744,7 +5776,10 @@
    "kap_kimlik": "8acae2c58b2fa64e018dc01d63686b27",
    "sehir": "GAZİANTEP",
    "uye_turu": "IGS",
-   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "OBASE": {
    "kod": "OBASE",
@@ -5752,7 +5787,10 @@
    "kap_kimlik": "8acae2c57f7cbb49018050e4303b068b",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "KAVRAM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "KAVRAM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Software - Application"
   },
   "ODAS": {
    "kod": "ODAS",
@@ -5760,7 +5798,10 @@
    "kap_kimlik": "4028e4a2416e696c01416edd70713183",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "AS BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "AS BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Utilities",
+   "sektor_tr": "Kamu hizmetleri",
+   "alt_sektor": "Utilities - Regulated Electric"
   },
   "ODINE": {
    "kod": "ODINE",
@@ -5768,7 +5809,10 @@
    "kap_kimlik": "8acae2c58b2fa64e018e1cbdc7e02623",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Technology",
+   "sektor_tr": "Bilişim",
+   "alt_sektor": "Software - Infrastructure"
   },
   "OFSYM": {
    "kod": "OFSYM",
@@ -5776,7 +5820,10 @@
    "kap_kimlik": "8acae2c586d22c510189bf5dfc710286",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "A1 BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "A1 BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "OMD": {
    "kod": "OMD",
@@ -5784,7 +5831,8 @@
    "kap_kimlik": "4028e4a240ee37a30140ee408ef80002",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "PKF ADAY BAĞIMSIZ DENETİM A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "ONCSM": {
    "kod": "ONCSM",
@@ -5792,7 +5840,10 @@
    "kap_kimlik": "8acae2c4812b870c018161f7cdde10f3",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "EREN BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Healthcare",
+   "sektor_tr": "Sağlık",
+   "alt_sektor": "Medical Devices"
   },
   "ONRYT": {
    "kod": "ONRYT",
@@ -5800,7 +5851,10 @@
    "kap_kimlik": "8acae2c58b2fa64e018f8540ca5f57d4",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "NOTE OFFİCE ULUSLARARASI BAĞIMSIZ DENETİM DANIŞMANLIK A.Ş."
+   "denetci": "NOTE OFFİCE ULUSLARARASI BAĞIMSIZ DENETİM DANIŞMANLIK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Aerospace & Defense"
   },
   "OPET": {
    "kod": "OPET",
@@ -5808,7 +5862,8 @@
    "kap_kimlik": "4028e4a240e95dc30140ee34335300e8",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "ORCAY": {
    "kod": "ORCAY",
@@ -5816,7 +5871,10 @@
    "kap_kimlik": "8acae2c47afb298b017b5ea1d5ee3d78",
    "sehir": "RİZE",
    "uye_turu": "IGS",
-   "denetci": "DENEYİM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "DENEYİM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "ORFIN": {
    "kod": "ORFIN",
@@ -5824,7 +5882,8 @@
    "kap_kimlik": "4028e4a140f2ed7201411780a3bd062e",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-11-30"
   },
   "ORGE": {
    "kod": "ORGE",

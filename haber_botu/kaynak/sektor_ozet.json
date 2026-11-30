@@ -2537,13 +2537,13 @@
  "Sağlık": {
   "sektor": "Sağlık",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 10,
+  "sirket_sayisi": 12,
   "medyan": {
    "brut_marj": 34.539395525501284,
-   "net_marj": 3.5187824388464612,
-   "roe": 0.6793492163750013,
-   "cari_oran": 1.9046584038269965,
-   "borc_ozkaynak": 0.003270239648495892
+   "net_marj": 6.519336098442278,
+   "roe": 1.1739427306454817,
+   "cari_oran": 1.902095606707748,
+   "borc_ozkaynak": 0.07089800744497007
   },
   "sirket": {
    "ANGEN": {
@@ -2615,6 +2615,20 @@
     "roe": 19.654452926208652,
     "cari_oran": 1.1497782326850905,
     "borc_ozkaynak": 0.43282442748091604
+   },
+   "MPARK": {
+    "brut_marj": 28.0884050799934,
+    "net_marj": 12.232668096102039,
+    "roe": 4.915171865335336,
+    "cari_oran": 0.8913372974233414,
+    "borc_ozkaynak": 0.32155164796324115
+   },
+   "ONCSM": {
+    "brut_marj": 46.82840701020141,
+    "net_marj": 9.08972011509286,
+    "roe": 4.966591631829063,
+    "cari_oran": 2.3525537634408606,
+    "borc_ozkaynak": 0.21247364847965128
    }
   },
   "atlanan": [],
@@ -2629,7 +2643,9 @@
    "MEDTR": "2026-09-30",
    "RTALB": "2026-09-30",
    "TNZTP": "2026-09-30",
-   "LKMNH": "2026-09-30"
+   "LKMNH": "2026-09-30",
+   "MPARK": "2026-09-30",
+   "ONCSM": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -2642,12 +2658,14 @@
    "GENIL",
    "LKMNH",
    "MEDTR",
+   "MPARK",
+   "ONCSM",
    "RTALB",
    "TNZTP"
   ],
   "mali": {},
   "donem_gruplari": {},
-  "tazelendi": "2026-11-29T01:24:18+00:00"
+  "tazelendi": "2026-11-30T03:35:25+00:00"
  },
  "Temel malzeme": {
   "sektor": "Temel malzeme",
@@ -3092,8 +3110,136 @@
     "eksik: brut_kar, faaliyet_kari"
    ],
    [
+    "AFYON",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AKCNS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ALBTN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ALKA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ALKIM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AYES",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BAGFS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BAHKM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BASCM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BMSCH",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BMSTL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BOBET",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BRSAN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BSOKE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BTCIM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BUCIM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CEMTS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CGCAM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CIMSA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CMBTN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CMENT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CVKMD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DNISI",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DOFER",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DOKTA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DYOBY",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EGSER",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EKDMR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ERCB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EREGL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "FRMPL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GEDZA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "GENKM",
-    "eksik: aktif_toplami, ozkaynak, stoklar"
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "GOLTS",
@@ -3173,6 +3319,18 @@
    ],
    [
     "MEKAG",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MERCN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MRSHL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "NUHCM",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -3274,39 +3432,7 @@
   "onceki_yok": [],
   "kirpilan": [],
   "taze_olculen": [
-   "ACSEL",
-   "AFYON",
-   "AKCNS",
-   "ALBTN",
-   "ALKA",
-   "ALKIM",
-   "AYES",
-   "BAGFS",
-   "BAHKM",
-   "BASCM",
-   "BMSCH",
-   "BMSTL",
-   "BOBET",
-   "BRSAN",
-   "BSOKE",
-   "BTCIM",
-   "BUCIM",
-   "CEMTS",
-   "CGCAM",
-   "CIMSA",
-   "CMBTN",
-   "CMENT",
-   "CVKMD",
-   "DNISI",
-   "DOFER",
-   "DOKTA",
-   "DYOBY",
-   "EGSER",
-   "EKDMR",
-   "ERCB",
-   "EREGL",
-   "FRMPL",
-   "GEDZA"
+   "ACSEL"
   ],
   "mali": {},
   "donem_gruplari": {
@@ -3336,7 +3462,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-29T01:28:50+00:00"
+  "tazelendi": "2026-11-30T03:37:39+00:00"
  },
  "Temel tüketim": {
   "sektor": "Temel tüketim",
