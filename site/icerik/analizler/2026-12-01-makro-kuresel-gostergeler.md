@@ -1,7 +1,7 @@
 ---
 slug: kuresel-gostergeler-2026-12-01
-baslik: Küresel göstergeler: 27 Kasım 2026 tablosu
-ozet: Brent petrol 24 Kasım 2026 itibarıyla 91,80 USD/varil seviyesinde. İzlenen 14 işlem gününde 10 Kasım 2026 tarihli 90,16 dolarlık dibi ile 5 Kasım 2026 tarihli 97,96 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,94 (27 Kasım 2026), aynı dönemde 8 baz puan yükseldi.…
+baslik: Küresel göstergeler: 30 Kasım 2026 tablosu
+ozet: Brent petrol 24 Kasım 2026 itibarıyla 91,80 USD/varil seviyesinde. İzlenen 14 işlem gününde 10 Kasım 2026 tarihli 90,16 dolarlık dibi ile 5 Kasım 2026 tarihli 97,96 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,93 (30 Kasım 2026), aynı dönemde 5 baz puan yükseldi.…
 sirket: Küresel göstergeler
 kod: MAKRO
 donem: 2026-12-01
@@ -21,16 +21,16 @@ sayimlar: 4|yorumlanan gösterge;56|gözlem noktası;14|işlem günü penceresi;
 
 ## Özet
 
-Brent petrol 24 Kasım 2026 itibarıyla 91,80 USD/varil seviyesinde. İzlenen 14 işlem gününde 10 Kasım 2026 tarihli 90,16 dolarlık dibi ile 5 Kasım 2026 tarihli 97,96 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,94 (27 Kasım 2026), aynı dönemde 8 baz puan yükseldi. 10 yıllık ile 2 yıllık arasındaki fark 25 baz puan; getiri eğrisi pozitif eğimli.
+Brent petrol 24 Kasım 2026 itibarıyla 91,80 USD/varil seviyesinde. İzlenen 14 işlem gününde 10 Kasım 2026 tarihli 90,16 dolarlık dibi ile 5 Kasım 2026 tarihli 97,96 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,93 (30 Kasım 2026), aynı dönemde 5 baz puan yükseldi. 10 yıllık ile 2 yıllık arasındaki fark 19 baz puan; getiri eğrisi pozitif eğimli.
 
 ## Göstergeler
 
 | Gösterge | Son değer | Tarih | Dönem değişimi |
 |---|---|---|---|
 | Brent petrol | 91,80 USD/varil | 24 Kasım 2026 | %6,3 geriledi |
-| ABD efektif fed fonu oranı | %3,88 | 27 Kasım 2026 | yatay kaldı |
-| ABD 2 yıllık tahvil getirisi | %4,69 | 27 Kasım 2026 | 18 baz puan yükseldi |
-| ABD 10 yıllık tahvil getirisi | %4,94 | 27 Kasım 2026 | 8 baz puan yükseldi |
+| ABD efektif fed fonu oranı | %3,89 | 30 Kasım 2026 | 1 baz puan yükseldi |
+| ABD 2 yıllık tahvil getirisi | %4,74 | 30 Kasım 2026 | 18 baz puan yükseldi |
+| ABD 10 yıllık tahvil getirisi | %4,93 | 30 Kasım 2026 | 5 baz puan yükseldi |
 
 Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi tarihini taşır. Dönem değişimi, yukarıdaki pencerenin ilk gözlemine göre hesaplanmıştır.
 
@@ -40,7 +40,7 @@ Zirveden bugüne %6,3 geri çekilme var; son değer 91,80 dolar. **Bu hareketin 
 
 ## ABD faiz tarafı
 
-Efektif fed fonu faizi %3,88 (27 Kasım 2026); izlenen dönemde sabit kaldı. Piyasa tarafında 2 yıllık getiri %4,69, 10 yıllık %4,94. Dönem içinde 2 yıllık 18 baz puan yükseldi, 10 yıllık 8 baz puan yükseldi. Aradaki 25 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
+Efektif fed fonu faizi %3,89 (30 Kasım 2026); dönem içinde 1 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,74, 10 yıllık %4,93. Dönem içinde 2 yıllık 18 baz puan yükseldi, 10 yıllık 5 baz puan yükseldi. Aradaki 19 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
 
 ## Türkiye'ye hangi kanallardan geliyor
 
