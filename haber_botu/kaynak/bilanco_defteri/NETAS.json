@@ -1,6 +1,6 @@
 {
  "kod": "NETAS",
- "cekildi": "2026-11-24T18:00:22Z",
+ "cekildi": "2026-12-01T11:43:53Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,7 +12,7 @@
   "gelir": {
    "Revenue": 4769000000.0,
    "Gross Profit": 372360000.0,
-   "Operating Income": 154290000.0,
+   "Operating Income": 153850000.0,
    "Net Income": 8980000.0,
    "Net Cash (Debt)": -3200000000.0,
    "Operating Cash Flow": -458630000.0,
@@ -21,7 +21,7 @@
   "gelir_onceki": {
    "Revenue": 2817000000.0,
    "Gross Profit": 180230000.0,
-   "Operating Income": -15710000.0,
+   "Operating Income": -20770000.0,
    "Net Income": -151890000.0,
    "Net Cash (Debt)": -2610000000.0,
    "Operating Cash Flow": -45600000.0,
@@ -145,7 +145,8 @@
    "Net Income": 8980000.0,
    "Depreciation & Amortization": 63790000.0,
    "Operating Cash Flow": -458630000.0,
-   "Capital Expenditures": -1230000.0
+   "Capital Expenditures": -1230000.0,
+   "Cash Interest Paid": 85500000.0
   },
   "nakit_onceki": {
    "Net Income": -151890000.0,

@@ -986,6 +986,57 @@
    "ham": "",
    "an": "2026-12-01T05:27:48+00:00",
    "yakin": {}
+  },
+  {
+   "kod": "MNDRS",
+   "unvan": "MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-01T11:01:14+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "NTHOL",
+   "unvan": "NET HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-01T11:21:55+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ODINE",
+   "unvan": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "girdide olmayan sayi: 19, 24, 133.3, 1000",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %54,0 azaldıktan sonra brüt kâr negatif %30,6'ya gerileyerek brüt kâr marjının düşüşü, faaliyet kârının -%19,0 artması ve FAVÖK'ün -%1000 artmasıyla birlikte net kârın -%1700'ye çıkmasına yol açtı; aynı dönemde özkaynak %13,4 artıp özkaynak kârlılığı %7,2'den negatifleşirken, aktif toplamı %17,8 artarak cari oranı 1,82'ye (sektör medyanı 1,27) yükseltti. Net borçun -%24,0 iyileşmesi ve faaliyet nakit akışının -%133,3'e dönmesi, yatırım harcamasının -%41,3 azalmasıyla birlikte şirketin likidite ve borç yapısının sektörel medyanların üzerindeki seviyelere kaymasını sağladı.",
+   "an": "2026-12-01T11:47:39+00:00",
+   "yakin": {
+    "19": [
+     17.8,
+     20.3,
+     13.4
+    ],
+    "24": [
+     20.3,
+     17.8,
+     30.6
+    ],
+    "133.3": [
+     83.1,
+     54.0,
+     41.3
+    ],
+    "1000": [
+     83.1,
+     54.0,
+     41.3
+    ]
+   }
   }
  ]
 }

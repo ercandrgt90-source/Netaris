@@ -2,13 +2,13 @@
  "Bilişim": {
   "sektor": "Bilişim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 26,
+  "sirket_sayisi": 35,
   "medyan": {
-   "brut_marj": 19.876668781318507,
-   "net_marj": 0.5123175500962125,
-   "roe": 2.0728979297490437,
-   "cari_oran": 1.2586022045071332,
-   "borc_ozkaynak": -0.003878682768980737
+   "brut_marj": 20.3207100591716,
+   "net_marj": 0.5159069206413027,
+   "roe": 1.9786079836233368,
+   "cari_oran": 1.2677878395860285,
+   "borc_ozkaynak": 0.02768802854493861
   },
   "sirket": {
    "ALCTL": {
@@ -195,6 +195,69 @@
     "roe": 5.041060459101196,
     "cari_oran": 1.150817341862118,
     "borc_ozkaynak": -1.4306498545101842
+   },
+   "MIATK": {
+    "brut_marj": 71.12997553261323,
+    "net_marj": 28.840186190845618,
+    "roe": 1.9786079836233368,
+    "cari_oran": 1.9052757793764987,
+    "borc_ozkaynak": 0.1894575230296827
+   },
+   "MOBTL": {
+    "brut_marj": 10.624305709842258,
+    "net_marj": 0.24150188846922904,
+    "roe": 0.10582165109034268,
+    "cari_oran": 1.262679788039364,
+    "borc_ozkaynak": 0.2166082554517134
+   },
+   "NETCD": {
+    "brut_marj": 93.2304994787224,
+    "net_marj": 63.69301488010615,
+    "roe": 6.716891554222888,
+    "cari_oran": 9.830403629053045,
+    "borc_ozkaynak": -0.20952773613193404
+   },
+   "OBASE": {
+    "brut_marj": 18.916703918939053,
+    "net_marj": -2.4772761138429447,
+    "roe": -0.7818930041152263,
+    "cari_oran": 0.8401609529871783,
+    "borc_ozkaynak": 0.16857142857142857
+   },
+   "ODINE": {
+    "brut_marj": -30.583159629647582,
+    "net_marj": -83.07722138736729,
+    "roe": -7.216,
+    "cari_oran": 1.823761253072325,
+    "borc_ozkaynak": -0.21353263157894736
+   },
+   "PENTA": {
+    "brut_marj": 7.255790347882256,
+    "net_marj": 1.0154101688659223,
+    "roe": 2.19509275882705,
+    "cari_oran": 1.3201286361643034,
+    "borc_ozkaynak": 0.29682824655894674
+   },
+   "REEDR": {
+    "brut_marj": 42.28294362878376,
+    "net_marj": -59.05836505347109,
+    "roe": -1.7961686879823597,
+    "cari_oran": 1.6057114228456915,
+    "borc_ozkaynak": 0.05162210584343991
+   },
+   "SMART": {
+    "brut_marj": 97.84939572358228,
+    "net_marj": 53.43662844747443,
+    "roe": 13.833935018050541,
+    "cari_oran": 0.6815446409696286,
+    "borc_ozkaynak": 0.17772964300040112
+   },
+   "SMRTG": {
+    "brut_marj": 24.71237919926369,
+    "net_marj": 0.8497468936953521,
+    "roe": 0.47793451533583536,
+    "cari_oran": 0.9946635495019313,
+    "borc_ozkaynak": 1.6711530995211596
    }
   },
   "atlanan": [
@@ -231,7 +294,16 @@
    "KRONT": "2026-09-30",
    "LINK": "2026-09-30",
    "LOGO": "2026-09-30",
-   "MCARD": "2026-09-30"
+   "MCARD": "2026-09-30",
+   "MIATK": "2026-09-30",
+   "MOBTL": "2026-09-30",
+   "NETCD": "2026-09-30",
+   "OBASE": "2026-09-30",
+   "ODINE": "2026-09-30",
+   "PENTA": "2026-09-30",
+   "REEDR": "2026-09-30",
+   "SMART": "2026-09-30",
+   "SMRTG": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -261,8 +333,17 @@
    "LINK",
    "LOGO",
    "MCARD",
+   "MIATK",
+   "MOBTL",
    "NETAS",
-   "PATEK"
+   "NETCD",
+   "OBASE",
+   "ODINE",
+   "PATEK",
+   "PENTA",
+   "REEDR",
+   "SMART",
+   "SMRTG"
   ],
   "mali": {
    "ARENA": 3
@@ -277,7 +358,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-29T03:40:12+00:00"
+  "tazelendi": "2026-12-01T11:44:25+00:00"
  },
  "Enerji": {
   "sektor": "Enerji",
@@ -607,10 +688,222 @@
   "atlanan": [
    [
     "MARKA",
+    "eksik: hasilat"
+   ],
+   [
+    "AVTUR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BRKVY",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "BULGS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "COSMO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "CRDFA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DCTTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "DSTKF",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ETYAT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EUHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EUKYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "EUYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GARAN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GARFA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GEDIK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GLBMD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GLCVY",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GLRYH",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GOZDE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "GRNYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HALKB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HDFGS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HEDEF",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "HUBVC",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ICBCT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "INFO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "INVEO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "INVES",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "ISBTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ISFIN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ISMEN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KLNMA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KTLEV",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LIDFA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "METRO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MTRKS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MTRYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OSMEN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OSTIM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OTTO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OYAYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OYYAT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PRDGS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "QNBFK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "QNBTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "RAYSG",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SAHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SEKFK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SKBNK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SKYMD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SMRVA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TERA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TSKB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TURSG",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VKFYO",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -675,45 +968,7 @@
    "ANHYT",
    "ANSGR",
    "ATLAS",
-   "AVHOL",
-   "AVTUR",
-   "BRKVY",
-   "BULGS",
-   "COSMO",
-   "CRDFA",
-   "DCTTR",
-   "DSTKF",
-   "ETYAT",
-   "EUHOL",
-   "EUKYO",
-   "EUYO",
-   "GARAN",
-   "GARFA",
-   "GEDIK",
-   "GLBMD",
-   "GLCVY",
-   "GLRYH",
-   "GOZDE",
-   "GRNYO",
-   "HALKB",
-   "HDFGS",
-   "HEDEF",
-   "HUBVC",
-   "ICBCT",
-   "INFO",
-   "INVEO",
-   "INVES",
-   "ISFIN",
-   "ISMEN",
-   "KLNMA",
-   "KTLEV",
-   "LIDFA",
-   "PRDGS",
-   "SAHOL",
-   "TERA",
-   "TSKB",
-   "TURSG",
-   "VKFYO"
+   "AVHOL"
   ],
   "mali": {},
   "donem_gruplari": {
@@ -734,7 +989,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-29T03:54:30+00:00"
+  "tazelendi": "2026-12-01T11:47:02+00:00"
  },
  "Gayrimenkul": {
   "sektor": "Gayrimenkul",
