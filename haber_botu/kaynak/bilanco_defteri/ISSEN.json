@@ -1,6 +1,6 @@
 {
  "kod": "ISSEN",
- "cekildi": "2026-11-25T05:02:25Z",
+ "cekildi": "2026-12-01T05:02:48Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,13 +19,13 @@
    "Capital Expenditures": -341140000.0
   },
   "gelir_onceki": {
-   "Revenue": 1151000000.0,
-   "Gross Profit": 334540000.0,
-   "Operating Income": 344570000.0,
-   "Net Income": -140840000.0,
+   "Revenue": 1493000000.0,
+   "Gross Profit": 434010000.0,
+   "Operating Income": 447020000.0,
+   "Net Income": -182720000.0,
    "Net Cash (Debt)": -2528000000.0,
-   "Operating Cash Flow": -187770000.0,
-   "Capital Expenditures": -181690000.0
+   "Operating Cash Flow": -508790000.0,
+   "Capital Expenditures": -230810000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 1374000000.0,
    "Gross Profit": 199150000.0,
-   "Operating Income": 321880000.0,
+   "Operating Income": -10970000.0,
    "Net Income": 166260000.0,
    "Net Cash (Debt)": -3596000000.0,
    "Operating Cash Flow": 230620000.0,
@@ -143,16 +143,16 @@
   },
   "nakit": {
    "Net Income": -113340000.0,
-   "Depreciation & Amortization": 117900000.0,
+   "Depreciation & Amortization": 99500000.0,
    "Operating Cash Flow": -665930000.0,
-   "Capital Expenditures": -341140000.0
+   "Capital Expenditures": -341140000.0,
+   "Cash Interest Paid": 47080000.0
   },
   "nakit_onceki": {
-   "Net Income": -193690000.0,
-   "Depreciation & Amortization": 21250000.0,
-   "Operating Cash Flow": -187770000.0,
-   "Capital Expenditures": -181690000.0,
-   "Cash Interest Paid": 137410000.0
+   "Net Income": -234530000.0,
+   "Depreciation & Amortization": 80740000.0,
+   "Operating Cash Flow": -508790000.0,
+   "Capital Expenditures": -230810000.0
   },
   "nakit_g1": {
    "Net Income": 155210000.0,

@@ -966,6 +966,26 @@
    "ham": "",
    "an": "2026-11-30T19:54:28+00:00",
    "yakin": {}
+  },
+  {
+   "kod": "MNDRS",
+   "unvan": "MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-01T05:07:06+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "NTHOL",
+   "unvan": "NET HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-01T05:27:48+00:00",
+   "yakin": {}
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "kod": "ENSRI",
- "cekildi": "2026-11-25T04:59:35Z",
+ "cekildi": "2026-12-01T05:01:26Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,13 +19,13 @@
    "Capital Expenditures": -87500000.0
   },
   "gelir_onceki": {
-   "Revenue": 120070000.0,
-   "Gross Profit": 12430000.0,
-   "Operating Income": -13140000.0,
-   "Net Income": -3210000.0,
+   "Revenue": 155770000.0,
+   "Gross Profit": 16129999.999999998,
+   "Operating Income": -17050000.0,
+   "Net Income": -4170000.0,
    "Net Cash (Debt)": -361130000.0,
-   "Operating Cash Flow": 130220000.0,
-   "Capital Expenditures": -2230000.0
+   "Operating Cash Flow": 173280000.0,
+   "Capital Expenditures": -2860000.0
   },
   "_donem": {
    "gelir": [
@@ -138,10 +138,10 @@
    "Capital Expenditures": -87500000.0
   },
   "nakit_onceki": {
-   "Net Income": -5630000.0,
-   "Depreciation & Amortization": 14760000.0,
-   "Operating Cash Flow": 130220000.0,
-   "Capital Expenditures": -2230000.0
+   "Net Income": -6540000.0,
+   "Depreciation & Amortization": 18620000.0,
+   "Operating Cash Flow": 173280000.0,
+   "Capital Expenditures": -2860000.0
   },
   "nakit_g1": {
    "Net Income": 7450000.0,

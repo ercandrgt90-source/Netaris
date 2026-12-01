@@ -1,6 +1,6 @@
 {
  "kod": "PKENT",
- "cekildi": "2026-11-25T05:05:20Z",
+ "cekildi": "2026-12-01T05:04:35Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -32,9 +32,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -130,35 +127,6 @@
    "Total Liabilities & Equity": 2088000000.0,
    "Net Cash (Debt)": 405020000.0,
    "Working Capital": 466460000.0
-  },
-  "nakit": {
-   "Net Income": 462450000.0,
-   "Depreciation & Amortization": 27820000.0,
-   "Operating Cash Flow": 87260000.0,
-   "Capital Expenditures": -103840000.0
-  },
-  "nakit_onceki": {
-   "Net Income": 348040000.0,
-   "Operating Cash Flow": 144020000.0,
-   "Capital Expenditures": -98830000.0
-  },
-  "nakit_g1": {
-   "Net Income": -62200000.0,
-   "Depreciation & Amortization": 26390000.0,
-   "Operating Cash Flow": -81030000.0,
-   "Capital Expenditures": 21600000.0
-  },
-  "nakit_g2": {
-   "Net Income": -139120000.0,
-   "Depreciation & Amortization": 33040000.0,
-   "Operating Cash Flow": 75980000.0,
-   "Capital Expenditures": -21600000.0
-  },
-  "nakit_g3": {
-   "Net Income": 3800000.0,
-   "Depreciation & Amortization": 10370000.0,
-   "Operating Cash Flow": 223280000.0,
-   "Capital Expenditures": -274810000.0
   }
  }
 }

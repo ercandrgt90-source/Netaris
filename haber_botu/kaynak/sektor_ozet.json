@@ -4208,21 +4208,21 @@
  "İsteğe bağlı tüketim": {
   "sektor": "İsteğe bağlı tüketim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 73,
+  "sirket_sayisi": 77,
   "medyan": {
    "brut_marj": 16.911461766644695,
-   "net_marj": -1.6968302553462478,
-   "roe": -0.3034533431300514,
+   "net_marj": -2.1286300745020528,
+   "roe": -0.4060475161987041,
    "cari_oran": 1.3164404223227752,
-   "borc_ozkaynak": 0.1971569634514066
+   "borc_ozkaynak": 0.18972797401542835
   },
   "sirket": {
    "AKSA": {
-    "brut_marj": 13.458783878668726,
-    "net_marj": 7.1113607639376495,
-    "roe": 6.3476146305999155,
+    "brut_marj": 10.65377374636317,
+    "net_marj": 3.143847338695875,
+    "roe": 0.9210308606382712,
     "cari_oran": 0.9546041383160613,
-    "borc_ozkaynak": 0.5731153952217404
+    "borc_ozkaynak": 0.5729900473814836
    },
    "ARCLK": {
     "brut_marj": 28.971814669036434,
@@ -4339,7 +4339,7 @@
     "net_marj": -8.70773506252895,
     "roe": -0.4060475161987041,
     "cari_oran": 0.6454081632653061,
-    "borc_ozkaynak": 0.42116630669546434
+    "borc_ozkaynak": 0.42044636429085674
    },
    "BRMEN": {
     "brut_marj": 46.84563758389262,
@@ -4641,7 +4641,7 @@
     "borc_ozkaynak": 0.6145372740671786
    },
    "MARTI": {
-    "brut_marj": 50.69200000000001,
+    "brut_marj": 50.656800000000004,
     "net_marj": -14.8912,
     "roe": -1.0104771727919224,
     "cari_oran": 0.14170915619389587,
@@ -4744,6 +4744,34 @@
     "roe": -0.11241140596670512,
     "cari_oran": 0.5429413819317458,
     "borc_ozkaynak": 0.0833558595681556
+   },
+   "MNDRS": {
+    "brut_marj": 8.661961083555894,
+    "net_marj": -3.8904998092331176,
+    "roe": -0.5464630225080386,
+    "cari_oran": 1.9062181447502549,
+    "borc_ozkaynak": 0.06495176848874598
+   },
+   "NTHOL": {
+    "brut_marj": 15.075707702435814,
+    "net_marj": -7.8446346280447665,
+    "roe": -0.6060421116875191,
+    "cari_oran": 0.7629454617050601,
+    "borc_ozkaynak": 0.09195402298850575
+   },
+   "OTKAR": {
+    "brut_marj": 17.942583732057415,
+    "net_marj": -14.151080179788314,
+    "roe": -54.61667599328484,
+    "cari_oran": 1.052178965717606,
+    "borc_ozkaynak": 14.553441522104086
+   },
+   "OZRDN": {
+    "brut_marj": 63.56297093649085,
+    "net_marj": -0.08317839318915746,
+    "roe": -0.0674844190385455,
+    "cari_oran": 1.3549280409516218,
+    "borc_ozkaynak": 0.028780119884085586
    }
   },
   "atlanan": [
@@ -4764,11 +4792,71 @@
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
-    "KAPLM",
+    "BIGCH",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "KARTN",
+    "MERIT",
+    "eksik: stoklar"
+   ],
+   [
+    "RODRG",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "RUBNS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SAFKR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SANKO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SASA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SEKUR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SILVR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SKTAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SUNTK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SUWEN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TABGD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TOASO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VESBE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VESTL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YATAS",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -4849,7 +4937,11 @@
    "KSTUR": "2026-06-30",
    "KUTPO": "2026-09-30",
    "LUKSK": "2026-09-30",
-   "MAALT": "2026-09-30"
+   "MAALT": "2026-09-30",
+   "MNDRS": "2026-09-30",
+   "NTHOL": "2026-09-30",
+   "OTKAR": "2026-09-30",
+   "OZRDN": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -4865,7 +4957,6 @@
    "BARMA",
    "BAYRK",
    "BFREN",
-   "BIGCH",
    "BIZIM",
    "BLCYT",
    "BNTAS",
@@ -4902,6 +4993,8 @@
    "ISBIR",
    "ISSEN",
    "JANTS",
+   "KAPLM",
+   "KARTN",
    "KLSYN",
    "KORDS",
    "KOTON",
@@ -4912,22 +5005,13 @@
    "MAALT",
    "MARTI",
    "MAVI",
+   "MNDRS",
    "MNDTR",
+   "NTHOL",
+   "OTKAR",
+   "OZRDN",
    "PARSN",
-   "PKENT",
-   "RODRG",
-   "RUBNS",
-   "SAFKR",
-   "SANKO",
-   "SASA",
-   "SKTAS",
-   "SUNTK",
-   "SUWEN",
-   "TABGD",
-   "TOASO",
-   "VESBE",
-   "VESTL",
-   "YATAS"
+   "PKENT"
   ],
   "mali": {
    "MAVI": 1,
@@ -4952,6 +5036,6 @@
     ]
    }
   },
-  "tazelendi": "2026-11-29T03:37:52+00:00"
+  "tazelendi": "2026-12-01T05:06:23+00:00"
  }
 }

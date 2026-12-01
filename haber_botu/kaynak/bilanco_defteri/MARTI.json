@@ -1,6 +1,6 @@
 {
  "kod": "MARTI",
- "cekildi": "2026-11-25T05:04:27Z",
+ "cekildi": "2026-12-01T05:03:42Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -11,8 +11,8 @@
   },
   "gelir": {
    "Revenue": 1250000000.0,
-   "Gross Profit": 633650000.0,
-   "Operating Income": 234850000.0,
+   "Gross Profit": 633210000.0,
+   "Operating Income": 360970000.0,
    "Net Income": -186140000.0,
    "Net Cash (Debt)": -5160000000.0,
    "Operating Cash Flow": 351340000.0,
@@ -20,8 +20,8 @@
   },
   "gelir_onceki": {
    "Revenue": 947580000.0,
-   "Gross Profit": 478290000.0,
-   "Operating Income": 223490000.0,
+   "Gross Profit": 477790000.0,
+   "Operating Income": 200690000.0,
    "Net Income": 60400000.0,
    "Net Cash (Debt)": -5047000000.0,
    "Operating Cash Flow": -51620000.0,
@@ -145,7 +145,8 @@
    "Net Income": -186140000.0,
    "Depreciation & Amortization": 114320000.0,
    "Operating Cash Flow": 351340000.0,
-   "Capital Expenditures": -29570000.0
+   "Capital Expenditures": -29570000.0,
+   "Cash Interest Paid": 272690000.0
   },
   "nakit_onceki": {
    "Net Income": 60400000.0,
