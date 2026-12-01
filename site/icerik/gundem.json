@@ -30,7 +30,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 20,
+  "yorumlanan": 21,
   "haberler": [
     {
       "baslik": "Piero Cipollone: The Banker ile Röportaj",
@@ -180,10 +180,10 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "The danger of waiting for certainty",
+      "baslik": "Kesinlik beklemenin tehlikesi",
       "baslik_kaynak": "The danger of waiting for certainty",
       "ozet": "Speech by Nikhil Rathi, FCA chief executive at the Defence Investment Summit. In March 1939, Sir John Anderson, the Scottish civil servant and MP dubbed the 'Home Front Prime Minister', addressed Parliament.He issued a stark warning: across industry, defence precautions were being implemented too slowly.Because…",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -222,10 +222,10 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge",
+      "baslik": "Büyükelçi Greer, İleri Robotik Tesislerini Gezmek ve Cambridge'de Öğrenciler ve Öğretim Üyeleri ile Bir Araya Gelmek Üzere Boston'a Gidecek",
       "baslik_kaynak": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge",
       "ozet": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge myarbrough Tue, 12/01/2026 - 12:06 WASHINGTON — This week, Ambassador Jamieson Greer travels to Boston, Massachusetts to tour leading robotics and advanced manufacturing sites, ranging from…",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -285,10 +285,36 @@
       "foto_atif": "WClarke · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Google is introducing our new open model CellGemma. $GOOGL",
+      "baslik": "Trump'ın Azerbaycan Cumhurbaşkanı ile İmza Töreni - CANLI İZLE",
+      "baslik_kaynak": "Trump Signing Ceremony with Azerbaijan Pres. - WATCH LIVE",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9874982/Trump-Signing-Ceremony-with-Azerbaijan-Pres---WATCH-LIVE.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
+    {
+      "baslik": "Google, yeni açık kaynaklı modelimiz CellGemma'yı tanıtıyor. $GOOGL",
       "baslik_kaynak": "Google is introducing our new open model CellGemma. $GOOGL",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -306,10 +332,10 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Trump, asked about China's recent space weapons test on Tuesday morning: The US is leading in space",
+      "baslik": "Salı sabahı Çin'in yakın zamanda yaptığı uzay silahı denemesi hakkında soru yöneltilen Trump: ABD uzayda lider konumda",
       "baslik_kaynak": "Trump, asked about China's recent space weapons test on Tuesday morning: The US is leading in space.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -332,10 +358,10 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Google's Vahdat: We feel good about 2026; we're now making decisions for 2028 and 2029. $GOOGL",
+      "baslik": "Google'dan Vahdat: 2026 için kendimizi iyi hissediyoruz; şu anda 2028 ve 2029 için kararlar alıyoruz. $GOOGL",
       "baslik_kaynak": "Google's Vahdat: We feel good about 2026; we're now making decisions for 2028 and 2029. $GOOGL",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -353,10 +379,10 @@
       "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Google's Vahdat: On hacks, cybersecurity massive opportunity for al to protect software. $GOOGL",
+      "baslik": "Google'dan Vahdat: Siber güvenlik, yazılımları korumak için yapay zekâya büyük bir fırsat sunuyor. $GOOGL",
       "baslik_kaynak": "Google's Vahdat: On hacks, cybersecurity massive opportunity for al to protect software. $GOOGL",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -374,10 +400,10 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "CoreWeave CFO: Based on the current business trajectory we expect to be adjusted net income positive in the first half of 2028 as well as for full year 2028 $CRWV",
+      "baslik": "CoreWeave CFO'su: Mevcut iş seyri temelinde, 2028'in ilk yarısında ve 2028 yılının tamamında düzeltilmiş net kârın pozitif olmasını bekliyoruz $CRWV",
       "baslik_kaynak": "CoreWeave CFO: Based on the current business trajectory we expect to be adjusted net income positive in the first half of 2028 as well as for full year 2028 $CRWV",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -395,10 +421,10 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Google chief technologist for AI infrastructure Vahdat: Continuing to invest at the highest levels $GOOGL",
+      "baslik": "Google'ın yapay zeka altyapısı baş teknoloji uzmanı Vahdat: En üst düzeyde yatırım yapmaya devam ediyoruz $GOOGL",
       "baslik_kaynak": "Google chief technologist for AI infrastructure Vahdat: Continuing to invest at the highest levels $GOOGL",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -416,10 +442,10 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "China tested new space weapon in earth's orbit in October - Four Sources",
+      "baslik": "Çin, Ekim ayında Dünya yörüngesinde yeni bir uzay silahını test etti - Dört Kaynak",
       "baslik_kaynak": "China tested new space weapon in earth's orbit in October - Four Sources.",
       "ozet": "China reportedly tested a space-based weapon in late October, alarming US officials as competition between China, the US and Russia over military capabilities in space intensifies.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -437,10 +463,10 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "CoreWeave CFO: We do not supply compute power to Chinese customers, so the remote access security act has no impact on our business. $CRWV",
+      "baslik": "CoreWeave CFO'su: Çinli müşterilere bilgi işlem gücü sağlamıyoruz, bu nedenle Uzaktan Erişim Güvenliği Yasası'nın işimiz üzerinde hiçbir etkisi yok. $CRWV",
       "baslik_kaynak": "CoreWeave CFO: We do not supply compute power to Chinese customers, so the remote access security act has no impact on our business. $CRWV",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -458,10 +484,10 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "CoreWeave CFO: We feel very comfortable that we have no material risks for 2027 for our data center plans - UBS Conference $CRWV",
+      "baslik": "CoreWeave CFO'su: 2027 yılı için veri merkezi planlarımızda önemli bir risk olmadığını düşünmek bizi son derece rahatlatıyor - UBS Konferansı $CRWV",
       "baslik_kaynak": "CoreWeave CFO: We feel very comfortable that we have no material risks for 2027 for our data center plans - UBS Conference $CRWV",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -479,10 +505,10 @@
       "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Trump: We have to let Huang get back to business after the interviews with lawmakers. $NVDA",
+      "baslik": "Trump: Huang'ın milletvekilleriyle görüşmelerden sonra işine dönmesine izin vermemiz gerekiyor. $NVDA",
       "baslik_kaynak": "Trump: We have to let Huang get back to business after the interviews with lawmakers. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -505,10 +531,10 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Trump on Huang: I didn't want anyone else getting him $NVDA",
+      "baslik": "Trump, Huang hakkında: Başka kimsenin ona para kazandırmasını istemedim $NVDA",
       "baslik_kaynak": "Trump on Huang: I didn't want anyone else getting him $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -531,10 +557,10 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Trump on NVIDIA intervention: We stopped a market collapse. $NVDA",
+      "baslik": "Trump, NVIDIA müdahalesi hakkında: Bir piyasa çöküşünü durdurduk. $NVDA",
       "baslik_kaynak": "Trump on NVIDIA intervention: We stopped a market collapse. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -557,10 +583,10 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "Trump: Huang wants to be able to sell to China. $NVDA",
+      "baslik": "Trump: Huang, Çin'e satış yapabilmek istiyor. $NVDA",
       "baslik_kaynak": "Trump: Huang wants to be able to sell to China. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -583,10 +609,10 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "Trump: Huang told me has two 'unbelievable' chips coming $NVDA",
+      "baslik": "Trump: Huang bana $NVDA'nın iki \"inanılmaz\" çipinin piyasaya sürüleceğini söyledi",
       "baslik_kaynak": "Trump: Huang told me has two 'unbelievable' chips coming $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -609,10 +635,10 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "Trump: I think it's big statement that NVIDIA's Huang didn't think that Alice Huang was a spy. $NVDA",
+      "baslik": "Trump: Bence NVIDIA'dan Huang'ın Alice Huang'ın bir casus olduğunu düşünmemesi önemli bir açıklama. $NVDA",
       "baslik_kaynak": "Trump: I think it's big statement that NVIDIA's Huang didn't think that Alice Huang was a spy. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -635,10 +661,10 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Trump: Israel's opposition leader called, we had good conversation. He has similar attitude on Iran as Netanyahu, we're all on same wavelength",
+      "baslik": "Trump: İsrail muhalefet lideri aradı, iyi bir sohbetimiz oldu. İran konusunda Netanyahu ile benzer bir tutuma sahip, hepimiz aynı çizgideyiz",
       "baslik_kaynak": "Trump: Israel's opposition leader called, we had good conversation. He has similar attitude on Iran as Netanyahu, we're all on same wavelength.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -661,10 +687,10 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "OpenAI and AWS expand partnership $AMZN",
+      "baslik": "OpenAI ve AWS ortaklıklarını genişletiyor $AMZN",
       "baslik_kaynak": "OpenAI and AWS expand partnership $AMZN",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -682,10 +708,10 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Trump touts tariffs on Chinese-made furniture",
+      "baslik": "Trump, Çin yapımı mobilyalara gümrük vergisi uygulanmasını savunuyor",
       "baslik_kaynak": "Trump touts tariffs on Chinese-made furniture.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1618,27 +1644,6 @@
       "foto_atif": "Nathan.cima · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Batılı müttefikler, Rusya'nın gölge filo tankerlerine yapılan denetim ve aramaların artırılmasını değerlendirecek - Bakanlar toplantısı öncesinde hazırlanan konsept belgesi",
-      "baslik_kaynak": "Western allies to weigh increasing boardings and inspections of Russian shadow fleet tankers - Concept paper ahead of Ministerial meeting",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9874694/Western-allies-to-weigh-increasing-boardings-and-inspections-of-Russian-shadow-fleet-tankers---Concept-paper-ahead-of-Ministerial-meeting.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Uphold, Avrupa'da tokenleştirilmiş menkul kıymetleri genişletmek için Almanya'nın DLT Finance şirketini satın aldı",
       "baslik_kaynak": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
       "ozet": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
@@ -1933,10 +1938,10 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
-      "baslik": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "baslik": "İran saldırısı korkularının petrolü 2 haftanın en yüksek seviyesine çıkarmasıyla Bitcoin 61,4 bin dolarda kaldı",
       "baslik_kaynak": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
       "ozet": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -2143,31 +2148,10 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "Kripto borsaları, soğuk depolama dışında 13,9 milyar dolar değerinde Bitcoin tutuyor: CryptoQuant",
-      "baslik_kaynak": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "ozet": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
-      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
-    },
-    {
-      "baslik": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "baslik": "Anthropic'in Kriptografi Alanındaki Çığır Açan Buluşunun Gerçek Hayattan Çok Teori Olduğu Ortaya Çıktı",
       "baslik_kaynak": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
       "ozet": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -2267,6 +2251,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
       "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Las Vegas'lı Adam, Sahte Yapay Zekâ Kripto Madenciliği Üzerine Kurduğu 24 Milyon Dolarlık Saadet Zinciri Nedeniyle 12 Yıl Hapis Cezasına Çarptırıldı",
+      "baslik_kaynak": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "ozet": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-01",
+      "tarih_gorunur": "1 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
+      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
       "baslik": "Aylık Para ve Banka İstatistikleri ve Parasal Gelişmeler (Ekim 2026)",
@@ -2521,10 +2526,10 @@
       "foto_atif": "Gazouya-japan · CC-BY-SA-4.0"
     },
     {
-      "baslik": "WTO members congratulate Lao PDR on graduating from LDC status",
+      "baslik": "DTÖ üyeleri, Laos Demokratik Halk Cumhuriyeti'ni EKG statüsünden çıkması münasebetiyle tebrik etti",
       "baslik_kaynak": "WTO members congratulate Lao PDR on graduating from LDC status",
       "ozet": "At a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People's Democratic Republic (Lao PDR) on graduating from least developed country (LDC) status on 24 November.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
