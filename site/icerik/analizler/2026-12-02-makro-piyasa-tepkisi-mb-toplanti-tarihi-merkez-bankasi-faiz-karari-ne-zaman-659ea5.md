@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-mb-toplanti-tarihi-merkez-bankasi-faiz-karari-ne-zaman-659ea5-2026-12-02
 baslik: MB toplantı tarihi... Merkez Bankası faiz kararı ne zaman açıklanacak? Faizler düşer mi?
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,50 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,16 yükseldi.
 sirket: Piyasa tepkisi: MB toplantı tarihi... Merkez Bankası faiz kararı ne zaman açıklanacak? Faizler düşer mi?
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,06 (son 3624,05).
-- **Bitcoin** 1 saat içinde geriledi: -%0,50 (son 59600,00).
+- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3630,46).
+- **Bitcoin** 1 saat içinde geriledi: -%0,09 (son 59576,40).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
@@ -38,7 +38,7 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-02 — İsviçre'de enflasyon geriledi: Merkez Bankasının faiz kararı için beklentiler… (BTC -%0,5, XAU -%0,1)
+- 2026-12-02 — İsviçre'de enflasyon geriledi: Merkez Bankasının faiz kararı için beklentiler… (BTC -%0,1, XAU +%0,2)
 - 2026-12-02 — Fed faiz kararı bu ay ne zaman, hangi gün yapılacak? Fed faiz artıracak mı? (BTC +%0,7, XAU +%0,2)
 - 2026-12-02 — Dolar güçlü ABD verileriyle 21 ayın zirvesinde: Gözler Fed'in faiz kararında (BTC -%0,4, XAU -%0,3)
 - 2026-12-01 — Merkez bankaları yılın son faiz kararına hazırlanıyor (BTC -%0,2, XAU +%0,2)

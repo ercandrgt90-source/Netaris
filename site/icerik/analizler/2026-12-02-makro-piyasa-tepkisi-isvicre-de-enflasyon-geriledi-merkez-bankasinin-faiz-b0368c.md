@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-isvicre-de-enflasyon-geriledi-merkez-bankasinin-faiz-b0368c-2026-12-02
 baslik: İsviçre'de enflasyon geriledi: Merkez Bankasının faiz kararı için beklentiler netleşiyor
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,50 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,16 yükseldi.
 sirket: Piyasa tepkisi: İsviçre'de enflasyon geriledi: Merkez Bankasının faiz kararı için beklentiler netleşiyor
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,06 (son 3624,05).
-- **Bitcoin** 1 saat içinde geriledi: -%0,50 (son 59600,00).
+- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3630,46).
+- **Bitcoin** 1 saat içinde geriledi: -%0,09 (son 59576,40).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
