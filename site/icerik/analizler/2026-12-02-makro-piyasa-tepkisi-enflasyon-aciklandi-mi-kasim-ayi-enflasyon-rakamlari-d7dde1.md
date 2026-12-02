@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-enflasyon-aciklandi-mi-kasim-ayi-enflasyon-rakamlari-d7dde1-2026-12-02
 baslik: Enflasyon açıklandı mı? Kasım ayı enflasyon rakamları-oranları ne zaman, saat kaçta açıklanacak?
-ozet: Enflasyon verisi. Altın 1 saat içinde +%0,27 yükseldi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde -%0,18 geriledi.
 sirket: Piyasa tepkisi: Enflasyon açıklandı mı? Kasım ayı enflasyon rakamları-oranları ne zaman, saat kaçta açıklanacak?
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,27 (son 3611,06).
-- **Bitcoin** 1 saat içinde geriledi: -%0,09 (son 59789,90).
+- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3605,49).
+- **Bitcoin** 1 saat içinde geriledi: -%0,18 (son 59650,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

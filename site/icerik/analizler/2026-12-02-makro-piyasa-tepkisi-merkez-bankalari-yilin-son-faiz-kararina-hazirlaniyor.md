@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-merkez-bankalari-yilin-son-faiz-kararina-hazirlaniyor-2026-12-02
 baslik: Merkez bankaları yılın son faiz kararına hazırlanıyor
-ozet: Faiz kararı. Altın 1 saat içinde +%0,27 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,18 geriledi.
 sirket: Piyasa tepkisi: Merkez bankaları yılın son faiz kararına hazırlanıyor
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: TRT Haber.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,27 (son 3611,06).
-- **Bitcoin** 1 saat içinde geriledi: -%0,09 (son 59791,90).
+- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3605,49).
+- **Bitcoin** 1 saat içinde geriledi: -%0,18 (son 59650,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

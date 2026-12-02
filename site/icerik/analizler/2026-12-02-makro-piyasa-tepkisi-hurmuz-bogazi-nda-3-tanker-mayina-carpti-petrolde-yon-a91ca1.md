@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-bogazi-nda-3-tanker-mayina-carpti-petrolde-yon-a91ca1-2026-12-02
 baslik: Hürmüz Boğazı'nda 3 tanker mayına çarptı: Petrolde yön yukarı çıktı! İşte son durum
-ozet: Jeopolitik gelişme. Altın 1 saat içinde +%0,27 yükseldi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,18 geriledi.
 sirket: Piyasa tepkisi: Hürmüz Boğazı'nda 3 tanker mayına çarptı: Petrolde yön yukarı çıktı! İşte son durum
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomist.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,27 (son 3611,06).
-- **Bitcoin** 1 saat içinde geriledi: -%0,09 (son 59791,90).
+- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3605,49).
+- **Bitcoin** 1 saat içinde geriledi: -%0,18 (son 59650,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
