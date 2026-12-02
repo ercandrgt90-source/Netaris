@@ -75,19 +75,11 @@ Hasılatın %32,3 düşmesiyle brüt kâr negatiften -%18,7'ye gerileyerek brüt
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
-## Sektör içindeki konum
+## Sektör karşılaştırması bu dönem yapılmadı
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Gayrimenkul sektöründe **aynı dönemi bildiren** en az 3 şirket yok, bu yüzden sektör medyanı üretilmedi ve karşılaştırma tablosu yazılmadı. İki şirketin ortasını "sektör medyanı" diye sunmak, ölçülmemiş bir şeyi ölçülmüş gibi göstermek olurdu.
 
-| Oran | Şirket | Sektör medyanı |
-| --- | ---: | ---: |
-| Brüt kâr marjı | -%18,7 | %13,8 |
-| Net kâr marjı | -%4439,4 | -%434,2 |
-| Özkaynak kârlılığı | -%61,4 | -%3,2 |
-| Cari oran | 1,39 | 1,23 |
-| Borç / özkaynak | 0,02 | 0,02 |
-
-*Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
+Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin kendi geçmişine dayanıyor; onlar için kıyas kümesi gerekmiyor.
 
 ## Öne çıkan ölçümler
 
@@ -98,7 +90,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 3 şirketi
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%32,3 geriledi.
-- Özkaynak kârlılığı -%61,4; sektör medyanı -%3,2.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
