@@ -21,15 +21,15 @@ sayimlar: 4|yorumlanan gösterge;56|gözlem noktası;14|işlem günü penceresi;
 
 ## Özet
 
-Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 27 Kasım 2026 tarihli 99,91 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,93 (30 Kasım 2026), aynı dönemde 5 baz puan yükseldi. 10 yıllık ile 2 yıllık arasındaki fark 19 baz puan; getiri eğrisi pozitif eğimli.
+Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 27 Kasım 2026 tarihli 99,91 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %4,93 (30 Kasım 2026), aynı dönemde 5 baz puan yükseldi. 10 yıllık ile 2 yıllık arasındaki fark 9 baz puan; getiri eğrisi pozitif eğimli.
 
 ## Göstergeler
 
 | Gösterge | Son değer | Tarih | Dönem değişimi |
 |---|---|---|---|
 | Brent petrol | 98,28 USD/varil | 1 Aralık 2026 | %3,0 yükseldi |
-| ABD efektif fed fonu oranı | %3,89 | 30 Kasım 2026 | 1 baz puan yükseldi |
-| ABD 2 yıllık tahvil getirisi | %4,74 | 30 Kasım 2026 | 18 baz puan yükseldi |
+| ABD efektif fed fonu oranı | %3,89 | 1 Aralık 2026 | 1 baz puan yükseldi |
+| ABD 2 yıllık tahvil getirisi | %4,84 | 1 Aralık 2026 | 11 baz puan yükseldi |
 | ABD 10 yıllık tahvil getirisi | %4,93 | 30 Kasım 2026 | 5 baz puan yükseldi |
 
 Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi tarihini taşır. Dönem değişimi, yukarıdaki pencerenin ilk gözlemine göre hesaplanmıştır.
@@ -40,7 +40,7 @@ Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi t
 
 ## ABD faiz tarafı
 
-Efektif fed fonu faizi %3,89 (30 Kasım 2026); dönem içinde 1 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,74, 10 yıllık %4,93. Dönem içinde 2 yıllık 18 baz puan yükseldi, 10 yıllık 5 baz puan yükseldi. Aradaki 19 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
+Efektif fed fonu faizi %3,89 (1 Aralık 2026); dönem içinde 1 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,84, 10 yıllık %4,93. Dönem içinde 2 yıllık 11 baz puan yükseldi, 10 yıllık 5 baz puan yükseldi. Aradaki 9 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
 
 ## Türkiye'ye hangi kanallardan geliyor
 
