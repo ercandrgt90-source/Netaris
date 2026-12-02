@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-faiz-karari-bu-ay-ne-zaman-hangi-gun-yapilacak-fed-4951c7-2026-12-02
 baslik: Fed faiz kararı bu ay ne zaman, hangi gün yapılacak? Fed faiz artıracak mı?
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,46 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,69 yükseldi.
 sirket: Piyasa tepkisi: Fed faiz kararı bu ay ne zaman, hangi gün yapılacak? Fed faiz artıracak mı?
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,09 (son 3610,32).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,46 (son 60091,00).
+- **Altın** 1 saat içinde yükseldi: +%0,18 (son 3615,88).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,69 (son 60210,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
