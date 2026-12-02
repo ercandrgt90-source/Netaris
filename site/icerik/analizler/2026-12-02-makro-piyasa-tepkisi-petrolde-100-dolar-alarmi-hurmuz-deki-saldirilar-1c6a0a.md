@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-petrolde-100-dolar-alarmi-hurmuz-deki-saldirilar-1c6a0a-2026-12-02
 baslik: Petrolde 100 dolar alarmı: Hürmüz'deki saldırılar fiyatları ateşledi
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,34 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,37 geriledi.
 sirket: Piyasa tepkisi: Petrolde 100 dolar alarmı: Hürmüz'deki saldırılar fiyatları ateşledi
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,07 (son 3607,78).
-- **Bitcoin** 1 saat içinde geriledi: -%0,34 (son 59966,50).
+- **Altın** 1 saat içinde geriledi: -%0,29 (son 3595,06).
+- **Bitcoin** 1 saat içinde geriledi: -%0,37 (son 59849,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

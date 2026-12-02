@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-dolar-guclu-abd-verileriyle-21-ayin-zirvesinde-gozler-fed-b70449-2026-12-02
 baslik: Dolar güçlü ABD verileriyle 21 ayın zirvesinde: Gözler Fed'in faiz kararında
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,34 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,37 geriledi.
 sirket: Piyasa tepkisi: Dolar güçlü ABD verileriyle 21 ayın zirvesinde: Gözler Fed'in faiz kararında
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,07 (son 3607,78).
-- **Bitcoin** 1 saat içinde geriledi: -%0,34 (son 59966,40).
+- **Altın** 1 saat içinde geriledi: -%0,29 (son 3595,06).
+- **Bitcoin** 1 saat içinde geriledi: -%0,37 (son 59849,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
