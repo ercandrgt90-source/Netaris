@@ -30,7 +30,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 9,
+  "yorumlanan": 8,
   "haberler": [
     {
       "baslik": "Aylık Stok Faiz ve Kâr Payı İstatistikleri",
@@ -178,6 +178,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
       "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "SEC, Yatırım Danışmanlarının Vekaletle Oy Kullanma Sorumluluklarına İlişkin Kılavuzu Yayımladı",
+      "baslik_kaynak": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "ozet": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": false,
+      "bolge": "DUNYA",
+      "adres": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "kurum": "SEC",
+      "kurum_tam": "ABD Menkul Kıymetler ve Borsa Komisyonu",
+      "konu": "Düzenleme",
+      "tarih": "2026-12-02",
+      "tarih_gorunur": "2 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/duzenleme-9-d707d55b.jpg",
+      "foto_atif": "Ardfern · CC-BY-SA-3.0"
     },
     {
       "baslik": "SEC, Morgan Stanley Kuruluşlarını Menkul Kıymet Tabanlı Swap Raporlama İhlalleriyle Suçluyor",
@@ -411,7 +432,28 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "ECB'den Boone: Herhangi bir TPI kararında ECB'nin hedefine yönelik ihtiyaç dikkate alınmalıdır",
+      "baslik": "ABD Dışişleri Bakanı Rubio, Çin'in Nvidia çiplerini alması hâlinde \"hesap sorulacağına\" dair söz verdi - NBC $NVDA",
+      "baslik_kaynak": "US Secretary of State Rubio vows 'accountability' if China received Nvidia chips - NBC $NVDA",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9876835/US-Secretary-of-State-Rubio-vows-accountability-if-China-received-Nvidia-chips---NBC-NVDA.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-02",
+      "tarih_gorunur": "2 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
+      "foto_atif": "Myotus · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "ECB'den Boone: Herhangi bir TPI kararı, ECB'nin hedefine yönelik ihtiyacı dikkate almalıdır",
       "baslik_kaynak": "ECB's Boone: Any TPI decision should consider need for ECB objective",
       "ozet": "",
       "cevrildi": true,
@@ -432,7 +474,7 @@
       "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
-      "baslik": "ECB'den Boone: ECB'nin temel zorluğu enflasyonu %2'de stabilize etmektir",
+      "baslik": "ECB'den Boone: ECB'nin temel sorunu enflasyonu %2'de stabilize etmektir",
       "baslik_kaynak": "ECB's Boone: The central ECB challenge is to stabilize inflation at 2%.",
       "ozet": "",
       "cevrildi": true,
@@ -474,7 +516,7 @@
       "foto_atif": "Sixflashphoto · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Trump ve Huang, Cuma günü Arizona'da birlikte görünmeyi düşünüyor - MS Now",
+      "baslik": "Trump ve Huang, cuma günü Arizona'da birlikte görünmeyi düşünüyor - MS Now",
       "baslik_kaynak": "Trump and Huang weigh joint appearance Friday in Arizona - MS Now.",
       "ozet": "",
       "cevrildi": true,
@@ -500,7 +542,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "İngiltere'de İran istihbaratına yardım ettiği şüphesiyle 2 kişi tutuklandı - BBC",
+      "baslik": "İngiltere'de İran istihbaratına yardım ettikleri şüphesiyle 2 kişi tutuklandı - BBC",
       "baslik_kaynak": "2 arrested in the UK on suspicion of helping Iranian intelligence - BBC.",
       "ozet": "",
       "cevrildi": true,
@@ -584,7 +626,7 @@
       "foto_atif": "ArticCynda · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin'in ham petrol ithalatı Kasım ayında savaş öncesi seviyelere döndü; bu toparlanma düşük petrol fiyatları ve daha yüksek yakıt ihracat kotaları tarafından desteklendi",
+      "baslik": "Çin'in ham petrol ithalatı Kasım ayında savaş öncesi seviyelere döndü; bu toparlanma düşük petrol fiyatları ve daha yüksek yakıt ihracat kotalarıyla desteklendi",
       "baslik_kaynak": "China's crude imports return to prewar levels in November, rebound supported by lower oil prices and higher fuel export quotas",
       "ozet": "",
       "cevrildi": true,
@@ -1690,33 +1732,7 @@
       "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
-      "baslik": "Ukrayna Savunma Bakanlığı: Rusya'ya ait bir insansız hava aracı, Kiev'in merkezindeki Alman Büyükelçiliği'nin girişine düştü",
-      "baslik_kaynak": "Ukraine Defence Ministry: Russian drone struck right by entrance of the German embassy in central Kyiv.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9876528/Ukraine-Defence-Ministry-Russian-drone-struck-right-by-entrance-of-the-German-embassy-in-central-Kyiv.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-02",
-      "tarih_gorunur": "2 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
-    },
-    {
-      "baslik": "B2C2, New York'ta OTC kripto alım satımı için BitLicense'ı kazandı",
+      "baslik": "B2C2, New York OTC kripto alım satımı için BitLicense'ı kazandı",
       "baslik_kaynak": "B2C2 wins BitLicense for New York OTC crypto trading",
       "ozet": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
       "cevrildi": true,
@@ -2283,6 +2299,27 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
+      "baslik": "Neden Trump'ın Kripto Kurallarını Sağlama Alabilecek SEC Adayları İçin Zaman Daralıyor?",
+      "baslik_kaynak": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+      "ozet": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-02",
+      "tarih_gorunur": "2 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Size Tebligat Var: Binance, Bitcoin Dust Kullanarak Hacker'lara Mahkeme Emirleri Gönderiyor",
       "baslik_kaynak": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
       "ozet": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
@@ -2323,27 +2360,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
       "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
-    },
-    {
-      "baslik": "Nitelikli hizmet merkezlerine yönelik teşviklerin 2027'de uygulamaya alınması hedefleniyor",
-      "baslik_kaynak": "Nitelikli hizmet merkezlerine yönelik teşviklerin 2027'de uygulamaya alınması hedefleniyor",
-      "ozet": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, \"Nitelikli hizmet merkezlerine yönelik teşvik düzenlemesinin uygulama yönetmeliğinin yayımlanmasını bekliyoruz.\" dedi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/nitelikli-hizmet-merkezlerine-yonelik-tesviklerin-2027de-uygulamaya-alinmasi-hedefleniyor/4145509",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2026-12-02",
-      "tarih_gorunur": "2 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-9-779592cd.jpg",
-      "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
       "baslik": "Piero Cipollone: The Banker ile Röportaj",
@@ -2575,27 +2591,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-7-9d7c2bb7.jpg",
       "foto_atif": "King of Hearts · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Büyükelçi Greer, İleri Robotik Tesislerini Gezmek ve Cambridge'de Öğrenciler ve Öğretim Üyeleri ile Bir Araya Gelmek Üzere Boston'a Gidecek",
-      "baslik_kaynak": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge",
-      "ozet": "Ambassador Greer to Travel to Boston to Tour Advanced Robotics Facilities and Meet with Students and Faculty in Cambridge myarbrough Tue, 12/01/2026 - 12:06 WASHINGTON — This week, Ambassador Jamieson Greer travels to Boston, Massachusetts to tour leading robotics and advanced manufacturing sites, ranging from…",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-travel-boston-tour-advanced-robotics-facilities-and-meet-students-and-faculty",
-      "kurum": "USTR",
-      "kurum_tam": "ABD Ticaret Temsilciliği",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."

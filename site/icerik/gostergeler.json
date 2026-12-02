@@ -49,14 +49,13 @@
     {
       "kod": "DCOILWTICO",
       "ad": "WTI",
-      "deger": "82,24",
-      "fark": "+%1,01",
+      "deger": "86,72",
+      "fark": "+%4,77",
       "yon": "artis",
-      "tarih": "2026-11-24",
+      "tarih": "2026-12-01",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 9 Aralık"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DFF",
@@ -133,14 +132,13 @@
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
-          "deger": "82,24",
-          "fark": "+%1,01",
+          "deger": "86,72",
+          "fark": "+%4,77",
           "yon": "artis",
-          "tarih": "2026-11-24",
+          "tarih": "2026-12-01",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 9 Aralık"
+          "gun": 1,
+          "bayat": false
         }
       ]
     },
