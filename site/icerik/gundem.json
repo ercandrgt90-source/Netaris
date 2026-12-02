@@ -117,7 +117,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Güney Kore Kasım ayı çekirdek TÜFE'si yıllık bazda %2,9 artışla Ekim ayındaki %2,8'e kıyasla yükseldi: Veri Bakanlığı",
+      "baslik": "Güney Kore Kasım ayı çekirdek TÜFE'si yıllık bazda %2,9 artarken Ekim ayında %2,8'di: İstatistik Bakanlığı",
       "baslik_kaynak": "S. Korea Nov core CPI rises 2.9% y/y vs 2.8% in Oct: data ministry",
       "ozet": "",
       "cevrildi": true,
@@ -138,7 +138,7 @@
       "foto_atif": "KOMUnews · CC-BY-2.0"
     },
     {
-      "baslik": "Güney Kore Kasım ayı tüketici fiyat endeksi yıllık bazda %2,7 arttı, anket %2,85: İstatistik Bakanlığı",
+      "baslik": "Güney Kore Kasım ayı tüketici fiyat endeksi yıllık bazda %2,7 arttı, anket %2,85: Veri Bakanlığı",
       "baslik_kaynak": "S.Korea Nov consumer price index up 2.7% y/y, poll 2.85%: data ministry",
       "ozet": "",
       "cevrildi": true,
@@ -442,7 +442,7 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "ABD Senatosu komitesi, Trump'ın SEC adaylarını nihai onay için onayladı",
+      "baslik": "ABD Senatosu komitesi, Trump'ın SEC adaylarını nihai onay sürecine gönderdi",
       "baslik_kaynak": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
       "ozet": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
       "cevrildi": true,
@@ -468,6 +468,27 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
+      "baslik": "Milyarder yatırımcı ve Berkshire'ın simgesi Warren Buffett 96 yaşında hayatını kaybetti",
+      "baslik_kaynak": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "ozet": "Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Piyasa düzenlemesi",
+      "tarih": "2026-12-02",
+      "tarih_gorunur": "2 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/piyasa-duzenlemesi-8-b7ff5815.jpg",
+      "foto_atif": "Lars Plougmann from United States · CC-BY-SA-2.0"
+    },
+    {
       "baslik": "İşte bugün kriptoda olanlar",
       "baslik_kaynak": "Here’s what happened in crypto today",
       "ozet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -489,7 +510,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Fed'den Bowman, sabit kripto para kurallarının GENIUS Yasası'nın yürürlüğe girme tarihini kaçırabileceği uyarısında bulundu",
+      "baslik": "Fed'den Bowman, stabilcoin kurallarının GENIUS Yasası'nın yürürlüğe girme tarihini kaçırabileceği uyarısında bulundu",
       "baslik_kaynak": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
       "ozet": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
       "cevrildi": true,
@@ -667,6 +688,32 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
+      "baslik": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi",
+      "baslik_kaynak": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi",
+      "ozet": "Kanada Başbakanı Mark Carney, yapay zeka desteğiyle gerçekleştirilen bir siber saldırıda bazı hükümet verilerinin ele geçirildiğini açıkladı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/kanadada-yapay-zeka-destekli-siber-saldiri-bazi-hukumet-verileri-ele-gecirildi-haberi-934738",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-02",
+      "tarih_gorunur": "2 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
+    {
       "baslik": "BİM, gıda devini satın alıyor: KAP'a açıklama geldi",
       "baslik_kaynak": "BİM, gıda devini satın alıyor: KAP'a açıklama geldi",
       "ozet": "BİM, kuruyemiş ve atıştırmalık üreticisi Milhans Gıda'nın bir yatırım fonu aracılığıyla satın alınmasına Rekabet Kurulunun izin verdiğini ancak hisse devrinin henüz tamamlanmadığını açıkladı.",
@@ -737,32 +784,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
       "foto_atif": "Sw257 · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Bağdat ile IKBY arasında petrol sahaları ve sınır kapıları anlaşmazlığında mutabakat",
-      "baslik_kaynak": "Bağdat ile IKBY arasında petrol sahaları ve sınır kapıları anlaşmazlığında mutabakat",
-      "ozet": "Irak merkezi hükümeti ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında sınır kapıları ve petrol sahalarının Bağdat yönetimine devredilmesi konusunda yaşanan anlaşmazlıkların çözümü için düzenlenen Ulusal Diyalog Toplantısı'nda mutabakata varıldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/bagdat-ile-ikby-arasinda-petrol-sahalari-ve-sinir-kapilari-anlasmazliginda-mutabakat-haberi-934729",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Enerji",
-      "tarih": "2026-12-02",
-      "tarih_gorunur": "2 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
-      "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
-      "foto_atif": "Colin Stepney · CC-BY-SA-4.0"
     },
     {
       "baslik": "Fed’den FedNow’da bankalara aracı kullanma izni",
@@ -2308,27 +2329,6 @@
       "ticari": true,
       "bolge": "DUNYA",
       "adres": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "kurum": "CoinDesk",
-      "kurum_tam": "CoinDesk",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-01",
-      "tarih_gorunur": "1 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
-      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
-    },
-    {
-      "baslik": "Ethereum araştırmacısı, Anthropic'in yapay zekâ bulgusunun Bitcoin'in hash'lere yaptığı bahsi doğruladığını söylüyor",
-      "baslik_kaynak": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "ozet": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are now on shakier ground.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
       "kurum": "CoinDesk",
       "kurum_tam": "CoinDesk",
       "konu": "Kripto varlıklar",
