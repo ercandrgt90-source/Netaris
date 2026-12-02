@@ -27,7 +27,7 @@ Hasılatın %65,7 artması brüt kârı %205,8 yükselterek brüt kâr marjını
 | Hasılat | %65,7 |
 | Brüt kâr | %205,8 |
 | Faaliyet kârı | %281,1 |
-| FAVÖK | %229,9 |
+| FAVÖK | %232,6 |
 | Net kâr | %335,3 |
 | Özkaynak | %52,3 |
 | Aktif toplamı | %59,3 |
@@ -66,7 +66,7 @@ Hasılatın %65,7 artması brüt kârı %205,8 yükselterek brüt kâr marjını
 | Hasılat | 474,39 | 423,34 | 276,37 | 232,01 |
 | Brüt kâr | 93,85 | 65,72 | 23,09 | 23,40 |
 | Faaliyet kârı | 88,43 | 56,87 | 14,29 | 14,40 |
-| FAVÖK | 93,60 | 62,04 | 19,45 | 19,57 |
+| FAVÖK | 93,60 | 61,55 | 18,38 | 18,53 |
 | Net kâr | 68,68 | 48,65 | 3,97 | 7,70 |
 | Özkaynak | 530,83 | 463,31 | 360,08 | 369,83 |
 | Aktif toplamı | 972,08 | 859,99 | 704,75 | 591,97 |
@@ -80,11 +80,19 @@ Hasılatın %65,7 artması brüt kârı %205,8 yükselterek brüt kâr marjını
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
-## Sektör karşılaştırması bu dönem yapılmadı
+## Sektör içindeki konum
 
-Enerji sektöründe **aynı dönemi bildiren** en az 3 şirket yok, bu yüzden sektör medyanı üretilmedi ve karşılaştırma tablosu yazılmadı. İki şirketin ortasını "sektör medyanı" diye sunmak, ölçülmemiş bir şeyi ölçülmüş gibi göstermek olurdu.
+Karşılaştırma Enerji sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
-Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin kendi geçmişine dayanıyor; onlar için kıyas kümesi gerekmiyor.
+| Oran | Şirket | Sektör medyanı |
+| --- | ---: | ---: |
+| Brüt kâr marjı | %19,8 | %8,9 |
+| Net kâr marjı | %14,5 | %1,8 |
+| Özkaynak kârlılığı | %12,9 | %1,2 |
+| Cari oran | 1,38 | 1,88 |
+| Borç / özkaynak | -0,38 | -0,07 |
+
+*Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
@@ -93,6 +101,7 @@ Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin
 - Hasılat reel olarak %65,7 arttı.
 - Net kâr reel olarak %335,3 arttı.
 - Brüt marj 9,1 puan genişledi (%10,7 → %19,8).
+- Özkaynak kârlılığı %12,9; sektör medyanı %1,2.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

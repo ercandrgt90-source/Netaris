@@ -1,6 +1,6 @@
 {
  "kod": "PAMEL",
- "cekildi": "2026-11-24T18:29:48Z",
+ "cekildi": "2026-12-02T02:03:20Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -17,11 +17,11 @@
    "Capital Expenditures": -110000.0
   },
   "gelir_onceki": {
-   "Revenue": 17070000.0,
-   "Net Income": -26860000.0,
+   "Revenue": 22150000.0,
+   "Net Income": -33720000.0,
    "Net Cash (Debt)": 2190000.0,
-   "Operating Cash Flow": -7960000.0,
-   "Capital Expenditures": -20000.0
+   "Operating Cash Flow": -11030000.0,
+   "Capital Expenditures": -30000.0
   },
   "_donem": {
    "gelir": [
@@ -123,11 +123,11 @@
    "Capital Expenditures": -110000.0
   },
   "nakit_onceki": {
-   "Net Income": -26820000.0,
-   "Depreciation & Amortization": 10660000.0,
-   "Operating Cash Flow": -7960000.0,
-   "Capital Expenditures": -20000.0,
-   "Cash Interest Paid": 3710000.0
+   "Net Income": -34820000.0,
+   "Depreciation & Amortization": 13420000.0,
+   "Operating Cash Flow": -11030000.0,
+   "Capital Expenditures": -30000.0,
+   "Cash Interest Paid": 4280000.0
   },
   "nakit_g1": {
    "Net Income": -78020000.0,

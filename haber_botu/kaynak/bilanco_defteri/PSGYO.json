@@ -1,6 +1,6 @@
 {
  "kod": "PSGYO",
- "cekildi": "2026-11-24T18:22:10Z",
+ "cekildi": "2026-12-02T01:49:01Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,10 +16,10 @@
    "Operating Cash Flow": -4491000000.0
   },
   "gelir_onceki": {
-   "Revenue": 71650000.0,
-   "Net Income": 668120000.0,
+   "Revenue": 92950000.0,
+   "Net Income": 447820000.0,
    "Net Cash (Debt)": -11471000000.0,
-   "Operating Cash Flow": 2068000000.0
+   "Operating Cash Flow": 9173000000.0
   },
   "_donem": {
    "gelir": [
@@ -109,13 +109,14 @@
   "nakit": {
    "Net Income": 106910000.0,
    "Depreciation & Amortization": 9520000.0,
-   "Operating Cash Flow": -4491000000.0
+   "Operating Cash Flow": -4491000000.0,
+   "Cash Interest Paid": 551530000.0
   },
   "nakit_onceki": {
-   "Net Income": 508420000.0,
-   "Depreciation & Amortization": 11180000.0,
-   "Operating Cash Flow": 2068000000.0,
-   "Cash Interest Paid": 818850000.0
+   "Net Income": 607830000.0,
+   "Depreciation & Amortization": 14230000.0,
+   "Operating Cash Flow": 9173000000.0,
+   "Cash Interest Paid": 1033000000.0
   },
   "nakit_g1": {
    "Net Income": 364960000.0,

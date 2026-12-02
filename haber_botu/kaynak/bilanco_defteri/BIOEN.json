@@ -1,6 +1,6 @@
 {
  "kod": "BIOEN",
- "cekildi": "2026-11-24T18:27:53Z",
+ "cekildi": "2026-12-02T02:01:53Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -17,11 +17,11 @@
    "Capital Expenditures": -138400000.0
   },
   "gelir_onceki": {
-   "Revenue": 679050000.0,
-   "Net Income": -128740000.00000001,
+   "Revenue": 880940000.0,
+   "Net Income": -166440000.0,
    "Net Cash (Debt)": -4982000000.0,
-   "Operating Cash Flow": 315540000.0,
-   "Capital Expenditures": -246210000.0
+   "Operating Cash Flow": 139520000.0,
+   "Capital Expenditures": 2420000.0
   },
   "_donem": {
    "gelir": [
@@ -130,14 +130,15 @@
    "Net Income": -229140000.0,
    "Depreciation & Amortization": 360400000.0,
    "Operating Cash Flow": 114480000.0,
-   "Capital Expenditures": -138400000.0
+   "Capital Expenditures": -138400000.0,
+   "Cash Interest Paid": 179110000.0
   },
   "nakit_onceki": {
-   "Net Income": -167360000.0,
-   "Depreciation & Amortization": 256089999.99999997,
-   "Operating Cash Flow": 315540000.0,
-   "Capital Expenditures": -246210000.0,
-   "Cash Interest Paid": 147030000.0
+   "Net Income": -180680000.0,
+   "Depreciation & Amortization": 323450000.0,
+   "Operating Cash Flow": 139520000.0,
+   "Capital Expenditures": 2420000.0,
+   "Cash Interest Paid": 164460000.0
   },
   "nakit_g1": {
    "Net Income": -165880000.0,

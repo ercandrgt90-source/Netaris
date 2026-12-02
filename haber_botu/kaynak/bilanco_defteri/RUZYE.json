@@ -1,6 +1,6 @@
 {
  "kod": "RUZYE",
- "cekildi": "2026-11-24T18:15:23Z",
+ "cekildi": "2026-12-02T01:45:38Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,13 +19,13 @@
    "Capital Expenditures": -4010000.0
   },
   "gelir_onceki": {
-   "Revenue": 83690000.0,
-   "Gross Profit": 22290000.0,
-   "Operating Income": 9520000.0,
-   "Net Income": 13970000.0,
+   "Revenue": 108570000.0,
+   "Gross Profit": 28910000.0,
+   "Operating Income": 12330000.0,
+   "Net Income": 18130000.0,
    "Net Cash (Debt)": 664840000.0,
-   "Operating Cash Flow": 17720000.0,
-   "Capital Expenditures": -120000.0
+   "Operating Cash Flow": 24370000.0,
+   "Capital Expenditures": -160000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 45600000.0,
    "Gross Profit": -9050000.0,
-   "Operating Income": -32900000.0,
+   "Operating Income": -32770000.000000004,
    "Net Income": -17980000.0,
    "Net Cash (Debt)": 476080000.0,
    "Operating Cash Flow": 36950000.0,
@@ -140,14 +140,15 @@
    "Net Income": -77500000.0,
    "Depreciation & Amortization": 6920000.0,
    "Operating Cash Flow": 14090000.0,
-   "Capital Expenditures": -4010000.0
+   "Capital Expenditures": -4010000.0,
+   "Cash Interest Paid": 6830000.0
   },
   "nakit_onceki": {
-   "Net Income": 15400000.0,
-   "Depreciation & Amortization": 18670000.0,
-   "Operating Cash Flow": 17720000.0,
-   "Capital Expenditures": -120000.0,
-   "Cash Interest Paid": 2390000.0
+   "Net Income": 19520000.0,
+   "Depreciation & Amortization": 23280000.0,
+   "Operating Cash Flow": 24370000.0,
+   "Capital Expenditures": -160000.0,
+   "Cash Interest Paid": 3110000.0
   },
   "nakit_g1": {
    "Net Income": -18150000.0,

@@ -1037,6 +1037,42 @@
      41.3
     ]
    }
+  },
+  {
+   "kod": "ODINE",
+   "unvan": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-02T01:25:19+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ODINE",
+   "unvan": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-02T02:06:47+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "MHRGY",
+   "unvan": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "girdide olmayan sayi: 100",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %26,1 artarken net kâr %100 düşmüş, bu durum net kâr marjının -%1,0'a gerilemesine yol açtı; aynı dönemde özkaynak %34,5 ve aktif toplamı %42,7 yükselmiş, bu da özkaynak kârlılığı ve net kâr marjının negatif seyretmesiyle ters bir ilişki oluşturdu. Faaliyet nakit akışı %40,3 azalmış olmasına rağmen net borç -0,65 milyar TL'ye daralması, borç/özkaynak oranının -0,06'dan (sektör medyanı 0,02) daha düşük olmasını destekledi. Bu göstergeler, gelir artışı ve varlık büyümesinin kârlılık ve nakit üretiminde aynı yönde yansımadığını gösteriyor.",
+   "an": "2026-12-02T02:26:57+00:00",
+   "yakin": {
+    "100": [
+     51.0,
+     42.7,
+     40.3
+    ]
+   }
   }
  ]
 }

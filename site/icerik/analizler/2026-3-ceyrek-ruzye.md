@@ -18,22 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif toplamı %15,4 artarak 1,88 milyar TL'ye yükselirken cari oran 6,62 ve borç/özkaynak -0,07 gibi likidite göstergeleri iyileşti.  
-
-Faaliyet nakit akışı 0,01 milyar TL'ye gerilerken yatırım harcaması hâlâ 0,00 milyar TL olarak sabit kaldı; net borçun -0,11 milyar TL'ye (önceki -0,66 milyar TL) daralması, özkaynak artışıyla birlikte şirketin finansal yapısının güçlendiğini gösteriyor.
+Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif toplamı %15,4 artarak 1,88 milyar TL'ye yükselirken cari oran 6,62 ve borç/özkaynak -0,07 gibi likidite göstergeleri iyileşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%76,5 |
+| Hasılat | -%81,9 |
 | Özkaynak | %14,7 |
 | Aktif toplamı | %15,4 |
 | Ticari alacaklar | -%32,0 |
 | Stoklar | %36,4 |
-| Faaliyet nakit akışı | -%20,5 |
-| Yatırım harcaması | %3241,7 |
-| Serbest nakit akışı | -%42,7 |
+| Faaliyet nakit akışı | -%42,2 |
+| Yatırım harcaması | %2406,2 |
+| Serbest nakit akışı | -%58,4 |
+| Finansman gideri | %119,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -54,6 +53,7 @@ Faaliyet nakit akışı 0,01 milyar TL'ye gerilerken yatırım harcaması hâl
 | Faaliyet nakit akışı | 0,01 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,01 milyar TL |
+| Finansman gideri | 0,01 milyar TL |
 
 ## Son dört dönem
 
@@ -72,15 +72,23 @@ Faaliyet nakit akışı 0,01 milyar TL'ye gerilerken yatırım harcaması hâl
 | Faaliyet nakit akışı | 0,01 | 0,04 | 0,00 | -0,02 |
 | Yatırım harcaması | 0,00 | 0,00 | 0,06 | 0,00 |
 | Serbest nakit akışı | 0,01 | 0,03 | -0,06 | -0,02 |
-| Finansman gideri | — | 0,00 | 0,00 | 0,00 |
+| Finansman gideri | 0,01 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
-## Sektör karşılaştırması bu dönem yapılmadı
+## Sektör içindeki konum
 
-Enerji sektöründe **aynı dönemi bildiren** en az 3 şirket yok, bu yüzden sektör medyanı üretilmedi ve karşılaştırma tablosu yazılmadı. İki şirketin ortasını "sektör medyanı" diye sunmak, ölçülmemiş bir şeyi ölçülmüş gibi göstermek olurdu.
+Karşılaştırma Enerji sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
-Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin kendi geçmişine dayanıyor; onlar için kıyas kümesi gerekmiyor.
+| Oran | Şirket | Sektör medyanı |
+| --- | ---: | ---: |
+| Brüt kâr marjı | -%46,1 | %8,9 |
+| Net kâr marjı | -%365,2 | %1,8 |
+| Özkaynak kârlılığı | -%4,3 | %1,2 |
+| Cari oran | 6,62 | 1,88 |
+| Borç / özkaynak | -0,07 | -0,07 |
+
+*Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
@@ -90,8 +98,9 @@ Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%76,5 geriledi.
+- Hasılat reel olarak -%81,9 geriledi.
 - Brüt marj 72,7 puan daraldı (%26,6 → -%46,1).
+- Özkaynak kârlılığı -%4,3; sektör medyanı %1,2.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
