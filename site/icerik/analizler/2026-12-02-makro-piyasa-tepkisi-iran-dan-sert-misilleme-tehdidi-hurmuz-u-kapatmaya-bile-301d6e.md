@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-iran-dan-sert-misilleme-tehdidi-hurmuz-u-kapatmaya-bile-301d6e-2026-12-02
 baslik: İran'dan sert misilleme tehdidi: Hürmüz'ü kapatmaya bile gerek kalmaz
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,83 geriledi.
+ozet: Jeopolitik gelişme. Altın 1 saat içinde -%0,13 geriledi.
 sirket: Piyasa tepkisi: İran'dan sert misilleme tehdidi: Hürmüz'ü kapatmaya bile gerek kalmaz
 kod: OLAY
 donem: 2026-12-02
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,06 (son 3648,40).
-- **Bitcoin** 1 saat içinde geriledi: -%0,83 (son 59354,60).
+- **Altın** 1 saat içinde geriledi: -%0,13 (son 3661,48).
+- **Bitcoin** 1 saat içinde geriledi: -%0,10 (son 59715,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
