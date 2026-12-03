@@ -7560,7 +7560,8 @@
    "kap_kimlik": "4028e4a14184e9cf014193512aaa2c5e",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TRGYO": {
    "kod": "TRGYO",
@@ -7568,7 +7569,10 @@
    "kap_kimlik": "4028e4a1413b7ef5014144f83882011f",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Diversified"
   },
   "TRHOL": {
    "kod": "TRHOL",
@@ -7576,7 +7580,9 @@
    "kap_kimlik": "4028e4a140f2ed7101411163985a021e",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03",
+   "sektor_sebep": "sektor alani yok"
   },
   "TRILC": {
    "kod": "TRILC",
@@ -7584,7 +7590,10 @@
    "kap_kimlik": "8acae2c575a1b5b601773ec6c0030b66",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "DENEYİM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "DENEYİM BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Healthcare",
+   "sektor_tr": "Sağlık",
+   "alt_sektor": "Drug Manufacturers - Specialty & Generic"
   },
   "TRKFN": {
    "kod": "TRKFN",
@@ -7592,7 +7601,8 @@
    "kap_kimlik": "8acae2c46d7599a6016d873a5f860360",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TRKNT": {
    "kod": "TRKNT",
@@ -7600,7 +7610,8 @@
    "kap_kimlik": "8acae2c469cee2a4016a77942be766cf",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "KPMG BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TRMEN": {
    "kod": "TRMEN",
@@ -7608,7 +7619,8 @@
    "kap_kimlik": "4028e4a2416f888d01416f9bd89f0453",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": ""
+   "denetci": "",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TRMET": {
    "kod": "TRMET",
@@ -7616,7 +7628,10 @@
    "kap_kimlik": "4028e4a2422d9a6e0142bd921d307a6d",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor": "Materials",
+   "sektor_tr": "Temel malzeme",
+   "alt_sektor": "Other Industrial Metals & Mining"
   },
   "TRYKI": {
    "kod": "TRYKI",
@@ -7624,7 +7639,8 @@
    "kap_kimlik": "1DE05DAA8408073AE0530A4A622A2EBD",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TSGYO": {
    "kod": "TSGYO",
@@ -7632,7 +7648,10 @@
    "kap_kimlik": "4028e4a240f2ef470140f37174c600a7",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "REIT - Office"
   },
   "TSK": {
    "kod": "TSK",
@@ -7761,7 +7780,8 @@
    "kap_kimlik": "4028e4a1415f4d9b014160385b35407b",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş."
+   "denetci": "GÜRELİ YEMİNLİ MALİ MÜŞAVİRLİK VE BAĞIMSIZ DENETİM HİZMETLERİ A.Ş.",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TVB": {
    "kod": "TVB",
@@ -7769,7 +7789,8 @@
    "kap_kimlik": "4028e4a1415f4d9b01415fe3340f36e4",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "TVM": {
    "kod": "TVM",
@@ -7777,7 +7798,8 @@
    "kap_kimlik": "4028e4a2416f888d01416f9bd89f0453",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": ""
+   "denetci": "",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "UCAYM": {
    "kod": "UCAYM",
@@ -7785,7 +7807,10 @@
    "kap_kimlik": "8acae2c49b85f8ce019ba3efeb403292",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "BDO DENET BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Engineering & Construction"
   },
   "UFUK": {
    "kod": "UFUK",
@@ -7793,7 +7818,10 @@
    "kap_kimlik": "4028e4a24158e42201415afe28e760a4",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "ANY PARTNERS BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Real Estate",
+   "sektor_tr": "Gayrimenkul",
+   "alt_sektor": "Real Estate Services"
   },
   "ULAS": {
    "kod": "ULAS",
@@ -7801,7 +7829,10 @@
    "kap_kimlik": "4028e4a240f2ef4c0140f38adfa1008d",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "ULUSAL BAĞIMSIZ DENETİM VE YEMİNLİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Consumer Discretionary",
+   "sektor_tr": "İsteğe bağlı tüketim",
+   "alt_sektor": "Lodging"
   },
   "ULKER": {
    "kod": "ULKER",
@@ -7809,7 +7840,10 @@
    "kap_kimlik": "4028e4a14184e9c901419801438a422b",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Confectioners"
   },
   "ULUFA": {
    "kod": "ULUFA",
@@ -7817,7 +7851,9 @@
    "kap_kimlik": "4028e4a1416e696301416f321c3d5ca7",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "DRT BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03",
+   "sektor_sebep": "sektor alani yok"
   },
   "ULUSE": {
    "kod": "ULUSE",
@@ -7825,7 +7861,10 @@
    "kap_kimlik": "4028e4a24a069620014a341cfac83419",
    "sehir": "ANKARA",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Electrical Equipment & Parts"
   },
   "ULUUN": {
    "kod": "ULUUN",
@@ -7833,7 +7872,10 @@
    "kap_kimlik": "4028e4a14371e09d0143c4d925022442",
    "sehir": "SAMSUN",
    "uye_turu": "IGS",
-   "denetci": "GÜÇBİR BAĞIMSIZ DENETİM A.Ş."
+   "denetci": "GÜÇBİR BAĞIMSIZ DENETİM A.Ş.",
+   "sektor": "Consumer Staples",
+   "sektor_tr": "Temel tüketim",
+   "alt_sektor": "Packaged Foods"
   },
   "UMPAS": {
    "kod": "UMPAS",
@@ -7841,7 +7883,8 @@
    "kap_kimlik": "4028e4a240f2ef4c0140f38be24f0091",
    "sehir": "UŞAK",
    "uye_turu": "IGS",
-   "denetci": "GÜNCEL BAĞIMSIZ DENETİM DANIŞMANLIK A.Ş."
+   "denetci": "GÜNCEL BAĞIMSIZ DENETİM DANIŞMANLIK A.Ş.",
+   "sektor_bulunamadi": "2026-12-03"
   },
   "UNLU": {
    "kod": "UNLU",
@@ -7849,7 +7892,10 @@
    "kap_kimlik": "4028e4a24bcf2bca014be9def2a47203",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş"
+   "denetci": "PwC BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Capital Markets"
   },
   "USAK": {
    "kod": "USAK",
@@ -7857,7 +7903,10 @@
    "kap_kimlik": "1DE05DAA843E073AE0530A4A622A2EBD",
    "sehir": "UŞAK",
    "uye_turu": "IGS",
-   "denetci": "KARAR BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş."
+   "denetci": "KARAR BAĞIMSIZ DENETİM VE DANIŞMANLIK A.Ş.",
+   "sektor": "Industrials",
+   "sektor_tr": "Sanayi",
+   "alt_sektor": "Building Products & Equipment"
   },
   "VAKBN": {
    "kod": "VAKBN",
@@ -7865,7 +7914,10 @@
    "kap_kimlik": "4028e4a1415f4d9b01415fe3340f36e4",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Banks - Regional"
   },
   "VAKFA": {
    "kod": "VAKFA",
@@ -7873,7 +7925,10 @@
    "kap_kimlik": "4028e4a2422d9a7801426b0fb4db037d",
    "sehir": "İSTANBUL",
    "uye_turu": "IGS",
-   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş."
+   "denetci": "GÜNEY BAĞIMSIZ DENETİM VE SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK A.Ş.",
+   "sektor": "Financials",
+   "sektor_tr": "Finans",
+   "alt_sektor": "Credit Services"
   },
   "VAKFN": {
    "kod": "VAKFN",

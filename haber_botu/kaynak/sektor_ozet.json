@@ -1849,7 +1849,7 @@
     "net_marj": 28.12960235640648,
     "roe": 1.4335034524166916,
     "cari_oran": 3.2350039463299134,
-    "borc_ozkaynak": -0.0004503152206544581
+    "borc_ozkaynak": 0.002439207445211648
    },
    "ALARK": {
     "brut_marj": 23.304599433359456,
@@ -2464,7 +2464,7 @@
    ],
    [
     "ASELS",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: aktif_toplami, ozkaynak, stoklar"
    ],
    [
     "ASTOR",
@@ -2715,11 +2715,31 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "MZHLD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "NIBAS",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "ONRYT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ORGE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OZATD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "OZYSR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PAHOL",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -2747,11 +2767,23 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "PRKAB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "PRZMA",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "PSDTC",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "QUAGR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "RALYH",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -2767,11 +2799,43 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "SARAE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "SAYAS",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "SDTTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SISE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SKYLP",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TAVHL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TCKRC",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TGSAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "THYAO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TLMAN",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -2788,6 +2852,18 @@
    ],
    [
     "TUREX",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "UCAYM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ULUSE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "USAK",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -2923,7 +2999,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-30T01:27:37+00:00"
+  "tazelendi": "2026-12-03T01:27:47+00:00"
  },
  "Sağlık": {
   "sektor": "Sağlık",

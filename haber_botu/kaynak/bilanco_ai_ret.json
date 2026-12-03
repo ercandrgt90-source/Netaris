@@ -1073,6 +1073,59 @@
      40.3
     ]
    }
+  },
+  {
+   "kod": "ODINE",
+   "unvan": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "girdide olmayan sayi: 10, 19",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %54,0 düşmesiyle birlikte brüt kâr negatif %30,6'ya gerileyerek faaliyet kârı ve FAVÖK de sırasıyla -%19,0 ve -%10,0 artış gösterdi; bu kâr düşüşleri net kârın -%83,1'e inmesine ve özkaynak kârlılığının -%7,2'ye düşmesine yol açtı. Özkaynak ve aktif toplamı sırasıyla %13,4 ve %17,8 artarken net borç -0,51 milyar TL'ye iyileşmiş, bu da cari oranı 1,82'ye yükselterek sektör medyanı 1,27'nin üzerindeki likidite seviyesini korumasını sağladı. Yatırım harcamasındaki %41,3 azalma ve faaliyet nakit akışının -0,01 milyar TL'ye kayması, kârlılık ve likidite üzerindeki olumsuz etkileri dengelemeye yetmedi.",
+   "an": "2026-12-03T01:24:40+00:00",
+   "yakin": {
+    "10": [
+     7.2,
+     13.4,
+     3.2
+    ],
+    "19": [
+     17.8,
+     20.3,
+     13.4
+    ]
+   }
+  },
+  {
+   "kod": "MHRGY",
+   "unvan": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "girdide olmayan sayi: 100",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %26,1 artarken net kâr %100 azalarak 0,00 milyar TL'ye geriledi; aynı dönemde özkaynak %34,5 ve aktif toplamı %42,7 yükselerek sırasıyla 9,99 milyar TL ve 12,78 milyar TL oldu. Net borç -0,65 milyar TL'ye iyileşirken faaliyet nakit akışı %40,3 azalarak 0,11 milyar TL'ye düştü; bu düşüş özkaynak artışı ve aktif büyümesiyle aynı dönemde gerçekleşti. Net kâr marjı -%1,0 ve özkaynak kârlılığı -%0,0 negatif kalırken borç/özkaynak oranı -0,06, sektör medyanı %18,0 ve %0,4 ile karşılaştırıldığında daha düşük seviyelerde seyrediyor.",
+   "an": "2026-12-03T01:24:47+00:00",
+   "yakin": {
+    "100": [
+     51.0,
+     42.7,
+     40.3
+    ]
+   }
+  },
+  {
+   "kod": "MHRGY",
+   "unvan": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "girdide olmayan sayi: 100",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %26,1 artarken net kâr %100 düşmüş, bu durum net kâr marjının -%1,0'a gerilemesine yol açtı; aynı dönemde özkaynak %34,5 ve aktif toplamı %42,7 yükselmiş, bu da özkaynak kârlılığının -%0,0 ve borç/özkaynak oranının -0,06 (sektör medyanı 0,02) olarak negatif seyretmesine rağmen özkaynak ve varlıkların büyüdüğünü gösterdi. Faaliyet nakit akışı %40,3 azalarak 0,11 milyar TL'ye gerilemiş, bu düşüş net borcun -0,65 milyar TL'ye (önceki dönem -1,52 milyar TL) iyileşmesiyle birlikte likidite pozisyonunun güçlendiğini yansıtıyor.",
+   "an": "2026-12-03T01:28:04+00:00",
+   "yakin": {
+    "100": [
+     51.0,
+     42.7,
+     40.3
+    ]
+   }
   }
  ]
 }
