@@ -129,7 +129,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -139,8 +139,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
-      "foto_atif": "Tony Webster · CC-BY-2.0"
+      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
+      "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
     },
     {
       "baslik": "Dava finansmanı: Adalete erişim, yasaları çiğnemeyi haklı çıkarmaz",
@@ -164,7 +164,28 @@
       "foto_atif": "Ardfern · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Demokrat Parti'li senatörler NVIDIA hakkında iç soruşturma açılmasını talep ediyor. $NVDA",
+      "baslik": "IBM CEO'su kuantum sonrası güvenlik konusunda acil önlem alınması çağrısında bulundu",
+      "baslik_kaynak": "IBM CEO urges immediate action on post-quantum security.",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9878754/IBM-CEO-urges-immediate-action-on-post-quantum-security.aspx",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-03",
+      "tarih_gorunur": "3 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
+      "foto_atif": "Myotus · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Demokrat Parti'li senatörler NVIDIA hakkında iç soruşturma başlatılmasını talep ediyor. $NVDA",
       "baslik_kaynak": "Democratic Senators call for NVIDIA’s internal investigation. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -185,7 +206,7 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "YouTube, 2029'dan itibaren beş yıllık bir anlaşma kapsamında Oscar Ödülleri'nin dünya çapındaki özel yayın hakları için 415 milyon dolar ödeyecek - WSJ. $GOOGL",
+      "baslik": "YouTube, 2029'dan itibaren beş yıllık bir anlaşma kapsamında Oscar Ödülleri'nin dünya çapındaki münhasır yayın hakları için 415 milyon dolar ödeyecek - WSJ. $GOOGL",
       "baslik_kaynak": "YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL",
       "ozet": "",
       "cevrildi": true,
@@ -253,7 +274,7 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "Senato Bankacılık Komitesi, Ticaret Bakanı Lutnick'in Nvidia ile ilgili 17 Aralık'taki duruşmaya katılmaması hâlinde kendisine celp gönderilmesine izin veren oyu verdi",
+      "baslik": "Senato Bankacılık Komitesi, Ticaret Bakanı Lutnick'in Nvidia ile ilgili 17 Aralık'taki duruşmaya katılmaması hâlinde kendisine celp gönderilmesine izin veren kararı oyladı",
       "baslik_kaynak": "Senate Banking Committee votes to authorize subpoena of Commerce Secretary Lutnick if he does not appear for December 17th hearing on Nvidia.",
       "ozet": "",
       "cevrildi": true,
@@ -384,7 +405,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia CEO'su Huang: Alice, Nvidia Çin pozisyonunun güçlendirilmesi gerektiğini düşünüyordu",
+      "baslik": "Nvidia CEO'su Huang: Alice, Nvidia Çin pozisyonunun güçlendirilmesi gerektiği düşüncesindeydi",
       "baslik_kaynak": "Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.",
       "ozet": "",
       "cevrildi": true,
@@ -431,7 +452,7 @@
       "foto_atif": "W.carter · CC0"
     },
     {
-      "baslik": "Nvidia'dan Huang: Alice ilişkimizden sonra iş konusunu sordu. $NVDA",
+      "baslik": "Nvidia'dan Huang: Alice, ilişkimizden sonra iş konusunu sordu. $NVDA",
       "baslik_kaynak": "Nvidia's Huang: Alice asked about employment after our relationship. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -452,7 +473,7 @@
       "foto_atif": "YeraC · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Senato Demokrat Parti Lideri Schumer: Bugün Jensen Huang için daha başlangıç. $NVDA",
+      "baslik": "Senato Demokrat Parti Lideri Schumer: Bugün Jensen Huang için sadece bir başlangıç. $NVDA",
       "baslik_kaynak": "Senate Democratic Leader Schumer: Today just a start for Jensen Huang. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -536,7 +557,7 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia'dan Huang: Hâlâ ABD güvenlik iznimin olup olmadığından emin değilim. $NVDA",
+      "baslik": "Nvidia'dan Huang: Hâlâ ABD güvenlik iznim olup olmadığından emin değilim. $NVDA",
       "baslik_kaynak": "Nvidia's Huang: Unsure if I still have a US security clearance. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -1463,27 +1484,6 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia CEO'su Huang: Alice ile ilişki 2024'ün sonlarında başladı, 2026'nın başlarında sona erdi. $NVDA",
-      "baslik_kaynak": "Nvidia's CEO Huang: The affair with Alice began in late 2024, ended early 2026. $NVDA",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9878484/Nvidias-CEO-Huang-The-affair-with-Alice-began-in-late-2024-ended-early-2026-NVDA.aspx",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
-      "foto_atif": "Myotus · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "\"Panik yapmaya gerek yok\": CZ, Saylor ve kripto liderleri, Bitcoin düşerken kuantum sonrası korkulara karşı çıkıyor",
       "baslik_kaynak": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
       "ozet": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
@@ -1505,7 +1505,7 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
-      "baslik": "SEC Başkanı Atkins, önümüzdeki aylarda daha kapsamlı tokenleştirilmiş menkul kıymetler yönetmeliği çıkarılacağını duyurdu",
+      "baslik": "SEC Başkanı Atkins, önümüzdeki aylarda daha kapsamlı tokenleştirilmiş menkul kıymetler yönetmeliği çıkarılacağını bildirdi",
       "baslik_kaynak": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
       "ozet": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
       "cevrildi": true,
@@ -1652,7 +1652,7 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "CFTC, tahmin piyasalarını benimserken bireysel yatırımcılar için yeni koruma önlemleri önermektedir",
+      "baslik": "CFTC, tahmin piyasalarını benimserken bireysel yatırımcılar için yeni korumalar önermektedir",
       "baslik_kaynak": "CFTC proposes new protections for retail investors as it embraces prediction markets",
       "ozet": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
       "cevrildi": true,
@@ -1867,6 +1867,27 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
+      "baslik": "Yapay zekâ güvenliğiyle ilgili endişeler nedeniyle siber güvenlik hisseleri yükselirken kripto hisseleri düşüyor",
+      "baslik_kaynak": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "ozet": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-03",
+      "tarih_gorunur": "3 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
       "baslik": "Trump Media, satış baskılarının teminatı etkilediği Bitcoin kredisi şartlarını açıkladı",
       "baslik_kaynak": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
       "ozet": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
@@ -2035,7 +2056,28 @@
       "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Satoshi Döneminden Kalma Bitcoin'ler Hareketleniyor: Piyasa Paniğe Kapılırken En Eski Uyuyan Coin'ler Hareket Ediyor",
+      "baslik": "Örgü Tabanlı Kriptografi Nedir? Kuantum Sonrası Güvenliğin İç Yüzü",
+      "baslik_kaynak": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "ozet": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-03",
+      "tarih_gorunur": "3 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
+    },
+    {
+      "baslik": "Satoshi Dönemine Ait Bitcoin'ler Hareketleniyor: Şimdiye Kadarki En Eski Hareketsiz Coin'ler, Piyasa Paniğe Kapılırken Hareketleniyor",
       "baslik_kaynak": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
       "ozet": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
       "cevrildi": true,
@@ -2075,48 +2117,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
-    },
-    {
-      "baslik": "Bu Hafta Kripto, Adının Ne Anlama Geldiğini Hatırladı",
-      "baslik_kaynak": "This Week, Crypto Remembered What Its Name Means",
-      "ozet": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-      "kurum": "Decrypt",
-      "kurum_tam": "Decrypt",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
-      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
-    },
-    {
-      "baslik": "Polygon, Sınır Ötesi Ödeme Sistemini Coinbase'in Base'ine Taşıyor",
-      "baslik_kaynak": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-      "ozet": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-      "kurum": "Decrypt",
-      "kurum_tam": "Decrypt",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
-      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
       "baslik": "Aylık Stok Faiz ve Kâr Payı İstatistikleri",
@@ -2336,7 +2336,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2357,7 +2357,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2367,7 +2367,7 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
+      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
@@ -2378,7 +2378,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2399,7 +2399,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2409,8 +2409,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
-      "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
+      "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
     },
     {
       "baslik": "Para Tabanı (Kasım)",
@@ -2420,7 +2420,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2588,7 +2588,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "adres": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2598,8 +2598,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
-      "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
+      "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
       "baslik": "Japonya ve Kore Arasındaki İkili Swap Anlaşmasının Yenilenmesi",
@@ -2609,7 +2609,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "adres": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2619,8 +2619,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
-      "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
+      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."
