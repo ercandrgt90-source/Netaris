@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-trump-faiz-karari-oncesinde-fed-baskani-warsh-in-5ad4e4-2026-12-03
 baslik: Trump, faiz kararı öncesinde Fed Başkanı Warsh’ın kendisini aradığını söyledi
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%2,59 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%3,15 yükseldi.
 sirket: Piyasa tepkisi: Trump, faiz kararı öncesinde Fed Başkanı Warsh’ın kendisini aradığını söyledi
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Investing.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,27 (son 3732,84).
-- **Bitcoin** 1 saat içinde yükseldi: +%2,59 (son 53814,50).
+- **Altın** 1 saat içinde yatay kaldı (son 3733,56).
+- **Bitcoin** 1 saat içinde yükseldi: +%3,15 (son 53681,30).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

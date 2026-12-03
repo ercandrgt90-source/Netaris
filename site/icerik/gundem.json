@@ -33,10 +33,31 @@
   "yorumlanan": 11,
   "haberler": [
     {
-      "baslik": "Adalet Bakanlığı: Yapay zekânın genel düzenleyicisi olarak hareket etmeyecektir",
+      "baslik": "US Envoy Witkoff: Had productive meeting with European national security advisers",
+      "baslik_kaynak": "US Envoy Witkoff: Had productive meeting with European national security advisers.",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9878957/US-Envoy-Witkoff-Had-productive-meeting-with-European-national-security-advisers.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-04",
+      "tarih_gorunur": "4 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
+      "foto_atif": "Myotus · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "DOJ: Will not act as a general regulator of AI",
       "baslik_kaynak": "DOJ: Will not act as a general regulator of AI",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -54,10 +75,10 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Adalet Bakanlığı, yapay zekâ konusunda kurumsal uyumluluk için rehberlik yayınladı",
+      "baslik": "DOJ issues guidance for corporate compliance with AI",
       "baslik_kaynak": "DOJ issues guidance for corporate compliance with AI",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -75,10 +96,10 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Tesla CEO'su Elon Musk: Muhtemelen bu ay AB ve Çin'de FSD için onay alacağız. $TSLA",
+      "baslik": "Tesla CEO Elon Musk: Will probably get approval for FSD in EU, China this month. $TSLA",
       "baslik_kaynak": "Tesla CEO Elon Musk: Will probably get approval for FSD in EU, China this month. $TSLA",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -96,10 +117,10 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Kanada Başbakanı Carney: Kanada'da faaliyet göstermek isteyen herhangi bir Çinli otomobil üreticisinin yüksek iş standartlarına uyması gerekecektir",
+      "baslik": "Canada's PM Carney: Any Chinese automaker seeking to operate in Canada would have to follow high labor standards",
       "baslik_kaynak": "Canada's PM Carney: Any Chinese automaker seeking to operate in Canada would have to follow high labor standards.",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -117,10 +138,10 @@
       "foto_atif": "Greg Walters · CC-BY-2.0"
     },
     {
-      "baslik": "Kanada Başbakanı Carney: Bir Çinli otomobil üreticisinin Kanada'ya yapacağı herhangi bir yatırımın %50'nin üzerinde önemli bir Kanada katma değeri içermesi gerekecektir",
+      "baslik": "Canada's PM Carney: Any investment by a Chinese automaker in Canada would have to have substantial Canadian value-added content, above 50%",
       "baslik_kaynak": "Canada's PM Carney: Any investment by a Chinese automaker in Canada would have to have substantial Canadian value-added content, above 50%",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -138,10 +159,10 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Kanada Başbakanı Carney: ABD ile anlaşma için gereken kadar zaman ayıracağız",
+      "baslik": "Canada's PM Carney: Will take as much time as necessary on US deal",
       "baslik_kaynak": "Canada's PM Carney: Will take as much time as necessary on US deal",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -159,10 +180,10 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Senatör Gallego, ABD'li düzenleyicilere banka hesaplarına yönelik kötü niyetli yapay zekâ riskini sordu",
+      "baslik": "Senator Gallego asks US regulators about rogue AI risk to bank accounts",
       "baslik_kaynak": "Senator Gallego asks US regulators about rogue AI risk to bank accounts",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -180,10 +201,10 @@
       "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Tesla hissedarları, 2025 yönetici tazminat planının bir parçası olarak Musk'a hisse senedi primi verilmesi lehinde oy kullandı. $TSLA",
+      "baslik": "Tesla shareholders vote in favor of stock awards for Musk as part of 2025 executive compensation plan. $TSLA",
       "baslik_kaynak": "Tesla shareholders vote in favor of stock awards for Musk as part of 2025 executive compensation plan. $TSLA",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -201,10 +222,10 @@
       "foto_atif": "Bernard Lee · CC0"
     },
     {
-      "baslik": "Tesla Başkanı: Musk ve ekibi, yıllık toplantıda SpaceX birleşme görüşmeleriyle ilgili soruları yanıtlamayacak. $tsla $spcx",
+      "baslik": "Tesla Chair: Musk and Co will not address questions on SpaceX merger talks at annual meeting. $tsla $spcx",
       "baslik_kaynak": "Tesla Chair: Musk and Co will not address questions on SpaceX merger talks at annual meeting. $TSLA $SPCX",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -222,10 +243,10 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Bitcoin Core geliştiricileri, Ocak 2027'nin sonuna kadar kuantum düzeltme önerileri sunma sözü veriyor",
+      "baslik": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
       "baslik_kaynak": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
       "ozet": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -243,10 +264,10 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Coinbase, kuantum korkularının kripto yatırımlarını yeniden şekillendirebileceğini belirterek \"Kırmızı Alarm\" ilan etti",
+      "baslik": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
       "baslik_kaynak": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
       "ozet": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -264,10 +285,10 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "\"Kırmızı Alarm\": Coinbase CEO'su Çalışanlara Kuantum Sonrası Koruma Önlemlerini Hızlandırma Talimatı Verdi",
+      "baslik": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
       "baslik_kaynak": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
       "ozet": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -444,27 +465,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
       "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Ekonomi yönetiminin gündemi emekli, asgari ücret ve sermaye piyasası",
-      "baslik_kaynak": "Ekonomi yönetiminin gündemi emekli, asgari ücret ve sermaye piyasası",
-      "ozet": "Ankara yılı yoğun bir ekonomi gündemiyle tamamlamaya hazırlanıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/ekonomi-yonetiminin-gundemi-emekli-asgari-ucret-ve-sermaye-piyasasi-haberi-935250",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-04",
-      "tarih_gorunur": "4 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/istihdam-ve-ucret-9-3b6311d7.jpg",
-      "foto_atif": "YeraC · CC-BY-SA-4.0"
     },
     {
       "baslik": "Haftalık Akım Faiz ve Kâr Payı İstatistikleri",
@@ -1678,27 +1678,6 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia'dan Huang: Amerika'nın yapay zekâ yarışını kazanması çok önemli. $NVDA",
-      "baslik_kaynak": "Nvidia's Huang: Very important that all of America wins the AI race. $NVDA",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9878643/Nvidias-Huang-Very-important-that-all-of-America-wins-the-AI-race-NVDA.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-17-a6dd0c61.jpg",
-      "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
-    },
-    {
       "baslik": "JPMorgan, \"aşırı\" düşüş yönünde pozisyon alınmasının ardından Bitcoin'de açığa satış pozisyonlarının kapatılmaya başlandığını söylüyor",
       "baslik_kaynak": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
       "ozet": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
@@ -2101,6 +2080,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
+      "baslik": "Trump Media, satış baskılarının teminatı etkilediği Bitcoin kredisi şartlarını açıkladı",
+      "baslik_kaynak": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "ozet": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-03",
+      "tarih_gorunur": "3 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
     },
     {
       "baslik": "Aylık Stok Faiz ve Kâr Payı İstatistikleri",
