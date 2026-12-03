@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-gumus-3-2-firladi-altin-3-600-dolari-korudu-gozler-tarim-d3003a-2026-12-03
 baslik: Gümüş %3,2 fırladı, altın 3.600 doları korudu: Gözler tarım dışı istihdamda
-ozet: İstihdam verisi. Altın 1 saat içinde +%0,33 yükseldi.
+ozet: İstihdam verisi. Altın 1 saat içinde -%0,72 geriledi.
 sirket: Piyasa tepkisi: Gümüş %3,2 fırladı, altın 3.600 doları korudu: Gözler tarım dışı istihdamda
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ sayimlar:
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,33 (son 3767,96).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,22 (son 51587,60).
+- **Altın** 1 saat içinde geriledi: -%0,72 (son 3746,13).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,63 (son 52469,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
