@@ -33,7 +33,28 @@
   "yorumlanan": 12,
   "haberler": [
     {
-      "baslik": "Venezuela Merkez Bankası Başkanı: Ülke, IMF'nin 4. Maddesi kapsamındaki yükümlülüklerini 2027 ortasına kadar yerine getirecek",
+      "baslik": "Meta, 22 Aralık 2026 tarihinde ödenecek hisse başına 0,525 $ tutarında üç aylık nakit temettü açıkladı",
+      "baslik_kaynak": "Meta declares quarterly cash dividend of $0.525 a share payable Dec. 22, 2026",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9879021/Meta-declares-quarterly-cash-dividend-of-0525-a-share-payable-Dec-22-2026.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-04",
+      "tarih_gorunur": "4 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-9a709a75.jpg",
+      "foto_atif": "Sixflashphoto · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Venezuela Merkez Bankası Başkanı: Ülke, IMF'nin 4. Maddesi kapsamındaki yükümlülüklerini 2027'nin ortasına kadar yerine getirecek",
       "baslik_kaynak": "Venezuela central bank chief: country to meet IMF Article IV obligations by mid-2027",
       "ozet": "",
       "cevrildi": true,
@@ -96,7 +117,7 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "ABD Elçisi Witkoff: Avrupa'daki ulusal güvenlik danışmanlarıyla verimli bir toplantı gerçekleştirdim",
+      "baslik": "ABD Elçisi Witkoff: Avrupa'daki ulusal güvenlik danışmanlarıyla verimli bir toplantı gerçekleştirdik",
       "baslik_kaynak": "US Envoy Witkoff: Had productive meeting with European national security advisers.",
       "ozet": "",
       "cevrildi": true,
@@ -117,7 +138,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Adalet Bakanlığı: Yapay zekânın genel düzenleyicisi olarak hareket etmeyecek",
+      "baslik": "Adalet Bakanlığı: Yapay zekânın genel düzenleyicisi olarak hareket etmeyecektir",
       "baslik_kaynak": "DOJ: Will not act as a general regulator of AI",
       "ozet": "",
       "cevrildi": true,
@@ -201,7 +222,7 @@
       "foto_atif": "Greg Walters · CC-BY-2.0"
     },
     {
-      "baslik": "Kanada Başbakanı Carney: Bir Çinli otomobil üreticisinin Kanada'ya yapacağı herhangi bir yatırımın %50'nin üzerinde önemli ölçüde Kanada katma değerli içeriğe sahip olması gerekecektir",
+      "baslik": "Kanada Başbakanı Carney: Bir Çinli otomobil üreticisinin Kanada'ya yapacağı herhangi bir yatırımın %50'nin üzerinde önemli bir Kanada katma değeri içermesi gerekecektir",
       "baslik_kaynak": "Canada's PM Carney: Any investment by a Chinese automaker in Canada would have to have substantial Canadian value-added content, above 50%",
       "ozet": "",
       "cevrildi": true,
@@ -243,7 +264,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Senatör Gallego, ABD'li düzenleyicilere banka hesaplarına yönelik kötü niyetli yapay zekâ riskini sordu",
+      "baslik": "Senatör Gallego, ABD'li düzenleyicilere kötü amaçlı yapay zekânın banka hesaplarına yönelik riskini sordu",
       "baslik_kaynak": "Senator Gallego asks US regulators about rogue AI risk to bank accounts",
       "ozet": "",
       "cevrildi": true,
@@ -264,7 +285,7 @@
       "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Tesla hissedarları, 2025 yönetici tazminat planının bir parçası olarak Musk'a hisse senedi primi verilmesini destekleyen yönde oy kullandı. $TSLA",
+      "baslik": "Tesla hissedarları, 2025 yönetici tazminat planının bir parçası olarak Musk'a hisse senedi primi verilmesi lehinde oy kullandı. $TSLA",
       "baslik_kaynak": "Tesla shareholders vote in favor of stock awards for Musk as part of 2025 executive compensation plan. $TSLA",
       "ozet": "",
       "cevrildi": true,
@@ -306,7 +327,7 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Mark Cuban, \"BTC ve çoğu kripto para yolunu kaybetti\" diyor ve akıllı sözleşmeleri başarısızlık olarak nitelendiriyor",
+      "baslik": "Mark Cuban, \"BTC ve çoğu kripto para yolunu kaybetti\" diyor ve akıllı sözleşmeleri başarısız olarak niteliyor",
       "baslik_kaynak": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
       "ozet": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
       "cevrildi": true,
@@ -390,7 +411,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "\"Kırmızı Alarm\": Coinbase CEO'su Çalışanlara Kuantum Sonrası Korumaları Hızlandırma Talimatı Verdi",
+      "baslik": "\"Kırmızı Alarm\": Coinbase CEO'su Çalışanlara Kuantum Sonrası Koruma Önlemlerini Hızlandırma Talimatı Verdi",
       "baslik_kaynak": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
       "ozet": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
       "cevrildi": true,
@@ -1765,27 +1786,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-17-a6dd0c61.jpg",
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
-    },
-    {
-      "baslik": "Nvidia'dan Huang: Hâlâ ABD güvenlik iznim olup olmadığından emin değilim. $NVDA",
-      "baslik_kaynak": "Nvidia's Huang: Unsure if I still have a US security clearance. $NVDA",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9878650/Nvidias-Huang-Unsure-if-I-still-have-a-US-security-clearance-NVDA.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
-      "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
       "baslik": "JPMorgan, \"aşırı\" düşüş yönünde pozisyon alınmasının ardından Bitcoin'de açığa satış pozisyonlarının kapatılmaya başlandığını söylüyor",
