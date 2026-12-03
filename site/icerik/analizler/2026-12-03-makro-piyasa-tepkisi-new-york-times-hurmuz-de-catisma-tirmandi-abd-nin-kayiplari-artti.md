@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-new-york-times-hurmuz-de-catisma-tirmandi-abd-nin-kayiplari-artti-2026-12-03
 baslik: New York Times: Hürmüz'de çatışma tırmandı, ABD'nin kayıpları arttı
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%2,11 geriledi.
+ozet: Jeopolitik gelişme. Altın 1 saat içinde +%0,93 yükseldi.
 sirket: Piyasa tepkisi: New York Times: Hürmüz'de çatışma tırmandı, ABD'nin kayıpları arttı
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,06 (son 3650,62).
-- **Bitcoin** 1 saat içinde geriledi: -%2,11 (son 57387,60).
+- **Altın** 1 saat içinde yükseldi: +%0,93 (son 3682,78).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,24 (son 56892,10).
 - **Brent petrol** günlük bazda geriledi: -%0,86 — 2026-12-01 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
@@ -42,10 +42,10 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-03 — Petrol fiyatlarında 3 günlük ralli: Hürmüz gerilimi Brent'i 95 dolara taşıdı (BRENT -%0,9, BTC -%2,1, XAU -%0,1)
+- 2026-12-03 — Petrolde Hürmüz gerginliği (BRENT -%0,9, BTC -%3,5, XAU %0,0)
+- 2026-12-03 — Petrol fiyatlarında 3 günlük ralli: Hürmüz gerilimi Brent'i 95 dolara taşıdı (BRENT -%0,9, BTC -%3,5, XAU %0,0)
 - 2026-12-02 — Hürmüz Boğazı’nda ABD’nin sınırları: İran saldırıları devam ediyor (BRENT -%0,9, BTC -%0,4, XAU -%0,2)
 - 2026-12-02 — İran'dan sert misilleme tehdidi: Hürmüz'ü kapatmaya bile gerek kalmaz (BTC -%0,1, XAU -%0,1)
-- 2026-12-02 — WSJ: İran, petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla… (BTC +%0,7, XAU +%0,2)
 
 *Geçmiş hareketler benzer bir sonucun tekrarlanacağını göstermez; yalnızca bu kanalın daha önce nasıl işlediğini aktarır.*
 
