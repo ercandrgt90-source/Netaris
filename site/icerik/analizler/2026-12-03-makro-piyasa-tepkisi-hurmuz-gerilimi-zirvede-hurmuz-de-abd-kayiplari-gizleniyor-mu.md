@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-gerilimi-zirvede-hurmuz-de-abd-kayiplari-gizleniyor-mu-2026-12-03
 baslik: Hürmüz gerilimi zirvede: Hürmüz'de ABD kayıpları gizleniyor mu?
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%1,60 geriledi.
+ozet: Jeopolitik gelişme. Brent petrol günlük içinde -%0,86 geriledi.
 sirket: Piyasa tepkisi: Hürmüz gerilimi zirvede: Hürmüz'de ABD kayıpları gizleniyor mu?
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomist.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,38 (son 3748,62).
-- **Bitcoin** 1 saat içinde geriledi: -%1,60 (son 52024,90).
+- **Altın** 1 saat içinde yatay kaldı (son 3728,71).
+- **Bitcoin** 1 saat içinde geriledi: -%0,52 (son 52660,50).
 - **Brent petrol** günlük bazda geriledi: -%0,86 — 2026-12-01 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
