@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-aralik-ayi-kira-artis-orani-2026-tuik-2026-aralik-kira-7e1856-2026-12-03
 baslik: ARALIK AYI KİRA ARTIŞ ORANI 2026 | TÜİK 2026 Aralık kira artış oranı yüzde kaç oldu, kira zammı ne kadar oldu? TÜİK enflasyonu TEFE-TÜFE oranı 3 Aralık verileri
-ozet: Enflasyon verisi. Altın 1 saat içinde +%0,26 yükseldi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%0,56 yükseldi.
 sirket: Piyasa tepkisi: ARALIK AYI KİRA ARTIŞ ORANI 2026 | TÜİK 2026 Aralık kira artış oranı yüzde kaç oldu, kira zammı ne kadar oldu? TÜİK enflasyonu TEFE-TÜFE oranı 3 Aralık verileri
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,26 (son 3760,90).
-- **Bitcoin** 1 saat içinde geriledi: -%0,15 (son 52299,30).
+- **Altın** 1 saat içinde yükseldi: +%0,34 (son 3764,28).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,56 (son 53038,80).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
