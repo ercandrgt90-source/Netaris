@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-petrol-fiyatlarinda-3-gunluk-ralli-hurmuz-gerilimi-brent-6804f8-2026-12-03
 baslik: Petrol fiyatlarında 3 günlük ralli: Hürmüz gerilimi Brent'i 95 dolara taşıdı
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%2,12 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%3,48 geriledi.
 sirket: Piyasa tepkisi: Petrol fiyatlarında 3 günlük ralli: Hürmüz gerilimi Brent'i 95 dolara taşıdı
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,06 (son 3650,62).
-- **Bitcoin** 1 saat içinde geriledi: -%2,12 (son 57358,30).
+- **Altın** 1 saat içinde yatay kaldı (son 3648,73).
+- **Bitcoin** 1 saat içinde geriledi: -%3,48 (son 56518,60).
 - **Brent petrol** günlük bazda geriledi: -%0,86 — 2026-12-01 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
