@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-new-york-times-hurmuz-de-catisma-tirmandi-abd-nin-kayiplari-artti-2026-12-03
 baslik: New York Times: Hürmüz'de çatışma tırmandı, ABD'nin kayıpları arttı
-ozet: Jeopolitik gelişme. Altın 1 saat içinde +%0,93 yükseldi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%1,76 geriledi.
 sirket: Piyasa tepkisi: New York Times: Hürmüz'de çatışma tırmandı, ABD'nin kayıpları arttı
 kod: OLAY
 donem: 2026-12-03
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,93 (son 3682,78).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,24 (son 56892,10).
+- **Altın** 1 saat içinde yükseldi: +%0,15 (son 3667,45).
+- **Bitcoin** 1 saat içinde geriledi: -%1,76 (son 56284,20).
 - **Brent petrol** günlük bazda geriledi: -%0,86 — 2026-12-01 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
