@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-siber-guvenlik-ve-faiz-artisi-riskleri-arasinda-abd-f38492-2026-12-04
 baslik: Siber güvenlik ve faiz artışı riskleri arasında ABD vadeli işlemleri durağan; tarım dışı istihdam bekleniyor
-ozet: İstihdam verisi. Bitcoin 1 saat içinde -%1,29 geriledi.
+ozet: İstihdam verisi. Bitcoin 1 saat içinde -%1,70 geriledi.
 sirket: Piyasa tepkisi: Siber güvenlik ve faiz artışı riskleri arasında ABD vadeli işlemleri durağan; tarım dışı istihdam bekleniyor
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ sayimlar:
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,44 (son 3733,71).
-- **Bitcoin** 1 saat içinde geriledi: -%1,29 (son 52525,40).
+- **Altın** 1 saat içinde geriledi: -%0,55 (son 3716,46).
+- **Bitcoin** 1 saat içinde geriledi: -%1,70 (son 51900,10).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
