@@ -1,6 +1,6 @@
 ---
 slug: kuresel-gostergeler-2026-12-04
-baslik: Küresel göstergeler: 2 Aralık 2026 tablosu
+baslik: Küresel göstergeler: 3 Aralık 2026 tablosu
 ozet: Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 27 Kasım 2026 tarihli 99,91 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %5,07 (2 Aralık 2026), aynı dönemde 3 baz puan geriledi.…
 sirket: Küresel göstergeler
 kod: MAKRO
@@ -28,7 +28,7 @@ Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14
 | Gösterge | Son değer | Tarih | Dönem değişimi |
 |---|---|---|---|
 | Brent petrol | 98,28 USD/varil | 1 Aralık 2026 | %3,0 yükseldi |
-| ABD efektif fed fonu oranı | %3,89 | 2 Aralık 2026 | 1 baz puan yükseldi |
+| ABD efektif fed fonu oranı | %3,89 | 3 Aralık 2026 | 1 baz puan yükseldi |
 | ABD 2 yıllık tahvil getirisi | %4,86 | 2 Aralık 2026 | yatay kaldı |
 | ABD 10 yıllık tahvil getirisi | %5,07 | 2 Aralık 2026 | 3 baz puan geriledi |
 
@@ -40,7 +40,7 @@ Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi t
 
 ## ABD faiz tarafı
 
-Efektif fed fonu faizi %3,89 (2 Aralık 2026); dönem içinde 1 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,86, 10 yıllık %5,07. Dönem içinde 2 yıllık yatay kaldı, 10 yıllık 3 baz puan geriledi. Aradaki 21 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
+Efektif fed fonu faizi %3,89 (3 Aralık 2026); dönem içinde 1 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,86, 10 yıllık %5,07. Dönem içinde 2 yıllık yatay kaldı, 10 yıllık 3 baz puan geriledi. Aradaki 21 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
 
 ## Türkiye'ye hangi kanallardan geliyor
 
