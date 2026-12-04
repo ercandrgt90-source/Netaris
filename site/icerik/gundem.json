@@ -32,6 +32,27 @@
   "yorumlanan": 21,
   "haberler": [
     {
+      "baslik": "Aralıkta doğal gaz limitine dikkat. Kombiyi açmadan önce bunu bilin",
+      "baslik_kaynak": "Aralıkta doğal gaz limitine dikkat! Kombiyi açmadan önce bunu bilin",
+      "ozet": "Havanın soğumasıyla birlikte doğal gaz tüketimi de artıyor. Peki, aralık ayında doğal gaz tüketim limitleri ne kadar? Limit aşımı halinde faturaya yansıması nasıl oluyor? Kombiyi kaç derecede çalıştırırsak ay sonunda ne kadar fatura öderiz? Detaylar, Ceren Nazan Tekin ve Durak Doğan'ın haberinde...",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.cnnturk.com/video/ekonomi/aralikta-dogal-gaz-limitine-dikkat-kombiyi-acmadan-once-bunu-bilin-3501980",
+      "kurum": "CNN Türk",
+      "kurum_tam": "CNN Türk",
+      "konu": "Enerji",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
+      "foto_atif": "WClarke · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
       "baslik_kaynak": "Reel Efektif Döviz Kuru (Kasım 2026)",
       "ozet": "",
@@ -231,6 +252,27 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
+      "baslik": "OpenAI çalışanlarına halka arzdan önce \"kuzey yıldızı\" olarak geliri hedeflemelerini söylüyor",
+      "baslik_kaynak": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9880686/OpenAI-tells-staff-to-target-revenue-as-North-Star-before-IPO.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-04",
+      "tarih_gorunur": "4 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-9-0b526049.jpg",
+      "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "JD Vance, İran'a yönelik girişimleri koordine etmek için yetkililerle bir araya geldi - Axios",
       "baslik_kaynak": "JD Vance meets officials to coordinate Iran outreach - Axios",
       "ozet": "",
@@ -304,7 +346,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Apple'dan Cook, Broadcom'dan Tan, Qualcomm'dan Amon, AMD'den Su, TSMC'nin Arizona tesisindeki Trump etkinliğine katılıyor - Tsmc $aapl $amd $qcom $avgo",
+      "baslik": "Apple'dan Cook, Broadcom'dan Tan, Qualcomm'dan Amon, AMD'den Su, Trump'ın Tsmc Arizona tesisindeki etkinliğine katılıyor - Tsmc $aapl $amd $qcom $avgo",
       "baslik_kaynak": "Apple's Cook, Broadcom's Tan, Qualcomm's Amon, AMD's Su attending trump event at TSMC Arizona facility -TSMC $AAPL $AMD $QCOM $AVGO",
       "ozet": "",
       "cevrildi": true,
@@ -330,7 +372,7 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "ABD Temsilcisi Meeks: Lutnick, Kessler veya Rubio'nun da ifade vermesini istiyor",
+      "baslik": "ABD Temsilciler Meclisi Üyesi Meeks: Lutnick, Kessler veya Rubio'nun da ifade vermesini istiyor",
       "baslik_kaynak": "US Representative Meeks: Also wants Lutnick, Kessler or Rubio to testify",
       "ozet": "",
       "cevrildi": true,
@@ -1540,27 +1582,6 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Beyaz Saray Kıdemli Danışmanı Hassett: Bu rakam olumsuz yönde sürpriz oldu",
-      "baslik_kaynak": "WH Sr. Adviser Hassett: This number surprised on the downside.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9880340/WH-Sr-Adviser-Hassett-This-number-surprised-on-the-downside.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-04",
-      "tarih_gorunur": "4 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Standard Chartered, yapay zekâ ve kuantum riskleri nedeniyle 2030 yılına kadar Bitcoin fiyat hedeflerini yarıya indirdi",
       "baslik_kaynak": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
       "ozet": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
@@ -1750,27 +1771,6 @@
       "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
     },
     {
-      "baslik": "JPMorgan, Bitcoin'de kısa pozisyon kapatma görüyor, kripto liderleri kuantum sonrası korkulara değiniyor ve daha fazlası",
-      "baslik_kaynak": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-      "ozet": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-      "kurum": "The Block",
-      "kurum_tam": "The Block",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-04",
-      "tarih_gorunur": "4 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
-      "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "ABD ekonomisi, Fed'in faiz kararı öncesinde Kasım ayında 6.000 istihdam kaybetti",
       "baslik_kaynak": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
       "ozet": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
@@ -1918,7 +1918,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Kripto Korkusu Rekor Düşüşe Ulaşırken Bitcoin 50.000 $'ın Altına Düştü: Sırada Ne Var?",
+      "baslik": "Kripto Korkusu Rekor Düzeyde Düşerken Bitcoin 50.000 $'ın Altına Düştü: Sırada Ne Var?",
       "baslik_kaynak": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
       "ozet": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
       "cevrildi": true,

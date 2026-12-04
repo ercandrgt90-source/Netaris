@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-aylik-fiyat-gelismeleri-kasim-2026-2026-12-04
 baslik: Aylık Fiyat Gelişmeleri (Kasım 2026)
-ozet: Enflasyon verisi. Bitcoin 1 saat içinde -%1,93 geriledi.
+ozet: Enflasyon verisi. Altın 1 saat içinde +%0,74 yükseldi.
 sirket: Piyasa tepkisi: Aylık Fiyat Gelişmeleri (Kasım 2026)
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: TCMB.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3766,79).
-- **Bitcoin** 1 saat içinde geriledi: -%1,93 (son 49130,70).
+- **Altın** 1 saat içinde yükseldi: +%0,74 (son 3784,26).
+- **Bitcoin** 1 saat içinde geriledi: -%0,56 (son 49394,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
