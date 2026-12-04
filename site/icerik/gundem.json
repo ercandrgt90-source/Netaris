@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03",
+  "guncelleme": "2026-12-04",
   "kaynaklar": [
     "AA",
     "BloombergHT",
@@ -30,8 +30,34 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 12,
+  "yorumlanan": 13,
   "haberler": [
+    {
+      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Husiler tarafından Riyad vilayetine fırlatılan seyir füzesi önlendi",
+      "baslik_kaynak": "Saudi-led coalition: intercepted cruise missile launched by Houthis toward Riyadh province",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9879081/Saudi-led-coalition-intercepted-cruise-missile-launched-by-Houthis-toward-Riyadh-province.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-04",
+      "tarih_gorunur": "4 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
+    },
     {
       "baslik": "Meta, 22 Aralık 2026 tarihinde ödenecek hisse başına 0,525 $ tutarında üç aylık nakit temettü açıkladı",
       "baslik_kaynak": "Meta declares quarterly cash dividend of $0.525 a share payable Dec. 22, 2026",
@@ -638,6 +664,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
       "foto_atif": "DXR · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "American Bitcoin yöneticisi 269.082 dolarlık hisse satın aldı",
+      "baslik_kaynak": "American Bitcoin yöneticisi 269.082 dolarlık hisse satın aldı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/american-bitcoin-yoneticisi-269082-dolarlk-hisse-satn-ald-93CH-4182474",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-04",
+      "tarih_gorunur": "4 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
+      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
       "baslik": "SPK'dan Metro Menkul kararı",
@@ -1767,27 +1814,6 @@
       "foto_atif": "User:A,Ocram · PDM"
     },
     {
-      "baslik": "Nvidia'dan Huang: ABD yeni bir politika belirlemek isterse buna uyacağız. $NVDA",
-      "baslik_kaynak": "Nvidia's Huang: Will comply if the US wants to set new policy. $NVDA",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9878655/Nvidias-Huang-Will-comply-if-the-US-wants-to-set-new-policy-NVDA.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-17-a6dd0c61.jpg",
-      "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
-    },
-    {
       "baslik": "JPMorgan, \"aşırı\" düşüş yönünde pozisyon alınmasının ardından Bitcoin'de açığa satış pozisyonlarının kapatılmaya başlandığını söylüyor",
       "baslik_kaynak": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
       "ozet": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
@@ -2085,27 +2111,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
       "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Sequoia, yeni kripto alım satım teknolojisi platformu Twilight'ı destekliyor",
-      "baslik_kaynak": "Sequoia backs new crypto trading tech platform Twilight",
-      "ozet": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "kurum": "CoinDesk",
-      "kurum_tam": "CoinDesk",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-03",
-      "tarih_gorunur": "3 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
-      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
       "baslik": "Aylık Stok Faiz ve Kâr Payı İstatistikleri",
