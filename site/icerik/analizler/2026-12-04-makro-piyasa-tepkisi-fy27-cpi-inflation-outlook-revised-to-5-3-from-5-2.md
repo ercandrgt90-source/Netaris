@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fy27-cpi-inflation-outlook-revised-to-5-3-from-5-2-2026-12-04
 baslik: FY27 CPI inflation outlook revised to 5.3% from 5.2%
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,96 geriledi.
+ozet: Enflasyon verisi. Altın 1 saat içinde -%0,85 geriledi.
 sirket: Piyasa tepkisi: FY27 CPI inflation outlook revised to 5.3% from 5.2%
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,96 (son 3647,53).
-- **Bitcoin** 1 saat içinde geriledi: -%0,53 (son 51500,10).
+- **Altın** 1 saat içinde geriledi: -%0,85 (son 3647,03).
+- **Bitcoin** 1 saat içinde geriledi: -%0,30 (son 51421,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
@@ -38,7 +38,7 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-04 — Q2 CPI inflation estimated at 5.3% (BTC -%0,5, XAU -%1,0)
+- 2026-12-04 — Q2 CPI inflation estimated at 5.3% (BTC -%0,3, XAU -%0,9)
 - 2026-12-04 — Bank of Japan deputy governor Himino: BoJ's previous monetary easing and… (BTC +%0,4, XAU -%0,8)
 - 2026-12-03 — ARALIK AYI KİRA ARTIŞ ORANI 2026 | TÜİK 2026 Aralık kira artış oranı yüzde kaç… (BTC +%0,6, XAU +%0,3)
 - 2026-12-03 — Şimşek'ten enflasyon açıklaması: Yıllık kira enflasyonu 30 aydır geriliyor (BTC -%0,2, XAU -%0,3)

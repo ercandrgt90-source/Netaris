@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-q2-cpi-inflation-estimated-at-5-3-2026-12-04
 baslik: Q2 CPI inflation estimated at 5.3%
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,96 geriledi.
+ozet: Enflasyon verisi. Altın 1 saat içinde -%0,85 geriledi.
 sirket: Piyasa tepkisi: Q2 CPI inflation estimated at 5.3%
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,96 (son 3647,53).
-- **Bitcoin** 1 saat içinde geriledi: -%0,53 (son 51500,10).
+- **Altın** 1 saat içinde geriledi: -%0,85 (son 3647,03).
+- **Bitcoin** 1 saat içinde geriledi: -%0,30 (son 51421,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
