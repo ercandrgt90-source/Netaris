@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-abd-de-tarim-disi-istihdamda-sok-dusus-2026-12-04
 baslik: ABD'de tarım dışı istihdamda şok düşüş
-ozet: İstihdam verisi. Bitcoin 1 saat içinde +%1,68 yükseldi.
+ozet: İstihdam verisi. Bitcoin 1 saat içinde -%1,39 geriledi.
 sirket: Piyasa tepkisi: ABD'de tarım dışı istihdamda şok düşüş
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ sayimlar:
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,16 (son 3783,08).
-- **Bitcoin** 1 saat içinde yükseldi: +%1,68 (son 48442,60).
+- **Altın** 1 saat içinde yükseldi: +%0,09 (son 3789,57).
+- **Bitcoin** 1 saat içinde geriledi: -%1,39 (son 48073,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
