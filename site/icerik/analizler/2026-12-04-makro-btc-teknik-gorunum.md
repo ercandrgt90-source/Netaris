@@ -1,7 +1,7 @@
 ---
 slug: btc-teknik-gorunum-2026-12-04
 baslik: Bitcoin: RSI aşırı satım bölgesinde
-ozet: Bitcoin 51463 $ seviyesinde. Değişim: günlük -%2,5, haftalık -%14,0, aylık -%36,0. RSI(14) 16,9 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
+ozet: Bitcoin 51112 $ seviyesinde. Değişim: günlük -%3,1, haftalık -%14,6, aylık -%36,5. RSI(14) 16,6 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
 sirket: BTC teknik görünüm
 kod: BTC
 donem: 2026-12-04
@@ -12,7 +12,7 @@ yazar:
 unvan: 
 kurgusal: hayir
 grafik_tur: cizgi
-grafik: 80334,30;79090,30;78449,60;78288,60;76542,00;77210,90;77264,90;76800,20;78193,10;75585,10;76146,10;76354,80;80878,10;81226,50;81164,00;86593,80;86196,70;84384,60;84380,00;84090,50;84426,70;84444,20;83462,70;83633,40;83564,70;84849,10;84503,70;84740,00;86510,40;85751,50;85542,10;83276,10;81683,80;82559,40;82912,70;83675,60;81737,10;83101,20;81576,40;82133,70;81500,80;81382,00;82001,70;81843,70;82936,10;84022,50;81315,90;81086,20;80771,90;80048,50;80001,90;80800,90;81287,10;77800,00;77204,30;77437,00;78239,20;76675,80;77331,70;80440,80;75979,90;75741,60;75753,90;74737,90;75253,10;73700,30;73928,40;71370,70;68235,90;64115,10;65314,60;64810,60;64877,00;62984,60;61913,50;58806,30;60088,60;61170,10;61214,30;59741,20;60368,60;60499,20;59863,70;59323,20;59953,90;59538,00;59636,30;58865,80;52760,70;51462,90
+grafik: 80334,30;79090,30;78449,60;78288,60;76542,00;77210,90;77264,90;76800,20;78193,10;75585,10;76146,10;76354,80;80878,10;81226,50;81164,00;86593,80;86196,70;84384,60;84380,00;84090,50;84426,70;84444,20;83462,70;83633,40;83564,70;84849,10;84503,70;84740,00;86510,40;85751,50;85542,10;83276,10;81683,80;82559,40;82912,70;83675,60;81737,10;83101,20;81576,40;82133,70;81500,80;81382,00;82001,70;81843,70;82936,10;84022,50;81315,90;81086,20;80771,90;80048,50;80001,90;80800,90;81287,10;77800,00;77204,30;77437,00;78239,20;76675,80;77331,70;80440,80;75979,90;75741,60;75753,90;74737,90;75253,10;73700,30;73928,40;71370,70;68235,90;64115,10;65314,60;64810,60;64877,00;62984,60;61913,50;58806,30;60088,60;61170,10;61214,30;59741,20;60368,60;60499,20;59863,70;59323,20;59953,90;59538,00;59636,30;58865,80;52760,70;51111,90
 grafik_kod: Bitcoin
 grafik_birim: USD
 kaynaklar: Kraken
@@ -21,34 +21,34 @@ sayimlar: 260|günlük mum;3|fiyat seviyesi;7|hesaplanan gösterge;90|günlük p
 
 ## Özet
 
-Bitcoin 51463 $ seviyesinde. Değişim: günlük -%2,5, haftalık -%14,0, aylık -%36,0. RSI(14) 16,9 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
+Bitcoin 51112 $ seviyesinde. Değişim: günlük -%3,1, haftalık -%14,6, aylık -%36,5. RSI(14) 16,6 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
 
 ## Göstergeler
 
 | Gösterge | Değer |
 |---|---|
-| Fiyat | 51463 $ |
-| 20 günlük ortalama | 60160 $ |
-| 50 günlük ortalama | 70723 $ |
-| 200 günlük ortalama | 71057 $ |
-| RSI (14) | 16,9 |
-| MACD histogram | -236,66 |
-| Günlük oynaklık (ATR/fiyat) | %6,5 |
-| Bollinger bant genişliği | %22,0 |
+| Fiyat | 51112 $ |
+| 20 günlük ortalama | 60142 $ |
+| 50 günlük ortalama | 70716 $ |
+| 200 günlük ortalama | 71055 $ |
+| RSI (14) | 16,6 |
+| MACD histogram | -259,06 |
+| Günlük oynaklık (ATR/fiyat) | %6,6 |
+| Bollinger bant genişliği | %22,3 |
 | 90 günlük zirve | 87447 $ |
 | 90 günlük dip | 50019 $ |
 
 ## Hareketli ortalamalar
 
-Fiyat 20, 50 ve 200 günlük hareketli ortalamaların üçünün de altında. Teknik yorumda bu dizilim, kısa ve uzun vadeli ortalamaların aşağı yönlü sıralandığı bir yapı olarak tanımlanır. 50 günlük ortalama, 200 günlüğün %0,5 altında (70723 $ / 71057 $).
+Fiyat 20, 50 ve 200 günlük hareketli ortalamaların üçünün de altında. Teknik yorumda bu dizilim, kısa ve uzun vadeli ortalamaların aşağı yönlü sıralandığı bir yapı olarak tanımlanır. 50 günlük ortalama, 200 günlüğün %0,5 altında (70716 $ / 71055 $).
 
 ## Momentum
 
-RSI(14) 16,9 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -4389,34, işaret çizgisi -4152,68; histogram -236,66. Çizgi işaretin altında. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
+RSI(14) 16,6 ile geleneksel yorumda **aşırı satım** bölgesi sayılan 30 seviyesinin altında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -4417,34, işaret çizgisi -4158,28; histogram -259,06. Çizgi işaretin altında. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
 
 ## Oynaklık
 
-Ortalama günlük hareket aralığı (ATR-14) 3367 $, fiyatın %6,5'ine denk geliyor. Bollinger bantları 53536 $ — 66783 $ aralığında; fiyat alt bandın altında. Bant genişliği %22,0. Fiyat, 90 günlük zirveye göre -%41,1 konumda.
+Ortalama günlük hareket aralığı (ATR-14) 3367 $, fiyatın %6,6'ine denk geliyor. Bollinger bantları 53425 $ — 66859 $ aralığında; fiyat alt bandın altında. Bant genişliği %22,3. Fiyat, 90 günlük zirveye göre -%41,6 konumda.
 
 ## Fiyat seviyeleri
 
