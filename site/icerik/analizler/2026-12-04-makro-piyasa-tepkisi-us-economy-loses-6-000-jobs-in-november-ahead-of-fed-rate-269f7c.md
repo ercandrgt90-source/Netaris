@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-us-economy-loses-6-000-jobs-in-november-ahead-of-fed-rate-269f7c-2026-12-04
 baslik: US economy loses 6,000 jobs in November ahead of Fed rate decision
-ozet: Faiz kararı. Altın 1 saat içinde +%0,43 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%2,53 geriledi.
 sirket: Piyasa tepkisi: US economy loses 6,000 jobs in November ahead of Fed rate decision
 kod: OLAY
 donem: 2026-12-04
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Cointelegraph.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,43 (son 3767,30).
-- **Bitcoin** 1 saat içinde geriledi: -%0,29 (son 50429,50).
+- **Altın** 1 saat içinde geriledi: -%0,16 (son 3761,58).
+- **Bitcoin** 1 saat içinde geriledi: -%2,53 (son 49388,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
