@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "Fed Kurulu, First Bancorp'un başvurusunun onaylandığını duyurdu",
@@ -1633,27 +1633,6 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "Bakan Şimşek: ABD/İsrail-İran savaşının enerji arzındaki yıkıcı etkisi Rusya-Ukrayna Savaşı'nın 7 katı büyüklüğünde",
-      "baslik_kaynak": "Bakan Şimşek: ABD/İsrail-İran savaşının enerji arzındaki yıkıcı etkisi Rusya-Ukrayna Savaşı'nın 7 katı büyüklüğünde",
-      "ozet": "Bakan Şimşek, ABD/İsrail-İran savaşı sonucunda çok önemli bir enerji güzergahının büyük ölçüde kapalı olduğunu belirterek, \"Bu savaşın enerji arzındaki yıkıcı etkisi Rusya-Ukrayna Savaşı'nın 7 katı büyüklüğünde.\" dedi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-abd-israil-iran-savasinin-enerji-arzindaki-yikici-etkisi-rusya-ukrayna-savasinin-7-kati-buyuklugunde/4148991",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Enerji",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-16-71b1ce54.jpg",
-      "foto_atif": "HdeK · CC-BY-SA-3.0"
-    },
-    {
       "baslik": "Alaçatı Rüzgar Enerjisi Santrali yerli türbinlerle yenilendi",
       "baslik_kaynak": "Alaçatı Rüzgar Enerjisi Santrali yerli türbinlerle yenilendi",
       "ozet": "Türkiye'nin ilk rüzgar enerjisi santrallerinden biri olan İzmir'deki Alaçatı Rüzgar Enerjisi Santrali'nde (RES), Elektrik Üretim AŞ (EÜAŞ) ve ASELSAN iş birliğiyle ekonomik ömrünü tamamlayan 12 türbinin yerine 2 yerli türbin devreye alındı.",
@@ -2085,6 +2064,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-11-39672784.jpg",
       "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "TSMC'den ABD'ye 365 milyar dolarlık dev çip yatırımı: 111 bin yeni istihdam yaratacak",
+      "baslik_kaynak": "TSMC'den ABD'ye 365 milyar dolarlık dev çip yatırımı: 111 bin yeni istihdam yaratacak",
+      "ozet": "ABD Başkanı Donald Trump, Tayvan merkezli yarı iletken şirketi TSMC'nin Arizona eyaletindeki yeni üretim tesisiyle ülkesindeki toplam yatırım tutarının 365 milyar dolara ulaştığını bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/dunya/tsmc-den-abd-ye-365-milyar-dolarlik-dev-cip-yatirimi-111-bin-yeni-istihdam-yaratacak-81644",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
+      "kanallar": [
+        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
+        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
+        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
+        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
+      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
     },
     {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
