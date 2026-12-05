@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 35,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "Fed Kurulu, First Bancorp'un başvurusunun onaylandığını duyurdu",
@@ -74,7 +74,7 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "İran'ın Hatemü'l-Enbiya Merkez Karargâhı: ABD'ye ait bir F-16 savaş uçağı, yine ABD'ye ait başka bir F-16 tarafından düşürüldü - sözcü",
+      "baslik": "İran'ın Hatemü'l-Enbiya Merkez Karargahı: ABD'ye ait bir F-16 savaş uçağı, yine ABD'ye ait başka bir F-16 tarafından düşürüldü - sözcü",
       "baslik_kaynak": "Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson",
       "ozet": "",
       "cevrildi": true,
@@ -1157,6 +1157,31 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
+      "baslik": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
+      "baslik_kaynak": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu, elektrik piyasasında dengeden sorumlu grup üyelerinin enerji dengesizliklerinin grup içinde değerlendirilmesinde esas alınan oran sınırını 1 Ocak 2027'den itibaren yüzde 4,9 olarak belirledi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/epdknin-elektrik-piyasasina-iliskin-kararlari-resmi-gazetede/4148621",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Enerji",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Türkiye net enerji ithalatçısıdır; ham petrol ve doğal gaz faturası cari işlemler dengesinin en büyük kalemlerinden biridir.",
+      "kanallar": [
+        "İthalat faturası: enerji fiyatındaki hareket, cari işlemler dengesine doğrudan yansıyan bir girdidir.",
+        "Enflasyon geçişi: akaryakıt fiyatları üzerinden tüketici enflasyonuna geçiş kanalı vardır; hız ve büyüklük vergi yapısına ve kur seviyesine bağlıdır.",
+        "Sektörel maliyet: yakıt maliyetinin gider içindeki payı yüksek sektörler (havayolu, karayolu lojistiği, petrokimya, enerji yoğun sanayi) bu kalemden daha erken etkilenir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/enerji-19-7f38d155.jpg",
+      "foto_atif": "Calistemon · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Dış ticaret mevzuatına aykırı davranan firmalara 11 ayda 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
       "baslik_kaynak": "Dış ticaret mevzuatına aykırı davranan firmalara 11 ayda 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
       "ozet": "Ticaret Bakanlığı bu yılın 11 ayında dış ticaret işlemleri kapsamında yapılan sonradan ve ikincil kontrol denetimleri sonucunda toplam 18,6 milyar liralık ek tahakkuk ve ceza kararı düzenlendiğini bildirdi.",
@@ -1228,6 +1253,32 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
+    },
+    {
+      "baslik": "Bitcoin (BTC) neden düştü? Ethereum (ETH) neden düşüyor? Kripto paralardaki düşüşün nedeni nedir?",
+      "baslik_kaynak": "Bitcoin (BTC) neden düştü? Ethereum (ETH) neden düşüyor? Kripto paralardaki düşüşün nedeni nedir?",
+      "ozet": "Bitcoin ve Ethereum yüzde 10'dan fazla düştü. Altcoinlerde de resmen kan ağlıyor. Kripto para yatırımcısı deyim yerindeyse ah vah ederken düşüşün nedeni araştırılıyor. Sık sık \"Bitcoin, Ethereum neden düştü\" sorusu geliyor.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/bitcoin-btc-neden-dustu-ethereum-eth-neden-dusuyor-kripto-paralardaki-dususun-nedeni-nedir-haberi-849965",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
+      "kanallar": [
+        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
+        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
+        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
+        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
       "baslik": "Çip devinden ABD'ye darbe: 45 milyar dolarlık fabrika yatırımından vazgeçti",
@@ -1370,30 +1421,25 @@
       "foto_atif": "Paul Harrison · CC-BY-SA-4.0"
     },
     {
-      "baslik": "EPDK'dan elektrik piyasasına yüzde 4,9'luk sınır",
-      "baslik_kaynak": "EPDK'dan elektrik piyasasına yüzde 4,9'luk sınır",
-      "ozet": "EPDK, elektrik piyasasında enerji dengesizliklerinin hesaplanmasına ilişkin kuralları değiştirdi. Resmi Gazete'de yayımlanan düzenlemelerle yüzde 4,9'luk dengesizlik sınırı belirlenirken bazı uygulamaların yürürlük tarihleri de ertelendi.",
+      "baslik": "Avrupa Birliği'nden Çin kaynaklı lastik ve termal kağıt ithalatına yeni gümrük duvarı",
+      "baslik_kaynak": "Avrupa Birliği'nden Çin kaynaklı lastik ve termal kağıt ithalatına yeni gümrük duvarı",
+      "ozet": "Çin'deki devlet desteklerinin birlik içindeki sanayiciyi olumsuz etkilediğini belirleyen Avrupa Komisyonu; binek araç ile hafif ticari lastiklere yüzde 24,01'e, kasa fişi yapımında kullanılan hafif termal kağıda ise yüzde 70,5'e ulaşan sübvansiyon karşıtı vergiler koydu.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/epdkdan-elektrik-piyasasina-yuzde-49luk-sinir-haberi-849953",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Enerji",
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/avrupa-birliginden-cin-kaynakli-lastik-ve-termal-kagit-ithalatina-yeni-gumruk-duvari-haberi-935545",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Dış ticaret",
       "tarih": "2026-12-05",
       "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
-      "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
-      "foto_atif": "W.carter · CC0"
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/dis-ticaret-9-fae0ad65.jpg",
+      "foto_atif": "H. Zell · CC-BY-SA-3.0"
     },
     {
       "baslik": "Goldman Sachs'tan Fed tahmini: Zayıf istihdam verisi faiz artırımlarını durdurmayacak",
@@ -1420,84 +1466,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Trump'ın ev sahipliği yapacağı G20 Zirvesi'ne Putin katılmayacak",
-      "baslik_kaynak": "Trump'ın ev sahipliği yapacağı G20 Zirvesi'ne Putin katılmayacak",
-      "ozet": "ABD Başkanı Donald Trump, 14-15 Aralık tarihlerinde Florida'da düzenlenecek G20 Liderler Zirvesi'ne Rusya Devlet Başkanı Vladimir Putin'in katılmasını beklemediğini açıkladı. Moskova, zirvede Rus heyetine Dışişleri Bakanı Sergey Lavrov'un başkanlık edeceğini doğruladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/gundem/trumpin-ev-sahipligi-yapacagi-g20-zirvesine-putin-katilmayacak-haberi-935532",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "Trump'tan caz efsanesi Billie Holiday'e 67 yıl sonra gelen af",
-      "baslik_kaynak": "Trump'tan caz efsanesi Billie Holiday'e 67 yıl sonra gelen af",
-      "ozet": "ABD Başkanı Donald Trump, caz müziğinin efsane isimlerinden Billie Holiday'i ölümünden sonra affetti. 1947 yılında uyuşturucu bulundurma suçlamasını kabul ederek hapis cezasına çarptırılan Holiday, Trump'ın bu hafta affettiği onlarca kişi arasında yer aldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/trumptan-caz-efsanesi-billie-holidaye-67-yil-sonra-gelen-af-haberi-935527",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "Azerbaycan'dan İran'a nota ve dikkat çeken yaptırım kararı",
-      "baslik_kaynak": "Azerbaycan'dan İran'a nota ve dikkat çeken yaptırım kararı",
-      "ozet": "Azerbaycan, İranlı milletvekili Ali Hezrian'ın ülkenin egemenliğini ve devlet yapısını hedef alan açıklamalarına tepki göstererek Tahran yönetimine protesto notası verdi. Bakü ayrıca Hezrian'ı istenmeyen kişiler listesine alırken İran'dan benzer açıklamaların tekrarlanmaması için önlem talep etti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/azerbaycandan-irana-nota-ve-dikkat-ceken-yaptirim-karari-haberi-935526",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Gümrükte kaçağa geçit yok: Cezalar yüzde 71 arttı",
@@ -1610,30 +1578,30 @@
       "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC-BY-SA-4.0"
     },
     {
-      "baslik": "TCMB açıkladı: Kasım ayında enflasyonun ana eğilimi geriledi",
-      "baslik_kaynak": "TCMB açıkladı: Kasım ayında enflasyonun ana eğilimi geriledi",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), kasım ayına ilişkin Fiyat Gelişmeleri Raporu'nu yayımladı. Rapora göre, gıda dışındaki gruplarda kaydedilen olumlu gelişmelerin etkisiyle enflasyonun ana eğiliminde hem aylık hem de üç aylık ortalamalar itibarıyla düşüş görüldü.",
+      "baslik": "İran savaşı Körfez petrol sevkiyatlarını tehdit ediyor, bölgesel diplomasi yoğunlaşıyor",
+      "baslik_kaynak": "İran savaşı Körfez petrol sevkiyatlarını tehdit ediyor, bölgesel diplomasi yoğunlaşıyor",
+      "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/ekonomi-haberleri/tcmb-acikladi-kasim-ayinda-enflasyonun-ana-egilimi-geriledi-81632",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Para politikası",
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/economy-news/iran-savas-korfez-petrol-sevkiyatlarn-tehdit-ediyor-bolgesel-diplomasi-yogunlasyor-4184102",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Enerji",
       "tarih": "2026-12-05",
       "tarih_gorunur": "5 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
       "kanallar": [
-        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
-        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
-        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
-        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
       ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
-      "foto_atif": "Daniel Schwen · CC-BY-SA-4.0"
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
+      "foto_atif": "Sw257 · CC-BY-SA-4.0"
     },
     {
       "baslik": "Trump, BM Büyükelçisi Mike Waltz’u Beyaz Saray sözcüsü olarak atadı",
@@ -1660,6 +1628,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
       "foto_atif": "Bernard Gagnon · CC0"
+    },
+    {
+      "baslik": "Merck yönetim kurulu üyesi Lavizzo-Mourey yıl sonunda emekliye ayrılıyor",
+      "baslik_kaynak": "Merck yönetim kurulu üyesi Lavizzo-Mourey yıl sonunda emekliye ayrılıyor",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/sec-filings/merck-yonetim-kurulu-uyesi-lavizzomourey-yl-sonunda-emekliye-ayrlyor-93CH-4184104",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
+      "foto_atif": "Greg Walters · CC-BY-2.0"
     },
     {
       "baslik": "United Airlines Holdings vergi avantajları planını uzattı, kullanım fiyatını artırdı",

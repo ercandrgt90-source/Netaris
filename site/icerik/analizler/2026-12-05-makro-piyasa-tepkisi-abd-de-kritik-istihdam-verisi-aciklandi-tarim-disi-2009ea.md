@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-abd-de-kritik-istihdam-verisi-aciklandi-tarim-disi-2009ea-2026-12-05
 baslik: ABD'de kritik istihdam verisi açıklandı! Tarım dışı istihdam kasımda beklentilerin aksine geriledi
-ozet: İstihdam verisi. Bitcoin 1 saat içinde +%0,96 yükseldi.
+ozet: İstihdam verisi. Bitcoin 1 saat içinde -%0,18 geriledi.
 sirket: Piyasa tepkisi: ABD'de kritik istihdam verisi açıklandı! Tarım dışı istihdam kasımda beklentilerin aksine geriledi
 kod: OLAY
 donem: 2026-12-05
@@ -23,8 +23,8 @@ sayimlar:
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,07 (son 3795,15).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,96 (son 45000,10).
+- **Altın** 1 saat içinde geriledi: -%0,12 (son 3795,15).
+- **Bitcoin** 1 saat içinde geriledi: -%0,18 (son 44804,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
