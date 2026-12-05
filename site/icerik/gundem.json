@@ -14,6 +14,7 @@
     "ECB",
     "EIA",
     "ESMA",
+    "Ekonomim",
     "Ekonomist",
     "FCA",
     "Fed",
@@ -28,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 31,
   "haberler": [
     {
       "baslik": "Fed Kurulu, First Bancorp'un başvurusunun onaylandığını duyurdu",
@@ -73,7 +74,7 @@
       "foto_atif": "kallerna · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Yemen'deki Husi yönetimindeki El Masira TV: Suudi Arabistan, San'a'daki petrol şirketini vurdu",
+      "baslik": "Yemen'in Husi yönetimindeki Al Masirah televizyonu: Suudi Arabistan, San'a'daki petrol şirketini vurdu",
       "baslik_kaynak": "Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa",
       "ozet": "",
       "cevrildi": true,
@@ -1716,6 +1717,27 @@
       "foto_atif": "Hugh Venables · CC-BY-SA-2.0"
     },
     {
+      "baslik": "Bitcoin’de kuantum depremi: 42 bin doların altı görüldü",
+      "baslik_kaynak": "Bitcoin’de kuantum depremi: 42 bin doların altı görüldü",
+      "ozet": "Kuantum bilgisayarların kripto para güvenliğini tehdit edebileceği endişesi Bitcoin’de sert satışları tetikledi. Ocak 2024’ten bu yana en düşük seviyesine gerileyen Bitcoin’de gözler 40 bin dolar sınırına çevrildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/bitcoinde-kuantum-depremi-42-bin-dolarin-alti-goruldu-haberi-849995",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-8-740eb829.jpg",
+      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
       "baslik": "Kiralık evden eski karavana geçti: Ayda 52 bin TL cebinde kaldı",
       "baslik_kaynak": "Kiralık evden eski karavana geçti: Ayda 52 bin TL cebinde kaldı",
       "ozet": "İngiltere’de kira ve faturalar yüzünden para biriktiremeyen Megan ve Kain Ronan, iki yatak odalı evlerinden eski bir karavana taşınmaya karar verdi. Çift, barınma giderlerini yarıya indirerek yılda 9 bin 600 sterlin (633 bin 600 TL) biriktirmeyi hedefliyor.",
@@ -1786,6 +1808,27 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
       "foto_atif": "Tony Webster · CC-BY-2.0"
+    },
+    {
+      "baslik": "Altın fiyatlarında kritik dönemeç: Dört büyük bankadan revize geldi",
+      "baslik_kaynak": "Altın fiyatlarında kritik dönemeç: Dört büyük bankadan revize geldi",
+      "ozet": "Altın fiyatları güçlü dolar, yükselen ABD tahvil getirileri ve Fed'in faiz politikasına ilişkin beklentiler nedeniyle baskı altında kalırken, küresel finans kuruluşlarından yeni değerlendirmeler geldi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/foto-galeri/ekonomi/altin-fiyatlarinda-kritik-donemec-dort-buyuk-bankadan-revize-geldi-galeri-935636",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Altın ve emtia",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/altin-ve-emtia-8-0eb87a46.jpg",
+      "foto_atif": "Osmar Valdebenito from Santiago, Chile · CC-BY-SA-2.0"
     },
     {
       "baslik": "Bakan Bolat: Savaş krizlerini ekonomiye yansıtmamayı başardık",
@@ -2037,53 +2080,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-11-39672784.jpg",
       "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "TSMC'den ABD'ye 365 milyar dolarlık dev çip yatırımı: 111 bin yeni istihdam yaratacak",
-      "baslik_kaynak": "TSMC'den ABD'ye 365 milyar dolarlık dev çip yatırımı: 111 bin yeni istihdam yaratacak",
-      "ozet": "ABD Başkanı Donald Trump, Tayvan merkezli yarı iletken şirketi TSMC'nin Arizona eyaletindeki yeni üretim tesisiyle ülkesindeki toplam yatırım tutarının 365 milyar dolara ulaştığını bildirdi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/dunya/tsmc-den-abd-ye-365-milyar-dolarlik-dev-cip-yatirimi-111-bin-yeni-istihdam-yaratacak-81644",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
-      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Suudi Arabistan, Ocak ayı petrol fiyatlarını Asya için düşürdü",
-      "baslik_kaynak": "Suudi Arabistan, Ocak ayı petrol fiyatlarını Asya için düşürdü",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/suudi-arabistan-asya-icin-ocak-ay-petrol-fiyatlarn-ust-uste-ucuncu-kez-indirdi-4184122",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Enerji",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-12-87d7f650.jpg",
-      "foto_atif": "AliAbuRas · CC-BY-SA-4.0"
     },
     {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",

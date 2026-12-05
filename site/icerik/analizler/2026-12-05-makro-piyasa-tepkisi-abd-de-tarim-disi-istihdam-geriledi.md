@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-abd-de-tarim-disi-istihdam-geriledi-2026-12-05
 baslik: ABD'de tarım dışı istihdam geriledi
-ozet: İstihdam verisi. Bitcoin 1 saat içinde -%0,72 geriledi.
+ozet: İstihdam verisi. Bitcoin 1 saat içinde -%1,24 geriledi.
 sirket: Piyasa tepkisi: ABD'de tarım dışı istihdam geriledi
 kod: OLAY
 donem: 2026-12-05
@@ -23,8 +23,8 @@ sayimlar:
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3795,15).
-- **Bitcoin** 1 saat içinde geriledi: -%0,72 (son 42084,60).
+- **Altın** 1 saat içinde geriledi: -%0,06 (son 3795,15).
+- **Bitcoin** 1 saat içinde geriledi: -%1,24 (son 42371,80).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
