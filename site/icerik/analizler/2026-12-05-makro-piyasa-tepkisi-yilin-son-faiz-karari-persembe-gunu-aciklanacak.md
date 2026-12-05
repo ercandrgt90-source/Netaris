@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-yilin-son-faiz-karari-persembe-gunu-aciklanacak-2026-12-05
 baslik: Yılın son faiz kararı perşembe günü açıklanacak
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,62 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%3,96 geriledi.
 sirket: Piyasa tepkisi: Yılın son faiz kararı perşembe günü açıklanacak
 kod: OLAY
 donem: 2026-12-05
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: TRT Haber.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3795,15).
-- **Bitcoin** 1 saat içinde geriledi: -%0,62 (son 44683,80).
+- **Altın** 1 saat içinde geriledi: -%0,06 (son 3795,15).
+- **Bitcoin** 1 saat içinde geriledi: -%3,96 (son 42609,40).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
