@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-kuresel-piyasalar-fed-in-faiz-kararina-odaklandi-2026-12-05
 baslik: Küresel piyasalar Fed'in faiz kararına odaklandı
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%1,41 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,23 yükseldi.
 sirket: Piyasa tepkisi: Küresel piyasalar Fed'in faiz kararına odaklandı
 kod: OLAY
 donem: 2026-12-05
@@ -24,7 +24,7 @@ Para politikası kararı açıklandı. Kaynak: TRT Haber.
 ## Piyasada ne oldu
 
 - **Altın** 1 saat içinde yatay kaldı (son 3795,15).
-- **Bitcoin** 1 saat içinde geriledi: -%1,41 (son 42903,40).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,23 (son 43459,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
