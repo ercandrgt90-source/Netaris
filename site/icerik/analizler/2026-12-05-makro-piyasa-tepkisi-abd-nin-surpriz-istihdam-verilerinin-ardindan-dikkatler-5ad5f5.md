@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-abd-nin-surpriz-istihdam-verilerinin-ardindan-dikkatler-5ad5f5-2026-12-05
 baslik: ABD'nin sürpriz istihdam verilerinin ardından dikkatler Fed'in faiz kararına çevrildi
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,96 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,33 yükseldi.
 sirket: Piyasa tepkisi: ABD'nin sürpriz istihdam verilerinin ardından dikkatler Fed'in faiz kararına çevrildi
 kod: OLAY
 donem: 2026-12-05
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: AA.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,20 (son 3795,15).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,96 (son 45196,80).
+- **Altın** 1 saat içinde yatay kaldı (son 3795,15).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,33 (son 45048,30).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
