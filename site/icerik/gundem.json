@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 27,
   "haberler": [
     {
       "baslik": "İşte Konutta Reel Kaybın Haritası. Konut Fiyatlarında Şehirler Arasındaki Makas Açılıyor",
@@ -1765,30 +1765,30 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Başkentten 11 ayda 17,6 milyar dolarlık ihracat",
-      "baslik_kaynak": "Başkentten 11 ayda 17,6 milyar dolarlık ihracat",
-      "ozet": "Ankara'dan bu yılın 11 aylık döneminde yapılan ihracat, geçen yılın aynı dönemine göre yüzde 21,9 artarak 17 milyar 647 milyon 663 bin dolara yükseldi.",
+      "baslik": "Altın dipten döndü: Yükselişin kaderini iki gelişme belirleyecek",
+      "baslik_kaynak": "Altın dipten döndü: Yükselişin kaderini iki gelişme belirleyecek",
+      "ozet": "Son 15 ayın en düşük seviyelerinden uzaklaşan altın, haftalık kazancını yüzde 3,5’e çıkardı. Yatırımcılar toparlanmanın sürüp sürmeyeceğini izlerken analistler, gelecek haftanın fiyatların yönü açısından belirleyici olabileceğini söylüyor.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/baskentten-11-ayda-17-6-milyar-dolarlik-ihracat/4148660",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Dış ticaret",
+      "adres": "https://www.dunya.com/foto-galeri/ekonomi/altin-dipten-dondu-yukselisin-kaderini-iki-gelisme-belirleyecek-galeri-850004",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Altın ve emtia",
       "tarih": "2026-12-05",
       "tarih_gorunur": "5 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Ticaret politikası kararları tarafların birbirine bağımlılığı ölçüsünde fiyatlanır; etki önce ilgili sektör hisselerinde ve para birimlerinde görülür.",
+      "neden_onemli": "Emtia fiyatı reel faiz, dolar endeksi ve fiziki arz-talep dengesinin bileşkesidir; bir habere verilen tepki bu üçünden hangisini değiştirdiğine bağlıdır.",
       "kanallar": [
-        "Sektör maruziyeti: gümrük vergisi ihracatçı sektörün marjını doğrudan sıkıştırır; otomotiv, çelik ve tarım en sık hedef alınan kalemlerdir.",
-        "Para birimi: ticaret dengesinde beklenen değişim ilgili ülke kurunu yeniden fiyatlar.",
-        "Tedarik zinciri: ara mal akışı kesilirse maliyet üretici fiyatlarına yazılır ve etki üçüncü ülkelere yayılır.",
-        "Anlaşma yapısı: USMCA ya da gümrük birliği gibi çerçeveler, etkinin hangi kalemlerde ve hangi takvimde doğacağını belirler."
+        "Reel faiz: getirisi olmayan varlıkların alternatif maliyeti reel faizle belirlenir.",
+        "Dolar endeksi: emtia dolarla fiyatlandığı için doların kendi değeri fiyata doğrudan yazılır.",
+        "Fiziki denge: stok, üretim kesintisi ve sanayi talebi kısa vadeli fiyatın ana sürücüsüdür.",
+        "Resmi rezerv talebi: merkez bankası alımları uzun vadeli talep tabanını değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/dis-ticaret-10-e6df7852.jpg",
-      "foto_atif": "ImagePerson · CC-BY-4.0"
+      "foto": "/statik/foto/altin-ve-emtia-9-247b97b4.jpg",
+      "foto_atif": "TheBest123XD · CC-BY-SA-4.0"
     },
     {
       "baslik": "FedEx 9 tesisi daha kapatacak: Yaklaşık 700 çalışan etkilenecek",
@@ -1922,31 +1922,6 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Fransa'dan Rus turistlere vize freni: 2027'de yüzde 50 azaltılacak",
-      "baslik_kaynak": "Fransa'dan Rus turistlere vize freni: 2027'de yüzde 50 azaltılacak",
-      "ozet": "Fransa'nın, 2025'e kıyasla 2027'de Rus turistlere yönelik vize sayısını yarıya indireceği bildirildi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/fransadan-rus-turistlere-vize-freni-2027de-yuzde-50-azaltilacak-haberi-935638",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Turizm",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Turizm geliri en büyük net döviz kazandırıcı kalemlerden biridir ve cari açığı doğrudan azaltır.",
-      "kanallar": [
-        "Cari denge: turizm geliri hizmet ihracatı olarak cari işlemler hesabına artı yazılır.",
-        "Sektörel istihdam: konaklama, yeme-içme ve havayolu mevsimsel istihdamın büyük bölümünü taşır.",
-        "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/turizm-9-6fde239a.jpg",
-      "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "İran: ABD ile müzakere yolu hâlâ açık, yeter ki ciddi olsunlar",
       "baslik_kaynak": "İran: ABD ile müzakere yolu hâlâ açık, yeter ki ciddi olsunlar",
       "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile müzakere ve anlaşma yolunun hâlâ açık olduğunu belirterek, bunun için Washington yönetiminin müzakerelerde ciddi olduğunu göstermesi gerektiğini söyledi.",
@@ -2065,6 +2040,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
+    },
+    {
+      "baslik": "Küresel piyasalarda gelecek hafta takip edilecek 4 gelişme hangileri olacak?",
+      "baslik_kaynak": "Küresel piyasalarda gelecek hafta takip edilecek 4 gelişme hangileri olacak?",
+      "ozet": "Küresel piyasalarda bu hafta makroekonomik veriler, jeopolitik gelişmeler ve dijital varlıkların güvenliği ile yapay zeka yatırımlarının karlılığına ilişkin endişeler fiyatlamaları etkilerken, gözler gelecek hafta ABD Merkez Bankasının (Fed) faiz kararı ile ülkede açıklanacak enflasyon verilerine çevrildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomist.com.tr/piyasalar/kuresel-piyasalarda-gelecek-hafta-takip-edilecek-4-gelisme-hangileri-olacak--81647",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Borsa",
+      "tarih": "2026-12-05",
+      "tarih_gorunur": "5 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
