@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 31,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Gambiya'da Barrow yeniden seçilerek üçüncü cumhurbaşkanlığı dönemini garantiledi: Geçici sonuçlar",
@@ -53,7 +53,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Venezuela'nın devlet petrol şirketi PDVSA, yangın nedeniyle kısa süreli duraklamanın ardından Amuay rafinerisindeki distilasyon ünitesini yeniden başlatıyor – kaynaklar, belgeler",
+      "baslik": "Venezuela devlet petrol şirketi PDVSA, yangın nedeniyle kısa bir süre durdurulan Amuay rafinerisindeki distilasyon ünitesini yeniden faaliyete geçirdi – kaynaklar, belgeler",
       "baslik_kaynak": "Venezuelan state oil company PDVSA restarts distillation unit at Amuay refinery after brief halt due to fire – sources, documents",
       "ozet": "",
       "cevrildi": true,
@@ -781,30 +781,25 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "Zelenskiy: Rusya bir haftada Ukrayna'ya 82 füze ve 1750 İHA ile saldırdı",
-      "baslik_kaynak": "Zelenskiy: Rusya bir haftada Ukrayna'ya 82 füze ve 1750 İHA ile saldırdı",
-      "ozet": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rus ordusunun son bir haftada ülkesine 82 füze, 1750'ye yakın İHA ve 1600'ün üzerinde güdümlü bomba fırlattığını bildirdi.",
+      "baslik": "Asgari ücret ve emekli maaşında gözler Kabine Toplantısı'nda. İşte masadaki seçenekler",
+      "baslik_kaynak": "Asgari ücret ve emekli maaşında gözler Kabine Toplantısı'nda! İşte masadaki seçenekler",
+      "ozet": "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapacak. 17 milyonu aşkın emekliye verilecek maaş zammı için görüşlerin ise 20 Aralık'ta Meclis'e gelmesi bekleniyor.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/dunya/zelenskiy-rusya-bir-haftada-ukraynaya-82-fuze-ve-1750-iha-ile-saldirdi-haberi-850062",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/asgari-ucret-ve-emekli-maasinda-gozler-kabine-toplantisinda-iste-masadaki-secenekler-haberi-935766",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "İstihdam ve ücret",
       "tarih": "2026-12-06",
       "tarih_gorunur": "6 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
+      "foto_atif": "Greg Walters · CC-BY-2.0"
     },
     {
       "baslik": "A101 Yeni Katalog: Benzinli Motosiklet, Elektrikli Araç Ve Moped Satışa Çıkıyor. (a101 10-16 Aralık)",
