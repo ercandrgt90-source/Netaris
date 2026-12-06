@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05",
+  "guncelleme": "2026-12-06",
   "kaynaklar": [
     "AA",
     "BloombergHT",
@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 27,
   "haberler": [
     {
       "baslik": "OpenAI ve Anthropic, Binance ve River coinlerini taşırken yapay zekâ modellerinin internet kriptografisinde zayıf noktalar bulduğunu söylüyor",
@@ -145,6 +145,48 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
       "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "RB Global CEO, şirket hisselerinden 489.295 dolar değerinde satış yaptı",
+      "baslik_kaynak": "RB Global CEO, şirket hisselerinden 489.295 dolar değerinde satış yaptı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/rb-global-ceo-sirket-hisselerinden-489295-dolar-degerinde-sats-yapt-93CH-4184274",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
+    },
+    {
+      "baslik": "Ames National yöneticisi Scot A. Trost, şirket hissesi satın aldı",
+      "baslik_kaynak": "Ames National yöneticisi Scot A. Trost, şirket hissesi satın aldı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/ames-national-yoneticisi-scot-a-trost-sirket-hissesi-satn-ald-93CH-4184273",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "İşte Konutta Reel Kaybın Haritası. Konut Fiyatlarında Şehirler Arasındaki Makas Açılıyor",
@@ -2019,53 +2061,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-17-a6dd0c61.jpg",
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
-    },
-    {
-      "baslik": "Trump: \"İran'a çok yakında girebiliriz ama onları bekliyoruz\"",
-      "baslik_kaynak": "Trump: \"İran'a çok yakında girebiliriz ama onları bekliyoruz\"",
-      "ozet": "ABD Başkanı Donald Trump, İran'a \"tarihin en başarılı deniz ablukasını\" uyguladıklarını öne sürerek, hala \"Çok hızlı bir şekilde, çok yakında (İran'a) girebileceklerini\" ancak onları beklediklerini savundu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomist.com.tr/dunya/trump-iran-a-cok-yakinda-girebiliriz-ama-onlari-bekliyoruz-81655",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "İklim baskısı tarımda yeni bir dönem başlatıyor",
-      "baslik_kaynak": "İklim baskısı tarımda yeni bir dönem başlatıyor",
-      "ozet": "İklim değişikliği, su kaynakları üzerindeki baskı, artan üretim maliyetleri ve gıda güvenliği endişeleri tarımı hiç olmadığı kadar stratejik bir alana dönüştürüyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/makale/iklim-baskisi-tarimda-yeni-bir-donem-baslatiyor-81653",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Tarım ve gıda",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/tarim-ve-gida-8-40e6368c.jpg",
-      "foto_atif": "Dreamy Pixel · CC-BY-4.0"
     },
     {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
