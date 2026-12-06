@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 26,
+  "yorumlanan": 27,
   "haberler": [
     {
       "baslik": "İsrail'den Eisenkot: Yeni hükümet kuruldu, Netanyahu'yu görevden almaya hazır",
@@ -53,7 +53,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "İranlı Araqchi, Katar merkezli Al Araby televizyonuna verdiği röportajda tercüman aracılığıyla şunları söyledi: Tahran müzakere masasından çekilmeyecek",
+      "baslik": "İranlı Araqchi, Katar merkezli Al Araby televizyonuna verdiği röportajda tercüman aracılığıyla şunları söyledi: Tahran müzakere masasından kalkmayacak",
       "baslik_kaynak": "Iran’s Araqchi through translator in interview with Qatar broadcaster Al Araby: Tehran will not quit negotiation table",
       "ozet": "",
       "cevrildi": true,
@@ -95,7 +95,7 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "AB'den Kallas: Trump'ın Putin'i müttefiki olarak karşılamasına şahit olmak acı verici",
+      "baslik": "AB'den Kallas: Trump'ın Putin'i müttefiki olarak karşılamasına tanık olmak acı verici",
       "baslik_kaynak": "EU's Kallas: painful to witness Trump greeting Putin as his ally",
       "ozet": "",
       "cevrildi": true,
@@ -121,7 +121,7 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "AB'den Kallas: ABD'nin bizim müttefiki olduğumuzu tanımasını istiyoruz",
+      "baslik": "AB'den Kallas: ABD'nin bizi müttefiki olarak tanımasını istiyoruz",
       "baslik_kaynak": "EU's Kallas: We want US to recognize we are its allies",
       "ozet": "",
       "cevrildi": true,
@@ -891,6 +891,32 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
+      "baslik": "ASKON Başkanı Orhan Aydın asgari ücret beklentisini açıkladı: Adil bir zam olacaktır",
+      "baslik_kaynak": "ASKON Başkanı Orhan Aydın asgari ücret beklentisini açıkladı: Adil bir zam olacaktır",
+      "ozet": "Anadolu Aslanları İş Adamları Derneği (ASKON) Genel Başkanı Orhan Aydın, 2027 yılı asgari ücretine ilişkin zam beklentisini açıklarken bölgesel asgari ücret uygulaması ve işverenlere sağlanan desteklerin artırılması önerisinde bulundu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/askon-baskani-orhan-aydin-asgari-ucret-beklentisini-acikladi-adil-bir-zam-olacaktir-haberi-935784",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
+      "kanallar": [
+        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
+        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
+        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
+        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
+      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Asgari ücret ve emekli maaşında gözler Kabine Toplantısı'nda. İşte masadaki seçenekler",
       "baslik_kaynak": "Asgari ücret ve emekli maaşında gözler Kabine Toplantısı'nda! İşte masadaki seçenekler",
       "ozet": "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapacak. 17 milyonu aşkın emekliye verilecek maaş zammı için görüşlerin ise 20 Aralık'ta Meclis'e gelmesi bekleniyor.",
@@ -957,27 +983,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
       "foto_atif": "User:A,Ocram · PDM"
-    },
-    {
-      "baslik": "İTO’dan 18 firmaya ihracat yolculuğunda danışmanlık desteği",
-      "baslik_kaynak": "İTO’dan 18 firmaya ihracat yolculuğunda danışmanlık desteği",
-      "ozet": "İstanbul Ticaret Odası (İTO), üyelerinin ihracat kapasitelerini geliştirmek ve uluslararası pazarlarda daha etkin faaliyet göstermelerini sağlamak amacıyla yürüttüğü İhracata İlk Adım Programı'nda (İİAP) 20'nci yılı geride bırakıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/itodan-18-firmaya-ihracat-yolculugunda-danismanlik-destegi-haberi-935758",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-06",
-      "tarih_gorunur": "6 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/dis-ticaret-8-de18e08e.jpg",
-      "foto_atif": "Nathan.cima · CC-BY-SA-4.0"
     },
     {
       "baslik": "ABD Savunma Bakanından 1,5 trilyon dolarlık bütçeye onay çağrısı",
@@ -1137,35 +1142,14 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "ABD ablukası İran’ın petrol gelirlerini yıl sonuna kadar sıfırlayabilir",
-      "baslik_kaynak": "ABD ablukası İran’ın petrol gelirlerini yıl sonuna kadar sıfırlayabilir",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/abd-ablukas-irann-petrol-gelirlerini-yl-sonuna-kadar-sfrlayabilir-4184296",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Enerji",
-      "tarih": "2026-12-06",
-      "tarih_gorunur": "6 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
-      "foto_atif": "Djmaschek · CC-BY-SA-3.0"
-    },
-    {
-      "baslik": "Progressive yöneticisi 645.589 dolarlık hisse sattı",
-      "baslik_kaynak": "Progressive yöneticisi 645.589 dolarlık hisse sattı",
+      "baslik": "Teradyne yönetim kurulu üyesi 40.313 dolarlık hisse sattı",
+      "baslik_kaynak": "Teradyne yönetim kurulu üyesi 40.313 dolarlık hisse sattı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/progressive-yoneticisi-645589-dolarlk-hisse-satt-93CH-4184368",
+      "adres": "https://tr.investing.com/news/insider-trading-news/teradyne-yonetim-kurulu-uyesi-40313-dolarlk-hisse-satt-93CH-4184374",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1175,8 +1159,29 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
-      "foto_atif": "Bernard Lee · CC0"
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "Chemung Financial yöneticisi şirkete ait 369.737 dolarlık hisse sattı",
+      "baslik_kaynak": "Chemung Financial yöneticisi şirkete ait 369.737 dolarlık hisse sattı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/chemung-financial-yoneticisi-sirkete-ait-369737-dolarlk-hisse-satt-93CH-4184367",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Fed Kurulu, First Bancorp'un başvurusunun onaylandığını duyurdu",
