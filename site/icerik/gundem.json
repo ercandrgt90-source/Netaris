@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 24,
+  "yorumlanan": 25,
   "haberler": [
     {
       "baslik": "OpenAI ve Anthropic, Binance ve River coinlerini taşırken yapay zekâ modellerinin internet kriptografisinde zayıf noktalar bulduğunu söylüyor",
@@ -51,6 +51,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-8-740eb829.jpg",
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
+      "baslik": "Bitcoin'de bu kez korkunun adı kuantum: Dev banka beklentisini değiştirdi",
+      "baslik_kaynak": "Bitcoin'de bu kez korkunun adı kuantum: Dev banka beklentisini değiştirdi",
+      "ozet": "Kuantum bilgisayarların Bitcoin'in güvenlik sistemlerini tehdit edebileceğine yönelik endişeler, kripto para piyasasında sert satışları tetikledi. Bitcoin, Ocak 2024'ten bu yana en düşük seviyesini görürken 24 saatte 3,62 milyar dolarlık kripto para pozisyonu tasfiye edildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/foto-galeri/ekonomi/bitcoinde-bu-kez-korkunun-adi-kuantum-dev-banka-beklentisini-degistirdi-galeri-850015",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
+      "kanallar": [
+        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
+        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
+        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
+        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
       "baslik": "Akaryakıt fiyatlarında son durum. Benzin, motorin ve LPG'ye zam, indirim var mı? (6 Aralık 2026)",
@@ -189,27 +215,6 @@
       "foto_atif": "Oldgayracist · CC0"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
-      "baslik_kaynak": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü boğazdan çıkarmaya çalıştığını öne süren İran, tanker sahiplerini, denizcilik şirketlerini ve gemi…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-haberi-935664",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Enerji",
-      "tarih": "2026-12-06",
-      "tarih_gorunur": "6 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
-      "foto_atif": "WClarke · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Hegseth, Japonya’yı güvenlik revizyonu öncesinde savunma harcamalarını artırmaya çağırdı",
       "baslik_kaynak": "Hegseth, Japonya’yı güvenlik revizyonu öncesinde savunma harcamalarını artırmaya çağırdı",
       "ozet": "",
@@ -250,6 +255,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
       "foto_atif": "Djmaschek · CC-BY-SA-3.0"
+    },
+    {
+      "baslik": "Estée Lauder CEO’su şirket hisselerinden 702.960 dolar değerinde satış yaptı",
+      "baslik_kaynak": "Estée Lauder CEO’su şirket hisselerinden 702.960 dolar değerinde satış yaptı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/estee-lauder-ceosu-sirket-hisselerinden-702960-dolar-degerinde-sats-yapt-93CH-4184301",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-06",
+      "tarih_gorunur": "6 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Amneal Pharmaceuticals yöneticisi 2,08 milyon dolarlık hisse sattı",
@@ -2025,27 +2051,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
       "foto_atif": "WClarke · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "ABD hisse senedi piyasalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
-      "baslik_kaynak": "ABD hisse senedi piyasalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
-      "ozet": "ABD borsalarında hisse senetlerinin haftanın 5 günü, günde 23 saat işlem görmesine olanak tanıyacak yeni dönemin yatırımcılara esneklik sağlamasının yanı sıra piyasa işleyişinde çeşitli zorlukları beraberinde getirebileceği değerlendiriliyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/abd-hisse-senedi-piyasalarinda-haftanin-5-gunu-23-saat-islem-donemi-basliyor/4148646",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Borsa",
-      "tarih": "2026-12-05",
-      "tarih_gorunur": "5 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
-      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
