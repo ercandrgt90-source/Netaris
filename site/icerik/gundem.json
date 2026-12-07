@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 18,
+  "yorumlanan": 16,
   "haberler": [
     {
       "baslik": "Kuzeybatı Pasifik rafinerileri Batı Yakası'nın tamamına ulaşım yakıtı tedarik etmektedir",
@@ -137,7 +137,7 @@
       "foto_atif": "Daniel Schwen · CC-BY-SA-4.0"
     },
     {
-      "baslik": "DTÖ, Genç Uzmanlar Programı'nın 10. yıl dönümünü kutluyor ve 2026 grubunu takdir ediyor",
+      "baslik": "DTÖ, Genç Uzmanlar Programı'nın 10. yıl dönümünü kutluyor ve 2026 grubunu övüyor",
       "baslik_kaynak": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
       "ozet": "Director-General Ngozi Okonjo-Iweala praised the ten participants in the 2026 Young Professionals Programme (YPP) for their remarkable contribution to the work of the WTO at a ceremony held on 7 December marking the conclusion of this year's programme.",
       "cevrildi": true,
@@ -177,6 +177,48 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
       "foto_atif": "United Nation · PDM"
+    },
+    {
+      "baslik": "ABD Stratejik Petrol Rezervi'ndeki (SPR) ham petrol stokları geçen hafta 267,1 milyon varile düşerek şimdiye kadarki en düşük seviyeye geriledi",
+      "baslik_kaynak": "Stocks of crude oil in the US SPR fell to 267.1 mln barrels last week, lowest level on record",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9883333/Stocks-of-crude-oil-in-the-US-SPR-fell-to-2671-mln-barrels-last-week-lowest-level-on-record.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Enerji",
+      "tarih": "2026-12-07",
+      "tarih_gorunur": "7 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
+      "foto_atif": "W.carter · CC0"
+    },
+    {
+      "baslik": "Nvidia, Microsoft ve OpenAI, kullanıcıların çeşitli yapay zekâ aracıları arasında veri alışverişi yapabilmesini sağlamaya odaklanan bir konsorsiyum kurdu $nvda $msft",
+      "baslik_kaynak": "Nvidia, Microsoft, OpenAI form consortium focused on ensuring users can exchange data between various AI agents $NVDA $MSFT",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9883332/Nvidia-Microsoft-OpenAI-form-consortium-focused-on-ensuring-users-can-exchange-data-between-various-AI-agents-NVDA-MSFT-.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-07",
+      "tarih_gorunur": "7 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-9a709a75.jpg",
+      "foto_atif": "Sixflashphoto · CC-BY-SA-4.0"
     },
     {
       "baslik": "ABD 6 Aylık Fatura Açık Artırması",
@@ -263,7 +305,7 @@
       "foto_atif": "Humphrey Bolton · CC-BY-SA-2.0"
     },
     {
-      "baslik": "ECB'den Boone: ECB'nin görevini yerine getirebilmesi için bağımsız olması gerekiyor",
+      "baslik": "ECB'den Boone: ECB görevini yerine getirmek için bağımsız olmalı",
       "baslik_kaynak": "ECB's Boone: ECB must be independent to fulfil its mandate",
       "ozet": "",
       "cevrildi": true,
@@ -326,27 +368,6 @@
       "foto_atif": "Kidfly182 · CC-BY-4.0"
     },
     {
-      "baslik": "Nvidia, OpenAI ve Microsoft, yapay zekâ ajanlarını daha kullanışlı hâle getirmek için bir araya geliyor. $nvda $msft",
-      "baslik_kaynak": "Nvidia, OpenAI and Microsoft unite to make AI agents more useful. $NVDA $MSFT",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9883286/Nvidia-OpenAI-and-Microsoft-unite-to-make-AI-agents-more-useful-NVDA-MSFT.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-07",
-      "tarih_gorunur": "7 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-14-ebd53a63.jpg",
-      "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "ECB'den Boone: Hukukun istikrarlı bir şekilde üstünlüğü, avro bölgesi için büyük bir avantajdır",
       "baslik_kaynak": "ECB's Boone: Stable rule of law is a strong advantage for the euro area.",
       "ozet": "",
@@ -368,7 +389,7 @@
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ECB'den Boone: ECB, enerjinin fiyatları yükseltmesini önleyerek yardımcı oluyor",
+      "baslik": "ECB'den Boone: ECB, enerjinin fiyatları artırmasını önleyerek yardımcı oluyor",
       "baslik_kaynak": "ECB's Boone: ECB helping by preventing energy from fanning prices",
       "ozet": "",
       "cevrildi": true,
@@ -494,7 +515,7 @@
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ECB'den Boone: Piyasalarda şimdiye kadar düzenli bir seyir görüldü",
+      "baslik": "ECB'den Boone: Piyasalarda şimdiye kadar düzen bozulmadı",
       "baslik_kaynak": "ECB's Boone: Markets have remained orderly so far.",
       "ozet": "",
       "cevrildi": true,
@@ -536,7 +557,7 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "Fed'in 6 aylık senetler için teklifleri toplam 6,3 milyar doları buluyor",
+      "baslik": "Fed'in 6 aylık senetler için teklifleri toplam 6,3 milyar doları buldu",
       "baslik_kaynak": "Fed bids for 6-Month bills total $6.3 bln",
       "ozet": "",
       "cevrildi": true,
@@ -625,7 +646,7 @@
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "New York Fed: Kasım ayında, hanehalkının bir yıl sonra işsizlik oranının daha yüksek olacağına dair beklentileri Ekim ayına göre azalmıştır",
+      "baslik": "New York Fed: Kasım ayında, hane halkının bir yıl sonra işsizlik oranının daha yüksek olacağına dair beklentileri Ekim ayına göre azalmıştır",
       "baslik_kaynak": "NY Fed: In November, household expectations the jobless rate would be higher a year from now eased from October.",
       "ozet": "",
       "cevrildi": true,
@@ -646,7 +667,7 @@
       "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
     },
     {
-      "baslik": "New York Fed: İşini kaybetme olasılığının algılanması artıyor, işten ayrılma beklentisi azalıyor",
+      "baslik": "New York Fed: İş kaybı olasılığının algılanması artıyor, istifa beklentisi azalıyor",
       "baslik_kaynak": "NY Fed: Perceived chance of job loss rises, expected quits drop.",
       "ozet": "",
       "cevrildi": true,
@@ -688,7 +709,7 @@
       "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
-      "baslik": "New York Fed: ABD'de 3 yıllık enflasyon beklentisi Kasım ayında %3,3'ten %3,2'ye geriledi",
+      "baslik": "New York Fed: ABD'de 3 yıllık enflasyon beklentileri Kasım ayında %3,3'ten %3,2'ye geriledi",
       "baslik_kaynak": "NY Fed: US 3-Yr infl. expectations 3.2% in Nov., down from 3.3%.",
       "ozet": "",
       "cevrildi": true,
@@ -761,7 +782,7 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "İran Nükleer Enerji Kurumu Başkanı: UAEA, savaş sırasında müfettişlerini geri çekti, İran onları sınır dışı etmedi",
+      "baslik": "İran Nükleer Enerji Kurumu Başkanı: IAEA, savaş sırasında müfettişlerini geri çekti, İran onları sınır dışı etmedi",
       "baslik_kaynak": "Iran Nuclear Chief: IAEA withdrew its inspectors during war, Iran did not expel them.",
       "ozet": "",
       "cevrildi": true,
@@ -787,7 +808,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "İran'ın nükleer program sorumlusu Eslami: Dini Lider nükleer müzakereler için herhangi bir izin vermedi - İran medyası",
+      "baslik": "İran'ın nükleer program sorumlusu İslami: Dini Lider nükleer müzakereler için herhangi bir izin vermedi - İran medyası",
       "baslik_kaynak": "Iran's nuclear chief Eslami: Supreme Leader has not issued any permission for nuclear negotiations - Iranian Media",
       "ozet": "",
       "cevrildi": true,
@@ -839,7 +860,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "İran Dışişleri Bakanı Arakçi, Tucker Carlson'a şunları söyledi: \"ABD, İslamabad'da varılan anlaşmaya bağlı kalırsa İran, Hürmüz Boğazı'ndaki deniz taşımacılığına yönelik tüm kısıtlamaları kaldırmaya hazır olacaktır.\"",
+      "baslik": "İran Dışişleri Bakanı Arakçi, Tucker Carlson'a şunları söyledi: \"ABD, İslamabad'da varılan anlaşmaya uyarsa İran, Hürmüz Boğazı'ndaki deniz taşımacılığına yönelik tüm kısıtlamaları kaldırmaya hazır olacaktır.\"",
       "baslik_kaynak": "Iran's Foreign Minister Araghchi to Tucker Carlson: If the US adheres to the agreement in Islamabad, Iran will be ready to cancel all restrictions on shipping in the Strait of Hormuz.",
       "ozet": "",
       "cevrildi": true,
@@ -865,7 +886,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "UKMTO: Bir tanker şirketinin güvenlik görevlisi, bilinmeyen bir merminin isabet ettiğini bildiriyor",
+      "baslik": "UKMTO: Bir tankerin güvenlik sorumlusu, bilinmeyen bir merminin isabet ettiğini bildiriyor",
       "baslik_kaynak": "UKMTO: Company security officer for a tanker reports being struck by an unknown projectile.",
       "ozet": "",
       "cevrildi": true,
@@ -933,7 +954,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Fransa Başbakanı: Eğitime ilişkin son tedbirler bütçeye dâhil edildi, hedef hâlâ açığı %5'e düşürmek",
+      "baslik": "Fransa Başbakanı: Eğitimle ilgili son tedbirler bütçeye dâhil edildi, hedef hâlâ bütçe açığını %5'e düşürmek",
       "baslik_kaynak": "French PM: Latest measures on education factored into budget, goal remains to cut deficit to 5%",
       "ozet": "",
       "cevrildi": true,
@@ -975,7 +996,7 @@
       "foto_atif": "Quintin Soloviev · CC-BY-4.0"
     },
     {
-      "baslik": "IIF: Yılbaşından bugüne kadar hisse senedi çıkışları 165,8 milyar dolara ulaşarak 2005'ten bu yana herhangi bir Ocak-Kasım döneminde kaydedilen rakamın iki katından fazlasına ulaştı; borçlanma araçları ise 266,9 milyar dolar tutarında giriş sağladı",
+      "baslik": "IIF: Yılbaşından bugüne kadar hisse senedi çıkışları 165,8 milyar dolara ulaşarak 2005'ten bu yana Ocak-Kasım dönemlerindeki rakamların iki katından fazlasına ulaştı; borçlanma araçları ise 266,9 milyar dolar tutarında giriş sağladı",
       "baslik_kaynak": "IIF: Year-To-Date equity outflows hit $165.8 bln, more than double any prior Jan-Nov period since 2005; debt pulls in $266.9 bln.",
       "ozet": "",
       "cevrildi": true,
@@ -996,7 +1017,7 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "IIF: Çin hisse senetlerine Kasım ayında 6,7 milyar dolar yabancı giriş oldu; bu, Ağustos ayından bu yana ilk kez gerçekleşen bir durum",
+      "baslik": "IIF: Çin hisse senetlerine Kasım ayında 6,7 milyar dolar yabancı giriş oldu, bu Ağustos'tan bu yana ilk kez gerçekleşti",
       "baslik_kaynak": "IIF: China equities see $6.7 bln foreign inflow in November, first since August",
       "ozet": "",
       "cevrildi": true,
@@ -1017,7 +1038,7 @@
       "foto_atif": "Bill Boaden · CC-BY-SA-2.0"
     },
     {
-      "baslik": "IIF: Kasım ayı, gelişmekte olan piyasalarda üst üste dördüncü aylık çıkışı işaret ediyor ve bu, 2022'den bu yana ilk kez gerçekleşen bir durum",
+      "baslik": "IIF: Kasım ayı, gelişmekte olan piyasalarda üst üste dördüncü aylık çıkışı işaret ediyor; bu, 2022'den bu yana ilk kez gerçekleşen bir durum",
       "baslik_kaynak": "IIF: November marks fourth straight monthly outflow for emerging markets, first such run since 2022.",
       "ozet": "",
       "cevrildi": true,
@@ -1038,7 +1059,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin, Rusya ve Moğolistan güvenlik konularında bir toplantı düzenleyecek - Çin devlet medyası",
+      "baslik": "Çin, Rusya ve Moğolistan güvenlik konuları toplantısı düzenleyecek - Çin devlet medyası",
       "baslik_kaynak": "China, Russia and Mongolia to hold security affairs meeting - Chinese state media.",
       "ozet": "",
       "cevrildi": true,
@@ -1458,28 +1479,28 @@
       "foto_atif": "Paul Harrison · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ECB Başkan adayı De Cos: Piyasanın yönlendirilmesinden vazgeçemeyiz",
-      "baslik_kaynak": "ECB President nominee De Cos: We cannot renounce steering the market",
-      "ozet": "",
+      "baslik": "DTCC ve Broadridge, 2027'de tokenleştirilmiş hisse senetlerine zincir içi vekâletle oy kullanma imkânı getirecek",
+      "baslik_kaynak": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "ozet": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
       "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9883078/ECB-President-nominee-De-Cos-We-cannot-renounce-steering-the-market.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Para politikası",
+      "adres": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Borsa",
       "tarih": "2026-12-07",
       "tarih_gorunur": "7 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
-      "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Strive 35 milyon dolara 758 BTC daha satın aldı ve Strategy'den sonra en büyük halka açık Bitcoin sahibi şirket oldu",
+      "baslik": "Strive, 35 milyon dolara 758 BTC daha satın alarak Strategy'den sonra en büyük halka açık Bitcoin sahibi şirket oldu",
       "baslik_kaynak": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
       "ozet": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
       "cevrildi": true,
@@ -1689,6 +1710,27 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
+      "baslik": "NYSE'nin ana şirketi ICE, USDC'nin kripto vadeli işlemler için teminat olarak kullanılmasına izin verecek",
+      "baslik_kaynak": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "ozet": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-07",
+      "tarih_gorunur": "7 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
       "baslik": "İşte bugün kriptoda olanlar",
       "baslik_kaynak": "Here’s what happened in crypto today",
       "ozet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1857,16 +1899,16 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
-      "baslik": "Kripto karşı saldırıya geçiyor. Yapay zeka gizli bir NSA arka kapısı mı buldu? Hodler’s Digest",
-      "baslik_kaynak": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "ozet": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+      "baslik": "Kripto Piyasasındaki Korku Tüm Zamanların En Yüksek Seviyesine Ulaşırken Bitcoin Yükselişe Geçti: En Kötü Dönem Geride Kaldı mı?",
+      "baslik_kaynak": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+      "ozet": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
       "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
+      "adres": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
       "konu": "Kripto varlıklar",
       "tarih": "2026-12-07",
       "tarih_gorunur": "7 Aralık 2026",
@@ -1874,11 +1916,11 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
-      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "\"Ateşle, Hazır Ol, Nişan Al\": Tom Lee, Quantum Crash'te Ethereum'un Düşüşünü Satın Alıyor",
+      "baslik": "\"Ateş, Hazır, Nişan Al\": Tom Lee, Quantum Crash'te Ethereum'un Düşüşünden Yararlanarak Alım Yaptı",
       "baslik_kaynak": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
       "ozet": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
       "cevrildi": true,
@@ -2090,58 +2132,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
       "foto_atif": "Peter Griffin · CC0"
-    },
-    {
-      "baslik": "Rusya, bankaların yaptırım riski taşıyan bilgileri açıklamama hakkını uzatmayı planlıyor",
-      "baslik_kaynak": "Rusya, bankaların yaptırım riski taşıyan bilgileri açıklamama hakkını uzatmayı planlıyor",
-      "ozet": "Rusya Merkez Bankası, bankaların yaptırım riski taşıyan bazı bilgileri kamuya açıklamama hakkını 2027 sonuna kadar uzatmayı planlıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/rusya-bankalarin-yaptirim-riski-tasiyan-bilgileri-aciklamama-hakkini-uzatmayi-planliyor/4150399",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-07",
-      "tarih_gorunur": "7 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
-      "foto_atif": "United Nation · PDM"
-    },
-    {
-      "baslik": "Yasağa rağmen Belçika hava sahasından İsrail'e 67 askeri sevkiyatın geçtiği öne sürüldü",
-      "baslik_kaynak": "Yasağa rağmen Belçika hava sahasından İsrail'e 67 askeri sevkiyatın geçtiği öne sürüldü",
-      "ozet": "İsrail'e gönderilen yükler arasında hedefleme sistemleri, insansız hava aracı parçaları ve savaş pilotlarının eğitiminde kullanılan uçaklara ait parçaların bulunduğu iddia edildi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/yasaga-ragmen-belcika-hava-sahasindan-israile-67-askeri-sevkiyatin-gectigi-one-suruldu/4150374",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-07",
-      "tarih_gorunur": "7 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
       "baslik": "Fed Kurulu, First Bancorp'un başvurusunun onaylandığını duyurdu",
