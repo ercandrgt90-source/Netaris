@@ -98,9 +98,9 @@
       "deger": "0,22",
       "fark": "+0 bp",
       "yon": "yatay",
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-07",
       "birim": "puan",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
@@ -187,9 +187,9 @@
           "deger": "0,22",
           "fark": "+0 bp",
           "yon": "yatay",
-          "tarih": "2026-12-04",
+          "tarih": "2026-12-07",
           "birim": "puan",
-          "gun": 1,
+          "gun": 0,
           "bayat": false
         }
       ]
