@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-faiz-karari-aralik-2026-ne-zaman-aciklanacak-2026-3cb622-2026-12-07
 baslik: FED FAİZ KARARI ARALIK 2026 NE ZAMAN AÇIKLANACAK? 2026 Yılının Son FED Faiz Kararı Ne Olacak? Altın, Dolar ve Bitcoin Beklemede
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,83 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,20 geriledi.
 sirket: Piyasa tepkisi: FED FAİZ KARARI ARALIK 2026 NE ZAMAN AÇIKLANACAK? 2026 Yılının Son FED Faiz Kararı Ne Olacak? Altın, Dolar ve Bitcoin Beklemede
 kod: OLAY
 donem: 2026-12-07
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,07 (son 3793,09).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,83 (son 48520,80).
+- **Altın** 1 saat içinde geriledi: -%0,14 (son 3787,66).
+- **Bitcoin** 1 saat içinde geriledi: -%0,20 (son 48295,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
