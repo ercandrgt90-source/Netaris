@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-vance-hurmuz-de-genis-capli-askeri-operasyon-dusunmuyoruz-2026-12-08
 baslik: Vance: Hürmüz'de geniş çaplı askeri operasyon düşünmüyoruz
-ozet: Jeopolitik gelişme. Altın 1 saat içinde -%0,23 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde +%0,38 yükseldi.
 sirket: Piyasa tepkisi: Vance: Hürmüz'de geniş çaplı askeri operasyon düşünmüyoruz
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,23 (son 3777,39).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,10 (son 47623,00).
+- **Altın** 1 saat içinde geriledi: -%0,14 (son 3775,35).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,38 (son 47772,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
@@ -36,10 +36,10 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Daha önce ne olmuştu
 
+- 2026-12-08 — Navigasyon sistemini kapatan tanker Hürmüz Boğazı doğusunda mayına çarptı (BTC +%0,3, XAU %0,0)
+- 2026-12-08 — Vance'tan Hürmüz Boğazı açıklaması: ABD geniş çaplı askeri operasyon düşünmüyor (BTC +%0,3, XAU %0,0)
 - 2026-12-05 — Hürmüz'de ABD'ye ait F-16 düştü: Pilot insansız deniz aracıyla kurtarıldı (BRENT -%0,9, BTC +%0,7, XAU %0,0)
 - 2026-12-04 — Rızai: "Hürmüz Boğazı 7 şartımız yerine getirilene kadar kapalı kalacak" (BRENT -%0,9, BTC +%1,5, XAU -%0,1)
-- 2026-12-04 — Hürmüz Boğazı için İran’dan tavizsiz tutum (BRENT -%0,9, BTC +%1,5, XAU -%0,1)
-- 2026-12-04 — Cevdet Yılmaz'dan Hürmüz Boğazı mesajı: Savaş öncesi koşullara dönülmeli (BRENT -%0,9, BTC +%1,7, XAU +%0,2)
 
 *Geçmiş hareketler benzer bir sonucun tekrarlanacağını göstermez; yalnızca bu kanalın daha önce nasıl işlediğini aktarır.*
 
