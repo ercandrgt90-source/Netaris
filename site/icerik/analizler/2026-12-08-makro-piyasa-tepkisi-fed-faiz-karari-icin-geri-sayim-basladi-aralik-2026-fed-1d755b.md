@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-faiz-karari-icin-geri-sayim-basladi-aralik-2026-fed-1d755b-2026-12-08
 baslik: Fed faiz kararı için geri sayım başladı! Aralık 2026 Fed faiz kararı ne zaman, saat kaçta açıklanacak? Faiz artışı olacak mı?
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,44 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,73 geriledi.
 sirket: Piyasa tepkisi: Fed faiz kararı için geri sayım başladı! Aralık 2026 Fed faiz kararı ne zaman, saat kaçta açıklanacak? Faiz artışı olacak mı?
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomist.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3782,20).
-- **Bitcoin** 1 saat içinde geriledi: -%0,44 (son 47562,40).
+- **Altın** 1 saat içinde geriledi: -%0,07 (son 3784,02).
+- **Bitcoin** 1 saat içinde geriledi: -%0,73 (son 47572,30).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-04 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
