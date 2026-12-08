@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-faiz-karari-oncesi-10-uzmandan-ortak-sinyal-indirim-11b512-2026-12-08
 baslik: Faiz kararı öncesi 10 uzmandan ortak sinyal: İndirim takviminde hesaplar değişti
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%1,51 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,14 yükseldi.
 sirket: Piyasa tepkisi: Faiz kararı öncesi 10 uzmandan ortak sinyal: İndirim takviminde hesaplar değişti
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3768,83).
-- **Bitcoin** 1 saat içinde yükseldi: +%1,51 (son 47612,70).
+- **Altın** 1 saat içinde geriledi: -%0,10 (son 3768,28).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,14 (son 47482,80).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-04 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
