@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 16,
+  "yorumlanan": 17,
   "haberler": [
     {
       "baslik": "Japonya Merkez Bankası Adını Kullanarak Yapılan Dolandırıcılıklara Karşı Uyarı",
@@ -100,7 +100,28 @@
       "foto_atif": "Sgroey · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Hollanda'da Kasım ayı TÜFE, Ekim ayındaki %3,7'den sonra yıllık bazda %3,4 arttı: CBS",
+      "baslik": "Çin Yolcu Otomobilleri Birliği (CPCA) Genel Sekreteri Cui Dongshu: Tesla'nın FSD'yi Çin'de piyasaya sürmesi \"yayın balığı etkisi\" yaratacak ve sektörü gerçek müşteri deneyimine odaklanmaya yönlendirecek",
+      "baslik_kaynak": "cpca secretary general cui dongshu: tesla's fsd launch in china will create catfish effect, push industry to focus on real customer experience",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9884355/cpca-secretary-general-cui-dongshu-teslas-fsd-launch-in-china-will-create-catfish-effect-push-industry-to-focus-on-real-customer-experience.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-9a709a75.jpg",
+      "foto_atif": "Sixflashphoto · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Hollanda'da Kasım ayı TÜFE, Ekim ayındaki %3,7'lik artışın ardından yıllık bazda %3,4 yükseldi: CBS",
       "baslik_kaynak": "Dutch Nov CPI rises 3.4% y/y after 3.7% in Oct: CBS",
       "ozet": "",
       "cevrildi": true,
@@ -147,7 +168,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "RBA Başkanı Bullock: Ekonominin hızı verimlilikle sınırlı",
+      "baslik": "RBA Başkanı Bullock: Ekonominin hızı üretkenlik tarafından sınırlandırılıyor",
       "baslik_kaynak": "RBA Governor Bullock: economy’s pace capped by productivity",
       "ozet": "",
       "cevrildi": true,
@@ -294,7 +315,7 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Silicon Labs, Apple Find My sertifikasına sahip bulma ekosistemi çözümlerini piyasaya sürüyor ve Google'ın Find Hub'ı için destek planlıyor",
+      "baslik": "Silicon Labs, Apple Find My sertifikasına sahip bulma ekosistemi çözümlerini piyasaya sürüyor ve Google'ın Find Hub'ını desteklemeyi planlıyor",
       "baslik_kaynak": "Silicon Labs launches find ecosystem solutions with certification for Apple Find My, plans support for Google's Find Hub",
       "ozet": "",
       "cevrildi": true,
@@ -446,7 +467,7 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Svensk Maklarstatistik verilerine göre, İsveç'te müstakil ev fiyatları Eylül-Kasım döneminde bir önceki yıla göre %4,2 oranında arttı",
+      "baslik": "Svensk Maklarstatistik verileri, İsveç'te tek ailelik konut fiyatlarının Eylül-Kasım döneminde bir önceki yıla göre %4,2 arttığını gösteriyor",
       "baslik_kaynak": "Swedish single-family home prices rise 4.2% in September-November vs year earlier, Svensk Maklarstatistik data shows",
       "ozet": "",
       "cevrildi": true,
@@ -467,7 +488,7 @@
       "foto_atif": "Bill Boaden · CC-BY-SA-2.0"
     },
     {
-      "baslik": "RBA Başkanı Bullock: Yönetim kurulu bugün yalnızca faiz oranlarını sabit tutmayı değerlendirdi",
+      "baslik": "RBA Başkanı Bullock: Yönetim Kurulu bugün yalnızca faiz oranlarını sabit tutmayı değerlendirdi",
       "baslik_kaynak": "RBA Governor Bullock: board only mulled keeping rates steady today",
       "ozet": "",
       "cevrildi": true,
@@ -530,7 +551,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "RBA Başkanı Bullock: Ne şahin ne de güvercin bir bekleme, sadece istikrarlı bir duraklama",
+      "baslik": "RBA Başkanı Bullock: Ne şahin ne de güvercin bir duruş, sadece istikrarlı bir ara",
       "baslik_kaynak": "RBA Governor Bullock: Not hawkish or dovish hold, just a steady pause",
       "ozet": "",
       "cevrildi": true,
@@ -593,7 +614,7 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "RBA Başkanı Bullock: Petrol fiyatlarını etkileyen denizaşırı olaylar endişe verici",
+      "baslik": "RBA Başkanı Bullock: Petrol fiyatlarını etkileyen yurt dışı olaylar endişe verici",
       "baslik_kaynak": "RBA Governor Bullock: offshore events affecting oil prices are a concern",
       "ozet": "",
       "cevrildi": true,
@@ -656,7 +677,7 @@
       "foto_atif": "namisito · CC-BY-SA-4.0"
     },
     {
-      "baslik": "İşsizliğin muhtemelen artması gerekecek",
+      "baslik": "İşsizlik muhtemelen artmak zorunda kalacak",
       "baslik_kaynak": "Unemployment will probably have to increase",
       "ozet": "",
       "cevrildi": true,
@@ -929,7 +950,7 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Hindistan Maliye Bakanlığı: Toplu viski sevkiyatları için teminat senedi düzenlendiğinde banka teminatları iade edilecektir",
+      "baslik": "Hindistan Maliye Bakanlığı: Toplu Scotch viskisi sevkiyatları için teminat olarak verilen tahvillerin yerine getirildiği durumlarda banka teminatları iade edilecektir",
       "baslik_kaynak": "India finance ministry: will return bank guarantees when bond for securities executed for bulk scotch consignments",
       "ozet": "",
       "cevrildi": true,
@@ -971,7 +992,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin Sanayi Bakanlığı: Ulusal liderler oluşturmak için süt ürünleri sektörünün önde gelen firmalarını birleşme ve satın almalarda, ittifaklarda ve marka entegrasyonunda destekleyecek",
+      "baslik": "Çin Sanayi Bakanlığı: Ulusal liderler yaratmak için süt ürünleri sektörünün önde gelen firmalarını birleşme ve satın almalarda, ittifaklarda ve marka entegrasyonunda destekleyecek",
       "baslik_kaynak": "China industry ministry: to back dairy leaders in M&A, alliances and brand integration to create national champions",
       "ozet": "",
       "cevrildi": true,
@@ -992,7 +1013,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin Sanayi Bakanlığı: Süt işleme kapasitesinin aşırı büyümesini dizginlemek, firmaları ihtiyatlı yatırımlara yönlendirmek",
+      "baslik": "Çin Sanayi Bakanlığı: Süt işleme kapasitesinin aşırı büyümesini kontrol altına almak, firmaları ihtiyatlı yatırımlara yönlendirmek",
       "baslik_kaynak": "China industry ministry: to curb reckless growth of dairy processing capacity, guide firms toward prudent investment",
       "ozet": "",
       "cevrildi": true,
@@ -1060,7 +1081,7 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "RBI: Borçlanma araçlarına ilişkin döviz yönetimi yönetmelikleri (beşinci değişiklik) 2026",
+      "baslik": "RBI: Borçlanma araçları için döviz yönetimi yönetmelikleri (beşinci değişiklik) 2026",
       "baslik_kaynak": "RBI: foreign exchange management regulations for debt instruments (fifth amendment) 2026",
       "ozet": "",
       "cevrildi": true,
@@ -1102,7 +1123,7 @@
       "foto_atif": "RegionalQueenslander · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Avustralya Maliye Bakanı: Bu hafta açıklanacak yeni maliye tahminleri, RBA faiz artırımlarının tam etkisinin önümüzdeki bir veya iki yıl içinde ortaya çıkacağını gösterecek",
+      "baslik": "Avustralya Maliye Bakanı: Bu hafta açıklanacak yeni Hazine tahminleri, Avustralya Merkez Bankası'nın faiz artırımlarının tam etkisinin önümüzdeki bir veya iki yıl içinde ortaya çıkacağını gösterecek",
       "baslik_kaynak": "Australia treasurer: new treasury forecasts this week will show full impact of RBA rate increases will unfold over next year or two",
       "ozet": "",
       "cevrildi": true,
@@ -1144,7 +1165,7 @@
       "foto_atif": "ArticCynda · CC-BY-SA-4.0"
     },
     {
-      "baslik": "RBA: Yurtiçi ekonomik faaliyet ve enflasyon görünümüne ilişkin belirsizlikler yüksek seyretmeye devam ediyor",
+      "baslik": "RBA: İç ekonomik faaliyet ve enflasyon görünümüne ilişkin belirsizlikler yüksek seyretmeye devam ediyor",
       "baslik_kaynak": "RBA: uncertainties remain elevated over outlook for domestic economic activity and inflation",
       "ozet": "",
       "cevrildi": true,
@@ -1228,7 +1249,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "RBA: Yılın başından bu yana uygulanan nakit faiz hedefi artışları nedeniyle sıkılaşan finansal koşullar, yurt içi faaliyetleri olumsuz etkiliyor",
+      "baslik": "RBA: Yılın başından bu yana uygulanan politika faizi hedefi artışları nedeniyle sıkılaşan finansal koşullar, yurt içi faaliyetleri olumsuz etkiliyor",
       "baslik_kaynak": "RBA: Financial conditions tight due to cash rate target hikes since start of year, weighing on domestic activity",
       "ozet": "",
       "cevrildi": true,
@@ -1352,27 +1373,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
       "foto_atif": "Tony Webster · CC-BY-2.0"
-    },
-    {
-      "baslik": "RBA: Enflasyon yüksek seyrediyor, son veriler genel bir artışı doğruluyor",
-      "baslik_kaynak": "RBA: inflation stays high, recent data confirms broad-based increase",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9884139/RBA-inflation-stays-high-recent-data-confirms-broad-based-increase.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enflasyon",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-16-c7021499.png",
-      "foto_atif": "Authors of the study: Melissa J. Barber, PhD; Dzintars Gotham, MBBS; Helen Bygrave, MBBS; Christa Cepuch, MPH · CC-BY-4.0"
     },
     {
       "baslik": "Anthropic ve OpenAI, eliptik eğri şifrelemesinde \"ciddi\" bir zayıflık keşfetti: NYT",
@@ -1564,6 +1564,32 @@
       "foto_atif": "Karlalhdz · CC-BY-SA-4.0"
     },
     {
+      "baslik": "Trump’tan Fed’e faiz kararı öncesi mesaj: Artıştan memnun olmam",
+      "baslik_kaynak": "Trump’tan Fed’e faiz kararı öncesi mesaj: Artıştan memnun olmam",
+      "ozet": "ABD Başkanı Donald Trump, Fed’in yılın son faiz kararı öncesinde indirim çağrısını yineledi. Fed’in bu haftaki toplantıda faiz artırması halinde karardan memnun olmayacağını söyleyen Trump, yüksek faizlerin konut piyasasına zarar verdiğini savundu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.dunya.com/dunya/trumptan-fede-faiz-karari-oncesi-mesaj-artistan-memnun-olmam-haberi-850223",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Para politikası",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
+      "kanallar": [
+        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
+        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
+        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
+        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
+      "foto_atif": "Daniel Schwen · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Küresel borsalarda Fed öncesi tedirginlik",
       "baslik_kaynak": "Küresel borsalarda Fed öncesi tedirginlik",
       "ozet": "Küresel borsalarda yapay zekâ şirketlerine yönelik endişeler sürerken yatırımcılar Fed'in yarın açıklayacağı faiz kararına odaklandı. Asya borsalarında karışık seyir izlenirken Avrupa ve ABD vadelilerinde toparlanma sinyalleri öne çıktı.",
@@ -1632,16 +1658,37 @@
       "foto_atif": "YeraC · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum. Benzin, motorin ve LPG'ye zam, indirim var mı? (8 Aralık 2026)",
-      "baslik_kaynak": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (8 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatına yapılan 5,72 TL'lik indirim pompaya yansıdı. İndirimin ardından İstanbul'da motorinin litresi 86 TL'nin altına geriledi.",
+      "baslik": "Aralık 2026 emekli promosyonları: Hangi banka ne kadar promosyon veriyor? İşte güncel tutarlar",
+      "baslik_kaynak": "Aralık 2026 emekli promosyonları: Hangi banka ne kadar promosyon veriyor? İşte güncel tutarlar...",
+      "ozet": "Aralık 2026 itibarıyla emekli promosyon kampanyaları bankalar arasında rekabeti artırmaya devam ediyor. Yeni yıl öncesinde maaşını daha yüksek promosyon sunan bankaya taşımak isteyen emekliler, güncel ödeme tutarlarını ve başvuru koşullarını araştırıyor.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-8-aralik-2026-haberi-850212",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
+      "adres": "https://www.ekonomim.com/foto-galeri/ekonomi/aralik-2026-emekli-promosyonlari-hangi-banka-ne-kadar-promosyon-veriyor-iste-guncel-tutarlar-galeri-936049",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-0b714338.jpg",
+      "foto_atif": "Unknown author Unknown author · PDM"
+    },
+    {
+      "baslik": "Petrolde düşüş beklentisi güçleniyor. Brent 90 doların altına geriledi",
+      "baslik_kaynak": "Petrolde düşüş beklentisi güçleniyor! Brent 90 doların altına geriledi",
+      "ozet": "Küresel petrol arzının artacağına yönelik beklentiler, Orta Doğu'da tırmanan jeopolitik gerilimin önüne geçti. Hürmüz Boğazı'ndaki tanker saldırıları ve sevkiyat güvenliğine ilişkin endişelere rağmen petrol fiyatları düşüşünü sürdürdü.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/sektorler/enerji/petrolde-dusus-beklentisi-gucleniyor-brent-90-dolarin-altina-geriledi-haberi-936047",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
       "konu": "Enerji",
       "tarih": "2026-12-08",
       "tarih_gorunur": "8 Aralık 2026",
@@ -1654,29 +1701,8 @@
         "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-16-71b1ce54.jpg",
-      "foto_atif": "HdeK · CC-BY-SA-3.0"
-    },
-    {
-      "baslik": "Dolar kaç TL oldu, Euro ne kadar? (8 Aralık Salı Döviz Kurları)",
-      "baslik_kaynak": "Dolar kaç TL oldu, Euro ne kadar? (8 Aralık Salı Döviz Kurları)",
-      "ozet": "8 ARALIK DÖVİZ KURU: Döviz kurlarında hareketlilik devam ediyor. Yeni günde Dolar 51,04 liradan, euro 55,54 TL seviyelerinden işlem görüyor. İşte güncel döviz kurları ve piyasalardaki son durum…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-8-aralik-sali-doviz-kurlari-haberi-850211",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Döviz",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/doviz-9-ff76f309.jpg",
-      "foto_atif": "Wikimedia Commons · CC-BY-4.0"
+      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
+      "foto_atif": "Colin Stepney · CC-BY-SA-4.0"
     },
     {
       "baslik": "ABD Başkanı Trump: Hükümet kapanırsa askerlerimizi çekmek zorunda kalabiliriz",
@@ -1773,25 +1799,51 @@
       "foto_atif": "YeraC · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Audi’den tasarruf hamlesi: 12 bin kişi işten çıkarılacak, maaşlar azaltılacak",
-      "baslik_kaynak": "Audi’den tasarruf hamlesi: 12 bin kişi işten çıkarılacak, maaşlar azaltılacak",
-      "ozet": "Alman otomobil üreticisi Volkswagen Grubu bünyesindeki Audi yönetimi, derinleşen mali kriz ve artan maliyetler nedeniyle 12 bin 500 çalışanı daha işten çıkarmayı ve tüm personelin taban maaşında yüzde 20 kesintiye gitmeyi öngören kapsamlı tasarruf paketi sundu.",
+      "baslik": "Küresel piyasalarda temkinli atmosfer",
+      "baslik_kaynak": "Küresel piyasalarda temkinli atmosfer",
+      "ozet": "Nvidia'nın baş hukuk müşaviri, CEO Jensen Huang'ın şirketin faaliyetlerine ilişkin pek çok ayrıntıya hakim olduğunu söyledi ve Kongre'de sorulara \"bilmiyorum\" veya \"hatırlamıyorum\" yanıtı veren Huang ile çelişti.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/sirketler/audiden-tasarruf-hamlesi-12-bin-kisi-isten-cikarilacak-maaslar-azaltilacak-haberi-936036",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "İstihdam ve ücret",
+      "bolge": "DUNYA",
+      "adres": "https://www.bloomberght.com/kuresel-piyasalarda-temkinli-atmosfer-3797010",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Borsa",
       "tarih": "2026-12-08",
       "tarih_gorunur": "8 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/istihdam-ve-ucret-9-46336a81.jpg",
-      "foto_atif": "namisito · CC-BY-SA-4.0"
+      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
+      "foto_atif": "Bernard Lee · CC0"
+    },
+    {
+      "baslik": "Motorine indirim geldi",
+      "baslik_kaynak": "Motorine indirim geldi",
+      "ozet": "Motorinin litre fiyatına 8 Aralık tarihinden itibaren geçerli olmak üzere 5,49 TL indirim geldi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/motorine-indirim-geldi-3797009",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Enerji",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-16-71b1ce54.jpg",
+      "foto_atif": "HdeK · CC-BY-SA-3.0"
     },
     {
       "baslik": "İran: Ne savaş ne barış durumu sürdürülemez",
@@ -1872,40 +1924,14 @@
       "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
-      "baslik": "Lansman sonrası %68 artış: Yapay zeka sağlık stratejisi Fed faiz artışı beklentisinde yükselmeye devam ediyor",
-      "baslik_kaynak": "Lansman sonrası %68 artış: Yapay zeka sağlık stratejisi Fed faiz artışı beklentisinde yükselmeye devam ediyor",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/stock-market-news/lansman-sonras-68-arts-yapay-zeka-saglk-stratejisi-fed-faiz-arts-beklentisinde-yukselmeye-devam-ediyor-4186149",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Para politikası",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
-      "kanallar": [
-        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
-        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
-        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
-        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
-      "foto_atif": "Tony Webster · CC-BY-2.0"
-    },
-    {
-      "baslik": "Saba Capital, PIMCO Dynamic Income hisselerinden 835.615 dolar değerinde satış yaptı",
-      "baslik_kaynak": "Saba Capital, PIMCO Dynamic Income hisselerinden 835.615 dolar değerinde satış yaptı",
+      "baslik": "Metro Performance Glass hisseleri neden bugün yükseliyor?",
+      "baslik_kaynak": "Metro Performance Glass hisseleri neden bugün yükseliyor?",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/saba-capital-pimco-dynamic-income-hisselerinden-835615-dolar-degerinde-sats-yapt-93CH-4186148",
+      "adres": "https://tr.investing.com/news/stock-market-news/metro-performance-glass-hisseleri-neden-bugun-yukseliyor-93CH-4186167",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1915,65 +1941,64 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
+      "foto_atif": "User:A,Ocram · PDM"
     },
     {
-      "baslik": "Avustralya doları 1 yılın dibinde; ANZ erken faiz indirimi riskine dikkat çekti",
-      "baslik_kaynak": "Avustralya doları 1 yılın dibinde; ANZ erken faiz indirimi riskine dikkat çekti",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/forex-news/avustralya-dolar-1-yln-dibinde-anz-erken-faiz-indirimi-riskine-dikkat-cekti-4186147",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Para politikası",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
-      "kanallar": [
-        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
-        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
-        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
-        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Moore Threads Technology hissesi neden bugün yükseliyor?",
-      "baslik_kaynak": "Moore Threads Technology hissesi neden bugün yükseliyor?",
+      "baslik": "Nano Nuclear Energy yöneticisi 63.153 dolarlık hisse sattı",
+      "baslik_kaynak": "Nano Nuclear Energy yöneticisi 63.153 dolarlık hisse sattı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/stock-market-news/moore-threads-technology-hissesi-neden-bugun-yukseliyor-93CH-4186145",
+      "adres": "https://tr.investing.com/news/insider-trading-news/nano-nuclear-energy-yoneticisi-63153-dolarlk-hisse-satt-93CH-4186161",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
+      "konu": "Enerji",
       "tarih": "2026-12-08",
       "tarih_gorunur": "8 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
+      "foto_atif": "Djmaschek · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Juniper Investment, Orthofix Medical hisselerinde 2 milyon dolar değerinde alım yaptı",
-      "baslik_kaynak": "Juniper Investment, Orthofix Medical hisselerinde 2 milyon dolar değerinde alım yaptı",
+      "baslik": "GoDaddy, yüzde 0,75 faizle 2,2 milyar dolarlık dönüştürülebilir tahvil ihraç etti",
+      "baslik_kaynak": "GoDaddy, yüzde 0,75 faizle 2,2 milyar dolarlık dönüştürülebilir tahvil ihraç etti",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/juniper-investment-orthofix-medical-hisselerinde-2-milyon-dolar-degerinde-alm-yapt-93CH-4186144",
+      "adres": "https://tr.investing.com/news/company-news/godaddy-yuzde-075-faizle-22-milyar-dolarlk-donusturulebilir-tahvil-ihrac-etti-93CH-4186160",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Vergi ve kamu maliyesi",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Vergi düzenlemeleri ve bütçe dengesi hem şirket kârlılığını hem devletin borçlanma ihtiyacını belirler.",
+      "kanallar": [
+        "Şirket kârlılığı: vergi oranı ve istisna değişiklikleri net kâra doğrudan yansır.",
+        "Borçlanma ihtiyacı: bütçe açığı iç borçlanmayı artırır; bu da tahvil getirilerini ve banka bilançolarını etkiler.",
+        "Tüketici fiyatı: dolaylı vergiler (ÖTV, KDV) nihai fiyata doğrudan geçer."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-7-9252c67a.jpg",
+      "foto_atif": "23artashes · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Main Street Capital yöneticisi 1,19 milyon dolarlık hisse sattı",
+      "baslik_kaynak": "Main Street Capital yöneticisi 1,19 milyon dolarlık hisse sattı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/main-street-capital-yoneticisi-119-milyon-dolarlk-hisse-satt-93CH-4186158",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1987,14 +2012,35 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Lemonade yöneticisi vergi yükümlülüğü için hisse sattı",
-      "baslik_kaynak": "Lemonade yöneticisi vergi yükümlülüğü için hisse sattı",
+      "baslik": "Gen Digital COO, 1,04 milyon dolarlık şirket hissesi sattı",
+      "baslik_kaynak": "Gen Digital COO, 1,04 milyon dolarlık şirket hissesi sattı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/lemonade-yoneticisi-vergi-yukumlulugu-icin-hisse-satt-93CH-4186143",
+      "adres": "https://tr.investing.com/news/insider-trading-news/gen-digital-coo-104-milyon-dolarlk-sirket-hissesi-satt-93CH-4186157",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-08",
+      "tarih_gorunur": "8 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "GitLab CTO’su 39.536 dolarlık hisse sattı",
+      "baslik_kaynak": "GitLab CTO’su 39.536 dolarlık hisse sattı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/gitlab-ctosu-39536-dolarlk-hisse-satt-93CH-4186156",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -2006,48 +2052,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
       "foto_atif": "User:A,Ocram · PDM"
-    },
-    {
-      "baslik": "Lemonade CFO’su Timothy Bixby, 86.259 dolarlık hisse sattı",
-      "baslik_kaynak": "Lemonade CFO’su Timothy Bixby, 86.259 dolarlık hisse sattı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/lemonade-cfosu-timothy-bixby-86259-dolarlk-hisse-satt-93CH-4186141",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
-      "foto_atif": "User:A,Ocram · PDM"
-    },
-    {
-      "baslik": "Northern Star Resources hisseleri neden düşüyor?",
-      "baslik_kaynak": "Northern Star Resources hisseleri neden düşüyor?",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/stock-market-news/northern-star-resources-hisseleri-neden-dusuyor-93CH-4186140",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-08",
-      "tarih_gorunur": "8 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
-      "foto_atif": "Bernard Lee · CC0"
     },
     {
       "baslik": "SEC, Yakın Zamanda İade Edilen Rus Vatandaşını 40 Milyon Dolarlık Sahte CD Yatırım Planıyla Suçluyor",

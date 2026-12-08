@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-gozler-merkez-bankasi-nin-faiz-kararinda-olacak-2026-12-08
 baslik: Gözler Merkez Bankası'nın faiz kararında olacak
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,13 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,60 yükseldi.
 sirket: Piyasa tepkisi: Gözler Merkez Bankası'nın faiz kararında olacak
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: TRT Haber.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,08 (son 3776,99).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,13 (son 47208,00).
+- **Altın** 1 saat içinde yükseldi: +%0,23 (son 3784,38).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,60 (son 47562,80).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-04 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
