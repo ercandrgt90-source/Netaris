@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-dmm-den-turk-f-16-lari-somali-de-hava-saldirisi-5081ef-2026-12-08
 baslik: DMM'den, "Türk F-16'ları Somali'de hava saldırısı gerçekleştirdi" iddialarına açıklama
-ozet: Jeopolitik gelişme. Altın 1 saat içinde -%0,20 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,29 geriledi.
 sirket: Piyasa tepkisi: DMM'den, "Türk F-16'ları Somali'de hava saldırısı gerçekleştirdi" iddialarına açıklama
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,20 (son 3775,90).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,05 (son 47907,00).
+- **Altın** 1 saat içinde geriledi: -%0,23 (son 3769,21).
+- **Bitcoin** 1 saat içinde geriledi: -%0,29 (son 47755,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
