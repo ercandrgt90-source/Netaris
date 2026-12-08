@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-tcmb-faiz-karari-oncesi-32-ekonomistin-32-si-sabit-diyor-5bbc52-2026-12-08
 baslik: TCMB faiz kararı öncesi 32 ekonomistin 32’si "sabit" diyor: BIST %4 düştü
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,53 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,22 geriledi.
 sirket: Piyasa tepkisi: TCMB faiz kararı öncesi 32 ekonomistin 32’si "sabit" diyor: BIST %4 düştü
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Investing.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3765,20).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,53 (son 47712,40).
+- **Altın** 1 saat içinde yükseldi: +%0,08 (son 3765,75).
+- **Bitcoin** 1 saat içinde geriledi: -%0,22 (son 47551,70).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-04 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
