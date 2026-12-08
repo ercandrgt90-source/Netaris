@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fomc-december-meeting-crib-sheet-fjelite-2026-12-08
 baslik: FOMC December Meeting Crib Sheet - FJElite
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,37 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,33 geriledi.
 sirket: Piyasa tepkisi: FOMC December Meeting Crib Sheet - FJElite
 kod: OLAY
 donem: 2026-12-08
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,27 (son 3756,07).
-- **Bitcoin** 1 saat içinde geriledi: -%0,37 (son 47399,80).
+- **Altın** 1 saat içinde yatay kaldı (son 3759,04).
+- **Bitcoin** 1 saat içinde geriledi: -%0,33 (son 47311,30).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-04 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
