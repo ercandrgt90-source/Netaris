@@ -38,26 +38,24 @@
     {
       "kod": "DCOILBRENTEU",
       "ad": "BRENT",
-      "deger": "98,28",
-      "fark": "-%0,86",
-      "yon": "azalis",
-      "tarih": "2026-12-01",
+      "deger": "101,36",
+      "fark": "+%6,48",
+      "yon": "artis",
+      "tarih": "2026-12-08",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DCOILWTICO",
       "ad": "WTI",
-      "deger": "86,72",
-      "fark": "+%4,77",
+      "deger": "84,21",
+      "fark": "+%0,75",
       "yon": "artis",
-      "tarih": "2026-12-01",
+      "tarih": "2026-12-08",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DFF",
@@ -123,26 +121,24 @@
         {
           "kod": "DCOILBRENTEU",
           "ad": "Brent",
-          "deger": "98,28",
-          "fark": "-%0,86",
-          "yon": "azalis",
-          "tarih": "2026-12-01",
+          "deger": "101,36",
+          "fark": "+%6,48",
+          "yon": "artis",
+          "tarih": "2026-12-08",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
-          "deger": "86,72",
-          "fark": "+%4,77",
+          "deger": "84,21",
+          "fark": "+%0,75",
           "yon": "artis",
-          "tarih": "2026-12-01",
+          "tarih": "2026-12-08",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+          "gun": 1,
+          "bayat": false
         }
       ]
     },

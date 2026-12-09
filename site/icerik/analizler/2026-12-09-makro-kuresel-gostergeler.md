@@ -1,7 +1,7 @@
 ---
 slug: kuresel-gostergeler-2026-12-09
-baslik: Küresel göstergeler: 7 Aralık 2026 tablosu
-ozet: Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 27 Kasım 2026 tarihli 99,91 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %5,01 (7 Aralık 2026), aynı dönemde 9 baz puan geriledi.…
+baslik: Küresel göstergeler: 8 Aralık 2026 tablosu
+ozet: Brent petrol 8 Aralık 2026 itibarıyla 101,36 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 2 Aralık 2026 tarihli 101,81 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %5,01 (7 Aralık 2026), aynı dönemde 9 baz puan geriledi.…
 sirket: Küresel göstergeler
 kod: MAKRO
 donem: 2026-12-09
@@ -12,7 +12,7 @@ yazar:
 unvan: 
 kurgusal: hayir
 grafik_tur: cizgi
-grafik: 95,42;95,17;92,90;92,94;92,88;95,17;92,76;91,20;91,80;96,11;98,14;99,91;99,13;98,28
+grafik: 95,17;92,76;91,20;91,80;96,11;98,14;99,91;99,13;98,28;101,81;99,52;96,89;95,19;101,36
 grafik_kod: Brent petrol
 grafik_birim: USD/varil
 kaynaklar: FRED
@@ -21,13 +21,13 @@ sayimlar: 4|yorumlanan gösterge;56|gözlem noktası;14|işlem günü penceresi;
 
 ## Özet
 
-Brent petrol 1 Aralık 2026 itibarıyla 98,28 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 27 Kasım 2026 tarihli 99,91 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %5,01 (7 Aralık 2026), aynı dönemde 9 baz puan geriledi. 10 yıllık ile 2 yıllık arasındaki fark 22 baz puan; getiri eğrisi pozitif eğimli.
+Brent petrol 8 Aralık 2026 itibarıyla 101,36 USD/varil seviyesinde. İzlenen 14 işlem gününde 23 Kasım 2026 tarihli 91,20 dolarlık dibi ile 2 Aralık 2026 tarihli 101,81 dolarlık zirvesi arasında hareket etti. ABD 10 yıllık tahvil getirisi %5,01 (7 Aralık 2026), aynı dönemde 9 baz puan geriledi. 10 yıllık ile 2 yıllık arasındaki fark 22 baz puan; getiri eğrisi pozitif eğimli.
 
 ## Göstergeler
 
 | Gösterge | Son değer | Tarih | Dönem değişimi |
 |---|---|---|---|
-| Brent petrol | 98,28 USD/varil | 1 Aralık 2026 | %3,0 yükseldi |
+| Brent petrol | 101,36 USD/varil | 8 Aralık 2026 | %6,5 yükseldi |
 | ABD efektif fed fonu oranı | %3,89 | 7 Aralık 2026 | 1 baz puan yükseldi |
 | ABD 2 yıllık tahvil getirisi | %4,79 | 7 Aralık 2026 | 1 baz puan geriledi |
 | ABD 10 yıllık tahvil getirisi | %5,01 | 7 Aralık 2026 | 9 baz puan geriledi |
@@ -36,7 +36,7 @@ Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi t
 
 ## Enerji tarafı
 
-23 Kasım 2026 tarihindeki 91,20 dolardan 27 Kasım 2026 tarihindeki 99,91 dolara kadar %9,6 yükseldi. Zirveden bugüne %1,6 geri çekilme var; son değer 98,28 dolar. **Bu hareketin nedeni bu yazının konusu değildir.** Fiyat serisi fiyatın ne yaptığını gösterir, neden öyle yaptığını göstermez; nedene ilişkin bir açıklama ancak birincil haber kaynaklarına dayanarak yapılabilir.
+23 Kasım 2026 tarihindeki 91,20 dolardan 2 Aralık 2026 tarihindeki 101,81 dolara kadar %11,6 yükseldi. Zirveden bugüne %0,4 geri çekilme var; son değer 101,36 dolar. Son iki gözlem arasında (7 Aralık 2026 → 8 Aralık 2026) 6,17 dolarlık bir yükseliş kaydedildi. **Bu hareketin nedeni bu yazının konusu değildir.** Fiyat serisi fiyatın ne yaptığını gösterir, neden öyle yaptığını göstermez; nedene ilişkin bir açıklama ancak birincil haber kaynaklarına dayanarak yapılabilir.
 
 ## ABD faiz tarafı
 
