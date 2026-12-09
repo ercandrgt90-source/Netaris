@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-boc-s-gov-macklem-we-expect-december-cpi-inflation-to-be-5ab9e5-2026-12-09
 baslik: BoC's Gov. Macklem: We expect December CPI inflation to be a little bit lower because of sinking gas prices.
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,14 geriledi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%0,25 yükseldi.
 sirket: Piyasa tepkisi: BoC's Gov. Macklem: We expect December CPI inflation to be a little bit lower because of sinking gas prices.
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,14 (son 3777,36).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,10 (son 50811,80).
+- **Altın** 1 saat içinde geriledi: -%0,18 (son 3787,76).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,25 (son 50697,40).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
