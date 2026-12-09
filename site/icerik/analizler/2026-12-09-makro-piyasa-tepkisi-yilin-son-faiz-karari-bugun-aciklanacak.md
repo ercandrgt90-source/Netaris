@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-yilin-son-faiz-karari-bugun-aciklanacak-2026-12-09
 baslik: Yılın son faiz kararı bugün açıklanacak
-ozet: Faiz kararı. Altın 1 saat içinde +%1,78 yükseldi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,31 yükseldi.
 sirket: Piyasa tepkisi: Yılın son faiz kararı bugün açıklanacak
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: TRT Haber.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%1,78 (son 3835,84).
-- **Bitcoin** 1 saat içinde yükseldi: +%1,17 (son 50272,00).
+- **Altın** 1 saat içinde yükseldi: +%0,31 (son 3836,20).
+- **Bitcoin** 1 saat içinde geriledi: -%0,16 (son 49971,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
