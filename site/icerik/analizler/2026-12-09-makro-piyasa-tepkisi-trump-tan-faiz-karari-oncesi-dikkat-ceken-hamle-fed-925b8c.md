@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-trump-tan-faiz-karari-oncesi-dikkat-ceken-hamle-fed-925b8c-2026-12-09
 baslik: Trump'tan faiz kararı öncesi dikkat çeken hamle: Fed üyelerine e-posta gönderdi
-ozet: Faiz kararı. Altın 1 saat içinde -%0,32 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde -%0,38 geriledi.
 sirket: Piyasa tepkisi: Trump'tan faiz kararı öncesi dikkat çeken hamle: Fed üyelerine e-posta gönderdi
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,32 (son 3768,30).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,28 (son 47465,50).
+- **Altın** 1 saat içinde geriledi: -%0,38 (son 3771,07).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,24 (son 47582,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

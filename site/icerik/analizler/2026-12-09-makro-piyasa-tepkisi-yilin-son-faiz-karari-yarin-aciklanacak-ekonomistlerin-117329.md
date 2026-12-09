@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-yilin-son-faiz-karari-yarin-aciklanacak-ekonomistlerin-117329-2026-12-09
 baslik: Yılın son faiz kararı yarın açıklanacak: Ekonomistlerin beklentisi belli oldu
-ozet: Faiz kararı. Altın 1 saat içinde -%0,32 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde -%0,38 geriledi.
 sirket: Piyasa tepkisi: Yılın son faiz kararı yarın açıklanacak: Ekonomistlerin beklentisi belli oldu
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,32 (son 3768,30).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,28 (son 47465,50).
+- **Altın** 1 saat içinde geriledi: -%0,38 (son 3771,07).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,25 (son 47585,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
@@ -38,7 +38,7 @@ Para politikası kararı açıklandı. Kaynak: Ekonomim.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-09 — Trump'tan faiz kararı öncesi dikkat çeken hamle: Fed üyelerine e-posta gönderdi (BTC +%0,3, XAU -%0,3)
+- 2026-12-09 — Trump'tan faiz kararı öncesi dikkat çeken hamle: Fed üyelerine e-posta gönderdi (BTC +%0,2, XAU -%0,4)
 - 2026-12-09 — Yılın son faiz kararı yarın açıklanacak (BTC +%1,0, XAU +%0,5)
 - 2026-12-09 — Bitcoin, Fed faiz kararı öncesinde 47 bin dolarda tutunuyor; GameStop tüm… (BTC -%0,2, XAU +%0,9)
 - 2026-12-09 — RBNZ minutes: judged financial stability concerns did not limit this monetary… (BTC +%0,7, XAU +%0,1)
