@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-rbnz-minutes-judged-financial-stability-concerns-did-not-453bb3-2026-12-09
 baslik: RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision
-ozet: Faiz kararı. Altın 1 saat içinde -%0,35 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,72 yükseldi.
 sirket: Piyasa tepkisi: RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,35 (son 3753,38).
-- **Bitcoin** 1 saat içinde geriledi: -%0,22 (son 47394,20).
+- **Altın** 1 saat içinde yükseldi: +%0,11 (son 3745,68).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,72 (son 47745,20).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
