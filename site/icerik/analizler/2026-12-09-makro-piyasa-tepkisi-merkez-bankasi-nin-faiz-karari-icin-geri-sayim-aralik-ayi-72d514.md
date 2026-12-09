@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-merkez-bankasi-nin-faiz-karari-icin-geri-sayim-aralik-ayi-72d514-2026-12-09
 baslik: Merkez Bankası'nın faiz kararı için geri sayım! Aralık ayı faiz kararı ne zaman açıklanacak, beklentiler ne yönde?
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,56 yükseldi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,20 yükseldi.
 sirket: Piyasa tepkisi: Merkez Bankası'nın faiz kararı için geri sayım! Aralık ayı faiz kararı ne zaman açıklanacak, beklentiler ne yönde?
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Ekonomist.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,45 (son 3776,75).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,56 (son 48386,30).
+- **Altın** 1 saat içinde yükseldi: +%0,20 (son 3777,78).
+- **Bitcoin** 1 saat içinde geriledi: -%0,12 (son 48259,20).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
