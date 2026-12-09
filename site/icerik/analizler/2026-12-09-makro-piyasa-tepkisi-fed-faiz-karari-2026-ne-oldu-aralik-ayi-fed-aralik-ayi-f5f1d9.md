@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-faiz-karari-2026-ne-oldu-aralik-ayi-fed-aralik-ayi-f5f1d9-2026-12-09
 baslik: FED FAİZ KARARI 2026 NE OLDU? Aralık ayı FED aralık ayı faiz kararı sonucu
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%2,03 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,90 yükseldi.
 sirket: Piyasa tepkisi: FED FAİZ KARARI 2026 NE OLDU? Aralık ayı FED aralık ayı faiz kararı sonucu
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,13 (son 3794,10).
-- **Bitcoin** 1 saat içinde geriledi: -%2,03 (son 49860,20).
+- **Altın** 1 saat içinde yükseldi: +%0,90 (son 3758,74).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,16 (son 49576,10).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
