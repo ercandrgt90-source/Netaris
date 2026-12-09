@@ -29,10 +29,73 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 17,
+  "yorumlanan": 16,
   "haberler": [
     {
-      "baslik": "Tedarik Bakanı: Yakıt maliyetlerindeki artışa rağmen Mısır sübvansiyonlu ekmek fiyatlarını yükseltmeyecek",
+      "baslik": "S&P 500 vadeli işlemleri %0,04, Nasdaq vadeli işlemleri %0,6 yükselirken Nvidia ve Broadcom kapanıştan sonra değer kazandı",
+      "baslik_kaynak": "S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9887609/SP-500-futures-gain-004-Nasdaq-futures-advance-06-as-Nvidia-Broadcom-rise-after-bell.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-10",
+      "tarih_gorunur": "10 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-9a709a75.jpg",
+      "foto_atif": "Sixflashphoto · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "RBNZ: Kate Le Quesne, para politikası alanında vekaleten başkan yardımcısı olarak atandı",
+      "baslik_kaynak": "RBNZ: Kate Le Quesne named acting assistant governor for monetary policy",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9887605/RBNZ-Kate-Le-Quesne-named-acting-assistant-governor-for-monetary-policy.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Para politikası",
+      "tarih": "2026-12-10",
+      "tarih_gorunur": "10 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
+      "foto_atif": "Tony Webster · CC-BY-2.0"
+    },
+    {
+      "baslik": "Avustralya İletişim Bakanı: eSafety Komisyon Üyesi Julie Inman Grant görev süresinin sonunda istifa edecek",
+      "baslik_kaynak": "Australia communications minister: eSafety commissioner Julie Inman Grant to step down at term end",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9887587/Australia-communications-minister-eSafety-commissioner-Julie-Inman-Grant-to-step-down-at-term-end.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-10",
+      "tarih_gorunur": "10 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
+      "foto_atif": "DXR · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Mısır, yakıt maliyetlerindeki artışa rağmen sübvansiyonlu ekmek fiyatlarını artırmayacak: Tedarik Bakanı",
       "baslik_kaynak": "Egypt won’t increase subsidised bread prices despite fuel cost rise: supply minister",
       "ozet": "",
       "cevrildi": true,
@@ -95,7 +158,7 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia: Ajay Puri ile ilgili önceki raporların sonuçları ilgili personele iletilmemiş ve politika, iletim zamanlaması konusunda netlikten yoksundu",
+      "baslik": "Nvidia: Ajay Puri ile ilgili önceki raporların sonuçları uygun personele iletilmemiş ve politika, iletim zamanlaması konusunda netlikten yoksundu",
       "baslik_kaynak": "Nvidia: results of previous reports about Ajay Puri were not escalated to proper personnel and policy lacked clarity on escalation timing",
       "ozet": "",
       "cevrildi": true,
@@ -142,7 +205,7 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Nvidia: 2027'nin üçüncü çeyreğinin sonundan 7 Aralık'a kadar, 11 milyar dolarlık yeni alınıp satılabilir ve alınıp satılamaz yatırım satın alındı veya rehin verildi",
+      "baslik": "Nvidia: 2027'nin üçüncü çeyreğinin sonundan 7 Aralık'a kadar 11 milyar dolarlık yeni alınıp satılabilir ve alınıp satılamaz yatırım satın alındı veya rehin verildi",
       "baslik_kaynak": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
       "ozet": "",
       "cevrildi": true,
@@ -163,7 +226,7 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia: Neocloud ortakları deneyimli; yine de fon sağlama ve veri merkezi kurulumunda gecikmelerle karşılaşabilirler",
+      "baslik": "Nvidia: Neocloud ortakları deneyimli, ancak yine de fon sağlama ve veri merkezi kurulumunda gecikmelerle karşılaşabilirler",
       "baslik_kaynak": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
       "ozet": "",
       "cevrildi": true,
@@ -184,7 +247,7 @@
       "foto_atif": "Diliff · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Nvidia: Uzun vadeli ödeme planları da dâhil olmak üzere belirli yatırım sınıfı müşterilerle yapılan anlaşmalar, faaliyet nakit akışlarının zamanlamasını etkilemeye devam etmektedir",
+      "baslik": "Nvidia: Uzun vadeli ödeme planları da dâhil olmak üzere belirli yatırım sınıfı müşterilerle yapılan anlaşmalar, operasyonel nakit akışlarının zamanlamasını etkilemeye devam ediyor",
       "baslik_kaynak": "Nvidia: agreements with certain investment-grade clients, including prolonged payment schedules, to keep impacting timing of operating cash flows",
       "ozet": "",
       "cevrildi": true,
@@ -226,7 +289,7 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Brezilya Merkez Bankası, 2028'in 2. çeyreğine kadar olan kilit dönemde TÜFE'nin %3,6 olacağını öngörüyor",
+      "baslik": "Brezilya Merkez Bankası, 2028'in ikinci çeyreğine kadar olan kilit dönemde TÜFE'nin %3,6 olacağını öngörüyor",
       "baslik_kaynak": "Brazil cenbank sees CPI at 3.6% in key period through 2Q 2028",
       "ozet": "",
       "cevrildi": true,
@@ -247,7 +310,7 @@
       "foto_atif": "ArticCynda · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Anket: Katılımcıların %55'i Şahin Görüşlü Yönetim Kurulu Üyeleri Takata ve Tamura'nın Yerine Geleceklerin Güvercin Görüşlü Olması Durumunda JMB'nin Faiz Artırımlarının Engelleyeceğini Söylüyor; %58'i Güvercin Görüşlülerin Seçilmesinin En Olası Durum Olduğunu Düşünüyor",
+      "baslik": "Anket: %55'i Şahin Görüşlü Yönetim Kurulu Üyeleri Takata ve Tamura'nın Yerine Geleceklerin Güvercin Görüşlü Olması Durumunda BoJ Faiz Artırımlarının Engelleneceğini Söylüyor; %58'i Güvercin Görüşlülerin Seçilmesinin En Muhtemel Olanı Olduğunu Düşünüyor",
       "baslik_kaynak": "Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
       "ozet": "",
       "cevrildi": true,
@@ -289,7 +352,7 @@
       "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Anket: Ekonomistlerin %72'si Japonya Merkez Bankası'nın Mart 2027 sonuna kadar faiz oranlarını %1,75'e çıkarmasını bekliyor",
+      "baslik": "Anket: Ekonomistlerin %72'si Japonya Merkez Bankası'nın Mart 2027 sonuna kadar faiz oranlarını %1,75'e çıkarmaya hazırlandığını söylüyor",
       "baslik_kaynak": "Poll: Bank of Japan set to hike rates to 1.75% by end-March 2027, say 72% of economists",
       "ozet": "",
       "cevrildi": true,
@@ -310,7 +373,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Anket: Medyan projeksiyonuna göre Japonya Merkez Bankası faiz oranları 2027 yılı sonuna kadar %2'ye ulaşacak (Kasım ayındaki ankette %1,75 idi)",
+      "baslik": "Anket: Medyan projeksiyonuna göre Japonya Merkez Bankası faiz oranları 2027 yılı sonuna kadar %2'ye ulaşacak (Kasım ayındaki ankette %1,75'ti)",
       "baslik_kaynak": "Poll: Bank of Japan rates to hit 2% by end-2027, median projection shows (vs 1.75% in November poll)",
       "ozet": "",
       "cevrildi": true,
@@ -352,7 +415,7 @@
       "foto_atif": "Humphrey Bolton · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Nvidia: 2025 mali yılına ait yıllık rapora güvenilmemelidir. $NVDA",
+      "baslik": "Nvidia: 2025 mali yılına ait yıllık rapora itibar edilmemelidir. $NVDA",
       "baslik_kaynak": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -488,7 +551,7 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Nvidia: Bizim, müşterilerimizin ve iş ortaklarımızın uyum önlemleri, tüm yönlendirme veya diğer uyumsuzluk durumlarını engelleyemeyebilir veya tespit edemeyebilir $NVDA",
+      "baslik": "Nvidia: Bizim, müşterilerimizin ve iş ortaklarımızın uyum önlemleri, tüm saptırma veya diğer uyumsuzluk durumlarını engelleyemeyebilir veya tespit edemeyebilir $NVDA",
       "baslik_kaynak": "Nvidia: Our compliance measures and those of our customers and partners may not prevent or detect all instances of diversion or other noncompliance $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -530,7 +593,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia: SEC, Adalet Bakanlığı ve Ticaret Bakanlığı Megaspeed ile bağlantılı konuları araştırıyor; Aralık 2023'te Megaspeed ile ilgili olarak büyük jüri celbi alındı $NVDA",
+      "baslik": "Nvidia: SEC, Adalet Bakanlığı ve Ticaret Bakanlığı Megaspeed ile bağlantılı konuları araştırıyor; Aralık 2025'te Megaspeed ile ilgili olarak büyük jüri celbi alındı $NVDA",
       "baslik_kaynak": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -619,7 +682,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Trump, İran'a düzenlenen saldırılar hakkında: Belki bir tane daha yapmamız gerekebilir",
+      "baslik": "Trump'tan İran saldırıları hakkında açıklama: Belki bir tane daha yapmamız gerekir",
       "baslik_kaynak": "Trump on Iran strikes: Perhaps have another one to do",
       "ozet": "",
       "cevrildi": true,
@@ -645,7 +708,7 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Nvidia: Colette M. Kress, geçici CEO görevi için 250.000 $ nakit ödenek ve 20 milyon $ tutarında RSU hibesi alacak - SEC dosyası $NVDA",
+      "baslik": "Nvidia: Colette M. Kress, geçici CEO görevi için 250.000 $ nakit ödenek ve 20 milyon $ tutarında RSU hibe alacak - SEC dosyası $NVDA",
       "baslik_kaynak": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -687,7 +750,7 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Nvidia - Jensen Huang, 11 Kasım 2026'da başkanlık ve CEO'luk görevinden istifa etti, yıllık temel maaşı 2028 mali yılına kadar 1 $'a düşürüldü - SEC Bildirimi",
+      "baslik": "Nvidia - Jensen Huang, 11 Kasım 2026'da başkan ve CEO olarak görevinden istifa etti, yıllık temel maaşı 2028 mali yılına kadar 1 $'a düşürüldü - SEC Bildirimi",
       "baslik_kaynak": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
       "ozet": "",
       "cevrildi": true,
@@ -912,7 +975,7 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Senatör Lummis, gelecekteki kuantum tehditlerine ilişkin uyarılar yapılırken kripto ETF'leri için koruma önlemleri alınmasını talep ediyor",
+      "baslik": "Senatör Lummis, gelecekteki kuantum tehditlerine ilişkin uyarılar yapılırken kripto ETF'lerinin korunması için baskı yapıyor",
       "baslik_kaynak": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
       "ozet": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
       "cevrildi": true,
@@ -1204,8 +1267,8 @@
       "foto_atif": "Unknown author Unknown author · PDM"
     },
     {
-      "baslik": "İki ülkeye yapılan belirli ödemelere yüzde 30 vergi kesintisi uygulanacak",
-      "baslik_kaynak": "İki ülkeye yapılan belirli ödemelere yüzde 30 vergi kesintisi uygulanacak",
+      "baslik": "Yurt dışı ödemelerinde vergi düzenlemesi: İki ülke listeye eklendi",
+      "baslik_kaynak": "Yurt dışı ödemelerinde vergi düzenlemesi: İki ülke listeye eklendi",
       "ozet": "Cumhurbaşkanı Kararı ile Bahamalar ve Curaçao'da yerleşik olan veya faaliyet gösterenlere yapılan ödemelerde uygulanacak vergi kesintisi oranları belirlendi.",
       "cevrildi": false,
       "dil": "tr",
@@ -1217,14 +1280,10 @@
       "konu": "Vergi ve kamu maliyesi",
       "tarih": "2026-12-10",
       "tarih_gorunur": "10 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Vergi düzenlemeleri ve bütçe dengesi hem şirket kârlılığını hem devletin borçlanma ihtiyacını belirler.",
-      "kanallar": [
-        "Şirket kârlılığı: vergi oranı ve istisna değişiklikleri net kâra doğrudan yansır.",
-        "Borçlanma ihtiyacı: bütçe açığı iç borçlanmayı artırır; bu da tahvil getirilerini ve banka bilançolarını etkiler.",
-        "Tüketici fiyatı: dolaylı vergiler (ÖTV, KDV) nihai fiyata doğrudan geçer."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-eb2911ed.jpg",
       "foto_atif": "RegionalQueenslander · CC-BY-SA-4.0"
     },
@@ -1321,27 +1380,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
       "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Mobil Buz Pisti, Kayma Yolu Ve Kayma Rampası Kurulumu, Kiralanması Ve İşletilmesi Hizmeti",
-      "baslik_kaynak": "MOBİL BUZ PİSTİ, KAYMA YOLU VE KAYMA RAMPASI KURULUMU, KİRALANMASI VE İŞLETİLMESİ HİZMETİ",
-      "ozet": "MOBİL BUZ PİSTİ, KAYMA YOLU VE KAYMA RAMPASI KURULUMU, KİRALANMASI VE İŞLETİLMESİ HİZMETİ Mobil Buz Pisti, Kayma Yolu Ve Kayma Rampası Kurulumu, Kiralanması Ve İşletilmesi Hizmeti hizmet alımı 4734... Devamı için tıklayınız",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.sabah.com.tr/resmi-ilan/2026/12/09/mobil-buz-pisti-kayma-yolu-ve-kayma-rampasi-kurulumu-kiralanmasi-ve-isletilmesi-hizmeti",
-      "kurum": "Sabah",
-      "kurum_tam": "Sabah",
-      "konu": "Konut ve kira",
-      "tarih": "2026-12-10",
-      "tarih_gorunur": "10 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/konut-ve-kira-8-a8a0f60c.jpg",
-      "foto_atif": "Ximonic (Simo Räsänen) · CC-BY-4.0"
     },
     {
       "baslik": "Fed, FOMC bildirisi yayınladı",
@@ -1895,69 +1933,6 @@
       "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Fed Başkanı Warsh: Göreve geldiğimden beri enflasyonun daha da kötüleştiğini düşünmüyorum",
-      "baslik_kaynak": "Fed's Chair Warsh: Don't think inflation has gotten worse since I arrived",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9887348/Feds-Chair-Warsh-Dont-think-inflation-has-gotten-worse-since-I-arrived.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enflasyon",
-      "tarih": "2026-12-09",
-      "tarih_gorunur": "9 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-7-87d51a9b.jpg",
-      "foto_atif": "safaritravelplus · CC0"
-    },
-    {
-      "baslik": "Fed Başkanı Warsh: BoJ'un Ueda'sına güvenim tam",
-      "baslik_kaynak": "Fed Chair Warsh: A lot of confidence in the judgment of BoJ's Ueda",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9887347/Fed-Chair-Warsh-A-lot-of-confidence-in-the-judgment-of-BoJs-Ueda.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Borsa",
-      "tarih": "2026-12-09",
-      "tarih_gorunur": "9 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
-      "foto_atif": "User:A,Ocram · PDM"
-    },
-    {
-      "baslik": "Fed Başkanı Warsh: Bugün görülen eğilim, daha fazla önlem alınması gerektiğini gösteriyor",
-      "baslik_kaynak": "Fed's Chair Warsh: trend going into today showed further action was needed",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9887346/Feds-Chair-Warsh-trend-going-into-today-showed-further-action-was-needed.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Para politikası",
-      "tarih": "2026-12-09",
-      "tarih_gorunur": "9 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
-      "foto_atif": "Innotata · CC-BY-SA-3.0"
-    },
-    {
       "baslik": "Trump'ın faiz indirimleri taleplerine rağmen Fed'in faiz oranlarını artırmasıyla Bitcoin ve Ether kazançlarını geri kaybetti",
       "baslik_kaynak": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
       "ozet": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
@@ -2187,6 +2162,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
+    },
+    {
+      "baslik": "Piyasalar Fed'in faiz kararı beklerken Bitcoin 50.000 $'a geri döndü",
+      "baslik_kaynak": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "ozet": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Para politikası",
+      "tarih": "2026-12-09",
+      "tarih_gorunur": "9 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
       "baslik": "Philip R. Lane: Le Monde ile Röportaj",
