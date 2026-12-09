@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-europe-sentiment-fomc-looms-renewed-iran-sanctions-fjelite-2026-12-09
 baslik: Europe Sentiment: FOMC Looms, Renewed Iran Sanctions - FJElite
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,85 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,88 yükseldi.
 sirket: Piyasa tepkisi: Europe Sentiment: FOMC Looms, Renewed Iran Sanctions - FJElite
 kod: OLAY
 donem: 2026-12-09
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3780,63).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,85 (son 48669,50).
+- **Altın** 1 saat içinde yatay kaldı (son 3781,04).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,88 (son 48571,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
