@@ -1,7 +1,7 @@
 ---
 slug: paxg-teknik-gorunum-2026-12-10
-baslik: Altın: 200 günlük ortalamanın %9,3 altında
-ozet: Altın 3760 $ seviyesinde. Değişim: günlük -%1,2, haftalık +%1,3, aylık -%6,6. RSI(14) 51,6 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
+baslik: Altın: 200 günlük ortalamanın %9,1 altında
+ozet: Altın 3767 $ seviyesinde. Değişim: günlük -%1,0, haftalık +%1,5, aylık -%6,5. RSI(14) 52,2 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
 sirket: PAXG teknik görünüm
 kod: PAXG
 donem: 2026-12-10
@@ -12,7 +12,7 @@ yazar:
 unvan: 
 kurgusal: hayir
 grafik_tur: cizgi
-grafik: 4354,58;4335,68;4294,17;4281,79;4273,03;4342,25;4368,68;4365,28;4362,98;4362,96;4359,62;4286,52;4259,88;4281,63;4279,59;4257,02;4133,76;4189,86;4163,11;4191,34;4151,19;4147,56;4147,82;4141,52;4171,87;4117,81;4145,53;4183,25;4181,29;4183,98;4168,75;4156,22;4118,17;4155,52;4157,00;4149,88;4173,55;4128,59;4117,46;4124,33;4030,39;3998,18;3998,49;4005,36;4010,52;4063,25;4052,16;4005,26;3896,03;3893,80;3906,49;3945,95;3940,24;4059,18;4076,23;4056,23;4060,09;4046,99;4118,92;4027,16;3970,14;3878,81;3874,37;3799,43;3885,47;3847,08;3837,91;3731,27;3595,92;3531,96;3547,51;3573,00;3619,46;3542,18;3570,18;3556,79;3649,92;3649,33;3682,54;3610,00;3587,56;3629,87;3709,89;3749,84;3748,76;3778,87;3755,30;3730,49;3803,98;3759,69
+grafik: 4354,58;4335,68;4294,17;4281,79;4273,03;4342,25;4368,68;4365,28;4362,98;4362,96;4359,62;4286,52;4259,88;4281,63;4279,59;4257,02;4133,76;4189,86;4163,11;4191,34;4151,19;4147,56;4147,82;4141,52;4171,87;4117,81;4145,53;4183,25;4181,29;4183,98;4168,75;4156,22;4118,17;4155,52;4157,00;4149,88;4173,55;4128,59;4117,46;4124,33;4030,39;3998,18;3998,49;4005,36;4010,52;4063,25;4052,16;4005,26;3896,03;3893,80;3906,49;3945,95;3940,24;4059,18;4076,23;4056,23;4060,09;4046,99;4118,92;4027,16;3970,14;3878,81;3874,37;3799,43;3885,47;3847,08;3837,91;3731,27;3595,92;3531,96;3547,51;3573,00;3619,46;3542,18;3570,18;3556,79;3649,92;3649,33;3682,54;3610,00;3587,56;3629,87;3709,89;3749,84;3748,76;3778,87;3755,30;3730,49;3803,98;3767,07
 grafik_kod: Altın
 grafik_birim: USD
 kaynaklar: Kraken
@@ -21,18 +21,18 @@ sayimlar: 260|günlük mum;3|fiyat seviyesi;7|hesaplanan gösterge;90|günlük p
 
 ## Özet
 
-Altın 3760 $ seviyesinde. Değişim: günlük -%1,2, haftalık +%1,3, aylık -%6,6. RSI(14) 51,6 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
+Altın 3767 $ seviyesinde. Değişim: günlük -%1,0, haftalık +%1,5, aylık -%6,5. RSI(14) 52,2 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
 
 ## Göstergeler
 
 | Gösterge | Değer |
 |---|---|
-| Fiyat | 3760 $ |
+| Fiyat | 3767 $ |
 | 20 günlük ortalama | 3663 $ |
 | 50 günlük ortalama | 3828 $ |
 | 200 günlük ortalama | 4144 $ |
-| RSI (14) | 51,6 |
-| MACD histogram | +28,95 |
+| RSI (14) | 52,2 |
+| MACD histogram | +29,42 |
 | Günlük oynaklık (ATR/fiyat) | %2,2 |
 | Bollinger bant genişliği | %9,2 |
 | 90 günlük zirve | 4391 $ |
@@ -44,11 +44,11 @@ Fiyat 20 günlük ortalamanın üzerinde. Fiyat 50 günlük, 200 günlük ortala
 
 ## Momentum
 
-RSI(14) 51,6 ile nötr bandın ortasında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -11,67, işaret çizgisi -40,62; histogram +28,95. Çizgi işaretin üzerinde. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
+RSI(14) 52,2 ile nötr bandın ortasında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -11,08, işaret çizgisi -40,51; histogram +29,42. Çizgi işaretin üzerinde. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
 
 ## Oynaklık
 
-Ortalama günlük hareket aralığı (ATR-14) 82,55 $, fiyatın %2,2'ine denk geliyor. Bollinger bantları 3495 $ — 3831 $ aralığında; fiyat bantların içinde. Bant genişliği %9,2. Fiyat, 90 günlük zirveye göre -%14,4 konumda.
+Ortalama günlük hareket aralığı (ATR-14) 82,55 $, fiyatın %2,2'ine denk geliyor. Bollinger bantları 3494 $ — 3832 $ aralığında; fiyat bantların içinde. Bant genişliği %9,2. Fiyat, 90 günlük zirveye göre -%14,2 konumda.
 
 ## Fiyat seviyeleri
 
