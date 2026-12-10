@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-deutsche-bank-s-view-on-fomc-rate-decision-fjelite-2026-12-10
 baslik: Deutsche Bank's View on FOMC Rate Decision - FJElite
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,32 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,41 geriledi.
 sirket: Piyasa tepkisi: Deutsche Bank's View on FOMC Rate Decision - FJElite
 kod: OLAY
 donem: 2026-12-10
@@ -23,7 +23,7 @@ Para politikası kararı açıklandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Bitcoin** 1 saat içinde geriledi: -%0,32 (son 48066,40).
+- **Bitcoin** 1 saat içinde geriledi: -%0,41 (son 48208,70).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
