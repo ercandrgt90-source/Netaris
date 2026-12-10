@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-australia-raises-cpi-inflation-forecast-to-3-5-in-2026-27-f1bd23-2026-12-10
 baslik: Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,29 geriledi.
+ozet: Enflasyon verisi. Altın 1 saat içinde -%0,12 geriledi.
 sirket: Piyasa tepkisi: Australia raises CPI inflation forecast to 3.5% in 2026/27, sees 2.5% through 2029/30; lifts unemployment rate forecast to 5.0% in 2026/27, 5.25% for 2027/28.
 kod: OLAY
 donem: 2026-12-10
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,29 (son 3686,21).
-- **Bitcoin** 1 saat içinde yatay kaldı (son 47301,40).
+- **Altın** 1 saat içinde geriledi: -%0,12 (son 3682,92).
+- **Bitcoin** 1 saat içinde geriledi: -%0,07 (son 47380,70).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
