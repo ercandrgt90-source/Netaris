@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-merkez-bankasi-ppk-toplantisi-ne-zaman-saat-kacta-tcmb-fa7e54-2026-12-10
 baslik: MERKEZ BANKASI PPK TOPLANTISI NE ZAMAN, SAAT KAÇTA? TCMB Aralık Faiz Kararı 9 Aralık: Merkez Bankası Faiz Kararı Ne Olur?
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,16 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,21 geriledi.
 sirket: Piyasa tepkisi: MERKEZ BANKASI PPK TOPLANTISI NE ZAMAN, SAAT KAÇTA? TCMB Aralık Faiz Kararı 9 Aralık: Merkez Bankası Faiz Kararı Ne Olur?
 kod: OLAY
 donem: 2026-12-10
@@ -23,7 +23,7 @@ Para politikası kararı açıklandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Bitcoin** 1 saat içinde yükseldi: +%0,16 (son 47758,10).
+- **Bitcoin** 1 saat içinde geriledi: -%0,21 (son 47831,70).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
@@ -36,10 +36,10 @@ Para politikası kararı açıklandı. Kaynak: CNN Türk.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-10 — CIBC: FOMC Recap - FJElite (BTC +%0,2)
 - 2026-12-10 — Trump, Fed'in faiz kararına tepki gösterdi: Faiz indirimi çağrısını yineledi (BTC %0,0, XAU -%0,1)
 - 2026-12-10 — Yılın son faiz kararı bugün açıklanacak (BTC -%0,2, XAU +%0,3)
 - 2026-12-10 — FED FAİZ KARARI 2026 NE OLDU? Aralık ayı FED aralık ayı faiz kararı sonucu (BTC +%0,2, XAU +%0,9)
+- 2026-12-09 — Fed faiz kararını açıkladı (BTC -%0,5)
 
 *Geçmiş hareketler benzer bir sonucun tekrarlanacağını göstermez; yalnızca bu kanalın daha önce nasıl işlediğini aktarır.*
 
