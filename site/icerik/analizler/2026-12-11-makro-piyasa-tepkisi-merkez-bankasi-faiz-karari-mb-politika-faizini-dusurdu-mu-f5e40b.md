@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-merkez-bankasi-faiz-karari-mb-politika-faizini-dusurdu-mu-f5e40b-2026-12-11
 baslik: MERKEZ BANKASI FAİZ KARARI | MB Politika Faizini Düşürdü Mü, Yükseltti mi, Yoksa Sabit Mi Bıraktı? TCMB Aralık Faiz Kararı Ne Oldu?
-ozet: Faiz kararı. Altın 1 saat içinde +%0,17 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,22 geriledi.
 sirket: Piyasa tepkisi: MERKEZ BANKASI FAİZ KARARI | MB Politika Faizini Düşürdü Mü, Yükseltti mi, Yoksa Sabit Mi Bıraktı? TCMB Aralık Faiz Kararı Ne Oldu?
 kod: OLAY
 donem: 2026-12-11
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: CNN Türk.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,17 (son 3650,00).
-- **Bitcoin** 1 saat içinde geriledi: -%0,12 (son 46598,10).
+- **Altın** 1 saat içinde geriledi: -%0,06 (son 3650,53).
+- **Bitcoin** 1 saat içinde geriledi: -%0,22 (son 46560,30).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
