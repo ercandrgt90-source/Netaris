@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-fed-s-goolsbee-cpi-services-inflation-still-very-high-not-6471c0-2026-12-11
 baslik: Fed's Goolsbee: CPI services inflation still very high, not improving.
-ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%2,40 yükseldi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%1,34 yükseldi.
 sirket: Piyasa tepkisi: Fed's Goolsbee: CPI services inflation still very high, not improving.
 kod: OLAY
 donem: 2026-12-11
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,19 (son 3697,26).
-- **Bitcoin** 1 saat içinde yükseldi: +%2,40 (son 46776,80).
+- **Altın** 1 saat içinde yükseldi: +%0,61 (son 3714,81).
+- **Bitcoin** 1 saat içinde yükseldi: +%1,34 (son 46811,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
