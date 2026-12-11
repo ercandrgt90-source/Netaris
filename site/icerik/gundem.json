@@ -15,7 +15,6 @@
     "EIA",
     "ESMA",
     "Ekonomim",
-    "Ekonomist",
     "FCA",
     "Fed",
     "FinancialJuice",
@@ -29,17 +28,17 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 14,
+  "yorumlanan": 13,
   "haberler": [
     {
-      "baslik": "US commerce secretary launches probe into national security impact of battery imports and derivatives – Federal Register",
-      "baslik_kaynak": "US commerce secretary launches probe into national security impact of battery imports and derivatives – Federal Register",
+      "baslik": "ABD Ticaret Bakanlığı, pil ve türevlerinin ithalatına ilişkin ticaret soruşturması başlattı",
+      "baslik_kaynak": "US Commerce department launches trade probe into imports of batteries and derivatives",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9891108/US-commerce-secretary-launches-probe-into-national-security-impact-of-battery-imports-and-derivatives--Federal-Register.aspx?xy=rss",
+      "adres": "https://www.financialjuice.com/News/9891109/US-Commerce-department-launches-trade-probe-into-imports-of-batteries-and-derivatives.aspx?xy=rss",
       "kurum": "FinancialJuice",
       "kurum_tam": "FinancialJuice",
       "konu": "Dış ticaret",
@@ -53,10 +52,10 @@
       "foto_atif": "Paul Harrison · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic",
+      "baslik": "Küba askeri eylem planı Rubio ve Trump'ın onayını bekliyor - The Atlantic",
       "baslik_kaynak": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -79,10 +78,10 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Microsoft released patches for two critical vulnerabilities. $MSFT",
+      "baslik": "Microsoft, iki kritik güvenlik açığı için yamalar yayımladı. $MSFT",
       "baslik_kaynak": "Microsoft released patches for two critical vulnerabilities. $MSFT",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -100,10 +99,10 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "White House issues memo on AI, bolstering US cybersecurity",
+      "baslik": "Beyaz Saray, ABD'nin siber güvenliğini güçlendiren bir yapay zekâ bildirgesi yayımladı",
       "baslik_kaynak": "White House issues memo on AI, bolstering US cybersecurity.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -126,10 +125,10 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Week Ahead: 3 Interest Rates, 2 AI Earnings, and 1 G20 Meeting - FJElite",
+      "baslik": "Önümüzdeki Hafta: 3 Faiz Oranı, 2 Yapay Zekâ Şirketinin Kazançları ve 1 G20 Toplantısı - FJElite",
       "baslik_kaynak": "Week Ahead: 3 Interest Rates, 2 AI Earnings, and 1 G20 Meeting - FJElite",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -147,10 +146,10 @@
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Nvidia is giving newer hires extra stock - Business Insider. $NVDA",
+      "baslik": "Nvidia, yeni işe alınanlara fazladan hisse veriyor - Business Insider. $NVDA",
       "baslik_kaynak": "Nvidia is giving newer hires extra stock - Business Insider. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -168,10 +167,10 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME",
+      "baslik": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), GameStop sorunu üzerine Biden döneminde getirilen açığa satış kurallarında değişiklikler yapılmasını öneriyor. $GME",
       "baslik_kaynak": "US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -189,10 +188,10 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Fitch Ratings: Neutral 2027 North American corporate outlook amid rising AI and policy uncertainty",
+      "baslik": "Fitch Ratings: Yapay zekânın yükselişi ve politika belirsizliği karşısında 2027 yılı için Kuzey Amerika'daki şirketlere ilişkin görünüm nötr",
       "baslik_kaynak": "Fitch Ratings: Neutral 2027 North American corporate outlook amid rising AI and policy uncertainty",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -231,10 +230,10 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "baslik": "Mesh, Aurex'i satın alarak Brezilya'ya açılıyor ve Pix ödeme ağına giriyor",
       "baslik_kaynak": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
       "ozet": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -250,6 +249,31 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-11-5c2f88fc.jpg",
       "foto_atif": "Bill Boaden · CC-BY-SA-2.0"
+    },
+    {
+      "baslik": "Ticaret Bakanlığı’nın 2027 yılı bütçesi TBMM’de kabul edildi",
+      "baslik_kaynak": "Ticaret Bakanlığı’nın 2027 yılı bütçesi TBMM’de kabul edildi",
+      "ozet": "Ticaret Bakanı Ömer Bolat, Bakanlığın 2027 yılı bütçesinin Meclis’te kabul edildiğini duyurdu. Yeni yılın önceliklerine ilişkin değerlendirmelerde bulunan Bolat, teknoloji odaklı üretimin artırılması ve ihracatçıların rekabet gücünün yükseltilmesi hedeflerine dikkat çekti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/ticaret-bakanliginin-2027-yili-butcesi-tbmmde-kabul-edildi-haberi-850728",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Vergi ve kamu maliyesi",
+      "tarih": "2026-12-12",
+      "tarih_gorunur": "12 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Vergi düzenlemeleri ve bütçe dengesi hem şirket kârlılığını hem devletin borçlanma ihtiyacını belirler.",
+      "kanallar": [
+        "Şirket kârlılığı: vergi oranı ve istisna değişiklikleri net kâra doğrudan yansır.",
+        "Borçlanma ihtiyacı: bütçe açığı iç borçlanmayı artırır; bu da tahvil getirilerini ve banka bilançolarını etkiler.",
+        "Tüketici fiyatı: dolaylı vergiler (ÖTV, KDV) nihai fiyata doğrudan geçer."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-9-779592cd.jpg",
+      "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
       "baslik": "Morgan Stanley’den yeni yıl uyarısı: Ticaret savaşını yeniden alevlenebilir",
@@ -323,57 +347,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/istihdam-ve-ucret-10-2fc976d7.jpg",
       "foto_atif": "YeraC · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Cari açıkta sınırlı düşüş",
-      "baslik_kaynak": "Cari açıkta sınırlı düşüş",
-      "ozet": "İç talepteki yavaşlama verilere yansıdı. Ticaret satış hacmi ekimde yıllık yüzde 4,3 gerilerken, tüketim malları ithalatındaki düşüş yüzde 4,9 oldu. Aynı ay 1,04 milyar dolar cari fazla veren Türkiye’de 12 aylık cari açık 594 milyon dolar azalarak 38,4 milyar dolara indi. İyileşmede hizmet gelirleri de etkili oldu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/cari-acikta-sinirli-dusus-haberi-850718",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Ticaret politikası kararları tarafların birbirine bağımlılığı ölçüsünde fiyatlanır; etki önce ilgili sektör hisselerinde ve para birimlerinde görülür.",
-      "kanallar": [
-        "Sektör maruziyeti: gümrük vergisi ihracatçı sektörün marjını doğrudan sıkıştırır; otomotiv, çelik ve tarım en sık hedef alınan kalemlerdir.",
-        "Para birimi: ticaret dengesinde beklenen değişim ilgili ülke kurunu yeniden fiyatlar.",
-        "Tedarik zinciri: ara mal akışı kesilirse maliyet üretici fiyatlarına yazılır ve etki üçüncü ülkelere yayılır.",
-        "Anlaşma yapısı: USMCA ya da gümrük birliği gibi çerçeveler, etkinin hangi kalemlerde ve hangi takvimde doğacağını belirler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/dis-ticaret-12-aa95bbee.jpg",
-      "foto_atif": "Paul Harrison · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Kültür ve Turizm ile Ticaret Bakanlıklarının 2027 yılı bütçesi kabul edildi",
-      "baslik_kaynak": "Kültür ve Turizm ile Ticaret Bakanlıklarının 2027 yılı bütçesi kabul edildi",
-      "ozet": "Kültür ve Turizm Bakanlığı ile Ticaret Bakanlığının 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/kultur-ve-turizm-ile-ticaret-bakanliklarinin-2027-yili-butcesi-kabul-edildi-haberi-937049",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Turizm",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Turizm geliri en büyük net döviz kazandırıcı kalemlerden biridir ve cari açığı doğrudan azaltır.",
-      "kanallar": [
-        "Cari denge: turizm geliri hizmet ihracatı olarak cari işlemler hesabına artı yazılır.",
-        "Sektörel istihdam: konaklama, yeme-içme ve havayolu mevsimsel istihdamın büyük bölümünü taşır.",
-        "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/turizm-8-56f000e8.jpg",
-      "foto_atif": "Johann Jaritz · CC-BY-SA-4.0"
     },
     {
       "baslik": "SGK'dan ameliyat ve tedavi ücretlerinde düzenleme",
@@ -485,10 +458,10 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "baslik": "SEC, Yükleri Azaltmak ve Menkul Kıymet Kredileri ile Açık Pozisyonların Raporlanmasını Kolaylaştırmak İçin Değişiklikler Öneriyor",
       "baslik_kaynak": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "ozet": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -758,10 +731,10 @@
       "foto_atif": "H. Zell · CC-BY-SA-3.0"
     },
     {
-      "baslik": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "baslik": "DOE ve NSF, Şili'deki Vera C. Rubin Gözlemevi'nin Açılışını Gerçekleştirdi",
       "baslik_kaynak": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
       "ozet": "Ceremony on Cerro Pachón celebrates an observatory transforming how scientists watch the changing Universe",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -2335,6 +2308,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-9-78cc676a.jpg",
       "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "Bakan Yumaklı, 922 milyon lira tarımsal destek ödemesinin bugün yapılacağını bildirdi",
+      "baslik_kaynak": "Bakan Yumaklı, 922 milyon lira tarımsal destek ödemesinin bugün yapılacağını bildirdi",
+      "ozet": "Tarım ve Orman Bakanı Yumaklı, 922 milyon liralık tarımsal destek ödemesinin bugün yapılacağını belirtti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Tarım ve gıda",
+      "tarih": "2026-12-11",
+      "tarih_gorunur": "11 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/tarim-ve-gida-8-40e6368c.jpg",
+      "foto_atif": "Dreamy Pixel · CC-BY-4.0"
     },
     {
       "baslik": "Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)",
