@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 23,
+  "yorumlanan": 24,
   "haberler": [
     {
       "baslik": "USTR, Meksika'nın İmalat Sektörlerindeki Yapısal Fazla Kapasite ve Üretimine İlişkin 301. Madde Kapsamındaki Soruşturmada Kararlar Almıştır",
@@ -53,10 +53,10 @@
       "foto_atif": "Niels Johannes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Suudi Arabistan Sivil Savunma Teşkilatı: Farasan Valiliği'ndeki tehlike sona erdi",
+      "baslik": "Saudi civil defense: danger over in Farasan governorate",
       "baslik_kaynak": "Saudi civil defense: danger over in Farasan governorate",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -74,10 +74,10 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "AB Başkanı Von der Leyen: Bu sabah Bariç'te meydana gelen yıkıcı patlamadan derinden etkilendik, Avrupa Sırbistan'la tam dayanışma içinde olduğunu ifade ediyor",
+      "baslik": "EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia",
       "baslik_kaynak": "EU's Von der Leyen: deeply moved by the devastating blast in Baric this morning, Europe expresses full solidarity with Serbia",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -95,10 +95,10 @@
       "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Katalan ayrılıkçı lider Puigdemont, dokuz yıllık sürgünü sona erdirerek İspanya'ya geldi",
+      "baslik": "Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile",
       "baslik_kaynak": "Catalan separatist leader Puigdemont arrives in Spain, concluding nine years of exile",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -687,10 +687,10 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "Scaramucci, Bitcoin fiyatının 30.000 doların altına düşebileceğini söylüyor: Haber",
+      "baslik": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "baslik_kaynak": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "ozet": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1001,6 +1001,32 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
+      "baslik": "Merkezi sistemle ısınanlar dikkat: Doğal gaz faturasında yüzde 60'lık fark uyarısı",
+      "baslik_kaynak": "Merkezi sistemle ısınanlar dikkat: Doğal gaz faturasında yüzde 60'lık fark uyarısı",
+      "ozet": "Tüketiciler Birliği Genel Başkanı Mahmut Şahin, merkezi sistemle ısınan binalarda daire sayısının doğal gaz dağıtım şirketinin kayıtlarında eksik görünmesinin yüksek faturalara neden olabileceğini belirtti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/gundem/merkezi-sistemle-isinanlar-dikkat-dogal-gaz-faturasinda-yuzde-60lik-fark-uyarisi-haberi-850767",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Enerji",
+      "tarih": "2026-12-12",
+      "tarih_gorunur": "12 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
+      "foto_atif": "Sw257 · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Asgari ücrette yüzde 30 zam senaryosu. Uzman isim net rakamı açıkladı",
       "baslik_kaynak": "Asgari ücrette yüzde 30 zam senaryosu! Uzman isim net rakamı açıkladı",
       "ozet": "2027 yılı asgari ücretinin belirlenmesine yönelik görüşmeler sürerken eski Sosyal Güvenlik Başuzmanı İsa Karakaş, yüzde 30'luk zam ihtimalinin güçlü olduğunu belirtti. Karakaş, bu senaryoda net asgari ücretin 36 bin 498 liraya, işverene maliyetinin ise 53 bin 137 liraya ulaşacağını öngördü.",
@@ -1100,27 +1126,6 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Ev sahiplerinin bir yıllık bilançosu: 5 milyon liralık bir evin gerçek değeri ne oldu?",
-      "baslik_kaynak": "Ev sahiplerinin bir yıllık bilançosu: 5 milyon liralık bir evin gerçek değeri ne oldu?",
-      "ozet": "Türkiye genelinde konut fiyatları son bir yılda yüzde 21,1 artmasına rağmen enflasyon karşısında değer kaybetti. DÜNYA'nın Merkez Bankası ve TÜİK verilerinden yaptığı hesaplamaya göre, bir yıl önce 5 milyon lira değerinde olan bir konutun satın alma gücü yaklaşık 4 milyon 666 bin liraya geriledi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/sektorler/emlak/ev-sahiplerinin-bir-yillik-bilancosu-5-milyon-liralik-bir-evin-gercek-degeri-ne-oldu-haberi-850756",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-9-0b526049.jpg",
-      "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Yüzde 8,5'lik zam senaryosunda öğretmenlerin işte yeni maaşları. Uzman, baş, sözleşmeli, aday",
       "baslik_kaynak": "Yüzde 8,5'lik zam senaryosunda öğretmenlerin işte yeni maaşları! Uzman, baş, sözleşmeli, aday...",
       "ozet": "Öğretmenlerin maaşlarına yönelik yüzde 8,5 zam senaryosunda yeni ücretler hesaplandı. Uzman öğretmen, başöğretmen, sözleşmeli ve aday öğretmenlerin alacağı tahmini maaşlar belli oldu.",
@@ -1147,6 +1152,32 @@
       "foto_atif": "namisito · CC-BY-SA-4.0"
     },
     {
+      "baslik": "BofA'nın borsada radarına giren hisseler: Zirvede 3 milyar TL'yi aşan işlem",
+      "baslik_kaynak": "BofA'nın borsada radarına giren hisseler: Zirvede 3 milyar TL'yi aşan işlem",
+      "ozet": "Bank of America (BofA) üzerinden Borsa İstanbul'da geçen hafta gerçekleştirilen alım ve satım işlemlerinde öne çıkan hisseler belli oldu. Aselsan, 3,18 milyar TL ile en fazla alım yapılan hisse olurken Türkiye İş Bankası, 694,46 milyon TL ile satışların ilk sırasında yer aldı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/foto-galeri/ekonomi/bofanin-borsada-radarina-giren-hisseler-zirvede-3-milyar-tlyi-asan-islem-galeri-937130",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Borsa",
+      "tarih": "2026-12-12",
+      "tarih_gorunur": "12 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
+      "kanallar": [
+        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
+        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
+        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
+        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
+      "foto_atif": "Bernard Lee · CC0"
+    },
+    {
       "baslik": "Dışişleri: ABD'de İslam Merkezi'ne yönelik saldırıyı kınıyoruz",
       "baslik_kaynak": "Dışişleri: ABD'de İslam Merkezi'ne yönelik saldırıyı kınıyoruz",
       "ozet": "Dışişleri Bakanlığı, \"ABD’nin Milwaukee kentinde cami olarak da faaliyet gösteren İslam Merkezi’ne yönelik dün düzenlenen saldırıyı şiddetle kınıyoruz\" açıklamasını yaptı.",
@@ -1171,32 +1202,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
       "foto_atif": "usepagov · PDM"
-    },
-    {
-      "baslik": "Putin ve Trump arasında dikkat çeken gelişme: Gazeteci için karar çıktı",
-      "baslik_kaynak": "Putin ve Trump arasında dikkat çeken gelişme: Gazeteci için karar çıktı",
-      "ozet": "Rusya Devlet Başkanı Vladimir Putin, ABD Başkanı Donald Trump'ın, ABD'de gözaltında tutulan Rus gazeteci Mihail Akinçenko'nun serbest bırakılması yönünde karar aldıklarını kendisine ilettiğini açıkladı. Putin, iki ülke arasında karşılıklı adımların olumlu sonuçlar doğurabileceğine dikkat çekti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/putin-ve-trump-arasinda-dikkat-ceken-gelisme-gazeteci-icin-karar-cikti-haberi-937117",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Trump'ın yılbaşına kadar Küba'ya saldıracağı iddiası",
