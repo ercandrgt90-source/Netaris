@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "USTR, Meksika'nın İmalat Sektörlerindeki Yapısal Fazla Kapasite ve Üretimine İlişkin 301. Madde Kapsamındaki Soruşturmada Kararlar Almıştır",
@@ -52,25 +52,25 @@
       "foto_atif": "Niels Johannes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Enerji Bakanı Kuzeybatı Kömür Enerjisi Üretim Birimini Faaliyette Tutuyor",
-      "baslik_kaynak": "Energy Secretary Keeps Northwest Coal Electric Generating Unit Online",
-      "ozet": "Emergency order addresses critical grid reliability issues in the Northwestern U.S. by keeping coal unit online.",
+      "baslik": "Microsoft: 365 masaüstü istemcilerinde oturum açma hataları yaşayan kullanıcılar için düzeltme adımları uygulandı; telemetri verileri düzelmeyi gösteriyor",
+      "baslik_kaynak": "Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery",
+      "ozet": "",
       "cevrildi": true,
       "dil": "en",
-      "ticari": false,
+      "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
-      "kurum": "DOE",
-      "kurum_tam": "ABD Enerji Bakanlığı",
-      "konu": "Enerji",
+      "adres": "https://www.financialjuice.com/News/9891730/Microsoft-remediation-steps-implemented-for-users-with-sign-in-errors-on-365-desktop-clients-telemetry-shows-recovery.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
       "tarih": "2026-12-12",
       "tarih_gorunur": "12 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
-      "foto_atif": "WClarke · CC-BY-SA-4.0"
+      "foto": "/statik/foto/sirket-haberleri-16-dfb346f6.jpg",
+      "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
       "baslik": "ABD Başkanı, liderler arasında gerçekleşen 50 dakikalık telefon görüşmesinde Ukraynalı mevkidaşını Vladimir Putin ile doğrudan görüşmek üzere Moskova'ya davet etti - FT",
@@ -447,27 +447,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
       "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Microsoft: Microsoft 365 masaüstü istemcilerinde oturum açma hatalarını araştırma",
-      "baslik_kaynak": "Microsoft: investigating sign-in errors with Microsoft 365 desktop clients",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9891665/Microsoft-investigating-sign-in-errors-with-Microsoft-365-desktop-clients.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-15-c1626940.jpg",
-      "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
       "baslik": "Beyaz Saray yetkilisi: Trump, G20 Zirvesi'ni Florida'daki tatil beldesinde Çin Devlet Başkanı Şi'yi akşam yemeğinde ağırlayarak kapatacak",
@@ -1763,27 +1742,6 @@
       "foto_atif": "Bernard Lee · CC0"
     },
     {
-      "baslik": "Ringde biri kazandı, kasada ikisi de: Joshua ve Fury 36 dakikada 150 milyon sterlin elde etti",
-      "baslik_kaynak": "Ringde biri kazandı, kasada ikisi de: Joshua ve Fury 36 dakikada 150 milyon sterlin elde etti",
-      "ozet": "İngiliz boksör Anthony Joshua, yıllardır beklenen ağır sıklet mücadelesinde vatandaşı Tyson Fury'yi yenerek WBA şampiyonluk kemerinin sahibi oldu. Ancak karşılaşmanın sportif sonucunun yanı sıra ekonomik boyutu da dikkat çekti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/spor/ringde-biri-kazandi-kasada-ikisi-de-joshua-ve-fury-36-dakikada-150-milyon-sterlin-elde-etti-haberi-850773",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Döviz",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/doviz-10-fecd7a02.jpg",
-      "foto_atif": "Oldgayracist · CC0"
-    },
-    {
       "baslik": "Vergi ve harçlarda yeni artış modeli. Şimşek: Yeniden değerleme oranı yerine enflasyon esas alınabilir",
       "baslik_kaynak": "Vergi ve harçlarda yeni artış modeli! Şimşek: Yeniden değerleme oranı yerine enflasyon esas alınabilir",
       "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomi programı, enflasyon beklentileri, fon tasfiye süreci ve 2027 yılında vergi ve harçlara yapılması planlanan artışlara ilişkin açıklamalarda bulundu.",
@@ -1974,6 +1932,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
+    },
+    {
+      "baslik": "Borsada bu hafta en çok kazandıran ve kaybettiren 3 hisse",
+      "baslik_kaynak": "Borsada bu hafta en çok kazandıran ve kaybettiren 3 hisse",
+      "ozet": "Bu hafta yatırım araçlarından borsa ve altın değer kaybetti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/borsa/borsada-bu-hafta-en-cok-kazandiran-ve-kaybettiren-3-hisse-81877",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Borsa",
+      "tarih": "2026-12-12",
+      "tarih_gorunur": "12 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Ödemeler Dengesi İstatistikleri (Ekim 2026)",
@@ -2707,6 +2686,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
       "foto_atif": "Myotus · CC-BY-4.0"
+    },
+    {
+      "baslik": "Kurumsal Mal Fiyat Endeksi (Kasım)",
+      "baslik_kaynak": "Corporate Goods Price Index (Nov.)",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": false,
+      "bolge": "DUNYA",
+      "adres": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "kurum": "BoJ",
+      "kurum_tam": "Japonya Merkez Bankası",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-10",
+      "tarih_gorunur": "10 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
+      "kanallar": [
+        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
+        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
+        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
+        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enflasyon-13-981f6df7.jpg",
+      "foto_atif": "Alexander Davronov · CC-BY-SA-4.0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."
