@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "USTR, Meksika'nın İmalat Sektörlerindeki Yapısal Fazla Kapasite ve Üretimine İlişkin 301. Madde Kapsamındaki Soruşturmada Kararlar Almıştır",
@@ -52,7 +52,7 @@
       "foto_atif": "Niels Johannes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Microsoft: Kullanıcının onaylamasının ardından Microsoft 365 masaüstü istemcileriyle oturum açma sorunu çözüldü",
+      "baslik": "Microsoft: Kullanıcının onaylamasının ardından Microsoft 365 masaüstü istemcilerinde yaşanan oturum açma sorunu çözüldü",
       "baslik_kaynak": "Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation",
       "ozet": "",
       "cevrildi": true,
@@ -73,7 +73,7 @@
       "foto_atif": "Diliff · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Microsoft: 365 masaüstü istemcilerinde oturum açma hataları yaşayan kullanıcılar için düzeltici adımlar uygulandı; telemetri verileri düzelmeyi gösteriyor",
+      "baslik": "Microsoft: 365 masaüstü istemcilerinde oturum açma hataları yaşayan kullanıcılar için düzeltme adımları uygulandı; telemetri verileri düzelmeyi gösteriyor",
       "baslik_kaynak": "Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery",
       "ozet": "",
       "cevrildi": true,
@@ -1768,27 +1768,6 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "750 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-      "baslik_kaynak": "750 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-      "ozet": "Aralık 2026 itibarıyla bankaların mevduat faiz oranları yüzde 45'e kadar yükselirken, 750 bin TL'nin 32 günlük getirisi de belli oldu. En yüksek oranı sunan banka net kazançta zirveye yerleşemezken, en düşük ve en yüksek getiri arasındaki fark 6 bin 927 TL'yi buldu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/foto-galeri/ekonomi/750-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-850776",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Bankacılık",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
-    },
-    {
       "baslik": "Şimşek'ten emeklilere ilişkin açıklama: Kaynak ayrıldı",
       "baslik_kaynak": "Şimşek'ten emeklilere ilişkin açıklama: Kaynak ayrıldı",
       "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı bütçesine ilişkin yaptığı açıklamada, emeklileri ilgilendiren açıklamalarda da bulundu. Şimşek emeklilerin alım gücünü desteklemek amacıyla kaynak ayırdıklarını söyledi. Şimşek'ten esnaf, işçi ve esnafa yönelik de açıklamalar geldi.",
@@ -1881,6 +1860,31 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-19-7f38d155.jpg",
       "foto_atif": "Calistemon · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Hazine ve Maliye Bakanı Şimşek'ten kritik açıklamalar: KKM'den çıkış tamamlandı, rezervler güçlendi",
+      "baslik_kaynak": "Hazine ve Maliye Bakanı Şimşek'ten kritik açıklamalar: KKM'den çıkış tamamlandı, rezervler güçlendi",
+      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, bugüne kadar tasfiye kapsamında 123 fonda 444 bin 995 kişiye 200 milyar lira ödendiğini bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/ekonomi-haberleri/hazine-ve-maliye-bakani-simsek-ten-kritik-aciklamalar-kkm-den-cikis-tamamlandi-rezervler-guclendi-81885",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Bankacılık",
+      "tarih": "2026-12-12",
+      "tarih_gorunur": "12 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Zorunlu karşılık, likidite ve teminat düzenlemeleri kredi arzının miktarını ve maliyetini doğrudan belirler.",
+      "kanallar": [
+        "Kredi arzı: zorunlu karşılık oranları, bankaların kredi olarak kullandırabileceği kaynağın büyüklüğünü değiştirir.",
+        "Fonlama kompozisyonu: TL ve döviz mevduat arasındaki maliyet farkı, bankaların bilanço yapısını etkiler.",
+        "Reel sektör: kredi kanalının daralması, işletme sermayesini kısa vadeli borçla çeviren şirketlerde önce hissedilir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
+      "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
       "baslik": "Sağlık Uygulama Tebliği değişti: 12 ilaç geri ödeme kapsamına alındı",
