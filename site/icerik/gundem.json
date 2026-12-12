@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11",
+  "guncelleme": "2026-12-12",
   "kaynaklar": [
     "AA",
     "BloombergHT",
@@ -15,6 +15,7 @@
     "EIA",
     "ESMA",
     "Ekonomim",
+    "Ekonomist",
     "FCA",
     "Fed",
     "FinancialJuice",
@@ -30,7 +31,7 @@
   "yorumlanan": 11,
   "haberler": [
     {
-      "baslik": "IMF: Anlaşma, Mısır makamlarının yaklaşık 2,3 milyar dolara erişmesine olanak tanıyor",
+      "baslik": "IMF: Anlaşma, Mısır makamlarının yaklaşık 2,3 milyar dolara erişimini sağlıyor",
       "baslik_kaynak": "IMF: arrangement permits Egypt authorities to access roughly $2.3 billion",
       "ozet": "",
       "cevrildi": true,
@@ -51,7 +52,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "IMF: Yönetim Kurulu Mısır için seçilen değerlendirmeleri tamamlıyor",
+      "baslik": "IMF: Yönetim Kurulu, Mısır için seçilen değerlendirmeleri tamamlıyor",
       "baslik_kaynak": "IMF: board finalizes select evaluations for Egypt",
       "ozet": "",
       "cevrildi": true,
