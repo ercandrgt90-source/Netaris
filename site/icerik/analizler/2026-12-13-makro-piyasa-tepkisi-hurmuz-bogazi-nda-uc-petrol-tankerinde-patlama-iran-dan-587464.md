@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-bogazi-nda-uc-petrol-tankerinde-patlama-iran-dan-587464-2026-12-13
 baslik: Hürmüz Boğazı'nda üç petrol tankerinde patlama: İran'dan dikkat çeken açıklama
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,36 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,92 geriledi.
 sirket: Piyasa tepkisi: Hürmüz Boğazı'nda üç petrol tankerinde patlama: İran'dan dikkat çeken açıklama
 kod: OLAY
 donem: 2026-12-13
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,06 (son 3731,42).
-- **Bitcoin** 1 saat içinde geriledi: -%0,36 (son 48008,30).
+- **Altın** 1 saat içinde geriledi: -%0,07 (son 3731,42).
+- **Bitcoin** 1 saat içinde geriledi: -%0,92 (son 47775,80).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
