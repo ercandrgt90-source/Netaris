@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 39,
+  "yorumlanan": 40,
   "haberler": [
     {
       "baslik": "Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)",
@@ -51,6 +51,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
       "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
+    },
+    {
+      "baslik": "İsrailli üst düzey bir yetkili: İsrail Başbakanı Eisenkot'un gelecek hafta Florida'da Trump ile görüşmesi muhtemel",
+      "baslik_kaynak": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9892168/Israeli-PM-Eisenkot-likely-to-meet-Trump-in-Florida-next-week-senior-Israeli-official.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-13",
+      "tarih_gorunur": "13 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
+      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Ürdün Dışişleri Bakanı'ndan İsrailli mevkidaşına: İlerleme kaydetmek için eski İsrail hükümetlerinin politikalarının sonuçlarının ele alınması gerekiyor - Ürdün devlet haber ajansı",
@@ -1028,35 +1054,40 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Japan Post Holdings, Aflac hisselerini 1,29 milyon dolara sattı",
-      "baslik_kaynak": "Japan Post Holdings, Aflac hisselerini 1,29 milyon dolara sattı",
+      "baslik": "LanzaTech’in yüzde 10 hissedarı Ivo Tzenov, şirket hissesi satın aldı",
+      "baslik_kaynak": "LanzaTech’in yüzde 10 hissedarı Ivo Tzenov, şirket hissesi satın aldı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/japan-post-holdings-aflac-hisselerini-129-milyon-dolara-satt-93CH-4193326",
+      "adres": "https://tr.investing.com/news/insider-trading-news/lanzatechin-yuzde-10-hissedar-ivo-tzenov-sirket-hissesi-satn-ald-93CH-4193329",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
       "tarih": "2026-12-13",
       "tarih_gorunur": "13 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "yorumlanir": true,
+      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
+      "kanallar": [
+        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
+        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
+        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
+        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "RBC Bearings’in Başkan Yardımcısı John Feeney, 78.771 dolarlık hisse sattı",
-      "baslik_kaynak": "RBC Bearings’in Başkan Yardımcısı John Feeney, 78.771 dolarlık hisse sattı",
+      "baslik": "Donegal Mutual, Donegal Group hisselerinden 335.104 dolar değerinde alım yaptı",
+      "baslik_kaynak": "Donegal Mutual, Donegal Group hisselerinden 335.104 dolar değerinde alım yaptı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/rbc-bearingsin-baskan-yardmcs-john-feeney-78771-dolarlk-hisse-satt-93CH-4193325",
+      "adres": "https://tr.investing.com/news/insider-trading-news/donegal-mutual-donegal-group-hisselerinden-335104-dolar-degerinde-alm-yapt-93CH-4193328",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -2140,32 +2171,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
       "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "Ukmto: Tanker, Hürmüz Boğazı'ndan çıkarken kimliği belirsiz bir mermiyle isabet aldı",
-      "baslik_kaynak": "Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9891206/Ukmto-tanker-hit-on-port-side-by-unidentified-projectile-while-leaving-Strait-of-Hormuz.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-12",
-      "tarih_gorunur": "12 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Ödemeler Dengesi İstatistikleri (Ekim 2026)",
