@@ -2298,7 +2298,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "adres": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2660,7 +2660,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2670,8 +2670,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
-      "foto_atif": "Innotata · CC-BY-SA-3.0"
+      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
+      "foto_atif": "Kidfly182 · CC-BY-4.0"
     },
     {
       "baslik": "(Araştırma Makalesi) IMES DPS: Bankaların Kredi Verme Tutumunun Kurumsal Krediler Üzerindeki Etkilerinin Tahmin Edilmesi: Bir Makine Öğrenimi Yaklaşımı",
@@ -2681,7 +2681,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2691,8 +2691,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
     },
     {
       "baslik": "(Araştırma Makalesi) IMES DPS: Pasif Talep Şoklarında Doğrusalsızlıklar: Japonya Merkez Bankası'nın ETF Alımlarına Yönelik Açıklanabilir Bir Yapay Zekâ Yaklaşımı",
@@ -2702,7 +2702,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2712,7 +2712,7 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
+      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
       "foto_atif": "Myotus · CC-BY-4.0"
     }
   ],
