@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-citi-nin-fomc-sonrasi-doviz-stratejisi-dolara-karsi-7ab804-2026-12-13
 baslik: Citi’nin FOMC sonrası döviz stratejisi: Dolara karşı satılacak 2 para birimi
-ozet: Faiz kararı. Altın 1 saat içinde +%0,07 yükseldi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,05 yatay kaldı.
 sirket: Piyasa tepkisi: Citi’nin FOMC sonrası döviz stratejisi: Dolara karşı satılacak 2 para birimi
 kod: OLAY
 donem: 2026-12-13
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Investing.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,07 (son 3731,42).
-- **Bitcoin** 1 saat içinde yatay kaldı (son 47768,50).
+- **Altın** 1 saat içinde yatay kaldı (son 3731,42).
+- **Bitcoin** 1 saat içinde yatay kaldı (son 47653,30).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
