@@ -29,8 +29,29 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 39,
+  "yorumlanan": 38,
   "haberler": [
+    {
+      "baslik": "Asgari ücret maratonunda gözler ikinci toplantıda",
+      "baslik_kaynak": "Asgari ücret maratonunda gözler ikinci toplantıda",
+      "ozet": "Asgari ücret maratonu başladı. Tespit Komisyonu'nun ilk toplantısı 9 Aralık'ta Çalışma ve Sosyal Güvenlik Bakanlığında gerçekleştirildi. Masada işçileri temsil eden Türk-İş, toplantılara katılmayacağını açıklarken, gözler ikinci toplantının yapılacağı 15 Aralık Salı gününe çevrildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.cnnturk.com/video/ekonomi/asgari-ucret-maratonunda-gozler-ikinci-toplantida-3506511",
+      "kurum": "CNN Türk",
+      "kurum_tam": "CNN Türk",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-14",
+      "tarih_gorunur": "14 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-9-46336a81.jpg",
+      "foto_atif": "namisito · CC-BY-SA-4.0"
+    },
     {
       "baslik": "Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)",
       "baslik_kaynak": "Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)",
@@ -53,10 +74,10 @@
       "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
     },
     {
-      "baslik": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+      "baslik": "ABD ordusu: Hürmüz Boğazı'ndan uluslararası geçiş yapan hiçbir gemi mayına çarpmadı",
       "baslik_kaynak": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -438,6 +459,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
       "foto_atif": "Huhu Uet · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Saylor, Strategy'nin STRC geri alımlarının bu çeyrekte 2 milyar doları aşmasıyla birlikte başka bir Bitcoin alımına işaret ediyor",
+      "baslik_kaynak": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+      "ozet": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-13",
+      "tarih_gorunur": "13 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
       "baslik": "Yaptırım uygulanan Rus şirketi A7, 10 milyar dolarlık bir planla Moskova'daki nakit parayı Tether'in USDT'siyle takas etti: FT",
@@ -826,32 +868,6 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Türkiye dahil 8 ülkeden İsrail'e Gazze tepkisi: Saldırılar derhal durdurulmalı",
-      "baslik_kaynak": "Türkiye dahil 8 ülkeden İsrail'e Gazze tepkisi: Saldırılar derhal durdurulmalı",
-      "ozet": "Türkiye, Birleşik Arap Emirlikleri, Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün dışişleri bakanları, Gazze'de sivillerin hayatını kaybetmesine ve yaralanmasına neden olan İsrail hava saldırısına ilişkin ortak açıklama yayımladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/gundem/turkiye-dahil-8-ulkeden-israile-gazze-tepkisi-saldirilar-derhal-durdurulmali-haberi-937276",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-13",
-      "tarih_gorunur": "13 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
-    },
-    {
       "baslik": "Ticaret Bakanlığı ve TMO'dan 13 bin ton buğday açıklaması",
       "baslik_kaynak": "Ticaret Bakanlığı ve TMO'dan 13 bin ton buğday açıklaması",
       "ozet": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda 13 bin 100 ton ürün eksikliği tespit edildiğini, şirket yetkililerinin tutuklandığını ve zararın giderilmesine yönelik işlemlerin sürdüğünü açıkladı.",
@@ -1115,27 +1131,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
-      "baslik": "Willamette Valley Vineyards başkanı 1.195 dolarlık hisse satın aldı",
-      "baslik_kaynak": "Willamette Valley Vineyards başkanı 1.195 dolarlık hisse satın aldı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/willamette-valley-vineyards-baskan-1195-dolarlk-hisse-satn-ald-93CH-4193337",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-13",
-      "tarih_gorunur": "13 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
-      "foto_atif": "Bernard Lee · CC0"
     },
     {
       "baslik": "USTR, Meksika'nın İmalat Sektörlerindeki Yapısal Fazla Kapasite ve Üretimine İlişkin 301. Madde Kapsamındaki Soruşturmada Kararlar Almıştır",
