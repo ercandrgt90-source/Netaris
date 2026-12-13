@@ -9,6 +9,7 @@
     "Cointelegraph",
     "DOE",
     "DTÖ",
+    "Decrypt",
     "Dünya",
     "ECB",
     "EIA",
@@ -73,7 +74,7 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "AB Başkanı von der Leyen: İsrail'in yeni Başbakanı Gadi Eisenkot ile telefonda görüştüm ve seçim zaferini kutladım",
+      "baslik": "AB Başkanı von der Leyen: İsrail'in yeni Başbakanı Gadi Eisenkot ile telefonda görüştüm ve kendisini seçim zaferinden dolayı tebrik ettim",
       "baslik_kaynak": "EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election",
       "ozet": "",
       "cevrildi": true,
@@ -94,7 +95,7 @@
       "foto_atif": "Stephen Craven · CC-BY-SA-2.0"
     },
     {
-      "baslik": "ABD-Çin yapay zeka diyaloğu, Xi-Trump Miami buluşması öncesinde durdu: FT",
+      "baslik": "ABD-Çin yapay zeka diyaloğu, Xi-Trump'ın Miami'deki görüşmesi öncesinde durdu: FT",
       "baslik_kaynak": "U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami: FT",
       "ozet": "",
       "cevrildi": true,
@@ -309,6 +310,27 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
+      "baslik": "Hash Tabanlı İmzalar Nedir? Kriptonun Temellere Dönüş Kuantum Çözümü",
+      "baslik_kaynak": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "ozet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-13",
+      "tarih_gorunur": "13 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
       "baslik": "Türkiye'de yat turizminin kapasitesi 4 yeni marinayla artacak",
       "baslik_kaynak": "Türkiye'de yat turizminin kapasitesi 4 yeni marinayla artacak",
       "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Datça, Aydıncık, Tekirdağ ve Haliç yat limanı projeleriyle 25 bin 962 olan yat bağlama kapasitesini 27 bine yaklaştıracaklarını bildirdi.",
@@ -489,27 +511,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-9-78cc676a.jpg",
       "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "500 bin TL'nin aylık getirisi ne kadar? Banka banka güncel mevduat faizleri",
-      "baslik_kaynak": "500 bin TL'nin aylık getirisi ne kadar? Banka banka güncel mevduat faizleri",
-      "ozet": "Değerli metallerde düşüş devam ederken mevduat faizleri aralık ayında yüzde 45'e varan getiri oranları ile dikkat çekiyor. Birikimlerini vadeli hesapta değerlendirmek isteyenler de bankaların güncel mevduat faizlerini araştırıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/foto-galeri/ekonomi/500-bin-tlnin-aylik-getirisi-ne-kadar-banka-banka-guncel-mevduat-faizleri-galeri-850834",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Bankacılık",
-      "tarih": "2026-12-13",
-      "tarih_gorunur": "13 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
       "baslik": "İsviçreli bankadan Solana ağında tokenizasyon hamlesi",
@@ -777,6 +778,27 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
+      "baslik": "Renasant yöneticisi Sean Suggs, 340.909 dolarlık hisse sattı",
+      "baslik_kaynak": "Renasant yöneticisi Sean Suggs, 340.909 dolarlık hisse sattı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/renasant-yoneticisi-sean-suggs-340909-dolarlk-hisse-satt-93CH-4193318",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-13",
+      "tarih_gorunur": "13 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
       "baslik": "Citizens & Northern yönetim kurulu üyesi hisse satın aldı",
       "baslik_kaynak": "Citizens & Northern yönetim kurulu üyesi hisse satın aldı",
       "ozet": "",
@@ -864,27 +886,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/enerji-20-09c93149.jpg",
       "foto_atif": "MBH · CC-BY-4.0"
-    },
-    {
-      "baslik": "Sypris Solutions yöneticisi 15.826 dolarlık hisse sattı",
-      "baslik_kaynak": "Sypris Solutions yöneticisi 15.826 dolarlık hisse sattı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/sypris-solutions-yoneticisi-15826-dolarlk-hisse-satt-93CH-4193308",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-13",
-      "tarih_gorunur": "13 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Donaldson CEO’su 12,1 milyon dolarlık hisse sattı",
