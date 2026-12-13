@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-bogazi-nda-2-petrol-tankerinde-patlama-meydana-geldi-2026-12-13
 baslik: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,05 yatay kaldı.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,81 geriledi.
 sirket: Piyasa tepkisi: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi
 kod: OLAY
 donem: 2026-12-13
@@ -24,7 +24,7 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 ## Piyasada ne oldu
 
 - **Altın** 1 saat içinde yatay kaldı (son 3731,42).
-- **Bitcoin** 1 saat içinde yatay kaldı (son 47822,40).
+- **Bitcoin** 1 saat içinde geriledi: -%0,81 (son 47504,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
