@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-de-bes-tanker-iddiasi-petrol-sevkiyatinda-yeni-6cc39d-2026-12-14
 baslik: Hürmüz'de beş tanker iddiası: Petrol sevkiyatında yeni güvenlik endişesi
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,08 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,36 geriledi.
 sirket: Piyasa tepkisi: Hürmüz'de beş tanker iddiası: Petrol sevkiyatında yeni güvenlik endişesi
 kod: OLAY
 donem: 2026-12-14
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3704,60).
-- **Bitcoin** 1 saat içinde geriledi: -%0,08 (son 47249,00).
+- **Altın** 1 saat içinde yatay kaldı (son 3706,20).
+- **Bitcoin** 1 saat içinde geriledi: -%0,36 (son 47197,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 

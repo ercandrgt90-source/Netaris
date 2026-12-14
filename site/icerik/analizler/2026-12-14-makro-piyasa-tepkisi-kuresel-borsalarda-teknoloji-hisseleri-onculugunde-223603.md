@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-kuresel-borsalarda-teknoloji-hisseleri-onculugunde-223603-2026-12-14
 baslik: Küresel borsalarda teknoloji hisseleri öncülüğünde toparlanma: Gözler üç faiz kararında
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,08 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,36 geriledi.
 sirket: Piyasa tepkisi: Küresel borsalarda teknoloji hisseleri öncülüğünde toparlanma: Gözler üç faiz kararında
 kod: OLAY
 donem: 2026-12-14
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3704,60).
-- **Bitcoin** 1 saat içinde geriledi: -%0,08 (son 47253,70).
+- **Altın** 1 saat içinde yatay kaldı (son 3706,20).
+- **Bitcoin** 1 saat içinde geriledi: -%0,36 (son 47197,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
