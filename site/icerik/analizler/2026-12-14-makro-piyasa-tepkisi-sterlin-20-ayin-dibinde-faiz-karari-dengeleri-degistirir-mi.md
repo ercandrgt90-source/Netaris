@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-sterlin-20-ayin-dibinde-faiz-karari-dengeleri-degistirir-mi-2026-12-14
 baslik: Sterlin 20 ayın dibinde, faiz kararı dengeleri değiştirir mi?
-ozet: Faiz kararı. Altın 1 saat içinde +%0,33 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,15 yükseldi.
 sirket: Piyasa tepkisi: Sterlin 20 ayın dibinde, faiz kararı dengeleri değiştirir mi?
 kod: OLAY
 donem: 2026-12-14
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,33 (son 3688,19).
-- **Bitcoin** 1 saat içinde geriledi: -%0,15 (son 46854,90).
+- **Altın** 1 saat içinde yükseldi: +%0,14 (son 3685,59).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,15 (son 46864,20).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
