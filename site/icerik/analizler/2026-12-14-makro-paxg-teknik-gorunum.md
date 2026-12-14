@@ -48,7 +48,7 @@ RSI(14) 45,1 ile nötr bandın ortasında. RSI, son 14 dönemdeki yükseliş ve 
 
 ## Oynaklık
 
-Ortalama günlük hareket aralığı (ATR-14) 80,39 $, fiyatın %2,2'ine denk geliyor. Bollinger bantları 3547 $ — 3818 $ aralığında; fiyat bantların içinde. Bant genişliği %7,4. Fiyat, 90 günlük zirveye göre -%16,5 konumda.
+Ortalama günlük hareket aralığı (ATR-14) 80,42 $, fiyatın %2,2'ine denk geliyor. Bollinger bantları 3547 $ — 3818 $ aralığında; fiyat bantların içinde. Bant genişliği %7,4. Fiyat, 90 günlük zirveye göre -%16,5 konumda.
 
 ## Fiyat seviyeleri
 
