@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-petrol-fiyatlarinda-celiskili-tablo-savas-ve-uretim-28aaf9-2026-12-15
 baslik: Petrol fiyatlarında çelişkili tablo! Savaş ve üretim kesintileri yetmedi, arz fazlası baskısı öne çıktı
-ozet: Arz gelişmesi. Altın 1 saat içinde -%0,10 geriledi.
+ozet: Arz gelişmesi. Altın 1 saat içinde -%0,44 geriledi.
 sirket: Piyasa tepkisi: Petrol fiyatlarında çelişkili tablo! Savaş ve üretim kesintileri yetmedi, arz fazlası baskısı öne çıktı
 kod: OLAY
 donem: 2026-12-15
@@ -23,7 +23,7 @@ Arz tarafında bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,10 (son 3697,30).
+- **Altın** 1 saat içinde geriledi: -%0,44 (son 3694,94).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
