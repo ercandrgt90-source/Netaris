@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-ecb-nin-faiz-artirim-dongusunde-sona-yaklasmis-eeb1f2-2026-12-15
 baslik: ECB'nin faiz artırım döngüsünde sona yaklaşmış olabileceği tahmin ediliyor
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,91 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%1,25 yükseldi.
 sirket: Piyasa tepkisi: ECB'nin faiz artırım döngüsünde sona yaklaşmış olabileceği tahmin ediliyor
 kod: OLAY
 donem: 2026-12-15
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: AA.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,16 (son 3704,70).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,91 (son 44487,60).
+- **Altın** 1 saat içinde yatay kaldı (son 3702,39).
+- **Bitcoin** 1 saat içinde yükseldi: +%1,25 (son 44626,60).
 - **Dolar endeksi** günlük bazda yatay kaldı — 2026-12-11 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
