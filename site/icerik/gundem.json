@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 11,
+  "yorumlanan": 9,
   "haberler": [
     {
       "baslik": "Tankan (Aralık): Kapsamlı Veri Seti",
@@ -74,7 +74,7 @@
       "foto_atif": "King of Hearts · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Hindistan Dışişleri Bakanı: Bu anlaşmadan sonra Hindistan-ABD ilişkilerinin kilit unsurlarında çok daha hızlı ilerleme bekleniyor",
+      "baslik": "Hindistan Dışişleri Bakanı: Bu anlaşmadan sonra Hindistan-ABD ilişkilerinin kilit noktalarında çok daha hızlı ilerleme bekliyoruz",
       "baslik_kaynak": "India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal",
       "ozet": "",
       "cevrildi": true,
@@ -95,7 +95,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin İstatistik Bürosu: Yapay zekâ, Çin ekonomisinin yüksek kaliteli büyümesi için yeni bir itici güç olarak ortaya çıkıyor",
+      "baslik": "Çin İstatistik Bürosu: Yapay zekâ, Çin ekonomisinin yüksek kaliteli büyümesinin yeni itici gücü olarak ortaya çıkıyor",
       "baslik_kaynak": "China’s statistics bureau: AI emerges as new driver for high-quality growth of China’s economy",
       "ozet": "",
       "cevrildi": true,
@@ -116,7 +116,7 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Hindistan Dışişleri Bakanı: ABD ile yapılacak ticaret anlaşmasının Hindistan-ABD ilişkileri üzerinde son derece faydalı bir etkisi olacak",
+      "baslik": "Hindistan Dışişleri Bakanı: ABD ile yapılacak ticaret anlaşması, Hindistan-ABD ilişkileri üzerinde son derece olumlu bir etki yaratacak",
       "baslik_kaynak": "India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties",
       "ozet": "",
       "cevrildi": true,
@@ -158,7 +158,7 @@
       "foto_atif": "Huhu Uet · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Güney Kore Merkez Bankası: Ekim ayında geniş para arzı yıllık bazda %47,4 arttı, Eylül'de ise %7,0 idi",
+      "baslik": "Güney Kore Merkez Bankası: Ekim ayı M1 para arzı yıllık bazda %47,4 artarken Eylül ayında %7,0'di",
       "baslik_kaynak": "S.Korea Oct l-money supply up 47.4% y/y vs 7.0% in Sept: central bank",
       "ozet": "",
       "cevrildi": true,
@@ -179,7 +179,7 @@
       "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Bakan: Ayrıca bazı hayvan yemleri, yer fıstığı, bal, tütün için bize hiçbir indirim yapmadı",
+      "baslik": "Bakan: Ayrıca bazı hayvan yemleri, yer fıstığı, bal, tütün için bize indirim yapmadılar",
       "baslik_kaynak": "Minister: also granted no discounts to us for some animal feed, groundnut, honey, tobacco",
       "ozet": "",
       "cevrildi": true,
@@ -221,7 +221,7 @@
       "foto_atif": "H. Zell · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Hindistan Ticaret Bakanı: Hindistan önümüzdeki beş yıl içinde ABD'den yaklaşık 50 milyar dolarlık kok kömürü satın alabilir",
+      "baslik": "Hindistan Ticaret Bakanı: Hindistan önümüzdeki beş yıl içinde ABD'den yaklaşık 50 milyar dolar değerinde kok kömürü satın alabilir",
       "baslik_kaynak": "India trade minister: india may purchase almost $50 billion in coking coal from US over next five years",
       "ozet": "",
       "cevrildi": true,
@@ -284,7 +284,7 @@
       "foto_atif": "Gazouya-japan · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Hindistan Ticaret Bakanı: Tüm genetiği değiştirilmiş gıda ürünleri anlaşmanın dışında bırakıldı",
+      "baslik": "Hindistan Ticaret Bakanı: Genetiği değiştirilmiş tüm gıda ürünleri anlaşmanın dışında tutuldu",
       "baslik_kaynak": "India trade minister: all genetically modified food products excluded from deal",
       "ozet": "",
       "cevrildi": true,
@@ -347,7 +347,7 @@
       "foto_atif": "ImagePerson · CC-BY-4.0"
     },
     {
-      "baslik": "Hindistan Ticaret Bakanı: Anlaşmanın yasal incelemesi iki ila iki buçuk ay sürecek",
+      "baslik": "Hindistan Ticaret Bakanı: Anlaşmanın hukuki incelemesi iki ila iki buçuk ay sürecek",
       "baslik_kaynak": "India trade minister: legal review of the deal to take two to two and a half months",
       "ozet": "",
       "cevrildi": true,
@@ -452,7 +452,7 @@
       "foto_atif": "Olga Ernst · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin'in off-shore yuanı dolar karşısında 6,7066'ya gerileyerek 7 Ekim'den bu yana en düşük seviyesine indi",
+      "baslik": "Çin'in offshore yuanı dolar karşısında 6,7066'ya gerileyerek 7 Ekim'den bu yana en düşük seviyesine indi",
       "baslik_kaynak": "China's offshore yuan slides to 6.7066 per dollar, weakest since Oct. 7",
       "ozet": "",
       "cevrildi": true,
@@ -473,7 +473,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Hindistan Ticaret Bakanı: Hindistan, tarımla ilgili endişeleri gidermek amacıyla ABD'ye ölçülü bir şekilde iç pazarına erişim sağlıyor",
+      "baslik": "Hindistan Ticaret Bakanı: Hindistan, tarım konusundaki endişeleri ele alarak ABD'ye ölçülü bir şekilde iç pazarına erişim sağlıyor",
       "baslik_kaynak": "India trade minister: India opens calibrated domestic market access to US, addressing farm concerns",
       "ozet": "",
       "cevrildi": true,
@@ -515,7 +515,7 @@
       "foto_atif": "Paul Harrison · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Hindistan Ticaret Bakanı: Veri merkezleri için ABD'den yapılacak kritik tedarikler garanti edildi",
+      "baslik": "Hindistan Ticaret Bakanı: Veri merkezleri için ABD'den kritik tedariklerin sağlanması garanti edildi",
       "baslik_kaynak": "India trade minister: guaranteed crucial US supplies for data centres",
       "ozet": "",
       "cevrildi": true,
@@ -704,7 +704,7 @@
       "foto_atif": "Basile Morin · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Çin'de Kasım ayı perakende satışları yıllık bazda %0,5 artarak %0,7'lik anketi geride bıraktı",
+      "baslik": "Çin'de Kasım ayı perakende satışları yıllık bazda %0,5 artarak %0,7'lik anket tahmininin altında kaldı",
       "baslik_kaynak": "China November retail sales rise 0.5% y/y, below poll of 0.7%",
       "ozet": "",
       "cevrildi": true,
@@ -1333,14 +1333,35 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "CarParts.com, Russell Microcap Endeksi’ne dahil edildi",
-      "baslik_kaynak": "CarParts.com, Russell Microcap Endeksi’ne dahil edildi",
+      "baslik": "Skydance yöneticisi Gerald Cardinale 4,16 milyon dolarlık hisse satın aldı",
+      "baslik_kaynak": "Skydance yöneticisi Gerald Cardinale 4,16 milyon dolarlık hisse satın aldı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/company-news/carpartscom-russell-microcap-endeksine-dahil-edildi-93CH-4194857",
+      "adres": "https://tr.investing.com/news/insider-trading-news/skydance-yoneticisi-gerald-cardinale-416-milyon-dolarlk-hisse-satn-ald-93CH-4194906",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2026-12-15",
+      "tarih_gorunur": "15 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
+      "foto_atif": "User:A,Ocram · PDM"
+    },
+    {
+      "baslik": "Mel Williams, Ridgepost Capital hisselerinden 40.682 dolar değerinde satış yaptı",
+      "baslik_kaynak": "Mel Williams, Ridgepost Capital hisselerinden 40.682 dolar değerinde satış yaptı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/mel-williams-ridgepost-capital-hisselerinden-40682-dolar-degerinde-sats-yapt-93CH-4194905",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1354,14 +1375,14 @@
       "foto_atif": "Bernard Lee · CC0"
     },
     {
-      "baslik": "XTEND AI Robotics, Russell 2000 ve Russell 3000 endekslerine katıldı",
-      "baslik_kaynak": "XTEND AI Robotics, Russell 2000 ve Russell 3000 endekslerine katıldı",
+      "baslik": "ProKidney, KBH tedavisi için çift hisse senedi teklifleriyle 105 milyon dolar topladı",
+      "baslik_kaynak": "ProKidney, KBH tedavisi için çift hisse senedi teklifleriyle 105 milyon dolar topladı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/company-news/xtend-ai-robotics-russell-2000-ve-russell-3000-endekslerine-katld-93CH-4194858",
+      "adres": "https://tr.investing.com/news/company-news/prokidney-kbh-tedavisi-icin-cift-hisse-senedi-teklifleriyle-105-milyon-dolar-toplad-93CH-4194903",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1371,93 +1392,88 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
+      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Fannie Mae, 838,3 milyon dolarlık yeniden performans gösteren kredi satışını pazara sundu",
-      "baslik_kaynak": "Fannie Mae, 838,3 milyon dolarlık yeniden performans gösteren kredi satışını pazara sundu",
+      "baslik": "Cummins, 3 milyar dolarlık yeni hisse geri alım programını onayladı",
+      "baslik_kaynak": "Cummins, 3 milyar dolarlık yeni hisse geri alım programını onayladı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/company-news/fannie-mae-8383-milyon-dolarlk-yeniden-performans-gosteren-kredi-satsn-pazara-sundu-93CH-4194851",
+      "adres": "https://tr.investing.com/news/company-news/cummins-3-milyar-dolarlk-yeni-hisse-geri-alm-programn-onaylad-93CH-4194902",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
-      "konu": "Bankacılık",
+      "konu": "Borsa",
+      "tarih": "2026-12-15",
+      "tarih_gorunur": "15 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
+      "kanallar": [
+        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
+        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
+        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
+        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "SB Financial, Russell 3000 ve Russell 2000 endekslerine yeniden katıldı",
+      "baslik_kaynak": "SB Financial, Russell 3000 ve Russell 2000 endekslerine yeniden katıldı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/company-news/sb-financial-russell-3000-ve-russell-2000-endekslerine-yeniden-katld-93CH-4194901",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
       "tarih": "2026-12-15",
       "tarih_gorunur": "15 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
+      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
+      "foto_atif": "Bernard Lee · CC0"
     },
     {
-      "baslik": "Aecon, kredi limitlerini 1 milyar dolarlık döner kredi hattında birleştirdi",
-      "baslik_kaynak": "Aecon, kredi limitlerini 1 milyar dolarlık döner kredi hattında birleştirdi",
+      "baslik": "Erasca, Ar-Ge’yi finanse etmek için 300 milyon dolarlık hisse senedi arzı planlıyor",
+      "baslik_kaynak": "Erasca, Ar-Ge’yi finanse etmek için 300 milyon dolarlık hisse senedi arzı planlıyor",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/company-news/aecon-kredi-limitlerini-1-milyar-dolarlk-doner-kredi-hattnda-birlestirdi-93CH-4194850",
+      "adres": "https://tr.investing.com/news/company-news/erasca-argeyi-finanse-etmek-icin-300-milyon-dolarlk-hisse-senedi-arz-planlyor-93CH-4194900",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
-      "konu": "Bankacılık",
+      "konu": "Borsa",
       "tarih": "2026-12-15",
       "tarih_gorunur": "15 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Bankacılık kararları kredi kanalının genişliğini belirler; etki önce fonlama maliyetinde, sonra kredi hacminde görünür.",
-      "kanallar": [
-        "Fonlama maliyeti: mevduat ve tahvil faizindeki değişim net faiz marjına yazılır.",
-        "Sermaye yeterliliği: rasyo üzerindeki baskı kredi büyümesini sınırlar.",
-        "Aktif kalitesi: takipteki kredi oranı, karşılık giderleri üzerinden kârlılığa geçer.",
-        "Yayılım: bankacılık sistemi ekonominin geri kalanına kredi kanalıyla bağlı olduğu için etki sektörle sınırlı kalmaz."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
-      "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Bitcoin, yapay zeka ve faiz kaygılarıyla 45.500 dolara geriledi",
-      "baslik_kaynak": "Bitcoin, yapay zeka ve faiz kaygılarıyla 45.500 dolara geriledi",
-      "ozet": "",
+      "baslik": "Asgari ücrette gözler ikinci toplantıya çevrildi",
+      "baslik_kaynak": "Asgari ücrette gözler ikinci toplantıya çevrildi",
+      "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığında gerçekleştirecek.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-yapay-zeka-ve-faiz-kayglaryla-45500-dolara-geriledi-4194838",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-15",
-      "tarih_gorunur": "15 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
-      "kanallar": [
-        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
-        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
-        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
-        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
-      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
-    },
-    {
-      "baslik": "Asgari ücret toplantısı bugün yapılacak",
-      "baslik_kaynak": "Asgari ücret toplantısı bugün yapılacak",
-      "ozet": "Asgari Ücret Tespit Komisyonunun ikinci toplantısına ilişkin Çalışma ve Sosyal Güvenlik Bakanlığından açıklama yapıldı. Yeni asgari ücretin belirlenmesine yönelik görüşmeler kapsamında düzenlenecek toplantının saati ve yeri belli oldu",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-saat-0900-da-yapacak-3934947",
-      "kurum": "Habertürk",
-      "kurum_tam": "Habertürk",
+      "adres": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-966559.html",
+      "kurum": "TRT Haber",
+      "kurum_tam": "TRT Haber",
       "konu": "İstihdam ve ücret",
       "tarih": "2026-12-15",
       "tarih_gorunur": "15 Aralık 2026",
@@ -1465,8 +1481,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
-      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC-BY-SA-4.0"
+      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
+      "foto_atif": "Greg Walters · CC-BY-2.0"
     },
     {
       "baslik": "ECB, yeni euro banknotlarının tasarımını seçti",
@@ -2015,7 +2031,7 @@
       "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
-      "baslik": "Altı Yıl Sonra 186 Milyon Dolarlık Bitcoin Balinası Hareket Etti; Hareketsiz Cüzdanlar Uyanmaya Devam Ediyor",
+      "baslik": "Bitcoin Balinası Altı Yıl Sonra 186 Milyon $ Hareket Ettirdi; Uyuyan Cüzdanlar Uyanmaya Devam Ediyor",
       "baslik_kaynak": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
       "ozet": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
       "cevrildi": true,
@@ -2175,32 +2191,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
-    },
-    {
-      "baslik": "AB'den siber saldırılar nedeniyle İranlı 3 kişi ve bir kuruluşa yaptırım",
-      "baslik_kaynak": "AB'den siber saldırılar nedeniyle İranlı 3 kişi ve bir kuruluşa yaptırım",
-      "ozet": "Avrupa Birliği (AB), Fransa başta olmak üzere çeşitli ülkelere yönelik siber saldırılardan sorumlu oldukları gerekçesiyle İranlı 3 kişi ve bir kuruluşu yaptırım listesine aldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/abden-siber-saldirilar-nedeniyle-iranli-3-kisi-ve-bir-kurulusa-yaptirim/4158317",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-14",
-      "tarih_gorunur": "14 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
-      "foto_atif": "United Nation · PDM"
     },
     {
       "baslik": "Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)",
