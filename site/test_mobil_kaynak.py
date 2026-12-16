@@ -249,6 +249,9 @@ _BOZMALAR = (
     ("app/takvim.tsx", "Takvim gerceklesen degeri ham basarsa",
      "{o.gerceklesen.metin || gerceklesenYedek(o.gerceklesen)}",
      "{o.gerceklesen.deger}"),
+    # Olculdu (2026-12-16): senaryo karti "2026-08-06" basiyordu.
+    ("app/(sekmeler)/senaryolar.tsx", "Senaryo tarihi ham ISO basarsa",
+     "tarihTR(item.yayin.slice(0, 10))", "item.yayin.slice(0, 10)"),
     ("app/bilanco/[kod].tsx", "Kivilcim bos donemi diziden atarsa",
      '.map((x) => (typeof x === "number" && Number.isFinite(x) ? x : null));',
      '.filter((x): x is number => typeof x === "number");'),

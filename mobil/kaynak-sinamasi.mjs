@@ -313,6 +313,30 @@ dogru("kutu basligi SECILI kalemin adini yaziyor",
     !/\{o\.gerceklesen\.donem\}/.test(_tk));
 }
 
+// ISO GUN OKURA HAM GITMIYOR. Olculdu (2026-12-16, gercek tarayici):
+// senaryo karti "2026-08-06", ana sayfa "İçerik 2026-12-16 tarihinde",
+// profil gecmisi ayni bicim -- uc ekran, ayni kalip. Ekranda
+// `.slice(0, 10)` ile kesilen bir an `tarihTR(...)` icinde olmali.
+{
+  const _ham = [];
+  const yig = [path.join(KOK, "app"), path.join(KOK, "src")];
+  while (yig.length) {
+    const y = yig.pop();
+    if (!fs.existsSync(y)) continue;
+    for (const g of fs.readdirSync(y, { withFileTypes: true })) {
+      const tam = path.join(y, g.name);
+      if (g.isDirectory()) { yig.push(tam); continue; }
+      if (!g.name.endsWith(".tsx")) continue;
+      fs.readFileSync(tam, "utf8").split("\n").forEach((s, i) => {
+        if (/\.slice\(0, ?10\)/.test(s) && !/tarihTR\(.*\.slice\(0, ?10\)/.test(s))
+          _ham.push(`${g.name}:${i + 1}`);
+      });
+    }
+  }
+  dogru("ekranlarda ISO gun tarihTR'siz basilmiyor" +
+    (_ham.length ? " -- " + _ham.join(", ") : ""), _ham.length === 0);
+}
+
 // BOS DONEM KIVILCIMDA YERINI KORUYOR. Olculdu (2026-12-16, gercek
 // tarayici): bos donem diziden ATILIYORDU; ATLAS'ta FAVÖK son
 // ceyrekte bos, cubuklar sikisti ve VURGU tablonun "—" yazdigi son

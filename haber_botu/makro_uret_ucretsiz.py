@@ -222,6 +222,24 @@ def _tr(d: float, basamak: int = 2) -> str:
     return f"{d:,.{basamak}f}".replace(",", "\x00").replace(".", ",").replace("\x00", ".")
 
 
+def fiyat_basamak(d: float) -> int:
+    """Fiyat/endeks/kur icin ondalik basamak -- buyukluge gore.
+
+    OLCULDU (2026-12-16): serit EUR/USD'yi "1,07" basiyordu (sabit iki
+    basamak). Kur dort haneyle kotelenir; iki basamakta gunluk -%0,20
+    hareket degerde HIC gorunmuyor (1,0712 -> 1,0691, ikisi de "1,07").
+    Sitenin teknik kutusu (`site/piyasa_kutusu._basamak`) bunu zaten
+    biliyordu; ayni kural burada eksikti. Iki kuralin ayni kaldigini
+    `site/test_mobil_besleme.py` sinar.
+    """
+    a = abs(d)
+    if a < 10:
+        return 4
+    if a < 1000:
+        return 2
+    return 0
+
+
 def _bicimle(h, ad: str) -> dict:
     """Bir hareketi serit/panel kalemine cevirir."""
     fark = h.son_degisim
@@ -244,9 +262,8 @@ def _bicimle(h, ad: str) -> dict:
         )
     else:
         # Fiyat ve endekslerde yuzde degisim anlamli.
-        # Endeksler binlik basamakli, ondalik gerekmez.
-        basamak = 0 if h.son >= 1000 else 2
-        deger = _tr(h.son, basamak)
+        # Endeksler binlik basamakli, ondalik gerekmez; kur dort hane.
+        deger = _tr(h.son, fiyat_basamak(h.son))
         if fark is not None and h.onceki:
             yuzde = (h.son / h.onceki - 1) * 100
             # TURKCE YUZDE: isaret sayidan ONCE. Bkz. piyasa_kutusu._yuzde.
@@ -325,13 +342,17 @@ def _kur_kalemleri() -> list[dict]:
                 yuzde = ((son / onceki - 1) * 100
                          if onceki else None)
                 cikti.append({
-                    "kod": kod, "ad": ad, "deger": _tr(son, 2),
+                    "kod": kod, "ad": ad, "deger": _tr(son, fiyat_basamak(son)),
                     "fark": (("+" if yuzde >= 0 else "-") + "%"
                              + f"{abs(yuzde):.2f}".replace(".", ",")
                              if yuzde is not None else "—"),
                     "yon": ("artis" if yuzde and yuzde > 0
                             else "azalis" if yuzde and yuzde < 0 else "yatay"),
-                    "tarih": satir[0][0], "birim": "TL",
+                    # Birim KOTASYON para birimi: EUR/USD "TL" yaziyordu
+                    # (olculdu 2026-12-16, gostergeler.json).
+                    "tarih": satir[0][0],
+                    "birim": ("TL" if ad.endswith("/TRY")
+                              else ad.rsplit("/", 1)[-1]),
                 })
     except Exception as e:                                # noqa: BLE001
         print(f"  kur kalemleri okunamadi: {type(e).__name__}")

@@ -23,6 +23,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as api from "../../src/api";
 import { Durum, Etiket } from "../../src/bilesen";
 import { useTema } from "../../src/tema";
+import { tarihTR } from "../../src/tarih";
 import { useVeri } from "../../src/veri";
 
 export default function Senaryolar() {
@@ -73,7 +74,7 @@ export default function Senaryolar() {
             <Etiket metin={`${item.oy} oy`} renk={t.renk.vurgu} />
             {item.ufuk ? <Etiket metin={item.ufuk} /> : null}
             <Text style={[d.ufak, { color: t.renk.notr }]}>
-              {item.yayin ? item.yayin.slice(0, 10) : ""}
+              {item.yayin ? tarihTR(item.yayin.slice(0, 10)) : ""}
             </Text>
           </View>
 

@@ -279,7 +279,7 @@ export default function AnaSayfa() {
 
       {o.veri?.uretildi ? (
         <Text style={[s.not, { color: t.renk.notr }]}>
-          İçerik {o.veri.uretildi.slice(0, 10)} tarihinde üretildi.
+          İçerik {tarihTR(o.veri.uretildi.slice(0, 10))} tarihinde üretildi.
         </Text>
       ) : null}
     </ScrollView>

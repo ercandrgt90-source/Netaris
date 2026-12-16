@@ -919,5 +919,20 @@ _t = M.analiz_tam(_ornek)
 esit(_t['amblem_renk'], _k['amblem_renk'], 'detay kaydinda da renk var')
 esit(_t['amblem_kod'], _k['amblem_kod'], 'detay kaydinda da etiket var')
 
+# SERIT DEGERININ BASAMAGI BUYUKLUKTEN. Olculdu (2026-12-16): serit ve
+# uygulama EUR/USD'yi "1,07" basiyordu; -%0,20'lik gunluk hareket
+# degerde hic gorunmuyordu. Sitenin teknik kutusu dogru kurali
+# biliyordu -- iki kural ayni kalmali.
+sys.path.insert(0, str(_KOK.parent / "haber_botu"))
+import makro_uret_ucretsiz as _mu  # noqa: E402
+import piyasa_kutusu as _pk        # noqa: E402
+for _d in (0.17, 1.0712, 9.99, 10.0, 51.26, 999.9, 1000.0, 9876.5):
+    esit(_mu.fiyat_basamak(_d), _pk._basamak(_d, ""),
+         f"serit ve teknik kutu {_d} icin ayni basamak")
+esit(_mu._tr(1.0712, _mu.fiyat_basamak(1.0712)), "1,0712",
+     "EUR/USD dort haneyle")
+esit(_mu._tr(51.2634, _mu.fiyat_basamak(51.2634)), "51,26",
+     "USD/TRY iki haneyle")
+
 print("")
 print(f"TUM TESTLER GECTI ({_gecti})")

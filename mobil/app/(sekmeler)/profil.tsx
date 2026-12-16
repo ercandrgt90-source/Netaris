@@ -34,6 +34,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import * as api from "../../src/api";
 import { Baslik, Durum } from "../../src/bilesen";
+import { tarihTR } from "../../src/tarih";
 import * as onbellek from "../../src/onbellek";
 import { useOturum } from "../../src/oturum";
 import { useTema, useTemaTaze } from "../../src/tema";
@@ -281,7 +282,7 @@ function UyePaneli() {
               </Text>
               {x.an ? (
                 <Text style={[d.cokUfak, { color: t.renk.notr }]}>
-                  {String(x.an).slice(0, 10)}
+                  {tarihTR(String(x.an).slice(0, 10))}
                 </Text>
               ) : null}
             </Pressable>
