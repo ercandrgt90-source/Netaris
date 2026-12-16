@@ -186,11 +186,13 @@ def _yer_tutucu_kodlar_kapsaniyor_mu() -> int:
             continue
         for m in _SABIT_KOD.finditer(p.read_text(encoding="utf-8")):
             kodlar.setdefault(m.group(1), p.relative_to(KOK).as_posix())
-    ekran = (KOK / "mobil" / "app" / "analiz" / "[slug].tsx").read_text(
+    # Liste `src/analiz-satir.ts`de -- detay ekrani ve liste karti
+    # ayni islevi kullaniyor.
+    ekran = (KOK / "mobil" / "src" / "analiz-satir.ts").read_text(
         encoding="utf-8")
     m = _UYG_LISTE.search(ekran)
     if not m:
-        print("DUSTU  analiz ekraninda YER_TUTUCU_KODLAR bulunamadi")
+        print("DUSTU  analiz-satir.ts icinde YER_TUTUCU_KODLAR bulunamadi")
         return 1
     liste = set(re.findall(r'"([A-Z]+)"', m.group(1)))
     # TURETMENIN KENDISI DE SINANIYOR: tarama hic kod bulamazsa kural

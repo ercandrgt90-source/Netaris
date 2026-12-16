@@ -28,6 +28,7 @@ import React from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { baslikTekrarsiz } from "../src/analiz-satir";
 import * as api from "../src/api";
 import { BayatUyarisi, Durum, Etiket, tarihTR } from "../src/bilesen";
 import { useTema } from "../src/tema";
@@ -88,7 +89,8 @@ export default function TakvimEkrani() {
                 Saatler Türkiye saatiyle (UTC+3)
               </Text>
               <Text style={[d.uyariYazi, { color: t.renk.yazi2 }]}>
-                {v.veri.aciklama}
+                {baslikTekrarsiz(v.veri.aciklama,
+                  "Saatler Türkiye saatiyle (UTC+3)")}
               </Text>
             </View>
 

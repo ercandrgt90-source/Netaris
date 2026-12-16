@@ -17,6 +17,7 @@ import React from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { baslikTekrarsiz } from "../../src/analiz-satir";
 import * as api from "../../src/api";
 import { BayatUyarisi, Baslik, Durum, tarihTR } from "../../src/bilesen";
 import { useTema, yonRengi } from "../../src/tema";
@@ -100,7 +101,7 @@ export default function Piyasalar() {
               Gecikmeli veri
             </Text>
             <Text style={[s.uyariYazi, { color: t.renk.yazi2 }]}>
-              {p.veri.aciklama}
+              {baslikTekrarsiz(p.veri.aciklama, "Gecikmeli veri")}
               {/* "EN YENI" DEMIYORUZ -- cunku degilmis.
                   Olculdu (2026-11-01): `veri_tarihi` 30 Ekim iken
                   seritte 2 Kasim tarihli USD/TRY duruyordu. TCMB bir

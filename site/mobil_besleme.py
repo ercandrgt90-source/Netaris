@@ -367,7 +367,7 @@ def piyasa(gostergeler: dict | None, lisanssiz) -> dict:
         "veri_tarihi": _iso(g.get("veri_tarihi")),
         "canli_degil": True,
         "aciklama": "Gecikmeli veri. Her kalemin kendi veri tarihi "
-                    "yanindadir.",
+                    "yanındadır.",
         "kalemler": kalemler,
     }
 

@@ -30,48 +30,15 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import * as api from "../../src/api";
+import { analizAltSatiri } from "../../src/analiz-satir";
 import { Durum, Etiket, tarihTR } from "../../src/bilesen";
 import * as gecmis from "../../src/gecmis";
 import { Govde } from "../../src/govde";
 import { useTema } from "../../src/tema";
 import { useVeri } from "../../src/veri";
 
-/**
- * Bir VARLIGI adlandirmayan, uretecin SABIT yazdigi kodlar.
- *
- * OLCULDU (2026-12-16, gercek tarayici): olay analizlerinde alt satir
- * "Piyasa tepkisi: ... (OLAY) · 2026-12-16" yaziyordu. Liste yalnizca
- * MAKRO ve YORUM'u biliyordu; `uret_olay.py` ise her olaya sabit
- * `kod="OLAY"` yaziyor. `site/test_mobil_kaynak.py` bu listeyi
- * uretecilerin kaynagindaki sabit `kod="..."` degerleriyle
- * karsilastiriyor -- yeni bir yer tutucu eklenip buraya yazilmazsa
- * kirmizi yanar.
- */
-const YER_TUTUCU_KODLAR = ["MAKRO", "YORUM", "OLAY", "UYE", "ORNEK"];
-
-const ISO_GUN = /^\d{4}-\d{2}-\d{2}$/;
-
-/**
- * Baslik alti: sirket (kod) · donem · sektor.
- *
- * * Kod yer tutucuysa ya da sirket metninde zaten geciyorsa yazilmiyor
- *   ("BTC teknik görünüm (BTC)" tekrari).
- * * Donem ISO gun ise Turkce yaziliyor; ustteki tarihle AYNIYSA hic
- *   yazilmiyor -- ayni gunu iki bicimde iki kez gostermek olurdu.
- *   Bilanco donemi ("2026 3. çeyrek") oldugu gibi kaliyor.
- */
-function altSatir(v: api.Analiz): string {
-  const kod = v.kod && !YER_TUTUCU_KODLAR.includes(v.kod)
-    && !(v.sirket || "").toUpperCase().includes(v.kod.toUpperCase())
-    ? ` (${v.kod})` : "";
-  let donem = v.donem || "";
-  if (ISO_GUN.test(donem)) {
-    donem = donem === (v.tarih || "").slice(0, 10) ? "" : tarihTR(donem);
-  }
-  return [(v.sirket || "") + kod, donem, v.sektor || ""]
-    .filter((x) => x.trim())
-    .join(" · ");
-}
+// Kural `src/analiz-satir.ts`de: liste karti da ayni islevi kullaniyor.
+const altSatir = analizAltSatiri;
 
 export default function AnalizDetayi() {
   const { slug } = useLocalSearchParams<{ slug: string }>();

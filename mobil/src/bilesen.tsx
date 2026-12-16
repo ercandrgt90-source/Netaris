@@ -27,7 +27,9 @@ import {
   View,
 } from "react-native";
 
+import { kartMetaSatiri } from "./analiz-satir";
 import * as api from "./api";
+import { tarihTR } from "./tarih";
 import { Tema, useTema, yonRengi } from "./tema";
 
 /** Yukleniyor / hata / bos hallerini TEK yerden basar. */
@@ -307,19 +309,6 @@ export function Gorsel({
   );
 }
 
-function tarihTR(iso: string): string {
-  if (!iso) return "";
-  const ay = [
-    "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
-    "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık",
-  ];
-  const p = iso.split("-");
-  if (p.length !== 3) return iso;
-  const a = parseInt(p[1], 10);
-  if (!a || a > 12) return iso;
-  return `${parseInt(p[2], 10)} ${ay[a - 1]} ${p[0]}`;
-}
-
 export function HaberKarti({
   h,
   bas,
@@ -503,15 +492,14 @@ export function AnalizKarti({
           </Text>
         ) : null}
         <View style={d.satir}>
-          {a.sirket ? (
-            <Text style={[d.ufak, { color: t.renk.notr }]}>{a.sirket}</Text>
-          ) : null}
-          {a.donem ? (
-            <Text style={[d.ufak, { color: t.renk.notr }]}>· {a.donem}</Text>
-          ) : null}
-          {a.okuma_dk ? (
+          {/* DETAY EKRANIYLA AYNI KURAL (`analiz-satir.ts`). Olculdu
+              (2026-12-16): kart "Piyasa tepkisi: <baslik> · 2026-12-16"
+              yaziyordu -- baslik tekrari ve ham ISO tarih. Ayirici
+              parcalar ARASINA konuyor: ilk parca bos kalinca satir
+              "· 1 dk" diye noktayla basliyordu. */}
+          {kartMetaSatiri(a) ? (
             <Text style={[d.ufak, { color: t.renk.notr }]}>
-              · {a.okuma_dk} dk
+              {kartMetaSatiri(a)}
             </Text>
           ) : null}
         </View>
