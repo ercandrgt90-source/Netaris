@@ -421,6 +421,139 @@ async function kos() {
   }
   esit(patlak, false, "DB patlasa da istisna FIRLATMIYOR");
 
+  /* ================= BILANCO KOPRUSU =================
+   *
+   * OLCULDU (2026-12-16): bilanco hatti 2026-12-04'ten beri HIC
+   * kosmadi -- 12 gun. Ayni aralikta haber akisi gunde ~35 kez kostu.
+   * Sebep sans degil mekanizmaydi: haberi Worker tetikliyor,
+   * bilancoyu tetikleyen kimse yoktu. Cron'un AYLAR alaninda 12 yok,
+   * sessiz aylari yalnizca YEREL nobetci kapatiyordu ve makine
+   * kapaninca kapsama kapandi.
+   *
+   * Asagidaki iddialar koprunun GERCEKTEN kurulu oldugunu tutuyor.
+   */
+  console.log("");
+  console.log("BILANCO KOPRUSU");
+
+  const ESIK_ACIK = vm.runInContext("BILANCO_ESIK_ACIK_SAAT", ortam);
+  const ESIK_KAPALI = vm.runInContext("BILANCO_ESIK_KAPALI_SAAT", ortam);
+  const bilancoNobeti = ortam.bilancoNobeti;
+
+  function bilancoOrtami(saat, acik, jeton) {
+    const g = { sayfa: 10, uretim: new Date().toISOString() };
+    if (saat !== null) {
+      g.bilanco_bakis = new Date(Date.now() - saat * 3600000).toISOString();
+      g.bilanco_acik = acik;
+    }
+    const govde = JSON.stringify(g);
+    return {
+      GITHUB_TETIK_JETONU: jeton,
+      ASSETS: {
+        fetch: () => Promise.resolve({
+          ok: true,
+          text: () => Promise.resolve(govde),
+          json: () => Promise.resolve(JSON.parse(govde)),
+        }),
+      },
+    };
+  }
+
+  async function bilancoKos(saat, acik, jeton) {
+    cagrilar = [];
+    const db = sahteDB(false);
+    const env = bilancoOrtami(saat, acik, jeton === undefined ? "j" : jeton);
+    env.DB = db;
+    await bilancoNobeti(env);
+    return { cagrilar: cagrilar.slice(), kararlar: kararlar(db) };
+  }
+
+  /* OLCULEN OLAY REDDEDILIYOR: 12 gun = 288 saat. Esik hangi
+     durumda olursa olsun bu boslugu KABUL ETMEMELI -- iddia
+     esigin degerine degil, OLCULEN ARIZAYA capali. */
+  let r = await bilancoKos(288, false);
+  esit(r.cagrilar.length, 1, "12 GUNLUK bosluk (pencere kapali) TETIKLIYOR");
+  esit(r.kararlar[0], "bilanco_tetiklendi", "izde bilanco_tetiklendi yaziyor");
+  r = await bilancoKos(288, true);
+  esit(r.cagrilar.length, 1, "12 GUNLUK bosluk (pencere acik) TETIKLIYOR");
+
+  /* TETIK GITHUB'A VE DOGRU OLAY ADIYLA GIDIYOR. Yanlis olay adi
+     `bilanco.yml`de hicbir seye karsilik gelmez ve tetik 204 doner
+     -- yani kabul SONUC DEGILDIR. */
+  r = await bilancoKos(24, false);
+  const ist = r.cagrilar[0];
+  esit(ist.url,
+       "https://api.github.com/repos/ercandrgt90-source/Netaris/dispatches",
+       "tetik GitHub dispatches ucuna gidiyor");
+  esit(JSON.parse(ist.ayar.body).event_type, "bilanco",
+       "olay adi 'bilanco' -- haberinki 'tazele' ile KARISMIYOR");
+  esit(ist.ayar.method, "POST", "tetik POST");
+
+  /* IKI ESIK DE YUK TASIYOR. Ayni yas, farkli karar: tek esikli bir
+     uygulama bu ciftin BIRINI mutlaka yanlis yapar. */
+  const ara = (ESIK_ACIK + ESIK_KAPALI) / 2;
+  r = await bilancoKos(ara, true);
+  esit(r.cagrilar.length, 1,
+       ara + " saat PENCERE ACIKKEN tetikliyor (esik " + ESIK_ACIK + ")");
+  r = await bilancoKos(ara, false);
+  esit(r.cagrilar.length, 0,
+       ara + " saat PENCERE KAPALIYKEN tetiklemiyor (esik "
+       + ESIK_KAPALI + ")");
+
+  /* SINIRIN HER IKI YANI. Esigin KENDISI tetiklemeli (>=), bir
+     tiktan oncesi tetiklememeli. */
+  r = await bilancoKos(ESIK_KAPALI, false);
+  esit(r.cagrilar.length, 1, "esigin TAM USTUNDE tetikliyor (kapali)");
+  r = await bilancoKos(ESIK_KAPALI - 0.01, false);
+  esit(r.cagrilar.length, 0, "esigin hemen ALTINDA tetiklemiyor (kapali)");
+  r = await bilancoKos(ESIK_ACIK, true);
+  esit(r.cagrilar.length, 1, "esigin TAM USTUNDE tetikliyor (acik)");
+  r = await bilancoKos(ESIK_ACIK - 0.01, true);
+  esit(r.cagrilar.length, 0, "esigin hemen ALTINDA tetiklemiyor (acik)");
+
+  /* ESIK SIRALAMASI: acik pencere KAPALIDAN sik bakmali. Sabitler
+     yer degistirse yukaridaki ciftler yine gecebilirdi. */
+  esit(ESIK_ACIK < ESIK_KAPALI, true,
+       "pencere acikken esik DAHA KISA (" + ESIK_ACIK + " < "
+       + ESIK_KAPALI + ")");
+
+  /* ESIK OLCULEN TEMPOYU PAYA BINIYOR: gunluk bakis 24 saatte bir
+     demek; esik 24'u gecseydi tempo gunden uzun olurdu. */
+  esit(ESIK_KAPALI <= 24, true,
+       "kapali esik gunluk tempoyu asmiyor (" + ESIK_KAPALI + " <= 24)");
+  /* Ve kosu tavanindan (330 dk = 5,5 saat) UZUN olmali: kisa olsaydi
+     devam eden bir kosunun ustune ikincisi dogardi. */
+  esit(ESIK_ACIK > 5.5, true,
+       "acik esik kosu tavanindan uzun (" + ESIK_ACIK + " > 5,5 saat)");
+
+  /* BILINMIYOR ILE BAYAT AYNI SEY DEGIL. Alan hic yoksa (eski
+     `istatistik.json`, bozuk defter) tetik YOK -- yoksa her on
+     dakikada bir bosuna kosu baslardi. */
+  r = await bilancoKos(null, false);
+  esit(r.cagrilar.length, 0, "bakis ani BILINMIYORSA tetiklemiyor");
+  esit(r.kararlar[0], "bilanco_yas_bilinmiyor",
+       "bilinmiyor hali ize AYRI yaziliyor");
+
+  /* JETON YOKSA: sessizce degil, IZ BIRAKARAK duruyor. */
+  r = await bilancoKos(288, false, "");
+  esit(r.cagrilar.length, 0, "jeton yoksa tetiklemiyor");
+  esit(r.kararlar[0], "bilanco_jetonsuz", "jetonsuz hali ize yaziliyor");
+
+  /* TAZE HALI DE IZ BIRAKIYOR: "hic bakmadi mi, bakti da taze mi
+     buldu" sorusu gunluge bakinca cevaplanabilmeli. */
+  r = await bilancoKos(1, false);
+  esit(r.kararlar[0], "bilanco_taze", "taze karari ize yaziliyor");
+
+  /* HABER NOBETCISI ETKILENMIYOR: ayni dosyada iki karar var ve
+     bilanco alani eklenmis bir `istatistik.json` haber tarafini
+     bozmamali. */
+  cagrilar = [];
+  const karma = bilancoOrtami(1, false, "j");
+  karma.DB = sahteDB(false);
+  const g2 = JSON.parse(await (await karma.ASSETS.fetch()).text());
+  esit(typeof g2.uretim, "string", "haberin `uretim` alani YERINDE");
+  await nobetci(karma);
+  esit(cagrilar.length, 0, "taze haber + taze bilanco: hic tetik yok");
+
   /* Zamanlayici ikisini AYRI bekletiyor: biri dusse oteki calissin. */
   const govde = fs.readFileSync(path.join(__dirname, "worker.js"), "utf8");
   const zam = govde.slice(govde.indexOf("async scheduled("),
@@ -429,6 +562,11 @@ async function kos() {
        "nobetci ayri bekletiliyor");
   esit(zam.indexOf("ctx.waitUntil(kimlikBuda(env))") !== -1, true,
        "budama ayri bekletiliyor");
+  /* KOPRU GERCEKTEN BAGLI MI. Fonksiyon dogru calissa bile
+     zamanlayiciya baglanmamissa HIC KOSMAZ -- bu depoda yazili
+     kusur: dugum eklendi, kural yazilmadi. */
+  esit(zam.indexOf("ctx.waitUntil(bilancoNobeti(env))") !== -1, true,
+       "BILANCO nobetcisi ayri bekletiliyor");
 
   console.log("\n" + gecti + " gecti, " + kaldi.length + " kaldi");
   process.exit(kaldi.length ? 1 : 0);

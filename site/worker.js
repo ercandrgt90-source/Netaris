@@ -2418,6 +2418,7 @@ async function nobetIziOku(env, adet) {
 
 async function nobetciDurum(env) {
   const yas = await icerikYasiSaat(env);
+  const bd = await bilancoDurumu(env);
   /* SON KARARLAR DA DONUYOR: "su an tetikler mi" sorusu, "son iki
      saatte ne yapti" sorusunu cevaplamiyor. Bosluklarin teshisi
      ancak GECMISLE mumkun. */
@@ -2427,6 +2428,18 @@ async function nobetciDurum(env) {
     esik_saat: NOBET_ESIK_SAAT,
     tetikler: Boolean(env.GITHUB_TETIK_JETONU) && yas !== null
               && yas >= NOBET_ESIK_SAAT,
+    /* BILANCO KOPRUSU AYNI UCTAN GORUNUYOR.
+       `nobet_denetimi.py` jetonu zaten ORTAK tetik uzerinden
+       deniyor (ikisi ayni jetonu kullaniyor), ama "bilanco koprusu
+       canli mi" sorusu ayri: alan hic yoksa nobetci TASARIM GEREGI
+       tetiklemez ve bu sessizdir. Burada gorunur. */
+    bilanco: bd === null ? null : {
+      bakis_yasi_saat: Number(bd.yas.toFixed(2)),
+      pencere_acik: bd.acik,
+      esik_saat: bilancoEsigi(bd.acik),
+      tetikler: Boolean(env.GITHUB_TETIK_JETONU)
+                && bd.yas >= bilancoEsigi(bd.acik),
+    },
     son_kararlar: await nobetIziOku(env, 20),
   });
 }
@@ -2477,6 +2490,130 @@ async function nobetci(env) {
     await nobetIziYaz(env, yas, "tetik_hatasi");
   }
 }
+
+/* BILANCO KOPRUSU -- HABER KOPRUSUNUN AYNISI.
+ *
+ * OLCULDU (2026-12-16). Bilanco hatti 2026-12-04'ten beri HIC
+ * kosmadi: 12 gun. Ayni aralikta haber akisi gunde ~35 kez kostu.
+ * Fark mekanizmaydi, sans degil:
+ *
+ *     otomasyon.yml   repository_dispatch 35/gun  + schedule 1-3/gun
+ *     bilanco.yml     repository_dispatch     YOK + schedule 0/gun
+ *
+ * IKI SEBEP UST USTE BINDI:
+ *
+ * 1. TAKVIM VARSAYIMI. `bilanco.yml` cron'u
+ *    `23 6 * 2,3,4,5,7,8,10,11 *` diyor -- aylar listesinde 12 YOK
+ *    (1, 6 ve 9 da yok). "Bildirim aylari" dusunulerek yazilmis;
+ *    yani Aralik'ta takvim TASARIM GEREGI hic atesleme yapmiyor.
+ * 2. TEK KAPSAMA BU MAKINEYDI. Sessiz aylari yalnizca yerel
+ *    nobetcinin gunluk `workflow_dispatch`i kapatiyordu. Makine
+ *    kapaninca kapsama da kapandi -- 12-04'teki son tetik buydu.
+ *
+ * Yani hat, bir masaustu bilgisayarinin acik olmasina bagliydi.
+ * Haber akisi ayni kusuru yasamiyor cunku onu BULUT tetikliyor.
+ * Koprunun tamami bu: ayni nobetci, ayni jeton, ayni istek bicimi,
+ * ikinci bir karar.
+ *
+ * OLCUT "URETIM" DEGIL "BAKIS". Sezon disinda uretilecek sayfa
+ * yoktur; mesru sifiri kusur sayan bir kontrol nobetciyi sonsuza
+ * kadar bosuna tetikletirdi (bu depoda yazili kusur sinifi).
+ * Bakmak ise her zaman anlamli ve UCUZ: sirket basina tek istek.
+ *
+ * ESIKLER OLCULEN TEMPODAN GELIYOR, UYDURULMADI:
+ *
+ *     pencere ACIK   (bildirim sezonu)  Kasim'da olculen saglikli
+ *                                      tempo 4 kosu/gun -> 6 saat
+ *     pencere KAPALI (sessiz ay)       tasarimin hedefi gunde bir
+ *                                      bakis            -> 20 saat
+ *
+ * 20 saat, 12 GUNLUK olculen boslugu kesinlikle REDDEDIYOR ve
+ * gunluk tempoyu paya biniyor. 6 saat ise sezonda kuyrugun
+ * ilerlemesini saglıyor; kosu tavanı 330 dakika (5,5 saat)
+ * oldugundan bir kosu bitmeden ikincisi dogmuyor, ustelik
+ * `netaris-bilanco` es zamanlilik grubu cakismayi yine de kuyruga
+ * aliyor.
+ */
+const BILANCO_ESIK_ACIK_SAAT = 6;
+const BILANCO_ESIK_KAPALI_SAAT = 20;
+
+
+async function bilancoDurumu(env) {
+  /* AYRI FETCH, BILEREK. `icerikYasiSaat` ayni dosyayi okuyor ama
+     iki soru AYRI tutuluyor: biri coktugunde oteki calismaya devam
+     etsin. Kaynak bir ASSETS baglantisi -- aga cikmiyor, kota
+     yemiyor, yani "ayni veriyi iki kez cekmek" kusuru degil. */
+  try {
+    const y = await env.ASSETS.fetch(
+      "https://netaris.net/statik/istatistik.json");
+    if (!y.ok) return null;
+    const g = await y.json();
+    const t = Date.parse(g && g.bilanco_bakis);
+    if (Number.isNaN(t)) return null;
+    return {
+      yas: (Date.now() - t) / 3600000,
+      acik: Boolean(g && g.bilanco_acik),
+    };
+  } catch (e) {
+    /* BILINMIYOR, "bayat" DEGIL -- tetik YOK. */
+    console.error("bilanco nobetcisi: bakis ani okunamadi", e);
+    return null;
+  }
+}
+
+
+function bilancoEsigi(acik) {
+  return acik ? BILANCO_ESIK_ACIK_SAAT : BILANCO_ESIK_KAPALI_SAAT;
+}
+
+
+async function bilancoNobeti(env) {
+  const jeton = env.GITHUB_TETIK_JETONU;
+  if (!jeton) {
+    await nobetIziYaz(env, null, "bilanco_jetonsuz");
+    return;
+  }
+  const d = await bilancoDurumu(env);
+  if (d === null) {
+    await nobetIziYaz(env, null, "bilanco_yas_bilinmiyor");
+    return;
+  }
+  const esik = bilancoEsigi(d.acik);
+  if (d.yas < esik) {
+    await nobetIziYaz(env, d.yas, "bilanco_taze");
+    return;
+  }
+  try {
+    const c = await fetch(
+      `https://api.github.com/repos/${NOBET_DEPO}/dispatches`,
+      {
+        method: "POST",
+        headers: {
+          "Authorization": `Bearer ${jeton}`,
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          "User-Agent": "netaris-nobetci",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          event_type: "bilanco",
+          client_payload: {
+            sebep: `bilanco bakisi ${d.yas.toFixed(1)} saatlik`
+                   + ` (pencere ${d.acik ? "acik" : "kapali"},`
+                   + ` esik ${esik} saat)`,
+          },
+        }),
+      },
+    );
+    console.log(`bilanco nobetcisi: ${d.yas.toFixed(1)} saatlik bakis, `
+                + `tetik yaniti ${c.status}`);
+    await nobetIziYaz(env, d.yas, "bilanco_tetiklendi", c.status);
+  } catch (e) {
+    console.error("bilanco nobetcisi: tetiklenemedi", e);
+    await nobetIziYaz(env, d.yas, "bilanco_tetik_hatasi");
+  }
+}
+
 
 /* SURESI DOLMUS KIMLIK SATIRLARI BUDANIYOR.
  *
@@ -3259,6 +3396,11 @@ export default {
     /* Tel de AYRI: besleme coksun, nobetci ve budama calismaya
        devam etsin. */
     ctx.waitUntil(telTopla(env));
+
+    /* BILANCO KOPRUSU -- haberinkiyle AYNI nobette, AYRI bekletiliyor.
+       Aralik 2026'da hat 12 gun durdu cunku onu tetikleyen tek sey
+       bu makinedeki gorevdi; artik bulut tetikliyor. */
+    ctx.waitUntil(bilancoNobeti(env));
   },
 
   async fetch(istek, env) {

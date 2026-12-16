@@ -241,6 +241,49 @@ def _yuz_kapsam_denetimi() -> None:
         print(f"  yazi tipi kapsami: temiz ({len(kapsanan)} kod nokta)")
 
 
+#: Bilanco nobetci defteri -- hattin KALP ATISI buradan okunuyor.
+BILANCO_NOBET = (pathlib.Path(__file__).resolve().parent.parent
+                 / "haber_botu" / "kaynak" / "bilanco_nobet.json")
+
+
+def bilanco_nobet_ozeti() -> dict:
+    """Bilanco hattinin son BAKIS ani ve pencere durumu.
+
+    NEDEN `istatistik.json` ICINE
+    ----------------------------
+    Worker nobetcisi bu dosyayi ZATEN cekiyor (`icerikYasiSaat`).
+    Bilanco icin ikinci bir uc ya da ikinci bir istek eklemek,
+    ayni bilgiyi ikinci bir yoldan tasimak olurdu; alan eklemek
+    hicbir maliyet getirmiyor.
+
+    NEDEN "URETIM" DEGIL "BAKIS"
+    ---------------------------
+    Olculdu (2026-12-16): bilanco hatti 2026-12-04'ten beri HIC
+    kosmamisti -- 12 gun. Haber akisi ayni aralikta gunde ~35 kez
+    kostu, cunku onu Worker `repository_dispatch` ile tetikliyor;
+    bilancoyu tetikleyen kimse yoktu.
+
+    Olcut "son bilanco sayfasi ne zaman uretildi" OLAMAZ: bildirim
+    sezonu disinda uretilecek sayfa yoktur ve mesru bir sifir
+    kusur sayilirsa nobetci bosuna tetikler durur. Dogru soru
+    "hat en son NE ZAMAN BAKTI": bakmak sirket basina tek istek ve
+    her zaman anlamli.
+
+    Dosya yoksa ya da bozuksa alan HIC EKLENMIYOR -- "bilinmiyor"
+    ile "bayat" ayri seyler; Worker alani goremezse TETIKLEMIYOR.
+    """
+    try:
+        g = json.loads(BILANCO_NOBET.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    if not isinstance(g, dict):
+        return {}
+    bakis = g.get("son_bakis") or g.get("acilis_ani")
+    if not isinstance(bakis, str) or not bakis:
+        return {}
+    return {"bilanco_bakis": bakis, "bilanco_acik": bool(g.get("acik"))}
+
+
 def site_istatistigi() -> None:
     """Site geneli sayilari `cikti/statik/istatistik.json`a yazar.
 
@@ -284,6 +327,7 @@ def site_istatistigi() -> None:
                 "olay": say("select count(*) from olay"),
                 "sayfa": len(list((CIKTI).rglob("index.html"))),
                 "uretim": URETIM_ANI,
+                **bilanco_nobet_ozeti(),
             }
     except Exception:
         return

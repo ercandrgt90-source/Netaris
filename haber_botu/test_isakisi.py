@@ -1407,5 +1407,66 @@ dogru(f'butun cron girdileri AYNI ay listesini kullaniyor ({_aylar})',
 _saatler = [c.split()[1] for c in _cronlar if len(c.split()) >= 5]
 dogru(f'cron saatleri birbirinden farkli ({_saatler})',
       len(_saatler) == len(set(_saatler)))
+# ----------------------------------------------------------------------
+# AY ALANI SINIRLI OLAN AKISIN BULUT TETIGI OLMALI
+# ----------------------------------------------------------------------
+# OLCULDU (2026-12-16). `bilanco.yml` 2026-12-04'ten beri HIC kosmadi
+# -- 12 gun. Ayni aralikta `otomasyon.yml` gunde ~35 kez kostu:
+#
+#     otomasyon.yml   repository_dispatch 35/gun + schedule 1-3/gun
+#     bilanco.yml     repository_dispatch    YOK + schedule 0/gun
+#
+# Sebep sans degil TAKVIM: bilanco cron'unun AY alani
+# `2,3,4,5,7,8,10,11` ve 12 listede YOK (1, 6, 9 da yok). Yani
+# Aralik'ta takvim tasarim geregi hic atesleme yapmiyor. O aylarin
+# tek kapsamasi YEREL nobetciydi ve makine kapaninca kapsama kapandi.
+#
+# KURAL (TURETILMIS, bilancoya ozel DEGIL): ay alani sinirlanmis her
+# akis, sinirladigi aylarda KAPSAMASIZ kalir. O bosluk ancak OLCUME
+# dayali bir tetikle kapanir -- `repository_dispatch`.
+#
+# SINIRI: yalnizca AY alanina bakiyor. Gun/hafta kisitlari da bosluk
+# uretebilir ama `otomasyon.yml` bunlari BIRLESIK kosularla
+# kapatiyor (`1-5` + `0,6` butun haftayi oruyor) ve birlesim
+# kapsamini hesaplamak bu iddianin isi degil. Olculen ariza AY
+# alanindaydi; iddia da oraya capali.
+for _p in sorted(_akislar.glob("*.yml")):
+    _d = cozulen.get(_p.name) or {}
+    _t = tetik(_d)
+    _c = [x for x in cronlar(_d) if len(x.split()) >= 5]
+    if not _c:
+        continue                      # takvimi yok -- kural baglamiyor
+    _ay = {x.split()[3] for x in _c}
+    if _ay == {"*"}:
+        continue                      # her ay kosuyor -- bosluk yok
+    dogru(f"{_p.name} ay alani sinirli ({sorted(_ay)}) -- bulut tetigi VAR",
+          "repository_dispatch" in _t)
+
+# ----------------------------------------------------------------------
+# TETIK OLAY ADI SOZLESMESI: worker.js <-> is akisi
+# ----------------------------------------------------------------------
+# `repository_dispatch` yanlis `event_type` ile de 204 DONER: GitHub
+# istegi kabul eder, hicbir akis eslesmez ve HICBIR SEY KOSMAZ. Bu
+# depoda olculmus kusur ("tetik kabulu sonuc degil": 27 bosa
+# tetikleme, 4,3 saat sessiz kesinti).
+#
+# Iki dosya arasinda tip denetimi YOK -- biri yeniden adlandirilirsa
+# oteki sessizce bosa calisir. Bu iddia sozlesmeyi tutuyor.
+_worker = (KOK / "site" / "worker.js").read_text(encoding="utf-8")
+_olaylar = set(re.findall(r'event_type:' + chr(32) + r'*"([a-z_-]+)"', _worker))
+dogru(f"worker.js en az iki olay adi gonderiyor ({sorted(_olaylar)})",
+      len(_olaylar) >= 2)
+_kabul = set()
+for _p in sorted(_akislar.glob("*.yml")):
+    _rd = (tetik(cozulen.get(_p.name) or {}) or {}).get("repository_dispatch")
+    if isinstance(_rd, dict):
+        _kabul |= set(_rd.get("types") or [])
+for _o in sorted(_olaylar):
+    dogru(f"worker.js'in gonderdigi '{_o}' olayini bir akis KABUL EDIYOR",
+          _o in _kabul)
+for _o in sorted(_kabul):
+    dogru(f"akisin kabul ettigi '{_o}' olayini worker.js GONDERIYOR",
+          _o in _olaylar)
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)
