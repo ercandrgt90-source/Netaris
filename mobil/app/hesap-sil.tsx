@@ -127,6 +127,19 @@ export default function HesapSil() {
           <Text style={[d.govde, { color: t.renk.yazi2 }]}>
             Bu işlem için giriş yapmış olmanız gerekiyor.
           </Text>
+          {/* CIKIS YOLU. Olculdu (2026-12-16, gercek tarayici): bu
+              ekran derin baglantiyla oturumsuz acildiginda HIC
+              dokunulabilir oge yoktu -- okur cikmaza giriyordu.
+              `senaryo-yaz.tsx` ayni durumda profile yonlendiriyor. */}
+          <Pressable
+            onPress={() => router.replace("/profil")}
+            accessibilityRole="button"
+            style={[d.dugme, { backgroundColor: t.renk.vurgu }]}
+          >
+            <Text style={{ color: t.renk.ustYazi, fontWeight: "700" }}>
+              Giriş için profile git
+            </Text>
+          </Pressable>
         </View>
       </>
     );

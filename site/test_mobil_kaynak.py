@@ -48,6 +48,7 @@ CI'da Node kurulu ("Node kur" adimi).
 from __future__ import annotations
 
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -86,7 +87,127 @@ def main() -> int:
     # bekleyerek kapatilmisti. Ayni desen burada.
     #
     # Agac KOPYALANIP bozuluyor; gercek kaynak hic degismiyor.
+    if _yer_tutucu_kodlar_kapsaniyor_mu():
+        return 1
+    if _varlik_turleri_etiketli_mi():
+        return 1
     return _kapi_gercekten_eliyor_mu(dugum)
+
+
+def _varlik_turleri_etiketli_mi() -> int:
+    """`graf_tohum.VARLIKLAR`daki her turun uygulamada etiketi var mi.
+
+    OLCULDU (2026-12-16, gercek tarayici): varlik detayi "ulke" yaziyordu;
+    liste ekrani 11 turun 6'sini ham basiyordu. Tablo elle tutuluyor ve
+    tohuma yeni tur eklendiginde sessizce eskiyordu.
+
+    Olcut TOHUMUN KENDISI -- yerel cikti degil (cikti bayat ya da hic
+    olmayabilir; CI'da sinamalar uretimden once kosuyor).
+    """
+    sys.path.insert(0, str(KOK / "haber_botu"))
+    from analiz import graf_tohum  # noqa: E402
+    turler = {v[1] for v in graf_tohum.VARLIKLAR}
+    kaynak = (KOK / "mobil" / "src" / "varlik-tur.ts").read_text(
+        encoding="utf-8")
+    m = re.search(r"TUR_ADI[^=]*=\s*\{([^}]*)\}", kaynak)
+    if not m:
+        print("DUSTU  mobil/src/varlik-tur.ts icinde TUR_ADI bulunamadi")
+        return 1
+    tablo = set(re.findall(r"^\s*(\w+)\s*:", m.group(1), re.M))
+    if len(turler) < 5:
+        print(f"DUSTU  tohumdan tur okunamadi: {sorted(turler)}")
+        return 1
+    eksik = sorted(turler - tablo)
+    if eksik:
+        print("DUSTU  varlik turu etiketsiz (uygulamada ham anahtar "
+              f"gorunur): {', '.join(eksik)}")
+        return 1
+    # HAM BASAN EKRAN KALMADI MI: `Etiket metin={...tur}` turAdi'sz.
+    ham = []
+    for p in (KOK / "mobil" / "app").rglob("*.tsx"):
+        for s in p.read_text(encoding="utf-8").splitlines():
+            if re.search(r"Etiket metin=\{[\w.!?]*\.tur\}", s):
+                ham.append(p.relative_to(KOK).as_posix())
+    if ham:
+        print(f"DUSTU  turAdi'sz tur etiketi: {', '.join(sorted(set(ham)))}")
+        return 1
+    print(f"gecti  varlik turleri etiketli ({len(turler)} tur)")
+
+    # BAG TURLERI: uygulamanin tablosu SITENIN SABLONUYLA birebir ayni.
+    # Iki tablo var ve bu depoda ayrisan iki tablo birkac kez yasandi;
+    # karar sablonda, uygulama onu tasiyor.
+    sablon = (KOK / "site" / "sablonlar" / "varlik.html").read_text(
+        encoding="utf-8")
+    ms = re.search(r"set tur_ad = \{(.*?)\}", sablon, re.S)
+    mb = re.search(r"BAG_TUR_ADI[^=]*=\s*\{([^}]*)\}", kaynak)
+    if not ms or not mb:
+        print("DUSTU  bag turu tablosu bulunamadi (sablon ya da uygulama)")
+        return 1
+    s_tablo = dict(re.findall(r'"(\w+)":\s*"([^"]+)"', ms.group(1)))
+    u_tablo = dict(re.findall(r'^\s*(\w+):\s*"([^"]+)"', mb.group(1), re.M))
+    if s_tablo != u_tablo:
+        fark = sorted(set(s_tablo.items()) ^ set(u_tablo.items()))
+        print(f"DUSTU  bag turu tablosu sitenin sablonundan AYRISTI: {fark}")
+        return 1
+    bag_turleri = {b[2] for b in graf_tohum.BAGLAR}
+    eksik = sorted(bag_turleri - set(u_tablo))
+    if eksik:
+        print(f"DUSTU  bag turu etiketsiz: {', '.join(eksik)}")
+        return 1
+    if "{b.tur}" in (KOK / "mobil" / "app" / "varlik" / "[kod].tsx").read_text(
+            encoding="utf-8"):
+        print("DUSTU  varlik detayi bag turunu HAM basiyor ({b.tur})")
+        return 1
+    print(f"gecti  bag turleri sablonla ayni ({len(u_tablo)} tur)")
+    return 0
+
+
+#: Ureticinin SABIT yazdigi kod: `kod="OLAY"` ya da `kod: str = "MAKRO"`.
+_SABIT_KOD = re.compile(r'\bkod(?:\s*:\s*str)?\s*=\s*"([A-Z]+)"')
+_UYG_LISTE = re.compile(r"YER_TUTUCU_KODLAR\s*=\s*\[([^\]]*)\]")
+
+
+def _yer_tutucu_kodlar_kapsaniyor_mu() -> int:
+    """Uygulamanin yer tutucu listesi ureticilerin SABIT kodlarini kapsiyor mu.
+
+    OLCULDU (2026-12-16, gercek tarayici): analiz ekrani olay
+    analizlerinde "Piyasa tepkisi: ... (OLAY) · 2026-12-16" yaziyordu.
+    Uygulamanin listesi MAKRO ve YORUM'u biliyordu; `uret_olay.py`
+    "OLAY", `uret_uye_yazi.py` "UYE" yaziyordu. Liste elle tutuldugu
+    icin her yeni uretec onu sessizce eskitiyordu.
+
+    Olcut KAYNAKTAN turetiliyor: `haber_botu` altindaki sinama disi her
+    dosyada sabit bir kod atamasi. Yeni bir uretec sabit kod yazarsa
+    bu sinama kirmizi yanar.
+    """
+    kodlar = {}
+    for p in sorted((KOK / "haber_botu").rglob("*.py")):
+        if p.name.startswith("test_"):
+            continue
+        for m in _SABIT_KOD.finditer(p.read_text(encoding="utf-8")):
+            kodlar.setdefault(m.group(1), p.relative_to(KOK).as_posix())
+    ekran = (KOK / "mobil" / "app" / "analiz" / "[slug].tsx").read_text(
+        encoding="utf-8")
+    m = _UYG_LISTE.search(ekran)
+    if not m:
+        print("DUSTU  analiz ekraninda YER_TUTUCU_KODLAR bulunamadi")
+        return 1
+    liste = set(re.findall(r'"([A-Z]+)"', m.group(1)))
+    # TURETMENIN KENDISI DE SINANIYOR: tarama hic kod bulamazsa kural
+    # bos kume uzerinde gecerdi.
+    if not {"OLAY", "MAKRO"} <= set(kodlar):
+        print(f"DUSTU  uretec taramasi bilinen kodlari bulamadi: {sorted(kodlar)}")
+        return 1
+    eksik = {k: y for k, y in kodlar.items() if k not in liste}
+    if eksik:
+        print("DUSTU  uygulamanin yer tutucu listesinde eksik kod "
+              "(alt satirda parantez icinde gorunur):")
+        for k, y in sorted(eksik.items()):
+            print(f"         {k}  <- {y}")
+        return 1
+    print(f"gecti  yer tutucu kodlar kapsaniyor ({len(kodlar)}: "
+          f"{', '.join(sorted(kodlar))})")
+    return 0
 
 
 #: Bozma senaryolari: (ad, eski, yeni). Her biri AYRI bir kurali

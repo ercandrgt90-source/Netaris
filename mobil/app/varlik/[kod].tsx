@@ -26,6 +26,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as api from "../../src/api";
 import { Durum, Etiket, tarihTR } from "../../src/bilesen";
 import { useTema, yonRengi } from "../../src/tema";
+import { bagTurAdi, turAdi } from "../../src/varlik-tur";
 import { useVeri } from "../../src/veri";
 
 const DAYANAK_ADI: Record<string, string> = {
@@ -105,7 +106,7 @@ export default function VarlikDetayi() {
             </View>
 
             <View style={d.satir}>
-              {v.veri.tur ? <Etiket metin={v.veri.tur} /> : null}
+              {v.veri.tur ? <Etiket metin={turAdi(v.veri.tur)} /> : null}
               <Text style={[d.ufak, { color: t.renk.notr }]}>
                 Arşivde {v.veri.haber_sayisi} haber
               </Text>
@@ -207,7 +208,7 @@ export default function VarlikDetayi() {
                         {bu ? v.veri!.ad : oteki}
                         <Text style={{ color: t.renk.vurgu }}>
                           {" "}
-                          → {b.tur}{" "}
+                          → {bagTurAdi(b.tur)}{" "}
                         </Text>
                         {bu ? oteki : v.veri!.ad}
                       </Text>

@@ -28,18 +28,9 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as api from "../src/api";
 import { BayatUyarisi, Durum, Etiket } from "../src/bilesen";
 import { useTema, yonRengi } from "../src/tema";
+import { turAdi } from "../src/varlik-tur";
 import { useVeri } from "../src/veri";
 
-/** Tür kodunu okunabilir etikete çevirir. */
-const TUR_ADI: Record<string, string> = {
-  gosterge: "Gösterge",
-  emtia: "Emtia",
-  kurum: "Kurum",
-  ulke: "Ülke",
-  piyasa: "Piyasa",
-  kripto: "Kripto",
-  doviz: "Döviz",
-};
 
 /**
  * Türkçe arama için diakritik sadeleştirme.
@@ -128,7 +119,7 @@ export default function Varliklar() {
                 <Text style={[d.ad, { color: t.renk.yazi }]}>{item.ad}</Text>
                 <View style={d.ufakSatir}>
                   {item.tur ? (
-                    <Etiket metin={TUR_ADI[item.tur] || item.tur} />
+                    <Etiket metin={turAdi(item.tur)} />
                   ) : null}
                   <Text style={[d.ufak, { color: t.renk.notr }]}>
                     {item.haber_sayisi} haber
