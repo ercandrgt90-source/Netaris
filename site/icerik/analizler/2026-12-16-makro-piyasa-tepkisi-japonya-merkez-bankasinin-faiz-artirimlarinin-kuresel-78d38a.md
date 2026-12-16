@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-japonya-merkez-bankasinin-faiz-artirimlarinin-kuresel-78d38a-2026-12-16
 baslik: Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%1,06 geriledi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde -%1,33 geriledi.
 sirket: Piyasa tepkisi: Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor
 kod: OLAY
 donem: 2026-12-16
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: AA.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,24 (son 3662,13).
-- **Bitcoin** 1 saat içinde geriledi: -%1,06 (son 44041,30).
+- **Altın** 1 saat içinde geriledi: -%0,16 (son 3660,02).
+- **Bitcoin** 1 saat içinde geriledi: -%1,33 (son 43802,10).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
