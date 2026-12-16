@@ -1,63 +1,61 @@
 {
-  "guncelleme": "2026-12-15",
+  "guncelleme": "2026-12-16",
   "kaynak": "FRED (St. Louis Fed)",
   "kalemler": [
     {
       "kod": "TCMB_USDTRY",
       "ad": "USD/TRY",
-      "deger": "51,26",
+      "deger": "51,28",
       "fark": "+%0,05",
       "yon": "artis",
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-16",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
       "kod": "TCMB_EURTRY",
       "ad": "EUR/TRY",
-      "deger": "55,03",
-      "fark": "-%0,22",
+      "deger": "54,98",
+      "fark": "-%0,08",
       "yon": "azalis",
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-16",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
       "kod": "ECB_EURUSD",
       "ad": "EUR/USD",
       "deger": "1,07",
-      "fark": "-%0,20",
+      "fark": "-%0,27",
       "yon": "azalis",
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-16",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
       "kod": "DCOILBRENTEU",
       "ad": "BRENT",
-      "deger": "101,36",
-      "fark": "+%6,48",
-      "yon": "artis",
-      "tarih": "2026-12-08",
+      "deger": "83,33",
+      "fark": "-%1,13",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DCOILWTICO",
       "ad": "WTI",
-      "deger": "84,21",
-      "fark": "+%0,75",
-      "yon": "artis",
-      "tarih": "2026-12-08",
+      "deger": "77,73",
+      "fark": "-%1,84",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DFF",
@@ -123,26 +121,24 @@
         {
           "kod": "DCOILBRENTEU",
           "ad": "Brent",
-          "deger": "101,36",
-          "fark": "+%6,48",
-          "yon": "artis",
-          "tarih": "2026-12-08",
+          "deger": "83,33",
+          "fark": "-%1,13",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
-          "deger": "84,21",
-          "fark": "+%0,75",
-          "yon": "artis",
-          "tarih": "2026-12-08",
+          "deger": "77,73",
+          "fark": "-%1,84",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+          "gun": 1,
+          "bayat": false
         }
       ]
     },
@@ -214,11 +210,11 @@
           "kod": "ECB_EURUSD",
           "ad": "EUR/USD",
           "deger": "1,07",
-          "fark": "-%0,20",
+          "fark": "-%0,27",
           "yon": "azalis",
-          "tarih": "2026-12-15",
+          "tarih": "2026-12-16",
           "birim": "TL",
-          "gun": 1,
+          "gun": 0,
           "bayat": false
         }
       ]
