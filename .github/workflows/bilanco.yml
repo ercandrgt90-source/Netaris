@@ -633,8 +633,37 @@ jobs:
         continue-on-error: true
         run: python haber_botu/kumulatif_temizle.py --celiski
 
+      # SITE EN TAZE VERITABANIYLA KURULUYOR.
+      #
+      # Bu akis BUTUN siteyi kurup dagitiyor ama `netaris.db`yi
+      # yazmiyor (yukarida, geri yazma adiminda gerekcesi var) --
+      # checkout anindaki surumu okuyordu. Ana otomasyon ayri bir
+      # es zamanlilik grubunda; arada veri yazip DAGITTIYSA bu kosu
+      # onun ustune ESKI veriyle kurulmus siteyi dagitiyordu.
+      #
+      # Olculdu (2026-12-16): otomasyon 21:06'da graf bagini
+      # duzeltti (Fed baskani Warsh) ve dagitti; bu akis 21:20'de
+      # 20:30 tarihli veritabaniyla basladi, 21:22'de dagitti ve
+      # canli sayfa yeniden "Jerome Powell -> Fed baskani" yazdi.
+      # Ayni pencerede yayimlanan HABERLER de sayfadan kalkiyordu.
+      #
+      # Bu akisin veritabanina yazdigi tek sey `ai_ret` (kalici kaydi
+      # `bilanco_ai_ret.json`) ve `insa.py` onu okumuyor; degistirmek
+      # bu kosudan bir sey kaybettirmiyor. Geri yazma adimi
+      # `netaris.db`yi sahnelemiyor, yani degisen dosya depoya gitmez.
+      # Alinamazsa checkout surumuyle kurulur -- dagitimi durdurmak
+      # eski veriden kotu.
       - name: Siteyi kur ve denetle
         run: |
+          if git fetch --quiet origin "${GITHUB_REF_NAME}" \
+             && git show "origin/${GITHUB_REF_NAME}:haber_botu/netaris.db" \
+                  > "${RUNNER_TEMP}/netaris.db" \
+             && [ -s "${RUNNER_TEMP}/netaris.db" ]; then
+            mv "${RUNNER_TEMP}/netaris.db" haber_botu/netaris.db
+            echo "veritabani: origin/${GITHUB_REF_NAME} ($(git rev-parse --short "origin/${GITHUB_REF_NAME}"))"
+          else
+            echo "::warning::taze veritabani alinamadi; checkout surumuyle kuruluyor"
+          fi
           python site/insa.py
           python haber_botu/denetim.py
 

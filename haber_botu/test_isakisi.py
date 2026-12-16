@@ -1468,5 +1468,23 @@ for _o in sorted(_kabul):
     dogru(f"akisin kabul ettigi '{_o}' olayini worker.js GONDERIYOR",
           _o in _olaylar)
 
+# BILANCO AKISI SITEYI EN TAZE VERITABANIYLA KURUYOR. Olculdu
+# (2026-12-16): checkout anindaki veritabaniyla kurup dagitti ve ana
+# otomasyonun az once dagittigi graf duzeltmesini canlidan geri aldi.
+# Ölçüt SIRA: tazeleme `insa.py`den ONCE ayni adimda olmali.
+_bil_adim = [a for is_ in ((cozulen.get("bilanco.yml") or {}).get("jobs")
+                           or {}).values()
+             for a in (is_.get("steps") or [])]
+# `_kod` dosyanin ilerisinde baska bir degiskenle eziliyor; aciklama
+# satirlari burada ayiklaniyor.
+_kur = ["\n".join(x for x in (a.get("run") or "").splitlines()
+                  if not x.lstrip().startswith("#"))
+        for a in _bil_adim if "site/insa.py" in (a.get("run") or "")]
+dogru(f"bilanco.yml siteyi kuruyor ({len(_kur)})", len(_kur) >= 1)
+for _r in _kur:
+    _i = _r.find(":haber_botu/netaris.db")
+    dogru("bilanco.yml insa'dan ONCE origin'deki veritabanini aliyor",
+          0 <= _i < _r.find("site/insa.py"))
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)
