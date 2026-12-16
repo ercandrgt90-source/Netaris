@@ -122,6 +122,20 @@ class Yayin:
     #: karistirilmiyor.
     onceki: str = ""
     kaynak: str = ""
+    #: Konsensus, BIZIM DEPOMUZDAKI seriyle AYNI OLCUYU mu veriyor.
+    #
+    # OLCULDU (2026-12-16): takvim "ABD ÜFE -- beklenti −%0,1, önceki
+    # %0,3, AÇIKLANAN 5.744303361711701 %" yaziyordu. Beklenti ve onceki
+    # FF'nin AYLIK degisimi ("PPI m/m"); "aciklanan" depodaki PPIFIS,
+    # yani YILLIK degisim. Iki farkli buyukluk ayni kutuda kiyaslaniyordu.
+    # Depo hicbir seriyi aylik/ceyreklik degisim olarak tutmuyor; bu
+    # yuzden basligi "m/m" ya da "q/q" olan konsensusun yaninda depodaki
+    # deger "gerceklesen" diye BASILMIYOR (`takvim_gerceklesen`).
+    #
+    # TURETILIYOR, ELLE YAZILMIYOR: olcu kaynagin KENDI basligindan
+    # okunuyor (`_kiyaslanabilir`). Elle tutulan bir tablo, eslemeye
+    # yeni bir olay eklendiginde sessizce eskirdi.
+    kiyas: bool = True
 
     @property
     def yerel(self) -> datetime:
@@ -406,8 +420,18 @@ def ff_cek(c: httpx.Client) -> list[Yayin]:
         d = ad.lower()
         kod = tr = ""
         onem = FF_ETKI.get(_ff_alan(blok, "impact"), 1)
+        # BASLIK KALIPLA BASLAMALI -- ICERMESI YETMEZ.
+        #
+        # OLCULDU (2026-12-16, gercek onbellek): `kalip in d` ile
+        # "Core PPI m/m" -> "ppi m/m" -> "ABD ÜFE (nihai talep)" ve
+        # "Core Retail Sales m/m" -> "retail sales" -> "ABD perakende
+        # satışlar" diye etiketleniyordu. Ayni mantikla "ADP Non-Farm
+        # Employment Change" listede once duran "non-farm employment
+        # change"e takilip "ABD Tarım Dışı İstihdam" olurdu. Ustelik
+        # beklentiler `(kod, gun)` anahtariyla birlesiyor: manset UFE
+        # kaydi cekirdek UFE'nin konsensusunu alabiliyordu.
         for u, kalip, k, t, o in FF_ESLEME:
-            if u == ulke and kalip in d:
+            if u == ulke and d.startswith(kalip):
                 kod, tr, onem = k, t, o
                 break
         if not tr:
@@ -427,8 +451,23 @@ def ff_cek(c: httpx.Client) -> list[Yayin]:
             beklenti=_ff_alan(blok, "forecast"),
             onceki=_ff_alan(blok, "previous"),
             kaynak="ForexFactory",
+            kiyas=_kiyaslanabilir(ad),
         ))
     return cikti
+
+
+#: Donem-donem DEGISIM bildiren baslik eki. Depo bu olcude seri tutmuyor
+#: (sunum: "yillik" | "degisim" (mutlak) | "seviye").
+_DONEM_DEGISIMI = re.compile(r"\b(m/m|q/q)\b", re.I)
+
+
+def _kiyaslanabilir(baslik: str) -> bool:
+    """Bu konsensusun yanina depodaki deger "gerceklesen" diye konabilir mi.
+
+    "PPI m/m" -> False (konsensus aylik, depo yillik).
+    "CPI y/y", "Unemployment Rate", "Non-Farm Employment Change" -> True.
+    """
+    return not _DONEM_DEGISIMI.search(baslik or "")
 
 
 def _ff_an(tarih: str, saat: str) -> datetime | None:
@@ -525,7 +564,27 @@ def cek(gun: int = 21) -> list[Yayin]:
             hepsi.extend(p)
 
     hepsi.extend(yerli_uret(simdi.astimezone(_TR)))
+    hepsi = birlestir(hepsi)
 
+    # GECMIS ELENIYOR: "bugun ne var" bolumune dun aciklanmis bir veri
+    # koymak, bolumun tek isini -- ileriye bakmayi -- bozar.
+    # GERIYE DONUK PENCERE.
+    #
+    # Once yalnizca GELECEK yayinlar kaliyordu (`simdi <= y.an`).
+    # Sonuc: bir veri aciklandigi anda takvimden DUSUYORDU ve okur
+    # "ne cikti" sorusunun cevabini takvimde bulamiyordu.
+    #
+    # Takvimin isi yalnizca "ne zaman aciklanacak" degil, "aciklandi
+    # mi, ne cikti" da. Uc gun geriye bakiliyor: daha uzun bir
+    # pencere ana sayfayi arsive cevirir.
+    geri = simdi - timedelta(days=GERI_GUN)
+    yakin = [y for y in hepsi if geri <= y.an <= son]
+    yakin.sort(key=lambda y: y.an)
+    return yakin
+
+
+def birlestir(hepsi: list[Yayin]) -> list[Yayin]:
+    """Ayni olayin kaynaklarini birlestirir (`cek`ten ayrildi: sinanabilsin)."""
     # BEKLENTI BIRLESTIRME.
     #
     # BLS ve Fed takvimi YETKILI kaynak (tarih ve saat onlarin), ama
@@ -549,28 +608,15 @@ def cek(gun: int = 21) -> list[Yayin]:
         b = beklentiler.get(anahtar) if anahtar else None
         if b is not None and b is not y:
             # Yetkili kaynagin zamani + FF'nin beklentisi.
+            # `kiyas` DE TASINIYOR: konsensus FF'den geliyorsa olcusu
+            # de FF'nin. Tasinmasaydi BLS kaydinin varsayilani (True)
+            # kalir ve aylik konsensusun yanina yillik deger basilirdi.
             y = replace(y, beklenti=b.beklenti, onceki=b.onceki,
-                        kaynak=b.kaynak)
+                        kaynak=b.kaynak, kiyas=b.kiyas)
         if anahtar:
             gorulen.add(anahtar)
         birlesik.append(y)
-    hepsi = birlesik
-
-    # GECMIS ELENIYOR: "bugun ne var" bolumune dun aciklanmis bir veri
-    # koymak, bolumun tek isini -- ileriye bakmayi -- bozar.
-    # GERIYE DONUK PENCERE.
-    #
-    # Once yalnizca GELECEK yayinlar kaliyordu (`simdi <= y.an`).
-    # Sonuc: bir veri aciklandigi anda takvimden DUSUYORDU ve okur
-    # "ne cikti" sorusunun cevabini takvimde bulamiyordu.
-    #
-    # Takvimin isi yalnizca "ne zaman aciklanacak" degil, "aciklandi
-    # mi, ne cikti" da. Uc gun geriye bakiliyor: daha uzun bir
-    # pencere ana sayfayi arsive cevirir.
-    geri = simdi - timedelta(days=GERI_GUN)
-    yakin = [y for y in hepsi if geri <= y.an <= son]
-    yakin.sort(key=lambda y: y.an)
-    return yakin
+    return birlesik
 
 
 def replace_yayin(y: Yayin, **degisiklik) -> Yayin:

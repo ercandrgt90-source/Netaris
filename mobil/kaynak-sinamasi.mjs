@@ -297,6 +297,22 @@ dogru("kivilcim SECILI kalemden cizilyor",
 dogru("kutu basligi SECILI kalemin adini yaziyor",
   /seciliAd\.toLocaleUpperCase/.test(bilEkran));
 
+// TAKVIM GERCEKLESENI HAM BASILMIYOR. Olculdu (2026-12-16, gercek
+// tarayici): "AÇIKLANAN 5.744303361711701 %" ve "2026-11-01". Metin
+// beslemeden (`gerceklesen.metin`, sitenin `olcum` suzgeci) geliyor.
+{
+  // `KOK`, `import.meta.dirname` DEGIL: mutasyon kapisi agacin bozulmus
+  // KOPYASINI `--kok` ile veriyor. Ilk yazimda gercek dizine bakildi ve
+  // kapi "ELEMEDI" dedi -- kural bozmaya kordu.
+  const _tk = fs.readFileSync(path.join(KOK, "app", "takvim.tsx"), "utf8");
+  dogru("takvim gerceklesen degeri HAM basmiyor",
+    !/\{o\.gerceklesen\.deger\b/.test(_tk));
+  dogru("takvim gerceklesen metnini beslemeden basiyor",
+    /o\.gerceklesen\.metin/.test(_tk));
+  dogru("takvim donemi ISO basmiyor",
+    !/\{o\.gerceklesen\.donem\}/.test(_tk));
+}
+
 // BOS DONEM KIVILCIMDA YERINI KORUYOR. Olculdu (2026-12-16, gercek
 // tarayici): bos donem diziden ATILIYORDU; ATLAS'ta FAVÖK son
 // ceyrekte bos, cubuklar sikisti ve VURGU tablonun "—" yazdigi son

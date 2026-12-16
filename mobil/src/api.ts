@@ -138,7 +138,16 @@ export type TakvimOgesi = {
    * olmayan bir konsensüs uydurmak olur.
    */
   esik_kaynak?: string;
-  gerceklesen?: { deger: number | null; donem: string; birim: string };
+  gerceklesen?: {
+    deger: number | null;
+    donem: string;
+    birim: string;
+    /** Okunur metin, sitenin `olcum` suzgecinden ("%4,00", "193 bin
+     *  kişi"). ISTEGE BAGLI: eski beslemede yok (surum kaymasi). */
+    metin?: string;
+    /** "Kasım 2026" ya da "5 Aralık 2026". Istege bagli. */
+    donem_metin?: string;
+  };
   surpriz?: { fark: number | null; yon: string; metin: string };
 };
 

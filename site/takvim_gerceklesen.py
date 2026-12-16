@@ -159,6 +159,16 @@ def kutuya_ekle(kutu: dict, b=None) -> dict:
     an_metin = kutu.get("an")
     if not kod or not an_metin:
         return kutu
+    # OLCU UYUSMUYORSA GERCEKLESEN YOK.
+    #
+    # OLCULDU (2026-12-16): "ABD ÜFE -- beklenti −%0,1, önceki %0,3,
+    # AÇIKLANAN 5.744303361711701 %". Konsensus AYLIK degisim (FF
+    # "PPI m/m"), depodaki PPIFIS YILLIK. Ayni kutuda iki farkli
+    # buyukluk; okur "ÜFE %5,74 geldi, beklenti −%0,1" diye okur.
+    # "Henuz bizde yok" yanlis bir sayidan iyidir. Bayrak yoksa
+    # (eski cagiran) davranis degismiyor.
+    if kutu.get("kiyas") is False:
+        return kutu
     try:
         an = _dt.datetime.fromisoformat(an_metin)
     except ValueError:

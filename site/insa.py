@@ -5516,8 +5516,18 @@ def _tepkiler(b, tur: str) -> list[tuple[str, float]]:
     except Exception:
         return []
     # NULL degisim ATLANIYOR. Olcum tamamlanmamis bir tepki kaydi var
-    # (fiyat cekilememis) ve `None * 100` butun bolumu dusuruyordu.
-    return [(x[0], x[1] * 100.0) for x in r if x[1] is not None]
+    # (fiyat cekilememis) ve `None` butun bolumu dusuruyordu.
+    #
+    # DEGER ZATEN YUZDE -- IKINCI KEZ 100 ILE CARPILMIYOR.
+    #
+    # OLCULDU (2026-12-16): takvim "Geçmiş benzer açıklamalarda BTC
+    # ortalama %33,52 hareket etti" yaziyordu. Uretici
+    # (`emtia.degisim`) `(son - baz) / baz * 100` donduruyor; depoda
+    # BTC'nin 1 saatlik ortalama mutlak tepkisi 0,335, en buyugu 2,29
+    # -- yani yuzde. Burada `* 100` daha vardi ve sayi 100 kat
+    # buyuyordu: gercekte %0,34. `site/test_takvim_tepki.py` ureticinin
+    # birimiyle tuketicinin birimini AYNI ornek uzerinde karsilastiriyor.
+    return [(x[0], float(x[1])) for x in r if x[1] is not None]
 
 
 #: Seri kodu -> (konu, olay turu). Beklenti kutusunun hangi mekanizmayi
@@ -5555,33 +5565,69 @@ def beklenti_yaz(b, yayinlar) -> int:
         try:
             n += b.execute(
                 "INSERT INTO yayin_beklenti"
-                " (kod, an, beklenti, onceki, kaynak, kayit_ani)"
-                " VALUES (?,?,?,?,?,?)"
+                " (kod, an, beklenti, onceki, kaynak, kayit_ani, kiyas)"
+                " VALUES (?,?,?,?,?,?,?)"
                 " ON CONFLICT(kod, an) DO UPDATE SET"
                 "   beklenti=excluded.beklenti, onceki=excluded.onceki,"
-                "   kayit_ani=excluded.kayit_ani",
+                "   kayit_ani=excluded.kayit_ani, kiyas=excluded.kiyas",
                 (y.kod, y.an.isoformat(), y.beklenti, y.onceki, y.kaynak,
-                 datetime.now(timezone.utc).isoformat(timespec="seconds")),
+                 datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                 1 if getattr(y, "kiyas", False) else 0),
             ).rowcount
         except Exception:
             continue
     return n
 
 
-def beklenti_oku(b, kod: str, an) -> tuple[str, str, str]:
-    """Depodaki konsensus: (beklenti, onceki, kaynak). Yoksa uc bos.
+_AY_ADI = ("Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
+           "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık")
+
+
+def _gerceklesen_metni(kutu: dict) -> dict:
+    """Gerceklesen degere OKUNUR metin ekler -- sitenin `olcum` suzgeciyle.
+
+    OLCULDU (2026-12-16, uygulama gercek tarayicida): takvim
+    "5.744303361711701 %" ve "2026-11-01" basiyordu. Besleme ham sayiyi
+    tasiyor, uygulama oldugu gibi basiyordu. Site ayni degeri
+    `olcum_bicimi` ile yaziyor; `metin` AYNI islevden geliyor, yani site
+    ile uygulama ayni sayiyi ayni bicimde gosteriyor (ikinci
+    bicimlendirici yok -- `takvim_gerceklesen` basindaki gerekce).
+
+    Donem: ayin ilk gunu -> "Kasım 2026" (aylik seri); baska gun ->
+    "5 Aralık 2026" (haftalik seri, hafta sonu tarihi).
+    """
+    g = kutu.get("gerceklesen")
+    if not isinstance(g, dict) or g.get("deger") is None:
+        return kutu
+    g["metin"] = olcum_bicimi(g["deger"], g.get("birim") or "")
+    try:
+        y, a, gun = (int(x) for x in str(g.get("donem", ""))[:10].split("-"))
+        g["donem_metin"] = (f"{_AY_ADI[a - 1]} {y}" if gun == 1
+                            else f"{gun} {_AY_ADI[a - 1]} {y}")
+    except (ValueError, IndexError):
+        g["donem_metin"] = ""
+    return kutu
+
+
+def beklenti_oku(b, kod: str, an) -> tuple[str, str, str, bool]:
+    """Depodaki konsensus: (beklenti, onceki, kaynak, kiyas). Yoksa bos.
 
     GUN esleSmesi kullaniliyor, tam an degil: kaynak saati bir dakika
     kaydirdiginda kayit bulunamaz olurdu.
+
+    `kiyas` NULL (eski kayit) ise False: olcusu BILINMEYEN konsensusun
+    yanina depodaki deger "gerceklesen" diye konmaz -- bkz.
+    `yayin_takvimi.Yayin.kiyas`.
     """
     try:
         r = b.execute(
-            "SELECT beklenti, onceki, kaynak FROM yayin_beklenti"
+            "SELECT beklenti, onceki, kaynak, kiyas FROM yayin_beklenti"
             " WHERE kod=? AND substr(an,1,10)=? LIMIT 1",
             (kod, an.date().isoformat())).fetchone()
     except Exception:
-        return "", "", ""
-    return (r[0] or "", r[1] or "", r[2] or "") if r else ("", "", "")
+        return "", "", "", False
+    return ((r[0] or "", r[1] or "", r[2] or "", r[3] == 1) if r
+            else ("", "", "", False))
 
 
 def takvim_kutulari() -> list[dict]:
@@ -5626,9 +5672,10 @@ def takvim_kutulari() -> list[dict]:
         # Bayat bir konsensus, konsensus olmamasindan iyidir ve rakamlar
         # gun icinde nadiren degisiyor.
         if b is not None and y.kod and not y.beklenti:
-            bk, on, kyn = beklenti_oku(b, y.kod, y.an)
+            bk, on, kyn, kys = beklenti_oku(b, y.kod, y.an)
             if bk:
-                y = _yt.replace_yayin(y, beklenti=bk, onceki=on, kaynak=kyn)
+                y = _yt.replace_yayin(y, beklenti=bk, onceki=on, kaynak=kyn,
+                                      kiyas=kys)
         kutu = {
             "ad": y.ad, "ulke": y.ulke, "onem": y.onem, "kesin": y.kesin,
             "an": y.an.isoformat(), "yerel": y.yerel,
@@ -5640,9 +5687,13 @@ def takvim_kutulari() -> list[dict]:
             "kaynak": y.kaynak,
             # Seri kodu: haber brifingi bu alanla eslesiyor.
             "seri": y.kod,
+            # Konsensus depodaki seriyle ayni olcude mi. False ise
+            # `kutuya_ekle` "gerceklesen" BASMIYOR (aylik konsensusun
+            # yanina yillik deger -- olculdu 2026-12-16).
+            "kiyas": getattr(y, "kiyas", True),
         }
         if b is None or not y.kod or _beklenti is None:
-            return takvim_gerceklesen.kutuya_ekle(kutu, b)
+            return _gerceklesen_metni(takvim_gerceklesen.kutuya_ekle(kutu, b))
         # HATA YUTULMUYOR. Ilk yazimda bu blok sessizce bosa dusuyordu
         # ve butun beklenti kutulari yoktu; sebebi ancak elle deneyince
         # goruldu. Tek kalem coktugunde takvimin tamami dusmesin diye
@@ -5682,7 +5733,7 @@ def takvim_kutulari() -> list[dict]:
             print(f"  takvim: {y.kod} beklenti kutusu kurulamadi: {e}")
         # ACIKLANDI MI, NE CIKTI. Beklenti kutusu kurulduktan SONRA
         # cagriliyor: surpriz esigi oradan okunuyor.
-        return takvim_gerceklesen.kutuya_ekle(kutu, b)
+        return _gerceklesen_metni(takvim_gerceklesen.kutuya_ekle(kutu, b))
 
     # `baglan()` BIR BAGLAM YONETICISI, baglantinin kendisi degil.
     #

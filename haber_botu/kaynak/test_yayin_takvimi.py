@@ -166,6 +166,74 @@ es("FF dakikasi", _n.yerel.minute, 30)
 dogru("Kanada verisi ABD serisine baglanmiyor",
       all(x.ulke != "ABD" or x.kod != "UNRATE" for x in _ff))
 
+# --------------------------------------------------------------------
+# ESLEME ONEKLE, ICERMEYLE DEGIL -- VE OLCU BASLIKTAN.
+#
+# OLCULDU (2026-12-16, gercek FF onbellegi): `kalip in baslik` ile
+# "Core PPI m/m" -> "ABD ÜFE (nihai talep)", "Core Retail Sales m/m" ->
+# "ABD perakende satışlar" oluyordu; "ADP Non-Farm Employment Change"
+# ayni mantikla "ABD Tarım Dışı İstihdam" olurdu. Ayrica takvim
+# "beklenti −%0,1 (aylik) / AÇIKLANAN 5,74 (yillik)" yaziyordu.
+# Basliklar ONBELLEKTEKI gercek basliklar.
+# --------------------------------------------------------------------
+def _olay(baslik, ulke="USD", gun="12-15-2026", tahmin="0.2%"):
+    return (f"<event><title>{baslik}</title><country>{ulke}</country>"
+            f"<date><![CDATA[{gun}]]></date><time><![CDATA[1:30pm]]></time>"
+            f"<impact><![CDATA[High]]></impact>"
+            f"<forecast><![CDATA[{tahmin}]]></forecast>"
+            f"<previous><![CDATA[0.1%]]></previous></event>")
+
+
+_ORNEK2 = ("<weeklyevents>" + "".join(_olay(b) for b in (
+    "Core PPI m/m", "PPI m/m", "Core Retail Sales m/m", "Retail Sales m/m",
+    "ADP Non-Farm Employment Change", "Non-Farm Employment Change",
+    "Core CPI m/m", "CPI m/m", "CPI y/y", "Unemployment Claims"))
+    + "</weeklyevents>")
+Y._ff_indir = lambda c: _ORNEK2
+try:
+    _ff2 = {y.ad_kaynak: y for y in Y.ff_cek(_SahteIstemci())}
+finally:
+    Y._ff_indir = _eski
+
+dogru("Core PPI manset UFE'ye BAGLANMIYOR",
+      _ff2.get("Core PPI m/m") is None
+      or _ff2["Core PPI m/m"].kod != "PPIFIS")
+es("PPI m/m manset UFE'ye baglaniyor", _ff2["PPI m/m"].kod, "PPIFIS")
+dogru("Core Retail Sales perakende satislara BAGLANMIYOR",
+      _ff2.get("Core Retail Sales m/m") is None
+      or _ff2["Core Retail Sales m/m"].kod != "RSAFS")
+es("ADP kendi serisine baglaniyor",
+   _ff2["ADP Non-Farm Employment Change"].kod, "ADPMNUSNERSA")
+es("tarim disi istihdam PAYEMS", _ff2["Non-Farm Employment Change"].kod,
+   "PAYEMS")
+es("Core CPI cekirdek TUFE'ye baglaniyor", _ff2["Core CPI m/m"].kod,
+   "CPILFESL")
+es("Core CPI manset adini TASIMIYOR", _ff2["Core CPI m/m"].ad,
+   "ABD çekirdek TÜFE")
+
+# OLCU: depo hicbir seriyi aylik/ceyreklik degisim olarak tutmuyor.
+es("PPI m/m kiyaslanamaz (aylik konsensus, yillik depo)",
+   _ff2["PPI m/m"].kiyas, False)
+es("Retail Sales m/m kiyaslanamaz", _ff2["Retail Sales m/m"].kiyas, False)
+es("CPI y/y kiyaslanabilir", _ff2["CPI y/y"].kiyas, True)
+es("istihdam degisimi kiyaslanabilir",
+   _ff2["Non-Farm Employment Change"].kiyas, True)
+es("haftalik basvuru kiyaslanabilir", _ff2["Unemployment Claims"].kiyas, True)
+es("q/q de donem degisimi", Y._kiyaslanabilir("Prelim GDP q/q"), False)
+
+# BIRLESTIRME OLCUYU TASIYOR. BLS kaydi (kiyas varsayilani True) FF'nin
+# aylik konsensusunu alinca kiyas False olmali; yoksa aylik konsensusun
+# yanina yillik deger basilir.
+_an = datetime(2026, 12, 15, 13, 30, tzinfo=timezone.utc)
+_bls = Y.Yayin(kod="PPIFIS", ad="ABD ÜFE", ad_kaynak="Producer Price Index",
+               an=_an, ulke="ABD", onem=2, kesin=True)
+_b = Y.birlestir([_bls, _ff2["PPI m/m"]])
+es("birlesince tek kayit", len(_b), 1)
+es("birlesik kayit FF konsensusunu aliyor", _b[0].beklenti, "0.2%")
+es("birlesik kayit FF olcusunu TASIYOR", _b[0].kiyas, False)
+es("birlesik kaydin zamani yetkili kaynaktan", _b[0].ad_kaynak,
+   "Producer Price Index")
+
 es("saatsiz kayit cozulur",
    Y._ff_an("08-03-2026", "All Day").hour, 0)
 es("ogleden sonra saati", Y._ff_an("08-07-2026", "2:00pm").hour, 14)

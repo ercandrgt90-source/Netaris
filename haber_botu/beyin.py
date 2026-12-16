@@ -255,6 +255,10 @@ def simdi() -> str:
 #: Yeni sutun hem SEMA'ya hem buraya yazilmali.
 GOCLER = (
     ("haber", "sayfa_veri", "TEXT"),
+    # Konsensusun olcusu depodaki seriyle ayni mi (1/0). NULL = eski
+    # kayit, BILINMIYOR -> "gerceklesen" basilmaz. Bkz.
+    # `yayin_takvimi.Yayin.kiyas`.
+    ("yayin_beklenti", "kiyas", "INTEGER"),
 )
 
 

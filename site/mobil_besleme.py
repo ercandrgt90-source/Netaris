@@ -473,6 +473,11 @@ def takvim_ogesi(k: dict) -> dict | None:
             "deger": _alan(g, "deger", None),
             "donem": _dizge(_alan(g, "donem")),
             "birim": _dizge(_alan(g, "birim")),
+            # OKUNUR METIN -- sitenin `olcum` suzgecinden (insa
+            # `_gerceklesen_metni`). Olculdu (2026-12-16): uygulama
+            # ham `deger`i basiyordu: "5.744303361711701 %".
+            "metin": _dizge(_alan(g, "metin")),
+            "donem_metin": _dizge(_alan(g, "donem_metin")),
         }
 
     # SURPRIZ YALNIZCA GERCEK KONSENSUS VARKEN.

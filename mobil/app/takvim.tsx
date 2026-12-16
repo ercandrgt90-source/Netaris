@@ -33,6 +33,14 @@ import { BayatUyarisi, Durum, Etiket, tarihTR } from "../src/bilesen";
 import { useTema } from "../src/tema";
 import { useVeri } from "../src/veri";
 
+/** Eski beslemede `metin` yokken: ham kayan noktayi degil, en cok iki
+ *  ondalikli Turkce sayiyi yazar. Asil bicim beslemede. */
+function gerceklesenYedek(g: { deger: number | null; birim: string }): string {
+  if (g.deger === null || g.deger === undefined) return "—";
+  const s = Number(g.deger).toFixed(2).replace(/\.?0+$/, "").replace(".", ",");
+  return g.birim ? `${s} ${g.birim}` : s;
+}
+
 /** Önem -> okunabilir etiket. Çıplak sayı okura bir şey söylemiyor. */
 function onemEtiketi(n: number): string {
   if (n >= 3) return "YÜKSEK ETKİ";
@@ -170,12 +178,16 @@ export default function TakvimEkrani() {
                         <Text
                           style={[d.degerYazi, { color: t.renk.vurgu }]}
                         >
-                          {o.gerceklesen.deger ?? "—"}
-                          {o.gerceklesen.birim ? ` ${o.gerceklesen.birim}` : ""}
+                          {/* METIN BESLEMEDEN -- sitenin `olcum`
+                              suzgeci. Olculdu (2026-12-16): ham deger
+                              basiliyordu, "5.744303361711701 %". Eski
+                              beslemede `metin` yok: yedek ham sayiyi
+                              degil iki ondalikli Turkce yaziyor. */}
+                          {o.gerceklesen.metin || gerceklesenYedek(o.gerceklesen)}
                         </Text>
-                        {o.gerceklesen.donem ? (
+                        {o.gerceklesen.donem_metin ? (
                           <Text style={[d.cokUfak, { color: t.renk.notr }]}>
-                            {o.gerceklesen.donem}
+                            {o.gerceklesen.donem_metin} verisi
                           </Text>
                         ) : null}
                       </View>

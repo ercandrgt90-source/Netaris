@@ -114,6 +114,89 @@ def test_gercek_depoda_temmuz_tufesi():
         "bicimlendirme tek yerde olmali -- sablondaki `olcum`")
 
 
+def test_olcu_uyusmazsa_gerceklesen_basilmiyor():
+    """Aylik konsensusun yanina yillik deger KONMAZ.
+
+    OLCULDU (2026-12-16): takvim "ABD ÜFE -- beklenti −%0,1, önceki
+    %0,3, AÇIKLANAN 5.744303361711701 %" yaziyordu: konsensus FF'nin
+    "PPI m/m"i, gerceklesen depodaki YILLIK PPIFIS.
+
+    POZITIF KONTROL DAHIL: ayni gozlem `kiyas=True` ile BASILMALI;
+    yoksa kapi her seyi bastirdigi icin gecerdi.
+    """
+    import sqlite3
+    b = sqlite3.connect(":memory:")
+    b.row_factory = sqlite3.Row
+    b.execute("CREATE TABLE gosterge (kod TEXT, tarih TEXT, deger REAL,"
+              " birim TEXT, ad TEXT, kaynak TEXT, kayit_ani TEXT)")
+    b.execute("INSERT INTO gosterge VALUES ('PPIFIS', '2026-11-01', 5.744,"
+              " '%', 'ABD ÜFE', 'FRED', '2026-12-15 14:10:00')")
+    an = "2026-12-15T13:30:00+00:00"
+    uyusmaz = T.kutuya_ekle({"seri": "PPIFIS", "an": an, "kiyas": False}, b)
+    uyusur = T.kutuya_ekle({"seri": "PPIFIS", "an": an, "kiyas": True}, b)
+    assert "gerceklesen" not in uyusmaz, uyusmaz
+    assert uyusur.get("gerceklesen", {}).get("deger") == 5.744, uyusur
+
+
+def test_tepki_birimi_ureticiyle_ayni():
+    """Takvimdeki "BTC ortalama %X hareket etti" -- birim UCTAN UCA.
+
+    OLCULDU (2026-12-16): "%33,52" yaziyordu; gercekte %0,34. Uretici
+    (`emtia.degisim`) zaten YUZDE donduruyor, `insa._tepkiler` bir kez
+    daha 100 ile carpiyordu.
+
+    Olcut uretici ile tuketicinin AYNI ornek uzerinde ayni sayiyi
+    vermesi: fiyat 100'den 101'e -> %1,0, 100,0 DEGIL.
+    """
+    import sqlite3
+    kok = pathlib.Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(kok / "haber_botu"))
+    sys.path.insert(0, str(kok / "haber_botu" / "kaynak"))
+    import emtia                                          # noqa: E402
+    import insa                                           # noqa: E402
+    uretilen = emtia.degisim([(0, 100.0), (3600, 101.0)], 3600)
+    assert abs(uretilen - 1.0) < 1e-9, uretilen
+    b = sqlite3.connect(":memory:")
+    b.execute("CREATE TABLE olay (id INTEGER PRIMARY KEY, tur TEXT)")
+    b.execute("CREATE TABLE tepki (olay_id INTEGER, varlik TEXT,"
+              " degisim REAL, pencere_sn INTEGER)")
+    b.execute("CREATE TABLE varlik (kod TEXT, tur TEXT, seri_kodu TEXT)")
+    b.execute("INSERT INTO olay VALUES (1, 'enflasyon')")
+    b.execute("INSERT INTO tepki VALUES (1, 'BTC', ?, 3600)", (uretilen,))
+    okunan = insa._tepkiler(b, "enflasyon")
+    assert okunan, "tepki okunamadi -- sorgu ya da lisans suzgeci dustu"
+    assert abs(okunan[0][1] - uretilen) < 1e-9, (
+        f"tuketici {okunan[0][1]} okudu, uretici {uretilen} yazdi")
+
+
+def test_gerceklesen_metni_sitenin_bicimiyle_ayni():
+    """Uygulama ham kayan noktayi basiyordu: "5.744303361711701 %".
+
+    `metin` sitenin `olcum` suzgecinin KENDISINDEN gelmeli -- ikinci
+    bir bicimlendirici, ayni sayiyi iki yerde iki turlu gosterirdi.
+    """
+    kok = pathlib.Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(kok / "haber_botu"))
+    import insa                                           # noqa: E402
+    k = insa._gerceklesen_metni({"gerceklesen": {
+        "deger": 4.0, "birim": "%", "donem": "2026-11-01"}})
+    g = k["gerceklesen"]
+    assert g["metin"] == insa.olcum_bicimi(4.0, "%"), g
+    assert "." not in g["metin"] or "," in g["metin"], g
+    assert g["donem_metin"] == "Kasım 2026", g
+    h = insa._gerceklesen_metni({"gerceklesen": {
+        "deger": 193000.0, "birim": "kişi", "donem": "2026-12-05"}})
+    assert h["gerceklesen"]["donem_metin"] == "5 Aralık 2026", h
+    # Gerceklesen yoksa kutu DEGISMEDEN doner.
+    assert insa._gerceklesen_metni({"ad": "x"}) == {"ad": "x"}
+    # Besleme metni TASIYOR.
+    import mobil_besleme                                  # noqa: E402
+    o = mobil_besleme.takvim_ogesi({
+        "ad": "ABD işsizlik oranı", "an": "2026-12-05T13:30:00+00:00",
+        "gerceklesen": g})
+    assert o and o["gerceklesen"]["metin"] == g["metin"], o
+
+
 if __name__ == "__main__":
     n = 0
     for ad, f in sorted(globals().items()):

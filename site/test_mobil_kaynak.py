@@ -243,6 +243,10 @@ _BOZMALAR = (
      ".map((s) => s[secili])", '.map((s) => s["hasilat"])'),
     # Olculdu (2026-12-16): bos donem diziden atilinca vurgu
     # tablonun bos yazdigi son donem yerine bir oncekine dusuyordu.
+    # Olculdu (2026-12-16): takvim "5.744303361711701 %" basiyordu.
+    ("app/takvim.tsx", "Takvim gerceklesen degeri ham basarsa",
+     "{o.gerceklesen.metin || gerceklesenYedek(o.gerceklesen)}",
+     "{o.gerceklesen.deger}"),
     ("app/bilanco/[kod].tsx", "Kivilcim bos donemi diziden atarsa",
      '.map((x) => (typeof x === "number" && Number.isFinite(x) ? x : null));',
      '.filter((x): x is number => typeof x === "number");'),
