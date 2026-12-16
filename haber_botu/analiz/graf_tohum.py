@@ -311,7 +311,15 @@ VARLIKLAR: tuple[tuple, ...] = (
 #: faiz de altin da yukseldi. Yonu veriden okuruz.
 BAGLAR: tuple[tuple, ...] = (
     # --- kurumsal aidiyet ---
-    ("POWELL", "FED", "baskani", "kaynak", 3, ""),
+    # BASKANLIK BAGI GOREVDEKI KISIDE. Olculdu (2026-12-16): kisi
+    # aciklamalari guncellenmis (Warsh "Fed Başkanı", Powell "Fed'in
+    # önceki başkanı") ama bu satir hala POWELL -> FED diyordu; Fed
+    # sayfasi baskan olarak Powell'i gosteriyordu. Bag `INSERT OR
+    # IGNORE` ile yazildigi icin satiri silmek de YETMIYORDU --
+    # `tohumla` artik tabloyu tohumla esitliyor. Iki kural
+    # `test_varlik.py`de: kurum basina en cok bir baskan, ve aciklamasi
+    # "önceki" diyen kisinin baskanlik bagi olamaz.
+    ("WARSH", "FED", "baskani", "kaynak", 3, ""),
     ("LAGARDE", "ECB", "baskani", "kaynak", 3, ""),
     ("KARAHAN", "TCMB", "baskani", "kaynak", 3, ""),
     ("FED", "US", "uyesi", "yapisal", 3, ""),
@@ -569,4 +577,36 @@ def tohumla(b) -> tuple[int, int]:
          "aciklama": ac}
         for k, h, t, d, gu, ac in BAGLAR
     ])
+    bag_esitle(b)
     return v, g
+
+
+def bag_esitle(b) -> int:
+    """`bag` tablosunu TOHUMUN AYNASI yapar; silinen satir sayisini dondurur.
+
+    NEDEN: `bag_yaz` `INSERT OR IGNORE` kullaniyor. Tohumdan bir bag
+    SILMEK onu veritabanindan silmiyordu, tohumda bir bagin aciklamasini
+    ya da dayanagini DEGISTIRMEK de yansimiyordu. Olculdu (2026-12-16):
+    Fed baskanligi Powell'dan Warsh'a gecince tohumu duzeltmek tek
+    basina Fed sayfasindan Powell'i kaldirmazdi.
+
+    GUVENLI CUNKU: `bag` tablosuna tohumdan baska yazan YOK
+    (`beyin.bag_yaz`in tek cagricisi `tohumla`). Bir gun baska bir
+    yazici eklenirse bu islev onun baglarini da silerdi --
+    `test_varlik.py` yazici sayisini kaynaktan sayip bunu tutuyor.
+    Esitleme 2026-12-16'da kosulsuz uygulansaydi silecegi satir sayisi
+    olculdu: 0 (98 bag, tohumla birebir).
+    """
+    tohum = {(k, h, t): (d, gu, ac) for k, h, t, d, gu, ac in BAGLAR}
+    silinen = 0
+    for r in b.execute("SELECT kaynak, hedef, tur FROM bag").fetchall():
+        anahtar = (r[0], r[1], r[2])
+        if anahtar not in tohum:
+            b.execute("DELETE FROM bag WHERE kaynak=? AND hedef=? AND tur=?",
+                      anahtar)
+            silinen += 1
+    for (k, h, t), (d, gu, ac) in tohum.items():
+        b.execute("UPDATE bag SET dayanak=?, guc=?, aciklama=?"
+                  " WHERE kaynak=? AND hedef=? AND tur=?",
+                  (d, gu, ac, k, h, t))
+    return silinen

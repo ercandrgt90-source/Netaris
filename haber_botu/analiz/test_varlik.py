@@ -358,12 +358,87 @@ def main() -> int:
                 print(f"     FAZLA : {', '.join(fazla)}  <- yanlis eslesme")
             print(f"     bulunan: {', '.join(sorted(kodlar)) or '-'}")
 
+    hata += _baskanlik_ve_esitleme()
+
     print("=" * 60)
     if hata:
         print(f"{hata} TEST BASARISIZ")
         return 1
     print(f"TUM TESTLER GECTI ({len(DURUMLAR)})")
     return 0
+
+
+def _baskanlik_ve_esitleme() -> int:
+    """Baskanlik baglari kisi aciklamalariyla celismiyor; tablo tohumu izliyor.
+
+    OLCULDU (2026-12-16): kisi aciklamalari guncellenmisti (Warsh "Fed
+    Başkanı", Powell "Fed'in önceki başkanı") ama bag hala POWELL -> FED
+    `baskani` diyordu; Fed sayfasi baskan olarak Powell'i gosteriyordu.
+    Ayrica bag `INSERT OR IGNORE` ile yazildigi icin tohumdan satir
+    silmek veritabanindan SILMIYORDU.
+    """
+    hata = 0
+    aciklama = {v[0]: v[6] for v in graf_tohum.VARLIKLAR}
+    baskanlar: dict[str, list[str]] = {}
+    for k, h, t, *_ in graf_tohum.BAGLAR:
+        if t == "baskani":
+            baskanlar.setdefault(h, []).append(k)
+            if "önceki" in aciklama.get(k, "").lower():
+                print(f"HATA {k} -> {h} baskani, ama aciklamasi: "
+                      f"{aciklama[k]!r}")
+                hata += 1
+    for h, ks in baskanlar.items():
+        if len(ks) > 1:
+            print(f"HATA {h} icin birden cok baskan: {', '.join(ks)}")
+            hata += 1
+
+    # ESITLEME GERCEKTEN ESITLIYOR -- POZITIF KONTROL. Bellekte gercek
+    # sema kuruluyor, tohum yaziliyor, sonra BAYAT bir bag ve DEGISMIS
+    # bir alan ekleniyor; ikinci tohumlama ikisini de duzeltmeli.
+    sys.path.insert(0, str(_BURASI.parent))
+    import beyin  # noqa: E402
+    b = sqlite3.connect(":memory:")
+    b.row_factory = sqlite3.Row
+    b.executescript(beyin.SEMA)
+    graf_tohum.tohumla(b)
+    k, h, t, d, gu, _ac = graf_tohum.BAGLAR[0]
+    b.execute("INSERT INTO bag (kaynak, hedef, tur, dayanak, guc, kayit_ani)"
+              " VALUES ('POWELL', 'FED', 'baskani', 'kaynak', 3, 'x')")
+    b.execute("UPDATE bag SET dayanak='BOZUK' WHERE kaynak=? AND hedef=?"
+              " AND tur=?", (k, h, t))
+    graf_tohum.tohumla(b)
+    db = {tuple(r) for r in b.execute("SELECT kaynak, hedef, tur FROM bag")}
+    tohum = {(x[0], x[1], x[2]) for x in graf_tohum.BAGLAR}
+    if db != tohum:
+        print(f"HATA esitleme sonrasi tablo tohumdan farkli: "
+              f"fazla {sorted(db - tohum)}, eksik {sorted(tohum - db)}")
+        hata += 1
+    dyn = b.execute("SELECT dayanak FROM bag WHERE kaynak=? AND hedef=?"
+                    " AND tur=?", (k, h, t)).fetchone()[0]
+    if dyn != d:
+        print(f"HATA esitleme degisen alani guncellemedi: {dyn!r} != {d!r}")
+        hata += 1
+
+    # ESITLEMENIN GUVENLIK VARSAYIMI: `bag`a tohumdan baska yazan yok.
+    # Baska bir yazici eklenirse `bag_esitle` onun baglarini SILER.
+    kok = _BURASI.parent
+    yazicilar = []
+    for p in kok.rglob("*.py"):
+        if p.name.startswith("test_"):
+            continue
+        s = p.read_text(encoding="utf-8")
+        if "bag_yaz(" in s or "INTO bag " in s or "INTO bag(" in s:
+            yazicilar.append(p.relative_to(kok).as_posix())
+    beklenen = {"analiz/graf_tohum.py", "beyin.py"}
+    if set(yazicilar) != beklenen:
+        print(f"HATA `bag` tablosunun yazicilari degisti: {sorted(yazicilar)}"
+              f" (beklenen {sorted(beklenen)}) -- `bag_esitle` tohum disi"
+              " baglari SILER; once onu guncelle")
+        hata += 1
+    if not hata:
+        print("gecti  baskanlik baglari tutarli, tablo tohumu izliyor, "
+              f"tek yazici ({len(tohum)} bag)")
+    return hata
 
 
 if __name__ == "__main__":
