@@ -30,6 +30,10 @@ const _i = process.argv.indexOf("--kok");
 const KOK = _i > 0 && process.argv[_i + 1]
   ? path.resolve(process.argv[_i + 1])
   : path.resolve(import.meta.dirname, "..", "site", "cikti", "v1");
+// Gelir tablosu akisi -- `bilanco_besleme.SERI_ALANLARI` ile AYNI
+// sira. Burada yeniden sıralamak degil, beslemenin sirasini
+// DOGRULAMAK icin duruyor.
+const AKIS = ["hasilat", "brut_kar", "faaliyet_kari", "favok", "net_kar"];
 let gecti = 0;
 const dusen = [];
 
@@ -892,6 +896,103 @@ if (bdizin) {
     if (celiski.length) {
       dusen.push(`bilanco: derinlik celiskisi -- ${celiski.slice(0, 3).join(", ")}`);
     } else gecti += 1;
+  }
+}
+
+console.log("9c. seride secilebilen kalemler -- TUM KULLIYAT");
+
+// OLCULDU (2026-12-16): uygulama seride yalnizca hasilati
+// gosteriyordu. Besleme donem basina bes kalem tasiyor:
+//
+//     toplam deger          8.586
+//     gosterilen (hasilat)  1.933  (%23)
+//     CEKILIP GOSTERILMEYEN 6.653  (%77)
+//
+// Veri 486 sirketin yukunde zaten iniyordu ve %77'si hicbir yerde
+// gorunmuyordu -- "veri var, bag yok"; olcut, uretilen ciktida
+// SAYMAK.
+//
+// BU IDDIA 40 DOSYAYA DEGIL HEPSINE BAKIYOR. Sebebi olculdu: kusurun
+// tek kaniti olan iki sirket (ATLAS, SANEL) listenin ilk sayfasinda
+// DEGIL. Onlarda FAVÖK son ceyrekte bos, onceki ceyreklerde dolu --
+// yani secenekleri `olcumler`den (en son donemden) turetmek o iki
+// sirkette FAVÖK'u DUSURURDU. Ornekleme bu kusuru gormezdi.
+{
+  const bdz = oku("bilanco.json");
+  let bakilan = 0;
+  let eksik = 0;
+  let fazla = 0;
+  let sirasiz = 0;
+  let adsiz = 0;
+  let gecmisten = 0;          // yalnizca ESKI donemde dolu olan kalem
+  const ornek = [];
+  for (let n = 1; n <= (bdz?.sayfa_sayisi ?? 0); n += 1) {
+    const sf = oku(path.join("bilanco", `sayfa-${n}.json`));
+    for (const o of sf?.ogeler ?? []) {
+      const det = oku(path.join("bilanco", `${o.kod.toLowerCase()}.json`));
+      if (!det || !(det.seri ?? []).length) continue;
+      bakilan += 1;
+      const sunulan = (det.seri_alanlari ?? []).map((x) => x.alan);
+      const metinli = new Set();
+      for (const nokta of det.seri) {
+        for (const [k, m] of Object.entries(nokta.metin ?? {})) {
+          if (m) metinli.add(k);
+        }
+      }
+      for (const a of metinli) {
+        if (!sunulan.includes(a)) {
+          eksik += 1;
+          if (ornek.length < 5) ornek.push(`${o.kod}/${a} sunulmuyor`);
+        }
+      }
+      for (const a of sunulan) {
+        if (!metinli.has(a)) {
+          fazla += 1;
+          if (ornek.length < 5) ornek.push(`${o.kod}/${a} bos sunuluyor`);
+        }
+      }
+      // ETIKET: her sunulan kalemin adi DOLU olmali.
+      if ((det.seri_alanlari ?? []).some((x) => !x.ad)) adsiz += 1;
+      // SIRA: besleme gelir tablosu akisini korumali.
+      const beklenen = sunulan.slice().sort(
+        (a, b) => AKIS.indexOf(a) - AKIS.indexOf(b),
+      );
+      if (sunulan.join(",") !== beklenen.join(",")) sirasiz += 1;
+      // KUSURUN KANITI: EN SON donemde bos, onceki donemde DOLU olan
+      // bir kalem var mi. Varsa `olcumler`den turetme onu kacirirdi.
+      const sonNokta = det.seri[0];           // en yeni basta
+      for (const a of metinli) {
+        if (!(sonNokta?.metin ?? {})[a]) gecmisten += 1;
+      }
+    }
+  }
+  console.log(`    ${bakilan} sirketin serisi tarandi`);
+  if (eksik || fazla) {
+    dusen.push(
+      `bilanco seri_alanlari: ${eksik} kalem sunulmuyor, ${fazla} kalem `
+      + `bos sunuluyor (${ornek.join(", ")})`,
+    );
+  } else gecti += 1;
+  if (adsiz) {
+    dusen.push(`bilanco seri_alanlari: ${adsiz} sirkette ADSIZ kalem`);
+  } else gecti += 1;
+  if (sirasiz) {
+    dusen.push(`bilanco seri_alanlari: ${sirasiz} sirkette sira gelir `
+               + "tablosu akisinda DEGIL");
+  } else gecti += 1;
+  // Bu sayi SIFIR OLMAMALI: sifir olsaydi "turetmek de calisirdi"
+  // demek olurdu ve bu alanin varlik sebebi kalmazdi. Kusurun
+  // kulliyatta hala temsil edildigini tutuyor.
+  if (gecmisten < 1) {
+    dusen.push(
+      "bilanco seri_alanlari: en son donemde BOS olup seride dolu hicbir "
+      + "kalem yok -- bu alanin gerekcesi artik kulliyatta temsil "
+      + "edilmiyor, gerekceyi YENIDEN OLC",
+    );
+  } else {
+    gecti += 1;
+    console.log(`    ${gecmisten} kalem yalnizca ESKI donemlerde dolu `
+                + "-- turetme bunlari kacirirdi");
   }
 }
 

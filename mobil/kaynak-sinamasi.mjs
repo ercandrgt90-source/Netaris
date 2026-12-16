@@ -273,6 +273,154 @@ dogru("SVG cizen paket yok -- kuralin dayanagi duruyor",
   !_bag.includes("react-native-svg") && !_bag.includes("expo-image"));
 
 console.log("");
+console.log("Bilanco serisi: kalem secici");
+
+// NEDEN BURADA, OLCUMDE DEGIL
+// Secicinin KENDISI web cikisinda olculebilir (dokunma hedefi,
+// erisilebilir ad) ama olcum CANLI beslemeyi cekiyor: `TABAN` sabit.
+// Yani olcum, yayindaki beslemenin durumuna bagli ve bugun yeni alan
+// henuz yayimlanmamissa secici hic cizilmez. Kural o yuzden kaynakta.
+//
+// OLCULDU (2026-12-16): besleme donem basina bes kalem tasiyor,
+// ekran yalnizca hasilati gosteriyordu -- 8.586 degerin 6.653'u
+// (%77) cekilip hicbir yerde gorunmuyordu.
+const bilEkran = fs.readFileSync(
+  path.join(KOK, "app", "bilanco", "[kod].tsx"), "utf8");
+
+// TABLO VE CIZIM SECILI KALEMI OKUYOR, SABIT BIR ALANI DEGIL.
+// Mutasyonun en sinsi hali budur: secici cizilir, dokunulur, sayac
+// degisir ama tablo hep hasilati gosterir.
+dogru("seri tablosu SECILI kalemi basiyor",
+  /s\.metin\?\.\[secili\]/.test(bilEkran));
+dogru("kivilcim SECILI kalemden cizilyor",
+  /\.map\(\(s\) => s\[secili\]\)/.test(bilEkran));
+dogru("kutu basligi SECILI kalemin adini yaziyor",
+  /seciliAd\.toLocaleUpperCase/.test(bilEkran));
+
+// BOS DONEM KIVILCIMDA YERINI KORUYOR. Olculdu (2026-12-16, gercek
+// tarayici): bos donem diziden ATILIYORDU; ATLAS'ta FAVÖK son
+// ceyrekte bos, cubuklar sikisti ve VURGU tablonun "—" yazdigi son
+// donem yerine 2026 2. ceyrege dustu. Hasilat her donemde dolu
+// oldugu icin secici gelene kadar gorunmedi.
+dogru("kivilcim bos donemi ATMIYOR (null yuva olarak tasiniyor)",
+  /\? x : null\)\)/.test(bilEkran)
+  && !/cizim = seri[\s\S]{0,200}\.filter\(/.test(bilEkran));
+dogru("kivilcim null yuvayi cubuksuz bos alan olarak ciziyor",
+  /v === null \?/.test(bilEkran));
+
+// SECENEKLER BESLEMEDEN, TURETILEREK DEGIL. `olcumler` EN SON
+// DONEMDEN kuruluyor; seri onceki donemleri de tasiyor (olculdu:
+// ATLAS ve SANEL'de FAVÖK son ceyrekte bos, seride dolu).
+dogru("secenekler `seri_alanlari` alanindan okunuyor",
+  /v\?\.seri_alanlari\?\.length/.test(bilEkran));
+
+// SURUM KAYMASI: alan yoksa ESKI DAVRANIS kalmali, kutu kaybolmamali.
+// Uygulama canli beslemeyi cekiyor ve magaza surumu ile besleme ayni
+// anda degismiyor.
+dogru("alan yoksa hasilata dusen geri dusus var",
+  /o\.alan === SERI_ALANI/.test(bilEkran));
+
+// KUTU CIZIME DEGIL SERIYE BAGLI. Kosul `cizim.length >= 3` olsaydi,
+// noktasi az olan bir kalem secildiginde kutu -- ve icindeki SECICI --
+// kaybolur, okur geri DONEMEZDI.
+dogru("kutu kosulu secili kalemin nokta sayisina bagli DEGIL",
+  /alanlar\.length > 0 && seri\.length > 0/.test(bilEkran));
+
+// TEK KALEMDE SECICI CIZILMIYOR: secenegi olmayan bir secici
+// dokunulabilir gorunup hicbir sey yapmaz.
+dogru("secici yalnizca birden cok kalem varken ciziliyor",
+  /alanlar\.length > 1 \?/.test(bilEkran));
+
+// DOKUNMA HEDEFI 44x44 (WCAG 2.5.8) -- bu deponun kendi kurali.
+// Yazi 13 px oldugundan yukseklik DOLGUDAN gelmez; `erisim_olcumu`
+// bir kez 34x35 olcmustu ve kaynakta hicbir sey yanlis gorunmuyordu.
+const _sec = bilEkran.slice(bilEkran.indexOf("  secici: {"));
+const _secSonu = _sec.indexOf("},");
+dogru("secici dokunma hedefi minHeight 44",
+  _secSonu > 0 && /minHeight:\s*44/.test(_sec.slice(0, _secSonu)));
+dogru("secici dokunma hedefi minWidth 44",
+  _secSonu > 0 && /minWidth:\s*44/.test(_sec.slice(0, _secSonu)));
+
+// ERISILEBILIR AD VE SECILI DURUMU. Adsiz bir dugme ekran
+// okuyucuda "dugme" diye okunur; secili durumu bildirilmezse
+// gormeyen okur hangi kalemin acik oldugunu bilemez.
+dogru("secici erisilebilir ad tasiyor",
+  /accessibilityLabel=\{`\$\{a\.ad\}/.test(bilEkran));
+dogru("secici secili durumunu bildiriyor",
+  /accessibilityState=\{\{ selected: acik \}\}/.test(bilEkran));
+
+// ROL "tab" OLMALI VE `aria-selected` VERILMELI -- OLCULDU.
+//
+// Ilk yazimda rol "button" ve yalnizca `accessibilityState` vardi.
+// GERCEK TARAYICIDA olctugumde `aria-selected` DOM'a HIC yazilmamisti
+// (oznitelikler: aria-label, role, tabindex, type, style). Yani
+// secili kalemin tek isareti RENKTI ve ekran okuyucu hangisinin
+// acik oldugunu soyleyemiyordu.
+//
+// Iki sebep, ikisi de olcumle bulundu:
+//   1. react-native-web `accessibilityState`i DEGIL duz
+//      `aria-selected` propunu okuyor (`createDOMProps`).
+//   2. `aria-selected` `role="button"` uzerinde GECERSIZ ARIA --
+//      yalnizca tab/option/row/gridcell'de anlamli.
+//
+// Bu iki iddia tam o kusuru tutuyor; renk tabanli "secili" izlenimi
+// bir daha sessizce geri gelemez.
+dogru("secici rolu tab (button DEGIL)",
+  /accessibilityRole="tab"/.test(bilEkran)
+  && !/accessibilityRole="button"[^]{0,400}setSecilenAlan/.test(bilEkran));
+dogru("secici `aria-selected` veriyor (web bunu okuyor)",
+  /aria-selected=\{acik\}/.test(bilEkran));
+dogru("secici satiri tablist",
+  /accessibilityRole="tablist"/.test(bilEkran));
+
+console.log("");
+console.log("Olcum araci uygulamanin ROLLERINI kapsiyor mu");
+
+// OLCULDU (2026-12-16). Secici satirina `accessibilityRole="tab"`
+// eklendi ve `erisim_olcumu.mjs` o bes dugmeyi HIC GORMEDI: secicisi
+// yalnizca button/link/button/a/input sorguluyordu. Arac "0 adsiz,
+// 0 kucuk hedef" yaziyordu -- dogru bir cumle degil, SAYMADIGI
+// hedefler hakkinda sessizlik.
+//
+// Olcum aracinin kor noktasi, kusurun saklandigi yerdir. Bu iddia
+// uygulamada KULLANILAN her rolun arac tarafindan SORGULANDIGINI
+// tutuyor: yeni bir rol eklenip araca yazilmazsa kirmizi yanar.
+//
+// Rol listesi KAYNAKTAN cikariliyor, elle yazilmiyor -- elle yazilan
+// bir liste tam da burada ayrisirdi.
+const _olcumKaynagi = fs.readFileSync(
+  path.join(KOK, "erisim_olcumu.mjs"), "utf8");
+const _roller = new Set();
+for (const d of ["app", "src"]) {
+  const kok = path.join(KOK, d);
+  const yig = [kok];
+  while (yig.length) {
+    const y = yig.pop();
+    if (!fs.existsSync(y)) continue;
+    for (const g of fs.readdirSync(y, { withFileTypes: true })) {
+      const tam = path.join(y, g.name);
+      if (g.isDirectory()) { yig.push(tam); continue; }
+      if (!/\.(tsx|ts)$/.test(g.name)) continue;
+      const metin = fs.readFileSync(tam, "utf8");
+      for (const m of metin.matchAll(/accessibilityRole="([a-z]+)"/g)) {
+        _roller.add(m[1]);
+      }
+    }
+  }
+}
+// Sarmalayici roller dokunulabilir DEGIL: olculecek bir hedef
+// uretmiyorlar, yalnizca yapi bildiriyorlar.
+const _YAPISAL = new Set(["tablist", "header", "summary", "list",
+                          "none", "image", "text", "heading", "alert"]);
+const _olculmeyen = [..._roller].filter(
+  (r) => !_YAPISAL.has(r) && !_olcumKaynagi.includes(`[role="${r}"]`));
+dogru(`olcum araci dokunulabilir rollerin HEPSINI sorguluyor `
+  + `(${[..._roller].sort().join(", ")})`, _olculmeyen.length === 0);
+if (_olculmeyen.length) {
+  console.log(`         olcum disinda kalan rol: ${_olculmeyen.join(", ")}`);
+}
+
+console.log("");
 if (dusen.length) {
   console.error(`DUSTU (${dusen.length}):`);
   for (const d of dusen) console.error(`  - ${d}`);

@@ -200,6 +200,18 @@ def sirket_kaydi(kod: str, bilgi: dict, sektor_kaydi: dict,
         "oranlar": [],
         "olcumler": [],
         "seri": [],
+        # SERIDE HANGI KALEMLERIN SECILEBILECEGI -- BESLEME BILDIRIYOR.
+        #
+        # ISTEMCI TURETMESIN DIYE VAR. Uygulama bunu `olcumler`den
+        # cikarabilirdi ama `olcumler` EN SON DONEMDEN kuruluyor;
+        # seri ise onceki donemleri de tasiyor. Olculdu (2026-12-16):
+        # ATLAS ve SANEL'de FAVÖK son ceyrekte bos, seride DOLU --
+        # yani turetme o iki sirkette FAVÖK'u sunmazdi.
+        #
+        # Etiket burada da UYDURULMUYOR: ad `uret_bilanco_sayfa.
+        # KALEMLER`den, yani sayfayi kuran ayni sabitten geliyor.
+        # Sira `SERI_ALANLARI` sirasi (gelir tablosu akisi).
+        "seri_alanlari": [],
     }
 
     # ORANLAR -- ADLARI VE SIRASI `sektor_ozet.ORANLAR`DAN.
@@ -305,6 +317,18 @@ def sirket_kaydi(kod: str, bilgi: dict, sektor_kaydi: dict,
             if _v is not None:
                 oge["metin"][alan] = _mlr(_v)
         kayit["seri"].append(oge)
+
+    # SECILEBILEN KALEMLER: seride GERCEKTEN degeri olanlar.
+    #
+    # Olcut `metin` sozlugu, ham deger degil: istemci metni basiyor
+    # ve bir kalem metinsizse secilebilir gorunup bos tablo
+    # gosterirdi.
+    _adlar = dict(_kalemler())
+    _dolu = {a for o in kayit["seri"] for a, m in (o["metin"] or {}).items()
+             if m}
+    kayit["seri_alanlari"] = [{"alan": a, "ad": _adlar[a]}
+                              for a in SERI_ALANLARI
+                              if a in _dolu and a in _adlar]
 
     # DEFTERIN KENDI DONEM BITISI -- ETIKETLE KARSILASTIRILABILIR
     # OLSUN DIYE. Ozetin `bitis` alani yalnizca sektorun tamami

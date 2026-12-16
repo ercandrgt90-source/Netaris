@@ -50,7 +50,21 @@ try {
     await new Promise((r) => setTimeout(r, 3500));
     const o = await s.evaluate(() => {
       const ogeler = [...document.querySelectorAll(
-        '[role="button"], [role="link"], button, a, input')];
+        // SECICI UYGULAMANIN KULLANDIGI ROLLERI KAPSAMALI.
+        //
+        // OLCULDU (2026-12-16): bilanco serisine `role="tab"` tasiyan
+        // bes dugme eklendi ve bu secici onlari HIC GORMEDI --
+        // "0 kucuk hedef" yaziyordu ama bes hedefi SAYMIYORDU. Yani
+        // arac yesil donuyor, kapsamadigi yuzeyde kusur serbest
+        // kaliyor. Bu depoda yazili kusur sinifi: yeni yuzey mevcut
+        // korumalarin disinda dogar.
+        //
+        // `kaynak-sinamasi.mjs` artik uygulama kaynagindaki
+        // `accessibilityRole` degerleriyle bu listeyi KARSILASTIRIYOR;
+        // yeni bir rol eklenip buraya yazilmazsa sinama kirmizi yanar.
+        '[role="button"], [role="link"], [role="tab"], [role="switch"],'
+        + ' [role="checkbox"], [role="radio"], [role="menuitem"],'
+        + ' button, a, input')];
       const adsiz = [], kucuk = [];
       for (const e of ogeler) {
         const ad = (e.getAttribute("aria-label") || e.innerText ||

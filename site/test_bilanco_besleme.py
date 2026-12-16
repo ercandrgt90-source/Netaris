@@ -234,6 +234,62 @@ for _s in _T["seri"]:
         dogru(f"seri {_alan} alani tanimli", _alan in _s)
 
 # ---------------------------------------------------------------------
+# 2a. SERIDE SECILEBILEN KALEMLER BESLEMEDEN BILDIRILIYOR
+# ---------------------------------------------------------------------
+#
+# OLCULDU (2026-12-16): uygulama seride YALNIZCA hasilati
+# gosteriyordu. Besleme dönem basina bes kalem tasiyor:
+#
+#     toplam deger          8.586
+#     gosterilen (hasilat)  1.933  (%23)
+#     CEKILIP GOSTERILMEYEN 6.653  (%77)
+#
+# Veri 486 sirketin yukunde zaten iniyordu; %77'si hicbir yerde
+# gorunmuyordu ("veri var, bag yok").
+#
+# SECENEKLER NEDEN TURETILMIYOR: istemci bunu `olcumler`den
+# cikarabilirdi ama o dizi EN SON DONEMDEN kuruluyor, seri ise
+# onceki donemleri de tasiyor. Olculdu: ATLAS ve SANEL'de FAVÖK son
+# ceyrekte bos, seride DOLU -- turetme o iki sirkette FAVÖK'u
+# sunmazdi. Gercek kulliyattaki bu durumu `mobil/sozlesme-sinamasi.mjs`
+# 499 dosyanin tamaminda siniyor; buradaki iddialar YAPIYI tutuyor.
+_sa = _T["seri_alanlari"]
+dogru("seri_alanlari listesi var", isinstance(_sa, list) and bool(_sa))
+dogru("her ogede alan ve ad var",
+      all(isinstance(o, dict) and o.get("alan") and o.get("ad")
+          for o in _sa))
+
+# ETIKET UYDURULMUYOR: ad `uret_bilanco_sayfa.KALEMLER`den gelmeli.
+# Ayri bir ad listesi tutmak, "Brüt kâr" kararini iki yerde vermek
+# olurdu ve ikisi zamanla ayrisirdi.
+_kalem_adi = dict(uret_bilanco_sayfa.KALEMLER)
+for _o in _sa:
+    es(f"{_o['alan']} adi KALEMLER'den", _o["ad"], _kalem_adi.get(_o["alan"]))
+
+# SIRA `SERI_ALANLARI` SIRASI (gelir tablosu akisi). Alfabetik ya da
+# rastgele bir sira, okura "brut kâr hasilattan once" gibi yanlis
+# bir akis gosterirdi.
+_sira = [a for a in bilanco_besleme.SERI_ALANLARI
+         if a in {o["alan"] for o in _sa}]
+es("sira SERI_ALANLARI sirasi", [o["alan"] for o in _sa], _sira)
+
+# HER YONDEN TAM: seride metni olan her kalem SUNULUYOR, sunulan her
+# kalemin de seride metni VAR. Tek yonlu bir iddia, fazladan sunulan
+# (bos tablo gosteren) bir kalemi kacirirdi.
+_metinli = {a for _s in _T["seri"] for a, m in (_s["metin"] or {}).items()
+            if m}
+es("metni olan her kalem sunuluyor", sorted(o["alan"] for o in _sa),
+   sorted(_metinli))
+
+# DEFTERSIZ SIRKETTE BOS LISTE -- ALAN EKSIK DEGIL.
+#
+# Anahtarin HIC OLMAMASI ile BOS OLMASI istemci icin ayni sey degil:
+# tip `seri_alanlari: {...}[]` diyor ve eksik anahtar calisma aninda
+# `undefined.map` olurdu.
+es("deftersiz sirkette seri_alanlari BOS LISTE",
+   _P["sirket"]["RUZYE"]["seri_alanlari"], [])
+
+# ---------------------------------------------------------------------
 # 2b. BICIMLENDIRME BESLEMEDE, UYGULAMADA DEGIL
 # ---------------------------------------------------------------------
 #

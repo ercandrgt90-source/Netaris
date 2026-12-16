@@ -332,6 +332,27 @@ export type Bilanco = {
   oranlar: BilancoOrani[];
   olcumler: BilancoOlcumu[];
   seri: BilancoSeriOgesi[];
+  /**
+   * Seride seçilebilen kalemler -- BESLEME BİLDİRİYOR, istemci
+   * türetmiyor.
+   *
+   * Türetmek `olcumler`den mümkün görünüyor ama yanlış: `olcumler`
+   * EN SON DÖNEMDEN kuruluyor, seri ise önceki dönemleri de taşıyor.
+   * Ölçüldü (2026-12-16): ATLAS ve SANEL'de FAVÖK son çeyrekte boş,
+   * seride dolu -- türetme o iki şirkette FAVÖK'ü sunmazdı.
+   *
+   * Sıra gelir tablosu akışı (hasılat -> brüt kâr -> faaliyet kârı
+   * -> FAVÖK -> net kâr); burada yeniden sıralamak aynı kararı iki
+   * yerde vermek olurdu.
+   *
+   * İSTEĞE BAĞLI, ÇÜNKÜ SÜRÜM KAYMASI GERÇEK. `TABAN` sabit ve
+   * uygulama CANLI beslemeyi çekiyor; mağazadaki sürüm ile yayındaki
+   * besleme aynı anda değişmiyor. Alan bugünkü beslemede her zaman
+   * var (`test_bilanco_besleme.py` ve `sozlesme-sinamasi.mjs` bunu
+   * tutuyor) ama eski bir beslemede yok -- tip bunu söylemeli, yoksa
+   * ekran `undefined` üzerinde çalışmayı "imkânsız" sanır.
+   */
+  seri_alanlari?: { alan: string; ad: string }[];
 };
 
 export type BilancoDizinOgesi = {

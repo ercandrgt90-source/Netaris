@@ -37,8 +37,36 @@ import { Durum, Etiket, tarihTR } from "../../src/bilesen";
 import { useTema, yonRengi } from "../../src/tema";
 import { useVeri } from "../../src/veri";
 
-/** Eğilim serisinde hangi kalem çizilsin. */
+/**
+ * Eğilim serisinde AÇILIŞTA hangi kalem çizilsin.
+ *
+ * Okur bunu değiştirebiliyor; varsayılan DEĞİŞMEDİ çünkü hasılat
+ * her şirkette dolu (ölçüldü: 486/486) ve ilk bakışta sorulan soru.
+ */
 const SERI_ALANI = "hasilat";
+
+/*
+ * KALEM SEÇİCİ NEDEN VAR -- ÖLÇÜLDÜ (2026-12-16).
+ *
+ * Besleme dönem başına BEŞ kalem taşıyor, ekran yalnızca hasılatı
+ * gösteriyordu:
+ *
+ *     toplam değer          8.586
+ *     gösterilen (hasılat)  1.933  (%23)
+ *     ÇEKİLİP GÖSTERİLMEYEN 6.653  (%77)
+ *
+ * Yani veri 486 şirketin yükünde zaten İNİYORDU ve %77'si hiçbir
+ * yerde görünmüyordu. Bu depoda yazılı kusur sınıfı: "veri var, bağ
+ * yok" -- ölçüt, üretilen çıktıda SAYMAK. Göstermek ek ağ isteği
+ * değil; veri aynı dosyada, aynı istekte.
+ *
+ * SEÇENEKLER TÜRETİLMİYOR, `seri_alanlari` ile BESLEMEDEN geliyor.
+ * `olcumler`den türetmek mümkün görünüyordu ve YANLIŞTI: o dizi EN
+ * SON DÖNEMDEN kuruluyor, seri önceki dönemleri de taşıyor. Ölçüldü:
+ * ATLAS ve SANEL'de FAVÖK son çeyrekte boş, seride dolu -- türetme o
+ * iki şirkette FAVÖK'ü sunmazdı. Etiket de orada uydurulmuyor:
+ * `uret_bilanco_sayfa.KALEMLER`den, sayfayı kuran aynı sabitten.
+ */
 
 /**
  * Basit kıvılcım: seriyi dar bir alanda çubuklarla gösterir.
@@ -49,27 +77,45 @@ const SERI_ALANI = "hasilat";
  * NEGATİF DEĞER DE ÇİZİLİYOR: taban serinin en küçüğü, yani zarar
  * eden çeyrek "sıfır" gibi görünmüyor. Eksik gözlem atlanıyor,
  * sıfır sayılmıyor -- "veri yok" ile "değer sıfır" ayrı şeyler.
+ *
+ * EKSİK GÖZLEM YERİNİ KORUYOR -- ÖLÇÜLDÜ (2026-12-16).
+ *
+ * İlk yazım boş dönemi DİZİDEN ATIYORDU. Hasılat her dönemde dolu
+ * olduğu için görünmedi; kalem seçici gelince açığa çıktı: ATLAS'ta
+ * FAVÖK son çeyrekte boş, kalan üç çubuk sıkışıyor ve VURGU RENGİ
+ * 2026 2. çeyreğe -- tablonun "—" yazdığı son dönemin yerine --
+ * düşüyordu. Grafik tabloyla çelişiyordu.
+ *
+ * Şimdi her dönem bir yuva: boş dönem çubuksuz kalıyor, çubuklar
+ * tablo satırlarıyla hizalı. Vurgu "en son DÖNEM" demek; o dönem
+ * boşsa hiçbir çubuk vurgulanmıyor -- daha eski bir dönemi en son
+ * gibi göstermektense.
  */
-function Kivilcim({ degerler }: { degerler: number[] }) {
+function Kivilcim({ degerler }: { degerler: (number | null)[] }) {
   const t = useTema();
-  if (degerler.length < 3) return null;
-  const enAz = Math.min(...degerler);
-  const enCok = Math.max(...degerler);
+  const dolu = degerler.filter((v): v is number => v !== null);
+  if (dolu.length < 3) return null;
+  const enAz = Math.min(...dolu);
+  const enCok = Math.max(...dolu);
   const aralik = enCok - enAz || 1;
   return (
     <View style={d.kivilcim} accessibilityLabel="Son dönemlerin seyri">
-      {degerler.map((v, i) => (
-        <View
-          key={i}
-          style={{
-            flex: 1,
-            height: Math.max(2, ((v - enAz) / aralik) * 40),
-            backgroundColor:
-              i === degerler.length - 1 ? t.renk.vurgu : t.renk.cizgiParlak,
-            borderRadius: 1,
-          }}
-        />
-      ))}
+      {degerler.map((v, i) =>
+        v === null ? (
+          <View key={i} style={{ flex: 1 }} />
+        ) : (
+          <View
+            key={i}
+            style={{
+              flex: 1,
+              height: Math.max(2, ((v - enAz) / aralik) * 40),
+              backgroundColor:
+                i === degerler.length - 1 ? t.renk.vurgu : t.renk.cizgiParlak,
+              borderRadius: 1,
+            }}
+          />
+        ),
+      )}
     </View>
   );
 }
@@ -86,12 +132,42 @@ export default function BilancoDetayi() {
   );
 
   const v = b.veri;
+  const [secilenAlan, setSecilenAlan] = React.useState(SERI_ALANI);
+
   // SERI EN YENI BASTA GELIYOR; cizim SOLDAN SAGA eski -> yeni
   // olmali, yoksa artan bir egilim azaliyor gibi gorunur.
   const seri = v ? [...v.seri].reverse() : [];
+  // SURUM KAYMASINA DAYANIKLI.
+  //
+  // Uygulama `TABAN`i sabit tutuyor ve CANLI beslemeyi cekiyor; yani
+  // magazadaki surum ile yayindaki besleme AYNI ANDA degismiyor.
+  // `seri_alanlari` henuz yayimlanmamis bir beslemede yoksa, bu satir
+  // olmadan `alanlar` bos kalir ve EGILIM KUTUSU TUMDEN KAYBOLURDU --
+  // yeni bir ozellik eklerken calisan bir ozelligi kirmak.
+  //
+  // Geri dusus ESKI DAVRANISIN TA KENDISI: yalnizca hasilat, tek
+  // kalem oldugu icin secici de gorunmuyor. Etiket yine UYDURULMUYOR,
+  // `olcumler`den geliyor. Bu bir kusuru ortmuyor: beslemenin alani
+  // GERCEKTEN urettigini `sozlesme-sinamasi.mjs` 499 dosyada ve
+  // `test_bilanco_besleme.py` yapida ayrica tutuyor.
+  const alanlar = v?.seri_alanlari?.length
+    ? v.seri_alanlari
+    : (v?.olcumler ?? [])
+        .filter((o) => o.alan === SERI_ALANI && o.ad)
+        .map((o) => ({ alan: o.alan, ad: o.ad }));
+
+  // SECIM DUSUYOR, EFEKT YOK. Baska bir sirkete gecildiginde secili
+  // kalem o sirkette olmayabilir (ornegin FAVÖK yok). `useEffect` ile
+  // duzeltmek bir kare BOS tablo gosterirdi; turetmek gostermiyor.
+  const secili = alanlar.some((a) => a.alan === secilenAlan)
+    ? secilenAlan
+    : alanlar[0]?.alan || SERI_ALANI;
+  const seciliAd = alanlar.find((a) => a.alan === secili)?.ad || "";
+
+  // Donem basina BIR yuva; bos donem `null` -- atilmiyor (bkz. Kivilcim).
   const cizim = seri
-    .map((s) => s[SERI_ALANI])
-    .filter((x): x is number => typeof x === "number" && Number.isFinite(x));
+    .map((s) => s[secili])
+    .map((x) => (typeof x === "number" && Number.isFinite(x) ? x : null));
 
   return (
     <>
@@ -264,8 +340,15 @@ export default function BilancoDetayi() {
               </View>
             )}
 
-            {/* EGILIM -- son donemler. */}
-            {cizim.length >= 3 ? (
+            {/* EGILIM -- son donemler.
+                KUTU ARTIK CIZIME DEGIL SERIYE BAGLI. Once kosul
+                `cizim.length >= 3` idi: secili kalemin noktasi aza
+                dusunce kutu -- ve icindeki SECICI -- kaybolurdu,
+                yani okur geri donemezdi. Kivilcim hala 3 nokta
+                istiyor; tablo her durumda duruyor.
+                Olculdu: bu degisiklik hasilat noktasi 3'ten az olan
+                2 sirkette tabloyu GORUNUR kiliyor (486'da 2). */}
+            {alanlar.length > 0 && seri.length > 0 ? (
               <View
                 style={[
                   d.kutu,
@@ -277,8 +360,80 @@ export default function BilancoDetayi() {
                 ]}
               >
                 <Text style={[d.kutuBaslik, { color: t.renk.notr }]}>
-                  HASILAT · SON {cizim.length} DÖNEM
+                  {seciliAd.toLocaleUpperCase("tr")} · SON {seri.length} DÖNEM
                 </Text>
+
+                {/* KALEM SECICI.
+                    Tek kalem varsa SUNULMUYOR: secenegi olmayan bir
+                    secici, dokunulabilir gorunup hicbir sey yapmaz.
+                    DOKUNMA HEDEFI 44x44 (WCAG 2.5.8) -- bu deponun
+                    kendi kurali ve `mobil/erisim_olcumu.mjs` olcuyor;
+                    yukseklik `minHeight` ile, genislik dolgu ile
+                    saglaniyor. */}
+                {alanlar.length > 1 ? (
+                  <ScrollView
+                    horizontal
+                    showsHorizontalScrollIndicator={false}
+                    contentContainerStyle={d.seciciSatiri}
+                    accessibilityRole="tablist"
+                  >
+                    {alanlar.map((a) => {
+                      const acik = a.alan === secili;
+                      return (
+                        <Pressable
+                          key={a.alan}
+                          onPress={() => setSecilenAlan(a.alan)}
+                          // ROL "tab", "button" DEGIL -- OLCULDU.
+                          //
+                          // Ilk yazimda `accessibilityRole="button"` +
+                          // `accessibilityState={{ selected }}` vardi ve
+                          // gercek tarayicida olctugumde `aria-selected`
+                          // DOM'a HIC YAZILMAMISTI: secili kalemin tek
+                          // isareti RENKTI, yani ekran okuyucu hangi
+                          // kalemin acik oldugunu soyleyemiyordu.
+                          //
+                          // Iki sebep vardi, ikisi de olcumle bulundu:
+                          //   1. react-native-web `accessibilityState`i
+                          //      DEGIL duz `aria-selected` propunu
+                          //      okuyor (kaynagi: createDOMProps).
+                          //   2. `aria-selected` zaten `role="button"`
+                          //      uzerinde GECERSIZ ARIA -- yalnizca
+                          //      tab/option/row/gridcell'de anlamli.
+                          //
+                          // Dogru olan rolun kendisiydi: bu satir bir
+                          // sekme kumesi, sarmalayici da `tablist`.
+                          // Her iki prop da veriliyor: yerli taraf
+                          // `accessibilityState`i, web `aria-selected`i
+                          // okuyor ("platform farki kusuru gizler").
+                          accessibilityRole="tab"
+                          accessibilityState={{ selected: acik }}
+                          aria-selected={acik}
+                          accessibilityLabel={`${a.ad} serisini göster`}
+                          style={[
+                            d.secici,
+                            {
+                              borderColor: acik ? t.renk.vurgu : t.renk.cizgi,
+                              backgroundColor: acik
+                                ? t.renk.cizgi
+                                : "transparent",
+                              borderRadius: t.r.kucuk,
+                            },
+                          ]}
+                        >
+                          <Text
+                            style={[
+                              d.seciciYazi,
+                              { color: acik ? t.renk.yazi : t.renk.yazi2 },
+                            ]}
+                          >
+                            {a.ad}
+                          </Text>
+                        </Pressable>
+                      );
+                    })}
+                  </ScrollView>
+                ) : null}
+
                 <Kivilcim degerler={cizim} />
                 {seri.map((s) => (
                   <View key={`${s.etiket}-${s.bitis}`} style={d.seriSatiri}>
@@ -286,7 +441,7 @@ export default function BilancoDetayi() {
                       {s.etiket}
                     </Text>
                     <Text style={[d.seriDeger, { color: t.renk.yazi2 }]}>
-                      {s.metin?.[SERI_ALANI] || "—"}
+                      {s.metin?.[secili] || "—"}
                     </Text>
                   </View>
                 ))}
@@ -392,6 +547,22 @@ const d = StyleSheet.create({
     gap: 8,
   },
   seriDeger: { fontSize: 13, fontVariant: ["tabular-nums"] },
+  // KALEM SECICI. Yatay kaydirilabiliyor: bes etiket dar telefonda
+  // (390 px) tek satira sigmiyor ve sarmalamak kutuyu buyutuyordu.
+  seciciSatiri: { flexDirection: "row", gap: 8, paddingVertical: 2 },
+  secici: {
+    borderWidth: StyleSheet.hairlineWidth,
+    paddingHorizontal: 12,
+    // 44x44 DOKUNMA HEDEFI (WCAG 2.5.8) -- `erisim_olcumu.mjs`
+    // olcuyor. Yazi 13 px oldugundan yukseklik dolgudan DEGIL
+    // `minHeight`ten geliyor; dolguya birakmak 34 px uretirdi
+    // (bu depoda bir kez olculdu ve kirmizi yandi).
+    minHeight: 44,
+    minWidth: 44,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  seciciYazi: { fontSize: 13, fontWeight: "600" },
   bag: {
     borderWidth: StyleSheet.hairlineWidth,
     paddingHorizontal: 16,
