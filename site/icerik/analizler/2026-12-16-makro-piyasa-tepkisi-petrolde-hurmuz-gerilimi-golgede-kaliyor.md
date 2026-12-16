@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-petrolde-hurmuz-gerilimi-golgede-kaliyor-2026-12-16
 baslik: Petrolde Hürmüz gerilimi gölgede kalıyor
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde +%0,46 yükseldi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde +%0,59 yükseldi.
 sirket: Piyasa tepkisi: Petrolde Hürmüz gerilimi gölgede kalıyor
 kod: OLAY
 donem: 2026-12-16
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: BloombergHT.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,09 (son 3677,43).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,46 (son 44551,50).
+- **Altın** 1 saat içinde geriledi: -%0,16 (son 3671,01).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,59 (son 44454,40).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
