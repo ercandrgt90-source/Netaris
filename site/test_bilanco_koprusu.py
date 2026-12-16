@@ -47,6 +47,7 @@ import json
 import pathlib
 import re
 import sys
+import tempfile
 
 _SITE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(_SITE))
@@ -104,14 +105,25 @@ print("\n2) BILINMIYOR ILE BAYAT AYRI: bozuk defter alan URETMIYOR")
 
 # Nobetci alani goremezse TETIKLEMIYOR. O yuzden bozuk defter
 # "bakis cok eski" gibi degil, HIC ALAN YOK gibi gorunmeli.
+# GECICI DEFTER GECICI DIZINDE -- `site/cikti` ICINDE DEGIL.
+#
+# OLCULDU (2026-12-16): ilk yazim defteri `site/cikti` altina yaziyor,
+# dizini `mkdir(parents=True)` ile OLUSTURUYOR, sonunda dosyayi silip
+# DIZINI BIRAKIYORDU. CI'da `site/cikti` yok; `test_zaman_bombasi.py`
+# bu dosyayi `site/` sinamalarindan ONCE kosturuyor, ardindan
+# `test_aciklama.py` bos dizini uretilmis site sanip "0 sayfa" ile
+# KIRMIZI donuyordu. Haber hatti 12:29'dan itibaren her kosuda dustu,
+# site ~7 saat yayimlanmadi. Yerelde gorunmedi: gelistiricide
+# `site/cikti` zaten var. Kural (otomasyon.yml): sinama urunun
+# ciktisina dokunmaz.
 _asil = insa.BILANCO_NOBET
+_gdizin = tempfile.TemporaryDirectory()
 try:
-    _yok = _SITE / "cikti" / "__olmayan_defter__.json"
+    _yok = pathlib.Path(_gdizin.name) / "__olmayan_defter__.json"
     insa.BILANCO_NOBET = _yok
     esit(insa.bilanco_nobet_ozeti(), {}, "defter YOKSA alan uretilmiyor")
 
-    _gecici = _SITE / "cikti" / "__bozuk_defter__.json"
-    _gecici.parent.mkdir(parents=True, exist_ok=True)
+    _gecici = pathlib.Path(_gdizin.name) / "__bozuk_defter__.json"
     _gecici.write_text("{bozuk json", encoding="utf-8")
     insa.BILANCO_NOBET = _gecici
     esit(insa.bilanco_nobet_ozeti(), {}, "defter BOZUKSA alan uretilmiyor")
@@ -140,9 +152,7 @@ try:
     esit(insa.bilanco_nobet_ozeti(), {}, "defter LISTEYSE cokmuyor")
 finally:
     insa.BILANCO_NOBET = _asil
-    for _f in (_SITE / "cikti" / "__bozuk_defter__.json",):
-        if _f.exists():
-            _f.unlink()
+    _gdizin.cleanup()
 
 print("\n3) SOZLESME: ureten ile OKUYAN ayni alan adini kullaniyor")
 
