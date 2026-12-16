@@ -32,7 +32,7 @@
   "yorumlanan": 30,
   "haberler": [
     {
-      "baslik": "Merkez Bankası Başkanı'nın röportaj metninin yayımlandığına dair duyuru",
+      "baslik": "Merkez Bankası Başkanı'nın röportaj metninin yayımlanmasına ilişkin duyuru",
       "baslik_kaynak": "Announcement of the publication of the Governor's interview transcript",
       "ozet": "Statement from the Bank of England",
       "cevrildi": true,
@@ -60,7 +60,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "adres": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -70,11 +70,11 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
-      "foto_atif": "Tony Webster · CC-BY-2.0"
+      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
-      "baslik": "EBA, EIOPA ve ESMA, 2026 DORA belirleme süreçlerine dayanarak 19 BİT üçüncü taraf sağlayıcısını kritik olarak belirlemiştir",
+      "baslik": "EBA, EIOPA ve ESMA, 2026 DORA atama süreçlerine dayanarak 19 üçüncü taraf BİT sağlayıcısını kritik olarak belirlemiştir",
       "baslik_kaynak": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
       "ozet": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process 16 December 2026 Digital Finance and Innovation Joint Committee The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs)…",
       "cevrildi": true,
@@ -1305,7 +1305,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Strategy, STRC'nin aşırı ihraç edildiğini kabul ediyor ve Bitcoin'deki düşüşler için nakit biriktiriyor",
+      "baslik": "Strategy, STRC'nin aşırı ihracını kabul ediyor ve Bitcoin'deki düşüşler için nakit biriktiriyor",
       "baslik_kaynak": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
       "ozet": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
       "cevrildi": true,
@@ -1545,25 +1545,25 @@
       "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
     },
     {
-      "baslik": "10 soruda \"doğal gazda kademeli tarife\"",
-      "baslik_kaynak": "10 soruda \"doğal gazda kademeli tarife\"",
-      "ozet": "Doğal gazda desteğin adil dağıtılmasının amaçlandığı uygulama kapsamında her il için farklı tüketim limitleri belirlenirken, bu limitlerin aşılması durumunda destek oranı değişiyor.",
+      "baslik": "Son dakika...Malatya'da 4,8 büyüklüğünde deprem. Çevre illerde de hissedildi",
+      "baslik_kaynak": "Son dakika...Malatya'da 4,8 büyüklüğünde deprem! Çevre illerde de hissedildi",
+      "ozet": "Son dakika... Malatya'nın Pütürge ilçesinde 4,8 büyüklüğünde deprem meydana geldi. Sarsıntı Gaziantep, Şanlıurfa, Elazığ ve Diyarbakır'da da hissedildi.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/10-soruda-dogal-gazda-kademeli-tarife/4160912",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Enerji",
+      "adres": "https://www.dunya.com/gundem/son-dakikamalatyada-48-buyuklugunde-deprem-cevre-illerde-de-hissedildi-haberi-851205",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Borsa",
       "tarih": "2026-12-16",
       "tarih_gorunur": "16 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-13-96820bdd.jpg",
-      "foto_atif": "AyyanD · CC-BY-SA-4.0"
+      "foto": "/statik/foto/borsa-11-39672784.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Avrupa'dan Musk'a 15,6 milyar euroluk rakip: Starlink'in askeri alternatifi geliştiriliyor",
@@ -1590,6 +1590,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
       "foto_atif": "Peter Griffin · CC0"
+    },
+    {
+      "baslik": "Faizsiz kredi yarışı 150 bin TL'ye kadar çıktı: İşte banka banka yeni teklifler",
+      "baslik_kaynak": "Faizsiz kredi yarışı 150 bin TL'ye kadar çıktı: İşte banka banka yeni teklifler",
+      "ozet": "Bankalar, aralık ayında yeni müşterilere yönelik faizsiz kredi ve nakit avans kampanyalarını güncelledi. Sıfır faizli finansman imkanı 150 bin TL'ye kadar ulaşırken, 100 bin TL ihtiyaç kredisinde aylık taksitler ve toplam geri ödeme tutarları da değişti. İşte 15 Aralık itibarıyla bankaların sunduğu güncel teklifler...",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/foto-galeri/ekonomi/faizsiz-kredi-yarisi-150-bin-tlye-kadar-cikti-iste-banka-banka-yeni-teklifler-galeri-851206",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Bankacılık",
+      "tarih": "2026-12-16",
+      "tarih_gorunur": "16 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
+      "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
       "baslik": "Vergi yüzsüzleri 2026 listesi açıklandı: İşte en borçlu olan 10 şirket",
@@ -1685,27 +1706,6 @@
       "foto_atif": "Nathan.cima · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Gümüşte korkutan tablo. Altından iki kat hızlı düşüyor",
-      "baslik_kaynak": "Gümüşte korkutan tablo! Altından iki kat hızlı düşüyor",
-      "ozet": "Gümüş fiyatlarında satış baskısı sürereken gram gümüş bugün yüzde 2'ye yakın değer kaybederek 69,38 TL'ye, ons gümüş fiyatı ise yüzde 1,78 düşüşle 42,05 dolara indi. Büyük fonların düşüş yönlü pozisyonlarının Şubat 2024'ten bu yana en yüksek seviyeye ulaşması ise dikkat çekiyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/foto-galeri/ekonomi/gumuste-korkutan-tablo-altindan-iki-kat-hizli-dusuyor-galeri-851193",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-12-16",
-      "tarih_gorunur": "16 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/altin-ve-emtia-7-f0316ba0.jpg",
-      "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Borsa günün ilk yarısında negatif seyretti",
       "baslik_kaynak": "Borsa günün ilk yarısında negatif seyretti",
       "ozet": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,59 değer kaybederek 10.832,61 puana düştü.",
@@ -1771,78 +1771,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-13-96820bdd.jpg",
       "foto_atif": "AyyanD · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "FAO'dan kritik uyarı: Gıda güvenliğinde 'yeni nesil' tehditler kapıda",
-      "baslik_kaynak": "FAO'dan kritik uyarı: Gıda güvenliğinde 'yeni nesil' tehditler kapıda",
-      "ozet": "Birleşmiş Milletler Gıda ve Tarım Örgütü'nün (FAO) yayımladığı \"Geleceği Tarama\" raporuna göre; iklim değişikliği, dijitalleşme, yeni nesil kirleticiler ve akıllı ambalajlar gibi küresel eğilimler gelecekte gıda güvenliğini kökten değiştirecek yeni tehdit ve riskleri beraberinde getirecek.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/saglik/faodan-kritik-uyari-gida-guvenliginde-yeni-nesil-tehditler-kapida-haberi-937907",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Tarım ve gıda",
-      "tarih": "2026-12-16",
-      "tarih_gorunur": "16 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Gıda, tüketici fiyat endeksinde en yüksek ağırlıklı gruplardan biridir; rekolte ve girdi maliyeti enflasyona hızlı geçer.",
-      "kanallar": [
-        "Enflasyon: gıda fiyatları manşet enflasyonun en oynak bileşenidir; bu yüzden çekirdek enflasyon ayrıca izlenir.",
-        "Girdi maliyeti: gübre, yem ve akaryakıt fiyatı üretici maliyetini belirler; bunların çoğu ithal ve döviz cinsidir.",
-        "Dış ticaret: hububat ve yağlı tohumda ithalat bağımlılığı, rekolte sonucunu cari dengeye bağlar."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/tarim-ve-gida-9-f860582e.jpg",
-      "foto_atif": "Hugh Venables · CC-BY-SA-2.0"
-    },
-    {
-      "baslik": "Dünyanın en büyük çip üreticisi TSMC Teksas’ta fabrika kuracak",
-      "baslik_kaynak": "Dünyanın en büyük çip üreticisi TSMC Teksas’ta fabrika kuracak",
-      "ozet": "Dünyanın en büyük sözleşmeli çip üreticisi Taiwan Semiconductor Manufacturing Company (TSMC), ABD’deki üretim faaliyetlerini genişletmek amacıyla Teksas eyaletindeki Brazos County bölgesini seçti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/dunyanin-en-buyuk-cip-ureticisi-tsmc-teksasta-fabrika-kuracak-haberi-937904",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-16",
-      "tarih_gorunur": "16 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-12-22856bbd.jpg",
-      "foto_atif": "Diliff · CC-BY-SA-3.0"
-    },
-    {
-      "baslik": "Bitcoin'de toparlanma ne zaman başlayacak? Analistlerden 1 ila 3 yıl uyarısı",
-      "baslik_kaynak": "Bitcoin'de toparlanma ne zaman başlayacak? Analistlerden 1 ila 3 yıl uyarısı",
-      "ozet": "Bitcoin fiyatının 44 bin dolar bandına kadar gerilemesi, kripto para piyasasında toparlanmanın ne zaman başlayacağına ilişkin beklentileri yeniden gündeme taşıdı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/finans/kripto-para/bitcoinde-toparlanma-ne-zaman-baslayacak-analistlerden-1-ila-3-yil-uyarisi-haberi-937900",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-16",
-      "tarih_gorunur": "16 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
-      "kanallar": [
-        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
-        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
-        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
-        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
-      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
       "baslik": "Vakıfbank'a ihracat için 2 milyar euroluk kaynak",
@@ -2095,6 +2023,32 @@
       "foto_atif": "usepagov · PDM"
     },
     {
+      "baslik": "22 milyon aboneyi ilgilendiren kademeli doğal gaz tarifesi: Limit aşılırsa destek ne kadar oluyor? İşte 10 soruda yanıtlar",
+      "baslik_kaynak": "22 milyon aboneyi ilgilendiren kademeli doğal gaz tarifesi: Limit aşılırsa destek ne kadar oluyor? İşte 10 soruda yanıtlar",
+      "ozet": "Doğal gazda desteğin adil dağıtılmasının amaçlandığı uygulama kapsamında her il için farklı tüketim limitleri belirlenirken, bu limitlerin aşılması durumunda destek oranı değişiyor.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/enerji/22-milyon-aboneyi-ilgilendiren-kademeli-dogal-gaz-tarifesi-limit-asilirsa-destek-ne-kadar-oluyor-iste-10-soruda-yanitlar-81993",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Enerji",
+      "tarih": "2026-12-16",
+      "tarih_gorunur": "16 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-12-87d7f650.jpg",
+      "foto_atif": "AliAbuRas · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Benzin ve motorinde yeni ÖTV tutarları belli oldu: İşte güncel rakamlar",
       "baslik_kaynak": "Benzin ve motorinde yeni ÖTV tutarları belli oldu: İşte güncel rakamlar",
       "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
@@ -2147,6 +2101,53 @@
       "foto_atif": "namisito · CC-BY-SA-4.0"
     },
     {
+      "baslik": "Vadeli işlemler yükseliyor, Bitcoin düşüyor: Piyasaları neler etkiliyor?",
+      "baslik_kaynak": "Vadeli işlemler yükseliyor, Bitcoin düşüyor: Piyasaları neler etkiliyor?",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/economy-news/vadeli-islemler-yukseliyor-yapay-zeka-hisseleri-toparlanyor-bitcoin-dusuyor-4196833",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-16",
+      "tarih_gorunur": "16 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
+    },
+    {
+      "baslik": "BIST 100 düşüşte: ABD ÜFE öncesi kritik destek 10.800",
+      "baslik_kaynak": "BIST 100 düşüşte: ABD ÜFE öncesi kritik destek 10.800",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/economy-news/bist-100-dususte-abd-ufe-oncesi-kritik-destek-10800-4196815",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-16",
+      "tarih_gorunur": "16 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
+      "kanallar": [
+        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
+        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
+        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
+        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enflasyon-15-0af2c135.jpg",
+      "foto_atif": "Marek Ślusarczyk ( Tupungato ) Photo portfolio · CC-BY-3.0"
+    },
+    {
       "baslik": "SEC, CFTC, FINRA ve NFA ile Sınav Zirvesi'ne Ev Sahipliği Yaptı",
       "baslik_kaynak": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
       "ozet": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
@@ -2175,7 +2176,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2185,8 +2186,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
-      "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
+      "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
       "baslik": "ESMA, fairCT'yi Tahviller için Konsolide Veri Akışı Sağlayıcısı olarak yetkilendirmiştir",
@@ -2385,7 +2386,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "adres": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2395,8 +2396,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
-      "foto_atif": "Myotus · CC-BY-4.0"
+      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
+      "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
       "baslik": "Japonya Merkez Bankası Hesapları (10 Aralık)",
@@ -2406,7 +2407,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2416,8 +2417,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
-      "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
+      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
+      "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
       "baslik": "Tankan (Aralık): Özet ve Ana Hatlar",
@@ -2427,7 +2428,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2437,8 +2438,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
-      "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
     },
     {
       "baslik": "ESMA, AB hisse senedi piyasalarının yapısına ilişkin veri tabanlı değerlendirmesini yayımladı",
