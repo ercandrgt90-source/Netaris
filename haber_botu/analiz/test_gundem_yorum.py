@@ -213,5 +213,39 @@ esit("Şirket haberleri" in gy.MAKRO_KONULAR, False,
      "tek sirket haberi makro kanal anlatmayi hak etmez")
 esit("Düzenleme" in gy.MAKRO_KONULAR, False, "idari islem makro degil")
 
+print("\nYABANCI MERKEZ BANKASI YERLI BAGLAM ALMIYOR")
+# Olculdu (2026-12-16): "Isvec Merkez Bankasi faizi sabit tuttu"
+# uygulamada "TCMB politika faizi, yurt ici fonlama maliyetinin
+# cipasidir" paragrafiyla yayimlandi.
+_TCMB = gy.YERLI_BAGLAMI["Para politikası"][0]
+for _b in ("İsveç Merkez Bankası faizi sabit tuttu: 2027 için artış sinyali",
+           "Özbekistan Merkez Bankası faizi yüzde 14'te tuttu"):
+    _r = gy.siniflandir(_b, "Para politikası", "Dünya", ticari=True)
+    esit(_r.yorumlanir and _r.neden_onemli != _TCMB, True,
+         f"yabanci: {_b[:40]}")
+# Ulke merkez bankasini NITELEMIYORSA yerli kalir; baslikta baska bir
+# yerde "Fed" gecmesi ozneyi degistirmez.
+for _b in ("Merkez Bankası Fed kararının ardından faizi sabit tuttu",
+           "Merkez Bankasından kredi kararı: Süre uzatıldı",
+           "TCMB: Enflasyonun ana eğilimi geriledi"):
+    _r = gy.siniflandir(_b, "Para politikası", "Ekonomim", ticari=True)
+    esit(_r.neden_onemli, _TCMB, f"yerli: {_b[:40]}")
+import baglam as _bg  # noqa: E402
+esit(_bg.merkez_bankasi_ulkesi("Japonya'nın merkez bankası faiz artırdı"),
+     "JP", "iyelik ekli nitelik")
+esit(_bg.merkez_bankasi_ulkesi("Avrupa Merkez Bankası faizi indirdi"),
+     "EU", "Avrupa")
+# Niteleyici ulke GENEL ulke karari vermiyor (yalnizca MB kalibinda).
+esit(_bg.haber_ulkesi("Türkiye-Azerbaycan doğalgaz anlaşması imzalandı"),
+     "TR", "Azerbaycan basligin her yerinde ulke belirlemiyor")
+esit(_bg.haber_ulkesi("Romanya Merkez Bankası oybirliğiyle faizi sabit tuttu"),
+     "RO", "Romanya MB TR sayilmiyor")
+esit(_bg.haber_ulkesi("Merkez Bankası faizi sabit tuttu"), "TR",
+     "nitelenmemis MB hala TR")
+# Yeni ulke kodu okunur ada sahip olmali -- olay grubu adlandiriyor.
+import olay_grubu as _og  # noqa: E402
+for _i, _u in list(_bg.ULKE_ADLARI) + list(_bg._MB_ULKE_EK):
+    esit(_u in _og.ULKE_ADI, True, f"{_u} okunur ada sahip")
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)

@@ -214,10 +214,55 @@ def haber_ulkesi(baslik: str, kurum: str = "", bolge: str = "") -> str:
     for isaret, ulke in ULKE_ADLARI:
         if isaret in b:
             return ulke
+    # "<ulke> merkez bankasi": asagidaki genel "merkez bankasi" -> TR
+    # eslesmesinden ONCE.
+    mb = merkez_bankasi_ulkesi(baslik)
+    if mb:
+        return mb
     for isaret, ulke in BASLIK_ULKE:
         if isaret in b:
             return ulke
     return "TR" if bolge == "TR" else ""
+
+
+#: "<ulke> merkez bankasi" -- BASLIK_ULKE'deki ulke adlari (kurum ve
+#: kisi adlari DEGIL: "Merkez Bankasi Fed kararinin ardindan..." yerli
+#: bir haberdir, "fed" ulkeyi degil baglami soyluyor).
+_MB_ULKE_EK = (("avrupa", "EU"), ("japonya", "JP"), ("ingiltere", "GB"),
+               ("abd", "US"), ("amerika", "US"), ("almanya", "EU"),
+               ("fransa", "EU"), ("italya", "EU"), ("ispanya", "EU"),
+               # YALNIZCA NITELEYICI OLARAK. Bu ulkeler `ULKE_ADLARI`na
+               # KONMADI: oradaki ad basligin HERHANGI bir yerinde ulkeyi
+               # belirliyor ve "Turkiye-Azerbaycan dogalgaz anlasmasi"
+               # TR yerine AZ olurdu. Burada yalnizca "<ulke> merkez
+               # bankasi" kalibinda sayiliyor. Olculdu (2026-12-16):
+               # "Romanya/Ozbekistan Merkez Bankasi" TR sayiliyordu.
+               ("ozbekistan", "UZ"), ("kazakistan", "KZ"),
+               ("azerbaycan", "AZ"), ("ukrayna", "UA"),
+               ("yeni zelanda", "NZ"), ("sili", "CL"),
+               ("kolombiya", "CO"), ("tayland", "TH"),
+               ("filipinler", "PH"), ("malezya", "MY"),
+               ("romanya", "RO"))
+
+
+def merkez_bankasi_ulkesi(baslik: str) -> str:
+    """"merkez bankasi"ni NITELEYEN ulke. Nitelenmemisse bos dizge.
+
+    "Isvec Merkez Bankasi", "Japonya'nin merkez bankasi" -> SE, JP.
+    "Merkez Bankasi faizi sabit tuttu" -> "" (ulke soylenmemis).
+    Yalnizca HEMEN ONCEKI kelimeye bakiyor: basligin baska yerinde
+    gecen bir ulke ("Merkez Bankasi, Isvec'teki karar sonrasi...")
+    merkez bankasinin kimligini belirlemiyor.
+    """
+    b = " " + _katla(baslik) + " "
+    adlar = [(i.strip(" '"), u) for i, u in ULKE_ADLARI] + list(_MB_ULKE_EK)
+    for m in re.finditer(r"merkez bankasi", b):
+        once = b[:m.start()].rstrip()
+        once = re.sub(r"'?n?[iu]n$", "", once)
+        for ad, ulke in adlar:
+            if once.endswith(" " + ad) or once == ad:
+                return ulke
+    return ""
 
 
 def _sayi_degeri(metin: str) -> float | None:

@@ -33,6 +33,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+import baglam as _baglam  # ayni dizin (analiz/); ulke karari tek yerde
+
 #: Turkce harfleri ASCII karsiligina indirir.
 #:
 #: Her modulde ayri bir tablo duruyor; bu bilincli. Bu dosya yalnizca
@@ -853,6 +855,21 @@ def siniflandir(baslik: str, konu: str, kurum: str = "",
     # aktardigi icin yabanci cerceveye dusuyordu. Turk kurumu haberin
     # OZNESI oldugunda, aktaran kim olursa olsun yerli baglam dogru.
     yerli = kurum in YERLI_KURUMLAR or _icerir(baslik, YERLI_ISARETLER)
+    # "MERKEZ BANKASI" HER ULKENIN. Olculdu (2026-12-16): "Isvec Merkez
+    # Bankasi faizi sabit tuttu" uygulamada TCMB paragrafiyla ("TCMB
+    # politika faizi, yurt ici fonlama maliyetinin cipasidir")
+    # yayimlandi. Ayni kusur `baglam.haber_ulkesi`nde 2026-08-22'de
+    # cozulmustu ("Brezilya merkez bankasi"); cozum buraya yayilmamisti.
+    # Tek yerli isaret genel "merkez bankasi" ise ve onu bir ULKE
+    # niteliyorsa haber yerli DEGIL. Basligin tamamina bakmak (ilk
+    # yazim `haber_ulkesi`) "Merkez Bankasi Fed kararinin ardindan..."
+    # basligini ABD sayiyordu -- "Fed" baglam, ozne degil.
+    if (yerli and kurum not in YERLI_KURUMLAR
+            and not _icerir(baslik, tuple(
+                i for i in YERLI_ISARETLER if i != "merkez bankasi"))):
+        _u = _baglam.merkez_bankasi_ulkesi(baslik)
+        if _u and _u != "TR":
+            yerli = False
     if yerli:
         veri = YERLI_BAGLAMI.get(konu) or KONU_BAGLAMI.get(konu)
         baslik_metni = BASLIK_YERLI

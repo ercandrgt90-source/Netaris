@@ -76,6 +76,9 @@ ULKE_ADI = {
     "MX": "Meksika", "AR": "Arjantin", "ZA": "Güney Afrika",
     "ID": "Endonezya", "SA": "Suudi Arabistan", "IL": "İsrail",
     "EG": "Mısır", "PL": "Polonya", "HU": "Macaristan", "CZ": "Çekya",
+    "UZ": "Özbekistan", "KZ": "Kazakistan", "AZ": "Azerbaycan",
+    "UA": "Ukrayna", "NZ": "Yeni Zelanda", "CL": "Şili", "CO": "Kolombiya",
+    "TH": "Tayland", "PH": "Filipinler", "MY": "Malezya", "RO": "Romanya",
 }
 
 _AY = ("Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
