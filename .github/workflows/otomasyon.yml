@@ -303,13 +303,37 @@ jobs:
           #
           # Gecen testin ciktisinin kimseye faydasi yok: gecti demek
           # yeterli. Dusen testin ciktisi ise TAMAMEN basiliyor.
+          #
+          # KIRLETME DENETIMI HER DOSYADAN SONRA, YALNIZCA SONDA DEGIL.
+          #
+          # Olculdu (2026-12-16): `site/test_bilanco_koprusu.py` bos
+          # bir `site/cikti` dizini birakti; ardindan kosan
+          # `site/test_aciklama.py` onu uretilmis site sanip "0 sayfa"
+          # ile DUSTU. Asagidaki son denetime HIC SIRA GELMEDI, gunluk
+          # suclu yerine KURBANI gosterdi ve hat ~7 saat kirmizi kaldi.
+          # Burada kirleten dosya ADIYLA ve dusen testten ONCE soyleniyor.
+          kirletti_mi() {              # $1 = az once kosan dosya
+            if [ "$cikti_vardi" = "hayir" ] && [ -e site/cikti ]; then
+              echo "--- KIRLETTI: $1 site/cikti dizinini olusturdu."
+              echo "Sinama gecici dizin kullanmali. (Alt surec kosturan"
+              echo "bir sinamaysa -- test_zaman_bombasi -- suclu onun"
+              echo "kosturdugu dosyalardan biri.) Birakilanlar:"
+              find site/cikti | head -20
+              printf 'KIRLETEN: %s\n' "$1" > /tmp/test-kirlilik.txt
+              find site/cikti | head -20 >> /tmp/test-kirlilik.txt
+              bildir "$1" /tmp/test-kirlilik.txt
+              exit 1
+            fi
+          }
           calistir() {                 # $1 = yorumlayici, $2 = dosya
             if ! "$1" "$2" > /tmp/test-cikti.txt 2>&1; then
+              kirletti_mi "$2"
               echo "--- DUSTU: $2"
               cat /tmp/test-cikti.txt
               bildir "$2" /tmp/test-cikti.txt
               exit 1
             fi
+            kirletti_mi "$2"
             echo "gecti  $2"
           }
           for t in $(find haber_botu site -name "test_*.py" | sort); do
