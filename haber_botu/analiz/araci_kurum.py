@@ -421,7 +421,7 @@ def _sinyaller(r: Rapor, simdi: Donem, once: Donem) -> list[Sinyal]:
             yon=Yon.DIKKAT,
             gerekce=(
                 f"yatırım faaliyeti gelirleri, vergi öncesi kârın "
-                f"{bicim.yuzde(yp.deger)}'ine denk — aracılık komisyonu değil "
+                f"{bicim.iyelik(bicim.yuzde(yp.deger), 'yonelme')} denk — aracılık komisyonu değil "
                 "portföy getirisi ağır basıyor, bu kalem piyasa koşullarına "
                 "aracılık gelirinden daha duyarlıdır"
             ),
@@ -437,7 +437,7 @@ def _sinyaller(r: Rapor, simdi: Donem, once: Donem) -> list[Sinyal]:
                 gerekce=(
                     f"TMS 29 kapsamında {bicim.sayi(abs(pp) / 1e9, 2)} milyar TL "
                     f"parasal kayıp yazılmış — vergi öncesi kârın "
-                    f"{bicim.yuzde(abs(pp) / abs(simdi.vergi_oncesi_kar) * 100)}'i. "
+                    f"{bicim.iyelik(bicim.yuzde(abs(pp) / abs(simdi.vergi_oncesi_kar) * 100))}. "
                     "Nakit ve alacak gibi parasal varlıkları borçlarından fazla "
                     "olan şirket enflasyon ortamında bu kalemde kayıp yazar"
                 ),
@@ -453,7 +453,7 @@ def _sinyaller(r: Rapor, simdi: Donem, once: Donem) -> list[Sinyal]:
                 gerekce=(
                     f"vergi satırı gider değil {bicim.sayi(simdi.vergi / 1e9, 2)} "
                     f"milyar TL GELİR olarak yazılmış (net kârın "
-                    f"{bicim.yuzde(pay * 100)}'i); ertelenmiş vergi kaynaklı bu "
+                    f"{bicim.iyelik(bicim.yuzde(pay * 100))}); ertelenmiş vergi kaynaklı bu "
                     "kalem her dönem tekrarlanmaz"
                 ),
             ))
@@ -504,7 +504,7 @@ def _sinyaller(r: Rapor, simdi: Donem, once: Donem) -> list[Sinyal]:
             baslik="Net kârın önemli bölümü esas faaliyetten gelmiyor",
             yon=Yon.DIKKAT,
             gerekce=(
-                f"faaliyet dışı net gelir, net kârın {bicim.yuzde(fd.deger)}'ini "
+                f"faaliyet dışı net gelir, net kârın {bicim.iyelik(bicim.yuzde(fd.deger), 'belirtme')} "
                 "oluşturuyor — bu kalem tekrarlanabilir olmayabilir"
             ),
         ))

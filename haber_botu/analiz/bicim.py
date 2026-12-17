@@ -88,6 +88,78 @@ def sayi(d: float | None, basamak: int = 1, isaretli: bool = False) -> str:
     return bicim.replace(".", ",")
 
 
+#: Sayinin OKUNUSUNDA son kelimenin (son unlu, unluyle mi bitiyor).
+#: "%40" "yuzde kirk" okunur ve eki "kirk"a gore alir: "%40'ı".
+_BIRLER = {1: ("i", False), 2: ("i", True), 3: ("ü", False),
+           4: ("ü", False), 5: ("i", False), 6: ("ı", True),
+           7: ("i", True), 8: ("i", False), 9: ("u", False)}
+_ONLAR = {1: ("u", False), 2: ("i", True), 3: ("u", False),
+          4: ("ı", False), 5: ("i", True), 6: ("ı", False),
+          7: ("i", False), 8: ("i", False), 9: ("ı", False)}
+
+
+def _son_kelime(n: int) -> tuple[str, bool]:
+    if n == 0:
+        return ("ı", False)                      # sifir
+    if n % 10:
+        return _BIRLER[n % 10]
+    if n % 100:
+        return _ONLAR[(n % 100) // 10]
+    if n % 1000:
+        return ("ü", False)                      # yuz
+    if n % 1_000_000:
+        return ("i", False)                      # bin
+    if n % 1_000_000_000:
+        return ("u", False)                      # milyon
+    return ("ı", False)                          # milyar
+
+
+def iyelik(metin: str, hal: str = "") -> str:
+    """Bicimlenmis sayiya iyelik eki: "%40,0" -> "%40,0'ı".
+
+    OLCULDU (2026-12-17): uc uretici ek SABIT yaziyordu ("{yuzde}'i"):
+    "%40'i", "%6'i" yayimlaniyordu. Ek sayinin okunusundaki SON
+    kelimeye gore secilir; ondalik kisim ayri sayi gibi okunur
+    ("4,05" -> "dört virgül sıfır beş" -> "beş" -> 'i).
+    Sayi bulunamazsa metin oldugu gibi doner -- yanlis ek, eksik ekten
+    kotudur.
+    """
+    import re as _re
+    m = _re.search(r"(\d[\d.]*)(?:,(\d+))?(?!.*\d)", metin or "")
+    if not m:
+        return metin
+    grup = m.group(2) if m.group(2) is not None else m.group(1)
+    unlu, unluyle = _son_kelime(int(grup.replace(".", "")))
+    ek = ("s" if unluyle else "") + unlu
+    # hal: "" iyelik ("%40'ı"), "yonelme" ("%40'ına"), "belirtme"
+    # ("%40'ını"). Ikinci ek iyelik unlusune uyar.
+    if hal == "yonelme":
+        ek += "n" + ("a" if unlu in "ıu" else "e")
+    elif hal == "belirtme":
+        ek += "n" + unlu
+    return f"{metin}'{ek}"
+
+
+_YUZDE_EKI = __import__("re").compile(
+    r"(%\d[\d.]*(?:,\d+)?)'(?:i|ı|u|ü|si|sı|su|sü)(n[aeiıuü])?\b")
+
+
+def yuzde_eklerini_duzelt(metin: str) -> str:
+    """Metindeki "%N'<iyelik>" eklerini sayinin okunusuna gore duzeltir.
+
+    YAYINDA calisiyor (`insa.ayristir`): depodaki 256 analiz sayfasi
+    sabit "'i"/"'ine"/"'ini" ile yazilmisti (olculdu, 2026-12-17) ve
+    ureticiyi duzeltmek onlari duzeltmez. Yalnizca iyelik (+ yonelme /
+    belirtme) kalibina dokunuyor; "%40'in", "%5'inde" gibi baska ekler
+    eslesmiyor.
+    """
+    def _yap(m):
+        n = m.group(2) or ""
+        hal = "" if not n else ("yonelme" if n[1] in "ae" else "belirtme")
+        return iyelik(m.group(1), hal)
+    return _YUZDE_EKI.sub(_yap, metin or "")
+
+
 def yuzde(d: float | None, isaretli: bool = False, basamak: int = 1) -> str:
     """Turkce yuzde: isaret, sonra %, sonra sayi.
 

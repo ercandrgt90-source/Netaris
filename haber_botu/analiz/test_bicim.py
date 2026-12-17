@@ -177,6 +177,33 @@ _ONEK = ("Trump: Iran, son 5 aylik askeri catisma sirasinda kendilerine verilen 
 esit(bicim.manset_kisalt(_ONEK), _ONEK, "bastaki 'Kaynak:' oneki korunuyor")
 
 
+# IYELIK EKI SAYININ OKUNUSUNDAN. Olculdu (2026-12-17): uc uretici
+# "{yuzde}'i" yaziyordu -- "%40'i", "%6'i" yayimlandi.
+for _m, _b in (("%40", "%40'ı"), ("%6", "%6'sı"), ("%2", "%2'si"),
+               ("%3", "%3'ü"), ("%9", "%9'u"), ("%10", "%10'u"),
+               ("%45", "%45'i"), ("%100", "%100'ü"), ("%60", "%60'ı"),
+               ("%20", "%20'si"), ("%40,0", "%40,0'ı"),
+               ("%4,05", "%4,05'i"), ("%1.000", "%1.000'i"),
+               ("%12,5", "%12,5'i"), ("—", "—")):
+    esit(bicim.iyelik(_m), _b, f"iyelik {_m}")
+for _m, _h, _b in (("%40", "yonelme", "%40'ına"), ("%2", "yonelme", "%2'sine"),
+                   ("%9", "belirtme", "%9'unu"), ("%6", "belirtme", "%6'sını"),
+                   ("%3", "yonelme", "%3'üne")):
+    esit(bicim.iyelik(_m, _h), _b, f"iyelik {_m} {_h}")
+# YAYIN SUZGECI: depodaki eski metin duzeliyor, baska eklere dokunmuyor.
+esit(bicim.yuzde_eklerini_duzelt(
+    "kârın %40'i; payın %3,4'ine denk; %6'ini; %45'i; %40'in; %5'inde"),
+    "kârın %40'ı; payın %3,4'üne denk; %6'sını; %45'i; %40'in; %5'inde",
+    "eski metin yayında düzeliyor, diğer eklere dokunulmuyor")
+esit(bicim.yuzde_eklerini_duzelt("%2'sine"), "%2'sine", "doğru ek değişmiyor")
+# Kaynakta sabit ek kalmasin: bicimlenmis sayiya yapisik "'i".
+import re as _re  # noqa: E402
+_kok = pathlib.Path(__file__).resolve().parent
+for _ad in ("araci_kurum.py", "yazar.py"):
+    _m = _re.findall(r"bicim\.yuzde\([^\n]*\)\}'[iıuü]",
+                     (_kok / _ad).read_text(encoding="utf-8"))
+    esit(_m, [], f"{_ad}: yüzdeye sabit iyelik eki yok")
+
 if _kaldi:
     print(f"{_kaldi} TEST KALDI, {_gecti} gecti")
     sys.exit(1)

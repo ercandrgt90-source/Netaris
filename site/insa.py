@@ -924,6 +924,10 @@ def ayristir(yol: pathlib.Path) -> Belge:
     Hicbir hata mesaji da vermez -- bu yuzden tam burada engelliyoruz.
     """
     ham = yol.read_text(encoding="utf-8-sig")
+    # YUZDE EKLERI YAYINDA DUZELTILIYOR (`bicim.yuzde_eklerini_duzelt`):
+    # depodaki sayfalar sabit "'i" ekiyle uretilmisti ("%40'i").
+    if _bicim is not None:
+        ham = _bicim.yuzde_eklerini_duzelt(ham)
     belge = Belge()
 
     if not ham.startswith("---"):

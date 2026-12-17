@@ -250,7 +250,7 @@ def _nakit_bolumu(rapor: Rapor, simdi) -> str:
     if simdi.favok and simdi.favok > 0:
         donusum = fna / simdi.favok
         p.append(
-            f"FAVÖK'ün {bicim.yuzde(donusum * 100)}'i nakde dönüşmüş "
+            f"FAVÖK'ün {bicim.iyelik(bicim.yuzde(donusum * 100))} nakde dönüşmüş "
             f"(FNA/FAVÖK {bicim.kat(donusum)})."
         )
         if donusum < 0.7:
