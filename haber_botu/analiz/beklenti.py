@@ -159,6 +159,12 @@ class Beklenti:
     esik_deger: str = ""
     esik_kaynak: str = ""     # "beklenti" | "onceki"
     dallar: tuple[Dal, ...] = field(default_factory=tuple)
+    #: Olculmus fiyat tepkisi -- KUTUNUN, dalin degil. Tepkiler olay
+    #: TURUNE gore toplaniyor, surprizin yonune gore degil; ayni cumle
+    #: iki dalin altinda birebir tekrarlaniyor ve okur onu o yone ozgu
+    #: sanıyordu (olculdu, 2026-12-17). `Dal.olcum` geriye donuk uyum
+    #: icin duruyor, `kur` onu artik doldurmuyor.
+    olcum: str = ""
 
     @property
     def dolu(self) -> bool:
@@ -239,11 +245,19 @@ def _tepki_ozeti(tepkiler: list[tuple[str, float]], en_az: int = 3) -> str:
             continue
         ort = sum(abs(d) for d in degerler) / len(degerler)
         yukari = sum(1 for d in degerler if d > 0)
+        # EK GEREKTIRMEYEN KALIP. "gözlemin {n}'inde" sayinin
+        # okunusuna gore ek istiyor ve sabit "'inde" yanlisti: canlida
+        # "136 gözlemin 66'inde" (dogrusu 66'sında), "2'inde" (2'sinde)
+        # yaziyordu (olculdu, 2026-12-17).
         parca.append(f"{varlik} ortalama %{_vir(ort)} hareket etti "
-                     f"({len(degerler)} gözlemin {yukari}'inde yukarı)")
+                     f"({len(degerler)} gözlem, {yukari} kez yukarı)")
     if not parca:
         return ""
-    return "Geçmiş benzer açıklamalarda " + "; ".join(parca) + "."
+    # YON BAGIMSIZLIGI CUMLEDE: kutu duzeyinde tek kez basiliyor ve
+    # okur onu "yukari gelirse" dalina ait sanmamali. Pencere sabit
+    # (`pencere_sn = 3600`), cumle de onu soyluyor.
+    return ("Geçmiş benzer açıklamalardan sonraki ilk saatte, sonuç "
+            "hangi yönde gelirse gelsin: " + "; ".join(parca) + ".")
 
 
 def kur(kod: str, ad: str, konu: str, son_deger: float | None,
@@ -331,9 +345,10 @@ def kur(kod: str, ad: str, konu: str, son_deger: float | None,
 
     dallar = (
         Dal(yon="ustunde", baslik=f"{esik} üzerinde gelirse",
-            mekanizma=yukari, olcum=olcum),
+            mekanizma=yukari),
         Dal(yon="altinda", baslik=f"{esik} altında gelirse",
-            mekanizma=asagi, olcum=olcum),
+            mekanizma=asagi),
     )
     return Beklenti(kod=kod, ad=ad, son_deger=son, son_tarih=son_tarih,
-                    esik_deger=esik, esik_kaynak=kaynak, dallar=dallar)
+                    esik_deger=esik, esik_kaynak=kaynak, dallar=dallar,
+                    olcum=olcum)

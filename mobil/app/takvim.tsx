@@ -34,6 +34,47 @@ import { BayatUyarisi, Durum, Etiket, tarihTR } from "../src/bilesen";
 import { useTema } from "../src/tema";
 import { useVeri } from "../src/veri";
 
+/**
+ * Gosterilecek kosullu dallar. Yayin ACIKLANDIYSA "su olursa" dallari
+ * suresini doldurmus: surpriz yonu biliniyorsa yalnizca GERCEKLESEN dal,
+ * bilinmiyorsa hicbiri. Olculdu (2026-12-17): iki gun once aciklanmis
+ * UFE "−%0,1 uzerinde gelirse / altinda gelirse" diye duruyordu.
+ */
+function gorunenDallar(o: api.TakvimOgesi): api.TakvimDali[] {
+  if (!o.aciklandi) return o.dallar;
+  const yon = surprizYonu(o.surpriz?.yon);
+  return yon === "ustunde" || yon === "altinda"
+    ? o.dallar.filter((d) => d.yon === yon)
+    : [];
+}
+
+/**
+ * Kutunun olcum cumlesi. Yeni besleme `olcum`u kutuda tasiyor; eski
+ * beslemede ayni cumle her dalin icindeydi -- hepsi AYNIYSA bir kez
+ * gosterilmek uzere oradan aliniyor.
+ */
+function kutuOlcumu(o: api.TakvimOgesi, dallar: api.TakvimDali[]): string {
+  if (o.olcum) return o.olcum;
+  const hepsi = new Set(o.dallar.map((x) => x.olcum || ""));
+  const tek = hepsi.size === 1 ? [...hepsi][0] : "";
+  return dallar.length > 0 ? tek : "";
+}
+
+/**
+ * Surpriz yonu DALLARIN sozlugune cevriliyor. Uretici surprizi
+ * "ust" | "alt" | "tam", dallari "ustunde" | "altinda" yaziyor. Ekran
+ * surprizi "ustunde" ile karsilastiriyordu -- hic eslesmiyordu ve HER
+ * surpriz kirmizi "Beklentinin altında" basiliyordu, beklentiyi asan
+ * ya da tam tutan sonuc dahil (olculdu, 2026-12-17). Iki sozluk de
+ * kabul ediliyor; besleme bir gun hizalanirsa ekran bozulmaz.
+ */
+function surprizYonu(y?: string): "ustunde" | "altinda" | "tam" | "" {
+  if (y === "ust" || y === "ustunde") return "ustunde";
+  if (y === "alt" || y === "altinda") return "altinda";
+  if (y === "tam") return "tam";
+  return "";
+}
+
 /** Eski beslemede `metin` yokken: ham kayan noktayi degil, en cok iki
  *  ondalikli Turkce sayiyi yazar. Asil bicim beslemede. */
 function gerceklesenYedek(g: { deger: number | null; birim: string }): string {
@@ -98,6 +139,8 @@ export default function TakvimEkrani() {
               // GERCEK KONSENSUS MU, ONCEKI DEGER MI -- etiket buna
               // gore degisiyor.
               const konsensus = o.esik_kaynak === "beklenti";
+              const dallar = gorunenDallar(o);
+              const olcum = kutuOlcumu(o, dallar);
               return (
                 <View
                   key={`${o.seri}-${o.an}-${i}`}
@@ -199,27 +242,39 @@ export default function TakvimEkrani() {
                   {/* SURPRIZ: besleme bunu YALNIZCA gercek konsensus
                       varken uretiyor, yani burada ayrica kosul
                       aramaya gerek yok -- alan varsa anlamlidir. */}
-                  {o.surpriz ? (
+                  {o.surpriz && surprizYonu(o.surpriz.yon) ? (
                     <Text
                       style={[
                         d.surpriz,
                         {
                           color:
-                            o.surpriz.yon === "ustunde"
+                            surprizYonu(o.surpriz.yon) === "ustunde"
                               ? t.renk.artis
-                              : t.renk.azalis,
+                              : surprizYonu(o.surpriz.yon) === "altinda"
+                                ? t.renk.azalis
+                                : t.renk.notr,
                         },
                       ]}
                     >
-                      Beklentinin {o.surpriz.yon === "ustunde" ? "üzerinde" : "altında"}
-                      {o.surpriz.metin ? ` (${o.surpriz.metin} fark)` : ""}
+                      {surprizYonu(o.surpriz.yon) === "tam"
+                        ? "Beklentiyle aynı"
+                        : `Beklentinin ${surprizYonu(o.surpriz.yon) === "ustunde" ? "üzerinde" : "altında"}${o.surpriz.metin ? ` (${o.surpriz.metin} fark)` : ""}`}
+                    </Text>
+                  ) : null}
+
+                  {/* ACIKLANDI, DEGER YOK: nedeni yaziyor. Bos kalan
+                      kutu "veri gelmedi" diye okunurdu. */}
+                  {o.aciklandi && !o.gerceklesen && o.olcu_farkli ? (
+                    <Text style={[d.ufak, { color: t.renk.notr }]}>
+                      Beklenti aylık değişim; bizdeki seri yıllık.
+                      Kıyaslanabilir değer gösterilmiyor.
                     </Text>
                   ) : null}
 
                   {/* KOSULLU DALLAR */}
-                  {o.dallar.length > 0 ? (
+                  {dallar.length > 0 ? (
                     <View style={{ gap: 10, marginTop: 4 }}>
-                      {o.dallar.map((dal, j) => (
+                      {dallar.map((dal, j) => (
                         <View
                           key={j}
                           style={[
@@ -243,7 +298,7 @@ export default function TakvimEkrani() {
                           {/* OLCUM AYRI BASILIYOR: mekanizma akil
                               yurutme, olcum gozlem. Birlestirilirse
                               gozlem bir TAHMIN gibi okunur. */}
-                          {dal.olcum ? (
+                          {dal.olcum && dal.olcum !== olcum ? (
                             <Text
                               style={[d.dalOlcum, { color: t.renk.notr }]}
                             >
@@ -252,6 +307,14 @@ export default function TakvimEkrani() {
                           ) : null}
                         </View>
                       ))}
+                      {/* OLCUM KUTUNUN, DALIN DEGIL: yonden bagimsiz,
+                          dallarin altinda TEK KEZ. Iki dalda birebir
+                          tekrarlaninca okur onu o yone ozgu saniyordu. */}
+                      {olcum ? (
+                        <Text style={[d.dalOlcum, { color: t.renk.notr }]}>
+                          {olcum}
+                        </Text>
+                      ) : null}
                     </View>
                   ) : null}
                 </View>

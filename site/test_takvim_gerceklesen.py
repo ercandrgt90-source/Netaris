@@ -136,6 +136,16 @@ def test_olcu_uyusmazsa_gerceklesen_basilmiyor():
     uyusur = T.kutuya_ekle({"seri": "PPIFIS", "an": an, "kiyas": True}, b)
     assert "gerceklesen" not in uyusmaz, uyusmaz
     assert uyusur.get("gerceklesen", {}).get("deger") == 5.744, uyusur
+    # AMA YAYIN ACIKLANDI. Olculdu (2026-12-17): ilk duzeltme erken
+    # donuyordu; 15 Aralik UFE'si 17'sinde hala yaklasan gorunuyor ve
+    # "su olursa" dallarini gosteriyordu.
+    assert uyusmaz.get("aciklandi") is True, uyusmaz
+    assert uyusmaz.get("olcu_farkli") is True, uyusmaz
+    assert uyusur.get("aciklandi") is True and not uyusur.get("olcu_farkli")
+    # Gozlem YOKSA hicbiri isaretlenmiyor -- yaklasan yayin yaklasan kalir.
+    bos = T.kutuya_ekle({"seri": "PPIFIS", "an": "2026-12-20T13:30:00+00:00",
+                         "kiyas": False}, b)
+    assert "aciklandi" not in bos and "olcu_farkli" not in bos, bos
 
 
 def test_tepki_birimi_ureticiyle_ayni():

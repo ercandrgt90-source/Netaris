@@ -311,6 +311,16 @@ dogru("kutu basligi SECILI kalemin adini yaziyor",
     /o\.gerceklesen\.metin/.test(_tk));
   dogru("takvim donemi ISO basmiyor",
     !/\{o\.gerceklesen\.donem\}/.test(_tk));
+  // ACIKLANMIS YAYININ "SU OLURSA" DALLARI. Olculdu (2026-12-17): iki
+  // gun once aciklanmis UFE iki dali birden gosteriyordu.
+  dogru("takvim dallari gorunenDallar'dan ciziyor",
+    /\{dallar\.map\(\(dal/.test(_tk) && !/o\.dallar\.map\(\(dal/.test(_tk)
+    && /if \(!o\.aciklandi\) return o\.dallar/.test(_tk));
+  // SURPRIZ YONU HAM KARSILASTIRILMIYOR. Uretici "ust"/"alt"/"tam"
+  // yaziyor; "ustunde" ile ham karsilastirma her surprizi "altında"
+  // basiyordu.
+  dogru("takvim surpriz yonunu ham karsilastirmiyor",
+    !/o\.surpriz\.yon ===/.test(_tk));
 }
 
 // ISO GUN OKURA HAM GITMIYOR. Olculdu (2026-12-16, gercek tarayici):

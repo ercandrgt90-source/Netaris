@@ -282,6 +282,28 @@ for _alan, _metin in (("takvim aciklamasi", _t["aciklama"]),):
 esit(_o["kesin"], False, "kesin=False TAŞINIYOR")
 esit(M.takvim_ogesi(_kutu(kesin=True))["kesin"], True, "kesin=True taşınıyor")
 
+# --- OLCU FARKLI AMA ACIKLANDI ---
+# Olculdu (2026-12-17): `aciklandi` yalnizca `gerceklesen`den
+# turetiliyordu; olcu uyusmadigi icin degeri bastirilan UFE iki gun
+# sonra hala yaklasan gorunuyordu.
+_af = M.takvim_ogesi(_kutu(aciklandi=True, olcu_farkli=True))
+esit(_af["aciklandi"], True, "ölçü farklı yayın AÇIKLANDI sayılıyor")
+esit(_af["olcu_farkli"], True, "nedeni istemciye gidiyor")
+esit("gerceklesen" in _af, False, "değer yine BASILMIYOR")
+esit(_o["aciklandi"], False, "bayraksız ve değersiz öğe yaklaşan kalıyor")
+
+# --- SURPRIZ YONU: URETICININ SOZLUGU UYGULAMADA TANINIYOR ---
+# Olculdu (2026-12-17): uretici "ust"/"alt"/"tam" yaziyor, uygulama
+# "ustunde" ile karsilastiriyordu -- her surpriz "Beklentinin altında"
+# diye kirmizi basiliyordu. Bu dosyanin asagidaki sinamasi da
+# "ustunde" kullaniyordu, yani kusuru URETICININ DEGIL kendi
+# varsayiminin sozluguyle sinadi. Sozluk artik URETICIDEN okunuyor.
+import takvim_gerceklesen as _tg  # noqa: E402
+_tk = (_KOK.parent / "mobil" / "app" / "takvim.tsx").read_text(encoding="utf-8")
+for _f in (1.0, -1.0, 0.0):
+    _y = _tg.surpriz(_f + 1, 1.0)["yon"]
+    esit(f'"{_y}"' in _tk, True, f"üreticinin surpriz yönü '{_y}' uygulamada tanınıyor")
+
 # --- BEKLENTI ILE ONCEKI DEGER AYRI ---
 # Esik bazen gercek piyasa konsensusu, bazen yalnizca ONCEKI deger.
 # Ikisini "beklenti" diye tek alana koymak, olmayan bir konsensus
@@ -320,6 +342,10 @@ esit(bool(_o["dallar"][0]["mekanizma"]), True, "mekanizma metni var")
 # MEKANIZMA ILE OLCUM AYRI ALAN: biri akil yurutme, oteki gozlem.
 # Birlestirilirse olcum bir tahmin gibi okunur.
 esit(bool(_o["dallar"][0]["olcum"]), True, "ölçüm ayrı alanda")
+# OLCUM KUTUNUN. Olculdu (2026-12-17): ayni cumle iki dalda birebir
+# tekrarlaniyordu; tepkiler yone gore degil olay turune gore.
+_ok = M.takvim_ogesi(_kutu(beklenti=_Beklenti(olcum="Geçmiş… BTC ortalama")))
+esit(_ok["olcum"], "Geçmiş… BTC ortalama", "kutu düzeyi ölçüm beslemede")
 esit(M.takvim_ogesi(_kutu(beklenti=None))["dallar"], [],
      "beklenti yoksa dal listesi BOŞ (çökmüyor)")
 

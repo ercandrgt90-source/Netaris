@@ -621,6 +621,8 @@
             {% if d.olcum %}<p class="brifing-olcum">{{ d.olcum }}</p>{% endif %}
           </div>
           {% endfor %}
+          {# Olcum KUTUNUN, yonden bagimsiz: dallarin altinda tek kez. #}
+          {% if b.olcum %}<p class="brifing-olcum">{{ b.olcum }}</p>{% endif %}
         </div>
       </div>
       {% endif %}

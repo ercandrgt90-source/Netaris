@@ -167,8 +167,12 @@ def kutuya_ekle(kutu: dict, b=None) -> dict:
     # buyukluk; okur "ÜFE %5,74 geldi, beklenti −%0,1" diye okur.
     # "Henuz bizde yok" yanlis bir sayidan iyidir. Bayrak yoksa
     # (eski cagiran) davranis degismiyor.
-    if kutu.get("kiyas") is False:
-        return kutu
+    #
+    # AMA YAYIN YINE DE ACIKLANDI. Ilk duzeltme burada erken donuyordu
+    # ve "aciklandi" bayragi gerceklesen alanina bagli oldugu icin
+    # 15 Aralik UFE'si 17 Aralik'ta hala YAKLASAN gorunuyor, "−%0,1
+    # uzerinde gelirse" dallarini gosteriyordu (olculdu, 2026-12-17).
+    # Gozlem geldiyse yayin aciklanmistir; yalnizca DEGER basilmaz.
     try:
         an = _dt.datetime.fromisoformat(an_metin)
     except ValueError:
@@ -177,6 +181,11 @@ def kutuya_ekle(kutu: dict, b=None) -> dict:
     g = gerceklesen(kod, an, b)
     if g is None:
         return kutu
+    if kutu.get("kiyas") is False:
+        kutu["aciklandi"] = True
+        kutu["olcu_farkli"] = True
+        return kutu
+    kutu["aciklandi"] = True
     # BICIMLENDIRME BURADA YAPILMIYOR -- SABLONDAKI `olcum` SUZGECI
     # YAPIYOR.
     #

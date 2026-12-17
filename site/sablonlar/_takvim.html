@@ -65,6 +65,13 @@
         </span>
         {% endif %}
       </p>
+      {% elif k.olcu_farkli %}
+      {# Yayin ACIKLANDI ama beklenti baska olcude (aylik), serimiz
+         yillik: sayiyi yan yana koymak yanlis kiyas olurdu. #}
+      <p class="takvim-gerceklesen">
+        <span class="takvim-cikti-etiket">AÇIKLANDI</span>
+        <span class="takvim-tarih">beklenti aylık değişim; bizdeki seri yıllık, kıyaslanabilir değer yok</span>
+      </p>
       {% endif %}
 
       {% if k.beklenti %}
@@ -119,6 +126,8 @@
               {% endif %}
             </div>
             {% endfor %}
+            {# Olcum KUTUNUN: yonden bagimsiz, dallarin ALTINDA tek kez. #}
+            {% if b.olcum %}<p class="takvim-olcum">{{ b.olcum }}</p>{% endif %}
           </div>
         </details>
       </div>

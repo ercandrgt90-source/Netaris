@@ -126,7 +126,13 @@ export type TakvimOgesi = {
   kesin: boolean;
   kaynak: string;
   aciklandi: boolean;
+  /** Aciklandi ama beklenti baska olcude (aylik), seri yillik: deger
+   *  bilerek yok. Istege bagli (eski besleme). */
+  olcu_farkli?: boolean;
   dallar: TakvimDali[];
+  /** Olculmus fiyat tepkisi -- kutunun, yonden bagimsiz. Istege bagli
+   *  (eski beslemede dallarin icinde tekrarlaniyordu). */
+  olcum?: string;
   onceki_deger?: string;
   onceki_tarih?: string;
   esik_deger?: string;

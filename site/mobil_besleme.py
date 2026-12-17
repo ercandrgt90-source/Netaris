@@ -455,7 +455,12 @@ def takvim_ogesi(k: dict) -> dict | None:
         "kesin": bool(k.get("kesin", False)),
         # Konsensusun KAYNAGI: okur sayinin nereden geldigini bilmeli.
         "kaynak": _dizge(k.get("kaynak")),
-        "aciklandi": g is not None,
+        # Olcu uyusmayan yayinda `gerceklesen` YOK ama yayin aciklandi
+        # (`takvim_gerceklesen.kutuya_ekle`). Bayrak alandan turetilince
+        # gecmis yayin yaklasan gorunuyordu.
+        "aciklandi": g is not None or bool(k.get("aciklandi")),
+        # Istemci "neden deger yok" sorusunu cevaplayabilsin.
+        "olcu_farkli": bool(k.get("olcu_farkli")),
     }
 
     if b is not None:
@@ -465,6 +470,8 @@ def takvim_ogesi(k: dict) -> dict | None:
         # "beklenti" | "onceki" -- istemci bunu OKUMAK ZORUNDA.
         kayit["esik_kaynak"] = _dizge(_alan(b, "esik_kaynak"))
         kayit["dallar"] = [_dal(d) for d in dallar]
+        # Olculmus tepki KUTUNUN (bkz. `beklenti.Beklenti.olcum`).
+        kayit["olcum"] = _dizge(_alan(b, "olcum"))
     else:
         kayit["dallar"] = []
 

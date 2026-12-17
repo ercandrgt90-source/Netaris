@@ -187,6 +187,24 @@ es("kutuda esik Turkce", _bk.esik_deger, "85 bin")
 es("kutuda son deger Turkce", _bk.son_deger, "57 bin")
 
 
+# --------------------------------------------------------------------
+# OLCUM KUTUNUN, DALIN DEGIL. Olculdu (2026-12-17): ayni "Gecmis benzer
+# aciklamalarda BTC ortalama %0,33..." cumlesi iki dalda birebir
+# tekrarlaniyordu -- tepkiler olay TURUNE gore, yone gore degil. Okur
+# onu o yone ozgu saniyordu.
+# --------------------------------------------------------------------
+_tp = [("BTC", 0.3), ("BTC", -0.4), ("BTC", 0.5)]
+ko = B.kur("CPIAUCSL", "ABD TÜFE", "Enflasyon", 3.73, "%", "2026-06-01",
+           tepkiler=_tp)
+dogru("olcum kutuda", bool(ko.olcum))
+dogru("olcum dallarda TEKRARLANMIYOR",
+      all(not d.olcum for d in ko.dallar) and len(ko.dallar) == 2)
+dogru("olcum yonden bagimsiz oldugunu soyluyor",
+      "hangi yönde gelirse gelsin" in ko.olcum)
+# Sabit "'inde" eki sayinin okunusuna uymuyordu ("66'inde", "2'inde").
+dogru("olcumde sayiya yapisik ek yok", "'inde" not in ko.olcum
+      and "gözlem, " in ko.olcum)
+
 print(f"{gecti} gecti, {len(kaldi)} kaldi")
 for k in kaldi:
     print("  X", k)
