@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3679,10).
-- **Bitcoin** 1 saat içinde geriledi: -%0,17 (son 44971,10).
+- **Altın** 1 saat içinde yatay kaldı (son 3679,83).
+- **Bitcoin** 1 saat içinde yatay kaldı (son 45028,70).
 - **Brent petrol** günlük bazda geriledi: -%1,13 — 2026-12-15 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*

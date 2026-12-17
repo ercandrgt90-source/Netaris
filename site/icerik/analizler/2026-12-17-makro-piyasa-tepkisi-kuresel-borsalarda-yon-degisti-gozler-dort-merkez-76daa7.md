@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-kuresel-borsalarda-yon-degisti-gozler-dort-merkez-76daa7-2026-12-17
 baslik: Küresel borsalarda yön değişti: Gözler dört merkez bankasının faiz kararında
-ozet: Faiz kararı. Bitcoin 1 saat içinde -%0,17 geriledi.
+ozet: Faiz kararı. Altın 1 saat içinde +%0,04 yatay kaldı.
 sirket: Piyasa tepkisi: Küresel borsalarda yön değişti: Gözler dört merkez bankasının faiz kararında
 kod: OLAY
 donem: 2026-12-17
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3679,10).
-- **Bitcoin** 1 saat içinde geriledi: -%0,17 (son 44971,10).
+- **Altın** 1 saat içinde yatay kaldı (son 3679,83).
+- **Bitcoin** 1 saat içinde yatay kaldı (son 45027,80).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
