@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3677,31).
-- **Bitcoin** 1 saat içinde geriledi: -%0,28 (son 45041,60).
+- **Altın** 1 saat içinde yükseldi: +%0,11 (son 3676,96).
+- **Bitcoin** 1 saat içinde geriledi: -%0,58 (son 44834,90).
 - **Brent petrol** günlük bazda geriledi: -%1,13 — 2026-12-15 tarihli gözlem.
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
@@ -42,7 +42,7 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Dünya.
 
 ## Daha önce ne olmuştu
 
-- 2026-12-17 — Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı (BRENT -%1,1, BTC -%0,3, XAU %0,0)
+- 2026-12-17 — Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı (BRENT -%1,1, BTC -%0,6, XAU +%0,1)
 - 2026-12-17 — Hürmüz Boğazı gerilimi ve sürpriz stok düşüşü petrolü yukarı taşıdı: Brent… (BRENT -%1,1, BTC +%0,3, XAU %0,0)
 - 2026-12-17 — Petrolde sert yükseliş: Hürmüz Boğazı'nda yeni saldırılar fiyatları ateşledi (BRENT -%1,1, BTC %0,0, XAU %0,0)
 - 2026-12-17 — Petrol fiyatlarında sert dönüş: Hürmüz'de gerilim yeniden tırmanıyor (BRENT -%1,1, BTC %0,0, XAU %0,0)
