@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 17,
+  "yorumlanan": 18,
   "haberler": [
     {
       "baslik": "Fon Akış Hesapları (2026 3. Çeyrek, Ön Rakamlar)",
@@ -95,10 +95,10 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Japonya, elektrikli ve hibrit araçlara yıllık 27.000 yen ile 87.000 yen arasında değişen yeni bir vergi getirmeyi düşünüyor: Nikkei",
+      "baslik": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
       "baslik_kaynak": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -116,10 +116,10 @@
       "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Suudi Arabistan liderliğindeki koalisyon: Yemen'deki Husiler tarafından krallığın doğu bölgesine fırlatılan iki balistik füze imha edildi",
+      "baslik": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
       "baslik_kaynak": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1236,6 +1236,53 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
+      "baslik": "Zeo Energy CEO’su 21.044 dolarlık hisse satın aldı",
+      "baslik_kaynak": "Zeo Energy CEO’su 21.044 dolarlık hisse satın aldı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/zeo-energy-ceosu-21044-dolarlk-hisse-satn-ald-93CH-4198157",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Enerji",
+      "tarih": "2026-12-17",
+      "tarih_gorunur": "17 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
+      "foto_atif": "W.carter · CC0"
+    },
+    {
+      "baslik": "Santos ve ortakları Papua LNG projesine yaklaşık 14 milyar dolar yatırım onayı verdi",
+      "baslik_kaynak": "Santos ve ortakları Papua LNG projesine yaklaşık 14 milyar dolar yatırım onayı verdi",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/stock-market-news/santos-ve-ortaklar-papua-lng-projesine-yaklask-14-milyar-dolar-yatrm-onay-verdi-4198155",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Enerji",
+      "tarih": "2026-12-17",
+      "tarih_gorunur": "17 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-13-2cf47f9f.jpg",
+      "foto_atif": "Quintin Soloviev · CC-BY-4.0"
+    },
+    {
       "baslik": "Viant Technology CFO’su 274.130 dolarlık A sınıfı hisse sattı",
       "baslik_kaynak": "Viant Technology CFO’su 274.130 dolarlık A sınıfı hisse sattı",
       "ozet": "",
@@ -1344,27 +1391,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/altin-ve-emtia-7-5b638b57.jpg",
       "foto_atif": "Joyofmuseums · CC-BY-SA-4.0"
-    },
-    {
-      "baslik": "BillionToOne CTO David Tsao, şirkete ait 879.900 dolarlık hisse sattı",
-      "baslik_kaynak": "BillionToOne CTO David Tsao, şirkete ait 879.900 dolarlık hisse sattı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/billiontoone-cto-david-tsao-sirkete-ait-879900-dolarlk-hisse-satt-93CH-4198143",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-17",
-      "tarih_gorunur": "17 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Cevdet Yılmaz'dan emekli maaşı açıklaması: \"Yeterli bulmuyoruz, çalışıyoruz\"",
@@ -2256,27 +2282,6 @@
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
-      "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
-    },
-    {
-      "baslik": "Bitcoin'deki kayıplar 2015'ten bu yana en kötü ayı piyasasına işaret ediyor, senatörler WLFI'ın bankacılık lisansını inceliyor ve daha fazlası",
-      "baslik_kaynak": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-      "ozet": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "kurum": "The Block",
-      "kurum_tam": "The Block",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-16",
-      "tarih_gorunur": "16 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
