@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-tcmb-faiz-kararinin-ozetini-yayimladi-aralik-enflasyonu-ebc315-2026-12-17
 baslik: TCMB faiz kararının özetini yayımladı: Aralık enflasyonu için ilk sinyal geldi
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%1,09 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,51 yükseldi.
 sirket: Piyasa tepkisi: TCMB faiz kararının özetini yayımladı: Aralık enflasyonu için ilk sinyal geldi
 kod: OLAY
 donem: 2026-12-17
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: Dünya.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,17 (son 3673,20).
-- **Bitcoin** 1 saat içinde yükseldi: +%1,09 (son 45727,80).
+- **Altın** 1 saat içinde geriledi: -%0,10 (son 3676,38).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,51 (son 45654,30).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
