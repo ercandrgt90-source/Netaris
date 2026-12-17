@@ -1,6 +1,6 @@
 {
  "kod": "BUCIM",
- "cekildi": "2026-11-24T23:34:20Z",
+ "cekildi": "2026-12-17T21:33:12Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,20 +12,20 @@
   "gelir": {
    "Revenue": 3791000000.0,
    "Gross Profit": 662320000.0,
-   "Operating Income": 310800000.0,
+   "Operating Income": 103920000.0,
    "Net Income": 500930000.0,
    "Net Cash (Debt)": -6064000000.0,
    "Operating Cash Flow": 543480000.0,
    "Capital Expenditures": -1417000000.0
   },
   "gelir_onceki": {
-   "Revenue": 2796000000.0,
-   "Gross Profit": 283380000.0,
-   "Operating Income": -117190000.0,
-   "Net Income": 205600000.0,
+   "Revenue": 3627000000.0,
+   "Gross Profit": 255690000.0,
+   "Operating Income": -152030000.0,
+   "Net Income": 266730000.00000003,
    "Net Cash (Debt)": -3802000000.0,
-   "Operating Cash Flow": -1806000000.0,
-   "Capital Expenditures": 1818000000.0
+   "Operating Cash Flow": -2359000000.0,
+   "Capital Expenditures": -1258000000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 4377000000.0,
    "Gross Profit": 970960000.0,
-   "Operating Income": 476330000.0,
+   "Operating Income": 344210000.0,
    "Net Income": 364490000.0,
    "Net Cash (Debt)": -4912000000.0,
    "Operating Cash Flow": -174080000.0,
@@ -145,14 +145,15 @@
    "Net Income": 510120000.0,
    "Depreciation & Amortization": 354520000.0,
    "Operating Cash Flow": 543480000.0,
-   "Capital Expenditures": -1417000000.0
+   "Capital Expenditures": -1417000000.0,
+   "Cash Interest Paid": 320850000.0
   },
   "nakit_onceki": {
-   "Net Income": 185240000.0,
-   "Depreciation & Amortization": 236780000.0,
-   "Operating Cash Flow": -1806000000.0,
-   "Capital Expenditures": 1818000000.0,
-   "Cash Interest Paid": 108400000.0
+   "Net Income": 246760000.0,
+   "Depreciation & Amortization": 298480000.0,
+   "Operating Cash Flow": -2359000000.0,
+   "Capital Expenditures": -1258000000.0,
+   "Cash Interest Paid": 139510000.0
   },
   "nakit_g1": {
    "Net Income": 342830000.0,

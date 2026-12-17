@@ -1,6 +1,6 @@
 {
  "kod": "CGCAM",
- "cekildi": "2026-11-24T23:34:29Z",
+ "cekildi": "2026-12-17T21:33:20Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -73,7 +73,7 @@
   ],
   "bilanco": {
    "Accounts Receivable": 832510000.0,
-   "Inventory": 550700000.0,
+   "Inventory": 570240000.0,
    "Total Current Assets": 2200000000.0,
    "Total Assets": 7156000000.0,
    "Total Current Liabilities": 814300000.0,

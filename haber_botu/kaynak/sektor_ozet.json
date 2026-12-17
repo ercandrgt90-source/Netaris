@@ -3160,13 +3160,13 @@
  "Temel malzeme": {
   "sektor": "Temel malzeme",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 55,
+  "sirket_sayisi": 60,
   "medyan": {
-   "brut_marj": 17.47085201793722,
-   "net_marj": 1.022012578616352,
-   "roe": 0.5430799220272904,
-   "cari_oran": 1.516181183059557,
-   "borc_ozkaynak": 0.14533402352399852
+   "brut_marj": 18.350348516738062,
+   "net_marj": 1.2546217659053744,
+   "roe": 0.546996111690514,
+   "cari_oran": 1.4842705973931616,
+   "borc_ozkaynak": 0.14114141247226858
   },
   "sirket": {
    "ACSEL": {
@@ -3275,11 +3275,11 @@
     "borc_ozkaynak": 0.21868628022138073
    },
    "BTCIM": {
-    "brut_marj": 25.053475935828878,
-    "net_marj": -1.5727554179566565,
-    "roe": -0.20436674834509744,
-    "cari_oran": 0.9368870610566277,
-    "borc_ozkaynak": 0.1927367150641846
+    "brut_marj": 0.6281444582814446,
+    "net_marj": -35.99003735990037,
+    "roe": -5.345516424977804,
+    "cari_oran": 0.6499102333931778,
+    "borc_ozkaynak": 0.1369488014205386
    },
    "BUCIM": {
     "brut_marj": 17.47085201793722,
@@ -3588,6 +3588,34 @@
     "roe": 3.3700432900432897,
     "cari_oran": 1.7605882352941176,
     "borc_ozkaynak": 0.061454545454545456
+   },
+   "LMKDC": {
+    "brut_marj": 38.3616775682955,
+    "net_marj": 20.679107348980377,
+    "roe": 5.71451355661882,
+    "cari_oran": 3.176741130091984,
+    "borc_ozkaynak": -0.1925571504518873
+   },
+   "MERCN": {
+    "brut_marj": 31.063397680164144,
+    "net_marj": 6.783635526150496,
+    "roe": 2.1456953642384105,
+    "cari_oran": 1.080536912751678,
+    "borc_ozkaynak": 0.6029801324503311
+   },
+   "MRSHL": {
+    "brut_marj": 42.52177777777778,
+    "net_marj": -21.899555555555555,
+    "roe": -23.198681732580038,
+    "cari_oran": 0.9552102376599635,
+    "borc_ozkaynak": 0.396864406779661
+   },
+   "NUHCM": {
+    "brut_marj": 31.390056022408963,
+    "net_marj": 16.490721288515406,
+    "roe": 3.470707442888725,
+    "cari_oran": 3.7037548315847597,
+    "borc_ozkaynak": -0.20659543109801032
    }
   },
   "atlanan": [
@@ -3598,94 +3626,6 @@
    [
     "VERUS",
     "eksik: brut_kar, faaliyet_kari"
-   ],
-   [
-    "AFYON",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "AKCNS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ALBTN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ALKA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ALKIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "AYES",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BAGFS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BAHKM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BASCM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BMSCH",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BMSTL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BOBET",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BRSAN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BSOKE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BTCIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BUCIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CEMTS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CGCAM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CIMSA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CMBTN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CMENT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CVKMD",
-    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "DNISI",
@@ -3796,10 +3736,6 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "LMKDC",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
     "MARBL",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
@@ -3812,15 +3748,11 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "MERCN",
+    "ORMA",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "MRSHL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "NUHCM",
+    "OYAKC",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -3844,7 +3776,27 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "SERNT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SODSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "SUMAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TARKM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TEZOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TKFEN",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -3852,7 +3804,27 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "TRALT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TRENJ",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TRMET",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "VSNMD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YBTAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YKSLN",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -3873,7 +3845,7 @@
    "BOBET": "2026-09-30",
    "BRSAN": "2026-09-30",
    "BSOKE": "2026-09-30",
-   "BTCIM": "2026-06-30",
+   "BTCIM": "2026-09-30",
    "BUCIM": "2026-09-30",
    "CEMTS": "2026-09-30",
    "CGCAM": "2026-09-30",
@@ -3917,29 +3889,58 @@
    "KMPUR": "2026-09-30",
    "KOCMT": "2026-09-30",
    "KONKA": "2026-09-30",
-   "KONYA": "2026-09-30"
+   "KONYA": "2026-09-30",
+   "LMKDC": "2026-09-30",
+   "MERCN": "2026-09-30",
+   "MRSHL": "2026-09-30",
+   "NUHCM": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
   "taze_olculen": [
-   "ACSEL"
+   "ACSEL",
+   "AFYON",
+   "AKCNS",
+   "ALBTN",
+   "ALKA",
+   "ALKIM",
+   "AYES",
+   "BAGFS",
+   "BAHKM",
+   "BASCM",
+   "BMSCH",
+   "BMSTL",
+   "BOBET",
+   "BRSAN",
+   "BSOKE",
+   "BTCIM",
+   "BUCIM",
+   "CEMTS",
+   "CGCAM",
+   "CIMSA",
+   "CMBTN",
+   "CMENT",
+   "CVKMD",
+   "LMKDC",
+   "MERCN",
+   "MRSHL",
+   "NUHCM"
   ],
   "mali": {},
   "donem_gruplari": {
    "2026-06-30": {
     "donem": "2026 2. çeyrek",
-    "sirket_sayisi": 4,
+    "sirket_sayisi": 3,
     "medyan": {
-     "brut_marj": 15.123395869761623,
-     "net_marj": 0.9968578102867905,
-     "roe": 0.7567768028186017,
-     "cari_oran": 1.4600191443945643,
-     "borc_ozkaynak": 0.11400640700785289
+     "brut_marj": 14.961514883182344,
+     "net_marj": 3.5664710385302376,
+     "roe": 1.717920353982301,
+     "cari_oran": 1.5230957479351483,
+     "borc_ozkaynak": 0.05708702064896755
     },
     "kodlar": [
      "AYES",
      "BASCM",
-     "BTCIM",
      "SUMAS"
     ]
    },
@@ -3952,7 +3953,7 @@
     ]
    }
   },
-  "tazelendi": "2026-11-30T03:37:39+00:00"
+  "tazelendi": "2026-12-17T21:35:33+00:00"
  },
  "Temel tüketim": {
   "sektor": "Temel tüketim",
