@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-exchange-of-letters-between-the-governor-and-the-143eee-2026-12-17
 baslik: Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026
-ozet: Enflasyon verisi. Altın 1 saat içinde +%0,26 yükseldi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde -%0,18 geriledi.
 sirket: Piyasa tepkisi: Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026
 kod: OLAY
 donem: 2026-12-17
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: BoE.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yükseldi: +%0,26 (son 3686,29).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,22 (son 45740,70).
+- **Altın** 1 saat içinde yükseldi: +%0,18 (son 3684,47).
+- **Bitcoin** 1 saat içinde geriledi: -%0,18 (son 45625,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
