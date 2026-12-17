@@ -3958,13 +3958,13 @@
  "Temel tüketim": {
   "sektor": "Temel tüketim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 52,
+  "sirket_sayisi": 55,
   "medyan": {
-   "brut_marj": 19.642570579443678,
-   "net_marj": 0.19383467468882257,
-   "roe": 0.13847191769269693,
-   "cari_oran": 1.6016915419273972,
-   "borc_ozkaynak": 0.12617259288853375
+   "brut_marj": 19.47008171370902,
+   "net_marj": 0.10137078087048773,
+   "roe": 0.09084528497657308,
+   "cari_oran": 1.5747084548104957,
+   "borc_ozkaynak": 0.13548467728420616
   },
   "sirket": {
    "AEFES": {
@@ -4003,11 +4003,11 @@
     "borc_ozkaynak": 0.5138959467634604
    },
    "BALSU": {
-    "brut_marj": 20.19335511982571,
-    "net_marj": 5.65291394335512,
-    "roe": 6.897325137065957,
-    "cari_oran": 1.0721479500891267,
-    "borc_ozkaynak": 2.3256354876225287
+    "brut_marj": 12.511603375527427,
+    "net_marj": -38.12183544303798,
+    "roe": -6.894219763449065,
+    "cari_oran": 1.4281317758970413,
+    "borc_ozkaynak": 1.1584318962228157
    },
    "BANVT": {
     "brut_marj": 6.718105735864461,
@@ -4017,11 +4017,11 @@
     "borc_ozkaynak": -0.05757949839831237
    },
    "BESLR": {
-    "brut_marj": 19.712998847805594,
-    "net_marj": 4.337802451031738,
-    "roe": 1.976093906570597,
-    "cari_oran": 1.3327458079268293,
-    "borc_ozkaynak": 0.4169489907906666
+    "brut_marj": 25.332305914082063,
+    "net_marj": 2.0354459641687535,
+    "roe": 0.9333097782881371,
+    "cari_oran": 1.4990963855421686,
+    "borc_ozkaynak": 0.31825810440773783
    },
    "BIMAS": {
     "brut_marj": 19.47008171370902,
@@ -4031,11 +4031,11 @@
     "borc_ozkaynak": 0.1172800300568934
    },
    "BORSK": {
-    "brut_marj": 5.316221765913758,
-    "net_marj": -19.315537303216974,
-    "roe": -3.618876635034624,
-    "cari_oran": 2.4276037256562235,
-    "borc_ozkaynak": 0.05245191074634522
+    "brut_marj": 10.402039949001276,
+    "net_marj": -15.427964300892477,
+    "roe": -4.466838931955211,
+    "cari_oran": 1.5730961645358532,
+    "borc_ozkaynak": 0.06806201550387597
    },
    "CCOLA": {
     "brut_marj": 36.25983215883505,
@@ -4369,6 +4369,90 @@
     "eksik: stoklar"
    ],
    [
+    "IZFAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KAYSE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KENT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KIMMR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KNFRT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KRPLS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KRSTL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KRVGD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KTSKR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KUVVA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LILAK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MERKO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MGROS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MOPAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OBAMS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OFSYM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ORCAY",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ORZAX",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OYLUM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OZSUB",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PENGD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "PETUN",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
@@ -4389,7 +4473,35 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "SELVA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SOKE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TATGD",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TBORG",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "TUKAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ULKER",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ULUUN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VANGD",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -4398,6 +4510,10 @@
    ],
    [
     "YAPRK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YYLGD",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -4408,11 +4524,11 @@
    "ARMGD": "2026-09-30",
    "ATAKP": "2026-09-30",
    "AVOD": "2026-09-30",
-   "BALSU": "2026-06-30",
+   "BALSU": "2026-09-30",
    "BANVT": "2026-09-30",
-   "BESLR": "2026-06-30",
+   "BESLR": "2026-09-30",
    "BIMAS": "2026-09-30",
-   "BORSK": "2026-06-30",
+   "BORSK": "2026-09-30",
    "CCOLA": "2026-09-30",
    "CEMZY": "2026-09-30",
    "CRFSA": "2026-09-30",
@@ -4491,28 +4607,7 @@
    "GOKNR",
    "GOLDA",
    "GRTHO",
-   "GUNDG",
-   "IZFAS",
-   "KAYSE",
-   "KENT",
-   "KIMMR",
-   "KNFRT",
-   "KRPLS",
-   "KRSTL",
-   "KRVGD",
-   "KTSKR",
-   "KUVVA",
-   "LILAK",
-   "MERKO",
-   "MGROS",
-   "MOPAS",
-   "OBAMS",
-   "OFSYM",
-   "ORCAY",
-   "ORZAX",
-   "OYLUM",
-   "OZSUB",
-   "PENGD"
+   "GUNDG"
   ],
   "mali": {
    "BALSU": 6,
@@ -4531,23 +4626,14 @@
    },
    "2026-06-30": {
     "donem": "2026 2. çeyrek",
-    "sirket_sayisi": 4,
-    "medyan": {
-     "brut_marj": 19.712998847805594,
-     "net_marj": 4.337802451031738,
-     "roe": -0.8213913642320136,
-     "cari_oran": 1.8801747667915265,
-     "borc_ozkaynak": 0.2347004507685059
-    },
+    "sirket_sayisi": 1,
+    "medyan": {},
     "kodlar": [
-     "BALSU",
-     "BESLR",
-     "BORSK",
      "GUNDG"
     ]
    }
   },
-  "tazelendi": "2026-11-30T20:20:01+00:00"
+  "tazelendi": "2026-12-17T22:35:24+00:00"
  },
  "İletişim": {
   "sektor": "İletişim",
