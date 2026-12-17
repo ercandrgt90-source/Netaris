@@ -5106,11 +5106,11 @@
     "borc_ozkaynak": -0.10470834676119883
    },
    "MAVI": {
-    "brut_marj": 52.831992352425715,
-    "net_marj": 2.095196367402215,
-    "roe": 1.7370715276401822,
-    "cari_oran": 1.4534867975626269,
-    "borc_ozkaynak": -0.21042203289082623
+    "brut_marj": 52.67354596622889,
+    "net_marj": 4.732042347896007,
+    "roe": 4.2964652917199,
+    "cari_oran": 1.4677811939533691,
+    "borc_ozkaynak": -0.03873577903510373
    },
    "MNDTR": {
     "brut_marj": 10.268709610173026,
@@ -5386,16 +5386,112 @@
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
+    "MERIT",
+    "eksik: stoklar"
+   ],
+   [
     "BALAT",
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
-    "BIGCH",
+    "HATEK",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "MERIT",
-    "eksik: stoklar"
+    "IEYHO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "IHEVA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "INTEM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ISBIR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ISSEN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "JANTS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KAPLM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KARTN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KLSYN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KORDS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KOTON",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KRTEK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KSTUR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "KUTPO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "LUKSK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MAALT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MARTI",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MNDRS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "MNDTR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "NTHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OTKAR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "OZRDN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PARSN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "PKENT",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "RODRG",
@@ -5430,6 +5526,30 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "SNICA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SNPAM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SOHOE",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SOKM",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SONME",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "SSAAT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "SUNTK",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
@@ -5442,7 +5562,23 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "TEKTU",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "TKNSA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "TOASO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ULAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VAKKO",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
@@ -5455,6 +5591,14 @@
    ],
    [
     "YATAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YONGA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YUNSA",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -5502,7 +5646,7 @@
    "ISSEN": "2026-09-30",
    "JANTS": "2026-09-30",
    "KARTN": "2026-09-30",
-   "MAVI": "2026-07-31",
+   "MAVI": "2026-10-31",
    "MNDTR": "2026-09-30",
    "PARSN": "2026-09-30",
    "PKENT": "2026-09-30",
@@ -5555,6 +5699,7 @@
    "BARMA",
    "BAYRK",
    "BFREN",
+   "BIGCH",
    "BIZIM",
    "BLCYT",
    "BNTAS",
@@ -5584,40 +5729,15 @@
    "GIPTA",
    "GOODY",
    "GZNMI",
-   "HATEK",
-   "IEYHO",
-   "IHEVA",
-   "INTEM",
-   "ISBIR",
-   "ISSEN",
-   "JANTS",
-   "KAPLM",
-   "KARTN",
-   "KLSYN",
-   "KORDS",
-   "KOTON",
-   "KRTEK",
-   "KSTUR",
-   "KUTPO",
-   "LUKSK",
-   "MAALT",
-   "MARTI",
-   "MAVI",
-   "MNDRS",
-   "MNDTR",
-   "NTHOL",
-   "OTKAR",
-   "OZRDN",
-   "PARSN",
-   "PKENT"
+   "MAVI"
   ],
   "mali": {
    "MAVI": 1,
    "MARTI": 3
   },
   "donem_gruplari": {
-   "2026-07-31": {
-    "donem": "2026 mayıs–temmuz",
+   "2026-10-31": {
+    "donem": "2026 ağustos–ekim",
     "sirket_sayisi": 1,
     "medyan": {},
     "kodlar": [
@@ -5634,6 +5754,6 @@
     ]
    }
   },
-  "tazelendi": "2026-12-01T05:06:23+00:00"
+  "tazelendi": "2026-12-17T22:45:56+00:00"
  }
 }

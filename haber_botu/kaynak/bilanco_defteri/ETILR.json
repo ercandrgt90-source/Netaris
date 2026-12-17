@@ -1,6 +1,6 @@
 {
  "kod": "ETILR",
- "cekildi": "2026-11-28T15:44:58Z",
+ "cekildi": "2026-12-17T22:43:29Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,7 +12,7 @@
   "gelir": {
    "Revenue": 208050000.0,
    "Gross Profit": 14050000.0,
-   "Operating Income": -9160000.0,
+   "Operating Income": -3460000.0,
    "Net Income": -24440000.0,
    "Net Cash (Debt)": -736400000.0,
    "Operating Cash Flow": -143230000.0,
@@ -21,7 +21,7 @@
   "gelir_onceki": {
    "Revenue": 471790000.0,
    "Gross Profit": 112970000.0,
-   "Operating Income": 150770000.0,
+   "Operating Income": 93490000.0,
    "Net Income": -50000.0,
    "Net Cash (Debt)": -408680000.0,
    "Operating Cash Flow": -232570000.0,
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 899640000.0,
    "Gross Profit": 75830000.0,
-   "Operating Income": 50330000.0,
+   "Operating Income": 58200000.0,
    "Net Income": -54220000.0,
    "Net Cash (Debt)": -618680000.0,
    "Operating Cash Flow": -46410000.0,

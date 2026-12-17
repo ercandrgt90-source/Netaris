@@ -1,6 +1,6 @@
 {
  "kod": "DAGI",
- "cekildi": "2026-11-25T04:58:39Z",
+ "cekildi": "2026-12-17T22:42:37Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,7 +12,7 @@
   "gelir": {
    "Revenue": 1141000000.0,
    "Gross Profit": 638110000.0,
-   "Operating Income": 119620000.0,
+   "Operating Income": 128330000.00000001,
    "Net Income": -207190000.0,
    "Net Cash (Debt)": -1892000000.0,
    "Operating Cash Flow": 634810000.0,
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 1170000000.0,
    "Gross Profit": 651540000.0,
-   "Operating Income": 110790000.0,
+   "Operating Income": 102080000.0,
    "Net Income": -41550000.0,
    "Net Cash (Debt)": -2015000000.0,
    "Operating Cash Flow": 337700000.0,

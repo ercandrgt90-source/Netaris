@@ -1,6 +1,6 @@
 {
  "kod": "ATSYH",
- "cekildi": "2026-11-26T17:38:14Z",
+ "cekildi": "2026-12-17T22:41:35Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -18,12 +18,12 @@
    "Operating Cash Flow": 133120000.0
   },
   "gelir_onceki": {
-   "Revenue": 34360000.0,
-   "Gross Profit": 4160000.0,
-   "Operating Income": 4160000.0,
-   "Net Income": -1030000.0,
+   "Revenue": 44570000.0,
+   "Gross Profit": 5400000.0,
+   "Operating Income": 5400000.0,
+   "Net Income": -1340000.0,
    "Net Cash (Debt)": 200000.0,
-   "Operating Cash Flow": 10000.0
+   "Operating Cash Flow": 20000.0
   },
   "_donem": {
    "gelir": [
@@ -139,13 +139,13 @@
   "nakit": {
    "Net Income": 3640000.0,
    "Depreciation & Amortization": 1520000.0,
-   "Operating Cash Flow": 133120000.0
+   "Operating Cash Flow": 133120000.0,
+   "Cash Interest Paid": 970000.0
   },
   "nakit_onceki": {
-   "Net Income": -1140000.0,
-   "Depreciation & Amortization": 180000.0,
-   "Operating Cash Flow": 10000.0,
-   "Cash Interest Paid": 10000.0
+   "Net Income": -1440000.0,
+   "Depreciation & Amortization": 220000.0,
+   "Operating Cash Flow": 20000.0
   },
   "nakit_g1": {
    "Net Income": -520000.0,
