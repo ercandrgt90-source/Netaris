@@ -20,6 +20,7 @@ Kullanim:
 
 from __future__ import annotations
 
+import concurrent.futures
 import hashlib
 import pathlib
 import random
@@ -48,6 +49,19 @@ CIKTI = KOK / "cikti"
 # der -- yayimlanan sayfalara hic bakmadan.
 VARSAYILAN = "https://netaris.net"
 
+#: Cloudflare'in KENDI yapilandirma dosyalari: dagitimda okunuyor, okura
+#: HIC sunulmuyor (canlida 404). Karsilastirmaya girdiklerinde her
+#: kosuda "fark var" uretiyorlardi -- dogrulama her kosuda kirmiziydi ve
+#: kirmizi artik bir sey soylemiyordu (olculdu, 2026-12-17: son 10 kosunun
+#: 10'unda ✗).
+SUNULMAYAN = frozenset({"_headers", "_redirects"})
+
+#: Esanli istek. Sirali kontrol ~9.900 dosyada 15 dakikalik hat sinirini
+#: asiyordu (son 10 kosunun 6'sinda ZAMAN ASIMI) -- yani dogrulama
+#: cogu kosuda HIC sonuc vermiyordu. Varliklar Worker'i cagirmadan
+#: kenardan sunuluyor; sekiz esanli istek kenarda iz birakmiyor.
+ESANLI = 8
+
 def yollari_bul() -> list[tuple[str, str]]:
     """Kontrol edilecek yollari CIKTI klasorunden turetir.
 
@@ -61,11 +75,17 @@ def yollari_bul() -> list[tuple[str, str]]:
         if not p.is_file():
             continue
         goreli = p.relative_to(CIKTI).as_posix()
+        if goreli in SUNULMAYAN:
+            continue
         # index.html dosyalari klasor adresiyle sunuluyor
         if goreli == "index.html":
             bulunan.append(("/", goreli))
         elif goreli.endswith("/index.html"):
             bulunan.append(("/" + goreli[: -len("index.html")], goreli))
+        elif goreli.endswith(".html"):
+            # Diger .html uzantisiz adresle sunuluyor: "/404.html"
+            # canlida 307 ile "/404"e gidiyor (Cloudflare html_handling).
+            bulunan.append(("/" + goreli[: -len(".html")], goreli))
         else:
             bulunan.append(("/" + goreli, goreli))
     return bulunan
@@ -99,11 +119,19 @@ def main() -> int:
     with httpx.Client(timeout=30.0, headers={"Cache-Control": "no-cache"}) as c:
         for deneme in range(1, DENEME_SAYISI + 1):
             kalan = []
-            for yol, dosya in bekleyen:
-                ayni, kod = _karsilastir(c, taban, yol, CIKTI / dosya)
-                durumlar[yol] = kod
-                if not ayni:
-                    kalan.append((yol, dosya))
+            with concurrent.futures.ThreadPoolExecutor(ESANLI) as h:
+                isler = {h.submit(_karsilastir, c, taban, yol,
+                                  CIKTI / dosya): (yol, dosya)
+                         for yol, dosya in bekleyen}
+                for f in concurrent.futures.as_completed(isler):
+                    yol, dosya = isler[f]
+                    try:
+                        ayni, kod = f.result()
+                    except httpx.HTTPError:
+                        ayni, kod = False, 0
+                    durumlar[yol] = kod
+                    if not ayni:
+                        kalan.append((yol, dosya))
 
             if not kalan:
                 bekleyen = []
@@ -116,10 +144,13 @@ def main() -> int:
                 time.sleep(BEKLEME_SN)
             bekleyen = kalan
 
+    # YALNIZCA FARKLAR basiliyor. Onceden her yol bir satirdi (~9.900)
+    # ve hat ciktinin SONUNU gosterdigi icin farkli dosyalar gunlukte hic
+    # gorunmuyordu: "4 dosyada fark var" yaziyor, hangileri yazmiyordu.
     farkli = {y for y, _ in bekleyen}
-    for yol, _ in yollar:
-        etiket = "FARKLI" if yol in farkli else "ayni"
-        print(f"  {durumlar[yol]}  {etiket:<7} {yol}")
+    for yol in sorted(farkli):
+        print(f"  {durumlar.get(yol, 0)}  FARKLI  {yol}")
+    print(f"  {len(yollar) - len(farkli)} / {len(yollar)} yol ayni")
 
     print()
     fark = len(farkli) + len(eksik)
