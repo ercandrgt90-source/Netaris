@@ -95,7 +95,7 @@
       "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
-      "baslik": "LFL: Temel finansal sistemler etkilenmemiştir",
+      "baslik": "LFL: Temel finans sistemleri etkilenmemiştir",
       "baslik_kaynak": "LFL: core financial systems remained unaffected",
       "ozet": "",
       "cevrildi": true,
@@ -137,7 +137,7 @@
       "foto_atif": "Rodhullandemu · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Lfl, 27 Kasım'da BT ortamına izinsiz erişim olduğunu bildirdi",
+      "baslik": "Lfl, 27 Kasım'da BT ortamına yetkisiz erişim olduğunu bildirdi",
       "baslik_kaynak": "Lfl reports unauthorized access to IT environment on Nov. 27",
       "ozet": "",
       "cevrildi": true,
@@ -200,7 +200,7 @@
       "foto_atif": "Gkbediako · CC-BY-SA-4.0"
     },
     {
-      "baslik": "FTC ve Adalet Bakanlığı, \"önemli teknoloji ve yetenek transferleri\" için raporlama gereklilikleriyle ilgili belirsizliği gidermeyi amaçlamaktadır",
+      "baslik": "FTC ve DOJ, \"önemli teknoloji ve yetenek transferleri\" için raporlama gereklilikleri hakkındaki belirsizliği gidermeyi amaçlamaktadır",
       "baslik_kaynak": "FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.",
       "ozet": "",
       "cevrildi": true,
@@ -394,7 +394,7 @@
       "foto_atif": "Bill Boaden · CC-BY-SA-2.0"
     },
     {
-      "baslik": "Kuzey Koreli hacker'ların rekor 8 milyar dolarlık kazancı, yapay zekâ şirketlerinin halka arzları kripto varlıkları etkileyebilir: Asia Express",
+      "baslik": "Kuzey Koreli hacker'ların rekor 8 milyar dolarlık kazancı, yapay zekâ şirketlerinin halka arzları kripto para birimlerini etkileyebilir: Asia Express",
       "baslik_kaynak": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "ozet": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
       "cevrildi": true,
@@ -436,7 +436,7 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Base, Coinbase, Ledger ve Uniswap ile kuantum güvenlik grubu kurdu",
+      "baslik": "Base, Coinbase, Ledger ve Uniswap ile kuantum güvenlik grubunu oluşturdu",
       "baslik_kaynak": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
       "ozet": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
       "cevrildi": true,
@@ -712,6 +712,27 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
+      "baslik": "S&P, yaşlanan nüfusun kamu maliyesine etkisine dikkat çekti",
+      "baslik_kaynak": "S&P, yaşlanan nüfusun kamu maliyesine etkisine dikkat çekti",
+      "ozet": "S&P Global Ratings, yaşlanan nüfusun kamu bütçeleri üzerindeki baskıyı artırdığına dikkat çekti. Kuruluş, önlem alınmaması halinde net kamu borcunun 2070'e kadar gelişmiş ekonomilerde milli gelirin yüzde 189'una, gelişmekte olan ekonomilerde ise yüzde 211'ine ulaşabileceğini bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/s-p-yaslanan-nufusun-kamu-maliyesine-etkisine-dikkat-cekti-3798170",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Vergi ve kamu maliyesi",
+      "tarih": "2026-12-18",
+      "tarih_gorunur": "18 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-eb2911ed.jpg",
+      "foto_atif": "RegionalQueenslander · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
       "baslik_kaynak": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
       "ozet": "",
@@ -979,27 +1000,6 @@
       "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Banka Faiz Oranı %4'te sabit tutuldu - Aralık 2026 Para Politikası Özeti ve Tutanakları",
-      "baslik_kaynak": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "kurum": "BoE",
-      "kurum_tam": "İngiltere Merkez Bankası",
-      "konu": "Para politikası",
-      "tarih": "2026-12-17",
-      "tarih_gorunur": "17 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Merkez Bankası Başkanı ile Maliye Bakanı arasında TÜFE enflasyonu ile ilgili yazışma - Aralık 2026",
       "baslik_kaynak": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "ozet": "Exchange of letters between the Governor and the Chancellor",
@@ -1045,6 +1045,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
       "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
+    },
+    {
+      "baslik": "Banka Faiz Oranı %4'te sabit tutuldu - Aralık 2026 Para Politikası Özeti ve Tutanakları",
+      "baslik_kaynak": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": false,
+      "bolge": "DUNYA",
+      "adres": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "kurum": "BoE",
+      "kurum_tam": "İngiltere Merkez Bankası",
+      "konu": "Para politikası",
+      "tarih": "2026-12-17",
+      "tarih_gorunur": "17 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
       "baslik": "Reel İhracat ve Reel İthalattaki Gelişmeler",
@@ -2498,27 +2519,6 @@
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
     },
     {
-      "baslik": "Yapay zekâ güvenlik tehditlerini yeniden şekillendirirken kripto hırsızlıkları 2026'da rekor seviye olan 10 milyar $'a ulaşacak: Chainalysis",
-      "baslik_kaynak": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "ozet": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-17",
-      "tarih_gorunur": "17 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-8-740eb829.jpg",
-      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
-    },
-    {
       "baslik": "Konut Fiyat Endeksi (Kasım 2026)",
       "baslik_kaynak": "Konut Fiyat Endeksi (Kasım 2026)",
       "ozet": "",
@@ -2526,7 +2526,7 @@
       "dil": "tr",
       "ticari": false,
       "bolge": "TR",
-      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/konut+fiyat+endeksi",
+      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler+/reel+sektor+istatistikleri/konut+fiyat+endeksi",
       "kurum": "TCMB",
       "kurum_tam": "Türkiye Cumhuriyet Merkez Bankası",
       "konu": "Enflasyon",
@@ -2536,8 +2536,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
-      "foto_atif": "KOMUnews · CC-BY-2.0"
+      "foto": "/statik/foto/enflasyon-7-87d51a9b.jpg",
+      "foto_atif": "safaritravelplus · CC0"
     },
     {
       "baslik": "SEC, Yatırım Danışmanı RTW'yi İhtilaflı Yönetim Kurulu Üyesi Seçimi Sırasında Tekrarlanan İntifa Hakkı Sahipliği Bildirim İhlalleriyle Suçluyor",
