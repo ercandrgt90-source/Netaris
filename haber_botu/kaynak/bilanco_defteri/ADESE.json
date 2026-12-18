@@ -1,6 +1,6 @@
 {
  "kod": "ADESE",
- "cekildi": "2026-11-24T18:16:11Z",
+ "cekildi": "2026-12-18T19:32:48Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -10,16 +10,16 @@
    "son_bitis": "2026-09-30"
   },
   "gelir": {
-   "Revenue": 264810000.0,
+   "Revenue": 284870000.0,
    "Net Income": -36450000.0,
-   "Net Cash (Debt)": -339230000.0,
+   "Net Cash (Debt)": -527179999.99999994,
    "Operating Cash Flow": 309790000.0
   },
   "gelir_onceki": {
-   "Revenue": 298360000.0,
-   "Net Income": -115360000.0,
+   "Revenue": 387060000.0,
+   "Net Income": 262000000.0,
    "Net Cash (Debt)": -639480000.0,
-   "Operating Cash Flow": -142500000.0
+   "Operating Cash Flow": 666880000.0
   },
   "_donem": {
    "gelir": [
@@ -33,7 +33,7 @@
    ]
   },
   "gelir_g1": {
-   "Revenue": 637310000.0,
+   "Revenue": 633940000.0,
    "Net Income": -113780000.0,
    "Net Cash (Debt)": -320810000.0,
    "Operating Cash Flow": -344400000.0
@@ -64,7 +64,7 @@
    "Minority Interest": 6451000000.0,
    "Shareholders' Equity": 21992000000.0,
    "Total Liabilities & Equity": 29237000000.0,
-   "Net Cash (Debt)": -339230000.0
+   "Net Cash (Debt)": -527179999.99999994
   },
   "bilanco_onceki": {
    "Accounts Receivable": 142160000.0,
@@ -109,13 +109,14 @@
   "nakit": {
    "Net Income": -51440000.0,
    "Depreciation & Amortization": 34570000.0,
-   "Operating Cash Flow": 309790000.0
+   "Operating Cash Flow": 309790000.0,
+   "Cash Interest Paid": 51100000.0
   },
   "nakit_onceki": {
-   "Net Income": -77280000.0,
-   "Depreciation & Amortization": 18640000.0,
-   "Operating Cash Flow": -142500000.0,
-   "Cash Interest Paid": 150000.0
+   "Net Income": 252470000.0,
+   "Depreciation & Amortization": 47200000.0,
+   "Operating Cash Flow": 666880000.0,
+   "Cash Interest Paid": 180000.0
   },
   "nakit_g1": {
    "Net Income": -110710000.0,

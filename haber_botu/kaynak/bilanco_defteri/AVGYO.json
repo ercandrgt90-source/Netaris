@@ -1,6 +1,6 @@
 {
  "kod": "AVGYO",
- "cekildi": "2026-11-24T18:16:59Z",
+ "cekildi": "2026-12-18T19:33:31Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,14 +12,14 @@
   "gelir": {
    "Revenue": 18800000.0,
    "Net Income": -49350000.0,
-   "Net Cash (Debt)": 5750000.0,
+   "Net Cash (Debt)": 103130000.0,
    "Operating Cash Flow": -15410000.0
   },
   "gelir_onceki": {
-   "Revenue": 18710000.0,
-   "Net Income": -18640000.0,
+   "Revenue": 25570000.0,
+   "Net Income": -27520000.0,
    "Net Cash (Debt)": 158390000.0,
-   "Operating Cash Flow": 30790000.0
+   "Operating Cash Flow": 48040000.0
   },
   "_donem": {
    "gelir": [
@@ -62,7 +62,7 @@
    "Total Liabilities": 649640000.0,
    "Shareholders' Equity": 2347000000.0,
    "Total Liabilities & Equity": 2997000000.0,
-   "Net Cash (Debt)": 5750000.0
+   "Net Cash (Debt)": 103130000.0
   },
   "bilanco_onceki": {
    "Accounts Receivable": 86360000.0,
@@ -99,12 +99,13 @@
   "nakit": {
    "Net Income": -38190000.0,
    "Depreciation & Amortization": 1300000.0,
-   "Operating Cash Flow": -15410000.0
+   "Operating Cash Flow": -15410000.0,
+   "Cash Interest Paid": 10000.0
   },
   "nakit_onceki": {
-   "Net Income": -21470000.0,
-   "Depreciation & Amortization": 1070000.0,
-   "Operating Cash Flow": 30790000.0
+   "Net Income": -28860000.0,
+   "Depreciation & Amortization": 1350000.0,
+   "Operating Cash Flow": 48040000.0
   },
   "nakit_g1": {
    "Net Income": 290130000.0,

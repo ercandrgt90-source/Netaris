@@ -3,42 +3,6 @@
  "sinir": 80,
  "kayitlar": [
   {
-   "kod": "GARFA",
-   "unvan": "GARANTİ FAKTORİNG A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "girdide olmayan sayi: 54",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılat, faaliyet kârı, FAVÖK ve net kâr aynı dönemde %51-%54 arasında artış gösterirken özkaynak da %62,3 artarak aktif toplamının %110,4 yükselişiyle paralel bir büyüme izledi; bu artışların birlikte gerçekleşmesi, net kâr marjının %63,6 ile sektör medyanının %26,0 seviyesinin çok üzerinde olmasını sağladı. Net borçta %118,4 artış, aktif toplamındaki %110,4 artışa yakın bir oranda gerçekleşti ve borç/özkaynak oranının %6,44'a yükselmesi, özkaynak artışının gerisinde kaldı. Faaliyet nakit akışı %85,7 artarak kârlılık göstergeleriyle uyumlu bir yükseliş sergiledi, ancak artan borç seviyesi bu nakit akışının özkaynak artışına kıyasla daha sınırlı kalmasına işaret ediyor.",
-   "an": "2026-11-01T13:38:51+00:00"
-  },
-  {
-   "kod": "RNPOL",
-   "unvan": "RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 12",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde kalmasını sağladı; bu durum, net kârın %3611,1 artarak %23,7'ye yükselmesi ve özkaynak kârlılığının %11,3 olmasıyla, sektör medyanlarının çok üzerinde bir kârlılık profili oluşturdu. Net borçtaki %48,9 artış, borç/özkaynak oranının %0,72'ye (sektör medyanı %0,19) yükselmesine neden olurken, cari oran %1,44 (sektör medyanı 1,36) ile likidite seviyesini korudu. Faaliyet nakit akışının -%12,0 milyar TL'ye (önceki -%0,05 milyar TL) gerilemesi, yatırım harcamasının %74,9 düşmesiyle birlikte sermaye harcamalarının sınırlı kalmasına",
-   "an": "2026-11-01T13:39:17+00:00"
-  },
-  {
-   "kod": "AVOD",
-   "unvan": "A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 30",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %31,2 düşmesi brüt kârın %90,7 gerilemesine ve sonuçta faaliyet kârının -%159,3 azalmasına yol açtı; bu kâr erozyonu FAVÖK'ün -%123,6 düşmesi ve net kârın -%30,0 daha da kötüleşmesiyle birleşti. Özkaynak ve aktif toplamının sırasıyla %20,4 ve %22,8 artması bilanço büyüklüğünü yükseltirken, net borçtaki %4,9 artış borç/özkaynak oranını sektör medyanının %0,28 üzerindeki 0,53 seviyesine taşıdı. Faaliyet nakit akışının %1212,2 artması özkaynak kârlılığı ve net kâr marjının sektör medyanının çok altında kalmasına rağmen likiditeyi destekleyerek cari oranı 1,11 seviyesine yükseltti.",
-   "an": "2026-11-01T13:39:47+00:00"
-  },
-  {
-   "kod": "BALSU",
-   "unvan": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "cop cikti: model dusunme kanali sizmis: 'analysis'",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "analysis: need produce 3 sentences linking movements. Use given numbers only. Avoid prohibited words. Provide relationship between items.<|end|><|start|>assistantfinal: **...**<|end|><|start|>assistantanalysis: need to establish relationships between items: e's increase/decrease etc. 3 sentences max. Avoid prohibited words like strong etc strong? \" strong\" prohibited? \" strong\" is prohibited? list includes \" strong\" yes prohibited. also \" good etc. Avoid adjectives. just factual relationships. 3 sentences. Let's craft: When revenue decreased by %18,8, br profit decreased by %31, net profit decreased by %56. asset increase %62 while debt increased %38 etc. Also margins higher than sector medi",
-   "an": "2026-11-01T13:39:53+00:00"
-  },
-  {
    "kod": "SANFM",
    "unvan": "SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
    "donem": "2026 2. çeyrek",
@@ -1145,6 +1109,46 @@
    "model": "",
    "ham": "",
    "an": "2026-12-18T01:50:08+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "VBTYZ",
+   "unvan": "VBT YAZILIM A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T18:51:30+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "METRO",
+   "unvan": "METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T19:12:11+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "VBTYZ",
+   "unvan": "VBT YAZILIM A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T19:38:04+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "METRO",
+   "unvan": "METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T19:58:45+00:00",
    "yakin": {}
   }
  ]

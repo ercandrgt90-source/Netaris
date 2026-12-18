@@ -405,11 +405,11 @@
   },
   "atlanan": [
    [
-    "PRKME",
+    "NTGAZ",
     "eksik: brut_kar, faaliyet_kari"
    ],
    [
-    "NTGAZ",
+    "PRKME",
     "eksik: brut_kar, faaliyet_kari"
    ]
   ],
@@ -428,7 +428,7 @@
   ],
   "mali": {},
   "donem_gruplari": {},
-  "tazelendi": "2026-12-02T01:45:43+00:00"
+  "tazelendi": "2026-12-18T19:32:32+00:00"
  },
  "Finans": {
   "sektor": "Finans",
@@ -1109,7 +1109,7 @@
    "net_marj": 17.952147421607968,
    "roe": 0.4155486756105951,
    "cari_oran": 3.003877809433365,
-   "borc_ozkaynak": 0.02222807254398992
+   "borc_ozkaynak": 0.023971444161513276
   },
   "sirket": {
    "AAGYO": {
@@ -1118,9 +1118,9 @@
     "borc_ozkaynak": -0.14545146917827534
    },
    "ADESE": {
-    "net_marj": -13.764585929534384,
+    "net_marj": -12.795310141468038,
     "roe": -0.16574208803201165,
-    "borc_ozkaynak": 0.015425154601673336
+    "borc_ozkaynak": 0.023971444161513276
    },
    "ADGYO": {
     "brut_marj": 74.48268690859936,
@@ -1181,7 +1181,7 @@
    "AVGYO": {
     "net_marj": -262.5,
     "roe": -2.1026842778014485,
-    "borc_ozkaynak": -0.002449936088623775
+    "borc_ozkaynak": -0.04394120153387303
    },
    "AVPGY": {
     "brut_marj": 64.26660988074957,
@@ -1428,11 +1428,67 @@
    ],
    [
     "RGYAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "RYGYO",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "SEGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
+   ],
+   [
+    "SNGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "SRVGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "SURGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "SVGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TEHOL",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TSGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "UFUK",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "VKGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "VRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "YGGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "ZERGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "ZRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ]
   ],
   "ana_donem": "2026-09-30",
@@ -1536,17 +1592,7 @@
    "OZKGY",
    "PAGYO",
    "PEKGY",
-   "PSGYO",
-   "SEGYO",
-   "SNGYO",
-   "SRVGY",
-   "SURGY",
-   "SVGYO",
-   "TEHOL",
-   "VKGYO",
-   "VRGYO",
-   "YGGYO",
-   "ZRGYO"
+   "PSGYO"
   ],
   "mali": {
    "MRGYO": 3

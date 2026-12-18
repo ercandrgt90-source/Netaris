@@ -1,6 +1,6 @@
 {
  "kod": "MRGYO",
- "cekildi": "2026-12-02T01:48:31Z",
+ "cekildi": "2026-12-18T19:34:57Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -99,7 +99,8 @@
   "nakit": {
    "Net Income": 769940000.0,
    "Depreciation & Amortization": 1390000.0,
-   "Operating Cash Flow": -229990000.0
+   "Operating Cash Flow": -229990000.0,
+   "Cash Interest Paid": 8350000.0
   },
   "nakit_onceki": {
    "Net Income": -4130000.0,
