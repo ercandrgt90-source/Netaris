@@ -144,6 +144,19 @@ _YUZDE_EKI = __import__("re").compile(
     r"(%\d[\d.]*(?:,\d+)?)'(?:i|ı|u|ü|si|sı|su|sü)(n[aeiıuü])?\b")
 
 
+_YUZDE_ISARETI = re.compile(r"%-(?=\d)")
+
+
+def yuzde_isaretini_duzelt(metin: str) -> str:
+    """"%-1,1" -> "-%1,1": eksi yuzde isaretinin ONUNE.
+
+    YAYINDA calisiyor (`insa.ayristir`): `yuzde()` negatif degeri
+    isaretsiz cagride "%-1,1" yaziyordu ve depodaki sayfalar oyle
+    kaldi. Yalnizca "%" ile rakam arasindaki tireye dokunuyor.
+    """
+    return _YUZDE_ISARETI.sub("-%", metin or "")
+
+
 def yuzde_eklerini_duzelt(metin: str) -> str:
     """Metindeki "%N'<iyelik>" eklerini sayinin okunusuna gore duzeltir.
 
@@ -174,7 +187,14 @@ def yuzde(d: float | None, isaretli: bool = False, basamak: int = 1) -> str:
     if d is None:
         return "—"
     if not isaretli:
-        return "%" + sayi(abs(d) if d == 0 else d, basamak)
+        # EKSI DE YUZDENIN ONUNDE. `"%" + sayi(d)` negatifte "%-1,1"
+        # uretiyordu -- bu islevin kendi kuralinin tersi. Olculdu
+        # (2026-12-18): bilanco beslemesinde "medyan %-1,1", kayitli 40
+        # analiz sayfasinda 95 ornek ("brüt kâr negatiften %-6,5'e").
+        govde = sayi(abs(d), basamak)
+        if d < 0 and float(govde.replace(",", ".")) != 0:
+            return f"-%{govde}"
+        return f"%{govde}"
     # SIFIR DEGISIMDE ISARET YOK.
     #
     # `sayi()` icinde ayni kural var ama `yuzde` isareti KENDI kuruyor

@@ -204,6 +204,19 @@ for _ad in ("araci_kurum.py", "yazar.py"):
                      (_kok / _ad).read_text(encoding="utf-8"))
     esit(_m, [], f"{_ad}: yüzdeye sabit iyelik eki yok")
 
+# EKSI YUZDENIN ONUNDE -- isaretsiz cagride de. Olculdu (2026-12-18):
+# "medyan %-1,1" (bilanco beslemesi), 40 analiz sayfasinda 95 ornek.
+esit(bicim.yuzde(-1.13), "-%1,1", "isaretsiz negatif: eksi yuzdenin onunde")
+esit(bicim.yuzde(-0.01), "%0,0", "sifira yuvarlanan negatif: isaret yok")
+esit(bicim.yuzde(5.2), "%5,2", "pozitif degismedi")
+_hatali = [d for d in (-0.06, -1.0, -12.345, -100.0)
+           if "%-" in bicim.yuzde(d) or "%-" in bicim.yuzde(d, basamak=2)]
+esit(_hatali, [], "hicbir negatifte '%-' yok")
+esit(bicim.yuzde_isaretini_duzelt("negatiften %-6,5'e (%-1,5)"),
+     "negatiften -%6,5'e (-%1,5)", "kayitli metin yayinda duzeliyor")
+esit(bicim.yuzde_isaretini_duzelt("%10-%20 aralik, %-x"),
+     "%10-%20 aralik, %-x", "rakamsiz tireye dokunulmuyor")
+
 if _kaldi:
     print(f"{_kaldi} TEST KALDI, {_gecti} gecti")
     sys.exit(1)

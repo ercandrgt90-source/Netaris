@@ -934,6 +934,7 @@ def ayristir(yol: pathlib.Path) -> Belge:
     # YUZDE EKLERI YAYINDA DUZELTILIYOR (`bicim.yuzde_eklerini_duzelt`):
     # depodaki sayfalar sabit "'i" ekiyle uretilmisti ("%40'i").
     if _bicim is not None:
+        ham = _bicim.yuzde_isaretini_duzelt(ham)
         ham = _bicim.yuzde_eklerini_duzelt(ham)
     belge = Belge()
 
