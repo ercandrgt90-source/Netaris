@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak-2026-12-18
 baslik: TCMB: Para Politikası Kurulu, 2027 yılında 8 toplantı yapacak
-ozet: Faiz kararı. Bitcoin 1 saat içinde +%0,51 yükseldi.
+ozet: Faiz kararı. Bitcoin 1 saat içinde +%1,06 yükseldi.
 sirket: Piyasa tepkisi: TCMB: Para Politikası Kurulu, 2027 yılında 8 toplantı yapacak
 kod: OLAY
 donem: 2026-12-18
@@ -23,8 +23,8 @@ Para politikası kararı açıklandı. Kaynak: AA.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde yatay kaldı (son 3656,73).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,51 (son 45666,90).
+- **Altın** 1 saat içinde yükseldi: +%0,21 (son 3657,42).
+- **Bitcoin** 1 saat içinde yükseldi: +%1,06 (son 45728,60).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
