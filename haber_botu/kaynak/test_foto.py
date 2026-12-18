@@ -92,7 +92,43 @@ ov = foto.Foto(
     dosya="/statik/foto/x.jpg",
     atif='"Oil rig" by Jane Doe is licensed under CC BY 2.0.',
     lisans="by", kaynak="https://example.org/x")
-es("openverse bicimi", ov.kisa_atif, "Jane Doe · BY")
+es("openverse bicimi", ov.kisa_atif, "Jane Doe · CC BY")
+
+# LISANS ADI CC'NIN KENDI YAZIMIYLA. Olculdu (2026-12-18): sayfada
+# "CC-BY-SA-4.0" ve "CC-BY-SA-2.0-DE" yaziyordu. Kodlar KAYITTAKI
+# gercek kodlar (foto_kayit.json'da gorulen on iki bicim).
+for _kod, _ad in (("cc-by-sa-4.0", "CC BY-SA 4.0"), ("cc-by-4.0", "CC BY 4.0"),
+                  ("cc-by-sa-2.0-de", "CC BY-SA 2.0 DE"),
+                  ("by-sa 2.5", "CC BY-SA 2.5"), ("by", "CC BY"),
+                  ("cc0", "CC0"), ("pdm", "PDM"),
+                  ("cc-by-nc-sa-4.0", "CC BY-NC-SA 4.0"),
+                  ("tuhaf", "TUHAF")):
+    es(f"lisans adi {_kod}", foto.lisans_adi(_kod), _ad)
+# KAYITTAKI HER KOD taniniyor -- taninmayan kod buyuk harfle oldugu gibi
+# basilir ve tire geri gelir; sinama bunu yeni bir kod geldiginde soyler.
+import json as _json  # noqa: E402
+_kodlar = set()
+
+
+def _gez(x):
+    if isinstance(x, dict):
+        if isinstance(x.get("lisans"), str):
+            _kodlar.add(x["lisans"])
+        for v in x.values():
+            _gez(v)
+    elif isinstance(x, list):
+        for v in x:
+            _gez(v)
+
+
+_gez(_json.loads(foto.KAYIT_YOLU.read_text(encoding="utf-8"))
+     if foto.KAYIT_YOLU.exists() else {})
+import re as _re  # noqa: E402
+_RESMI = _re.compile(r"CC0|PDM|CC BY(-NC)?(-SA|-ND)?( \d\.\d)?( [A-Z]{2})?")
+_tanimsiz = sorted(k for k in _kodlar
+                   if not _RESMI.fullmatch(foto.lisans_adi(k)))
+dogru("kayitta kod var (kural bir sey sinasin)", _kodlar)
+es("kayittaki her lisans resmi adla basiliyor", _tanimsiz, [])
 
 wc = foto.Foto(
     dosya="/statik/foto/y.jpg",

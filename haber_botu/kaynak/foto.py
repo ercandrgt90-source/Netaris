@@ -596,7 +596,35 @@ class Foto:
             # Commons bicimi: "Yazar · CC BY-SA 4.0". Lisans adi zaten
             # ayrica basiliyor, bastaki yazar kismi aliniyor.
             kim = (self.atif or "").split(" · ")[0].strip()
-        return f"{_atif_duzelt(kim) or 'bilinmeyen'} · {self.lisans.upper()}"
+        return f"{_atif_duzelt(kim) or 'bilinmeyen'} · {lisans_adi(self.lisans)}"
+
+
+#: CC lisans kodu: "cc-by-sa-4.0", "by", "by-sa 2.5", "cc-by-sa-2.0-de".
+_CC_KODU = re.compile(
+    r"(?:cc[-\s])?(by(?:-nc)?(?:-sa|-nd)?)(?:[-\s](\d\.\d))?(?:[-\s]([a-z]{2}))?")
+
+
+def lisans_adi(kod: str) -> str:
+    """Lisans kodu -> Creative Commons'un KENDI yazimi.
+
+    OLCULDU (2026-12-18): `kod.upper()` basiliyordu ve sayfada
+    "CC-BY-SA-4.0", "CC-BY-SA-2.0-DE", "BY-SA 2.5" yaziyordu -- ayni
+    sitede "CC BY-SA 2.0" yazan atiflarla yan yana. Resmi ad
+    "CC BY-SA 4.0" (bosluk, surum, ulke ekiyle). Taninmayan kod
+    OLDUGU GIBI (buyuk harf) kaliyor: uydurma bir ad, eksik bir
+    addan kotu.
+    """
+    k = (kod or "").strip().lower()
+    if k in ("cc0", "cc-zero", "cc0-1.0"):
+        return "CC0"
+    if k == "pdm":
+        return "PDM"
+    m = _CC_KODU.fullmatch(k)
+    if not m:
+        return (kod or "").strip().upper()
+    tur, surum, ulke = m.groups()
+    return " ".join(p for p in ("CC", tur.upper(), surum,
+                                ulke.upper() if ulke else "") if p)
 
 
 def _atif_duzelt(ad: str) -> str:
