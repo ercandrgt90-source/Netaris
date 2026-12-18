@@ -324,6 +324,17 @@ dogru("kutu basligi SECILI kalemin adini yaziyor",
   // SAATI GECEN, SONUCU GELMEYEN KALEM ISARETLI. Olculdu (2026-12-18):
   // seri bagi olmayan ECB karari ertesi gun yaklasan gibi duruyordu.
   // Kontrol cihaz saatiyle: besleme bayatlasa da dogru kalmali.
+  // OLCUM DAL BLOGUNUN DISINDA. Icindeyken aciklanmis yayinda (dal
+  // kalmayinca) cumle de kayboluyordu (olculdu, 2026-12-18). Ölçüt:
+  // dal blogu acilisindan olcum satirina kadar her "? (" kapanmis olmali.
+  {
+    const i = _tk.indexOf("{dallar.length > 0 ? (");
+    const j = _tk.indexOf("{olcum ? (");
+    const ara = i >= 0 && j > i ? _tk.slice(i, j) : "";
+    const acik = (ara.match(/\? \(/g) || []).length;
+    const kapali = (ara.match(/\) : null\}/g) || []).length;
+    dogru("takvim olcumu dal blogunun disinda", ara && acik === kapali);
+  }
   dogru("takvim saati gecen kalemi isaretliyor",
     /!o\.aciklandi && saatiGecti\(o\.an\)/.test(_tk)
       && /Date\.now\(\)/.test(_tk));

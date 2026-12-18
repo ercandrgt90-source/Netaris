@@ -53,11 +53,10 @@ function gorunenDallar(o: api.TakvimOgesi): api.TakvimDali[] {
  * beslemede ayni cumle her dalin icindeydi -- hepsi AYNIYSA bir kez
  * gosterilmek uzere oradan aliniyor.
  */
-function kutuOlcumu(o: api.TakvimOgesi, dallar: api.TakvimDali[]): string {
+function kutuOlcumu(o: api.TakvimOgesi): string {
   if (o.olcum) return o.olcum;
   const hepsi = new Set(o.dallar.map((x) => x.olcum || ""));
-  const tek = hepsi.size === 1 ? [...hepsi][0] : "";
-  return dallar.length > 0 ? tek : "";
+  return hepsi.size === 1 ? [...hepsi][0] : "";
 }
 
 /**
@@ -151,7 +150,7 @@ export default function TakvimEkrani() {
               // gore degisiyor.
               const konsensus = o.esik_kaynak === "beklenti";
               const dallar = gorunenDallar(o);
-              const olcum = kutuOlcumu(o, dallar);
+              const olcum = kutuOlcumu(o);
               return (
                 <View
                   key={`${o.seri}-${o.an}-${i}`}
@@ -189,7 +188,9 @@ export default function TakvimEkrani() {
                     ) : null}
                   </View>
 
-                  {/* DEGERLER */}
+                  {/* DEGERLER -- hicbiri yoksa serit hic cizilmiyor; bos
+                      cizgi + bosluk "veri yuklenemedi" gibi okunuyordu. */}
+                  {o.onceki_deger || o.esik_deger || o.gerceklesen ? (
                   <View
                     style={[d.degerler, { borderTopColor: t.renk.cizgi }]}
                   >
@@ -249,6 +250,7 @@ export default function TakvimEkrani() {
                       </View>
                     ) : null}
                   </View>
+                  ) : null}
 
                   {/* SURPRIZ: besleme bunu YALNIZCA gercek konsensus
                       varken uretiyor, yani burada ayrica kosul
@@ -328,15 +330,17 @@ export default function TakvimEkrani() {
                           ) : null}
                         </View>
                       ))}
-                      {/* OLCUM KUTUNUN, DALIN DEGIL: yonden bagimsiz,
-                          dallarin altinda TEK KEZ. Iki dalda birebir
-                          tekrarlaninca okur onu o yone ozgu saniyordu. */}
-                      {olcum ? (
-                        <Text style={[d.dalOlcum, { color: t.renk.notr }]}>
-                          {olcum}
-                        </Text>
-                      ) : null}
                     </View>
+                  ) : null}
+
+                  {/* OLCUM KUTUNUN, DALIN DEGIL: yonden bagimsiz, TEK KEZ.
+                      Dal blogunun DISINDA: aciklanmis yayinda dal
+                      kalmayinca cumle de kayboluyordu, site ise
+                      gostermeye devam ediyordu (olculdu, 2026-12-18). */}
+                  {olcum ? (
+                    <Text style={[d.dalOlcum, { color: t.renk.notr }]}>
+                      {olcum}
+                    </Text>
                   ) : null}
                 </View>
               );

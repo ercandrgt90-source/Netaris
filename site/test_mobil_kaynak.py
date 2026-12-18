@@ -253,6 +253,13 @@ _BOZMALAR = (
     ("app/takvim.tsx", "Aciklanmis yayin butun dallari gosterirse",
      "{dallar.map((dal, j) => (", "{o.dallar.map((dal, j) => ("),
     # Olculdu (2026-12-18): ECB karari ertesi gun yaklasan gibi duruyordu.
+    # Olculdu (2026-12-18): olcum dal blogundaydi, aciklanmis UFE'de yoktu.
+    ("app/takvim.tsx", "Olcum yine dal bloguna girerse",
+     """                      ))}
+                    </View>
+                  ) : null}
+""", """                      ))}
+"""),
     ("app/takvim.tsx", "Saati gecen kalem isaretsiz kalirsa",
      "{!o.aciklandi && saatiGecti(o.an) ? (", "{false ? ("),
     # Olculdu (2026-12-16): senaryo karti "2026-08-06" basiyordu.
