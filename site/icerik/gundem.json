@@ -31,7 +31,7 @@
   "yorumlanan": 37,
   "haberler": [
     {
-      "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) Maddelerini İptal Ediyor",
+      "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) sayılı Kuralları İptal Ediyor",
       "baslik_kaynak": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "ozet": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
       "cevrildi": true,
@@ -52,7 +52,28 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "IMF: Honduras'a yaklaşık 120 milyon dolarlık ödemenin yapılmasına olanak sağlanıyor",
+      "baslik": "Oracle-OpenAI veri merkezi doğalgaz boru hattı üç ay ertelendi",
+      "baslik_kaynak": "Oracle-OpenAI data center gas pipeline postponed by three months",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9901451/Oracle-OpenAI-data-center-gas-pipeline-postponed-by-three-months.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Enerji",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
+      "foto_atif": "Djmaschek · CC-BY-SA-3.0"
+    },
+    {
+      "baslik": "IMF: Honduras'a yaklaşık 120 milyon dolarlık ödeme yapılmasına olanak sağlanıyor",
       "baslik_kaynak": "IMF: enabling disbursement of about $120 million to Honduras",
       "ozet": "",
       "cevrildi": true,
@@ -94,7 +115,7 @@
       "foto_atif": "Moheen Reeyad · CC-BY-SA-4.0"
     },
     {
-      "baslik": "ABD temyiz mahkemesi, Trump yönetiminin Harvard'daki yabancı öğrencileri engellemesini durduran kararı bozma girişimini reddetti",
+      "baslik": "ABD temyiz mahkemesi, Trump yönetiminin Harvard'daki yabancı öğrencileri yasaklamasını engelleyen kararı bozma girişimini reddetti",
       "baslik_kaynak": "US appeals court rejects Trump administration's effort to overturn ruling stopping it from barring international students at Harvard",
       "ozet": "",
       "cevrildi": true,
@@ -360,7 +381,7 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "Trump: Nvidia'dan Huang ile temsilciler aracılığıyla görüşüyorum. $NVDA",
+      "baslik": "Trump: Nvidia'dan Huang ile temsilciler aracılığıyla konuşuyorum. $NVDA",
       "baslik_kaynak": "Trump: I speak with Nvidia's Huang through representatives. $NVDA",
       "ozet": "",
       "cevrildi": true,
@@ -386,7 +407,7 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "OpenAI, araştırmacılar arasındaki anlaşmazlıkların ardından yaz aylarında yapılan güvenlik düzenlemesini geri aldı - WSJ",
+      "baslik": "OpenAI, araştırmacılar arasındaki anlaşmazlıkların ardından yaz aylarında yapılan güvenlik düzenlemesini geri alıyor - WSJ",
       "baslik_kaynak": "OpenAI reverses summer safety shake-up after researcher clashes - WSJ",
       "ozet": "",
       "cevrildi": true,
@@ -407,7 +428,7 @@
       "foto_atif": "Myotus · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Trump: Küba'da çarpıcı ve olumlu bir şey olabileceğini düşünüyorum",
+      "baslik": "Trump: Küba'da dramatik ve olumlu bir şey olabileceğini düşünüyorum",
       "baslik_kaynak": "Trump: I think dramatic and positive thing may happen with Cuba",
       "ozet": "",
       "cevrildi": true,
@@ -558,7 +579,7 @@
       "foto_atif": "Djmaschek · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Trump: İran işini bitirmemize olanak sağlayacak bir savunma yasasına ihtiyacımız var",
+      "baslik": "Trump: İran meselesini bitirmemize olanak sağlayacak bir savunma yasasına ihtiyacımız var",
       "baslik_kaynak": "Trump: We need a defense bill that allows us to finish THE Iran job.",
       "ozet": "",
       "cevrildi": true,
@@ -688,7 +709,7 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Trump: Sanırım Kuzey Kore lideri Kim ile bir görüşme gelecek yıla planlanacak",
+      "baslik": "Trump: Sanırım Kuzey Kore lideri Kim ile bir görüşme gelecek yıl planlanacak",
       "baslik_kaynak": "Trump: I guess a meeting with North Korea's Kim will be scheduled for next year.",
       "ozet": "",
       "cevrildi": true,
@@ -792,7 +813,7 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
-      "baslik": "Trump'tan Yapay Zekâya İlişkin Güvenlik Önlemleri Hakkında Açıklama: Bu konuda iki partinin de katılımıyla çalışacağız",
+      "baslik": "Trump'tan Yapay Zekâ Güvenlik Önlemleri Hakkında Açıklama: Bu konuda iki partili bir şekilde çalışacağız",
       "baslik_kaynak": "Trump on AI Guardrails: We'll work on it in a bipartisan way",
       "ozet": "",
       "cevrildi": true,
@@ -2020,27 +2041,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
       "foto_atif": "CryptoWallet.com Images · CC-BY-2.0"
-    },
-    {
-      "baslik": "Microsoft, kriptografik algoritmaları uygulamaları yeniden yazmadan değiştirmek için endüstri standardı oluşturmak amacıyla Post-Quantum Kriptografi İttifakı'na katılıyor. $MSFT",
-      "baslik_kaynak": "Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9901044/Microsoft-joins-Post-Quantum-Cryptography-Alliance-to-form-industry-standard-for-changing-cryptographic-algorithms-without-rewriting-applications-MSFT.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-8-740eb829.jpg",
-      "foto_atif": "Satheesh Sankaran · CC-BY-2.0"
     },
     {
       "baslik": "\"Sürekli yalan söylüyor\": Witkoff ve Justin Sun, World Liberty'nin 1 USD değerindeki sabit kripto parası konusunda tartışmaya devam ediyor",
