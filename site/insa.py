@@ -5580,6 +5580,23 @@ TAKVIM_KONUSU = {
     "TP.YISGUCU2.G8": ("İstihdam ve ücret", "istihdam"),
     "TP.HARICCARIACIK.K1": ("Dış ticaret", ""),
     "TP.ENFBEK.PKA12ENF": ("Enflasyon", "enflasyon"),
+    # TAKVIMIN ESLEDIGI HER SERI BURADA OLMALI.
+    #
+    # Olculdu (2026-12-18): asagidaki alti seri `yayin_takvimi`
+    # eslemesinde vardi, burada yoktu. Konu bos -> mekanizma yok ->
+    # dal yok -> `Beklenti.dolu` False -> kutu HIC kurulmuyor. ICSA
+    # icin ForexFactory konsensusu (195K) depodaydi; takvim ne esigi
+    # ne surprizi gosterdi, yalnizca ciplak "181 000 kişi". ICSA
+    # `beklenti.TERS_SERILER`de bile vardi -- dugum eklenmis, bag
+    # kurulmamisti. `site/test_takvim_konusu.py` eslemeyi tutuyor.
+    "ICSA": ("İstihdam ve ücret", "istihdam"),
+    "ADPMNUSNERSA": ("İstihdam ve ücret", "istihdam"),
+    "PCEPILFE": ("Enflasyon", "enflasyon"),
+    # Perakende satis ve GSYH ayni kanal: TALEP. "Büyüme" mekanizmasi
+    # tam olarak bunu anlatiyor ("Talep beklenenden güçlü demektir").
+    "GDPC1": ("Büyüme", ""),
+    "RSAFS": ("Büyüme", ""),
+    "TP.APIFON4": ("Para politikası", "faiz"),
 }
 
 
