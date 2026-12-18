@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-boj-underlying-cpi-inflation-likely-to-stay-near-2-as-cd1188-2026-12-18
 baslik: BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing
-ozet: Enflasyon verisi. Bitcoin 1 saat içinde -%1,22 geriledi.
+ozet: Enflasyon verisi. Bitcoin 1 saat içinde +%0,55 yükseldi.
 sirket: Piyasa tepkisi: BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing
 kod: OLAY
 donem: 2026-12-18
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: FinancialJuice.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,51 (son 3679,94).
-- **Bitcoin** 1 saat içinde geriledi: -%1,22 (son 44409,30).
+- **Altın** 1 saat içinde geriledi: -%0,06 (son 3677,01).
+- **Bitcoin** 1 saat içinde yükseldi: +%0,55 (son 44576,90).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
