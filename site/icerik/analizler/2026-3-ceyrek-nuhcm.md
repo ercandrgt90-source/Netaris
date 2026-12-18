@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kârın %30,3 artması, aynı dönemde net kârın %74,8 yükselmesiyle birlikte kâr dağılımının genişlediğini, bu da brüt kâr marjının %31,4 seviyesinde sektör medyanının %18,4'ünün üzerinde kalmasını sağladı. Faaliyet kârı %40,0 artarken FAVÖK %23,0 yükselmiş, bu artışların net borcun -5,61 milyar TL'ye iyileşmesi ve cari oranın 3,70'e çıkmasıyla likidite ve borç yapılandırmasının güçlendiğini gösteriyor. Özkaynak %16,0 artarak 27,14 milyar TL'ye ulaşmış, özkaynak kârlılığı %3,5 seviyesinde sektör medyanının %0,5'ini aşmış ve özkaynak / borç oranının -0,21 olması, şirketin özkaynak temelli finansman avantajını pekiştirdi.
+Brüt kârın %30,3 artması, aynı dönemde net kârın %74,8 yükselmesiyle birlikte kâr dağılımının genişlediğini, bu da brüt kâr marjının %31,4 seviyesinde sektör medyanının %18,4'ünün üzerinde kalmasını sağladı. Özkaynak %16,0 artarak 27,14 milyar TL'ye ulaşmış, özkaynak kârlılığı %3,5 seviyesinde sektör medyanının %0,5'ini aşmış ve özkaynak / borç oranının -0,21 olması, şirketin özkaynak temelli finansman avantajını pekiştirdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

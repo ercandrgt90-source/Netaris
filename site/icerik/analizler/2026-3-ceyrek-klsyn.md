@@ -1,7 +1,7 @@
 ---
 slug: klsyn-2026-3-ceyrek
 baslik: KOLEKSİYON MOBİLYA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %31,4 artması brüt kârın %24,2 yükselmesine paralel olarak brüt kâr marjının %41,2 seviyesinde kalmasını sağladı; bu artış aynı zamanda özkaynakların %28,0 artmasıyla özkaynak kârlılığının %0,2'ye yükselmesine katkıda bulundu.…
+ozet: FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı.…
 sirket: KOLEKSİYON MOBİLYA SANAYİ A.Ş.
 kod: KLSYN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,4 artması brüt kârın %24,2 yükselmesine paralel olarak brüt kâr marjının %41,2 seviyesinde kalmasını sağladı; bu artış aynı zamanda özkaynakların %28,0 artmasıyla özkaynak kârlılığının %0,2'ye yükselmesine katkıda bulundu. FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı. Aktif toplamının %42,6 artışı net borcun %319,2 yükselmesiyle birlikte cari oranı 1,15'e, borç/özkaynak oranını ise sektör medyanının %0,22'sine yakın 0,24 seviyesine taşıdı.
+FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı. Aktif toplamının %42,6 artışı net borcun %319,2 yükselmesiyle birlikte cari oranı 1,15'e, borç/özkaynak oranını ise sektör medyanının %0,22'sine yakın 0,24 seviyesine taşıdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

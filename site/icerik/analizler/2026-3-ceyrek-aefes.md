@@ -1,7 +1,7 @@
 ---
 slug: aefes-2026-3-ceyrek
 baslik: ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %28,9 artması brüt kârın %21,3 yükselmesine paralel olarak brüt kâr marjının %38,0 seviyesinde sektör medyanının çok üzerinde kalmasını sağladı; bu yüksek marj, net kâr marjının %4,9'a yükselerek negatif sektör ortalamasının tersine dönmesine yol açtı.…
+ozet: Faaliyet nakit akışının %44,3 artışı yatırım harcamasının %51,2 yükselmesiyle uyumlu bir şekilde gerçekleşti; bu artışlar FAVÖK ve faaliyet kârındaki yalnızca %0,7-%0,9'luk küçük artışlarla sonuçlandı.
 sirket: ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.
 kod: AEFES
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %28,9 artması brüt kârın %21,3 yükselmesine paralel olarak brüt kâr marjının %38,0 seviyesinde sektör medyanının çok üzerinde kalmasını sağladı; bu yüksek marj, net kâr marjının %4,9'a yükselerek negatif sektör ortalamasının tersine dönmesine yol açtı. Özkaynakların %31,2 artışı aktif toplamının %25,5 büyümesiyle birlikte özkaynak kârlılığının %1,6'ya yükselmesine destek olurken, net borcun %9,2 azalması cari oranı 1,08'e düşürerek likiditeyi sınırlı tuttu. Faaliyet nakit akışının %44,3 artışı yatırım harcamasının %51,2 yükselmesiyle uyumlu bir şekilde gerçekleşti; bu artışlar FAVÖK ve faaliyet kârındaki yalnızca %0,7-%0,9'luk küçük artışlarla sonuçlandı.
+Faaliyet nakit akışının %44,3 artışı yatırım harcamasının %51,2 yükselmesiyle uyumlu bir şekilde gerçekleşti; bu artışlar FAVÖK ve faaliyet kârındaki yalnızca %0,7-%0,9'luk küçük artışlarla sonuçlandı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

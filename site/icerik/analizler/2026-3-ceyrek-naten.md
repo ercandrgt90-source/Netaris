@@ -1,7 +1,7 @@
 ---
 slug: naten-2026-3-ceyrek
 baslik: NATUREL YENİLENEBİLİR ENERJİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1,7 düşmesi net kârın -0,32 milyar TL'ye gerilemesiyle eş zamanlı gerçekleşirken, özkaynak ve aktif toplamı sırasıyla %23,6 ve %49,6 artarak şirketin sermaye tabanının genişlediği görülüyor; bu büyüme net borcun %149,5 artmasıyla finansal kaldıraçta belirgin bir yükselişe yol açtı ve…
+ozet: Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar TL'ye dönüşmesi, yatırım harcamasının %639,1 artmasıyla birlikte şirketin operasyonel ve sermaye harcamalarında aynı dönemde artışa işaret ediyor.…
 sirket: NATUREL YENİLENEBİLİR ENERJİ TİCARET A.Ş.
 kod: NATEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,7 düşmesi net kârın -0,32 milyar TL'ye gerilemesiyle eş zamanlı gerçekleşirken, özkaynak ve aktif toplamı sırasıyla %23,6 ve %49,6 artarak şirketin sermaye tabanının genişlediği görülüyor; bu büyüme net borcun %149,5 artmasıyla finansal kaldıraçta belirgin bir yükselişe yol açtı ve cari oran %0,68'e, borç/özkaynak oranı ise %0,55'e gerileyerek likidite ve borçluluk profilleri zayıfladı. Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar TL'ye dönüşmesi, yatırım harcamasının %639,1 artmasıyla birlikte şirketin operasyonel ve sermaye harcamalarında aynı dönemde artışa işaret ediyor. Net kâr marjı -%59,1 ve özkaynak kârlılığı -%1,7 gibi negatif kârlılık göstergeleri, sektör medyanı %2,1 ve %0,3 seviyelerinin çok altında kalırken, artan özkaynak ve aktif toplamı bu kârlılık kaybını dengelemeye yetmemiştir.
+Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar TL'ye dönüşmesi, yatırım harcamasının %639,1 artmasıyla birlikte şirketin operasyonel ve sermaye harcamalarında aynı dönemde artışa işaret ediyor. Net kâr marjı -%59,1 ve özkaynak kârlılığı -%1,7 gibi negatif kârlılık göstergeleri, sektör medyanı %2,1 ve %0,3 seviyelerinin çok altında kalırken, artan özkaynak ve aktif toplamı bu kârlılık kaybını dengelemeye yetmemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

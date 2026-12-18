@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %96,0 düşmesi brüt kârın %95,1 azalmasına yol açarak brüt kâr marjının %9,8 seviyesinde kalmasına neden oldu; aynı zamanda faaliyet ve net kârların daha az negatif (faaliyet kârı -0,02 milyar TL, net kâr -0,10 milyar TL) olması, sabit giderlerin ve yatırım harcamasının neredeyse sıfıra inmesinden kaynaklandı. Özkaynakların %44,9 azalması aktif toplamının %65,9 düşmesiyle paralel seyredirken, net borcun sıfıra inmesi borç/özkaynak oranını sektör medyanının %0,22'sinin altında tutarak cari oranı 3,76'ya yükseltti. Net kâr marjının -%273,2'ye gerilemesi, özkaynak kârlılığının -%5,0 olmasına ve sektör medyanlarından daha olumsuz bir kârlılık profili sergilemesine yansımıştır.
+Hasılatın %96,0 düşmesi brüt kârın %95,1 azalmasına yol açarak brüt kâr marjının %9,8 seviyesinde kalmasına neden oldu; aynı zamanda faaliyet ve net kârların daha az negatif (faaliyet kârı -0,02 milyar TL, net kâr -0,10 milyar TL) olması, sabit giderlerin ve yatırım harcamasının neredeyse sıfıra inmesinden kaynaklandı. Net kâr marjının -%273,2'ye gerilemesi, özkaynak kârlılığının -%5,0 olmasına ve sektör medyanlarından daha olumsuz bir kârlılık profili sergilemesine yansımıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

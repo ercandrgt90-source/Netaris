@@ -1,7 +1,7 @@
 ---
 slug: masfn-2026-3-ceyrek
 baslik: MASFEN ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %77,6 artarken brüt kâr %14,3 düşmüş; bu durum brüt kâr marjının %23,0'a yükselmesine ve net kâr marjının %27,7'ye çıkmasına yol açmış, çünkü sabit maliyetlerin payı azalmış.…
+ozet: Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş.…
 sirket: MASFEN ENERJİ A.Ş.
 kod: MASFN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %77,6 artarken brüt kâr %14,3 düşmüş; bu durum brüt kâr marjının %23,0'a yükselmesine ve net kâr marjının %27,7'ye çıkmasına yol açmış, çünkü sabit maliyetlerin payı azalmış. Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş. Net borcun negatif (-7,62 milyar TL) ve cari oranın 3,67 olması, borç/özkaynak oranının –%0,54 (sektör medyanı %0,09) ile birlikte likiditeyi artırarak faaliyet nakit akışındaki iyileşmeye (-0,31 milyar TL'ye) katkı sağlamış.
+Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş. Net borcun negatif (-7,62 milyar TL) ve cari oranın 3,67 olması, borç/özkaynak oranının –%0,54 (sektör medyanı %0,09) ile birlikte likiditeyi artırarak faaliyet nakit akışındaki iyileşmeye (-0,31 milyar TL'ye) katkı sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

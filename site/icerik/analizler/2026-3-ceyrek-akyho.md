@@ -1,7 +1,7 @@
 ---
 slug: akyho-2026-3-ceyrek
 baslik: AKDENİZ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %35,5 düşmesi, brüt kârın %159,7 artmasıyla birlikte brüt kâr marjının %59,4 seviyesine yükselmesi, satışların azalmasına rağmen maliyet yapısının daha verimli hâle geldiğini gösteriyor; bu durum FAVÖK'ün %218,2 artması ve net kâr marjının %28,1'e çıkmasıyla da tutarlı.…
+ozet: Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar.…
 sirket: AKDENİZ YATIRIM HOLDİNG A.Ş.
 kod: AKYHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %35,5 düşmesi, brüt kârın %159,7 artmasıyla birlikte brüt kâr marjının %59,4 seviyesine yükselmesi, satışların azalmasına rağmen maliyet yapısının daha verimli hâle geldiğini gösteriyor; bu durum FAVÖK'ün %218,2 artması ve net kâr marjının %28,1'e çıkmasıyla da tutarlı. Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar. Faaliyet nakit akışının önceki dönemde pozitif iken negatifleşmesi, yatırım harcamasının %50,9 düşmesiyle birlikte nakit çıkışının artmasına rağmen, kârlılık göstergelerinin iyileşmesi arasında bir uyumsuzluk bulunuyor.
+Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar. Faaliyet nakit akışının önceki dönemde pozitif iken negatifleşmesi, yatırım harcamasının %50,9 düşmesiyle birlikte nakit çıkışının artmasına rağmen, kârlılık göstergelerinin iyileşmesi arasında bir uyumsuzluk bulunuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

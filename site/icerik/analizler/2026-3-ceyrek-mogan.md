@@ -1,7 +1,7 @@
 ---
 slug: mogan-2026-3-ceyrek
 baslik: MOGAN ENERJİ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %14,1 düşmesi net kârın -2,71 milyar TL'ye iyileşmesine paralel olarak özkaynakların %35,3 artması ve aktif toplamının %29,1 yükselmesiyle birlikte özkaynak kârlılığı %2,5'den negatif seviyeye gerilemesi, kâr marjının %80,8 negatif olmasına yansımıştır; artan özkaynak ve varlık büyüklüğü…
+ozet: Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye gerilemesi ve yatırım harcamasının %1270,0 artmasıyla birlikte likidite baskısını artırmış, bu da cari orandaki düşüşle tutarlıdır.…
 sirket: MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.
 kod: MOGAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,1 düşmesi net kârın -2,71 milyar TL'ye iyileşmesine paralel olarak özkaynakların %35,3 artması ve aktif toplamının %29,1 yükselmesiyle birlikte özkaynak kârlılığı %2,5'den negatif seviyeye gerilemesi, kâr marjının %80,8 negatif olmasına yansımıştır; artan özkaynak ve varlık büyüklüğü ise borç/özkaynak oranının %0,13 sektör medyanının iki katına çıkmasına ve cari oranın %0,86 medyanın altında %0,54'ye düşmesine neden olmuştur. Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye gerilemesi ve yatırım harcamasının %1270,0 artmasıyla birlikte likidite baskısını artırmış, bu da cari orandaki düşüşle tutarlıdır. Dolayısıyla gelir kaybı, negatif kâr marjı ve özkaynak artışı arasında bir denge oluşmuş; özkaynak büyümesi borç/özkaynak oranını yükseltirken, nakit çıkışı ve düşük cari oran likidite riskini ortaya koymaktadır.
+Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye gerilemesi ve yatırım harcamasının %1270,0 artmasıyla birlikte likidite baskısını artırmış, bu da cari orandaki düşüşle tutarlıdır. Dolayısıyla gelir kaybı, negatif kâr marjı ve özkaynak artışı arasında bir denge oluşmuş; özkaynak büyümesi borç/özkaynak oranını yükseltirken, nakit çıkışı ve düşük cari oran likidite riskini ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: cante-2026-3-ceyrek
 baslik: ÇAN2 TERMİK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,7 artmasıyla birlikte aktif toplamı da %17,1 yükselerek özkaynak artışını (%24,5) desteklemiş, bu da cari oranın %2,78'e çıkarıp sektör medyanının çok üzerinde olmasını sağlamıştır; aynı dönemde net kârın -%34,1'den -%34,1'e gerilemesi ve özkaynak kârlılığının -%2,2'ye düşmesi…
+ozet: Net borcun -1,90 milyar TL'ye (negatif) düşmesi, borç/özkaynak oranının -%0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar.…
 sirket: ÇAN2 TERMİK A.Ş.
 kod: CANTE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,7 artmasıyla birlikte aktif toplamı da %17,1 yükselerek özkaynak artışını (%24,5) desteklemiş, bu da cari oranın %2,78'e çıkarıp sektör medyanının çok üzerinde olmasını sağlamıştır; aynı dönemde net kârın -%34,1'den -%34,1'e gerilemesi ve özkaynak kârlılığının -%2,2'ye düşmesi, faaliyet nakit akışının -%138,1 değişimle -0,20 milyar TL'ye kayması net kâr marjı ve nakit akışı arasındaki ters ilişkiyi gösterir. Net borcun -1,90 milyar TL'ye (negatif) düşmesi, borç/özkaynak oranının -%0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar. Yatırım harcamasının 0,04 milyar TL seviyesinde sabit kalması, artan özkaynak ve aktif toplamına rağmen nakit çıkışının hâlâ negatif kalmasına katkıda bulunmuştur.
+Net borcun -1,90 milyar TL'ye (negatif) düşmesi, borç/özkaynak oranının -%0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar. Yatırım harcamasının 0,04 milyar TL seviyesinde sabit kalması, artan özkaynak ve aktif toplamına rağmen nakit çıkışının hâlâ negatif kalmasına katkıda bulunmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

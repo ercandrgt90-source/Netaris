@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,0 düşmesi brüt kârın %62,5 gerilemesine, bunun da faaliyet kârının %88,0 ve net kârın negatifleşmesine yol açtığını gösteriyor; aynı zamanda FAVÖK de %37,6 azalarak kârlılıkta geniş çaplı bir erozyonu yansıtıyor. Özkaynakların %37,9 artması ve aktif toplamının %31,4 yükselmesi net borcun %76,2 artışıyla birlikte likiditeyi zorlayan bir yapı oluşturmuş; bu durum cari oranın %0,76'ya gerilemesi ve borç/özkaynak oranının sektör ortalamasının altında kalmasıyla destekleniyor. Faaliyet nakit akışının %34,3 düşmesi ise yatırım harcamasındaki %16,6 azalmaya rağmen şirketin nakit üretim kapasitesinin kârlılık kayıplarıyla birlikte gerilediğini ortaya koyuyor.
+Hasılatın %11,0 düşmesi brüt kârın %62,5 gerilemesine, bunun da faaliyet kârının %88,0 ve net kârın negatifleşmesine yol açtığını gösteriyor; aynı zamanda FAVÖK de %37,6 azalarak kârlılıkta geniş çaplı bir erozyonu yansıtıyor. Faaliyet nakit akışının %34,3 düşmesi ise yatırım harcamasındaki %16,6 azalmaya rağmen şirketin nakit üretim kapasitesinin kârlılık kayıplarıyla birlikte gerilediğini ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

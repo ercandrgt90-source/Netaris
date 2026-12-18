@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,4'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti. Özkaynakların %31,7 artması aktif toplamının %18,1 yükselmesiyle uyumlu olup, borç/özkaynak oranının %0,57'ye çıkması (sektör medyanı %0,12) özkaynak artışına göre daha sınırlı bir borçlanma artışını gösterdi. Faaliyet nakit akışı negatifleşirken yatırım harcaması %85,9 azaldı; bu durum, faaliyet kârının sıfıra inmesi ve FAVÖK'ün %58,3 düşmesiyle birlikte nakit çıkışının sınırlı kalmasına yol açtı.
+Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,4'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti. Faaliyet nakit akışı negatifleşirken yatırım harcaması %85,9 azaldı; bu durum, faaliyet kârının sıfıra inmesi ve FAVÖK'ün %58,3 düşmesiyle birlikte nakit çıkışının sınırlı kalmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

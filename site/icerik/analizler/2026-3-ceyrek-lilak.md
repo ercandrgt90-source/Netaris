@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %10,3 düşmesi brüt kârın %32,7 azalmasına ve ardından faaliyet kârının %93,4 gerilemesine yol açarken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %28,3 ve %43,5 artması bilanço büyüklüğünün genişlediğini gösteriyor; bu büyüme, negatif net borç ve %3,31'lik cari oranın sektör medyanının çok üzerinde olmasıyla likidite ve finansal esnekliğin güçlendiğini işaret ediyor. Brüt kâr marjının %23,6 ile sektör medyanının %19,4'ünün üzerindeki seviyede kalması, net kâr marjının %2,5'e yükselmesi ve özkaynak kârlılığının %0,5 olması, satışların düşmesine rağmen kârlılık oranlarının sektörel ortalamanın üzerinde seyretmesinin bir yansımasıdır. Yatırım harcamasındaki %188,5 artış, faaliyet nakit akışının %64,7 azalmasıyla birlikte, büyüme odaklı harcamaların nakit çıkışını dengelediğini ve bu durumun kârlılık üzerindeki baskıyı artırdığını gösteriyor.
+Hasılatın %10,3 düşmesi brüt kârın %32,7 azalmasına ve ardından faaliyet kârının %93,4 gerilemesine yol açarken, aynı dönemde özkaynak ve aktif toplamının sırasıyla %28,3 ve %43,5 artması bilanço büyüklüğünün genişlediğini gösteriyor; bu büyüme, negatif net borç ve %3,31'lik cari oranın sektör medyanının çok üzerinde olmasıyla likidite ve finansal esnekliğin güçlendiğini işaret ediyor. Yatırım harcamasındaki %188,5 artış, faaliyet nakit akışının %64,7 azalmasıyla birlikte, büyüme odaklı harcamaların nakit çıkışını dengelediğini ve bu durumun kârlılık üzerindeki baskıyı artırdığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: rgyas-2026-3-ceyrek
 baslik: RÖNESANS GAYRİMENKUL YATIRIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %44,7 artması, faaliyet nakit akışının %55,1 yükselmesiyle paralel seyredirken, net kârın %40,8 düşmesi net kâr marjının %110,4'e çıkmasına ve özkaynak kârlılığının %3,0 seviyesine yükselmesine yol açtı; bu durum, özkaynakların %42,9 artmasıyla birlikte aktif toplamının da %42,2…
+ozet: Net borçtaki %6,0 artış, aktif büyümesinin ve özkaynak artışının çok daha yüksek oranlarıyla kıyaslandığında borç/özkaynak oranının düşük kalmasını sağladı.…
 sirket: RÖNESANS GAYRİMENKUL YATIRIM A.Ş.
 kod: RGYAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %44,7 artması, faaliyet nakit akışının %55,1 yükselmesiyle paralel seyredirken, net kârın %40,8 düşmesi net kâr marjının %110,4'e çıkmasına ve özkaynak kârlılığının %3,0 seviyesine yükselmesine yol açtı; bu durum, özkaynakların %42,9 artmasıyla birlikte aktif toplamının da %42,2 artmasına, dolaylı olarak borç/özkaynak oranının %0,15 (sektör medyanı %0,02) seviyesine yükselmesine neden oldu. Net borçtaki %6,0 artış, aktif büyümesinin ve özkaynak artışının çok daha yüksek oranlarıyla kıyaslandığında borç/özkaynak oranının düşük kalmasını sağladı. Böylece, gelir artışı ve nakit akışı yükselişi özkaynak ve aktif büyümesini desteklerken, kâr düşüşü marjı yükselterek özkaynak kârlılığını artırdı.
+Net borçtaki %6,0 artış, aktif büyümesinin ve özkaynak artışının çok daha yüksek oranlarıyla kıyaslandığında borç/özkaynak oranının düşük kalmasını sağladı. Böylece, gelir artışı ve nakit akışı yükselişi özkaynak ve aktif büyümesini desteklerken, kâr düşüşü marjı yükselterek özkaynak kârlılığını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

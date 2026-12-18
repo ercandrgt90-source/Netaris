@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %86,9 artması, faaliyet kârı, FAVÖK ve net kârda %1.193,7-%1.043,8 gibi çok daha yüksek reel artışların temelini oluştururken, net kâr marjı %379,9'a yükselerek özkaynak kârlılığını %57,0 seviyesine taşıdı; bu iki kârlılık oranı sektör medyanı %22,0 ve %7,8'in çok üzerinde. Özkaynakların %423,2 artması, aktif toplamının %282,9 yükselmesiyle paralel seyredirken, borç/özkaynak oranı -1,32'ye gerileyerek negatif borç (45,43 milyar TL) artışıyla özkaynak büyümesinin daha güçlü olduğunu gösterdi. Faaliyet nakit akışı %21,0 düşse de (3,50 milyar TL) yatırım harcamasındaki %0,5 artış (3,10 milyar TL) şirketin büyüme ve kârlılık artışını finanse etme kapasitesini sürdürüyor.
+Hasılatın %86,9 artması, faaliyet kârı, FAVÖK ve net kârda %1.193,7-%1.043,8 gibi çok daha yüksek reel artışların temelini oluştururken, net kâr marjı %379,9'a yükselerek özkaynak kârlılığını %57,0 seviyesine taşıdı; bu iki kârlılık oranı sektör medyanı %22,0 ve %7,8'in çok üzerinde. Faaliyet nakit akışı %21,0 düşse de (3,50 milyar TL) yatırım harcamasındaki %0,5 artış (3,10 milyar TL) şirketin büyüme ve kârlılık artışını finanse etme kapasitesini sürdürüyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: lider-2026-3-ceyrek
 baslik: LDR TURİZM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,8 düşmesi, brüt kârın %43,3 artmasıyla birlikte brüt kâr marjının %14,7'ye gerilemesi, satış hacmindeki azalma ve maliyet yapısındaki iyileşmenin aynı dönemde gerçekleştiğini gösteriyor.…
+ozet: Net kârın -9,00 milyar TL'ye derinleşmesi, faaliyet nakit akışının %83,7 azalması ve yatırım harcamasının %88,4 düşmesiyle paralel bir likidite sıkışması yaratırken, özkaynakların %71,5 azalması ve aktif toplamının %55,8 küçülmesi bilanço büyüklüğündeki daralmaya işaret ediyor.
 sirket: LDR TURİZM A.Ş.
 kod: LIDER
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,8 düşmesi, brüt kârın %43,3 artmasıyla birlikte brüt kâr marjının %14,7'ye gerilemesi, satış hacmindeki azalma ve maliyet yapısındaki iyileşmenin aynı dönemde gerçekleştiğini gösteriyor. Net kârın -9,00 milyar TL'ye derinleşmesi, faaliyet nakit akışının %83,7 azalması ve yatırım harcamasının %88,4 düşmesiyle paralel bir likidite sıkışması yaratırken, özkaynakların %71,5 azalması ve aktif toplamının %55,8 küçülmesi bilanço büyüklüğündeki daralmaya işaret ediyor. Borç/özkaynak oranının %0,61'den %0,17 sektör medyanına yükselmesi, cari oranın 0,87'ye düşmesiyle birlikte likidite ve finansal kaldıraçta aynı dönemde bir gerileme olduğunu ortaya koyuyor.
+Net kârın -9,00 milyar TL'ye derinleşmesi, faaliyet nakit akışının %83,7 azalması ve yatırım harcamasının %88,4 düşmesiyle paralel bir likidite sıkışması yaratırken, özkaynakların %71,5 azalması ve aktif toplamının %55,8 küçülmesi bilanço büyüklüğündeki daralmaya işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

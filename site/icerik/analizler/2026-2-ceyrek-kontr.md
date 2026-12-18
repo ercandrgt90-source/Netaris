@@ -1,7 +1,7 @@
 ---
 slug: kontr-2026-2-ceyrek
 baslik: KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %77,8 düşmesiyle birlikte brüt kâr -0,49 milyar TL'ye gerileyip brüt kâr marjı -%43,9'a ulaşmış; bu düşüş faaliyet kârının -0,88 milyar TL'ye ve FAVÖK'ün -0,67 milyar TL'ye kaymasına, dolayısıyla net kârın -2,01 milyar TL'ye ve net kâr marjının -%179,9'a yükselmesine yol açmıştır.…
+ozet: Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur.…
 sirket: KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş.
 kod: KONTR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %77,8 düşmesiyle birlikte brüt kâr -0,49 milyar TL'ye gerileyip brüt kâr marjı -%43,9'a ulaşmış; bu düşüş faaliyet kârının -0,88 milyar TL'ye ve FAVÖK'ün -0,67 milyar TL'ye kaymasına, dolayısıyla net kârın -2,01 milyar TL'ye ve net kâr marjının -%179,9'a yükselmesine yol açmıştır. Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur. Faaliyet nakit akışının %71,0 artması, yatırım harcamasının %89,7 düşmesiyle birlikte gerçekleşmiş, bu da likidite akışının artmasına rağmen kârlılık göstergelerinin kötüleştiğini göstermektedir.
+Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur. Faaliyet nakit akışının %71,0 artması, yatırım harcamasının %89,7 düşmesiyle birlikte gerçekleşmiş, bu da likidite akışının artmasına rağmen kârlılık göstergelerinin kötüleştiğini göstermektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

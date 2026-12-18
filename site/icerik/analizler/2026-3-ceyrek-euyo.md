@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %80,7 düşmesi brüt kârın %83,2 azalmasına paralel olarak yansıdı; bu düşüş faaliyet kârının negatif –0,01 milyar TL'ye kaymasına ve net kârın –%156,0 negatif marja sürüklenmesine neden oldu. Aktif toplamının %13,6 artması özkaynakta sadece %2,0 azalma ve net borcun –0,06 milyar TL'ye iyileşmesiyle birlikte cari oranın 14,55'ye yükselmesini sağlarken, borç/özkaynak oranının –0,78'e gerilemesi özkaynak kârlılığının –%12,6 olmasına rağmen likidite pozisyonunun sektörel medyanın çok üzerinde kalmasını gösterdi. Yatırım harcamasının %58 450,0 artışı aktif büyümesiyle uyumlu olsa da, artan harcama ve azalan gelir net kâr marjını daha da düşürerek kârlılık üzerindeki baskıyı artırdı.
+Hasılatın %80,7 düşmesi brüt kârın %83,2 azalmasına paralel olarak yansıdı; bu düşüş faaliyet kârının negatif –0,01 milyar TL'ye kaymasına ve net kârın –%156,0 negatif marja sürüklenmesine neden oldu. Yatırım harcamasının %58 450,0 artışı aktif büyümesiyle uyumlu olsa da, artan harcama ve azalan gelir net kâr marjını daha da düşürerek kârlılık üzerindeki baskıyı artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: klnma-2026-3-ceyrek
 baslik: TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve net kârın %20,7 ve %19,5 artması, özkaynakların %33,5 yükselmesiyle birlikte aktif toplamının %22,5 artmasına paralel olarak net borçta %24,7 artışa yol açtı; borç/özkaynak oranı ise %3,52'ye yükselerek özkaynak artışının borç artışını tam dengeleyemediğini gösterdi.…
+ozet: Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcaması %900 artarak 0,17 milyar TL'ye çıktı; bu artış, aktif büyümesinin ve net kâr marjının %58,8 (sektör medyanı %3,5) yüksek seviyede kalmasını destekledi.…
 sirket: TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.
 kod: KLNMA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kârın %20,7 ve %19,5 artması, özkaynakların %33,5 yükselmesiyle birlikte aktif toplamının %22,5 artmasına paralel olarak net borçta %24,7 artışa yol açtı; borç/özkaynak oranı ise %3,52'ye yükselerek özkaynak artışının borç artışını tam dengeleyemediğini gösterdi. Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcaması %900 artarak 0,17 milyar TL'ye çıktı; bu artış, aktif büyümesinin ve net kâr marjının %58,8 (sektör medyanı %3,5) yüksek seviyede kalmasını destekledi. Özkaynak kârlılığı %6,9 (sektör medyanı -%2,3) artışı, net kâr ve özkaynak büyümesinin birlikte gerçekleşmesiyle oluşan pozitif getiri ilişkisini yansıtt.
+Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcaması %900 artarak 0,17 milyar TL'ye çıktı; bu artış, aktif büyümesinin ve net kâr marjının %58,8 (sektör medyanı %3,5) yüksek seviyede kalmasını destekledi. Özkaynak kârlılığı %6,9 (sektör medyanı -%2,3) artışı, net kâr ve özkaynak büyümesinin birlikte gerçekleşmesiyle oluşan pozitif getiri ilişkisini yansıtt.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

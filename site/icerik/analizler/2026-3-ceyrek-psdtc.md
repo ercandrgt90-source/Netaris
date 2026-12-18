@@ -1,7 +1,7 @@
 ---
 slug: psdtc-2026-3-ceyrek
 baslik: PERGAMON STATUS DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı oranda yükselirken, brüt kâr marjının %93,6 seviyesinde kalması, satışların maliyet yapısının sabit kaldığını gösteriyor; bu yüksek marj, net kâr marjının %12,6'ya yükselmesiyle birlikte, önceki dönemdeki %-0,7 negatif medyanın çok üzerinde bir kârlılık sağladı.…
+ozet: Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın %1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut…
 sirket: PERGAMON STATUS DIŞ TİCARET A.Ş.
 kod: PSDTC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı oranda yükselirken, brüt kâr marjının %93,6 seviyesinde kalması, satışların maliyet yapısının sabit kaldığını gösteriyor; bu yüksek marj, net kâr marjının %12,6'ya yükselmesiyle birlikte, önceki dönemdeki %-0,7 negatif medyanın çok üzerinde bir kârlılık sağladı. Özkaynakların %29,7 artması, aktif toplamındaki %3,2 artıştan daha fazla olduğu için özkaynak kârlılığı %0,9'a yükselmiş ve negatif net borç (-0,50 milyar TL) ile birlikte borç/özkaynak oranı –1,79'a gerilemiş, yani şirket özkaynaklarını artırarak borç yükünü azaltmıştır. Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın %1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut olduğunu gösterir.
+Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın %1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut olduğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

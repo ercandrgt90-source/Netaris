@@ -1,7 +1,7 @@
 ---
 slug: ostim-2026-3-ceyrek
 baslik: OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETME A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,5 düşmesi, brüt kârın %37,6 artmasıyla birlikte brüt kâr marjının %26,0 seviyesine gerilemesi, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kâr oranının korunmaya çalışıldığını gösteriyor.…
+ozet: Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net kârın %-29,9 negatif kalmasına rağmen nakit akışının pozitifleşmesiyle birlikte işletmenin operasyonel performansının kısmen iyileştiğini ortaya koyar.
 sirket: OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETME A.Ş.
 kod: OSTIM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,5 düşmesi, brüt kârın %37,6 artmasıyla birlikte brüt kâr marjının %26,0 seviyesine gerilemesi, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kâr oranının korunmaya çalışıldığını gösteriyor. Özkaynak ve aktif toplamının sırasıyla %29,8 ve %31,3 artması, net borcun %85,2 yükselmesine rağmen cari oranının %2,60 ile sektör medyanı 2,56'nın üzerinde kalmasını ve borç/özkaynak oranının %0,02'ye düşmesini mümkün kılmıştır. Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net kârın %-29,9 negatif kalmasına rağmen nakit akışının pozitifleşmesiyle birlikte işletmenin operasyonel performansının kısmen iyileştiğini ortaya koyar.
+Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net kârın %-29,9 negatif kalmasına rağmen nakit akışının pozitifleşmesiyle birlikte işletmenin operasyonel performansının kısmen iyileştiğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

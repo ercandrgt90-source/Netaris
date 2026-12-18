@@ -219,7 +219,7 @@ def _metin_sayisi(t: str) -> float | None:
 
 
 def oran_yonu_kusuru(metin: str, simdi: dict | None,
-                     once: dict | None) -> str:
+                     once: dict | None, pay: dict | None = None) -> str:
     """Metindeki ORAN YONU iddiasi veriyle celisiyorsa sebebi, yoksa "".
 
     Uc durum kusur:
@@ -231,6 +231,10 @@ def oran_yonu_kusuru(metin: str, simdi: dict | None,
 
     Sayi denetimi bunlari YAKALAMAZ: her sayi girdide var, yanlis olan
     sayi degil FIIL.
+
+    `pay`: oran -> bu kadar ya da daha kucuk degisim "yonsuz" sayilir
+    (yayindaki sayfalarin onariminda gosterim yuvarlamasi; uretimde
+    bos -- model iki degeri de goruyor).
     """
     simdi, once = simdi or {}, once or {}
     for m in _GECIS.finditer(metin):
@@ -255,6 +259,8 @@ def oran_yonu_kusuru(metin: str, simdi: dict | None,
             if s is None or o is None:
                 return (f"{anahtar}: önceki değeri olmadan yön iddiası "
                         f"({h.group(2)})")
+            if abs(s - o) <= (pay or {}).get(anahtar, 0.0):
+                continue
             if (s - o) * y <= 0:
                 return (f"{anahtar}: yön yanlış ({h.group(2)}; "
                         f"önceki {o:.2f}, şimdi {s:.2f})")

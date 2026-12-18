@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,9 düşmesi brüt kârı %38,0 azaltmış; brüt kârdaki bu gerileme ise faaliyet kârını %58,0 ve FAVÖK'ü %48,3 düşürerek net kârın -%0,7'ye kaymasına yol açtı. Özkaynakların %20,5 artması net borcun %26,8 azalmasıyla birleşerek borç/özkaynak oranını sektör medyanının %0,16'sından %0,40'a yükseltti; aynı zamanda cari oranı %1,39 sektör medyanının altında 1,11 seviyesine çekti. Faaliyet nakit akışının önceki dönemdeki -1,97 milyar TL'den 2,54 milyar TL'ye geçmesi, yatırım harcamasının %91,7 azalarak 0,05 milyar TL'ye düşmesiyle birlikte likiditeye olumlu bir katkı sağladı.
+Hasılatın %19,9 düşmesi brüt kârı %38,0 azaltmış; brüt kârdaki bu gerileme ise faaliyet kârını %58,0 ve FAVÖK'ü %48,3 düşürerek net kârın -%0,7'ye kaymasına yol açtı. Faaliyet nakit akışının önceki dönemdeki -1,97 milyar TL'den 2,54 milyar TL'ye geçmesi, yatırım harcamasının %91,7 azalarak 0,05 milyar TL'ye düşmesiyle birlikte likiditeye olumlu bir katkı sağladı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

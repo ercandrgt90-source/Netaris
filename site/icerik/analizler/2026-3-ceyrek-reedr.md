@@ -1,7 +1,7 @@
 ---
 slug: reedr-2026-3-ceyrek
 baslik: REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi.…
+ozet: Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi.
 sirket: REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.
 kod: REEDR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi. Faaliyet kârının negatiften daha da büyüyen negatif değere (-0,10 milyar TL) kayması, FAVÖK'ün sıfıra gerilemesi ve net kârın -%59,1'lik marjla iyileşmesi, faaliyet nakit akışının %14,5 artmasıyla birlikte özkaynak kârlılığının -%1,8'e gerilemesine yol açtı. Aktif toplamındaki %2,2 artış ve cari oranın %1,27 medyanın üzerindeki 1,61 seviyesine yükselmesi, net borcun %42,6 artması ve borç/özkaynak oranının %0,03 medyanın üzerindeki 0,05 seviyesine çıkmasıyla birlikte likidite profilinde bir denge sağlandı.
+Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: despc-2026-3-ceyrek
 baslik: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %78,1 düşmesi brüt kârın %70,6 azalmasına paralel olarak yansıyarak brüt kâr marjının %9,6 seviyesinde kalmasına, net kâr marjının ise %0,6'ya gerilemesine neden oldu; bu kâr daralması net kârın %73,9 artmasıyla birlikte özkaynak kârlılığının %1,3'e düşmesine yol açtı.…
+ozet: Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu.…
 sirket: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.
 kod: DESPC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %78,1 düşmesi brüt kârın %70,6 azalmasına paralel olarak yansıyarak brüt kâr marjının %9,6 seviyesinde kalmasına, net kâr marjının ise %0,6'ya gerilemesine neden oldu; bu kâr daralması net kârın %73,9 artmasıyla birlikte özkaynak kârlılığının %1,3'e düşmesine yol açtı. Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu. Faaliyet nakit akışının -%116,0 değişmesi ise faaliyet kârı ve FAVÖK'teki %76,4-%75,6 düşüşlerle uyumlu bir likidite sıkıntısını gösteriyor.
+Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu. Faaliyet nakit akışının -%116,0 değişmesi ise faaliyet kârı ve FAVÖK'teki %76,4-%75,6 düşüşlerle uyumlu bir likidite sıkıntısını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

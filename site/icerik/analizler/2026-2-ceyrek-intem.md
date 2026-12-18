@@ -1,7 +1,7 @@
 ---
 slug: intem-2026-2-ceyrek
 baslik: İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat hafif gerilemişken brüt kâr artmış; bu durum brüt kâr marjının %57,3'e yükselmesiyle, satışların maliyet oranının düşmesinden kaynaklanıyor. Brüt kârdaki yükseliş, faaliyet kârı ve FAVÖK'deki artışları tetikleyerek net kârı %14,2'ye çıkarırken özkaynak kârlılığı %7,7'ye yükselmiş, bu da…
+ozet: Hasılat hafif gerilemişken brüt kâr artmış; bu durum brüt kâr marjının %57,3'e yükselmesiyle, satışların maliyet oranının düşmesinden kaynaklanıyor. Net borç aynı kalmışken aktif toplamı %4,57 milyara çıkmış, bu da cari oranı %1,28 (sektör medyanı 1,29) ve borç/özkaynak oranını %0,07 (sektör…
 sirket: İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.
 kod: INTEM
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat hafif gerilemişken brüt kâr artmış; bu durum brüt kâr marjının %57,3'e yükselmesiyle, satışların maliyet oranının düşmesinden kaynaklanıyor. Brüt kârdaki yükseliş, faaliyet kârı ve FAVÖK'deki artışları tetikleyerek net kârı %14,2'ye çıkarırken özkaynak kârlılığı %7,7'ye yükselmiş, bu da özkaynakların %1,06'dan %0,77'ye artmasıyla desteklenmiş. Net borç aynı kalmışken aktif toplamı %4,57 milyara çıkmış, bu da cari oranı %1,28 (sektör medyanı 1,29) ve borç/özkaynak oranını %0,07 (sektör medyanı 0,13) koruyarak likidite ve finansal yapıdaki dengeyi sürdürmüş.
+Hasılat hafif gerilemişken brüt kâr artmış; bu durum brüt kâr marjının %57,3'e yükselmesiyle, satışların maliyet oranının düşmesinden kaynaklanıyor. Net borç aynı kalmışken aktif toplamı %4,57 milyara çıkmış, bu da cari oranı %1,28 (sektör medyanı 1,29) ve borç/özkaynak oranını %0,07 (sektör medyanı 0,13) koruyarak likidite ve finansal yapıdaki dengeyi sürdürmüş.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

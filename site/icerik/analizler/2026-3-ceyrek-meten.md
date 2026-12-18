@@ -1,7 +1,7 @@
 ---
 slug: meten-2026-3-ceyrek
 baslik: METGÜN ENERJİ YATIRIMLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %6,4 artarken net kâr %57,0 düşmüş, bu durum net kâr marjının %30,0 seviyesine yükselmesine yol açmış; özkaynak %67,3 artışı aktif toplamının %33,7 artışıyla paralel seyretmiş ve net borç %57,1 azalarak borç/özkaynak oranının %0,12'ye gerilemesine neden olmuştur.…
+ozet: Faaliyet nakit akışı önceki dönemde negatif iken pozitif 0,92 milyar TL'ye yükselmiş, yatırım harcaması ise %98,6 azalarak 0,06 milyar TL'ye gerilemiştir; cari oran ise 1,73 olarak sektör medyanının 0,86'sının üzerindedir.
 sirket: METGÜN ENERJİ YATIRIMLARI A.Ş.
 kod: METEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %6,4 artarken net kâr %57,0 düşmüş, bu durum net kâr marjının %30,0 seviyesine yükselmesine yol açmış; özkaynak %67,3 artışı aktif toplamının %33,7 artışıyla paralel seyretmiş ve net borç %57,1 azalarak borç/özkaynak oranının %0,12'ye gerilemesine neden olmuştur. Faaliyet nakit akışı önceki dönemde negatif iken pozitif 0,92 milyar TL'ye yükselmiş, yatırım harcaması ise %98,6 azalarak 0,06 milyar TL'ye gerilemiştir; cari oran ise 1,73 olarak sektör medyanının 0,86'sının üzerindedir.
+Faaliyet nakit akışı önceki dönemde negatif iken pozitif 0,92 milyar TL'ye yükselmiş, yatırım harcaması ise %98,6 azalarak 0,06 milyar TL'ye gerilemiştir; cari oran ise 1,73 olarak sektör medyanının 0,86'sının üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,4 artması, aktif toplamındaki %48,3 büyümeyle paralel bir sermaye genişlemesine yol açarak özkaynakların %46,0 yükselmesine ve net kâr marjının %550,3 seviyesine çıkmasına, yani kârlılığın çok daha yüksek bir oranda artmasına neden oldu; aynı zamanda net kârın ortaya çıkması özkaynak kârlılığını %4,9'a taşıdı. Net borçtaki %35,2 artış, borç/özkaynak oranının sektör medyanının çok üzerindeki 0,09 seviyesine yükselmesine rağmen, özkaynakların daha hızlı büyümesi sayesinde bu oran hâlâ düşük kaldı. Faaliyet nakit akışının negatif (-0,23 milyar TL) olması, artan aktif ve özkaynak büyüklüğüne rağmen likidite akışının henüz bu genişlemeyi desteklemediğini gösterdi.
+Hasılatın %22,4 artması, aktif toplamındaki %48,3 büyümeyle paralel bir sermaye genişlemesine yol açarak özkaynakların %46,0 yükselmesine ve net kâr marjının %550,3 seviyesine çıkmasına, yani kârlılığın çok daha yüksek bir oranda artmasına neden oldu; aynı zamanda net kârın ortaya çıkması özkaynak kârlılığını %4,9'a taşıdı. Faaliyet nakit akışının negatif (-0,23 milyar TL) olması, artan aktif ve özkaynak büyüklüğüne rağmen likidite akışının henüz bu genişlemeyi desteklemediğini gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

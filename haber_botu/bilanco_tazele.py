@@ -45,6 +45,7 @@ sys.path[:0] = [str(_KOK), str(_KOK / "kaynak"), str(_KOK / "analiz"),
                 str(_KOK / "ai")]
 
 import bilanco_ag              # noqa: E402
+import bilanco_yorum           # noqa: E402
 import bilanco_defteri         # noqa: E402
 import bilanco_denetim as bd   # noqa: E402
 import guvenlik                # noqa: E402
@@ -961,6 +962,190 @@ def _bos_tablolari_at(metin: str) -> str:
     return (nl + "## ").join(tutulan)
 
 
+#: Sayfanin KENDI oran tablosundaki satir adi -> `_oranlari` anahtari.
+_ORAN_SATIRI = {"Brüt kâr marjı": "brut_marj", "Net kâr marjı": "net_marj",
+                "Özkaynak kârlılığı": "roe", "Cari oran": "cari_oran",
+                "Borç / özkaynak": "borc_ozkaynak"}
+#: Cumle siniri: noktadan sonra BUYUK harf. "3. çeyrek" (kucuk harf)
+#: ve "A.Ş. 2026" (rakam) bolunmuyor; ondalik virgul zaten nokta degil.
+_CUMLE = re.compile(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ])")
+#: Ust sinir: oranin sayfadaki yuvarlanmis hali ile defterden yeniden
+#: hesaplanan arasindaki fark. Yuzdeler bir ondalikla, katsayilar iki.
+_YUVARLAMA = {"cari_oran": 0.006, "borc_ozkaynak": 0.006}
+
+
+def sayfa_oranlari(metin: str) -> dict[str, float]:
+    """Sayfanin 'Sektör içindeki konum' tablosundaki SIRKET oranlari."""
+    cikti: dict[str, float] = {}
+    for satir in metin.splitlines():
+        h = [x.strip() for x in satir.strip().strip("|").split("|")]
+        if len(h) >= 2 and h[0] in _ORAN_SATIRI:
+            d = bilanco_yorum._metin_sayisi(h[1])
+            if d is not None:
+                cikti[_ORAN_SATIRI[h[0]]] = d
+    return cikti
+
+
+def defter_sayfayla_uyumlu(sayfa: dict, defter: dict) -> bool:
+    """Defterden hesaplanan oranlar sayfadakilerle AYNI donemi mi anlatiyor.
+
+    Defter yeniden cekilir; sayfa eski bir cekimden kalmis olabilir
+    (olculdu: AKSA sayfasi net kâr marji %7,1 diyor, bugunku defter
+    3,14 veriyor). Uyusmuyorsa yon DOGRULANAMAZ -- dokunulmuyor.
+    """
+    ortak = [k for k in sayfa if k in defter]
+    if len(ortak) < 2:
+        return False
+    return all(abs(sayfa[k] - defter[k]) <= _YUVARLAMA.get(k, 0.051)
+               for k in ortak)
+
+
+def oran_yonu_onar(metin: str, simdi: dict, once: dict
+                   ) -> tuple[str, list[str]]:
+    """Ozetten oran yonu VERIYLE CELISEN cumleleri siler.
+
+    (yeni metin, silinen cumlelerin sebepleri). Dokunulmadiysa metin
+    aynen ve liste bos.
+
+    NEDEN CUMLE, SAYI DEGIL
+    -----------------------
+    `anlamsiz_yuzdeyi_dus` SAYIYI dusuruyor cunku orada kalan cumle
+    dogru ("net kârın gerilemesine"). Burada yanlis olan FIIL: "net
+    kâr marjı %4,9'a yükseldi" -- marj dustu. Fiili ters cevirmek
+    cumlenin geri kalanini ("…tersine dönmesine yol açtı") yanlis
+    birakir; yeniden yazmak elimizde olmayan bir model cagrisi.
+    Yanlis bir iddia, eksik bir cumleden kotudur.
+
+    YALNIZCA KANITLANAN SILINIYOR: yon veriyle celisiyor ya da gecis
+    kendi icinde celisiyor. Onceki degeri olmadigi icin
+    DOGRULANAMAYAN iddia kaliyor -- dogru olabilir; silmek olculmemis
+    bir kusuru olculmus gibi islemek olurdu.
+
+    BUTUN CUMLELER GIDECEKSE DOKUNULMUYOR: yorumsuz bilanco sayfasi
+    yayimlanmiyor (`uret_bilanco_sayfa`), bunu bir onarici kendi
+    basina degistirmemeli. Sebep yine donuyor, sayiliyor.
+
+    ON BILGIDEKI `ozet:` AYNI ISLEVLE yeniden kuruluyor -- ama
+    yalnizca bugunku hali o islevle uretilmis gibiyse (806 sayfanin
+    801'i). Degilse sayfa atlanir: silinen cumle ozette kalirdi.
+    """
+    m = _ON_DESEN.match(metin)
+    if not m:
+        return metin, []
+    govde = m.group(4)
+    bas = govde.find(U.OZET_BASLIGI + "\n")
+    if bas < 0:
+        return metin, []
+    ic_bas = bas + len(U.OZET_BASLIGI) + 1
+    son = govde.find("\n## ", ic_bas)
+    son = len(govde) if son < 0 else son
+    paragraf = govde[ic_bas:son].strip()
+    cumleler = _CUMLE.split(paragraf)
+    tutulan, sebep = [], []
+    for c in cumleler:
+        # GOSTERIM YUVARLAMASININ ALTINDAKI DEGISIM YONSUZ SAYILIYOR:
+        # sayfa "0,05 -> 0,05" gosterirken "düştü" demek kanitlanmis bir
+        # yanlis degil (olculdu: HATSN).
+        k = bilanco_yorum.oran_yonu_kusuru(
+            c, simdi, once, pay={a: _YUVARLAMA.get(a, 0.051) for a in simdi})
+        if k and "önceki değeri olmadan" not in k:
+            sebep.append(k)
+        else:
+            tutulan.append(c)
+    if not sebep:
+        return metin, []
+    if not tutulan:
+        return metin, ["HEPSI " + x for x in sebep]
+    on = m.group(2)
+    eski_ozet = re.search(r"^ozet: (.*)$", on, re.M)
+    if not eski_ozet or eski_ozet.group(1) != yayin._kisalt(
+            yayin._ozet_ayikla(govde)):
+        return metin, ["ÖZET ALANI " + x for x in sebep]
+    yeni_govde = (govde[:ic_bas] + "\n" + " ".join(tutulan) + "\n"
+                  + govde[son:])
+    yeni_ozet = yayin._kisalt(yayin._ozet_ayikla(yeni_govde))
+    yeni_on = (on[:eski_ozet.start(1)] + yeni_ozet
+               + on[eski_ozet.end(1):])
+    return m.group(1) + yeni_on + m.group(3) + yeni_govde, sebep
+
+
+def _defter_donemleri(kayit: dict | None):
+    """Defter kaydindan (simdi, onceki yil) Donem ikilisi; ag YOK.
+
+    `bilanco_ag.donem_getir` ile AYNI saf adimlar (`donemi_kur`, onceki
+    yil kosulu) -- ama o arayuz kaynaga ULASABILEN bir arayuz ve
+    `test_bilanco_penceresi` onu beklemesiz bir dongude haklı olarak
+    reddediyor. Burada `tablolar` her zaman defterden geliyor; sayfa
+    basina aralik beklemesi 800 sayfada bos yere dakikalar harcardi.
+    """
+    if not kayit:
+        return None, None
+    import oranlar                                    # noqa: PLC0415
+    tablolar = kayit.get("tablolar") or {}
+    try:
+        d = oranlar.Donem(etiket="defter", **bilanco_ag.donemi_kur(tablolar))
+    except (TypeError, ValueError, KeyError):
+        return None, None
+    once = None
+    try:
+        o = bilanco_ag.donemi_kur(tablolar, onceki=True)
+        if o.get("hasilat") or o.get("aktif_toplami"):
+            once = oranlar.Donem(etiket="önceki yıl", **o)
+    except (TypeError, ValueError, KeyError):
+        once = None
+    return d, once
+
+
+def oran_yonu_gecisi(yaz: bool) -> dict:
+    """Butun bilanco sayfalarinda `oran_yonu_onar`. Ag YOK, model YOK.
+
+    Veri defterden, oranlar uretimle AYNI islevden (`_oranlari`)."""
+    say = {"sayfa": 0, "iddiasiz": 0, "defter_yok": 0, "uyumsuz": 0,
+           "dogru": 0, "onarilan": 0, "silinen_cumle": 0,
+           "hepsi_yanlis": 0, "ozet_alani": 0}
+    for p in sorted(U.SITE.glob("*.md")):
+        metin = p.read_text(encoding="utf-8")
+        if not bd.bilanco_sayfasi(metin):
+            continue
+        say["sayfa"] += 1
+        if not bilanco_yorum.oran_yonu_kusuru(metin, {}, {}):
+            say["iddiasiz"] += 1
+            continue
+        k = _KOD_DESEN.search(metin)
+        kayit = bilanco_defteri.kayit_oku(k.group(1).upper()) if k else None
+        d, once = _defter_donemleri(kayit)
+        if d is None:
+            # Defter yoksa yalnizca KENDI ICINDE celisen gecis
+            # dogrulanabilir; veri gerektirmiyor.
+            simdi_o, once_o = {}, {}
+            say["defter_yok"] += 1
+        else:
+            simdi_o = UB._oranlari(d)
+            once_o = UB._oranlari(once) if once is not None else {}
+            if not defter_sayfayla_uyumlu(sayfa_oranlari(metin), simdi_o):
+                simdi_o, once_o = {}, {}
+                say["uyumsuz"] += 1
+        yeni, sebep = oran_yonu_onar(metin, simdi_o, once_o)
+        if not sebep:
+            say["dogru"] += 1
+            continue
+        if sebep[0].startswith("HEPSI "):
+            say["hepsi_yanlis"] += 1
+            print(f"  {p.stem:<28} DOKUNULMADI (her cümle): {sebep[0][6:80]}")
+            continue
+        if sebep[0].startswith("ÖZET ALANI "):
+            say["ozet_alani"] += 1
+            print(f"  {p.stem:<28} DOKUNULMADI (özet alanı): {sebep[0][11:80]}")
+            continue
+        say["onarilan"] += 1
+        say["silinen_cumle"] += len(sebep)
+        if say["onarilan"] <= 12:
+            print(f"  {p.stem:<28} {len(sebep)} cümle: {sebep[0][:70]}")
+        if yaz:
+            p.write_text(yeni, encoding="utf-8")
+    return say
+
+
 def main() -> int:
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("--sinir", type=int, default=60)
@@ -980,7 +1165,17 @@ def main() -> int:
     a.add_argument("--kod", nargs="+", metavar="KOD",
                    help="yalnizca bu sirketlerin sayfasi (kuyrugu "
                         "beklemeden)")
+    a.add_argument("--oran-yonu", action="store_true",
+                   help="ozetten oran yonu VERIYLE CELISEN cumleleri "
+                        "siler (defterden; ag istegi ve model cagrisi "
+                        "YOK; --kuru-calis ile yalnizca sayar)")
     n = a.parse_args()
+
+    if n.oran_yonu:
+        say = oran_yonu_gecisi(yaz=not n.kuru_calis)
+        print(f"oran yönü ({'KURU' if n.kuru_calis else 'yazıldı'}): "
+              + ", ".join(f"{k} {v}" for k, v in say.items()))
+        return 0
 
     if n.anlamsiz_yuzde:
         # YALNIZCA OLCUM -- hicbir sey yazmiyor, aga cikmiyor.

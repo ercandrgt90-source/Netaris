@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %549,6 artması, net kârın negatiften pozitif 1,13 milyar TL'ye yükselmesine paralel olarak özkaynakların %32,0 artıp 75,38 milyar TL'ye ulaşmasını desteklemiş; aynı dönemde aktif toplamının %41,6 artışı da bu gelir ve kâr artışının bilanço büyüklüğüne yansımasıdır. Net borçta %22,4 artış (9,83 milyar TL) özkaynak artışıyla birlikte borç/özkaynak oranının %0,13'a yükselmesine yol açarken, faaliyet nakit akışının negatif (-0,34 milyar TL) olması kâr marjının %20,5 (sektör medyanı %18,0) ve özkaynak kârlılığının %1,5 (sektör medyanı %0,4) gibi kârlılık göstergelerinin iyileşmesine rağmen nakit akışının gerilemesine işaret eder. Bu bağlamda, gelir ve kârdaki güçlü artış bilanço büyüklüğünü ve özkaynak seviyesini yükseltirken, borç artışı ve negatif faaliyet nakit akışı kârlılık iyileşmesinin likidite üzerindeki sınırlı etkisini ortaya koyar.
+Hasılatın %549,6 artması, net kârın negatiften pozitif 1,13 milyar TL'ye yükselmesine paralel olarak özkaynakların %32,0 artıp 75,38 milyar TL'ye ulaşmasını desteklemiş; aynı dönemde aktif toplamının %41,6 artışı da bu gelir ve kâr artışının bilanço büyüklüğüne yansımasıdır. Bu bağlamda, gelir ve kârdaki güçlü artış bilanço büyüklüğünü ve özkaynak seviyesini yükseltirken, borç artışı ve negatif faaliyet nakit akışı kârlılık iyileşmesinin likidite üzerindeki sınırlı etkisini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

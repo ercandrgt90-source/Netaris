@@ -1,7 +1,7 @@
 ---
 slug: cosmo-2026-3-ceyrek
 baslik: COSMOS YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %77,3 düşmesi brüt kârın %30,8 azalmasına yol açarken, brüt kâr marjının %40,8 seviyesinde kalması faaliyet kârının -%480,4 ile negatifleşmesine ve FAVÖK ile net kârın da sırasıyla -%329,5 ve -%158,5 gibi negatif marjlara dönmesine neden oldu; aynı dönemde özkaynak %7,1 artarken aktif…
+ozet: Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 milyar TL'ye çıkması, yatırım harcamasının %4317,2 artmasıyla birlikte özkaynak kârlılığının -%44,0 seviyesine düşmesine paralel gerçekleşti. Borç/özkaynak oranı -0,01 olarak sektör medyanı -0,02 ile benzer seyrediyor.
 sirket: COSMOS YATIRIM HOLDİNG A.Ş.
 kod: COSMO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %77,3 düşmesi brüt kârın %30,8 azalmasına yol açarken, brüt kâr marjının %40,8 seviyesinde kalması faaliyet kârının -%480,4 ile negatifleşmesine ve FAVÖK ile net kârın da sırasıyla -%329,5 ve -%158,5 gibi negatif marjlara dönmesine neden oldu; aynı dönemde özkaynak %7,1 artarken aktif toplamı %51,4 azaldı ve cari oran 1,70'e geriledi. Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 milyar TL'ye çıkması, yatırım harcamasının %4317,2 artmasıyla birlikte özkaynak kârlılığının -%44,0 seviyesine düşmesine paralel gerçekleşti. Borç/özkaynak oranı -0,01 olarak sektör medyanı -0,02 ile benzer seyrediyor.
+Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 milyar TL'ye çıkması, yatırım harcamasının %4317,2 artmasıyla birlikte özkaynak kârlılığının -%44,0 seviyesine düşmesine paralel gerçekleşti. Borç/özkaynak oranı -0,01 olarak sektör medyanı -0,02 ile benzer seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %58,0 artması brüt kârın %201,1 yükselmesine paralel olarak yansıdı; brüt kâr marjı %18,4 seviyesinde sabit kalırken net kâr marjı %4,7'ye yükselerek zarar durumundan pozitif net kâra geçişi destekledi. Özkaynakların %36,6 artışı aktif toplamının %28,8 artışıyla birlikte cari oranı 3,78'e çıkarırken borç/özkaynak oranı -0,05 kalmaya devam etti; bu durum likidite gücünün artışını gösterdi. Faaliyet nakit akışı negatiften sıfıra dönmesi, artan faaliyet kârı (0,02 milyar TL) ve FAVÖK (0,04 milyar TL) ile uyumlu bir nakit üretim iyileşmesi olarak ortaya çıktı.
+Hasılatın %58,0 artması brüt kârın %201,1 yükselmesine paralel olarak yansıdı; brüt kâr marjı %18,4 seviyesinde sabit kalırken net kâr marjı %4,7'ye yükselerek zarar durumundan pozitif net kâra geçişi destekledi. Faaliyet nakit akışı negatiften sıfıra dönmesi, artan faaliyet kârı (0,02 milyar TL) ve FAVÖK (0,04 milyar TL) ile uyumlu bir nakit üretim iyileşmesi olarak ortaya çıktı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,5 artmasıyla birlikte brüt kâr negatiften %10,4'lük bir zarar oranına kaydı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kâr marjının sektör medyanının çok altında kalmasıyla ilişkilidir. Brüt kârdaki düşüş, faaliyet kârını ve FAVÖK'ü de negatif seviyelere sürükleyerek net kârın %11,2'lik zarar oranına yükselmesine ve özkaynak kârlılığının %2,6 negatif olmasına yol açtı. Özkaynak ve aktif toplamının %30,1 ve %37,5 artması net borcun (negatif) büyümesiyle birlikte cari oranı 1,45'e, borç/özkaynak oranını ise –0,08'e yükseltti; bu da likidite ve finansal kaldıraçta sektör medyanının gerisinde kalındığını gösteriyor.
+Hasılatın %23,5 artmasıyla birlikte brüt kâr negatiften %10,4'lük bir zarar oranına kaydı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kâr marjının sektör medyanının çok altında kalmasıyla ilişkilidir. Brüt kârdaki düşüş, faaliyet kârını ve FAVÖK'ü de negatif seviyelere sürükleyerek net kârın %11,2'lik zarar oranına yükselmesine ve özkaynak kârlılığının %2,6 negatif olmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

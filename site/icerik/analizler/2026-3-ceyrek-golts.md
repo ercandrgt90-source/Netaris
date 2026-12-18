@@ -1,7 +1,7 @@
 ---
 slug: golts-2026-3-ceyrek
 baslik: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %55,8 artarken brüt kâr aynı seviyede kalmış, bu da brüt kâr marjının %26,3'e yükselmesine ve faaliyet kârı ile FAVÖK'ün sırasıyla %43,1 ve %32,9 düşmesine yol açtı; net kâr ise %41,3 artarak %4,6'lık net kâr marjını sektör medyanının %1,0'ının çok üzerine taşıdı.…
+ozet: Özkaynak %22,7 ve aktif toplamı %27,1 artınca özkaynak kârlılığı %1,0'e yükselmiş, ancak net borç %28,1 artarak cari oranı 1,05 (sektör medyanı 1,47) ve borç/özkaynak oranını 0,18 (sektör medyanı 0,14) biraz yükseltmiş.…
 sirket: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: GOLTS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %55,8 artarken brüt kâr aynı seviyede kalmış, bu da brüt kâr marjının %26,3'e yükselmesine ve faaliyet kârı ile FAVÖK'ün sırasıyla %43,1 ve %32,9 düşmesine yol açtı; net kâr ise %41,3 artarak %4,6'lık net kâr marjını sektör medyanının %1,0'ının çok üzerine taşıdı. Özkaynak %22,7 ve aktif toplamı %27,1 artınca özkaynak kârlılığı %1,0'e yükselmiş, ancak net borç %28,1 artarak cari oranı 1,05 (sektör medyanı 1,47) ve borç/özkaynak oranını 0,18 (sektör medyanı 0,14) biraz yükseltmiş. Faaliyet nakit akışı %19,2 artmış, fakat yatırım harcaması %85,6 düşmüş olması, artan likiditenin büyük ölçüde yeni yatırımlara yönlendirilmediğini gösteriyor.
+Özkaynak %22,7 ve aktif toplamı %27,1 artınca özkaynak kârlılığı %1,0'e yükselmiş, ancak net borç %28,1 artarak cari oranı 1,05 (sektör medyanı 1,47) ve borç/özkaynak oranını 0,18 (sektör medyanı 0,14) biraz yükseltmiş. Faaliyet nakit akışı %19,2 artmış, fakat yatırım harcaması %85,6 düşmüş olması, artan likiditenin büyük ölçüde yeni yatırımlara yönlendirilmediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

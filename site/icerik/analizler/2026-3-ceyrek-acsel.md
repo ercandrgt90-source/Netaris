@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,5 artması brüt kârın %1190,4 yükselmesine ve FAVÖK'ün %1287,7 artmasına yol açtı; bu kâr artışları faaliyet kârının negatiften pozitif 0,03 milyar TL'ye ve net kârın da –0,01 milyar TL'den 0,02 milyar TL'ye dönüşmesini sağladı. Özkaynakların %35,8 artması aktif toplamının %27,8 yükselmesiyle birlikte net borcun %52,7 azalmasına (0,23 milyar TL'den 0,11 milyar TL'ye) ve cari oranın 1,24'e, borç/özkaynak oranının ise 0,15'e yükselmesine neden oldu. Brüt kâr marjı sektör medyanı %19,2 ile eşit kalırken net kâr marjı %8,6 ve özkaynak kârlılığı %3,1, sektör medyanlarının üzerindedir; bu da kârlılık artışının bilanço büyüklüklerinden bağımsız olarak gerçekleşti.
+Hasılatın %20,5 artması brüt kârın %1190,4 yükselmesine ve FAVÖK'ün %1287,7 artmasına yol açtı; bu kâr artışları faaliyet kârının negatiften pozitif 0,03 milyar TL'ye ve net kârın da –0,01 milyar TL'den 0,02 milyar TL'ye dönüşmesini sağladı. Brüt kâr marjı sektör medyanı %19,2 ile eşit kalırken net kâr marjı %8,6 ve özkaynak kârlılığı %3,1, sektör medyanlarının üzerindedir; bu da kârlılık artışının bilanço büyüklüklerinden bağımsız olarak gerçekleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

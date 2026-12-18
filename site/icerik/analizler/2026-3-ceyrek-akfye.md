@@ -1,7 +1,7 @@
 ---
 slug: akfye-2026-3-ceyrek
 baslik: AKFEN YENİLENEBİLİR ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %26,5 artması özkaynakların %54,6 yükselmesiyle birlikte aktif toplamının %38,2 artmasına yol açmış; bu büyüme net borcun %12,3 artmasına rağmen borç/özkaynak oranının %0,05 artarak %0,15 seviyesine çıkmasına neden olmuştur.…
+ozet: Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir.…
 sirket: AKFEN YENİLENEBİLİR ENERJİ A.Ş.
 kod: AKFYE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %26,5 artması özkaynakların %54,6 yükselmesiyle birlikte aktif toplamının %38,2 artmasına yol açmış; bu büyüme net borcun %12,3 artmasına rağmen borç/özkaynak oranının %0,05 artarak %0,15 seviyesine çıkmasına neden olmuştur. Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir. Cari oranın %0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
+Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir. Cari oranın %0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

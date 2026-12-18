@@ -1,7 +1,7 @@
 ---
 slug: sumas-2026-1-ceyrek
 baslik: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş. 2026 1. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr birlikte yükselirken brüt kâr marjı de %15,0'a çıkarak sektör medyanının %14,1'ini aşmıştır; fakat faaliyet kârı ve net kâr negatif yön değiştirerek sırasıyla -%1,0 ve -%18,1'e gerilemiş, bu da özkaynak kârlılığının -%10,3'e düşmesine yol açmıştır.…
+ozet: Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmış, bu durum cari oranı 2,98'e yükselterek sektör medyanı 1,36'nın çok üzerinde tutmuş ve borç/özkaynak oranı -0,31 ile sektör ortalaması 0,21'in altında kalmıştır.…
 sirket: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş.
 kod: SUMAS
 donem: 2026 1. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte yükselirken brüt kâr marjı de %15,0'a çıkarak sektör medyanının %14,1'ini aşmıştır; fakat faaliyet kârı ve net kâr negatif yön değiştirerek sırasıyla -%1,0 ve -%18,1'e gerilemiş, bu da özkaynak kârlılığının -%10,3'e düşmesine yol açmıştır. Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmış, bu durum cari oranı 2,98'e yükselterek sektör medyanı 1,36'nın çok üzerinde tutmuş ve borç/özkaynak oranı -0,31 ile sektör ortalaması 0,21'in altında kalmıştır. Faaliyet nakit akışı ise 0,01 milyar TL'ye gerileyip yatırım harcaması 0,03 milyar TL'ye yükselmiştir, bu da nakit akışı ile yatırım arasındaki farkın daraldığını gösterir.
+Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmış, bu durum cari oranı 2,98'e yükselterek sektör medyanı 1,36'nın çok üzerinde tutmuş ve borç/özkaynak oranı -0,31 ile sektör ortalaması 0,21'in altında kalmıştır. Faaliyet nakit akışı ise 0,01 milyar TL'ye gerileyip yatırım harcaması 0,03 milyar TL'ye yükselmiştir, bu da nakit akışı ile yatırım arasındaki farkın daraldığını gösterir.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr marjının %14,0 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısında yeterli tasarruf sağlayamadığını gösteriyor; bu durum faaliyet kârının -0,07 milyar TL'ye ve FAVÖK'ün -0,03 milyar TL'ye gerilemesine yol açtı. Özkaynakların %17,6 artması ve aktif toplamının %13,7 yükselmesi, net borcun -1,58 milyar TL (negatif) seviyesinde kalmasıyla birlikte cari oranın 20,02'ye çıkmasını ve borç/özkaynak oranının -0,25'e düşmesini destekledi. Net kâr marjının -%32,2 ve özkaynak kârlılığının -%0,7 olması, sektör medyanı %1,6 ve %0,3 olan değerlerin çok altında kalması, karlılık kaybının özkaynak büyümesinden bağımsız bir şekilde sürdüğünü ortaya koyuyor.
+Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr marjının %14,0 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısında yeterli tasarruf sağlayamadığını gösteriyor; bu durum faaliyet kârının -0,07 milyar TL'ye ve FAVÖK'ün -0,03 milyar TL'ye gerilemesine yol açtı. Net kâr marjının -%32,2 ve özkaynak kârlılığının -%0,7 olması, sektör medyanı %1,6 ve %0,3 olan değerlerin çok altında kalması, karlılık kaybının özkaynak büyümesinden bağımsız bir şekilde sürdüğünü ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

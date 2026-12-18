@@ -1,7 +1,7 @@
 ---
 slug: poltk-2026-3-ceyrek
 baslik: POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %57,7 artmasıyla birlikte aktif toplamı da %47,1 yükselerek 0,67 milyar TL'ye çıktı; bu büyüme özkaynak artışını (%7,4) desteklerken, net borcun -0,07 milyar TL'ye gerilemesi cari oranı 2,40'a çıkarıp sektör medyanının (1,63) üzerinde tutturdu.…
+ozet: Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârın %33,2 artışı faaliyet kârının (%40,7 düşüş) ve FAVÖK'ün (%23,1 düşüş) gerilemesiyle net kâr marjının -%0,5 (sektör medyanı %7,5) ve özkaynak kârlılığının -%0,5 (sektör medyanı %1,9) negatif kalmasına yol açtı.…
 sirket: POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş.
 kod: POLTK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,7 artmasıyla birlikte aktif toplamı da %47,1 yükselerek 0,67 milyar TL'ye çıktı; bu büyüme özkaynak artışını (%7,4) desteklerken, net borcun -0,07 milyar TL'ye gerilemesi cari oranı 2,40'a çıkarıp sektör medyanının (1,63) üzerinde tutturdu. Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârın %33,2 artışı faaliyet kârının (%40,7 düşüş) ve FAVÖK'ün (%23,1 düşüş) gerilemesiyle net kâr marjının -%0,5 (sektör medyanı %7,5) ve özkaynak kârlılığının -%0,5 (sektör medyanı %1,9) negatif kalmasına yol açtı. Faaliyet nakit akışının %97,3 artması (0,04 milyar TL) yatırım harcamasının %52,7 düşmesi (0,00 milyar TL) ile birlikte, likiditeyi güçlendirerek borç/özkaynak oranını -%0,20 (sektör medyanı 0,09) seviyesine indirdi.
+Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârın %33,2 artışı faaliyet kârının (%40,7 düşüş) ve FAVÖK'ün (%23,1 düşüş) gerilemesiyle net kâr marjının -%0,5 (sektör medyanı %7,5) ve özkaynak kârlılığının -%0,5 (sektör medyanı %1,9) negatif kalmasına yol açtı. Faaliyet nakit akışının %97,3 artması (0,04 milyar TL) yatırım harcamasının %52,7 düşmesi (0,00 milyar TL) ile birlikte, likiditeyi güçlendirerek borç/özkaynak oranını -%0,20 (sektör medyanı 0,09) seviyesine indirdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

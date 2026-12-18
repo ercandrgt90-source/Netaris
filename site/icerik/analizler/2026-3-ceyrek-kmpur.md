@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %41,1 artması brüt kârı %10,6 yükseltirken, faaliyet kârı ve FAVÖK'ün sırasıyla %30,4 ve %25,1 düşmesi, artan satışların maliyet ve gider artışlarıyla dengelendiğini gösteriyor; bu durum net kârın negatif %2,2'ye gerilemesi ve özkaynak kârlılığının %2,7 düşmesine yol açtı. Özkaynakların %59,3 artışı aktif toplamındaki %31,9 büyümeye paralel olup, net borcun %39,3 yükselmesiyle birlikte borç/özkaynak oranı %1,51'e, cari oran ise 1,17'ye gerileyerek likidite ve finansal kaldıraçta baskı oluşturdu. Faaliyet nakit akışının -0,67 milyar TL'ye düşmesi, yatırım harcamasının %31,4 azalmasıyla birlikte, şirketin büyüme harcamalarını finanse etmekte zorlandığını ve nakit akışı ile kârlılık arasındaki uyumsuzluğun ortaya çıktığını işaret ediyor.
+Hasılatın %41,1 artması brüt kârı %10,6 yükseltirken, faaliyet kârı ve FAVÖK'ün sırasıyla %30,4 ve %25,1 düşmesi, artan satışların maliyet ve gider artışlarıyla dengelendiğini gösteriyor; bu durum net kârın negatif %2,2'ye gerilemesi ve özkaynak kârlılığının %2,7 düşmesine yol açtı. Faaliyet nakit akışının -0,67 milyar TL'ye düşmesi, yatırım harcamasının %31,4 azalmasıyla birlikte, şirketin büyüme harcamalarını finanse etmekte zorlandığını ve nakit akışı ile kârlılık arasındaki uyumsuzluğun ortaya çıktığını işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

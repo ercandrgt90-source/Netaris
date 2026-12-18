@@ -1,7 +1,7 @@
 ---
 slug: hekts-2026-3-ceyrek
 baslik: HEKTAŞ TİCARET T.A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %25,2 azaldıktan sonra brüt kâr –%9,4 negatif seviyeye geriledi ve bu durum faaliyet kârının –0,77 milyar TL'ye, FAVÖK'ün –0,38 milyar TL'ye ve net kârın –1,01 milyar TL'ye düşmesine eşlik etti; aynı zamanda özkaynak %19,6 artarak 17,58 milyar TL, aktif toplamı %27,1 artarak 34,59 milyar TL…
+ozet: Faaliyet nakit akışı –0,33 milyar TL'ye gerilerken yatırım harcaması %35,2 artarak 0,55 milyar TL'ye çıktı; bu harcama artışı özkaynak artışıyla paralel seyrederken nakit akışı negatifliği kâr marjlarındaki negatif değerlerle birlikte görülüyor.…
 sirket: HEKTAŞ TİCARET T.A.Ş.
 kod: HEKTS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %25,2 azaldıktan sonra brüt kâr –%9,4 negatif seviyeye geriledi ve bu durum faaliyet kârının –0,77 milyar TL'ye, FAVÖK'ün –0,38 milyar TL'ye ve net kârın –1,01 milyar TL'ye düşmesine eşlik etti; aynı zamanda özkaynak %19,6 artarak 17,58 milyar TL, aktif toplamı %27,1 artarak 34,59 milyar TL ve net borç %16,1 artarak 10,87 milyar TL oldu, bu büyümeler cari oranı 0,57'ye ve borç/özkaynak oranını 0,62'ye yükselterek sektör medyanlarının (1,48 ve 0,16) altında kalmasına yol açtı. Faaliyet nakit akışı –0,33 milyar TL'ye gerilerken yatırım harcaması %35,2 artarak 0,55 milyar TL'ye çıktı; bu harcama artışı özkaynak artışıyla paralel seyrederken nakit akışı negatifliği kâr marjlarındaki negatif değerlerle birlikte görülüyor. Brüt kâr marjı –%9,4 ve net kâr marjı –%106,6 gibi negatif oranlar, özkaynak kârlılığı –%5,7 ile birlikte, şirketin kârlılık göstergelerinin sektör medyanlarının (sırasıyla %16,1, %1,3 ve %0,5) altında olduğunu gösteriyor.
+Faaliyet nakit akışı –0,33 milyar TL'ye gerilerken yatırım harcaması %35,2 artarak 0,55 milyar TL'ye çıktı; bu harcama artışı özkaynak artışıyla paralel seyrederken nakit akışı negatifliği kâr marjlarındaki negatif değerlerle birlikte görülüyor. Brüt kâr marjı –%9,4 ve net kâr marjı –%106,6 gibi negatif oranlar, özkaynak kârlılığı –%5,7 ile birlikte, şirketin kârlılık göstergelerinin sektör medyanlarının (sırasıyla %16,1, %1,3 ve %0,5) altında olduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
