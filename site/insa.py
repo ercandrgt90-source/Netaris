@@ -5695,6 +5695,10 @@ def takvim_kutulari() -> list[dict]:
             # `kutuya_ekle` "gerceklesen" BASMIYOR (aylik konsensusun
             # yanina yillik deger -- olculdu 2026-12-16).
             "kiyas": getattr(y, "kiyas", True),
+            # Yayin saati INSA aninda gecmis mi. Sonuc gelmemisse kutu
+            # "saati gecti" diyor; yoksa gecmis kalem yaklasan gibi
+            # duruyordu (olculdu, 2026-12-18: ECB karari ertesi gun).
+            "gecti": y.an <= datetime.now(timezone.utc),
         }
         if b is None or not y.kod or _beklenti is None:
             return _gerceklesen_metni(takvim_gerceklesen.kutuya_ekle(kutu, b))

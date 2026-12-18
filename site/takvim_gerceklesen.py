@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import datetime as _dt
 import pathlib
+import re
 import sqlite3
 
 DEPO = pathlib.Path(__file__).resolve().parent.parent / "haber_botu" / "netaris.db"
@@ -220,13 +221,84 @@ def kutuya_ekle(kutu: dict, b=None) -> dict:
 
     # Surpriz YALNIZCA gercek konsensus varken hesaplaniyor. Esik
     # onceki degerse (`esik_kaynak != "beklenti"`) surpriz yazilmiyor.
+    #
+    # ESIK BICIMLENMIS METIN. `float("−%0,1".replace(",", "."))` duser;
+    # burada `float()` cagriliyordu ve yuzdelik ya da "bin"li HER esikte
+    # surpriz sessizce uretilmiyordu -- canli takvimde surprizli tek
+    # kalem yoktu (olculdu, 2026-12-18). Ters cozucu: `metin_sayisi`.
     if _al("esik_kaynak") == "beklenti":
-        try:
-            e = float(str(_al("esik_deger")).replace(",", "."))
-        except (TypeError, ValueError):
+        e = metin_sayisi(_al("esik_deger"))
+        if e is None or not _olcek_uyumlu(g["deger"], e, g.get("birim")):
             return kutu
         s = surpriz(g["deger"], e)
         if s:
-            s["metin"] = _tr(abs(s["fark"]))
+            s["metin"] = _fark_metni(abs(s["fark"]), g.get("birim"))
             kutu["surpriz"] = s
     return kutu
+
+
+#: Gorunum metnindeki carpanlar (`beklenti.kaynak_bicimi` "215K" ->
+#: "215 bin" yaziyor).
+_CARPAN = {"bin": 1e3, "milyon": 1e6, "milyar": 1e9,
+           "k": 1e3, "m": 1e6, "b": 1e9}
+_SAYI = re.compile(
+    r"^([-−–]?)\s*%?\s*([-−–]?)\s*(\d[\d\s  .]*(?:,\d+)?)\s*%?\s*"
+    r"(bin|milyon|milyar|[kmb])?\s*$", re.I)
+
+
+def metin_sayisi(metin) -> float | None:
+    """Gorunum metnini ("−%0,1", "215 bin", "52,3", "1.234,5") sayiya.
+
+    Okunamayan her sey None: tahmin edilen bir esik, yanlis yonde bir
+    "surpriz" uretir -- surprizsiz kutu ondan iyidir.
+    """
+    if metin is None:
+        return None
+    if isinstance(metin, (int, float)):
+        return float(metin)
+    m = _SAYI.match(str(metin).strip())
+    if not m:
+        return None
+    eksi = bool(m.group(1) or m.group(2))
+    govde = re.sub(r"[\s  ]", "", m.group(3))
+    # Nokta BINLIK ayraci yalnizca virgul varsa ya da uclu gruplarsa
+    # ("1.234"); aksi halde ham kaynaktan gelmis ondaliktir ("0.1").
+    if "," in govde or re.fullmatch(r"\d{1,3}(?:\.\d{3})+", govde):
+        govde = govde.replace(".", "")
+    govde = govde.replace(",", ".")
+    try:
+        d = float(govde)
+    except ValueError:
+        return None
+    d *= _CARPAN.get((m.group(4) or "").lower(), 1.0)
+    return -d if eksi else d
+
+
+def _olcek_uyumlu(gercek: float, esik: float, birim) -> bool:
+    """Konsensus ile gozlem AYNI OLCEKTE mi.
+
+    Yuzdelerde olcu farki (aylik/yillik) `kiyas` bayragiyla ayiklaniyor.
+    Sayim ve tutarlarda ise kaynak "215K" yazip depo bin cinsinden
+    tutabilir: 215 000 ile 215'i kiyaslamak bin katlik bir "surpriz"
+    uretir. On kattan buyuk ayrilik olcek farki sayiliyor.
+    """
+    if (birim or "").strip() == "%" or esik == 0 or gercek == 0:
+        return True
+    r = abs(gercek / esik)
+    return 0.1 <= r <= 10
+
+
+def _fark_metni(fark: float, birim) -> str:
+    """Surpriz farki BIRIMIYLE: yuzdede "puan", sayimda kendi birimi.
+
+    Birimsiz "0,20" okura yuzde mi, puan mi, kisi mi oldugunu
+    soylemiyordu; site sablonu her durumda "puan" ekliyordu ve
+    issizlik basvurusunda "34 000 puan" olurdu.
+    """
+    b = (birim or "").strip()
+    sayi = _tr(fark)
+    if "," in sayi:
+        sayi = sayi.rstrip("0").rstrip(",")
+    if b == "%":
+        return f"{sayi} puan"
+    return f"{sayi} {b}" if b and b != "endeks" else sayi

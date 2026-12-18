@@ -60,7 +60,9 @@
            adi kullanmak olurdu. #}
         <span class="takvim-surpriz surpriz-{{ k.surpriz.yon }}">
           {% if k.surpriz.yon == "tam" %}beklentiyle aynı
-          {% else %}beklentinin {{ k.surpriz.metin }} puan
+          {% else %}{# BIRIM METINDE (`_fark_metni`): yuzdede "puan",
+             sayimda kendi birimi. Burada sabit "puan" vardi; issizlik
+             basvurusunda "34 000 puan" yazardi. #}beklentinin {{ k.surpriz.metin }}
             {{ "üzerinde" if k.surpriz.yon == "ust" else "altında" }}{% endif %}
         </span>
         {% endif %}
@@ -71,6 +73,14 @@
       <p class="takvim-gerceklesen">
         <span class="takvim-cikti-etiket">AÇIKLANDI</span>
         <span class="takvim-tarih">beklenti aylık değişim; bizdeki seri yıllık, kıyaslanabilir değer yok</span>
+      </p>
+      {% elif k.gecti %}
+      {# SAATI GECTI, SONUC YOK. Yoksa gecmis bir kalem (ECB karari, 17.12
+         16:15) ertesi gun hala "yaklasan" gibi duruyordu (olculdu,
+         2026-12-18). Seri bagi yoksa sonucu hic izlemiyoruz ve bunu
+         "henuz gelmedi" diye yazmak yanlis bir bekleyis yaratirdi. #}
+      <p class="takvim-gerceklesen">
+        <span class="takvim-tarih">{% if k.seri %}açıklama saati geçti; sonuç henüz bize ulaşmadı{% else %}açıklama saati geçti; sonucunu bu takvimde izlemiyoruz{% endif %}</span>
       </p>
       {% endif %}
 
@@ -115,9 +125,15 @@
            davranisi). Kendi actigimiz bir kutuda bunlarin hicbiri
            bedava gelmezdi. #}
         <details class="takvim-dallar">
-          <summary>Ne olursa ne olur?</summary>
+          <summary>{% if k.aciklandi %}Bu sonuç ne anlama geliyor?{% else %}Ne olursa ne olur?{% endif %}</summary>
           <div class="takvim-dal-kap">
-            {% for d in b.dallar %}
+            {# ACIKLANMIS YAYINDA YALNIZCA GERCEKLESEN DAL. "−%0,1 uzerinde
+               gelirse" iki gun once aciklanmis bir veri icin artik bir
+               senaryo degil; uygulama bunu `gorunenDallar` ile yapiyor,
+               site iki dali da gostermeye devam ediyordu. Yon bilinmiyorsa
+               (olcu farkli, beklenti yok) dal basilmiyor. #}
+            {% set sy = {"ust": "ustunde", "alt": "altinda"}.get(k.surpriz.yon) if k.surpriz else none %}
+            {% for d in b.dallar if not k.aciklandi or d.yon == sy %}
             <div class="takvim-dal takvim-dal-{{ d.yon }}">
               <p class="takvim-dal-bas">{{ d.baslik }}</p>
               <p class="takvim-dal-metin">{{ d.mekanizma }}</p>

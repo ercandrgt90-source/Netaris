@@ -83,6 +83,17 @@ function gerceklesenYedek(g: { deger: number | null; birim: string }): string {
   return g.birim ? `${s} ${g.birim}` : s;
 }
 
+/**
+ * Yayin saati CIHAZ saatine gore gecti mi. Beslemedeki bir bayrak degil:
+ * besleme bayatladiginda da dogru kalmali. Olculdu (2026-12-18): ECB
+ * karari (17.12 16:15) ertesi sabah hala yaklasan gibi duruyordu --
+ * seri bagi olmayan kalemde "aciklandi" hic kalkmiyor.
+ */
+function saatiGecti(an?: string): boolean {
+  const z = an ? Date.parse(an) : NaN;
+  return Number.isFinite(z) && z <= Date.now();
+}
+
 /** Önem -> okunabilir etiket. Çıplak sayı okura bir şey söylemiyor. */
 function onemEtiketi(n: number): string {
   if (n >= 3) return "YÜKSEK ETKİ";
@@ -268,6 +279,16 @@ export default function TakvimEkrani() {
                     <Text style={[d.ufak, { color: t.renk.notr }]}>
                       Beklenti aylık değişim; bizdeki seri yıllık.
                       Kıyaslanabilir değer gösterilmiyor.
+                    </Text>
+                  ) : null}
+
+                  {/* SAATI GECTI, SONUC YOK: seri bagi yoksa sonucu hic
+                      izlemiyoruz -- "henuz gelmedi" yanlis bekleyis olur. */}
+                  {!o.aciklandi && saatiGecti(o.an) ? (
+                    <Text style={[d.ufak, { color: t.renk.notr }]}>
+                      {o.seri
+                        ? "Açıklama saati geçti; sonuç henüz bize ulaşmadı."
+                        : "Açıklama saati geçti; sonucunu bu takvimde izlemiyoruz."}
                     </Text>
                   ) : null}
 

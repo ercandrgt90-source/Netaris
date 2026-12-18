@@ -321,6 +321,12 @@ dogru("kutu basligi SECILI kalemin adini yaziyor",
   // basiyordu.
   dogru("takvim surpriz yonunu ham karsilastirmiyor",
     !/o\.surpriz\.yon ===/.test(_tk));
+  // SAATI GECEN, SONUCU GELMEYEN KALEM ISARETLI. Olculdu (2026-12-18):
+  // seri bagi olmayan ECB karari ertesi gun yaklasan gibi duruyordu.
+  // Kontrol cihaz saatiyle: besleme bayatlasa da dogru kalmali.
+  dogru("takvim saati gecen kalemi isaretliyor",
+    /!o\.aciklandi && saatiGecti\(o\.an\)/.test(_tk)
+      && /Date\.now\(\)/.test(_tk));
 }
 
 // ISO GUN OKURA HAM GITMIYOR. Olculdu (2026-12-16, gercek tarayici):

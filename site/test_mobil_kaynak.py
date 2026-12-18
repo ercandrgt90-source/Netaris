@@ -252,6 +252,9 @@ _BOZMALAR = (
     # Olculdu (2026-12-17): aciklanmis yayin iki dali birden gosteriyordu.
     ("app/takvim.tsx", "Aciklanmis yayin butun dallari gosterirse",
      "{dallar.map((dal, j) => (", "{o.dallar.map((dal, j) => ("),
+    # Olculdu (2026-12-18): ECB karari ertesi gun yaklasan gibi duruyordu.
+    ("app/takvim.tsx", "Saati gecen kalem isaretsiz kalirsa",
+     "{!o.aciklandi && saatiGecti(o.an) ? (", "{false ? ("),
     # Olculdu (2026-12-16): senaryo karti "2026-08-06" basiyordu.
     ("app/(sekmeler)/senaryolar.tsx", "Senaryo tarihi ham ISO basarsa",
      "tarihTR(item.yayin.slice(0, 10))", "item.yayin.slice(0, 10)"),

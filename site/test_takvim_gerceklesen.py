@@ -207,6 +207,63 @@ def test_gerceklesen_metni_sitenin_bicimiyle_ayni():
     assert o and o["gerceklesen"]["metin"] == g["metin"], o
 
 
+def _depo(kod, deger, birim, kayit="2026-12-15 14:10:00"):
+    import sqlite3
+    b = sqlite3.connect(":memory:")
+    b.row_factory = sqlite3.Row
+    b.execute("CREATE TABLE gosterge (kod TEXT, tarih TEXT, deger REAL,"
+              " birim TEXT, ad TEXT, kaynak TEXT, kayit_ani TEXT)")
+    b.execute("INSERT INTO gosterge VALUES (?, '2026-11-01', ?, ?, 'x',"
+              " 'FRED', ?)", (kod, deger, birim, kayit))
+    return b
+
+
+def test_bicimli_esikle_surpriz_uretiliyor():
+    """ESIK URETICININ BICIMINDE, fikstur sozlugunde degil.
+
+    Olculdu (2026-12-18): esik `beklenti.kaynak_bicimi` ile "−%0,1",
+    "215 bin" diye bicimleniyor; surpriz `float()` ile okuyordu ve
+    yuzdelik ya da "bin"li HER esikte sessizce uretilmiyordu. Eski
+    sinamalar esigi "3,1" diye kurdugu icin bunu goremiyordu.
+    """
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent
+                           / "haber_botu"))
+    from analiz import beklenti as BK
+    an = "2026-12-15T13:30:00+00:00"
+    for ham, deger, birim, yon, metin in (
+        ("-0.1%", 0.1, "%", "ust", "0,2 puan"),
+        ("0.3%", 0.3, "%", "tam", None),
+        ("215K", 181000.0, "kişi", "alt", "34 000 kişi"),
+    ):
+        esik = BK.kaynak_bicimi(ham)
+        k = T.kutuya_ekle({"seri": "S", "an": an, "kiyas": True,
+                           "beklenti": {"esik_kaynak": "beklenti",
+                                        "esik_deger": esik}},
+                          _depo("S", deger, birim))
+        assert k.get("surpriz", {}).get("yon") == yon, (esik, k)
+        if metin:
+            assert k["surpriz"]["metin"] == metin, (esik, k["surpriz"])
+
+
+def test_olcek_farkli_esikte_surpriz_yok():
+    """Kaynak "215K", depo bin cinsinden 181: bin katlik sahte surpriz."""
+    k = T.kutuya_ekle({"seri": "S", "an": "2026-12-15T13:30:00+00:00",
+                       "kiyas": True,
+                       "beklenti": {"esik_kaynak": "beklenti",
+                                    "esik_deger": "215 bin"}},
+                      _depo("S", 181.0, "bin kişi"))
+    assert k.get("aciklandi") and "surpriz" not in k, k
+
+
+def test_metin_sayisi():
+    for m, d in (("−%0,1", -0.1), ("%0,3", 0.3), ("215 bin", 215000.0),
+                 ("52,3", 52.3), ("1.234,5", 1234.5), ("0.1", 0.1),
+                 ("181 000", 181000.0), ("-0.1%", -0.1)):
+        assert T.metin_sayisi(m) == d, (m, T.metin_sayisi(m))
+    for m in ("", "abc", None, "yok"):
+        assert T.metin_sayisi(m) is None, m
+
+
 if __name__ == "__main__":
     n = 0
     for ad, f in sorted(globals().items()):
