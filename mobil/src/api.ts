@@ -24,6 +24,9 @@ export type Haber = {
   yol: string;
   baslik: string;
   ozet: string;
+  /** Ozetin kimin sozu oldugu: "Netaris yorumu", "Bu neden kritik?"
+   *  ya da bos (kaynak ozeti; kartta "Kaynak: X" zaten yaziyor). */
+  ozet_etiket?: string;
   konu: string;
   bolge: string;
   kurum: string;

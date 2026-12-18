@@ -483,6 +483,13 @@ try:
 except ImportError:
     _bicim = None
 
+# Veri basligi ("X Actual 181k (Forecast ...)") -- kayitli basliklar
+# bugunku kurallarla yeniden kuruluyor; bkz. `tazele()`.
+try:
+    import veri_basligi as _vb
+except ImportError:
+    _vb = None
+
 # Haber baglami (neden onemli / aktarim kanallari). Arsiv sayfalari
 # yeniden uretilirken bu da yeniden hesaplaniyor -- bkz. `tazele()`.
 try:
@@ -3530,7 +3537,10 @@ def haber_yolu(h: dict) -> str:
     duser. Ikisi de bos kalirsa adres "/haber//" olurdu -- bu durumda
     adresten turetilen bir capa kullaniliyor.
     """
-    s = (slugla(h.get("baslik") or "") or slugla(h.get("baslik_kaynak") or ""))
+    # `baslik_adres`: `tazele` basligi onardiysa adres ESKI basliktan
+    # kalir -- yayimlanmis baglanti kirilmasin.
+    s = (slugla(h.get("baslik_adres") or h.get("baslik") or "")
+         or slugla(h.get("baslik_kaynak") or ""))
     s = s[:70].strip("-")
     if not s:
         # `hash()` KULLANILMAZ: Python'da dizgi ozeti surec basina
@@ -4458,6 +4468,25 @@ def tazele(h: dict, foto_kayit) -> dict:
     # BILGI KAYBOLMUYOR: sayfa govdesi basligin TAM metnini zaten
     # tekrar ediyor (olculdu, bire bir). Okur kisa manseti gorup tam
     # cumleyi hemen altinda buluyor.
+    # VERI BASLIGI BUGUNKU KURALLARLA.
+    #
+    # Olculdu (2026-12-18): "181k" "181,00", "8.70B" "8,70" basiliyordu,
+    # revizyonlu basliklarda onceki deger dusuyordu, bir baslikta ceviri
+    # artigi "<g id="1"/>" yayimlandi. Uretici duzeldi ama baslik depoda
+    # bir kez yaziliyor; onarim burada, yayin aninda.
+    #
+    # ADRES ESKI BASLIKTAN. Slug basliktan uretiliyor (`haber_yolu`);
+    # onarilan baslik adresi degistirseydi yayimlanmis her veri haberinin
+    # baglantisi kirilirdi. `baslik_adres` ILK gorulen basligi tutuyor --
+    # tazele iki kez kossa da degismiyor.
+    if _vb is not None and h.get("baslik") and h.get("baslik_kaynak"):
+        _onarim = _vb.onar(h["baslik"], h["baslik_kaynak"])
+        if _onarim:
+            h.setdefault("baslik_adres", _bicim.manset_kisalt(h["baslik"])
+                         if _bicim is not None else h["baslik"])
+            h["baslik"] = _onarim[0]
+            if (h.get("ozet") or "").startswith("Açıklanan değer"):
+                h["ozet"] = _onarim[1]
     if _bicim is not None and h.get("baslik"):
         h["baslik"] = _bicim.manset_kisalt(h["baslik"])
 

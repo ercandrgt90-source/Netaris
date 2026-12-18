@@ -342,6 +342,13 @@ export function HaberKarti({
           ) : null}
         </View>
         <Text style={[d.kartBaslik, { color: t.renk.yazi }]}>{h.baslik}</Text>
+        {/* ETIKET BESLEMEDEN: Netaris'in yorumu kaynagin sozu gibi
+            okunmasin ("Kaynak: X" satirinin hemen ustunde duruyor). */}
+        {h.ozet && h.ozet_etiket ? (
+          <Text style={[d.ufak, { color: t.renk.vurgu, fontWeight: "700" }]}>
+            {h.ozet_etiket}
+          </Text>
+        ) : null}
         {h.ozet ? (
           <Text
             style={[d.kartOzet, { color: t.renk.yazi2 }]}

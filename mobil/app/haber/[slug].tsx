@@ -117,8 +117,11 @@ export default function HaberDetayi() {
                 },
               ]}
             >
+              {/* ETIKET SITEYLE VE KARTLA AYNI ("Bu neden kritik?"):
+                  ayni metni iki adla gostermek, iki ayri sey gibi
+                  gosterirdi (bkz. site/sablonlar/gundem.html). */}
               <Text style={[d.kutuBaslik, { color: t.renk.vurgu }]}>
-                NEDEN ÖNEMLİ
+                BU NEDEN KRİTİK?
               </Text>
               <Text style={[d.govde, { color: t.renk.yazi }]}>
                 {h.veri.neden_onemli}

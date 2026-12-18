@@ -165,12 +165,16 @@ def haber_ozeti(h: dict) -> dict | None:
         return None
 
     foto, atif = _foto_gec(h)
+    _ozet, _etiket = kart_ozeti(h)
     return {
         "tur": "haber",
         "slug": _slug(yol),
         "yol": yol,
         "baslik": _dizge(h.get("baslik")),
-        "ozet": _dizge(h.get("neden_onemli") or h.get("ozet")),
+        "ozet": _ozet,
+        # Kartin ozeti KIMIN SOZU: "Netaris yorumu", "Bu neden kritik?"
+        # ya da bos (kaynak ozeti -- kartta zaten "Kaynak: X" yaziyor).
+        "ozet_etiket": _etiket,
         "konu": _dizge(h.get("konu")),
         "bolge": _dizge(h.get("bolge")),
         "kurum": kurum,
@@ -181,6 +185,35 @@ def haber_ozeti(h: dict) -> dict | None:
         "foto": foto,
         "foto_atif": atif,
     }
+
+
+#: Kart ozeti SECENEKLERI, sitenin `gundem.html` sirasiyla AYNI:
+#: (alan, etiket). Ilk dolu olan kazanir.
+#:
+#: Olculdu (2026-12-18): uygulama kartinda once `neden_onemli`
+#: basiliyordu -- KONUDAN turetilen, haberin kendisini anlatmayan cumle.
+#: Yargitay'in dogum izni karari "Istihdam verisi merkez bankalarinin en
+#: yakindan izledigi gostergedir" diye, Yeni Zelanda ithalat verisi
+#: genel bir ticaret politikasi cumlesiyle duruyordu; sitede ayni
+#: kartlarda kaynak ozeti ya da olcum cumlesi vardi. Site bu sirayi
+#: 2026-08-23'te olcerek kurmustu ("UCUNCU SECENEK -- ve BILEREK
+#: ucuncu"); uygulama tersini yapiyordu.
+KART_OZETI_SIRASI = (
+    ("ai_yorum_kart", "Netaris yorumu"),
+    ("ozet_kart", ""),
+    ("ozet", ""),
+    ("neden_kart", "Bu neden kritik?"),
+    ("neden_onemli", "Bu neden kritik?"),
+)
+
+
+def kart_ozeti(h: dict) -> tuple[str, str]:
+    """(metin, etiket) -- sitenin kart sirasiyla."""
+    for alan, etiket in KART_OZETI_SIRASI:
+        m = _dizge(h.get(alan)).strip()
+        if m:
+            return m, etiket
+    return "", ""
 
 
 def haber_tam(h: dict) -> dict | None:

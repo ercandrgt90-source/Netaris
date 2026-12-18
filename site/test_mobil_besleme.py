@@ -960,5 +960,37 @@ esit(_mu._tr(1.0712, _mu.fiyat_basamak(1.0712)), "1,0712",
 esit(_mu._tr(51.2634, _mu.fiyat_basamak(51.2634)), "51,26",
      "USD/TRY iki haneyle")
 
+# ------------------------------------------------------------------
+# KART OZETI SITENIN SIRASIYLA
+# ------------------------------------------------------------------
+# Olculdu (2026-12-18): uygulama kartinda once KONUDAN turetilen
+# `neden_onemli` basiliyordu (Yargitay karari "Istihdam verisi merkez
+# bankalarinin ..." diye duruyordu); site ayni kartta kaynak ozetini
+# gosteriyordu. SIRA SITENIN SABLONUNDAN okunuyor -- elle kopyalanan
+# sira bir gun ayrisirdi.
+print("\nKart ozeti sitenin sirasiyla")
+_gsab = (_KOK / "sablonlar" / "gundem.html").read_text(encoding="utf-8")
+_site_sira = sorted(("ai_yorum_kart", "ozet_kart", "neden_kart"),
+                    key=lambda a: _gsab.index("{% if h." + a)
+                    if ("{% if h." + a) in _gsab
+                    else _gsab.index("{% elif h." + a))
+_bes_sira = [a for a, _ in M.KART_OZETI_SIRASI
+             if a in ("ai_yorum_kart", "ozet_kart", "neden_kart")]
+esit(_bes_sira, _site_sira, "besleme sirasi gundem.html sirasiyla ayni")
+
+_k = M.haber_ozeti(_haber(ai_yorum_kart="Yorum.", ozet_kart="Kaynak.",
+                          neden_kart="Neden."))
+esit((_k["ozet"], _k["ozet_etiket"]), ("Yorum.", "Netaris yorumu"),
+     "yorum varsa o, etiketiyle")
+_k = M.haber_ozeti(_haber(ozet_kart="Kaynak.", neden_kart="Neden."))
+esit((_k["ozet"], _k["ozet_etiket"]), ("Kaynak.", ""),
+     "yorum yoksa kaynak ozeti; etiket bos (kartta 'Kaynak:' var)")
+_k = M.haber_ozeti(_haber(ozet="", neden_onemli="Neden."))
+esit((_k["ozet"], _k["ozet_etiket"]), ("Neden.", "Bu neden kritik?"),
+     "yalnizca konu cumlesi varsa o, sitenin etiketiyle")
+_k = M.haber_ozeti(_haber())
+esit(_k["ozet"], "Kaynağın kendi özeti.",
+     "kaynak ozeti konu cumlesinin ONUNDE")
+
 print("")
 print(f"TUM TESTLER GECTI ({_gecti})")
