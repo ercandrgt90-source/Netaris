@@ -60,17 +60,6 @@
       "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
     },
     {
-      "kod": "DFF",
-      "ad": "FED",
-      "deger": "%4,14",
-      "fark": "0 bp",
-      "yon": "yatay",
-      "tarih": "2026-12-17",
-      "birim": "%",
-      "gun": 1,
-      "bayat": false
-    },
-    {
       "kod": "DGS2",
       "ad": "ABD 2Y",
       "deger": "%4,81",
@@ -82,25 +71,14 @@
       "bayat": false
     },
     {
-      "kod": "DGS10",
-      "ad": "ABD 10Y",
-      "deger": "%4,99",
-      "fark": "+9 bp",
-      "yon": "artis",
-      "tarih": "2026-12-17",
-      "birim": "%",
-      "gun": 1,
-      "bayat": false
-    },
-    {
       "kod": "T10Y2Y",
       "ad": "10Y-2Y",
-      "deger": "0,18",
+      "deger": "0,17",
       "fark": "-1 bp",
       "yon": "azalis",
-      "tarih": "2026-12-17",
+      "tarih": "2026-12-18",
       "birim": "puan",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
@@ -150,17 +128,6 @@
       "baslik": "Faiz",
       "kalemler": [
         {
-          "kod": "DFF",
-          "ad": "Fed politika faizi",
-          "deger": "%4,14",
-          "fark": "0 bp",
-          "yon": "yatay",
-          "tarih": "2026-12-17",
-          "birim": "%",
-          "gun": 1,
-          "bayat": false
-        },
-        {
           "kod": "DGS2",
           "ad": "ABD 2 yıllık",
           "deger": "%4,81",
@@ -172,25 +139,14 @@
           "bayat": false
         },
         {
-          "kod": "DGS10",
-          "ad": "ABD 10 yıllık",
-          "deger": "%4,99",
-          "fark": "+9 bp",
-          "yon": "artis",
-          "tarih": "2026-12-17",
-          "birim": "%",
-          "gun": 1,
-          "bayat": false
-        },
-        {
           "kod": "T10Y2Y",
           "ad": "10Y − 2Y farkı",
-          "deger": "0,18",
+          "deger": "0,17",
           "fark": "-1 bp",
           "yon": "azalis",
-          "tarih": "2026-12-17",
+          "tarih": "2026-12-18",
           "birim": "puan",
-          "gun": 1,
+          "gun": 0,
           "bayat": false
         }
       ]
