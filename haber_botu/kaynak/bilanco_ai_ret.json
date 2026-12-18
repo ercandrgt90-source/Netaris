@@ -1126,6 +1126,26 @@
      40.3
     ]
    }
+  },
+  {
+   "kod": "VBTYZ",
+   "unvan": "VBT YAZILIM A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T01:29:27+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "METRO",
+   "unvan": "METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-18T01:50:08+00:00",
+   "yakin": {}
   }
  ]
 }

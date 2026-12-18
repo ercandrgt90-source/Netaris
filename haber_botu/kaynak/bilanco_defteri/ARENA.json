@@ -1,6 +1,6 @@
 {
  "kod": "ARENA",
- "cekildi": "2026-11-24T17:59:06Z",
+ "cekildi": "2026-12-18T01:24:03Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -11,17 +11,17 @@
   },
   "gelir": {
    "Revenue": 6342000000.0,
-   "Gross Profit": 554880000.0,
-   "Operating Income": -535940000.00000006,
+   "Gross Profit": 535539999.99999994,
+   "Operating Income": -353690000.0,
    "Net Income": -759840000.0,
-   "Net Cash (Debt)": -5329000000.0,
+   "Net Cash (Debt)": -4451000000.0,
    "Operating Cash Flow": -763840000.0,
    "Capital Expenditures": -2150000.0
   },
   "gelir_onceki": {
    "Revenue": 9147000000.0,
-   "Gross Profit": 521720000.0,
-   "Operating Income": 117820000.0,
+   "Gross Profit": 506600000.0,
+   "Operating Income": 382920000.0,
    "Net Income": -345180000.0,
    "Net Cash (Debt)": -3658000000.0,
    "Operating Cash Flow": 1535000000.0,
@@ -81,7 +81,7 @@
    "Total Common Equity": 1175000000.0,
    "Shareholders' Equity": 1175000000.0,
    "Total Liabilities & Equity": 11549000000.0,
-   "Net Cash (Debt)": -5329000000.0,
+   "Net Cash (Debt)": -4451000000.0,
    "Working Capital": 416060000.0
   },
   "bilanco_onceki": {
@@ -140,13 +140,15 @@
    "Net Income": -759840000.0,
    "Depreciation & Amortization": 39750000.0,
    "Operating Cash Flow": -763840000.0,
-   "Capital Expenditures": -2150000.0
+   "Capital Expenditures": -2150000.0,
+   "Cash Interest Paid": 205970000.0
   },
   "nakit_onceki": {
    "Net Income": -345180000.0,
    "Depreciation & Amortization": 73720000.0,
    "Operating Cash Flow": 1535000000.0,
-   "Capital Expenditures": -19430000.0
+   "Capital Expenditures": -19430000.0,
+   "Cash Interest Paid": 696920000.0
   },
   "nakit_g1": {
    "Net Income": -304720000.0,

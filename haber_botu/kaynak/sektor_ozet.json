@@ -2,13 +2,13 @@
  "Bilişim": {
   "sektor": "Bilişim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 35,
+  "sirket_sayisi": 36,
   "medyan": {
-   "brut_marj": 20.3207100591716,
-   "net_marj": 0.5159069206413027,
-   "roe": 1.9786079836233368,
-   "cari_oran": 1.2677878395860285,
-   "borc_ozkaynak": 0.02768802854493861
+   "brut_marj": 20.602122097858892,
+   "net_marj": 0.5123175500962125,
+   "roe": 1.617741648068771,
+   "cari_oran": 1.293958237875166,
+   "borc_ozkaynak": 0.039655067194189264
   },
   "sirket": {
    "ALCTL": {
@@ -26,11 +26,11 @@
     "borc_ozkaynak": 0.25225225225225223
    },
    "ARENA": {
-    "brut_marj": 8.749290444654683,
+    "brut_marj": 8.444339325134026,
     "net_marj": -11.981078524124882,
     "roe": -64.66723404255319,
     "cari_oran": 1.040482678084858,
-    "borc_ozkaynak": 4.53531914893617
+    "borc_ozkaynak": 3.7880851063829786
    },
    "ARZUM": {
     "brut_marj": 34.446614583333336,
@@ -258,6 +258,13 @@
     "roe": 0.47793451533583536,
     "cari_oran": 0.9946635495019313,
     "borc_ozkaynak": 1.6711530995211596
+   },
+   "VBTYZ": {
+    "brut_marj": 23.753527751646285,
+    "net_marj": -1.8559333422927027,
+    "roe": -1.1384995877988457,
+    "cari_oran": 2.3234181095537094,
+    "borc_ozkaynak": 0.44327287716405606
    }
   },
   "atlanan": [
@@ -303,7 +310,8 @@
    "PENTA": "2026-09-30",
    "REEDR": "2026-09-30",
    "SMART": "2026-09-30",
-   "SMRTG": "2026-09-30"
+   "SMRTG": "2026-09-30",
+   "VBTYZ": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -343,7 +351,8 @@
    "PENTA",
    "REEDR",
    "SMART",
-   "SMRTG"
+   "SMRTG",
+   "VBTYZ"
   ],
   "mali": {
    "ARENA": 3
@@ -358,7 +367,7 @@
     ]
    }
   },
-  "tazelendi": "2026-12-01T11:44:25+00:00"
+  "tazelendi": "2026-12-18T01:26:18+00:00"
  },
  "Enerji": {
   "sektor": "Enerji",
@@ -424,12 +433,12 @@
  "Finans": {
   "sektor": "Finans",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 42,
+  "sirket_sayisi": 48,
   "medyan": {
    "brut_marj": 41.51555313190998,
-   "net_marj": 6.883659261950951,
-   "roe": -1.2613822531657688,
-   "cari_oran": 4.052773249421845,
+   "net_marj": 7.092825293879206,
+   "roe": 0.12629330078550266,
+   "cari_oran": 2.5608378715487143,
    "borc_ozkaynak": -0.009675171931944561
   },
   "sirket": {
@@ -702,12 +711,90 @@
     "roe": 9.845921450151057,
     "cari_oran": 1.221157738496829,
     "borc_ozkaynak": 3.8459214501510575
+   },
+   "METRO": {
+    "brut_marj": 91.06753812636165,
+    "net_marj": 12583.877995642702,
+    "roe": 35.25390625,
+    "cari_oran": 0.4655495630605947,
+    "borc_ozkaynak": -0.004580078125
+   },
+   "MTRKS": {
+    "brut_marj": 11.719213341873651,
+    "net_marj": 12.959931677460679,
+    "roe": 3.9788783685360527,
+    "cari_oran": 1.842346919573972,
+    "borc_ozkaynak": -0.13902403495994173
+   },
+   "MTRYO": {
+    "roe": -32.6734044026028,
+    "cari_oran": 395.8818181818182,
+    "borc_ozkaynak": -1.0040380266740505
+   },
+   "OSMEN": {
+    "net_marj": 0.8812039705411463,
+    "roe": 0.7967573827446438,
+    "borc_ozkaynak": -0.5390851187029531
+   },
+   "OSTIM": {
+    "brut_marj": 26.011736910296467,
+    "net_marj": -29.883393034067524,
+    "roe": -1.1041960011264431,
+    "cari_oran": 2.603845507035148,
+    "borc_ozkaynak": 0.021503801745987046
+   },
+   "OTTO": {
+    "brut_marj": 80.54011119936457,
+    "net_marj": 40.66719618745036,
+    "roe": 0.6885051906836641,
+    "cari_oran": 1.1580540692762602,
+    "borc_ozkaynak": 0.007638104459146899
    }
   },
   "atlanan": [
    [
     "MARKA",
     "eksik: hasilat"
+   ],
+   [
+    "OYAYO",
+    "eksik: aktif_toplami, ozkaynak"
+   ],
+   [
+    "A1CAP",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AGESA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AKBNK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AKGRT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ALBRK",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ANHYT",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ANSGR",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "ATLAS",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "AVHOL",
+    "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
     "AVTUR",
@@ -842,34 +929,6 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
-    "METRO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MTRKS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MTRYO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OSMEN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OSTIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OTTO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OYAYO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
     "OYYAT",
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
@@ -922,7 +981,35 @@
     "eksik: hasilat, net_kar, aktif_toplami"
    ],
    [
+    "UNLU",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VAKBN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VAKFA",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VAKFN",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "VERTU",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
     "VKFYO",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YESIL",
+    "eksik: hasilat, net_kar, aktif_toplami"
+   ],
+   [
+    "YKBNK",
     "eksik: hasilat, net_kar, aktif_toplami"
    ]
   ],
@@ -974,20 +1061,23 @@
    "INVES": "2026-09-30",
    "KLNMA": "2026-09-30",
    "KTLEV": "2026-06-30",
-   "LIDFA": "2026-09-30"
+   "LIDFA": "2026-09-30",
+   "METRO": "2026-09-30",
+   "MTRKS": "2026-09-30",
+   "MTRYO": "2026-09-30",
+   "OSMEN": "2026-09-30",
+   "OSTIM": "2026-09-30",
+   "OTTO": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
   "taze_olculen": [
-   "A1CAP",
-   "AGESA",
-   "AKBNK",
-   "AKGRT",
-   "ALBRK",
-   "ANHYT",
-   "ANSGR",
-   "ATLAS",
-   "AVHOL"
+   "METRO",
+   "MTRKS",
+   "MTRYO",
+   "OSMEN",
+   "OSTIM",
+   "OTTO"
   ],
   "mali": {},
   "donem_gruplari": {
@@ -1008,7 +1098,7 @@
     ]
    }
   },
-  "tazelendi": "2026-12-01T11:47:02+00:00"
+  "tazelendi": "2026-12-18T01:28:44+00:00"
  },
  "Gayrimenkul": {
   "sektor": "Gayrimenkul",

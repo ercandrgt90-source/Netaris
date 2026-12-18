@@ -1,6 +1,6 @@
 {
  "kod": "KAREL",
- "cekildi": "2026-11-24T18:00:17Z",
+ "cekildi": "2026-12-18T01:25:07Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -16,7 +16,7 @@
    "Net Income": -480830000.0,
    "Net Cash (Debt)": -8069000000.0,
    "Operating Cash Flow": 10020000.0,
-   "Capital Expenditures": -422280000.0
+   "Capital Expenditures": 167160000.0
   },
   "gelir_onceki": {
    "Revenue": 5285000000.0,
@@ -25,7 +25,7 @@
    "Net Income": -677440000.0,
    "Net Cash (Debt)": -5733000000.0,
    "Operating Cash Flow": 1337000000.0,
-   "Capital Expenditures": -1064000000.0
+   "Capital Expenditures": -481640000.0
   },
   "_donem": {
    "gelir": [
@@ -145,14 +145,14 @@
    "Net Income": -490250000.0,
    "Depreciation & Amortization": 346160000.0,
    "Operating Cash Flow": 10020000.0,
-   "Capital Expenditures": -422280000.0,
+   "Capital Expenditures": 167160000.0,
    "Cash Interest Paid": 770750000.0
   },
   "nakit_onceki": {
    "Net Income": -741090000.0,
    "Depreciation & Amortization": 356900000.0,
    "Operating Cash Flow": 1337000000.0,
-   "Capital Expenditures": -1064000000.0,
+   "Capital Expenditures": -481640000.0,
    "Cash Interest Paid": 492930000.0
   },
   "nakit_g1": {
