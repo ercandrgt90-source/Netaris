@@ -559,6 +559,25 @@ _sirali = M._tarihe_gore([
 esit([k["slug"] for k in _sirali], ["yeni", "orta", "eski", "mechul"],
      "yeniden eskiye, tarihsiz SONA")
 
+# GUN ICINDE ZAMAN SIRASI (olculdu 2026-12-18: ilk sayfa ters
+# alfabetikti). Slug sirasi ZAMANIN TERSI secildi: esitligi slug bozsaydi
+# "a-yeni" sona duserdi.
+_gun = M.uret(analizler=[], haberler=[
+    _haber(yol="/haber/z-eski/", adres="https://e.org/1",
+           an="2026-10-18T08:00:00+00:00"),
+    _haber(yol="/haber/a-yeni/", adres="https://e.org/2",
+           an="2026-10-18T21:00:00+00:00"),
+    _haber(yol="/haber/m-orta/", adres="https://e.org/3",
+           an="2026-10-18T12:00:00+00:00"),
+    _haber(yol="/haber/dun/", adres="https://e.org/4", tarih="2026-10-17",
+           an="2026-10-17T23:59:00+00:00"),
+], gostergeler={}, lisanssiz=(), uretildi="2026-10-18T22:00:00Z")
+esit([k["slug"] for k in _gun["/v1/haber/sayfa-1.json"]["ogeler"]],
+     ["a-yeni", "m-orta", "z-eski", "dun"],
+     "gun icinde EN YENI USTTE (ilk_gorulme), alfabe degil")
+esit("an" in _gun["/v1/haber/sayfa-1.json"]["ogeler"][0], False,
+     "siralama anahtari beslemeye SIZMIYOR (sozlesme ayni)")
+
 print("")
 print("11. uret() BUTUN DOSYALARI KURUYOR, DISKE DOKUNMUYOR")
 _cikti = M.uret(

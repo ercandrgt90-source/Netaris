@@ -1004,16 +1004,17 @@ def _liste_dosyalari(onek: str, kayitlar: list,
     return cikti
 
 
-def _tarihe_gore(kayitlar: list) -> list:
+def _tarihe_gore(kayitlar: list, anahtar=None) -> list:
     """EN YENI USTTE. Tarihi olmayan kayit SONA.
 
     Tarihi bos olani basa koymak, olculmemis bir tazeligi olculmus gibi
     sunmak olurdu (ayni gerekce `uret_bilanco_sayfa._tazelik` icinde
     de yazili).
     """
-    return sorted(kayitlar,
-                  key=lambda k: (k.get("tarih") or "", k.get("slug") or ""),
-                  reverse=True)
+    if anahtar is None:
+        def anahtar(k):
+            return (k.get("tarih") or "", k.get("slug") or "")
+    return sorted(kayitlar, key=anahtar, reverse=True)
 
 
 def uret(analizler: list, haberler: list, gostergeler: dict | None,
@@ -1031,11 +1032,21 @@ def uret(analizler: list, haberler: list, gostergeler: dict | None,
     `yaz_sektorel` cagirdigi icin GERCEK bir analiz dosyasi yazmisti;
     saf islev o kazayi mumkun kilmiyor.
     """
-    h_ozet = [k for k in (haber_ozeti(h) for h in (haberler or []))
-              if k is not None]
+    # GUN ICINDE SIRA ZAMANDAN, ALFABEDEN DEGIL.
+    #
+    # Olculdu (2026-12-18): kayit yalnizca GUN tasiyor ve esitlik slug
+    # ile bozuluyordu; ilk sayfa ters alfabetikti ("US Senate...",
+    # "Trump...", ..., "Binance..."). Saat depodaki `ilk_gorulme`de
+    # (`insa.an_yaz` bunu `an` olarak yaziyor). Anahtar yalnizca
+    # SIRALAMADA kullaniliyor; besleme sozlesmesi degismiyor.
+    _cift = [(k, _dizge(h.get("an")).strip())
+             for h in (haberler or []) for k in [haber_ozeti(h)]
+             if k is not None]
+    h_ozet = [k for k, _ in _tarihe_gore(
+        _cift, anahtar=lambda c: (c[0].get("tarih") or "", c[1],
+                                  c[0].get("slug") or ""))]
     a_ozet = [k for k in (analiz_ozeti(a) for a in (analizler or []))
               if k is not None]
-    h_ozet = _tarihe_gore(h_ozet)
     a_ozet = _tarihe_gore(a_ozet)
 
     cikti: dict = {}
