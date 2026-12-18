@@ -149,7 +149,7 @@ class Yayin:
 #: ayni onemde degil ve ikincisi rutin bir ek yayindir.
 BLS_ESLEME: tuple[tuple[str, str, str, int], ...] = (
     ("employment situation", "PAYEMS", "ABD Tarım Dışı İstihdam", 3),
-    ("consumer price index", "CPIAUCSL", "ABD TÜFE", 3),
+    ("consumer price index", "CPIAUCNS", "ABD TÜFE", 3),
     ("producer price index", "PPIFIS", "ABD ÜFE (nihai talep)", 2),
     ("real earnings", "", "ABD reel kazançlar", 1),
     ("employment cost index", "", "ABD istihdam maliyeti endeksi", 2),
@@ -338,9 +338,15 @@ FF_ESLEME: tuple[tuple[str, str, str, str, int], ...] = (
     ("USD", "unemployment rate", "UNRATE", "ABD işsizlik oranı", 2),
     ("USD", "average hourly earnings", "CES0500000003",
      "ABD ortalama saatlik kazanç", 2),
-    ("USD", "cpi m/m", "CPIAUCSL", "ABD TÜFE (aylık)", 3),
-    ("USD", "cpi y/y", "CPIAUCSL", "ABD TÜFE (yıllık)", 3),
-    ("USD", "core cpi", "CPILFESL", "ABD çekirdek TÜFE", 3),
+    # TUFE SERISI CPIAUCNS. `CPIAUCSL`/`CPILFESL` emekli
+    # (`tazelik.EMEKLI_SEBEP`, Agustos'tan beri donuk); eslemede kalinca
+    # TUFE gunu yayin hic "aciklandi" olmuyor, "son aciklanan" Temmuz
+    # verisini gosteriyordu (olculdu, 2026-12-18). m/m basligi yine
+    # `kiyas=False` uretiyor -- aylik konsensusun yanina yillik deger
+    # basilmiyor, yalnizca yayinin aciklandigi biliniyor.
+    ("USD", "cpi m/m", "CPIAUCNS", "ABD TÜFE (aylık)", 3),
+    ("USD", "cpi y/y", "CPIAUCNS", "ABD TÜFE (yıllık)", 3),
+    ("USD", "core cpi", "CPILFENS", "ABD çekirdek TÜFE", 3),
     ("USD", "ppi m/m", "PPIFIS", "ABD ÜFE (nihai talep)", 2),
     ("USD", "core pce", "PCEPILFE", "ABD çekirdek PCE", 3),
     ("USD", "retail sales", "RSAFS", "ABD perakende satışlar", 2),

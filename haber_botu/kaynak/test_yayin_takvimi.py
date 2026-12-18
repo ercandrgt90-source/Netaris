@@ -67,7 +67,7 @@ es("istihdam raporu seriye baglanir", kod, "PAYEMS")
 es("istihdam raporu yuksek onem", onem, 3)
 
 kod, ad, onem = Y._bls_esle("Consumer Price Index")
-es("TUFE seriye baglanir", kod, "CPIAUCSL")
+es("TUFE seriye baglanir", kod, "CPIAUCNS")
 es("TUFE Turkce adlanir", ad, "ABD TÜFE")
 
 # Eslesmeyen yayin DUSMEZ, dusuk onemle gecer: bilmedigimiz bir yayini
@@ -207,7 +207,7 @@ es("ADP kendi serisine baglaniyor",
 es("tarim disi istihdam PAYEMS", _ff2["Non-Farm Employment Change"].kod,
    "PAYEMS")
 es("Core CPI cekirdek TUFE'ye baglaniyor", _ff2["Core CPI m/m"].kod,
-   "CPILFESL")
+   "CPILFENS")
 es("Core CPI manset adini TASIMIYOR", _ff2["Core CPI m/m"].ad,
    "ABD çekirdek TÜFE")
 
@@ -240,6 +240,22 @@ es("ogleden sonra saati", Y._ff_an("08-07-2026", "2:00pm").hour, 14)
 es("oglen 12 saati", Y._ff_an("08-07-2026", "12:30pm").hour, 12)
 es("gece yarisi 12", Y._ff_an("08-07-2026", "12:30am").hour, 0)
 es("bozuk tarih None", Y._ff_an("abc", "12:30pm"), None)
+
+# --------------------------------------------------------------------
+# EMEKLI SERIYE ESLEME YOK
+# --------------------------------------------------------------------
+# Olculdu (2026-12-18): CPIAUCSL/CPILFESL Agustos'ta emekliye ayrildi
+# ("takvim CPIAUCNS'ye gecti") ama bu dosyadaki eslemeler eskide kaldi:
+# TUFE gunu yayin hic "aciklandi" olmuyor, "son aciklanan" Temmuz'u
+# gosteriyordu. Liste URETICIDEN okunuyor -- elle kopyalanmiyor.
+sys.path.insert(0, str(_BU.parent))
+from analiz import tazelik as _TZ  # noqa: E402
+_emekli = set(_TZ.EMEKLI_SEBEP)
+dogru("emekli liste bos degil (kural bir sey sinasin)", _emekli)
+_esleme = ([(a, k) for a, k, _, _ in Y.BLS_ESLEME]
+           + [(f"{u} {a}", k) for u, a, k, _, _ in Y.FF_ESLEME])
+_emekliye = [(a, k) for a, k in _esleme if k in _emekli]
+es("hicbir takvim eslemesi emekli seriye bakmiyor", _emekliye, [])
 
 
 print(f"{gecti} gecti, {len(kaldi)} kaldi")

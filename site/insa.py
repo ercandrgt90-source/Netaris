@@ -4056,7 +4056,7 @@ def dosya_cizelgesi(h: dict, hepsi: list[dict], ilgili: list[dict],
 #: baglamadan, bekleyis haberini yaklasan aciklamayla eslestiremiyoruz.
 VARLIK_SERI = {
     "NFP": "PAYEMS",
-    "CPI_US": "CPIAUCSL",
+    "CPI_US": "CPIAUCNS",   # CPIAUCSL emekli (tazelik.EMEKLI_SEBEP)
     "TUFE_TR": "TP.TUKFIY2025.GENEL",
     "UFE_TR": "TP.TUFE1YI.T1",
     "ISSIZLIK_TR": "TP.YISGUCU2.G8",
@@ -5540,8 +5540,8 @@ TAKVIM_KONUSU = {
     "PAYEMS": ("İstihdam ve ücret", "istihdam"),
     "UNRATE": ("İstihdam ve ücret", "istihdam"),
     "CES0500000003": ("İstihdam ve ücret", "istihdam"),
-    "CPIAUCSL": ("Enflasyon", "enflasyon"),
-    "CPILFESL": ("Enflasyon", "enflasyon"),
+    "CPIAUCNS": ("Enflasyon", "enflasyon"),
+    "CPILFENS": ("Enflasyon", "enflasyon"),
     "PPIFIS": ("Enflasyon", "enflasyon"),
     "FED_FAIZ": ("Para politikası", "faiz"),
     "TP.TUKFIY2025.GENEL": ("Enflasyon", "enflasyon"),
