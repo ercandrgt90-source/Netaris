@@ -91,13 +91,36 @@ def yollari_bul() -> list[tuple[str, str]]:
     return bulunan
 
 
+#: Cloudflare "yonetilen robots.txt" bizim dosyamizin ONUNE kendi
+#: blogunu ekliyor ve bu isaretle kapatiyor; bizim icerigimiz isaretten
+#: sonra bozulmadan duruyor (olculdu, 2026-12-18). Ayiklanmazsa
+#: dogrulama her kosuda tek bir "FARKLI /robots.txt" ile kirmizi kaliyor
+#: ve kirmizi yine bir sey soylemez oluyordu.
+CF_ROBOTS_SONU = b"# END Cloudflare Managed Content"
+
+
+def kenar_ekini_ayikla(yol: str, govde: bytes) -> bytes:
+    """Kenarin ekledigi, bizim yazmadigimiz on blogu cikarir.
+
+    Yalnizca `/robots.txt` icin ve yalnizca isaret varsa: baska her
+    yolda ya da isaretsiz govdede degismeden doner -- yani bizim
+    icerigimizdeki bir bozulma bu ayiklamayla ORTULMEZ.
+    """
+    if yol != "/robots.txt":
+        return govde
+    i = govde.find(CF_ROBOTS_SONU)
+    if i < 0:
+        return govde
+    return govde[i + len(CF_ROBOTS_SONU):].lstrip(b"\r\n")
+
+
 def _karsilastir(c: httpx.Client, taban: str, yol: str, yerel: pathlib.Path):
     """Tek bir yolu kontrol eder. (ayni_mi, durum_kodu) dondurur."""
     # Sorgu parametresi kenar onbellegini atlatmak icin
     r = c.get(f"{taban}{yol}?v={random.randint(1, 10**9)}")
     ayni = (
         r.status_code == 200
-        and hashlib.sha256(r.content).hexdigest()
+        and hashlib.sha256(kenar_ekini_ayikla(yol, r.content)).hexdigest()
         == hashlib.sha256(yerel.read_bytes()).hexdigest()
     )
     return ayni, r.status_code
