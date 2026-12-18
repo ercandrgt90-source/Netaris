@@ -28,6 +28,7 @@ onu soylemek.
 from __future__ import annotations
 
 import pathlib
+import re
 import sys
 
 _KOK = pathlib.Path(__file__).resolve().parent
@@ -60,6 +61,11 @@ KURALLAR — hepsi zorunlu:
 - Hedef fiyat, olasılık, "alım fırsatı" YASAK.
 - Süren eğilim iddiası YASAK. Elinde iki dönem var; "artıyor" değil
   "arttı" yaz.
+- Bir ORANIN (marj, özkaynak kârlılığı, cari oran, borç/özkaynak)
+  yükseldiğini ya da gerilediğini YALNIZCA "önceki dönem" değeri
+  verilmişse yaz ve o iki değeri karşılaştırarak yaz. Önceki değeri
+  verilmeyen oranın yönünü YAZMA; yalnızca bugünkü değerini ve sektör
+  medyanına göre konumunu söyle.
 - EN FAZLA 3 CÜMLE. Madde işareti yok, tek paragraf.
 - Türkçe yaz. Yüzde işareti sayıdan ÖNCE gelir: %19,3. Ondalık ayracı
   virgüldür."""
@@ -84,7 +90,7 @@ def _yuzde(d, basamak=1) -> str:
 def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
               simdi, once=None, oranlar_kendi=None,
               medyanlar=None, sirket_sayisi=0,
-              degisimler=None) -> str:
+              degisimler=None, oranlar_once=None) -> str:
     """Modele gidecek metin -- SAYFADA NE VARSA O.
 
     Girdi sayfanin kendisinden turetiliyor. Ikisi ayri kaynaktan
@@ -147,6 +153,15 @@ def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
         katsayi = anahtar in ("cari_oran", "borc_ozkaynak")
         bicimle = (lambda x: bicim.sayi(x, 2)) if katsayi else _yuzde
         satir = f"{ad}: {bicimle(d)}"
+        # ONCEKI DONEMIN ORANI DA VERILIYOR. Verilmedigi icin model
+        # oranlarin YONUNU uyduruyordu -- olculdu (2026-12-18, VBTYZ):
+        # "net kâr marjı -%1,9'dan -%1,9'a geriledi" (gercek: -%23,2'den
+        # yukseldi), "borç/özkaynak 0,44'e yükseldi" (gercek: 0,62'den
+        # dustu). Sayi denetimi bunlari GECIRIYORDU: her sayi girdideydi.
+        # Yon artik `oran_yonu_kusuru` ile veriye karsi denetleniyor.
+        o = (oranlar_once or {}).get(anahtar)
+        if o is not None:
+            satir += f" (önceki dönem {bicimle(o)})"
         m = (medyanlar or {}).get(anahtar)
         if m is not None:
             # MEDYAN OLCUM OLARAK veriliyor, yargi olarak degil.
@@ -155,6 +170,95 @@ def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
         p.append(satir)
 
     return "\n".join(p)
+
+
+#: Oran adlari METINDE nasil geciyor. Ek ("marjının", "kârlılığı")
+#: ve sapkali/sapkasiz "kâr" yaziminin ikisi de.
+ORAN_ADI = {
+    "brut_marj": r"brüt\s+k[âa]r\s+marj",
+    "net_marj": r"net\s+k[âa]r\s+marj",
+    "roe": r"özkaynak\s+k[âa]rlılı",
+    "cari_oran": r"cari\s+oran",
+    "borc_ozkaynak": r"borç\s*/\s*özkaynak",
+}
+_SAYI_DESEN = r"[-−]?%?\s?[-−]?\d[\d.,]*"
+#: "X'in %V'ye gerilemesi", "V seviyesine yükseltti": hedef deger +
+#: yonelme eki + fiil. Arada cumle/yan cumle siniri yok.
+_HEDEF = re.compile(
+    r"^[^.;]{0,70}?(" + _SAYI_DESEN + r")\s*(?:['’]y?[ae]|\s+seviyesine)"
+    r"\s+(\w+)")
+#: "%A'dan %B'ye <fiil>" -- metnin KENDI ICINDE celisebilecegi kalip.
+_GECIS = re.compile(
+    r"(" + _SAYI_DESEN + r")\s*['’][dt][ae]n\s+(" + _SAYI_DESEN
+    + r")\s*['’]y?[ae]\s+(\w+)")
+_YUKARI = re.compile(r"^(yüksel|art|çık|iyileş)", re.I)
+#: Fiil YALNIZCA hedef degerin ("%V'ye") hemen ardinda araniyor; o
+#: yuvaya "düşük" gibi bir sifat dilbilgisel olarak gelemiyor.
+_ASAGI = re.compile(r"^(geril|düş|azal|in(?:di|er|me))", re.I)
+
+
+def _yon(fiil: str) -> int:
+    if _YUKARI.match(fiil):
+        return 1
+    if _ASAGI.match(fiil):
+        return -1
+    return 0
+
+
+def _metin_sayisi(t: str) -> float | None:
+    t = t.replace("−", "-").replace("%", "").replace(" ", "")
+    eksi = t.count("-") % 2 == 1
+    t = t.replace("-", "")
+    # Turkce bicim: binlik nokta, ondalik virgul.
+    t = t.replace(".", "").replace(",", ".")
+    try:
+        d = float(t)
+    except ValueError:
+        return None
+    return -d if eksi else d
+
+
+def oran_yonu_kusuru(metin: str, simdi: dict | None,
+                     once: dict | None) -> str:
+    """Metindeki ORAN YONU iddiasi veriyle celisiyorsa sebebi, yoksa "".
+
+    Uc durum kusur:
+      * yon iddiasi var ama o oranin ONCEKI degeri yok -- dogrulanamaz,
+        model uydurmus olmali (girdide yalnizca bugunku deger vardi);
+      * iddia edilen yon gercek degisimin TERSI;
+      * "%A'dan %B'ye <fiil>" kalibinda fiil A->B yonuyle celisiyor ya
+        da A ile B ayni (metin kendi icinde tutarsiz -- veriye bakmadan).
+
+    Sayi denetimi bunlari YAKALAMAZ: her sayi girdide var, yanlis olan
+    sayi degil FIIL.
+    """
+    simdi, once = simdi or {}, once or {}
+    for m in _GECIS.finditer(metin):
+        a, b = _metin_sayisi(m.group(1)), _metin_sayisi(m.group(2))
+        y = _yon(m.group(3))
+        if a is None or b is None or not y:
+            continue
+        if a == b:
+            return f"aynı değerden aynı değere yön iddiası: {m.group(0)[:60]}"
+        if (b - a) * y < 0:
+            return f"geçiş yönü sayılarla çelişiyor: {m.group(0)[:60]}"
+    kucuk = metin.lower()
+    for anahtar, desen in ORAN_ADI.items():
+        for m in re.finditer(desen, kucuk):
+            h = _HEDEF.match(metin[m.end():])
+            if not h:
+                continue
+            y = _yon(h.group(2))
+            if not y:
+                continue
+            s, o = simdi.get(anahtar), once.get(anahtar)
+            if s is None or o is None:
+                return (f"{anahtar}: önceki değeri olmadan yön iddiası "
+                        f"({h.group(2)})")
+            if (s - o) * y <= 0:
+                return (f"{anahtar}: yön yanlış ({h.group(2)}; "
+                        f"önceki {o:.2f}, şimdi {s:.2f})")
+    return ""
 
 
 def yorum_uret(girdi: str):

@@ -1047,6 +1047,9 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
     kendi = uret_bilanco._oranlari(d)
     if kendi:
         oran = kendi
+    # ONCEKI DONEMIN ORANI AYNI ISLEVDEN: tanim farki yon iddiasini
+    # sahte bir celiskiye cevirirdi.
+    oran_once = uret_bilanco._oranlari(once) if once is not None else {}
 
     # DEGISIMLER SAYFAYI KURAN HESAPTAN GELIYOR.
     #
@@ -1058,9 +1061,18 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
     girdi = bilanco_yorum.girdi_kur(
         kod, bilgi["unvan"], sektor, donem, simdi=d, once=once,
         oranlar_kendi=oran, medyanlar=medyan, sirket_sayisi=n,
-        degisimler=degisim_haritasi(d, once))
+        degisimler=degisim_haritasi(d, once), oranlar_once=oran_once)
 
     metin, model, sebep, ham = bilanco_yorum.yorum_uret(girdi)
+    # ORAN YONU VERIYE KARSI. Sayi denetimi gecirir (her sayi girdide);
+    # yanlis olan fiil. Ret ayni defterden gidiyor: "yorum yok" ile
+    # ayni sonuc, ayri tani.
+    if metin:
+        _kusur = bilanco_yorum.oran_yonu_kusuru(metin, oran, oran_once)
+        if _kusur:
+            ret_yaz(kod, bilgi.get("unvan", ""), donem,
+                    f"oran yönü: {_kusur}", model, metin, girdi)
+            return False, f"oran yönü: {_kusur}"
     if not metin:
         # YORUMSUZ SAYFA YAYIMLANMIYOR -- bkz. modul basi.
         ret_yaz(kod, bilgi.get("unvan", ""), donem, sebep, model, ham,

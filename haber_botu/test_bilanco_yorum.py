@@ -284,6 +284,66 @@ esit(len(_w), 1, "uretim dongusu kota icin BEKLIYOR")
 _govde = [n for n in _m_b.body]
 esit(any(isinstance(n, ast.For) for n in ast.walk(_m_b)), True,
      "uretim dongusu duruyor")
+# ==================================================================
+# ORAN YONU -- sayi denetiminin goremedigi kusur.
+#
+# Olculdu (2026-12-18): yayindaki 806 bilanco ozetinin 437'si bir
+# oranin yonunu iddia ediyordu; girdide oranlarin ONCEKI degeri yoktu.
+# 2026 3. ceyrek sayfalarinda defterle dogrulanabilen 265 iddianin
+# 109'u YANLISTI. Sayi denetimi hepsini geciriyordu: yanlis olan fiil.
+# ==================================================================
+print("\nOran yonu denetimi\n")
+_S = {"net_marj": -1.86, "roe": -1.14, "borc_ozkaynak": 0.443,
+      "brut_marj": 23.75, "cari_oran": 2.32}
+_O = {"net_marj": -23.19, "roe": -9.2, "borc_ozkaynak": 0.617,
+      "brut_marj": 26.55, "cari_oran": 1.24}
+for _m, _bek in (
+    # VBTYZ'nin yayindaki uc yanlis cumlesi.
+    ("özkaynak kârlılığının -%1,1'e düşmesiyle paralel seyretti.", "yön yanlış"),
+    ("borç/özkaynak oranını ise sektör medyanının çok üzerindeki 0,44 "
+     "seviyesine yükseltti.", "yön yanlış"),
+    ("Net kârın -%1,9'dan -%1,9'a gerilemesi dikkat çekti.", "aynı değer"),
+    # Dogru yon, iki yazimla.
+    ("Net kâr marjı -%23,2'den -%1,9'a yükseldi.", ""),
+    ("Brüt kâr marjı %23,8'e geriledi; hasılat %90,3 arttı.", ""),
+    ("Borç / özkaynak oranı 0,44'e geriledi.", ""),
+    # Yon iddiasi yok: seviye ve konum serbest.
+    ("Özkaynak kârlılığı -%1,1 ile sektör medyanının altında kaldı.", ""),
+    # "düşük" bir seviye sifati; fiil yuvasina (hedef degerin ardi)
+    # dilbilgisel olarak gelemiyor.
+    ("Brüt kâr marjı düşük kaldı ve hasılat %90,3 arttı.", ""),
+    # Gecis kalibi kendi icinde celisiyor -- veriye bakmadan.
+    ("Cari oran 1,06'dan 0,77'ye artmasıyla dikkat çekti.", "geçiş"),
+):
+    _k = by.oran_yonu_kusuru(_m, _S, _O)
+    esit(bool(_k) == bool(_bek) and _bek in _k, True,
+         f"{_m[:50]!r} -> {_k[:40]!r}")
+# ONCEKI DEGER YOKSA her yon iddiasi kusur: dogrulanamaz.
+esit("önceki değeri olmadan" in by.oran_yonu_kusuru(
+    "Net kâr marjı %4,9'a yükseldi.", _S, {}), True,
+    "onceki oran yoksa yon iddiasi reddediliyor")
+
+# GIRDI ONCEKI ORANI TASIYOR -- model artik bilmeden yon soylemiyor.
+_g2 = by.girdi_kur("X", "X A.Ş.", "Sanayi", "2026 3. çeyrek", simdi=D(),
+                   oranlar_kendi={"net_marj": -0.7},
+                   oranlar_once={"net_marj": -2.1})
+esit("Net kâr marjı: -%0,7 (önceki dönem -%2,1)" in _g2, True,
+     "girdide oranin onceki degeri var")
+esit("önceki değeri verilmeyen oranın yönünü YAZMA" in by.SISTEM
+     or "Önceki değeri\n  verilmeyen oranın yönünü YAZMA" in by.SISTEM
+     or "verilmeyen oranın yönünü YAZMA" in by.SISTEM.replace("\n  ", " "),
+     True, "yonergede oran yonu kurali")
+
+# URETIM YOLU DENETIMI CAGIRIYOR ve ONCEKI ORANI AYNI ISLEVDEN KURUYOR.
+_kaynak_b = (pathlib.Path(__file__).resolve().parent
+             / "uret_bilanco_sayfa.py").read_text(encoding="utf-8")
+_ag_b2 = ast.parse(_kaynak_b)
+_cagri = {getattr(n.func, "attr", getattr(n.func, "id", ""))
+          for n in ast.walk(_ag_b2) if isinstance(n, ast.Call)}
+esit("oran_yonu_kusuru" in _cagri, True, "uretim yolu oran yonunu denetliyor")
+esit("uret_bilanco._oranlari(once)" in _kaynak_b, True,
+     "onceki oran simdikiyle AYNI islevden")
+
 print()
 if _kaldi:
     print(f"{_kaldi} TEST KALDI, {_gecti} gecti")
