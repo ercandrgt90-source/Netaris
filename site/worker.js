@@ -2419,6 +2419,8 @@ async function nobetIziOku(env, adet) {
 async function nobetciDurum(env) {
   const yas = await icerikYasiSaat(env);
   const bd = await bilancoDurumu(env);
+  const kosuyor = bd !== null
+    && bilancoKosuyor(await sonBilancoTetigi(env), bd.yas, Date.now());
   /* SON KARARLAR DA DONUYOR: "su an tetikler mi" sorusu, "son iki
      saatte ne yapti" sorusunu cevaplamiyor. Bosluklarin teshisi
      ancak GECMISLE mumkun. */
@@ -2437,7 +2439,8 @@ async function nobetciDurum(env) {
       bakis_yasi_saat: Number(bd.yas.toFixed(2)),
       pencere_acik: bd.acik,
       esik_saat: bilancoEsigi(bd.acik),
-      tetikler: Boolean(env.GITHUB_TETIK_JETONU)
+      kosu_suruyor: kosuyor,
+      tetikler: Boolean(env.GITHUB_TETIK_JETONU) && !kosuyor
                 && bd.yas >= bilancoEsigi(bd.acik),
     },
     son_kararlar: await nobetIziOku(env, 20),
@@ -2529,10 +2532,12 @@ async function nobetci(env) {
  *
  * 20 saat, 12 GUNLUK olculen boslugu kesinlikle REDDEDIYOR ve
  * gunluk tempoyu paya biniyor. 6 saat ise sezonda kuyrugun
- * ilerlemesini saglıyor; kosu tavanı 330 dakika (5,5 saat)
- * oldugundan bir kosu bitmeden ikincisi dogmuyor, ustelik
- * `netaris-bilanco` es zamanlilik grubu cakismayi yine de kuyruga
- * aliyor.
+ * ilerlemesini saglıyor.
+ *
+ * DUZELTME (2026-12-18): burada "kosu tavani 330 dk < 6 saat, yani
+ * bir kosu bitmeden ikincisi dogmuyor" yaziyordu. YANLISTI -- yas son
+ * yayinlanan damgadan olculuyor, kosu suresince ilerlemiyor. Koruma
+ * artik ayri: bkz. `bilancoKosuyor`.
  */
 const BILANCO_ESIK_ACIK_SAAT = 6;
 const BILANCO_ESIK_KAPALI_SAAT = 20;
@@ -2567,6 +2572,57 @@ function bilancoEsigi(acik) {
 }
 
 
+/* KOSAN BIR KOSUNUN USTUNE TETIK YOK.
+ *
+ * OLCULDU (2026-12-18). 18:50'de tetiklenen kosu 90 dakika surdu;
+ * nobetci o 90 dakikada DOKUZ kez daha tetikledi (19:00 ... 20:20,
+ * on dakikada bir, hepsi 204). Es zamanlilik grubu bekleyenlerin
+ * sekizini iptal etti, sonuncusu birincinin bittigi an basladi ve
+ * kaynagi ayni pencerede IKINCI kez cekti -- kaynak butcesi
+ * paylasimli; o kosu Gayrimenkul'un ortasinda "KAYNAK KAPANDI" dedi.
+ *
+ * Eski gerekce ("acik esik 6 saat > kosu tavani 5,5 saat, yani bir
+ * kosu bitmeden ikincisi dogmaz") YANLISTI: yas kosunun basindan
+ * degil, son YAYINLANAN bakis damgasindan olculuyor ve damga ancak
+ * kosu BITINCE ilerliyor. Kosu suresince her tik eski damgayi gorur.
+ *
+ * Olcut: kabul edilen son tetik bakis damgasindan YENIYSE (yani
+ * tetikten beri hicbir kosu yayin yapmadi) ve kosu tavani henuz
+ * dolmadiysa kosu suruyordur. Tavan dolduysa ve damga hala
+ * ilerlemediyse kosu ya hic dogmadi ya oldu -- o zaman yeniden
+ * tetiklemek DOGRU (204 sonuc degil, bkz. "tetik kabulu").
+ *
+ * TAVAN `bilanco.yml` `timeout-minutes` (330) ile AYNI; sinama ikisini
+ * karsilastiriyor.
+ *
+ * IZ OKUNAMAZSA eski davranis: tetik. Fazla tetigi es zamanlilik
+ * grubu sinirliyor; eksik tetik ise hatti gunlerce durdurur. */
+const BILANCO_KOSU_TAVANI_SAAT = 330 / 60;
+
+
+async function sonBilancoTetigi(env) {
+  if (!env || !env.DB) return null;
+  try {
+    const r = await env.DB.prepare(
+      "SELECT an FROM nobet_izi WHERE karar = 'bilanco_tetiklendi'"
+      + " AND yanit BETWEEN 200 AND 299 ORDER BY an DESC LIMIT 1").all();
+    const satir = r && r.results && r.results[0];
+    const t = satir ? Date.parse(satir.an) : NaN;
+    return Number.isNaN(t) ? null : t;
+  } catch (e) {
+    return null;
+  }
+}
+
+
+function bilancoKosuyor(sonTetik, bakisYasSaat, simdi) {
+  if (sonTetik === null) return false;
+  const bakis = simdi - bakisYasSaat * 3600000;
+  return sonTetik > bakis
+         && (simdi - sonTetik) < BILANCO_KOSU_TAVANI_SAAT * 3600000;
+}
+
+
 async function bilancoNobeti(env) {
   const jeton = env.GITHUB_TETIK_JETONU;
   if (!jeton) {
@@ -2581,6 +2637,10 @@ async function bilancoNobeti(env) {
   const esik = bilancoEsigi(d.acik);
   if (d.yas < esik) {
     await nobetIziYaz(env, d.yas, "bilanco_taze");
+    return;
+  }
+  if (bilancoKosuyor(await sonBilancoTetigi(env), d.yas, Date.now())) {
+    await nobetIziYaz(env, d.yas, "bilanco_kosuyor");
     return;
   }
   try {

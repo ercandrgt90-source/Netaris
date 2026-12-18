@@ -520,10 +520,89 @@ async function kos() {
      demek; esik 24'u gecseydi tempo gunden uzun olurdu. */
   esit(ESIK_KAPALI <= 24, true,
        "kapali esik gunluk tempoyu asmiyor (" + ESIK_KAPALI + " <= 24)");
-  /* Ve kosu tavanindan (330 dk = 5,5 saat) UZUN olmali: kisa olsaydi
-     devam eden bir kosunun ustune ikincisi dogardi. */
-  esit(ESIK_ACIK > 5.5, true,
-       "acik esik kosu tavanindan uzun (" + ESIK_ACIK + " > 5,5 saat)");
+  /* KOSAN KOSUNUN USTUNE TETIK YOK.
+   *
+   * Eski iddia "acik esik kosu tavanindan uzun, yani devam eden
+   * kosunun ustune ikincisi dogmaz" idi -- YANLISTI. Olculdu
+   * (2026-12-18): 90 dakikalik kosu suresince DOKUZ tetik daha gitti;
+   * yas son YAYINLANAN damgadan olculuyor ve damga kosu bitince
+   * ilerliyor. Koruma artik izden: kabul edilen son tetik damgadan
+   * yeniyse ve tavan dolmadiysa kosu suruyor. */
+  const TAVAN = vm.runInContext("BILANCO_KOSU_TAVANI_SAAT", ortam);
+  const yml = fs.readFileSync(
+    path.join(__dirname, "..", ".github", "workflows", "bilanco.yml"), "utf8");
+  const dk = [...yml.matchAll(/timeout-minutes:\s*(\d+)/g)]
+    .map((m) => Number(m[1]));
+  esit(dk.length > 0 && TAVAN === Math.max(...dk) / 60, true,
+       "kosu tavani bilanco.yml timeout-minutes ile AYNI ("
+       + TAVAN + " saat, yml " + dk.join(",") + " dk)");
+
+  /* Iz okuyan sahte DB: son kabul edilen tetik `dk` dakika once. */
+  function izliDB(tetikDkOnce, yanitKodu) {
+    const db = sahteDB(false);
+    const asil = db.prepare.bind(db);
+    db.prepare = (sql) => {
+      const h = asil(sql);
+      if (sql.startsWith("SELECT an FROM nobet_izi")) {
+        h.all = () => {
+          db.sorgular.push({ sql, par: null });
+          /* Suzgec SQL'in kendisinden: sorgu 2xx'i elemiyorsa
+             reddedilen tetik de engel gibi doner ve sinama kizarir. */
+          const suzuyor = /yanit BETWEEN 200 AND 299/.test(sql);
+          const ok = !suzuyor || (yanitKodu >= 200 && yanitKodu < 300);
+          return Promise.resolve({ results: tetikDkOnce === null || !ok
+            ? [] : [{ an: new Date(Date.now() - tetikDkOnce * 60000)
+                          .toISOString() }] });
+        };
+      }
+      return h;
+    };
+    return db;
+  }
+  async function izliKos(bakisSaat, tetikDkOnce, yanitKodu) {
+    cagrilar = [];
+    const env = bilancoOrtami(bakisSaat, true, "j");
+    env.DB = izliDB(tetikDkOnce, yanitKodu === undefined ? 204 : yanitKodu);
+    await bilancoNobeti(env);
+    return { cagrilar: cagrilar.slice(), kararlar: kararlar(env.DB) };
+  }
+
+  /* Olculen olayin aynisi: damga 16,6 saat once, tetik 10 dk once. */
+  r = await izliKos(16.6, 10);
+  esit(r.cagrilar.length, 0, "10 dk once tetiklenmis kosu suruyor: TETIK YOK");
+  esit(r.kararlar[0], "bilanco_kosuyor", "izde bilanco_kosuyor yaziyor");
+  r = await izliKos(16.6, 90);
+  esit(r.cagrilar.length, 0, "90. dakikada da tetik yok (olculen kosu suresi)");
+  /* Tavan doldu, damga ilerlemedi: kosu dogmadi ya da oldu -- 204
+     sonuc degil, yeniden tetiklemek DOGRU. */
+  r = await izliKos(16.6, TAVAN * 60 + 1);
+  esit(r.cagrilar.length, 1, "tavan dolup damga ilerlemediyse YENIDEN tetikliyor");
+  /* Damga tetikten SONRA ilerlediyse o tetigin kosusu bitmis demek;
+     eski tetik yeni bakisi engellememeli. */
+  r = await izliKos(ESIK_ACIK + 0.5, (ESIK_ACIK + 1) * 60);
+  esit(r.cagrilar.length, 1, "damga tetikten yeniyse eski tetik ENGELLEMIYOR");
+  /* Ayni iddia saf fonksiyonda, ESIKTEN BAGIMSIZ: bugunku sabitlerle
+     (acik esik >= tavan) yukaridaki yol bu dali hic yuruyemez, yani
+     esik bir gun tavanin altina inerse kural sessizce kaybolurdu.
+     Tetik 60 dk once, damga 30 dk once (tetikten SONRA): bitti. */
+  const simdi = Date.now();
+  esit(ortam.bilancoKosuyor(simdi - 60 * 60000, 0.5, simdi), false,
+       "damga tetikten sonra ilerlediyse kosu BITMIS sayiliyor");
+  esit(ortam.bilancoKosuyor(simdi - 60 * 60000, 2, simdi), true,
+       "damga tetikten once kaldiysa kosu SURUYOR sayiliyor");
+  /* Reddedilen tetik (yanit 4xx) kosu dogurmadi -- engellememeli. */
+  r = await izliKos(16.6, 10, 403);
+  esit(r.cagrilar.length, 1, "REDDEDILEN tetik engel sayilmiyor");
+  /* Iz hic yoksa eski davranis. */
+  r = await izliKos(16.6, null);
+  esit(r.cagrilar.length, 1, "iz yoksa tetikliyor");
+  /* DB patlarsa: tetik (eksik tetik hatti durdurur, fazlasini grup
+     sinirlar). */
+  cagrilar = [];
+  const penv = bilancoOrtami(16.6, true, "j");
+  penv.DB = sahteDB(true);
+  await bilancoNobeti(penv);
+  esit(cagrilar.length, 1, "iz okunamazsa tetikliyor");
 
   /* BILINMIYOR ILE BAYAT AYNI SEY DEGIL. Alan hic yoksa (eski
      `istatistik.json`, bozuk defter) tetik YOK -- yoksa her on
