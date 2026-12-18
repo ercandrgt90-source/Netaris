@@ -331,6 +331,8 @@ export type Bilanco = {
   unvan: string;
   sektor: string;
   alt_sektor: string;
+  /** Turkcesi; ceviri yoksa bos ve ekranda alt sektor gosterilmiyor. */
+  alt_sektor_tr?: string;
   donem: string;
   donem_bitis: string;
   sektor_sirket_sayisi: number;

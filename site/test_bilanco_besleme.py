@@ -556,6 +556,34 @@ _donem_anahtari = any(
     for _h in _harita for _d in ast.walk(_h))
 dogru("sayfa haritasi donemi de anahtar yapiyor", _donem_anahtari)
 
+# ALT SEKTOR TURKCESI. Olculdu (2026-12-18): uygulama 102 alt sektor
+# etiketini ham Ingilizce gosteriyordu ("Aerospace & Defense").
+_ks = bilanco_besleme.sirket_kaydi(
+    "ASELS", {"unvan": "X", "alt_sektor": "Aerospace & Defense"}, {})
+dogru("alt sektor Turkcesi beslemede",
+      _ks and _ks.get("alt_sektor_tr") == "Havacılık ve savunma")
+dogru("ham alt sektor korunuyor (sektor_okuma ona bakiyor)",
+      _ks and _ks.get("alt_sektor") == "Aerospace & Defense")
+_ky = bilanco_besleme.sirket_kaydi(
+    "YENI", {"unvan": "X", "alt_sektor": "Space Mining"}, {})
+dogru("cevirisi olmayan etiket BOS -- Ingilizce gecmiyor",
+      _ky and _ky.get("alt_sektor_tr") == "")
+dogru("ceviri degeri Ingilizce kopya degil",
+      all(k != v for k, v in bilanco_besleme.ALT_SEKTOR_TR.items()))
+# Defterdeki cevirisiz etiket SAYILIYOR ama sinama DUSMUYOR: kaynak yeni
+# bir ad getirdi diye dagitim durmamali (bkz. atillik korumasi dersi).
+try:
+    _defter = json.loads((pathlib.Path(__file__).resolve().parent.parent
+                          / "haber_botu" / "kaynak" / "sirketler.json")
+                         .read_text(encoding="utf-8"))["sirketler"]
+    _eksik = sorted({v.get("alt_sektor") for v in _defter.values()
+                     if v.get("alt_sektor")
+                     and v["alt_sektor"] not in bilanco_besleme.ALT_SEKTOR_TR})
+    if _eksik:
+        print(f"  UYARI: {len(_eksik)} alt sektorun Turkcesi yok: {_eksik[:5]}")
+except (OSError, KeyError, ValueError):
+    pass
+
 for k in kaldi:
     print("  KALDI", k)
 print(f"{gecti} gecti, {len(kaldi)} kaldi")

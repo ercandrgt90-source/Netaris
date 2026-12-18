@@ -195,9 +195,11 @@ export default function BilancoDetayi() {
 
             <View style={d.satir}>
               {v.sektor ? <Etiket metin={v.sektor} /> : null}
-              {v.alt_sektor ? (
+              {/* TURKCESI YOKSA GOSTERILMIYOR. Ham ad Ingilizceydi
+                  ("Aerospace & Defense"); ceviri beslemede. */}
+              {v.alt_sektor_tr ? (
                 <Text style={[d.ufak, { color: t.renk.notr }]}>
-                  {v.alt_sektor}
+                  {v.alt_sektor_tr}
                 </Text>
               ) : null}
             </View>
