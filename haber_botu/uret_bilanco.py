@@ -335,6 +335,29 @@ HEDEF = _KOK / "kaynak" / "sektor_ozet.json"
 #: `bilanco_ag.ara_ver()`.
 
 
+#: Atlama sebebi: kaynak ISTEGI REDDETTI ya da kapanmisti -- veri
+#: eksikligi degil. Metin `bilanco_tazele`deki ile ayni; ikisi ayni
+#: ayrimi yapiyor ve gunlukte ayni okunmali.
+KAYNAK_VERMEDI = "KAYNAK VERMEDI (veri eksikliği DEĞİL): "
+
+#: Ret degil YOKLUK sayilan cevaplar (bkz. `bilanco_ag.cek`: 404
+#: sayaci isletmiyor).
+YOKLUK = frozenset({"HTTP 404", "HTTP 410"})
+
+
+def kaynak_yarida_kesti(sektor: dict | None) -> bool:
+    """Bu kosuda kaynak sektordeki en az bir sirketi VERMEDI mi.
+
+    Olcut atlama SEBEBI, `bilanco_ag.KAPANDI` degil: o bayrak kosu
+    boyunca surer ve kapandiktan sonra islenen sektorleri de
+    isaretlerdi; kapiyi kapatan ilk istekler ise bayrak kalkmadan
+    basarisiz oluyor.
+    """
+    return any(isinstance(r, (list, tuple)) and len(r) > 1
+               and str(r[1]).startswith(KAYNAK_VERMEDI)
+               for r in ((sektor or {}).get("atlanan") or []))
+
+
 def _defter() -> dict:
     return json.loads(DEFTER.read_text(encoding="utf-8"))["sirketler"]
 
@@ -519,6 +542,7 @@ def sektor_isle(sektor_tr: str, donem_etiketi: str, ceyrek: int = 2,
     _deftere_yazilan: set[str] = set()
 
     for kod, bilgi in sirketler:
+        _okunamayan_once = len(bilanco_ag.OKUNAMAYAN)
         tablolar = bilanco_ag.ara_donem(kod, ceyrek)
         # BEKLEME CEKIMIN HEMEN ARDINDA, KOSULSUZ.
         #
@@ -545,7 +569,29 @@ def sektor_isle(sektor_tr: str, donem_etiketi: str, ceyrek: int = 2,
         alanlar = bilanco_ag.donemi_kur(tablolar)
         tamam, eksik = bilanco_ag.yeterli(alanlar, sektor_tr)
         if not tamam:
-            atlanan.append((kod, "eksik: " + ", ".join(eksik[:3])))
+            # SEBEP DOGRU ADIYLA -- `bilanco_tazele`deki olcutle AYNI.
+            #
+            # Olculdu (2026-12-18): kaynak Finans'in 6. sirketinde
+            # kapandi; kalan 65 sirket "eksik: hasilat, net_kar,
+            # aktif_toplami" diye kaydedildi ve ozet raporu onlari
+            # "kaynak veri veriyor ama gerekli alan yok, sira
+            # beklemiyorlar" diye listeledi. THYAO o listedeydi --
+            # verisi kaynakta TAM (elle cekildi: dort alan dolu).
+            # Olcut cekimin kendisi: bu sirketin isteklerinden biri
+            # okunamadiysa sebep veri degil kaynak.
+            _bu = [h for k, h in bilanco_ag.OKUNAMAYAN[_okunamayan_once:]
+                   if str(k).split("/")[0].upper() == str(kod).upper()]
+            # 404 RET DEGIL, YOKLUK: kaynakta o sayfa yok. Ret sayilsa
+            # o sirketin sektoru hic damgalanmaz ve siranin basinda
+            # KILITLI kalirdi (bkz. `kaynak_yarida_kesti`).
+            _red = sorted({h for h in _bu if h not in YOKLUK})
+            if _red:
+                atlanan.append((kod, KAYNAK_VERMEDI + ", ".join(_red[:2])))
+            elif _bu:
+                atlanan.append((kod, "kaynakta sayfa yok: "
+                                + ", ".join(sorted(set(_bu))[:2])))
+            else:
+                atlanan.append((kod, "eksik: " + ", ".join(eksik[:3])))
             continue
         if tekil:
             bozuk = bilanco_ag.ozdeslik_denetimi(tekil)
@@ -945,6 +991,26 @@ def main() -> int:
             korunan.append(s)
             continue
         # Tazelenme ani, bir sonraki kosunun sirasini belirliyor.
+        #
+        # KAYNAK SEKTORUN ORTASINDA KAPANDIYSA DAMGA ESKI KALIYOR.
+        #
+        # Yukaridaki kural yalnizca SIFIR olculen sektoru yakaliyordu.
+        # Olculdu (2026-12-18): Finans 71 sirketin 6'siyla "tazelendi"
+        # damgasi aldi ve siranin SONUNA gitti; Sanayi 15 gundur
+        # tazelenmemisken 65 Finans sirketi de bayat kaldi. Olculen
+        # veri yine BIRLESTIRILIYOR (kayip yok); yalnizca sira, sektoru
+        # bitmemis sayiyor. Sektor ici sira en bayat sirketi one
+        # aldigi icin bir sonraki kosu kaldigi yerden devam ediyor --
+        # her kosu yeni sirket olcer, sektor bir gun biter.
+        if kaynak_yarida_kesti(yeni_sektor):
+            print(f"  {s}: kaynak sektorun ortasinda kapandi "
+                  f"({len(yeni_sektor['taze_olculen'])} olculdu) -- "
+                  f"veri birlestirildi, sira damgasi ESKI kaldi")
+            yeni_sektor["tazelendi"] = (onceki_ozet.get(s) or {}).get(
+                "tazelendi") or ""
+            cikti[s] = yeni_sektor
+            tazelenen.append(s)
+            continue
         yeni_sektor["tazelendi"] = _simdi_iso()
         cikti[s] = yeni_sektor
         tazelenen.append(s)
@@ -1137,8 +1203,15 @@ def atlananlari_bildir(ozet: dict) -> dict:
             print(f"  {len(kodlar):>3}  {sebep}  "
                   f"({', '.join(sorted(kodlar)[:6])}"
                   f"{' ...' if len(kodlar) > 6 else ''})")
-        print("  Kaynak veri VERIYOR ama gerekli alan yok; bu sayfa "
-              "mevcut tasarımla üretilemez. Sıra beklemiyorlar.")
+        # IKI AYRI SINIF, IKI AYRI HUKUM. Tek cumle hepsine "uretilemez,
+        # sira beklemiyorlar" diyordu; kaynak kapandigi icin atlanan
+        # THYAO da bu hukmu aliyordu (olculdu, 2026-12-18).
+        if any(not k.startswith(KAYNAK_VERMEDI) for k in dokum):
+            print("  'eksik'/'sayfa yok': kaynak veri veriyor ama gerekli "
+                  "alan yok; bu sayfa mevcut tasarımla üretilemez.")
+        if any(k.startswith(KAYNAK_VERMEDI) for k in dokum):
+            print("  'KAYNAK VERMEDI': veri eksikliği değil -- sırada "
+                  "bekliyorlar, sonraki koşular deneyecek.")
     else:
         print("\nhiç ölçülemeyen şirket YOK")
     if tazelenemeyen:

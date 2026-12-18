@@ -276,4 +276,28 @@ _son, _kod = _kosu(_bas, {"Sanayi": _sektor(36, taze=1)},
 esit(_son["Sanayi"]["tazelendi"] != _eski_damga, True,
      "tek sirket bile olculduyse damga tazelendi")
 
+# KAYNAK SEKTORUN ORTASINDA KAPANDIYSA damga ESKI kaliyor ama olculen
+# veri BIRLESTIRILIYOR. Olculdu (2026-12-18): Finans 71 sirketin 6'siyla
+# "tazelendi" damgasi aldi, siranin sonuna gitti; 65 sirket bayat kaldi.
+_yarim = dict(_sektor(36, taze=6),
+              atlanan=[[f"K{i:03d}", ub.KAYNAK_VERMEDI + "kaynak kapandi"]
+                       for i in range(6, 36)])
+_bas = {"Sanayi": dict(_sektor(36), tazelendi=_eski_damga)}
+_son, _kod = _kosu(_bas, {"Sanayi": _yarim},
+                   ["--sektor", "Sanayi", "--zorla"])
+esit(_son["Sanayi"]["tazelendi"], _eski_damga,
+     "kaynak yarida kestiyse damga ESKI kaldi -- sira bitmemis sayiyor")
+esit(_son["Sanayi"].get("taze_olculen"), [f"K{i:03d}" for i in range(6)],
+     "yarida kesilen sektorun olculen verisi YINE yazildi")
+
+# 404 / eksik RET DEGIL: damga atiliyor, sektor siranin basinda
+# kilitli kalmiyor.
+_yok = dict(_sektor(36, taze=35),
+            atlanan=[["K035", "kaynakta sayfa yok: HTTP 404"]])
+_bas = {"Sanayi": dict(_sektor(36), tazelendi=_eski_damga)}
+_son, _kod = _kosu(_bas, {"Sanayi": _yok},
+                   ["--sektor", "Sanayi", "--zorla"])
+esit(_son["Sanayi"]["tazelendi"] != _eski_damga, True,
+     "yalnizca 404 atlandiysa damga tazelendi (kilit yok)")
+
 print(f"\nTUM TESTLER GECTI ({_gecen})")

@@ -521,6 +521,56 @@ _ciplak10 = [n for n in ast.walk(_main)
 esit(len(_ciplak10), 1,
      "cagri CIPLAK ifade -- donusu cikis kodunu etkilemiyor")
 
+# ------------------------------------------------------------ 11
+print("")
+print("11. KAYNAK VERMEDI ILE VERI EKSIK AYRI ETIKETLENIYOR")
+# Olculdu (2026-12-18): kaynak Finans'ta kapandi; kalan 65 sirket
+# "eksik: hasilat, net_kar, aktif_toplami" diye kaydedildi ve ozet
+# onlari "uretilemez, sira beklemiyorlar" diye listeledi. THYAO
+# oradaydi; verisi kaynakta TAM. Taklit GERCEK `cek` gibi davraniyor:
+# okunamayan istegi `OKUNAMAYAN`a yaziyor.
+def _ara11(kod, ceyrek=1, istemci=None, bugun=None):
+    if kod == "TDGYO":
+        return _tablo()
+    if kod == "KAPALI":
+        U.bilanco_ag.OKUNAMAYAN.append((f"{kod}/gelir", "kaynak kapandi"))
+    if kod == "YOKSAYFA":
+        U.bilanco_ag.OKUNAMAYAN.append((f"{kod}/gelir", "HTTP 404"))
+    return {}
+
+
+_ASIL11 = (U.sektordeki, U.bilanco_ag.ara_donem, U.bilanco_ag.ARA_SN,
+           U.nobet_bitisleri)
+try:
+    U.bilanco_ag.ARA_SN = 0
+    U.bilanco_ag.OKUNAMAYAN.clear()
+    U.nobet_bitisleri = lambda: {}
+    U.sektordeki = lambda s: [(k, {"unvan": k}) for k in
+                              ["TDGYO", "KAPALI", "YOKSAYFA", "BOSVERI"]]
+    U.bilanco_ag.ara_donem = _ara11
+    with contextlib.redirect_stdout(io.StringIO()):
+        _r11 = U.sektor_isle("Kurgu", "2026 3. çeyrek", 3, onceki=None)
+finally:
+    (U.sektordeki, U.bilanco_ag.ara_donem, U.bilanco_ag.ARA_SN,
+     U.nobet_bitisleri) = _ASIL11
+    U.bilanco_ag.OKUNAMAYAN.clear()
+
+_seb11 = dict((k, v) for k, v in _r11["atlanan"])
+dogru(_seb11.get("KAPALI", "").startswith(U.KAYNAK_VERMEDI),
+      "kaynak kapaliyken atlanan 'KAYNAK VERMEDI' -- 'eksik' DEGIL")
+dogru(_seb11.get("YOKSAYFA", "").startswith("kaynakta sayfa yok"),
+      "404 RET degil YOKLUK olarak etiketleniyor")
+dogru(_seb11.get("BOSVERI", "").startswith("eksik:"),
+      "okunamayan istek yoksa sebep hala 'eksik'")
+dogru(U.kaynak_yarida_kesti(_r11),
+      "kaynak sektorun ortasinda kesti -- olcut bunu goruyor")
+dogru(not U.kaynak_yarida_kesti(
+          {"atlanan": [["A", "kaynakta sayfa yok: HTTP 404"],
+                       ["B", "eksik: hasilat"]]}),
+      "yalnizca 404 ve eksik varsa sektor KESILMIS sayilmiyor "
+      "(yoksa siranin basinda kilitli kalirdi)")
+dogru(not U.kaynak_yarida_kesti(None), "bos girdide False")
+
 print("")
 print("=" * 30)
 print(f"GECTI={_gecti}  KALDI=0")
