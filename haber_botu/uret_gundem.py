@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from datetime import datetime, timedelta, timezone
 import pathlib
 import sys
 
@@ -54,6 +55,127 @@ HEDEF = _KOK.parent / "site" / "icerik" / "gundem.json"
 #: seciyor (bkz. onem.py) ve canli akis kendi sinirini kendi koyuyor.
 #: Burasi yalnizca "elimizde ne var" -- neyin gorunecegi ayri karar.
 SINIR = 120
+
+
+def baslik_kur(baslik: str, dil: str, cevir) -> tuple[str, bool]:
+    """Kaynak basligindan yayin basligi: (baslik, cevrildi).
+
+    TEK YOL: ana dongu de telafi adimi da bunu cagiriyor. Iki ayri
+    kurulum, veri basligini birinde yeniden kurup otekinde makine
+    cevirisine verirdi (asagidaki yorum: bu kalibi bozuyordu).
+
+    `cevir` metin -> metin; basarisizsa ORIJINALI dondurur
+    (`ceviri.Cevirmen.cevir` sozlesmesi). Baslik SADELESTIRILMIS
+    doner -- depoya yazilan bicim.
+    """
+    # VERI ACIKLAMASI BASLIGI CEVRILMEZ, YENIDEN KURULUR.
+    #
+    # Makine cevirisi bu kalibi bozuyordu -- olculdu:
+    #   "Italian Industrial Production MoM Actual -1.0% (Forecast 0.3%)"
+    #   -> "Italyan Sanayi Uretimi Gerceklesen Aylik % -1.0 (Tahmin %0.3"
+    # Sayilar Ingilizce bicimde kaliyor, yuzde isareti yer
+    # degistiriyor. Cozum sayilari CEVIRMEMEK: yalnizca gosterge
+    # ADI ceviriye giriyor, rakamlar bizim bicimimizle yaziliyor.
+    v = veri_basligi.coz(baslik)
+    if v:
+        ad, donem_eki = veri_basligi.ad_ayir(v.ad)
+        ad_tr = ad if dil == "tr" else cevir(ad)
+        tr = veri_basligi.turkce_baslik(v, ad_tr + donem_eki)
+        cevrildi = dil != "tr"
+    # TCMB zaten Turkce yayimliyor. Bu basligi ceviri motoruna vermek
+    # iki sekilde zarar verir: motor onu Ingilizce sanip metni bozar
+    # ("Kurul" -> "Board"), ve bosuna kota harcar.
+    elif dil == "tr":
+        tr, cevrildi = baslik, False
+    else:
+        tr = cevir(baslik)
+        cevrildi = tr.strip() != baslik.strip()
+    return bicim.baslik_sadelestir(tr), cevrildi
+
+
+#: Telafi penceresi. Akis kaynagi (FinancialJuice) saatte onlarca baslik
+#: uretiyor ve RSS penceresi kisa: ceviri bir kosuda dusen baslik
+#: sonraki kosuda cogu zaman ARTIK YOK. Uc gun, yayimlanan akisin
+#: okundugu sureyi kapsiyor.
+TELAFI_GUN = 3
+#: Kosu basina en cok bu kadar AG istegi. Onbellekte olan deneme ag
+#: istemiyor ve sayilmiyor.
+TELAFI_SINIR = 60
+
+
+def cevrilmemisleri_telafi(b, cevirmen, dil_haritasi: dict[str, str],
+                           gun: int = TELAFI_GUN,
+                           sinir: int = TELAFI_SINIR) -> int:
+    """Depoda kaynak dilinde KALMIS basliklari yeniden cevirir.
+
+    OLCULDU (2026-12-18): son 40 kosunun 6'sinda ceviri servisine hic
+    ulasilamadi ("0 ceviri", 95 baslik). Basliklar Ingilizce depolandi
+    ve hicbir adim onlara geri donmedi -- depoda dort gunde 122
+    FinancialJuice basligi Ingilizce duruyordu, mobil akisin ilk sayfasi
+    tamamen Ingilizceydi. Depo yazimi ayni basligi tekrar gorurse
+    guncelliyor, ama akis basligi bir sonraki kosuda RSS'ten cikmis
+    oluyor.
+
+    OLCUT METIN DEGIL, KURULUM: "basarisiz ceviriyle ne yazilirdi"
+    hesaplanip depodakiyle karsilastiriliyor (kimlik cevirici). Turkce
+    harf aramak Turkce harfsiz basliklari (BloombergHT, Ekonomist)
+    yanlis yakalardi; `baslik_tr == baslik_kaynak` ise sadelestirmenin
+    degistirdigi basliklari kacirirdi.
+
+    ILK BASARISIZLIKTA DURUR: servis dusukse her istek 25 sn zaman
+    asimi bekler; 60 deneme kosuyu 25 dakika uzatirdi. Ana dongude
+    basarisizlik olduysa hic baslamiyor.
+    """
+    if cevirmen.basarisiz:
+        print("  telafi: bu kosuda ceviri zaten basarisiz -- atlandi")
+        return 0
+    esik = (datetime.now(timezone.utc) - timedelta(days=gun)).isoformat()
+    satirlar = b.execute(
+        "SELECT adres, baslik_kaynak, baslik_tr, kurum, sayfa_veri"
+        " FROM haber WHERE ilk_gorulme >= ? ORDER BY ilk_gorulme DESC",
+        (esik,)).fetchall()
+    duzelen = ag = 0
+    for adres, kaynak, kayitli, kurum, yuk in satirlar:
+        # Bilinmeyen kurum DOKUNULMAZ: dili bilinmeyen bir basligi
+        # ceviriye vermek Turkceyi bozabilir (yukaridaki TCMB yorumu).
+        if not kaynak or dil_haritasi.get(kurum, "tr") == "tr":
+            continue
+        basarisiz_hali, _ = baslik_kur(kaynak, "en", lambda m: m)
+        if kayitli != basarisiz_hali:
+            continue
+        if ag >= sinir:
+            break
+        once = cevirmen.basarisiz
+        once_yeni = cevirmen.yeni_ceviri
+        yeni, cevrildi = baslik_kur(kaynak, "en", cevirmen.cevir)
+        if cevirmen.yeni_ceviri != once_yeni or cevirmen.basarisiz != once:
+            ag += 1
+        if cevirmen.basarisiz != once:
+            print("  telafi: servis yine basarisiz -- durdu")
+            break
+        if not cevrildi or yeni == kayitli:
+            continue
+        b.execute("UPDATE haber SET baslik_tr=? WHERE adres=?", (yeni, adres))
+        # Sayfasi olan haberin YUKUNDEKI baslik da ayni hatayi tasiyor.
+        if yuk:
+            try:
+                j = json.loads(yuk)
+            except ValueError:
+                j = None
+            if isinstance(j, dict) and j.get("baslik") == kayitli:
+                j["baslik"], j["cevrildi"] = yeni, True
+                b.execute("UPDATE haber SET sayfa_veri=? WHERE adres=?",
+                          (json.dumps(j, ensure_ascii=False), adres))
+        duzelen += 1
+    if duzelen or ag:
+        print(f"  telafi: {duzelen} kaynak dilinde kalmis baslik cevrildi"
+              f" ({ag} ag istegi)")
+    return duzelen
+
+
+def dil_haritasi() -> dict[str, str]:
+    """Kurum -> dil, besleme tablosundan (elle kopya yok)."""
+    return {t[1]: t[5] for t in besleme.BESLEMELER}
 
 
 def main() -> int:
@@ -179,19 +301,7 @@ def main() -> int:
         # degistiriyor. Cozum sayilari CEVIRMEMEK: yalnizca gosterge
         # ADI ceviriye giriyor, rakamlar bizim bicimimizle yaziliyor.
         v = veri_basligi.coz(h.baslik)
-        if v:
-            ad, donem_eki = veri_basligi.ad_ayir(v.ad)
-            ad_tr = ad if h.dil == "tr" else cevirmen.cevir(ad)
-            tr = veri_basligi.turkce_baslik(v, ad_tr + donem_eki)
-            cevrildi = h.dil != "tr"
-        # TCMB zaten Turkce yayimliyor. Bu basligi ceviri motoruna vermek
-        # iki sekilde zarar verir: motor onu Ingilizce sanip metni bozar
-        # ("Kurul" -> "Board"), ve bosuna kota harcar.
-        elif h.dil == "tr":
-            tr, cevrildi = h.baslik, False
-        else:
-            tr = cevirmen.cevir(h.baslik)
-            cevrildi = cevirmen.ceviri_yapildi(h.baslik, tr)
+        tr, cevrildi = baslik_kur(h.baslik, h.dil, cevirmen.cevir)
         # Baslik ORIJINALIYLE siniflandirilir, cevirisiyle degil: makine
         # cevirisi "policy rate"i "politika orani" yapabilir ve isaret
         # eslesmez. Kurum bilgisi yerli/yabanci baglam ayrimi icin.
@@ -234,7 +344,7 @@ def main() -> int:
             #
             # Kaynagin kendi basligi `baslik_kaynak`ta duruyor ve sayfada
             # kunyeyle birlikte gosteriliyor -- ne dedigi gizlenmiyor.
-            "baslik": bicim.baslik_sadelestir(tr),
+            "baslik": tr,
             "baslik_kaynak": h.baslik,
             # Kaynagin KENDI ozeti. Bunu toplayip sayfaya hic tasimiyorduk:
             # her haber sayfasinda o habere dair TEK ozgul icerik buydu ve
@@ -305,8 +415,10 @@ def main() -> int:
     with beyin.baglan() as b:
         with beyin.calisma_kaydi(b, "gundem") as ozet:
             yeni, tekrar = beyin.haber_yaz(b, kayitlar)
+            telafi = cevrilmemisleri_telafi(b, cevirmen, dil_haritasi())
+            cevirmen.kaydet()
             n_ceviri = beyin.ceviri_yaz(b, cevirmen.onbellek, "MyMemory")
-            ozet.update({"yeni": yeni, "tekrar": tekrar,
+            ozet.update({"yeni": yeni, "tekrar": tekrar, "telafi": telafi,
                          "yorumlanan": yorumlanan, "ceviri": n_ceviri})
     print(f"depo: {yeni} yeni haber, {tekrar} daha once gorulmus, "
           f"{n_ceviri} ceviri")
