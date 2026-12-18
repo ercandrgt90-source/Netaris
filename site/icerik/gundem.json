@@ -29,7 +29,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 16,
+  "yorumlanan": 17,
   "haberler": [
     {
       "baslik": "ECB ücret göstergesi 2027'de %2,7",
@@ -163,7 +163,7 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Bundesbank, Almanya'nın 2026'nın 4. çeyreğinde %0,4, 2027'nin 1. çeyreğinde %0,3 büyüyeceğini öngörüyor; bu büyümenin arkasında kamu harcamaları, artan ihracat ve özel yurt içi talebin toparlanması yatıyor",
+      "baslik": "Bundesbank, Almanya'nın 2026'nın 4. çeyreğinde %0,4, 2027'nin 1. çeyreğinde %0,3 büyüyeceğini öngörüyor; büyüme, kamu harcamaları, artan ihracat ve özel yurt içi talebin toparlanmasıyla destekleniyor",
       "baslik_kaynak": "Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand",
       "ozet": "",
       "cevrildi": true,
@@ -184,7 +184,7 @@
       "foto_atif": "Niels Johannes · CC-BY-SA-4.0"
     },
     {
-      "baslik": "Bundesbank: Almanya'nın ekonomik büyümesi dirençli; gelecek yıl %1,1 ve 2028'de %1,0 olacak",
+      "baslik": "Bundesbank: Almanya'nın ekonomik büyümesi dirençli görünüyor; gelecek yıl %1,1 ve 2028'de %1,0 olacak",
       "baslik_kaynak": "Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028",
       "ozet": "",
       "cevrildi": true,
@@ -293,7 +293,7 @@
       "foto_atif": "Oldgayracist · CC0"
     },
     {
-      "baslik": "ECB'den Rehn: Yüksek enerji fiyatlarının diğer fiyatlara ve ücretlere yansıdığına dair net bir işaret görmedik",
+      "baslik": "ECB'den Rehn: Yüksek enerji fiyatlarının diğer fiyatlara ve ücretlere yansıdığına dair net işaretler görülmedi",
       "baslik_kaynak": "ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.",
       "ozet": "",
       "cevrildi": true,
@@ -314,7 +314,7 @@
       "foto_atif": "YeraC · CC-BY-SA-4.0"
     },
     {
-      "baslik": "UBS Global Research, BoE'nin faiz oranlarını Şubat 2027'de 25 baz puan artırmasını bekliyor; önceki tahmin ise faiz oranlarının sabit kalacağı yönündeydi",
+      "baslik": "UBS Global Research, BoE'nin Şubat 2027'de faiz oranlarını 25 baz puan artırmasını bekliyor; önceki tahmin ise faiz oranlarının sabit kalacağı yönündeydi",
       "baslik_kaynak": "UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.",
       "ozet": "",
       "cevrildi": true,
@@ -1405,7 +1405,7 @@
       "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
-      "baslik": "FBI, Kuzey Kore'nin kripto para şirketlerinden çaldığı miktarın 8 milyar dolara yaklaşması üzerine TraderTraitor'ın kripto para şirketlerini hedef almak için sahte bir şirket kullandığını söylüyor",
+      "baslik": "FBI, Kuzey Kore'nin kripto para şirketlerinden çaldığı tutarın 8 milyar dolara yaklaşması üzerine TraderTraitor'ın kripto para şirketlerini hedef almak için sahte bir şirket kullandığını söylüyor",
       "baslik_kaynak": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
       "ozet": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
       "cevrildi": true,
@@ -1882,27 +1882,6 @@
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
-      "baslik": "Bakan Ersoy’dan turizmde 2027 hamlesi: 81 ile yeni yol haritası talimatı",
-      "baslik_kaynak": "Bakan Ersoy’dan turizmde 2027 hamlesi: 81 ile yeni yol haritası talimatı",
-      "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 81 ilin kültür ve turizm müdürüyle bir araya gelerek 2027 yılı hedeflerini açıkladı. Dünyanın en fazla turist ağırlayan dördüncü ülkesi olan Türkiye’nin uluslararası rekabetteki konumunu güçlendirmeyi hedeflediklerini belirten Ersoy, her şehir için ayrı bir turizm yol…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/sektorler/turizm/bakan-ersoydan-turizmde-2027-hamlesi-81-ile-yeni-yol-haritasi-talimati-haberi-851463",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Turizm",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/turizm-8-56f000e8.jpg",
-      "foto_atif": "Johann Jaritz · CC-BY-SA-4.0"
-    },
-    {
       "baslik": "Temizmama.com yeni fabrika yatırımıyla üretim gücünü artıracak",
       "baslik_kaynak": "Temizmama.com yeni fabrika yatırımıyla üretim gücünü artıracak",
       "ozet": "Temizmama.com’un arkasındaki üretim gücü Çağatay Pet Food, Manisa’nın Turgutlu ilçesinde 2027 yılının başında devreye almayı planladığı yeni fabrikasıyla yıllık üretim kapasitesini 30 bin tondan 90 bin tona çıkarmayı hedefliyor.",
@@ -2063,6 +2042,32 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/istihdam-ve-ucret-9-46336a81.jpg",
       "foto_atif": "namisito · CC-BY-SA-4.0"
+    },
+    {
+      "baslik": "Fransa Merkez Bankası büyüme tahminlerini düşürdü",
+      "baslik_kaynak": "Fransa Merkez Bankası büyüme tahminlerini düşürdü",
+      "ozet": "Fransa Merkez Bankası enerji maliyetleri, enflasyon ve hem kamu finansmanı belirsizliği hem de hayal kırıklığı yaratan 2026'daki seçimlerin ardından ülke ekonomisinin toparlanmasının güçleşmesi nedeniyle ekonomik büyüme tahminlerini aşağı yönlü revize etti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/fransa-merkez-bankasi-buyume-tahminlerini-dusurdu-3798233",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Para politikası",
+      "tarih": "2026-12-18",
+      "tarih_gorunur": "18 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
+      "kanallar": [
+        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
+        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
+        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
+        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
+      "foto_atif": "Tony Webster · CC-BY-2.0"
     },
     {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
@@ -2332,6 +2337,27 @@
       "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
     },
     {
+      "baslik": "Banka Faiz Oranı %4'te sabit tutuldu - Aralık 2026 Para Politikası Özeti ve Tutanakları",
+      "baslik_kaynak": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": false,
+      "bolge": "DUNYA",
+      "adres": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "kurum": "BoE",
+      "kurum_tam": "İngiltere Merkez Bankası",
+      "konu": "Para politikası",
+      "tarih": "2026-12-17",
+      "tarih_gorunur": "17 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "Merkez Bankası Başkanı ile Maliye Bakanı arasında TÜFE enflasyonu ile ilgili yazışma - Aralık 2026",
       "baslik_kaynak": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "ozet": "Exchange of letters between the Governor and the Chancellor",
@@ -2377,27 +2403,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
       "foto_atif": "Bernard Gagnon · CC-BY-SA-3.0"
-    },
-    {
-      "baslik": "Banka Faiz Oranı %4'te sabit tutuldu - Aralık 2026 Para Politikası Özeti ve Tutanakları",
-      "baslik_kaynak": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "kurum": "BoE",
-      "kurum_tam": "İngiltere Merkez Bankası",
-      "konu": "Para politikası",
-      "tarih": "2026-12-17",
-      "tarih_gorunur": "17 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
       "baslik": "Reel İhracat ve Reel İthalattaki Gelişmeler",
@@ -2596,7 +2601,7 @@
       "dil": "tr",
       "ticari": false,
       "bolge": "TR",
-      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/konut+fiyat+endeksi",
+      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler+/reel+sektor+istatistikleri/konut+fiyat+endeksi",
       "kurum": "TCMB",
       "kurum_tam": "Türkiye Cumhuriyet Merkez Bankası",
       "konu": "Enflasyon",
@@ -2606,8 +2611,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
-      "foto_atif": "KOMUnews · CC-BY-2.0"
+      "foto": "/statik/foto/enflasyon-7-87d51a9b.jpg",
+      "foto_atif": "safaritravelplus · CC0"
     },
     {
       "baslik": "SEC, Yatırım Danışmanı RTW'yi İhtilaflı Yönetim Kurulu Üyesi Seçimi Sırasında Tekrarlanan İntifa Hakkı Sahipliği Bildirim İhlalleriyle Suçluyor",
