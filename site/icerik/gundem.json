@@ -167,7 +167,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -177,8 +177,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
+      "foto_atif": "Norbert Nagel · CC-BY-SA-4.0"
     },
     {
       "baslik": "\"Tamamlayıcı Mevduat İmkanı Ana Şart ve Koşullarında\" Değişiklik",
@@ -188,7 +188,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -198,7 +198,7 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
+      "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
       "foto_atif": "Myotus · CC-BY-4.0"
     },
     {
@@ -263,6 +263,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/duzenleme-8-5e8a2716.jpg",
       "foto_atif": "Mrs Puff · CC-BY-SA-2.0"
+    },
+    {
+      "baslik": "Anthropic: Claude Fable 5.2 ve Claude Mythos 5.2'ye yapılan isteklerdeki yüksek hata oranları araştırılıyor. $ANT",
+      "baslik_kaynak": "Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT",
+      "ozet": "incident affects Claude.ai, Claude API (api.anthropic.com), Claude Code and Claude Cowork - Status Page.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9900954/Anthropic-Investigating-elevated-errors-on-requests-to-Claude-Fable-52-and-Claude-Mythos-52-ANT.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-18",
+      "tarih_gorunur": "18 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
+      "foto_atif": "DXR · CC-BY-SA-4.0"
     },
     {
       "baslik": "Kripto Korku ve Açgözlülük Endeksi: 10/100 = Aşırı Korku",
@@ -1534,27 +1555,6 @@
       "foto_atif": "ArticCynda · CC-BY-SA-4.0"
     },
     {
-      "baslik": "BoJ Başkanı Ueda: Politika değişikliğimizin hemen ardından döviz kuru hareketleri hakkında yorum yok",
-      "baslik_kaynak": "BoJ's Governor Ueda: No comment on FX moves right after our policy change.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9900340/BoJs-Governor-Ueda-No-comment-on-FX-moves-right-after-our-policy-change.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Para politikası",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
-      "foto_atif": "Innotata · CC-BY-SA-3.0"
-    },
-    {
       "baslik": "Standard Chartered, kripto satışlarına rağmen Arbitrum için yükseliş yönündeki görüşünü koruyor",
       "baslik_kaynak": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
       "ozet": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
@@ -2042,6 +2042,27 @@
       "foto_atif": "Malcolm Neal · CC-BY-SA-2.0"
     },
     {
+      "baslik": "Fitch, Vestel'in kredi notunu yükseltti",
+      "baslik_kaynak": "Fitch, Vestel'in kredi notunu yükseltti",
+      "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, Eurobond takas sürecinin tamamlanmasının ardından Vestel'in uzun vadeli kredi notlarını CCC seviyesine çıkardı. Kuruluş, şirketin 2035 vadeli Eurobond tahvillerinin notunda da yukarı yönlü revizyona gitti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/fitch-vestelin-kredi-notunu-yukseltti-haberi-851508",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Bankacılık",
+      "tarih": "2026-12-18",
+      "tarih_gorunur": "18 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC-BY-SA-4.0"
+    },
+    {
       "baslik": "ABD'de cari açık beklentileri aştı: Üçüncü çeyrekte yüzde 39 arttı",
       "baslik_kaynak": "ABD'de cari açık beklentileri aştı: Üçüncü çeyrekte yüzde 39 arttı",
       "ozet": "ABD'de cari işlemler açığı, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 39 artışla 361,4 milyar dolara ulaştı. Piyasa beklentilerinin üzerinde gerçekleşen cari açıktaki yükselişte mal ticaretindeki açığın büyümesi belirleyici oldu.",
@@ -2165,27 +2186,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
       "foto_atif": "Myotus · CC-BY-4.0"
-    },
-    {
-      "baslik": "Fitch, Vestel’in kredi notunu yükseltti",
-      "baslik_kaynak": "Fitch, Vestel’in kredi notunu yükseltti",
-      "ozet": "Fitch, Eurobond takasının tamamlanmasının ardından Vestel’in uzun vadeli yerel ve yabancı para cinsinden kredi notlarını CCC seviyesine yükseltti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Bankacılık",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
-      "foto_atif": "Dietmar Rabich · CC-BY-SA-4.0"
     },
     {
       "baslik": "Meloni hükümeti bankalara vergi artışından vazgeçti, finans kesimine yeni formül geldi",
@@ -2555,7 +2555,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "adres": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Dış ticaret",
@@ -2576,7 +2576,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2586,8 +2586,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC-BY-SA-4.0"
+      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
+      "foto_atif": "Kidfly182 · CC-BY-4.0"
     },
     {
       "baslik": "Konut kredilerini gerçek hayata, hayatın tamamına uyarlamak",
