@@ -29,8 +29,34 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 10,
+  "yorumlanan": 11,
   "haberler": [
+    {
+      "baslik": "Merkez Bankası 2027 yol haritasını açıkladı. TL mevduat, kredi ve döviz politikası belli oldu",
+      "baslik_kaynak": "Merkez Bankası 2027 yol haritasını açıkladı! TL mevduat, kredi ve döviz politikası belli oldu",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), 2027 yılında izleyeceği para politikasını açıkladı. Türk lirası mevduatı önceliklendiren politikaların sürdürüleceği, kredi büyüme sınırlarının yıl içinde gözden geçirileceği bildirildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.cnnturk.com/ekonomi/merkez-bankasi-2027-yol-haritasini-acikladi-tl-mevduat-kredi-ve-doviz-politikasi-belli-oldu-3509052",
+      "kurum": "CNN Türk",
+      "kurum_tam": "CNN Türk",
+      "konu": "Para politikası",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
+      "kanallar": [
+        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
+        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
+        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
+        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
+      "foto_atif": "DestinationFearFan · CC-BY-SA-4.0"
+    },
     {
       "baslik": "Yeni dönem başladı: Taksicilere vergi kolaylığı",
       "baslik_kaynak": "Yeni dönem başladı: Taksicilere vergi kolaylığı",
@@ -347,7 +373,7 @@
       "foto_atif": "HdeK · CC-BY-SA-3.0"
     },
     {
-      "baslik": "Ooredoo, ABD'nin gelişmiş yapay zekâ çiplerine yönelik yeni kısıtlamalarının ardından Endonezya'da bir grup veri merkezini satın alma görüşmelerine ara verdi - The Information",
+      "baslik": "Ooredoo, ABD'nin gelişmiş yapay zekâ çiplerine yönelik yeni kısıtlamaları sonrasında Endonezya'daki bir grup veri merkezini satın alma görüşmelerine ara verdi - The Information",
       "baslik_kaynak": "Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips - The Information",
       "ozet": "",
       "cevrildi": true,
@@ -389,7 +415,7 @@
       "foto_atif": "Larry D. Moore · CC-BY-4.0"
     },
     {
-      "baslik": "Hyperscale Data'nın Alliance Cloud Services'ı, Michigan, Dowagiac'taki yapay zekâ veri merkezini tamamlamak için belediyeden onay aldı",
+      "baslik": "Hyperscale Data'nın Alliance Cloud Services birimi, Michigan eyaletinin Dowagiac kentindeki yapay zekâ veri merkezini tamamlamak için belediyeden onay aldı",
       "baslik_kaynak": "Hyperscale data's alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center",
       "ozet": "",
       "cevrildi": true,
@@ -2202,27 +2228,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
       "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "HASAT 2026 Büyük Final ve Gala Programı düzenlendi",
-      "baslik_kaynak": "HASAT 2026 Büyük Final ve Gala Programı düzenlendi",
-      "ozet": "\"Türkiye'nin Teknoloji Hasadı\" temasıyla gerçekleştirilen, girişimleri yatırımcılarla, kurumlarla ve ekosistem paydaşlarıyla buluşturan HASAT 2026'nın Büyük Final ve Gala Programı yapıldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/hasat-2026-buyuk-final-ve-gala-programi-duzenlendi/4164026",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Tarım ve gıda",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/tarim-ve-gida-8-40e6368c.jpg",
-      "foto_atif": "Dreamy Pixel · CC-BY-4.0"
     },
     {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
