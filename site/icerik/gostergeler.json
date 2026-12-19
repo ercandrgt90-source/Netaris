@@ -36,6 +36,18 @@
       "bayat": false
     },
     {
+      "kod": "DCOILBRENTEU",
+      "ad": "BRENT",
+      "deger": "83,33",
+      "fark": "-%1,13",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
+      "birim": "USD/varil",
+      "gun": 3,
+      "bayat": true,
+      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+    },
+    {
       "kod": "DFF",
       "ad": "FED",
       "deger": "%4,14",
@@ -93,6 +105,23 @@
     }
   ],
   "gruplar": [
+    {
+      "baslik": "Emtia",
+      "kalemler": [
+        {
+          "kod": "DCOILBRENTEU",
+          "ad": "Brent",
+          "deger": "83,33",
+          "fark": "-%1,13",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
+          "birim": "USD/varil",
+          "gun": 3,
+          "bayat": true,
+          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+        }
+      ]
+    },
     {
       "baslik": "Faiz",
       "kalemler": [
