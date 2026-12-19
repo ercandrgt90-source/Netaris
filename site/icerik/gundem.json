@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 39,
+  "yorumlanan": 40,
   "haberler": [
     {
       "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) sayılı Kuralları İptal Ediyor",
@@ -50,6 +50,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/duzenleme-7-7da0b0d6.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
+    },
+    {
+      "baslik": "ABD Dışişleri Bakanlığı Sözcüsü: 4 ülkeye 7,775 milyar dolar değerinde 13 silah satışını Kongre'ye bildirmek için yetkiler kullanıldı",
+      "baslik_kaynak": "US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9901688/US-State-Department-spokesman-used-powers-to-notify-Congress-of-13-arms-sales-cases-to-4-nations-worth-7775-billion.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
     },
     {
       "baslik": "FAA yetkilileri özel olarak Alaska'yı bazı hava trafiği sorumluluklarını üstlenmeye çağırıyor - NYT",
@@ -120,7 +146,7 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
-      "baslik": "Güney Kore Devlet Başkanı Lee, Trump'tan nükleer enerjili denizaltılar ve nükleer enerji konusunda ilerleme talep etti: Güney Koreli yetkili",
+      "baslik": "Güney Kore Devlet Başkanı Lee, Trump'tan nükleer enerjili denizaltılar ve nükleer enerji konusunda ilerleme kaydetmesini istedi: Güney Koreli yetkili",
       "baslik_kaynak": "Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official",
       "ozet": "",
       "cevrildi": true,
@@ -2261,27 +2287,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-14-d727b7f7.jpg",
       "foto_atif": "Quintin Soloviev · CC BY 4.0"
-    },
-    {
-      "baslik": "ABD Ticaret Bakanlığı, Çin'in Alprotek Technology, BAE'nin Phoenix Aviation ve Japon, Güney Koreli, Tayvanlı firmalar da dâhil olmak üzere 47 kuruluşu cuma günü ticaret kara listesine ekleyecek - Kaynak",
-      "baslik_kaynak": "US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9901089/US-Commerce-Department-to-add-47-entities-to-trade-blacklist-Friday-including-Chinas-Alprotek-Technology-UAEs-Phoenix-Aviation-and-Japanese-South-Korean-Taiwanese-firms---Source.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "\"Sürekli yalan söylüyor\": Witkoff ve Justin Sun, World Liberty'nin 1 USD değerindeki sabit kripto parası konusunda tartışmaya devam ediyor",
