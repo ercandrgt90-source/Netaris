@@ -51,6 +51,32 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
+      "baslik": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
+      "baslik_kaynak": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9901886/Iran-blocks-vessel-traffic-in-Strait-of-Hormuz-until-Sunday-morning-due-to-high-winds-and-rough-seas-state-media.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
+    {
       "baslik": "Romanya Savunma Bakanlığı: F-16 pilotu ulusal hava sahasını ihlal eden İHA'yı düşürdü",
       "baslik_kaynak": "Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace",
       "ozet": "",
@@ -1612,6 +1638,32 @@
       "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
     },
     {
+      "baslik": "2027'de ziyaret edilecek en iyi 100 gastronomi şehri belli oldu: Türkiye'den 4 kent listede, biri ilk 3'te",
+      "baslik_kaynak": "2027'de ziyaret edilecek en iyi 100 gastronomi şehri belli oldu: Türkiye'den 4 kent listede, biri ilk 3'te",
+      "ozet": "Dünyaca ünlü gastronomi rehberi TasteAtlas, 2027 yılında lezzet tutkunlarının ziyaret edebileceği dünyanın en iyi 100 gastronomi şehrini sıraladı. Türkiye'den dört kentin yer aldığı listede bir Türk şehri, İtalya'nın dünyaca ünlü gastronomi merkezleri Roma ve Napoli'yi geride bıraktı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/foto-galeri/yasam/2027de-ziyaret-edilecek-en-iyi-100-gastronomi-sehri-belli-oldu-turkiyeden-4-kent-listede-biri-ilk-3te-galeri-851573",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Enerji",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
+      "foto_atif": "Colin Stepney · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Gümüş fiyatları 2027'de ne kadar olacak? 10 finans kuruluşundan dikkat çeken tahminler",
       "baslik_kaynak": "Gümüş fiyatları 2027'de ne kadar olacak? 10 finans kuruluşundan dikkat çeken tahminler",
       "ozet": "Küresel bankalar ve finans kuruluşlarının 2027 yılına ilişkin gümüş fiyatı tahminleri belli oldu. Bloomberg'in derlediği verilere göre yıl sonu beklentileri 33,80 dolar ile 65,75 dolar arasında değişiyor.",
@@ -1735,30 +1787,25 @@
       "foto_atif": "Joyofmuseums · CC BY-SA 4.0"
     },
     {
-      "baslik": "Bakan Güler'den bedelli askerlik ücreti açıklaması: Asteğmen maaşının 8 katı",
-      "baslik_kaynak": "Bakan Güler'den bedelli askerlik ücreti açıklaması: Asteğmen maaşının 8 katı",
-      "ozet": "Milli Savunma Bakanı Yaşar Güler, bedelli askerlik ücretinin yüksek bulunmasına ilişkin açıklamalarda bulundu. Ücretin kanun gereği asteğmen maaşının 8 katı esas alınarak belirlendiğini söyleyen Güler, uygulamanın ihtiyaç duyan bilim insanları ve iş insanları için çıkarıldığını belirtti.",
+      "baslik": "Japonya, Çin tehdidine karşı nükleer enerjili denizaltıyı değerlendiriyor",
+      "baslik_kaynak": "Japonya, Çin tehdidine karşı nükleer enerjili denizaltıyı değerlendiriyor",
+      "ozet": "Tokyo yönetimi, 2022'den bu yana ilk kez güncellediği Ulusal Güvenlik Stratejisi'nde Çin'in askeri faaliyetlerini ülkenin barış ve güvenliği açısından 'en büyük stratejik tehdit' olarak tanımladı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/gundem/bakan-gulerden-bedelli-askerlik-ucreti-aciklamasi-astegmen-maasinin-8-kati-haberi-851561",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "İstihdam ve ücret",
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/japonya-cin-tehdidine-karsi-nukleer-enerjili-denizaltiyi-degerlendiriyor-haberi-938616",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Enerji",
       "tarih": "2026-12-19",
       "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-9-3b6311d7.jpg",
-      "foto_atif": "YeraC · CC BY-SA 4.0"
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-13-2cf47f9f.jpg",
+      "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
       "baslik": "Ryanair, ilk Boeing 737 MAX 10'u ocakta teslim almayı bekliyor",
@@ -1782,30 +1829,30 @@
       "foto_atif": "Innotata · CC BY-SA 3.0"
     },
     {
-      "baslik": "BYD ile Jaguar Land Rover arasında tasarım savaşı: Ti7 için İngiliz mahkemesinde dava",
-      "baslik_kaynak": "BYD ile Jaguar Land Rover arasında tasarım savaşı: Ti7 için İngiliz mahkemesinde dava",
-      "ozet": "Çinli otomobil üreticisi BYD, Fang Cheng Bao Ti7 SUV modelinin Avrupa'da satışını engelleyen fikri mülkiyet anlaşmazlığında Jaguar Land Rover'a karşı hukuki mücadele başlattı. Şirket, Defender modeline ait tasarım haklarının geçersiz kılınması için İngiltere'de mahkemeye başvurdu.",
+      "baslik": "Enerji tesislerine yeni saldırılar",
+      "baslik_kaynak": "Enerji tesislerine yeni saldırılar",
+      "ozet": "Yemen'deki İran destekli Husiler, cumartesi günü yaptıkları açıklamada Suudi Arabistan'ın güneybatısındaki Cizan bölgesinde yer alan üç elektrik santralini hedef aldıklarını duyurdu.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.ekonomim.com/sektorler/otomotiv/byd-ile-jaguar-land-rover-arasinda-tasarim-savasi-ti7-icin-ingiliz-mahkemesinde-dava-haberi-938599",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
+      "adres": "https://www.bloomberght.com/enerji-tesislerine-yeni-saldirilar-3798320",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Enerji",
       "tarih": "2026-12-19",
       "tarih_gorunur": "19 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
       "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
+      "foto": "/statik/foto/enerji-12-87d7f650.jpg",
+      "foto_atif": "AliAbuRas · CC BY-SA 4.0"
     },
     {
       "baslik": "Trump'ın Fed yetkilisi Cook'a baskısı bitmiyor",
@@ -1858,32 +1905,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
       "foto_atif": "Huhu Uet · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "BIST endekslerinde 2027 ilk çeyrek değişiklikleri belli oldu",
-      "baslik_kaynak": "BIST endekslerinde 2027 ilk çeyrek değişiklikleri belli oldu",
-      "ozet": "Borsa İstanbul'un 1 Ocak 2027 – 31 Mart 2027 dönemi için açıkladığı endeks değişikliklerine göre, BIST 30 Endeksi'ne Türkiye Halk Bankası dahil edilirken Astor Enerji endeksten çıkarıldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.bloomberght.com/bist-endekslerinde-2027-ilk-ceyrek-degisiklikleri-belli-oldu-3798308",
-      "kurum": "BloombergHT",
-      "kurum_tam": "Bloomberg HT",
-      "konu": "Borsa",
-      "tarih": "2026-12-19",
-      "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
-      "kanallar": [
-        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
-        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
-        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
-        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Yapay zeka saldırıları endişesi: Mevcut şifreleme risk altında mı?",
@@ -2419,27 +2440,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-12-22856bbd.jpg",
       "foto_atif": "Diliff · CC BY-SA 3.0"
-    },
-    {
-      "baslik": "Brent ham petrol vadeli işlemleri varil başına 36 sent (%0,4) artışla 90,02 $'dan kapandı",
-      "baslik_kaynak": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9901200/Brent-crude-futures-settle-at-9002bbl-up-36-cents-04.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enerji",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-14-d727b7f7.jpg",
-      "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
