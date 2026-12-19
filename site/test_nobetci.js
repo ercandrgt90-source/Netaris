@@ -604,6 +604,79 @@ async function kos() {
   await bilancoNobeti(penv);
   esit(cagrilar.length, 1, "iz okunamazsa tetikliyor");
 
+  /* HABER NOBETCISI DE KOSAN KOSUNUN USTUNE TETIKLEMIYOR.
+   * Olculdu (2026-12-19): 10:10 tetiginin kosusu 10:22'de bitti, 10:20
+   * bakisi eski damgayi gorup ikinci tetigi gonderdi. Ayni olcut,
+   * kendi tavaniyla (`otomasyon.yml` timeout-minutes). */
+  const HTAVAN = vm.runInContext("HABER_KOSU_TAVANI_SAAT", ortam);
+  const oyml = fs.readFileSync(
+    path.join(__dirname, "..", ".github", "workflows", "otomasyon.yml"),
+    "utf8");
+  const odk = [...oyml.matchAll(/timeout-minutes:\s*(\d+)/g)]
+    .map((m) => Number(m[1]));
+  esit(odk.length > 0 && HTAVAN === Math.max(...odk) / 60, true,
+       "haber kosu tavani otomasyon.yml timeout-minutes ile AYNI ("
+       + HTAVAN + " saat, yml " + odk.join(",") + " dk)");
+  /* Iz: karar adina gore son kabul edilen tetik. Suzgecler SQL'den ve
+     baglanan parametreden okunuyor -- karar suzulmezse bilanco tetigi
+     haberi engeller ve asagidaki sinama kizarir. */
+  function haberIzliDB(izler) {
+    const db = sahteDB(false);
+    const asil = db.prepare.bind(db);
+    db.prepare = (sql) => {
+      const h = asil(sql);
+      if (sql.startsWith("SELECT an FROM nobet_izi")) {
+        let par = [];
+        h.bind = (...p) => { par = p; return h; };
+        h.all = () => {
+          db.sorgular.push({ sql, par });
+          const kararli = /karar = \?/.test(sql);
+          const yanitli = /yanit BETWEEN 200 AND 299/.test(sql);
+          const uyan = izler
+            .filter((z) => !kararli || z.karar === par[0])
+            .filter((z) => !yanitli || (z.yanit >= 200 && z.yanit < 300))
+            .sort((x, y) => y.dk - x.dk).reverse();
+          return Promise.resolve({ results: uyan.slice(0, 1).map((z) => ({
+            an: new Date(Date.now() - z.dk * 60000).toISOString() })) });
+        };
+      }
+      return h;
+    };
+    return db;
+  }
+  async function haberIzliKos(yasSaat, izler) {
+    cagrilar = [];
+    const env = ortamKur(yasSaat, "j");
+    env.DB = haberIzliDB(izler);
+    await nobetci(env);
+    return { cagrilar: cagrilar.slice(), kararlar: kararlar(env.DB) };
+  }
+  /* Olculen olayin aynisi: damga 0,78 saat once, tetik 10 dk once. */
+  r = await haberIzliKos(0.78, [{ karar: "tetiklendi", yanit: 204, dk: 10 }]);
+  esit(r.cagrilar.length, 0, "haber: 10 dk once tetiklenen kosu suruyor, TETIK YOK");
+  esit(r.kararlar[0], "kosuyor", "haber: izde kosuyor yaziyor");
+  /* Tavan doldu, damga ilerlemedi: yeniden tetik DOGRU. */
+  r = await haberIzliKos(2, [{ karar: "tetiklendi", yanit: 204,
+                               dk: HTAVAN * 60 + 1 }]);
+  esit(r.cagrilar.length, 1, "haber: tavan dolduysa YENIDEN tetikliyor");
+  /* Damga tetikten sonra ilerlediyse eski tetik engel degil. */
+  r = await haberIzliKos(0.7, [{ karar: "tetiklendi", yanit: 204, dk: 43 }]);
+  esit(r.cagrilar.length, 1, "haber: damga tetikten yeniyse ENGELLEMIYOR");
+  /* Reddedilen tetik ve BILANCO tetigi haber kosusu dogurmaz. */
+  r = await haberIzliKos(0.78, [{ karar: "tetiklendi", yanit: 403, dk: 10 }]);
+  esit(r.cagrilar.length, 1, "haber: REDDEDILEN tetik engel sayilmiyor");
+  r = await haberIzliKos(0.78, [{ karar: "bilanco_tetiklendi", yanit: 204,
+                                  dk: 10 }]);
+  esit(r.cagrilar.length, 1, "haber: BILANCO tetigi haber kosusunu engellemiyor");
+  /* Saf fonksiyon, esikten bagimsiz. */
+  const hs = Date.now();
+  esit(ortam.kosuSuruyor(hs - 20 * 60000, 0.1, hs, HTAVAN), false,
+       "kosuSuruyor: damga tetikten sonra -> bitti");
+  esit(ortam.kosuSuruyor(hs - 20 * 60000, 1, hs, HTAVAN), true,
+       "kosuSuruyor: damga tetikten once -> suruyor");
+  esit(ortam.kosuSuruyor(hs - (HTAVAN * 60 + 1) * 60000, 5, hs, HTAVAN), false,
+       "kosuSuruyor: tavan dolunca -> suruyor sayilmiyor");
+
   /* BILINMIYOR ILE BAYAT AYNI SEY DEGIL. Alan hic yoksa (eski
      `istatistik.json`, bozuk defter) tetik YOK -- yoksa her on
      dakikada bir bosuna kosu baslardi. */

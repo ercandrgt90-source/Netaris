@@ -2327,6 +2327,11 @@ const NOBET_ESIK_SAAT = 0.6;
 
 const NOBET_DEPO = "ercandrgt90-source/Netaris";
 
+/*: Haber kosusunun tavani: `otomasyon.yml` `timeout-minutes` (45) ile
+ *  AYNI; sinama ikisini karsilastiriyor. Tavan dolup damga hala
+ *  ilerlemediyse kosu dogmadi ya da oldu -- yeniden tetiklemek dogru. */
+const HABER_KOSU_TAVANI_SAAT = 45 / 60;
+
 async function icerikYasiSaat(env) {
   /* SITENIN SON KURULMA ANI -- en yeni haberin tarihi DEGIL.
    *
@@ -2418,6 +2423,9 @@ async function nobetIziOku(env, adet) {
 
 async function nobetciDurum(env) {
   const yas = await icerikYasiSaat(env);
+  const haberKosuyor = yas !== null
+    && kosuSuruyor(await sonTetik(env, "tetiklendi"), yas, Date.now(),
+                   HABER_KOSU_TAVANI_SAAT);
   const bd = await bilancoDurumu(env);
   const kosuyor = bd !== null
     && bilancoKosuyor(await sonBilancoTetigi(env), bd.yas, Date.now());
@@ -2428,8 +2436,9 @@ async function nobetciDurum(env) {
     jeton_kurulu: Boolean(env.GITHUB_TETIK_JETONU),
     icerik_yasi_saat: yas === null ? null : Number(yas.toFixed(2)),
     esik_saat: NOBET_ESIK_SAAT,
+    kosu_suruyor: haberKosuyor,
     tetikler: Boolean(env.GITHUB_TETIK_JETONU) && yas !== null
-              && yas >= NOBET_ESIK_SAAT,
+              && !haberKosuyor && yas >= NOBET_ESIK_SAAT,
     /* BILANCO KOPRUSU AYNI UCTAN GORUNUYOR.
        `nobet_denetimi.py` jetonu zaten ORTAK tetik uzerinden
        deniyor (ikisi ayni jetonu kullaniyor), ama "bilanco koprusu
@@ -2463,6 +2472,17 @@ async function nobetci(env) {
   }
   if (yas < NOBET_ESIK_SAAT) {              /* taze -- karisma */
     await nobetIziYaz(env, yas, "taze");
+    return;
+  }
+  /* KOSAN KOSUNUN USTUNE TETIK YOK -- bilanco koprusundeki kusurun
+     aynisi burada da vardi. Olculdu (2026-12-19): 10:10'da tetiklenen
+     kosu 10:22'de bitti, ama 10:20 bakisi eski damgayi gordu ve
+     ikinci tetigi gonderdi; kuyruktaki ikinci kosu 10:22-10:34
+     arasinda bosuna kostu. Ayni gece dort cift daha. Kaynak butcesi
+     paylasimli oldugu icin bu bedava degil. */
+  if (kosuSuruyor(await sonTetik(env, "tetiklendi"), yas, Date.now(),
+                  HABER_KOSU_TAVANI_SAAT)) {
+    await nobetIziYaz(env, yas, "kosuyor");
     return;
   }
 
@@ -2600,12 +2620,14 @@ function bilancoEsigi(acik) {
 const BILANCO_KOSU_TAVANI_SAAT = 330 / 60;
 
 
-async function sonBilancoTetigi(env) {
+/* Izdeki, verilen karar adiyla KABUL EDILMIS (2xx) son tetigin ani. */
+async function sonTetik(env, karar) {
   if (!env || !env.DB) return null;
   try {
     const r = await env.DB.prepare(
-      "SELECT an FROM nobet_izi WHERE karar = 'bilanco_tetiklendi'"
-      + " AND yanit BETWEEN 200 AND 299 ORDER BY an DESC LIMIT 1").all();
+      "SELECT an FROM nobet_izi WHERE karar = ?"
+      + " AND yanit BETWEEN 200 AND 299 ORDER BY an DESC LIMIT 1")
+      .bind(karar).all();
     const satir = r && r.results && r.results[0];
     const t = satir ? Date.parse(satir.an) : NaN;
     return Number.isNaN(t) ? null : t;
@@ -2615,11 +2637,23 @@ async function sonBilancoTetigi(env) {
 }
 
 
-function bilancoKosuyor(sonTetik, bakisYasSaat, simdi) {
-  if (sonTetik === null) return false;
-  const bakis = simdi - bakisYasSaat * 3600000;
-  return sonTetik > bakis
-         && (simdi - sonTetik) < BILANCO_KOSU_TAVANI_SAAT * 3600000;
+function sonBilancoTetigi(env) {
+  return sonTetik(env, "bilanco_tetiklendi");
+}
+
+
+/* Ortak olcut: kabul edilen son tetik yayin damgasindan YENIYSE ve
+   tavan dolmadiysa o tetigin kosusu suruyor (ya da kuyrukta). */
+function kosuSuruyor(tetikAni, yasSaat, simdi, tavanSaat) {
+  if (tetikAni === null) return false;
+  const damga = simdi - yasSaat * 3600000;
+  return tetikAni > damga && (simdi - tetikAni) < tavanSaat * 3600000;
+}
+
+
+function bilancoKosuyor(tetikAni, bakisYasSaat, simdi) {
+  return kosuSuruyor(tetikAni, bakisYasSaat, simdi,
+                     BILANCO_KOSU_TAVANI_SAAT);
 }
 
 
