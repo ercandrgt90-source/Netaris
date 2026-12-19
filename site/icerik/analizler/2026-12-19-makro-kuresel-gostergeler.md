@@ -16,7 +16,7 @@ grafik: 3,89;3,89;3,89;3,89;3,89;3,89;4,14;4,14;4,14;4,14;4,14;4,14;4,14;4,14
 grafik_kod: ABD efektif fed fonu oranı
 grafik_birim: %
 kaynaklar: FRED
-sayimlar: 1|yorumlanan gösterge;14|gözlem noktası;14|işlem günü penceresi;7|panelde izlenen seri
+sayimlar: 2|yorumlanan gösterge;28|gözlem noktası;14|işlem günü penceresi;7|panelde izlenen seri
 ---
 
 ## Göstergeler
@@ -24,6 +24,7 @@ sayimlar: 1|yorumlanan gösterge;14|gözlem noktası;14|işlem günü penceresi;
 | Gösterge | Son değer | Tarih | Dönem değişimi |
 |---|---|---|---|
 | ABD efektif fed fonu oranı | %4,14 | 17 Aralık 2026 | 25 baz puan yükseldi |
+| ABD 2 yıllık tahvil getirisi | %4,81 | 17 Aralık 2026 | 7 baz puan yükseldi |
 
 Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi tarihini taşır. Dönem değişimi, yukarıdaki pencerenin ilk gözlemine göre hesaplanmıştır.
 
@@ -43,4 +44,4 @@ Bu kanallar yapısal ilişkilerdir, öngörü değildir. Etkinin ne zaman ve ne 
 
 ## Veri kaynağı ve yöntem
 
-Veriler FRED (St. Louis Fed) üzerinden alınmıştır. Seriler kamuya açıktır ve ticari kullanıma izin verir. Bu sayfadaki bütün değişim, yüzde ve baz puan hesapları ham serilerden tarafımızca yapılmıştır. Bu yayında çekilemeyen göstergeler: DCOILBRENTEU: veri çekilemedi, DGS2: veri çekilemedi, DGS10: veri çekilemedi.
+Veriler FRED (St. Louis Fed) üzerinden alınmıştır. Seriler kamuya açıktır ve ticari kullanıma izin verir. Bu sayfadaki bütün değişim, yüzde ve baz puan hesapları ham serilerden tarafımızca yapılmıştır. Bu yayında çekilemeyen göstergeler: DCOILBRENTEU: veri çekilemedi, DGS10: veri çekilemedi.
