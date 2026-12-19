@@ -1300,7 +1300,7 @@
     "borc_ozkaynak": -0.10315316781100517
    },
    "RGYAS": {
-    "net_marj": 110.41971183963248,
+    "net_marj": 109.41444237533624,
     "roe": 2.9649731705812763,
     "borc_ozkaynak": 0.14665627505621
    },
@@ -1427,28 +1427,16 @@
     "eksik: hasilat"
    ],
    [
-    "RGYAS",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
-    "RYGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
-    "SEGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
-   ],
-   [
     "SNGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "SRVGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "SURGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
    ],
    [
     "SVGYO",
@@ -1592,7 +1580,10 @@
    "OZKGY",
    "PAGYO",
    "PEKGY",
-   "PSGYO"
+   "PSGYO",
+   "RGYAS",
+   "RYGYO",
+   "SEGYO"
   ],
   "mali": {
    "MRGYO": 3

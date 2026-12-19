@@ -1,6 +1,6 @@
 {
  "kod": "RGYAS",
- "cekildi": "2026-11-24T18:22:19Z",
+ "cekildi": "2026-12-19T01:26:47Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -10,13 +10,13 @@
    "son_bitis": "2026-09-30"
   },
   "gelir": {
-   "Revenue": 4789000000.0,
+   "Revenue": 4833000000.0,
    "Net Income": 5288000000.0,
    "Net Cash (Debt)": -26156000000.0,
    "Operating Cash Flow": 4124000000.0
   },
   "gelir_onceki": {
-   "Revenue": 4036000000.0,
+   "Revenue": 4292000000.0,
    "Net Income": 11593000000.0,
    "Net Cash (Debt)": -24672000000.0,
    "Operating Cash Flow": 3402000000.0
@@ -33,7 +33,7 @@
    ]
   },
   "gelir_g1": {
-   "Revenue": 4923000000.0,
+   "Revenue": 5046000000.0,
    "Net Income": 4736000000.0,
    "Net Cash (Debt)": -25674000000.0,
    "Operating Cash Flow": 1586000000.0
