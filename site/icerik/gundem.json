@@ -1158,10 +1158,10 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "Bitcoin'in \"Waystone\" kuantum planı Tripwire'ı devre dışı bırakıyor, eski BTC cüzdanlarında 92 milyon dolar hareket ediyor ve daha fazlası",
+      "baslik": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
       "baslik_kaynak": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
       "ozet": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
