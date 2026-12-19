@@ -27,7 +27,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 50,
+  "yorumlanan": 51,
   "haberler": [
     {
       "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) sayılı Kuralları İptal Ediyor",
@@ -51,10 +51,36 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
-      "baslik": "İran, şiddetli rüzgârlar ve fırtınalı deniz koşulları nedeniyle Hürmüz Boğazı'ndaki gemi trafiğini pazar sabahına kadar durdurdu: Devlet medyası",
+      "baslik": "Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina: AP",
+      "baslik_kaynak": "Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina: AP",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9901905/Scores-wounded-killed-in-Bangladesh-security-forces-clash-with-supporters-of-ex-leader-Hasina-AP.aspx",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
+      "foto_atif": "usepagov · PDM"
+    },
+    {
+      "baslik": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
       "baslik_kaynak": "Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1741,31 +1767,6 @@
       "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC BY-SA 4.0"
     },
     {
-      "baslik": "MasterChef şampiyonu Sergen Özen'den vergi borcu açıklaması",
-      "baslik_kaynak": "MasterChef şampiyonu Sergen Özen'den vergi borcu açıklaması",
-      "ozet": "MasterChef All Star Altın Kupa şampiyonu Sergen Özen, restoranının 5 milyon 632 bin liralık vergi ve ceza borcu bulunduğu ve kamuoyunda \"vergi yüzsüzleri\" olarak bilinen listeye girdiği yönündeki iddialara yanıt verdi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/masterchef-sampiyonu-sergen-ozenden-vergi-borcu-aciklamasi-haberi-851564",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2026-12-19",
-      "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Vergi düzenlemeleri ve bütçe dengesi hem şirket kârlılığını hem devletin borçlanma ihtiyacını belirler.",
-      "kanallar": [
-        "Şirket kârlılığı: vergi oranı ve istisna değişiklikleri net kâra doğrudan yansır.",
-        "Borçlanma ihtiyacı: bütçe açığı iç borçlanmayı artırır; bu da tahvil getirilerini ve banka bilançolarını etkiler.",
-        "Tüketici fiyatı: dolaylı vergiler (ÖTV, KDV) nihai fiyata doğrudan geçer."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-9-779592cd.jpg",
-      "foto_atif": "Myotus · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Japonya, Çin tehdidine karşı nükleer enerjili denizaltıyı değerlendiriyor",
       "baslik_kaynak": "Japonya, Çin tehdidine karşı nükleer enerjili denizaltıyı değerlendiriyor",
       "ozet": "Tokyo yönetimi, 2022'den bu yana ilk kez güncellediği Ulusal Güvenlik Stratejisi'nde Çin'in askeri faaliyetlerini ülkenin barış ve güvenliği açısından 'en büyük stratejik tehdit' olarak tanımladı.",
@@ -2041,6 +2042,32 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
       "foto_atif": "Djmaschek · CC BY-SA 3.0"
+    },
+    {
+      "baslik": "Trump yönetimi İsrail’e yaklaşık 7 milyar dolarlık silah satışını ilerletiyor",
+      "baslik_kaynak": "Trump yönetimi İsrail’e yaklaşık 7 milyar dolarlık silah satışını ilerletiyor",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/economy-news/trump-yonetimi-israile-yaklask-7-milyar-dolarlk-silah-satsn-ilerletiyor-4200652",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
     },
     {
       "baslik": "Uluslararası Yatırım Pozisyonu (Ekim 2026)",
@@ -2419,27 +2446,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-8-de18e08e.jpg",
       "foto_atif": "Nathan.cima · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Güney Kore Cumhurbaşkanı Lee: BoK'un faiz politikası bağımsızlığı güvence altına alınacak; bağımsızlık, taşınma istisnası için gerekçe teşkil etmiyor",
-      "baslik_kaynak": "South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9901213/South-Koreas-President-Lee-BoK-rate-policy-independence-to-be-guaranteed-independence-not-basis-for-relocation-exception.aspx",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-14-ebd53a63.jpg",
-      "foto_atif": "Rodhullandemu · CC BY-SA 4.0"
     },
     {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
