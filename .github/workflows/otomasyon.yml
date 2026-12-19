@@ -417,6 +417,10 @@ jobs:
           # TCMB EVDS -- Turkiye makro serileri. Tanimli degilse o adim
           # kendini atlar, hat kirmizi DONMEZ.
           EVDS_ANAHTARI: ${{ secrets.EVDS_ANAHTARI }}
+          # FRED resmi API'si. 2026-12-18'den beri anahtarsiz
+          # `fredgraph.csv` bot korumasi arkasinda (403); anahtar
+          # tanimli degilse eski uc deneniyor (bkz. kaynak/makro.py).
+          FRED_API_ANAHTARI: ${{ secrets.FRED_API_ANAHTARI }}
           # AI yorumu. Tanimliysa Anthropic, degilse yukaridaki
           # CLOUDFLARE_* ile Workers AI kullaniliyor; ikisi de yoksa
           # adim kendini atlar.

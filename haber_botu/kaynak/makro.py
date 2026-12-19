@@ -172,25 +172,69 @@ PANEL_GRUPLARI = (
 )
 
 
-def fred(kod: str, son_n: int = 60) -> Seri:
-    """FRED'den seri ceker. API anahtari gerektirmez.
+#: FRED'IN RESMI API'SI -- anahtar `FRED_API_ANAHTARI` ortam degiskeninden.
+#:
+#: Olculdu (2026-12-19): `fredgraph.csv` 18 Aralik'tan beri Akamai bot
+#: korumasinin arkasinda. CI'dan 403 + `_abck` cerezi donuyor, bu
+#: makineden yanit hic gelmiyor. Etkisi: DFF, DGS2, DGS10, Brent ve
+#: takvimdeki butun ABD serileri (PAYEMS, PCE, perakende...) dondu.
+#: Bot korumasini atlatmak dogru yol degil; FRED'in kendi sundugu yol
+#: ucretsiz anahtarli API.
+#:
+#: Anahtar yoksa eski uca dusuluyor: davranis anahtar eklenene kadar
+#: DEGISMIYOR, yani bu kod dagitilmasi risksiz.
+FRED_API = "https://api.stlouisfed.org/fred/series/observations"
 
-    fredgraph.csv ucu grafik icin tasarlanmis ama duz CSV donduruyor ve
-    anahtar istemiyor. Resmi API'ye gore avantaji budur.
+
+def fred_anahtari() -> str:
+    return os.environ.get("FRED_API_ANAHTARI", "").strip()
+
+
+def _fred_api(kod: str, anahtar: str) -> list[tuple[str, str]]:
+    """(tarih, ham deger) ciftleri. HATA MESAJI ADRESI TASIMIYOR.
+
+    `raise_for_status` mesaji tam adresi, yani ANAHTARI icerir; cagiran
+    taraflar `{e}` basiyor ve CI gunlugu herkese acik olabilir. Bu
+    yuzden durum kodu kendi mesajimizla yeniden firlatiliyor.
     """
-    ad, birim = FRED_SERILER.get(kod, (kod, ""))
+    with httpx.Client(headers=BASLIKLAR, timeout=ZAMAN_ASIMI) as c:
+        try:
+            y = c.get(FRED_API, params={"series_id": kod, "api_key": anahtar,
+                                        "file_type": "json"})
+        except httpx.HTTPError as e:
+            raise RuntimeError(f"FRED API'ye ulasilamadi: "
+                               f"{type(e).__name__}") from None
+    if y.status_code != 200:
+        raise RuntimeError(f"FRED API {y.status_code} dondu ({kod})")
+    return [(o.get("date", ""), o.get("value", ""))
+            for o in (y.json().get("observations") or [])]
+
+
+def _fred_csv(kod: str) -> list[tuple[str, str]]:
     with httpx.Client(headers=BASLIKLAR, timeout=ZAMAN_ASIMI) as c:
         y = c.get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": kod})
         y.raise_for_status()
-
-    gozlemler: list[Gozlem] = []
+    ciftler: list[tuple[str, str]] = []
     okuyucu = io.StringIO(y.text)
     next(okuyucu, None)  # baslik satiri
     for satir in okuyucu:
         parcalar = satir.strip().split(",")
-        if len(parcalar) < 2:
-            continue
-        tarih, ham = parcalar[0], parcalar[1]
+        if len(parcalar) >= 2:
+            ciftler.append((parcalar[0], parcalar[1]))
+    return ciftler
+
+
+def fred(kod: str, son_n: int = 60) -> Seri:
+    """FRED'den seri ceker. Anahtar varsa resmi API, yoksa fredgraph.csv.
+
+    Iki yol AYNI (tarih, ham) ciftlerini veriyor; ayristirma tek yerde.
+    """
+    ad, birim = FRED_SERILER.get(kod, (kod, ""))
+    a = fred_anahtari()
+    ciftler = _fred_api(kod, a) if a else _fred_csv(kod)
+
+    gozlemler: list[Gozlem] = []
+    for tarih, ham in ciftler:
         # FRED eksik gozlemi "." ile isaretler -- sifir degil, veri yok
         if ham in (".", ""):
             continue

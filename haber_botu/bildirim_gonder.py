@@ -67,8 +67,22 @@ KOSU_SINIRI = 3
 TAKVIM_ONCE_SAAT = 2
 
 
-def _d1(sql: str, yaz: bool = False) -> list[dict]:
-    """D1'e sorgu. Basarisizsa BOS liste ve sebep yazilir.
+#: OKUNAMADI ile BOS AYNI SEY DEGIL.
+#:
+#: Olculdu (2026-12-19): CI'daki Cloudflare jetonunun D1 yetkisi yok
+#: (wrangler: "not authorized ... [code: 7403]") ve bu EN AZ 20
+#: Kasim'dan beri boyle. `_d1` hatada bos liste donduruyordu, cagiran
+#: da bos listeyi "is yok" diye okuyordu. Gunluk her kosuda
+#: "Ufku dolan, sonuclanmamis senaryo yok." yaziyordu -- bir ay
+#: boyunca, olcemedigi bir seyi olcmus gibi.
+#:
+#: Artik hata None donuyor; bos sonuc [] kaliyor. CI ozetine de
+#: `::warning::` dusuyor ki gunluge bakmadan gorulsun.
+OKUNAMADI = None
+
+
+def _d1(sql: str, yaz: bool = False) -> list[dict] | None:
+    """D1'e sorgu. Basarisizsa None (bos liste DEGIL) ve sebep yazilir.
 
     `--json` KULLANILMIYOR: Windows'ta wrangler o bayrakla bir libuv
     iddiasiyla cokuyor (ayni tuzak `senaryo_sonuclandir` ve
@@ -77,7 +91,7 @@ def _d1(sql: str, yaz: bool = False) -> list[dict]:
     npx = shutil.which("npx")
     if npx is None:
         print("  npx bulunamadı -- Node kurulu değil.")
-        return []
+        return OKUNAMADI
     try:
         s = subprocess.run(
             [npx, "wrangler", "d1", "execute", VERITABANI,
@@ -86,16 +100,16 @@ def _d1(sql: str, yaz: bool = False) -> list[dict]:
             encoding="utf-8", errors="replace", timeout=180)
     except subprocess.TimeoutExpired:
         print("  D1 sorgusu zaman aşımına uğradı.")
-        return []
+        return OKUNAMADI
     if "[" not in s.stdout:
         print("  D1 okunamadı:")
         print("  " + (s.stderr or s.stdout or "")[-300:])
-        return []
+        return OKUNAMADI
     try:
         return json.loads(s.stdout[s.stdout.index("["):])[0]["results"]
     except (ValueError, KeyError, IndexError) as e:
         print(f"  Yanıt ayrıştırılamadı: {type(e).__name__}")
-        return []
+        return OKUNAMADI
 
 
 def _tirnak(s: str) -> str:
@@ -279,6 +293,10 @@ def main() -> int:
     cihazlar = _d1(
         "SELECT jeton, tercihler FROM cihaz"
         " WHERE son_gorulme > date('now', '-90 day')")
+    if cihazlar is OKUNAMADI:
+        print("::warning::Bildirim: D1 OKUNAMADI -- cihaz listesi "
+              "bilinmiyor, gönderim yapılmadı.")
+        return 0
     if not cihazlar:
         # 0 CIHAZ ARIZA DEGIL -- ozellik henuz acilmamis olabilir.
         # Ama ACIKCA yaziliyor; sessiz gecmek hattin calisip
@@ -290,6 +308,14 @@ def main() -> int:
 
     izler = _d1("SELECT anahtar FROM bildirim_izi"
                 " WHERE gonderim > date('now', '-30 day')")
+    # GONDERIM IZI OKUNAMAZSA GONDERIM YOK: bos iz "hicbir sey
+    # gonderilmemis" demek olur ve son 30 gunun butun bildirimleri
+    # ayni cihazlara YENIDEN gider. Eksik bildirim ertesi kosuda
+    # telafi edilir; mukerrer bildirim geri alinamaz.
+    if izler is OKUNAMADI:
+        print("::warning::Bildirim: gönderim izi OKUNAMADI -- mükerrer "
+              "göndermemek için bu koşuda gönderim yapılmadı.")
+        return 0
     gonderilmis = {r["anahtar"] for r in izler if r.get("anahtar")}
 
     olaylar: list[dict] = []

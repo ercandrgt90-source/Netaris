@@ -139,6 +139,31 @@ def _tarih_coz(ham: str) -> str:
     return ""
 
 
+#: KAYNAKTA YENIDEN KODLANAN SERILER -- ic kod -> EVDS'teki guncel kod.
+#:
+#: Olculdu (2026-12-19). TUIK serileri EVDS'te yeni gruplara tasindi
+#: ve eski kodlar ARSIVE DEGIL, HATAYA dustu: istek "400 An error
+#: occurred." donuyor, `serieList` bos. `cek` bunu None'a cevirdigi
+#: icin hat yesil kaldi, yalnizca gunlukte "CEKILEMEDI" yaziyordu.
+#:
+#:   Issizlik  TP.YISGUCU2.G8 -> TP.TOPLAM.TIG08    (bie_yisgucu2)
+#:             Ekim 2026 verisi 1 Aralik civari gelmeliydi; gelmedi.
+#:   Yi-UFE    TP.TUFE1YI.T1  -> TP.YURTICIUFE.BE36 (bie_yuiufe)
+#:             Kasim verisi 3 Aralik'ta geldi, kod ondan sonra kirildi;
+#:             Aralik verisi (5 Ocak) sessizce gelmeyecekti.
+#:
+#: Ikisinde de depodaki BUTUN ortak gozlemler birebir ayni (48/48 ve
+#: 50/50) -- yani ayni seri, yalnizca adresi degisti.
+#:
+#: IC KOD DEGISMIYOR: takvim, beklenti, grafik, varlik sayfasi ve
+#: depodaki gecmis eski kodu kimlik olarak kullaniyor. Yalnizca kaynaga
+#: giden istek yonlendiriliyor; seri yine ic kodla donuyor.
+KAYNAK_KODU: dict[str, str] = {
+    "TP.YISGUCU2.G8": "TP.TOPLAM.TIG08",
+    "TP.TUFE1YI.T1": "TP.YURTICIUFE.BE36",
+}
+
+
 def cek(kod: str, ad: str = "", birim: str = "", formul: str = DUZEY,
         frekans: str = "", gun: int = 1500,
         api_anahtari: str = "") -> Seri | None:
@@ -152,8 +177,9 @@ def cek(kod: str, ad: str = "", birim: str = "", formul: str = DUZEY,
         return None
 
     bas = (date.today() - timedelta(days=gun)).strftime("%d-%m-%Y")
+    kaynak = KAYNAK_KODU.get(kod, kod)
     # Parametreler YOLUN ICINDE -- httpx `params=` kullanilamaz.
-    yol = (f"{TABAN}/series={kod}&startDate={bas}&endDate={UZAK_BITIS}"
+    yol = (f"{TABAN}/series={kaynak}&startDate={bas}&endDate={UZAK_BITIS}"
            f"&type=json&formulas={formul}")
     if frekans:
         yol += f"&frequency={frekans}"
@@ -176,7 +202,7 @@ def cek(kod: str, ad: str = "", birim: str = "", formul: str = DUZEY,
 
     # Alan adi: seri kodundaki noktalar ALT CIZGIYE donuyor, ama formul
     # eki TIRE ile ekleniyor -- "TP_FG_J0-3". Karisik ama olculdu.
-    taban_alan = kod.replace(".", "_")
+    taban_alan = kaynak.replace(".", "_")
     adaylar = [taban_alan]
     if formul != DUZEY:
         adaylar.insert(0, f"{taban_alan}-{formul}")

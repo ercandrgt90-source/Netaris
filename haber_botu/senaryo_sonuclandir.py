@@ -59,8 +59,22 @@ VERITABANI = "netaris-uyelik"
 YONLER = ("ustunde", "altinda")
 
 
-def _d1(sql: str) -> list[dict]:
-    """D1'e sorgu. Basarisizsa BOS liste ve sebep yazilir.
+#: OKUNAMADI ile BOS AYNI SEY DEGIL.
+#:
+#: Olculdu (2026-12-19): CI'daki Cloudflare jetonunun D1 yetkisi yok
+#: (wrangler: "not authorized ... [code: 7403]") ve bu EN AZ 20
+#: Kasim'dan beri boyle. `_d1` hatada bos liste donduruyordu, cagiran
+#: da bos listeyi "is yok" diye okuyordu. Gunluk her kosuda
+#: "Ufku dolan, sonuclanmamis senaryo yok." yaziyordu -- bir ay
+#: boyunca, olcemedigi bir seyi olcmus gibi.
+#:
+#: Artik hata None donuyor; bos sonuc [] kaliyor. CI ozetine de
+#: `::warning::` dusuyor ki gunluge bakmadan gorulsun.
+OKUNAMADI = None
+
+
+def _d1(sql: str) -> list[dict] | None:
+    """D1'e sorgu. Basarisizsa None (bos liste DEGIL) ve sebep yazilir.
 
     `--json` KULLANILMIYOR: Windows'ta wrangler o bayrakla bir libuv
     iddiasiyla cokuyor. Ayni tuzak `panel_ozet.py` icinde de yasandi ve
@@ -69,7 +83,7 @@ def _d1(sql: str) -> list[dict]:
     npx = shutil.which("npx")
     if npx is None:
         print("npx bulunamadı -- Node kurulu değil.")
-        return []
+        return OKUNAMADI
     try:
         s = subprocess.run(
             [npx, "wrangler", "d1", "execute", VERITABANI,
@@ -78,16 +92,16 @@ def _d1(sql: str) -> list[dict]:
             encoding="utf-8", errors="replace", timeout=180)
     except subprocess.TimeoutExpired:
         print("D1 sorgusu zaman aşımına uğradı.")
-        return []
+        return OKUNAMADI
     if "[" not in s.stdout:
         print("D1 okunamadı:")
         print((s.stderr or s.stdout or "")[-300:])
-        return []
+        return OKUNAMADI
     try:
         return json.loads(s.stdout[s.stdout.index("["):])[0]["results"]
     except (ValueError, KeyError, IndexError) as e:
         print(f"Yanıt ayrıştırılamadı: {type(e).__name__}")
-        return []
+        return OKUNAMADI
 
 
 def esik_gecildi(b: sqlite3.Connection, kod: str, yon: str, esik: float,
@@ -154,6 +168,11 @@ def sonuclandir(uygula: bool = False) -> int:
               AND sonuclanma IS NULL
               AND ufuk_biter IS NOT NULL
               AND ufuk_biter <= date('now')""")
+    if bekleyen is OKUNAMADI:
+        print("::warning::Senaryo sonuçlandırma: D1 OKUNAMADI -- bekleyen "
+              "senaryo olup olmadığı BİLİNMİYOR (Cloudflare jetonunun D1 "
+              "yetkisi var mı?)")
+        return 0
     if not bekleyen:
         print("Ufku dolan, sonuçlanmamış senaryo yok.")
         return 0
