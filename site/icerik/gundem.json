@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 38,
+  "yorumlanan": 39,
   "haberler": [
     {
       "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) sayılı Kuralları İptal Ediyor",
@@ -50,6 +50,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/duzenleme-7-7da0b0d6.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
+    },
+    {
+      "baslik": "FAA: SCT'de kısmi radar arızası nedeniyle California'daki LAX havalimanında uçuşlar durduruldu",
+      "baslik_kaynak": "FAA: ground stop at California's LAX airport amid partial radar failure at SCT",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9901617/FAA-ground-stop-at-Californias-LAX-airport-amid-partial-radar-failure-at-SCT.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-15-c1626940.jpg",
+      "foto_atif": "Gkbediako · CC BY-SA 4.0"
     },
     {
       "baslik": "Anthropic, büyük dil modeli araştırmalarında Claude Opus 5.5'in ötesindeki ilerlemeyi sınırlıyor",
@@ -136,7 +157,7 @@
       "foto_atif": "Moheen Reeyad · CC BY-SA 4.0"
     },
     {
-      "baslik": "Anthropic: Yapay zekâ araştırmaları için Claude kullanımına ilişkin korumaların genişletilmesi",
+      "baslik": "Anthropic: Claude kullanımına ilişkin korumaların yapay zekâ araştırmaları için genişletilmesi",
       "baslik_kaynak": "Anthropic: expanding protections on Claude use for AI research",
       "ozet": "",
       "cevrildi": true,
@@ -1340,14 +1361,14 @@
       "foto_atif": "Paul Harrison · CC BY-SA 4.0"
     },
     {
-      "baslik": "Ciena yönetim kurulu üyesi Kumar, 6.716 dolarlık hisse sattı",
-      "baslik_kaynak": "Ciena yönetim kurulu üyesi Kumar, 6.716 dolarlık hisse sattı",
+      "baslik": "Grindr yöneticisi 8,73 milyon dolarlık hisse sattı",
+      "baslik_kaynak": "Grindr yöneticisi 8,73 milyon dolarlık hisse sattı",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/ciena-yonetim-kurulu-uyesi-kumar-6716-dolarlk-hisse-satt-93CH-4200630",
+      "adres": "https://tr.investing.com/news/insider-trading-news/grindr-yoneticisi-873-milyon-dolarlk-hisse-satt-93CH-4200634",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
       "konu": "Borsa",
@@ -1357,8 +1378,34 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
+      "foto_atif": "User:A,Ocram · PDM"
+    },
+    {
+      "baslik": "Ethereum 10% oranında yükseldi",
+      "baslik_kaynak": "Ethereum 10% oranında yükseldi",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/cryptocurrency-news/ethereum-10-orannda-yukseldi-4200631",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
+      "kanallar": [
+        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
+        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
+        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
+        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC BY 2.0"
     },
     {
       "baslik": "Berkshire Hathaway, Delta Air Lines hissesi için 308,42 milyon dolar harcadı",
@@ -1380,27 +1427,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-12-5544ef41.jpg",
       "foto_atif": "Bernard Lee · CC0"
-    },
-    {
-      "baslik": "Tutor Perini yöneticisi 389.440 dolarlık hisse sattı",
-      "baslik_kaynak": "Tutor Perini yöneticisi 389.440 dolarlık hisse sattı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/tutor-perini-yoneticisi-389440-dolarlk-hisse-satt-93CH-4200628",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-19",
-      "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Saba Capital, BlackRock TCP Capital hisselerinden 1,13 milyon dolar değerinde alım yaptı",
@@ -1464,27 +1490,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
-      "baslik": "Arcus Biosciences CFO, vergi yükümlülükleri kapsamında 218.294 dolarlık hisse sattı",
-      "baslik_kaynak": "Arcus Biosciences CFO, vergi yükümlülükleri kapsamında 218.294 dolarlık hisse sattı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/arcus-biosciences-cfo-vergi-yukumlulukleri-kapsamnda-218294-dolarlk-hisse-satt-93CH-4200622",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-19",
-      "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-11-39672784.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
@@ -2195,27 +2200,6 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Quebec, bankalardan tahvil anlaşmalarının hiper ölçekli şirketlerle çatışmasını önlemelerini istiyor",
-      "baslik_kaynak": "Quebec asks banks to prevent bond deal clashes with hyperscalers.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9901064/Quebec-asks-banks-to-prevent-bond-deal-clashes-with-hyperscalers-.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-18",
-      "tarih_gorunur": "18 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-8b52fc2e.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
-    },
-    {
       "baslik": "\"Sürekli yalan söylüyor\": Witkoff ve Justin Sun, World Liberty'nin 1 USD değerindeki sabit kripto parası konusunda tartışmaya devam ediyor",
       "baslik_kaynak": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
       "ozet": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
@@ -2382,6 +2366,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "SEC personeli, Bullish ve Equiniti hisse senedi tokenizasyonuna muafiyet tanıdı",
+      "baslik_kaynak": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "ozet": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Borsa",
+      "tarih": "2026-12-18",
+      "tarih_gorunur": "18 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Para Politikası Kurulu Toplantı Özeti (2026-55)",
