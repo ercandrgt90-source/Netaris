@@ -73,10 +73,10 @@
       "foto_atif": "Gkbediako · CC BY-SA 4.0"
     },
     {
-      "baslik": "Suudi Arabistan Sivil Savunma Teşkilatı, Cazan bölgesinde olası tehlikeye karşı uyarıda bulundu",
+      "baslik": "Saudi civil defense issues warning over potential hazard in Jazan province",
       "baslik_kaynak": "Saudi civil defense issues warning over potential hazard in Jazan province",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1535,31 +1535,6 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
-      "baslik": "Turistik Doğu Ekspresi'nde yeni sezon başlıyor: Sefer tarihleri ve güzergâh belli oldu",
-      "baslik_kaynak": "Turistik Doğu Ekspresi'nde yeni sezon başlıyor: Sefer tarihleri ve güzergâh belli oldu",
-      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Turistik Doğu Ekspresi'nin 2026-2027 kış sezonunda ilk seferine 21 Aralık Pazartesi günü çıkacağını açıkladı. Ankara-Kars güzergâhında karşılıklı toplam 70 sefer düzenlenecek. Yaklaşık 33 saat sürecek yolculuklarda 10 binin üzerinde yolcunun ağırlanması hedefleniyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/sektorler/turizm/turistik-dogu-ekspresinde-yeni-sezon-basliyor-sefer-tarihleri-ve-guzergah-belli-oldu-haberi-851547",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Turizm",
-      "tarih": "2026-12-19",
-      "tarih_gorunur": "19 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Turizm geliri en büyük net döviz kazandırıcı kalemlerden biridir ve cari açığı doğrudan azaltır.",
-      "kanallar": [
-        "Cari denge: turizm geliri hizmet ihracatı olarak cari işlemler hesabına artı yazılır.",
-        "Sektörel istihdam: konaklama, yeme-içme ve havayolu mevsimsel istihdamın büyük bölümünü taşır.",
-        "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/turizm-8-7a709033.jpg",
-      "foto_atif": "Basile Morin · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Uzmanından 2027 analizi: Dolar baskısı azalacak, altın toparlanacak",
       "baslik_kaynak": "Uzmanından 2027 analizi: Dolar baskısı azalacak, altın toparlanacak",
       "ozet": "Swissquote Kıdemli Analisti İpek Özkardeşkaya, küresel piyasalarda 2027'ye girerken enflasyonist faktörlerin güç kaybettiğini, dolar üzerindeki baskının hafifleyeceğini ve altının 2027'nin ilk çeyreğinde toparlanabileceğini belirtti.",
@@ -1887,6 +1862,32 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
       "foto_atif": "Djmaschek · CC BY-SA 3.0"
+    },
+    {
+      "baslik": "Trump yönetimi İsrail’e yaklaşık 7 milyar dolarlık silah satışını ilerletiyor",
+      "baslik_kaynak": "Trump yönetimi İsrail’e yaklaşık 7 milyar dolarlık silah satışını ilerletiyor",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/economy-news/trump-yonetimi-israile-yaklask-7-milyar-dolarlk-silah-satsn-ilerletiyor-4200652",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-19",
+      "tarih_gorunur": "19 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
     },
     {
       "baslik": "Uluslararası Yatırım Pozisyonu (Ekim 2026)",
