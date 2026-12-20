@@ -99,6 +99,9 @@ iddia(by.celiskili_cumleler(
     {"ozkaynak": 23.2}) == [],
     "borç/özkaynak orani ozkaynak kalemi sayilmiyor")
 iddia(by.celiskili_cumleler(
+    "Özkaynak getirisi %11,8'den %4,0'a geriledi.", {"ozkaynak": 24.7})
+      == [], "özkaynak getirisi (ROE) kalem sayilmiyor")
+iddia(by.celiskili_cumleler(
     "Faaliyet nakit akışının önceki dönemle karşılaştırılamaz olması, "
     "yatırım harcamasının azalmasıyla birlikte görüldü.", {},
     frozenset({"faaliyet_nakit_akisi"})) == [],

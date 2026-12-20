@@ -293,7 +293,8 @@ KALEM_ADI = {
     # "borç/özkaynak" ORAN, kalem degil -- olculdu (CI 2026-12-20):
     # "borç/özkaynak 0,44'e düştü" ozkaynak yonu sanilip DOGRU cumleler
     # ("Özkaynak %23,2 artışı ...") atiliyordu.
-    "ozkaynak": r"(?<!/)(?<!/\s)özkaynak(?!\s*k[âa]rl)",
+    # "özkaynak getirisi" da ROE'nin adi (CI gunlugu, 2026-12-20 ikinci kosu).
+    "ozkaynak": r"(?<!/)(?<!/\s)özkaynak(?!\s*(?:k[âa]rl|getiri))",
     "aktif_toplami": r"aktif\s+toplam",
     "net_borc": r"net\s+borç",
     "stoklar": r"stok",
