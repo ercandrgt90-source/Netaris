@@ -673,6 +673,19 @@ jobs:
             exit 0
           fi
 
+          # DEPO BOYUTU SAAT BOMBASI.
+          #
+          # GitHub 100 MB ustundeki dosyayi REDDEDIYOR; o gun bu adim
+          # itemez ve hat durur. Olculdu (2026-12-20): netaris.db 69 MB,
+          # Aralik'ta gunde ~0,58 MB buyuyor -> sinira ~53 gun. Push
+          # zaten "50 MB'tan buyuk" uyarisi veriyordu ama kimse okumuyor.
+          DB_MB=$(( $(stat -c %s haber_botu/netaris.db 2>/dev/null || echo 0) / 1048576 ))
+          if [ "$DB_MB" -ge 95 ]; then
+            echo "::error::netaris.db ${DB_MB} MB -- GitHub 100 MB ustunu reddeder, geri yazma kirilmak uzere"
+          elif [ "$DB_MB" -ge 80 ]; then
+            echo "::warning::netaris.db ${DB_MB} MB -- GitHub siniri 100 MB"
+          fi
+
           # REBASE KULLANILMIYOR -- bilincli.
           #
           # netaris.db ikili bir dosya ve her calistirmada degisiyor.
