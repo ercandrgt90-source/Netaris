@@ -3,6 +3,24 @@
  "sinir": 80,
  "kayitlar": [
   {
+   "kod": "RNPOL",
+   "unvan": "RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.",
+   "donem": "2026 2. çeyrek",
+   "neden": "girdide olmayan sayi: 12",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde kalmasını sağladı; bu durum, net kârın %3611,1 artarak %23,7'ye yükselmesi ve özkaynak kârlılığının %11,3 olmasıyla, sektör medyanlarının çok üzerinde bir kârlılık profili oluşturdu. Net borçtaki %48,9 artış, borç/özkaynak oranının %0,72'ye (sektör medyanı %0,19) yükselmesine neden olurken, cari oran %1,44 (sektör medyanı 1,36) ile likidite seviyesini korudu. Faaliyet nakit akışının -%12,0 milyar TL'ye (önceki -%0,05 milyar TL) gerilemesi, yatırım harcamasının %74,9 düşmesiyle birlikte sermaye harcamalarının sınırlı kalmasına",
+   "an": "2026-11-01T13:39:17+00:00"
+  },
+  {
+   "kod": "AVOD",
+   "unvan": "A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
+   "donem": "2026 2. çeyrek",
+   "neden": "girdide olmayan sayi: 30",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %31,2 düşmesi brüt kârın %90,7 gerilemesine ve sonuçta faaliyet kârının -%159,3 azalmasına yol açtı; bu kâr erozyonu FAVÖK'ün -%123,6 düşmesi ve net kârın -%30,0 daha da kötüleşmesiyle birleşti. Özkaynak ve aktif toplamının sırasıyla %20,4 ve %22,8 artması bilanço büyüklüğünü yükseltirken, net borçtaki %4,9 artış borç/özkaynak oranını sektör medyanının %0,28 üzerindeki 0,53 seviyesine taşıdı. Faaliyet nakit akışının %1212,2 artması özkaynak kârlılığı ve net kâr marjının sektör medyanının çok altında kalmasına rağmen likiditeyi destekleyerek cari oranı 1,11 seviyesine yükseltti.",
+   "an": "2026-11-01T13:39:47+00:00"
+  },
+  {
    "kod": "BALSU",
    "unvan": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
    "donem": "2026 2. çeyrek",
@@ -1128,26 +1146,6 @@
    "model": "",
    "ham": "",
    "an": "2026-12-18T20:21:41+00:00",
-   "yakin": {}
-  },
-  {
-   "kod": "DGATE",
-   "unvan": "DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "oran yönü: cari_oran: yön yanlış (yükselmiş; önceki 1.06, şimdi 1.06)",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki çeyreğe göre azalarak sırasıyla %11,9, %12,5, %30,9 ve %20,0 geriledi; bu düşüşler brüt kâr marjının %6,2'den %6,1'e hafifçe düşmesiyle tutarlı ve sektör medyanı %20,6'nın çok altında kalıyor. Özkaynak ve aktif toplamı ise önceki döneme göre sırasıyla %48,8 ve %25,0 artarak özkaynak kârlılığını %0,0'dan %3,7'ye yükseltmiş, bu da özkaynak/borç oranının -1,66'dan 0,03'e dönmesiyle likidite ve finansal yapıdaki iyileşmeyi yansıtıyor. Cari oran sabit %1,06 seviyesinde kalırken net kâr marjı %0,5'e yükselmiş, bu da sektör medyanı %0,5 ile eşleşen bir kârlılık seviyesini göstermektedir.",
-   "an": "2026-12-20T21:36:16+00:00",
-   "yakin": {}
-  },
-  {
-   "kod": "FZLGY",
-   "unvan": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "çelişkili yön: ozkaynak yönü veriyle çelişiyor (reel +4.4): Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) düşmesiyle paralel bir seyir izledi; aynı dönemde özkaynak 4,77 milyar TL'ye (%4,4 artış) yükselirken aktif toplamı 11,79 milyar TL'ye (%12,5 azalış) geriledi; borç/özkaynak oranı 0,18'e (önceki 0,26) düşmüş, sektör medyanı 0,02'nin çok üzerindeyken net borç 0,85 milyar TL'ye (%28,1 azalış) geriledi.",
-   "an": "2026-12-20T21:38:05+00:00",
    "yakin": {}
   }
  ]
