@@ -36,30 +36,6 @@
       "bayat": false
     },
     {
-      "kod": "DCOILBRENTEU",
-      "ad": "BRENT",
-      "deger": "83,33",
-      "fark": "-%1,13",
-      "yon": "azalis",
-      "tarih": "2026-12-15",
-      "birim": "USD/varil",
-      "gun": 3,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-    },
-    {
-      "kod": "DCOILWTICO",
-      "ad": "WTI",
-      "deger": "77,73",
-      "fark": "-%1,84",
-      "yon": "azalis",
-      "tarih": "2026-12-15",
-      "birim": "USD/varil",
-      "gun": 3,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-    },
-    {
       "kod": "DFF",
       "ad": "FED",
       "deger": "%4,14",
@@ -71,25 +47,14 @@
       "bayat": false
     },
     {
-      "kod": "DGS10",
-      "ad": "ABD 10Y",
-      "deger": "%4,99",
-      "fark": "+9 bp",
+      "kod": "DGS2",
+      "ad": "ABD 2Y",
+      "deger": "%4,81",
+      "fark": "+10 bp",
       "yon": "artis",
       "tarih": "2026-12-17",
       "birim": "%",
       "gun": 1,
-      "bayat": false
-    },
-    {
-      "kod": "T10Y2Y",
-      "ad": "10Y-2Y",
-      "deger": "0,17",
-      "fark": "-1 bp",
-      "yon": "azalis",
-      "tarih": "2026-12-18",
-      "birim": "puan",
-      "gun": 0,
       "bayat": false
     },
     {
@@ -107,35 +72,6 @@
   ],
   "gruplar": [
     {
-      "baslik": "Emtia",
-      "kalemler": [
-        {
-          "kod": "DCOILBRENTEU",
-          "ad": "Brent",
-          "deger": "83,33",
-          "fark": "-%1,13",
-          "yon": "azalis",
-          "tarih": "2026-12-15",
-          "birim": "USD/varil",
-          "gun": 3,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-        },
-        {
-          "kod": "DCOILWTICO",
-          "ad": "WTI",
-          "deger": "77,73",
-          "fark": "-%1,84",
-          "yon": "azalis",
-          "tarih": "2026-12-15",
-          "birim": "USD/varil",
-          "gun": 3,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-        }
-      ]
-    },
-    {
       "baslik": "Faiz",
       "kalemler": [
         {
@@ -150,25 +86,14 @@
           "bayat": false
         },
         {
-          "kod": "DGS10",
-          "ad": "ABD 10 yıllık",
-          "deger": "%4,99",
-          "fark": "+9 bp",
+          "kod": "DGS2",
+          "ad": "ABD 2 yıllık",
+          "deger": "%4,81",
+          "fark": "+10 bp",
           "yon": "artis",
           "tarih": "2026-12-17",
           "birim": "%",
           "gun": 1,
-          "bayat": false
-        },
-        {
-          "kod": "T10Y2Y",
-          "ad": "10Y − 2Y farkı",
-          "deger": "0,17",
-          "fark": "-1 bp",
-          "yon": "azalis",
-          "tarih": "2026-12-18",
-          "birim": "puan",
-          "gun": 0,
           "bayat": false
         }
       ]
