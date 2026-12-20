@@ -36,10 +36,10 @@
       "bayat": false
     },
     {
-      "kod": "DCOILWTICO",
-      "ad": "WTI",
-      "deger": "77,73",
-      "fark": "-%1,84",
+      "kod": "DCOILBRENTEU",
+      "ad": "BRENT",
+      "deger": "83,33",
+      "fark": "-%1,13",
       "yon": "azalis",
       "tarih": "2026-12-15",
       "birim": "USD/varil",
@@ -70,17 +70,6 @@
       "bayat": false
     },
     {
-      "kod": "T10Y2Y",
-      "ad": "10Y-2Y",
-      "deger": "0,17",
-      "fark": "-1 bp",
-      "yon": "azalis",
-      "tarih": "2026-12-18",
-      "birim": "puan",
-      "gun": 0,
-      "bayat": false
-    },
-    {
       "kod": "DTWEXBGS",
       "ad": "DXY",
       "deger": "125,16",
@@ -98,10 +87,10 @@
       "baslik": "Emtia",
       "kalemler": [
         {
-          "kod": "DCOILWTICO",
-          "ad": "WTI",
-          "deger": "77,73",
-          "fark": "-%1,84",
+          "kod": "DCOILBRENTEU",
+          "ad": "Brent",
+          "deger": "83,33",
+          "fark": "-%1,13",
           "yon": "azalis",
           "tarih": "2026-12-15",
           "birim": "USD/varil",
@@ -134,17 +123,6 @@
           "tarih": "2026-12-17",
           "birim": "%",
           "gun": 1,
-          "bayat": false
-        },
-        {
-          "kod": "T10Y2Y",
-          "ad": "10Y − 2Y farkı",
-          "deger": "0,17",
-          "fark": "-1 bp",
-          "yon": "azalis",
-          "tarih": "2026-12-18",
-          "birim": "puan",
-          "gun": 0,
           "bayat": false
         }
       ]
