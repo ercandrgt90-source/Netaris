@@ -1,6 +1,6 @@
 {
  "kod": "ECOGR",
- "cekildi": "2026-11-29T21:52:01Z",
+ "cekildi": "2026-12-20T22:04:19Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 1667000000.0,
    "Gross Profit": 623480000.0,
-   "Operating Income": 14390000.0,
+   "Operating Income": 14510000.0,
    "Net Income": 91670000.0,
    "Net Cash (Debt)": -9125000000.0,
    "Operating Cash Flow": -150460000.0,

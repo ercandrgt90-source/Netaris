@@ -1,13 +1,13 @@
 ---
 slug: klgyo-2026-3-ceyrek
 baslik: KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %288,0 artmasıyla birlikte aktif toplamı %32,8, özkaynak %27,0 ve borç/özkaynak oranı %1516,0 artış gösteren net borç yükselirken, net kâr –%0,7 olan negatif marj ve –%0,0 özkaynak kârlılığı, önceki dönemde –0,39 milyar TL olan zararın –0,01 milyar TL'ye düşmesiyle birlikte kârın…
+ozet: Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4…
 sirket: KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: KLGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-24
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,17 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %288,0 artmasıyla birlikte aktif toplamı %32,8, özkaynak %27,0 ve borç/özkaynak oranı %1516,0 artış gösteren net borç yükselirken, net kâr –%0,7 olan negatif marj ve –%0,0 özkaynak kârlılığı, önceki dönemde –0,39 milyar TL olan zararın –0,01 milyar TL'ye düşmesiyle birlikte kârın iyileştiğini, fakat faaliyet nakit akışının –0,35 milyar TL'ye kaymasıyla likidite baskısının sürdüğünü gösterir.
+Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4 seviyelerinin altında kalmasına rağmen, borç/özkaynak oranı 0,05 (önceki 0,00) ile sektör medyanı 0,02'nin üzerine çıkmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %288,0 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %27,0 |
 | Aktif toplamı | %32,8 |
 | Ticari alacaklar | -%28,0 |
-| Net borç | %1516,0 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -62,13 +64,13 @@ Hasılatın %288,0 artmasıyla birlikte aktif toplamı %32,8, özkaynak %27,0 ve
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 40 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 53 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%0,7 | %17,6 |
+| Net kâr marjı | -%0,7 | %13,0 |
 | Özkaynak kârlılığı | -%0,0 | %0,4 |
-| Borç / özkaynak | 0,05 | 0,04 |
+| Borç / özkaynak | 0,05 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

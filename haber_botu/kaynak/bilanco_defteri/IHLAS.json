@@ -1,6 +1,6 @@
 {
  "kod": "IHLAS",
- "cekildi": "2026-11-24T18:48:35Z",
+ "cekildi": "2026-12-20T22:31:46Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -12,20 +12,20 @@
   "gelir": {
    "Revenue": 5125000000.0,
    "Gross Profit": 876540000.0,
-   "Operating Income": -241020000.0,
+   "Operating Income": -430560000.0,
    "Net Income": -1066000000.0,
    "Net Cash (Debt)": -3328000000.0,
    "Operating Cash Flow": 551480000.0,
    "Capital Expenditures": -1050000000.0
   },
   "gelir_onceki": {
-   "Revenue": 3089000000.0,
-   "Gross Profit": 377460000.0,
-   "Operating Income": -362150000.0,
-   "Net Income": -702200000.0,
+   "Revenue": 4007000000.0,
+   "Gross Profit": 489690000.0,
+   "Operating Income": -505320000.0,
+   "Net Income": -910970000.0,
    "Net Cash (Debt)": -1471000000.0,
-   "Operating Cash Flow": -379800000.0,
-   "Capital Expenditures": -66769999.99999999
+   "Operating Cash Flow": -449310000.0,
+   "Capital Expenditures": -84820000.0
   },
   "_donem": {
    "gelir": [
@@ -41,7 +41,7 @@
   "gelir_g1": {
    "Revenue": 4801000000.0,
    "Gross Profit": 182780000.0,
-   "Operating Income": -974420000.0,
+   "Operating Income": -1168000000.0,
    "Net Income": -999560000.0,
    "Net Cash (Debt)": -2135000000.0,
    "Operating Cash Flow": -208190000.0,
@@ -145,14 +145,15 @@
    "Net Income": -1120000000.0,
    "Depreciation & Amortization": 190360000.0,
    "Operating Cash Flow": 551480000.0,
-   "Capital Expenditures": -1050000000.0
+   "Capital Expenditures": -1050000000.0,
+   "Cash Interest Paid": 560400000.0
   },
   "nakit_onceki": {
-   "Net Income": -767410000.0,
-   "Depreciation & Amortization": 160440000.0,
-   "Operating Cash Flow": -379800000.0,
-   "Capital Expenditures": -66769999.99999999,
-   "Cash Interest Paid": 276590000.0
+   "Net Income": -974920000.0,
+   "Depreciation & Amortization": 201790000.0,
+   "Operating Cash Flow": -449310000.0,
+   "Capital Expenditures": -84820000.0,
+   "Cash Interest Paid": 352780000.0
   },
   "nakit_g1": {
    "Net Income": -947260000.0,

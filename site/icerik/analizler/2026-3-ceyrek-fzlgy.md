@@ -1,13 +1,13 @@
 ---
 slug: fzlgy-2026-3-ceyrek
 baslik: FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7363,5 artması, net kârın -%3,2 seviyesine gerilemesiyle birlikte faaliyet nakit akışının -0,62 milyar TL'ye düşmesi, gelir artışının kârlılıkta pozitif bir yansıma yaratmadığını gösteriyor.…
+ozet: Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (%4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı…
 sirket: FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: FZLGY
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-24
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,16 +18,16 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7363,5 artması, net kârın -%3,2 seviyesine gerilemesiyle birlikte faaliyet nakit akışının -0,62 milyar TL'ye düşmesi, gelir artışının kârlılıkta pozitif bir yansıma yaratmadığını gösteriyor. Net kâr marjı ve özkaynak kârlılığı negatif seyredirken, sektör medyanları pozitif olduğu için bu iki kârlılık göstergesi, artan hasılat ve azalan borçtan bağımsız olarak şirketin kârlılık performansının gerilediğini ortaya koyuyor.
+Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (%4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı zamanda net borç %28,1 azalarak 0,85 milyar TL oldu ve borç/özkaynak oranı 0,26'dan 0,18'e gerileyerek sektör medyanı 0,02'nin üzerine çıktı. Faaliyet nakit akışı -0,20 milyar TL'den -0,62 milyar TL'ye kötüleşti, bu da kârın negatifleşmesi ve özkaynakların artmasına rağmen likidite sıkıntısının derinleştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %7363,5 |
+| Hasılat | karşılaştırılamaz |
 | Özkaynak | %4,4 |
 | Aktif toplamı | -%12,5 |
-| Ticari alacaklar | %4136,4 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Net borç | -%28,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -60,13 +60,13 @@ Hasılatın %7363,5 artması, net kârın -%3,2 seviyesine gerilemesiyle birlikt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 53 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%3,2 | %22,3 |
-| Özkaynak kârlılığı | -%1,0 | %0,7 |
-| Borç / özkaynak | 0,18 | 0,04 |
+| Net kâr marjı | -%3,2 | %13,0 |
+| Özkaynak kârlılığı | -%1,0 | %0,4 |
+| Borç / özkaynak | 0,18 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -74,7 +74,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirket
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %7363,5 arttı.
+- Hasılat reel olarak %5652,3 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

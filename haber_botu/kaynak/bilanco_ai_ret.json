@@ -3,96 +3,6 @@
  "sinir": 80,
  "kayitlar": [
   {
-   "kod": "RNPOL",
-   "unvan": "RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 12",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde kalmasını sağladı; bu durum, net kârın %3611,1 artarak %23,7'ye yükselmesi ve özkaynak kârlılığının %11,3 olmasıyla, sektör medyanlarının çok üzerinde bir kârlılık profili oluşturdu. Net borçtaki %48,9 artış, borç/özkaynak oranının %0,72'ye (sektör medyanı %0,19) yükselmesine neden olurken, cari oran %1,44 (sektör medyanı 1,36) ile likidite seviyesini korudu. Faaliyet nakit akışının -%12,0 milyar TL'ye (önceki -%0,05 milyar TL) gerilemesi, yatırım harcamasının %74,9 düşmesiyle birlikte sermaye harcamalarının sınırlı kalmasına",
-   "an": "2026-11-01T13:39:17+00:00"
-  },
-  {
-   "kod": "AVOD",
-   "unvan": "A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 30",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %31,2 düşmesi brüt kârın %90,7 gerilemesine ve sonuçta faaliyet kârının -%159,3 azalmasına yol açtı; bu kâr erozyonu FAVÖK'ün -%123,6 düşmesi ve net kârın -%30,0 daha da kötüleşmesiyle birleşti. Özkaynak ve aktif toplamının sırasıyla %20,4 ve %22,8 artması bilanço büyüklüğünü yükseltirken, net borçtaki %4,9 artış borç/özkaynak oranını sektör medyanının %0,28 üzerindeki 0,53 seviyesine taşıdı. Faaliyet nakit akışının %1212,2 artması özkaynak kârlılığı ve net kâr marjının sektör medyanının çok altında kalmasına rağmen likiditeyi destekleyerek cari oranı 1,11 seviyesine yükseltti.",
-   "an": "2026-11-01T13:39:47+00:00"
-  },
-  {
-   "kod": "BALSU",
-   "unvan": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "cop cikti: model dusunme kanali sizmis: 'analysis'",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "analysis: need produce 3 sentences linking movements. Use given numbers only. Avoid prohibited words. Provide relationship between items.<|end|><|start|>assistantfinal: **...**<|end|><|start|>assistantanalysis: need to establish relationships between items: e's increase/decrease etc. 3 sentences max. Avoid prohibited words like strong etc strong? \" strong\" prohibited? \" strong\" is prohibited? list includes \" strong\" yes prohibited. also \" good etc. Avoid adjectives. just factual relationships. 3 sentences. Let's craft: When revenue decreased by %18,8, br profit decreased by %31, net profit decreased by %56. asset increase %62 while debt increased %38 etc. Also margins higher than sector medi",
-   "an": "2026-11-01T13:39:53+00:00"
-  },
-  {
-   "kod": "SANFM",
-   "unvan": "SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 65, 44",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %3,7 artması, özkaynakların %34,8 yükselmesiyle birlikte aktif toplamının %25,4 artmasına yol açarken, brüt kâr, faaliyet kârı, FAVÖK ve net kârda %65-%44 arasında düşüşler görülmüş; bu düşüşler, brüt kâr marjının %15,9 seviyesinde sektör medyanının (%16,5) altında kalmasına ve net kâr marjının %6,2 ile sektör ortalamasının (%0,2) çok üzerinde olmasına rağmen kârlılık oranlarının (%3,1 özkaynak kârlılığı) düşük kalmasına yansımıştır. Net borçtaki %58,8 artış, borç/özkaynak oranının %0,74'ye (sektör medyanı %0,28) yükselmesine sebep olurken, cari oran %1,63 (sektör medyanı 1,36) ile likiditeyi bir ölçüde korumuştur. Faaliyet nakit akışının negatiften pozitif (+0,11 milyar TL) dönmes",
-   "an": "2026-11-01T13:41:21+00:00"
-  },
-  {
-   "kod": "IHYAY",
-   "unvan": "İHLAS YAYIN HOLDİNG A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 14",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %3,8 düşmesi, brüt kârın %60,4 artmasıyla birlikte brüt kâr marjının %11,5 seviyesinde kalmasına yol açtı; bu artış, faaliyet kârının -%14,0'den -%14,0'ye (düşüş miktarı azaldı) ve FAVÖK'ün -%8,0'den -%8,0'ye (zarar daraldı) yansıdı. Özkaynakların %25,0 artması ve aktif toplamının %20,4 yükselmesi, net borcun önceki dönemde negatif iken +%0,31'e çıkmasıyla birlikte cari oranı 2,00'ye (sektör medyanının 1,03'ünden yüksek) ve borç/özkaynak oranını %0,08'e (sektör medyanıyla eşit) sabitledi. Faaliyet nakit akışı -%0,61'e (önceki -%0,05) ve yatırım harcamasının %81,2 artması (0,04 milyar TL) arasında bir artış ilişkisi bulunuyor.",
-   "an": "2026-11-01T13:41:36+00:00"
-  },
-  {
-   "kod": "ATEKS",
-   "unvan": "AKIN TEKSTİL A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 66.7, 71.4, 55.6",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %64,3 düşmesi brüt kârın hâlâ %43,6 gibi sektör ortalamasının çok üzerinde bir marjda kalmasına yol açtı; bu yüksek marj, faaliyet ve FAVÖK kayıplarının (sırasıyla -%55,6 ve -%66,7) hâlâ negatif seyretmesine rağmen kârın daha da azalmasını engelledi. Özkaynak ve aktif toplamının %143,1 ve %109,2 artması, özkaynak/kârlılık oranının -%1,5 seviyesinde kalmasına rağmen cari oranı 3,33'e yükselterek likiditeyi güçlendirdi; aynı zamanda borç/özkaynak oranının %0,05 (sektör medyanı %0,19) altında kalması bilanço yapısını destekledi. Faaliyet nakit akışının -%71,4 iyileşmesi (-0,04 milyar TL) yatırım harcamasının sıfır olmasıyla birleşince, negatif net kâr (-%144,7) ve özkaynak kârlılığı ü",
-   "an": "2026-11-01T13:42:05+00:00"
-  },
-  {
-   "kod": "BRKO",
-   "unvan": "BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 4600, 300, 50, 190",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılat, brüt kâr ve FAVÖK tümü %300'un üzerindeki reel artışlarla birlikte yükselirken, net kâr hâlâ negatif kalmış; bu, faaliyet kârının önceki dönemdeki negatif değerinden pozitif 0,02 milyar TL'ye çıkmasıyla açıklanabilir. Özkaynak ve aktif toplamı %50-%190 arasında artarken net borç %4600'in üzerindeki artışı, cari oranı %0,55 seviyesine düşürmüş ve likiditeyi zorlamıştır; borç/özkaynak oranı ise sektörel medyanın iki katı %0,34'e yükselmiştir. Brüt kâr marjı %42,4 ile sektör medyanının çok üzerinde kalırken, net kâr marjı –%0,9 ve özkaynak kârlılığı –%0,0 negatif kalmış, bu da yüksek kârlılık oranlarının kârlı sonuçlara tam olarak yansımadığını gösterir.",
-   "an": "2026-11-01T13:42:29+00:00"
-  },
-  {
-   "kod": "ISSEN",
-   "unvan": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "cop cikti: model dusunme kanali sizmis: 'analysis'",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "analysis: need produce final answer with up... 3 sentences max, Turkish, describing relationships between items using given numbers only. Avoid prohibited words. Must use percentages etc as given. Provide analysis of relationships: e.g net profit margin vs sector median etc. Provide three sentences max.<|end|><|start|>assistantfinal: ** analysis: need to obey rules: no adjectives like good etc. Must use only given numbers. no predictions etc. Provide up to  ISSEN relationships between items: e.g net profit margin %13,4 compared to sector median %0, Borç/ özkay kaynak 0,52 vs median 0, Aktı... etc. Provide three sentences max. Ensure no prohibited words like \" strong etc. Use \" higher than\" a",
-   "an": "2026-11-01T13:43:53+00:00"
-  },
-  {
-   "kod": "MARTI",
-   "unvan": "MARTI OTEL İŞLETMELERİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 300",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %3,0 düşmesi brüt kârın %63,9 azalmasına eşlik eder; brüt kârdaki bu keskin düşüş faaliyet kârının -%300'den fazla artarak -0,20 milyar TL'ye (önceki -0,05 milyar TL) yükselmesine ve sonuçta net kârın -%213,8 gerilemesiyle -0,10 milyar TL'ye (önceki 0,09 milyar TL) dönüşmesine yol açtı. Özkaynak ve aktif toplamının sırasıyla %35,4 ve %33,2 artması özkaynak/karlılık oranlarını negatif tutarken, net borçta %0,4 azalma ve cari oranın 0,12'ye (sektör medyanı 1,28) gerilemesi likiditeyi daha da zorlaştırdı. Borç/özkaynak oranının %0,28'e (sektör medyanı 0,19) yükselmesi, artan özkaynak ve aktif büyüklüğüne rağmen finansal kaldıraçta sektöre göre daha yüksek bir seviyeyi gösteriyor.",
-   "an": "2026-11-01T13:44:14+00:00"
-  },
-  {
-   "kod": "PATEK",
-   "unvan": "PASİFİK TEKNOLOJİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 69.2, 44.4, 83.9",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %20,5 düşmesi brüt kârın sıfıra çıkmasına ve faaliyet kârının -%44,4 azalmasına yol açarken, aynı dönemde özkaynakların %241,3 artması aktif toplamındaki %40,7 yükselişi desteklemiş; bu büyüme net borcun negatif değerinin -%69,2 artmasıyla birlikte şirketin likiditesini artırarak cari oranı %83,9 yükseltmiş. Net kârın -%200,5 değişimi ve negatif FAVÖK, faaliyet nakit akışının -%204,4 gerilemesiyle paralel seyretmiş, bu da net kâr marjının -%77,1 ve özkaynak kârlılığının -%7,8 seviyelerine düşmesine neden olmuş. Yatırım harcamasındaki %114,1 artış, aktif büyümesinin bir parçası olarak özkaynak artışıyla birlikte gerçekleşmiş, ancak borç/özkaynak oranının negatif kalması sektörel med",
-   "an": "2026-11-01T13:44:20+00:00"
-  },
-  {
    "kod": "BASGZ",
    "unvan": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
    "donem": "2026 2. çeyrek",
@@ -1146,6 +1056,106 @@
    "model": "",
    "ham": "",
    "an": "2026-12-18T20:21:41+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ARDYZ",
+   "unvan": "ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: cari_oran: yön yanlış (gerileyerek; önceki 1.12, şimdi 1.25)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre artış gösterdi; bu artışların her biri, gelirdeki %45,2'lik yükselişin ardından kâr kalemlerinde daha yüksek oranlarda (%104,5-%467) gerçekleşmesiyle paralel bir şekilde gerçekleşti. Özkaynak ve aktif toplamı da sırasıyla %100,8 ve %96,3 artarak özkaynak kârlılığını %4,4'e, brüt kâr marjını %74,5'e ve net kâr marjını %21,0'e yükseltti; bu yükselişler, kârların büyümesinin özkaynak ve varlık tabanının da genişlemesiyle desteklendiğini gösteriyor. Cari oran %1,25'e, borç/özkaynak oranı ise %0,25'e gerileyerek likidite ve finansal kaldıraçta önceki döneme göre iyileşme sağlandı, ancak borç/özkaynak oranı sektör medyanı %",
+   "an": "2026-12-20T22:45:53+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "DGATE",
+   "unvan": "DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: borc_ozkaynak: yön yanlış (düşmüş; önceki -1.66, şimdi 0.03)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki çeyreğe göre azalarak sırasıyla %11,9, %12,5, %30,9 ve %20,0 geriledi; bu düşüşler net kâr marjının %0,5 seviyesine sabit kalmasına rağmen özkaynak kârlılığının %3,7'ye yükselmesiyle özkaynak artışının (%48,8) kârlılık üzerindeki olumlu etkisini gösteriyor. Aktif toplamı %25,0 artarak 7,19 milyar TL'ye ulaşırken net borç 0,02 milyar TL'ye gerileyip pozitif seviyeye dönmüş, bu da cari oranı 1,06'da sabit tutarak likidite durumunun korunmasını sağlamış. Borç/özkaynak oranı 0,03'e düşmüş ve sektör medyanı 0,04'ün altında kalmış; bu, özkaynak artışıyla birlikte finansal kaldıraçta azalma ve borç yapısının güçlenmesinin bir göstergesidir.",
+   "an": "2026-12-20T22:46:00+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "PATEK",
+   "unvan": "PASİFİK TEKNOLOJİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "çelişkili yön: ozkaynak yönü veriyle çelişiyor (reel +76.3): Hasılatın %6,2 düşmesi brüt kârın %43,6 gerilemesine eşlik ederken, brüt k",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %6,2 düşmesi brüt kârın %43,6 gerilemesine eşlik ederken, brüt kâr marjı %23,2'den %13,9'a gerileyerek kârın satıştan daha hızlı azaldığını gösterir; aynı dönemde özkaynak %76,3 artmış ve cari oran 1,36'dan 1,73'e yükselerek likidite iyileşse de net kâr –%181,4 (-1,17 milyar TL) ve özkaynak kârlılığı –%23,6 (önceki %29,3) gibi kârlılık göstergeleri ciddi şekilde bozulmuştur; borç/özkaynak oranı 0,09'a yükselmiş (önceki –0,94) ve net borç 0,43 milyar TL'ye geçerek finansal yapıdaki değişim, artan özkaynak ve likiditeye rağmen kârlılıkta yaşanan düşüşle paralel bir risk artışını yansıtmaktadır.",
+   "an": "2026-12-20T22:46:15+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "SMART",
+   "unvan": "SMARTİKS YAZILIM A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cevapsiz cikti: 'yorum yapılamaz'",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat 0,16 milyar TL'ye yükselirken brüt kâr da 0,16 milyar TL'ye çıkmış; bu iki kalemin artışı, brüt kâr marjının %89,0'dan %97,8'e yükselmesiyle birlikte sektör medyanı %20,6'nın çok üzerinde seyretmiştir. Özkaynak 0,62 milyar TL'ye, aktif toplamı 1,34 milyar TL'ye ve net borç 0,11 milyar TL'ye artmış; özkaynak kârlılığı %0,9'dan %13,8'e yükselmiş ve cari oran 0,91'den 0,68'e düşerken borç/özkaynak oranı 0,19'dan 0,18'e gerilemiştir, bu da sektör medyanı 1,29 ve 0,04 ile karşılaştırıldığında likidite ve finansal kaldıraçta farklı bir eğilim göstermektedir. Faaliyet kârı, net kâr, faaliyet nakit akışı ve yatırım harcaması değerleri önceki dönemle karşılaştırılamaz olduğundan, bu kalemleri",
+   "an": "2026-12-20T22:46:25+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "COSMO",
+   "unvan": "COSMOS YATIRIM HOLDİNG A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: net_marj: yön yanlış (çıkmış; önceki -3.61, şimdi -158.54)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %77,3 azaldı ve aynı dönemde brüt kâr %30,8 düşse de brüt kâr marjı %13,4'ten %40,8'e yükselerek sektör medyanına (%41,5) yaklaşmış; bu, gelir kaybına rağmen maliyet yapısının daha verimli hâle geldiğini gösteriyor. Faaliyet kârı ve FAVÖK negatif değer alırken net kâr marjı -%158,5'e çıkmış, bu da artan brüt kâr marjının işletme giderleri ve finansman maliyetlerindeki artışla dengelenmediğini işaret ediyor. Özkaynak %7,1 artış ve cari oran 1,70'e yükselmesi, özkaynak kârlılığı -%44,0 ve borç/özkaynak -0,01 gibi negatif kârlılık ve borçlanma göstergeleriyle birlikte likiditeyi bir nebze iyileştirdiğini, fakat kârlılık açısından hâlâ sektör medyanının gerisinde kaldığını ortaya koyuyor",
+   "an": "2026-12-20T22:46:57+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "GRNYO",
+   "unvan": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor:  15,46'dan 25,17'ye gerilerken",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Özkaynak ve aktif toplamı her ikisi de önceki döneme göre sırasıyla %16,7 ve %13,8 azalarak 0,08 milyar TL'ye geriledi; aynı zamanda net borç -0,08 milyar TL olarak artmış, bu da özkaynakların azalmasıyla borç-özkaynak dengesinin daha negatif bir seviyeye kaydığı anlamına geliyor. Brüt kâr marjı %96,5'e yükselirken net kâr marjı -%166,4 ve özkaynak kârlılığı -%15,3 gibi negatif kârlılık göstergeleri aynı dönemde keskin bir düşüş gösteriyor; bu, yüksek brüt kâr oranının net kâr ve özkaynak getirisine yansımadığına işaret ediyor. Cari oran 15,46'dan 25,17'ye gerilerken borç/özkaynak oranı -0,57'den -1,01'e yükselmiş, bu da likidite sıkışması ve borç yapısındaki artışın özkaynak erozyonuyla bir",
+   "an": "2026-12-20T22:47:20+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "TERA",
+   "unvan": "TERA YATIRIM MENKUL DEĞERLER A.Ş.",
+   "donem": "2026 2. çeyrek",
+   "neden": "oran yönü: borc_ozkaynak: yön yanlış (yükselerek; önceki -0.55, şimdi -1.59)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Net kâr %48,7'lik marjda %37,8'den yükselirken, net kâr %102,7 artarak 24,65 milyar TL'ye ulaştı; bu artış, özkaynakların %379,8 artışıyla 92,36 milyar TL'ye çıkması ve aktif toplamının %346,8 artışıyla 251,83 milyar TL'ye yükselmesiyle paralel bir büyüme izledi. Net borç -146,86 milyar TL olarak negatif seyrediyor ve önceki dönemde -10,56 milyar TL iken, borç/özkaynak oranı -1,59'a yükselerek sektör medyanı -0,91'in altında kalmaya devam etti.",
+   "an": "2026-12-20T22:47:33+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "IDGYO",
+   "unvan": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor:  0,16'dan 0,64'e gerilemesi",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Özkaynakların %26,1 azalarak 0,22 milyar TL'ye düşmesi, aktif toplamının %33,7 artarak 0,86 milyar TL'ye yükselmesi ve net borcun %171 artarak 0,48 milyar TL'ye çıkması, özkaynak kârlılığının %1,4'e (sektör medyanı %0,4) ve net kâr marjının %269,0'a (sektör medyanı %13,0) yükselmesiyle birlikte cari oranın 0,16'dan 0,64'e gerilemesi ve borç/özkaynak oranının 0,60'dan 2,18'e çıkması, likiditeyi azaltırken kârlılık göstergelerinin iyileştiğini gösteriyor. Brüt kâr marjının %100,0 (sektör medyanı %54,1) olması, faaliyet nakit akışının -0,02 milyar TL'ye (önceki -0,05 milyar TL) iyileşmesi ve yatırım harcamasının 0,00 milyar TL olması, artan varlık ve borç yapısının kâr oranlarını yukarı çektiği",
+   "an": "2026-12-20T22:47:48+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "KGYO",
+   "unvan": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor:  0,70'den 1,04'e düşerken",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat ve brüt kâr, önceki döneme göre sırasıyla %191,5 ve %159,2 artarken, özkaynak %23,8 azaldı ve net borç %558,7 yükseldi; bu artışların ardından net kâr marjı –%44,4'e iyileşirken (önceki –%96,9) özkaynak kârlılığı –%11,2'ye geriledi. Cari oran 0,70'den 1,04'e düşerken, borç/özkaynak oranı 0,13'den 1,08'e yükselmiş; bu likidite ve finansal kaldıraç değişiklikleri, net borçtaki büyük artışla paralel seyretmiştir. Faaliyet nakit akışı –0,07 milyar TL'ye gerilerken, faaliyet kârı ve FAVÖK negatiften pozitif 0,05-0,06 milyar TL'ye dönmüş, bu da kâr oluşumunun nakit akışı üzerindeki gecikmeli etkisini yansıtıyor.",
+   "an": "2026-12-20T22:47:55+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "KZBGY",
+   "unvan": "KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor: %130,8'den %25,5'e çıkan",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %894,1 artmasıyla birlikte net kâr 0,64 milyar TL'ye yükselmiş ve negatif %130,8'den %25,5'e çıkan net kâr marjı, gelir artışının kârlılığı da olumlu yönde etkilediğini gösteriyor; özkaynak kârlılığı da –%1,6'dan %2,3'e yükselerek özkaynakların getirisi artmış. Aktif toplamının %47,5 artması özkaynakların %36,4 artışını takip ederken, net borç %86,9 artarak borç/özkaynak oranı 0,14'ten 0,20'ye çıkmış ve sektör medyanı 0,02'nin çok üzerindedir. Faaliyet nakit akışı ise önceki dönemde +0,76 milyar TL iken –0,17 milyar TL'ye gerileyerek kâr artışının nakit akışıyla tam olarak desteklenmediğini ortaya koyuyor.",
+   "an": "2026-12-20T22:48:08+00:00",
    "yakin": {}
   }
  ]

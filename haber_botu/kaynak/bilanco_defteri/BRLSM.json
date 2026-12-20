@@ -1,6 +1,6 @@
 {
  "kod": "BRLSM",
- "cekildi": "2026-11-28T22:35:50Z",
+ "cekildi": "2026-12-20T22:21:57Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -14,7 +14,7 @@
    "Gross Profit": 235430000.0,
    "Operating Income": 158770000.0,
    "Net Income": -23810000.0,
-   "Net Cash (Debt)": -414280000.0,
+   "Net Cash (Debt)": -829560000.0,
    "Operating Cash Flow": 322770000.0,
    "Capital Expenditures": -9510000.0
   },
@@ -81,7 +81,7 @@
    "Total Common Equity": 1634000000.0,
    "Shareholders' Equity": 1634000000.0,
    "Total Liabilities & Equity": 8546000000.0,
-   "Net Cash (Debt)": -414280000.0,
+   "Net Cash (Debt)": -829560000.0,
    "Working Capital": 1008000000.0
   },
   "bilanco_onceki": {

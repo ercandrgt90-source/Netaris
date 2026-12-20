@@ -1,13 +1,13 @@
 ---
 slug: vbtyz-2026-3-ceyrek
 baslik: VBT YAZILIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %90,3 artması brüt kârı %70,3 yükselterek brüt kâr marjını %23,8 seviyesine taşıdı; brüt kârdaki bu artış ise faaliyet kârının %7018 artmasına ve FAVÖK'ün %49,5 düşmesine yol açtı çünkü FAVÖK önceki dönemde daha yüksek bir seviyedeydi.…
+ozet: Hasılat ve brüt kâr her ikisi de önceki döneme göre artmış; hasılat %90,3 artarken brüt kâr %70,3 yükselmiş, bu da brüt kâr marjının %26,6'dan %23,8'e gerilemesine yol açmış.…
 sirket: VBT YAZILIM A.Ş.
 kod: VBTYZ
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-12-18
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %90,3 artması brüt kârı %70,3 yükselterek brüt kâr marjını %23,8 seviyesine taşıdı; brüt kârdaki bu artış ise faaliyet kârının %7018 artmasına ve FAVÖK'ün %49,5 düşmesine yol açtı çünkü FAVÖK önceki dönemde daha yüksek bir seviyedeydi. Faaliyet nakit akışının pozitif 0,23 milyar TL'ye dönmesi ve yatırım harcamasının %10.813 artması, aktif toplamındaki %13,2 artışla birlikte şirketin likidite ve varlık büyümesinde birlikte hareket etti.
+Hasılat ve brüt kâr her ikisi de önceki döneme göre artmış; hasılat %90,3 artarken brüt kâr %70,3 yükselmiş, bu da brüt kâr marjının %26,6'dan %23,8'e gerilemesine yol açmış. FAVÖK %49,5 düşmüş olmasına rağmen net borç %11,5 azalarak %0,54 milyar TL'ye inmiş ve cari oran %1,24'den %2,32'ye yükselmiş; bu durum likiditenin iyileştiğini gösteriyor. Net kâr ise -%23,2'den -%1,9'a iyileşmiş, özkaynak kârlılığı da -%9,2'den -%1,1'e yükselmiş, bu da özkaynak artışı %23,2 ile desteklenmiş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,14 @@ Hasılatın %90,3 artması brüt kârı %70,3 yükselterek brüt kâr marjını 
 | --- | ---: |
 | Hasılat | %90,3 |
 | Brüt kâr | %70,3 |
-| Faaliyet kârı | %7018,0 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%49,5 |
 | Özkaynak | %23,2 |
 | Aktif toplamı | %13,2 |
 | Ticari alacaklar | -%19,2 |
 | Stoklar | %259,2 |
 | Net borç | -%11,5 |
-| Yatırım harcaması | %10813,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %243,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

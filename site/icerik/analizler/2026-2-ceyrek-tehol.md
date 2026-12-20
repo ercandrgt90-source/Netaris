@@ -1,13 +1,13 @@
 ---
 slug: tehol-2026-2-ceyrek
 baslik: TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %8746,6 artması brüt kârın %5695,3 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %13,8 seviyesinde sektör medyanıyla eşleşmesine yol açmıştır; aynı artışlar faaliyet kârı ve FAVÖK'ün negatiften pozitif değerlere geçmesini sağlayarak nakit akışının -0,22 milyar TL'den 1,39…
+ozet: Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış.…
 sirket: TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.
 kod: TEHOL
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-12-02
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8746,6 artması brüt kârın %5695,3 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %13,8 seviyesinde sektör medyanıyla eşleşmesine yol açmıştır; aynı artışlar faaliyet kârı ve FAVÖK'ün negatiften pozitif değerlere geçmesini sağlayarak nakit akışının -0,22 milyar TL'den 1,39 milyar TL'ye yükselmesine katkıda bulunmuştur. Net kârın %66,9 düşmesi özkaynakların %203,5 artışı ve aktif toplamının %367,1 genişlemesiyle birlikte özkaynak kârlılığının %3,3 seviyesine gerilemesine, ancak cari oranın 1,23 ile sektör medyanıyla aynı kalmasına neden olmuştur. Net borcun -4,66 milyar TL'ye derinleşmesi borç/özkaynak oranını -0,39'a indirirken, yatırım harcamasındaki %12346,2 artışın aktif büyümesi ve özkaynak artışıyla uyumlu olduğu görülmektedir.
+Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış. Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş; bu büyüme net borcun -4,66 milyar TL'ye (daha fazla negatif) ve faaliyet nakit akışının 1,39 milyar TL'ye (önceki -0,22 milyar TL) geçmesiyle paralel seyretmiş. Brüt kâr marjı %13,8 (sektör medyanı %13,8) ve cari oran 1,23 (sektör medyanı 1,23) aynı seviyede kalırken, net kâr marjı %9,8 (sektör medyanı -%434,2) ve özkaynak kârlılığı %3,3 (sektör medyanı -%3,2) önceki döneme göre düşmüş; borç/özkaynak oranı -0,39 (sektör medyanı 0,02) ise önceki -0,23'ten daha negatif bir değere kaymış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %8746,6 |
-| Brüt kâr | %5695,3 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
 | Net kâr | -%66,9 |
 | Özkaynak | %203,5 |
 | Aktif toplamı | %367,1 |
-| Ticari alacaklar | %10972,1 |
-| Yatırım harcaması | %12346,2 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

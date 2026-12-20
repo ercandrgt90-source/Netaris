@@ -1,6 +1,6 @@
 {
  "kod": "HKTM",
- "cekildi": "2026-11-24T18:48:18Z",
+ "cekildi": "2026-12-20T22:31:34Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -19,12 +19,13 @@
    "Capital Expenditures": -1280000.0
   },
   "gelir_onceki": {
-   "Revenue": 127990000.0,
-   "Gross Profit": 112290000.0,
-   "Operating Income": 66730000.00000001,
-   "Net Income": -11820000.0,
+   "Revenue": 166070000.0,
+   "Gross Profit": 145690000.0,
+   "Operating Income": 86570000.0,
+   "Net Income": -15120000.0,
    "Net Cash (Debt)": -233960000.0,
-   "Operating Cash Flow": 66110000.0
+   "Operating Cash Flow": 88080000.0,
+   "Capital Expenditures": 400000.0
   },
   "_donem": {
    "gelir": [
@@ -39,8 +40,8 @@
   },
   "gelir_g1": {
    "Revenue": 206640000.0,
-   "Gross Profit": 88970000.0,
-   "Operating Income": 10770000.0,
+   "Gross Profit": 87460000.0,
+   "Operating Income": 540000.0,
    "Net Income": -99630000.0,
    "Net Cash (Debt)": -356330000.0,
    "Operating Cash Flow": 71990000.0,
@@ -142,15 +143,17 @@
   },
   "nakit": {
    "Net Income": -73840000.0,
-   "Depreciation & Amortization": 14370000.0,
+   "Depreciation & Amortization": 4670000.0,
    "Operating Cash Flow": -63220000.0,
-   "Capital Expenditures": -1280000.0
+   "Capital Expenditures": -1280000.0,
+   "Cash Interest Paid": 48260000.0
   },
   "nakit_onceki": {
-   "Net Income": -14060000.0,
-   "Depreciation & Amortization": 3120000.0,
-   "Operating Cash Flow": 66110000.0,
-   "Cash Interest Paid": 59340000.0
+   "Net Income": -17310000.0,
+   "Depreciation & Amortization": 12210000.0,
+   "Operating Cash Flow": 88080000.0,
+   "Capital Expenditures": 400000.0,
+   "Cash Interest Paid": 75340000.0
   },
   "nakit_g1": {
    "Net Income": -94920000.0,

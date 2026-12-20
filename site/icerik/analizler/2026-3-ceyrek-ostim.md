@@ -1,13 +1,13 @@
 ---
 slug: ostim-2026-3-ceyrek
 baslik: OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETME A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net kârın %-29,9 negatif kalmasına rağmen nakit akışının pozitifleşmesiyle birlikte işletmenin operasyonel performansının kısmen iyileştiğini ortaya koyar.
+ozet: Hasılat %15,5 azalsa da brüt kâr %37,6 artmış ve brüt kâr marjı %16,0'dan %26,0'a yükselmiş; bu, satışların azalmasına rağmen maliyetlerin daha fazla düşürülerek kârlılığın iyileştiğini gösteriyor.…
 sirket: OSTİM ENDÜSTRİYEL YATIRIMLAR VE İŞLETME A.Ş.
 kod: OSTIM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-12-18
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net kârın %-29,9 negatif kalmasına rağmen nakit akışının pozitifleşmesiyle birlikte işletmenin operasyonel performansının kısmen iyileştiğini ortaya koyar.
+Hasılat %15,5 azalsa da brüt kâr %37,6 artmış ve brüt kâr marjı %16,0'dan %26,0'a yükselmiş; bu, satışların azalmasına rağmen maliyetlerin daha fazla düşürülerek kârlılığın iyileştiğini gösteriyor. Özkaynak %29,8 ve aktif toplamı %31,3 artarken net borç %85,2 yükselmiş, bu da bilanço büyüklüğünün genişlediği ancak borçlanmanın da aynı oranda arttığı anlamına geliyor. Cari oran %2,59'dan %2,60'a hafifçe yükselmiş ve sektör medyanı %2,56'nın üzerinde kalırken, özkaynak kârlılığı ve net kâr marjı negatif seyrederek sektör medyanlarından geride kalıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,13 +26,18 @@ Faaliyet kârının sıfıra yükselmesi ve FAVÖK'in %0,01'e çıkması, net k�
 | --- | ---: |
 | Hasılat | -%15,5 |
 | Brüt kâr | %37,6 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %29,8 |
 | Aktif toplamı | %31,3 |
 | Ticari alacaklar | %11,2 |
 | Stoklar | %42,2 |
 | Net borç | %85,2 |
-| Yatırım harcaması | %28,6 |
-| Finansman gideri | %81,5 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

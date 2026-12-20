@@ -1,6 +1,6 @@
 {
  "kod": "SEGYO",
- "cekildi": "2026-12-19T01:27:07Z",
+ "cekildi": "2026-12-20T21:51:44Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -26,6 +26,9 @@
     "Q3 2026"
    ],
    "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
     "Q3 2026"
    ]
   },
@@ -87,6 +90,36 @@
    "Shareholders' Equity": 6495000000.0,
    "Total Liabilities & Equity": 7334000000.0,
    "Net Cash (Debt)": -200490000.0
+  },
+  "nakit": {
+   "Net Income": -90740000.0,
+   "Depreciation & Amortization": 3100000.0,
+   "Operating Cash Flow": 98670000.0,
+   "Cash Interest Paid": 15340000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -157980000.0,
+   "Depreciation & Amortization": 2680000.0,
+   "Operating Cash Flow": 178190000.0,
+   "Cash Interest Paid": 13310000.0
+  },
+  "nakit_g1": {
+   "Net Income": -232750000.0,
+   "Depreciation & Amortization": 1860000.0,
+   "Operating Cash Flow": 39550000.0,
+   "Cash Interest Paid": 7740000.0
+  },
+  "nakit_g2": {
+   "Net Income": -393750000.0,
+   "Depreciation & Amortization": 2650000.0,
+   "Operating Cash Flow": -37760000.0,
+   "Cash Interest Paid": 7840000.0
+  },
+  "nakit_g3": {
+   "Net Income": -867990000.0,
+   "Depreciation & Amortization": 2610000.0,
+   "Operating Cash Flow": -178500000.0,
+   "Cash Interest Paid": 13520000.0
   }
  }
 }

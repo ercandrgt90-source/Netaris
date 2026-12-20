@@ -1,6 +1,6 @@
 {
  "kod": "ENDAE",
- "cekildi": "2026-11-28T22:22:34Z",
+ "cekildi": "2026-12-20T22:04:23Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -21,7 +21,7 @@
    "Net Income": -187200000.0,
    "Net Cash (Debt)": 1326000000.0,
    "Operating Cash Flow": -165970000.0,
-   "Capital Expenditures": 10070000.0
+   "Capital Expenditures": 8820000.0
   },
   "_donem": {
    "gelir": [
@@ -142,7 +142,7 @@
    "Net Income": -185300000.0,
    "Depreciation & Amortization": 175490000.0,
    "Operating Cash Flow": -165970000.0,
-   "Capital Expenditures": 10070000.0,
+   "Capital Expenditures": 8820000.0,
    "Cash Interest Paid": 26080000.0
   },
   "nakit_g1": {

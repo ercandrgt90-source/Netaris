@@ -1,0 +1,145 @@
+{
+ "kod": "SARAE",
+ "cekildi": "2026-12-20T22:42:08Z",
+ "ceyrek": 1,
+ "sema": "cd5f150b28ca53cb",
+ "bitis": "2026-09-30",
+ "tablolar": {
+  "_mali": {
+   "yil_sonu_ayi": 12,
+   "son_bitis": "2026-09-30"
+  },
+  "gelir": {
+   "Revenue": 2790000000.0,
+   "Gross Profit": 417440000.0,
+   "Operating Income": 53490000.0,
+   "Net Income": 193460000.0,
+   "Net Cash (Debt)": -4855000000.0,
+   "Operating Cash Flow": 1776000000.0,
+   "Capital Expenditures": -4000000.0
+  },
+  "gelir_onceki": {
+   "Revenue": 1791000000.0,
+   "Gross Profit": 86970000.0,
+   "Operating Income": -29140000.0,
+   "Net Income": -4820000.0,
+   "Operating Cash Flow": 59030000.0,
+   "Capital Expenditures": -67110000.0
+  },
+  "_donem": {
+   "gelir": [
+    "Q3 2026"
+   ],
+   "bilanco": [
+    "Q3 2026"
+   ],
+   "nakit": [
+    "Q3 2026"
+   ]
+  },
+  "gelir_g1": {
+   "Revenue": 3094000000.0,
+   "Gross Profit": 754940000.0,
+   "Operating Income": 341340000.0,
+   "Net Income": 360140000.0,
+   "Net Cash (Debt)": -7616000000.0,
+   "Operating Cash Flow": -718320000.0,
+   "Capital Expenditures": -82330000.0
+  },
+  "gelir_g2": {
+   "Revenue": 3628000000.0,
+   "Gross Profit": 968360000.0,
+   "Operating Income": 668650000.0,
+   "Net Income": 396010000.0,
+   "Net Cash (Debt)": -6533000000.0,
+   "Operating Cash Flow": -261240000.0,
+   "Capital Expenditures": -69820000.0
+  },
+  "gelir_g3": {
+   "Revenue": 1791000000.0,
+   "Gross Profit": 86970000.0,
+   "Operating Income": -29140000.0,
+   "Net Income": -4820000.0,
+   "Operating Cash Flow": 59030000.0,
+   "Capital Expenditures": -67110000.0
+  },
+  "_seri_bitis": [
+   "2026-09-30",
+   "2026-06-30",
+   "2026-03-31",
+   "2025-09-30"
+  ],
+  "bilanco": {
+   "Accounts Receivable": 6159000000.0,
+   "Inventory": 7980000000.0,
+   "Total Current Assets": 18166000000.0,
+   "Total Assets": 25286000000.0,
+   "Total Current Liabilities": 11486000000.0,
+   "Total Liabilities": 13794000000.0,
+   "Shareholders' Equity": 11492000000.0,
+   "Total Liabilities & Equity": 25286000000.0,
+   "Net Cash (Debt)": -4855000000.0,
+   "Working Capital": 6680000000.0
+  },
+  "bilanco_onceki": {},
+  "bilanco_g1": {
+   "Accounts Receivable": 4756000000.0,
+   "Inventory": 7191000000.0,
+   "Total Current Assets": 13470000000.0,
+   "Total Assets": 20236000000.0,
+   "Total Current Liabilities": 10098000000.0,
+   "Total Liabilities": 12452000000.0,
+   "Shareholders' Equity": 7783000000.0,
+   "Total Liabilities & Equity": 20236000000.0,
+   "Net Cash (Debt)": -7616000000.0,
+   "Working Capital": 3372000000.0
+  },
+  "bilanco_g2": {
+   "Accounts Receivable": 4677000000.0,
+   "Inventory": 6313000000.0,
+   "Total Current Assets": 12347000000.0,
+   "Total Assets": 18702000000.0,
+   "Total Current Liabilities": 9407000000.0,
+   "Total Liabilities": 11695000000.0,
+   "Shareholders' Equity": 7007000000.0,
+   "Total Liabilities & Equity": 18702000000.0,
+   "Net Cash (Debt)": -6533000000.0,
+   "Working Capital": 2940000000.0
+  },
+  "bilanco_g3": {},
+  "nakit": {
+   "Net Income": 233280000.0,
+   "Depreciation & Amortization": 158920000.0,
+   "Operating Cash Flow": 1776000000.0,
+   "Capital Expenditures": -4000000.0,
+   "Cash Interest Paid": 30390000.0
+  },
+  "nakit_onceki": {
+   "Net Income": -4230000.0,
+   "Depreciation & Amortization": 124480000.0,
+   "Operating Cash Flow": 59030000.0,
+   "Capital Expenditures": -67110000.0,
+   "Cash Interest Paid": 111600000.0
+  },
+  "nakit_g1": {
+   "Net Income": 346260000.0,
+   "Depreciation & Amortization": 143660000.0,
+   "Operating Cash Flow": -718320000.0,
+   "Capital Expenditures": -82330000.0
+  },
+  "nakit_g2": {
+   "Net Income": 370070000.0,
+   "Depreciation & Amortization": 130580000.00000001,
+   "Operating Cash Flow": -261240000.0,
+   "Capital Expenditures": -69820000.0,
+   "Cash Interest Paid": 69570000.0
+  },
+  "nakit_g3": {
+   "Net Income": -4230000.0,
+   "Depreciation & Amortization": 124480000.0,
+   "Operating Cash Flow": 59030000.0,
+   "Capital Expenditures": -67110000.0,
+   "Cash Interest Paid": 111600000.0
+  }
+ }
+}

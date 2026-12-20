@@ -1,13 +1,13 @@
 ---
 slug: bulgs-2026-3-ceyrek
 baslik: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr birlikte %78,4 ve %69,4 azalarak düşmüş, bu da brüt kâr marjının %53,8 seviyesinde sektör medyanının (%48,0) üzerinde kalmasını sağlamış; ancak faaliyet kârı, FAVÖK ve net kârın hepsinin milyarlarca negatif değere kayması, net kâr marjının -%2156,8 ve özkaynak kârlılığının…
+ozet: Hasılat %83,4 azaldığı için brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %76,6, %80,4 ve %80,0 düşmüş; bu düşüşler net kârın -4,29 milyar TL'ye gerilemesine yol açmıştır.…
 sirket: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: BULGS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-06
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte %78,4 ve %69,4 azalarak düşmüş, bu da brüt kâr marjının %53,8 seviyesinde sektör medyanının (%48,0) üzerinde kalmasını sağlamış; ancak faaliyet kârı, FAVÖK ve net kârın hepsinin milyarlarca negatif değere kayması, net kâr marjının -%2156,8 ve özkaynak kârlılığının -%111,6 olmasına yol açmış. Net borcun -0,51 milyar TL'ye iyileşmesi, özkaynak ve aktif toplamının %41,0-%40,9 azalarak 3,84-3,85 milyar TL'ye gerilemesiyle birlikte cari oranın 99,54'ye yükselmesine ve borç/özkaynak oranının -0,13'e (sektör medyanı -0,14) yaklaşmasına neden olmuş. Faaliyet nakit akışının -5,57 milyar TL'ye düşmesi, yatırım harcamasının sıfır kalmasıyla birlikte likidite çıkışının artmasına ve kârların negatifleşmesine paralel bir seyir izlemiştir.
+Hasılat %83,4 azaldığı için brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %76,6, %80,4 ve %80,0 düşmüş; bu düşüşler net kârın -4,29 milyar TL'ye gerilemesine yol açmıştır. Brüt kâr marjı %53,3'e yükselmiş (sektör medyanı %41,5) ancak net kâr marjı -%2156,8 (sektör medyanı %7,1) ve özkaynak kârlılığı -%111,6 (sektör medyanı %0,1) gibi negatif oranlar, kârın azaldığı dönemde kârlılık oranlarının gerilediğini göstermektedir. Cari oran 99,54 (sektör medyanı 2,56) ve borç/özkaynak -0,13 (sektör medyanı -0,01) değerleri, likidite ve finansal yapı açısından önceki döneme göre iyileşme, ancak sektör ortalamalarının çok altında kalma durumunu yansıtmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -30,7 +30,7 @@ Hasılat ve brüt kâr birlikte %78,4 ve %69,4 azalarak düşmüş, bu da brüt 
 | FAVÖK | -%80,0 |
 | Özkaynak | -%41,0 |
 | Aktif toplamı | -%40,9 |
-| Yatırım harcaması | -%90,6 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -72,15 +72,15 @@ Hasılat ve brüt kâr birlikte %78,4 ve %69,4 azalarak düşmüş, bu da brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %53,3 | %41,5 |
-| Net kâr marjı | -%2156,8 | %0,3 |
-| Özkaynak kârlılığı | -%111,6 | -%2,3 |
-| Cari oran | 99,54 | 5,14 |
-| Borç / özkaynak | -0,13 | 0,00 |
+| Net kâr marjı | -%2156,8 | %7,1 |
+| Özkaynak kârlılığı | -%111,6 | %0,1 |
+| Cari oran | 99,54 | 2,56 |
+| Borç / özkaynak | -0,13 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -89,7 +89,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%83,4 geriledi.
-- Özkaynak kârlılığı -%111,6; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

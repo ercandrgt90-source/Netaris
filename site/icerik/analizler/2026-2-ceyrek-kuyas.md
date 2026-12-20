@@ -1,13 +1,13 @@
 ---
 slug: kuyas-2026-2-ceyrek
 baslik: KUYAŞ YATIRIM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %32,3 düşmesiyle brüt kâr negatiften -%18,7'ye gerileyerek brüt kâr marjının da aynı oranda bozulması, faaliyet ve FAVÖK kârlarının da sırasıyla -%04 ve -%04 milyar TL'ye düşmesine yol açtı; bu kâr kayıpları net kârın -%4439,4'lük negatif marja ve özkaynak kârlılığının -%61,4'e…
+ozet: Hasılat %32,3 azaldı ve aynı dönemde net kâr -1,27 milyar TL'ye yükselirken, brüt kâr marjı -%18,7'ye (sektör medyanı %13,8) ve net kâr marjı -%4439,4'e (sektör medyanı -%434,2) iyileşti; bu iyileşme, faaliyet kârı ve FAVÖK'ün -0,04 milyar TL'ye (önceki -0,06 milyar TL) yükselmesiyle paralel…
 sirket: KUYAŞ YATIRIM A.Ş.
 kod: KUYAS
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-27
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,3 düşmesiyle brüt kâr negatiften -%18,7'ye gerileyerek brüt kâr marjının da aynı oranda bozulması, faaliyet ve FAVÖK kârlarının da sırasıyla -%04 ve -%04 milyar TL'ye düşmesine yol açtı; bu kâr kayıpları net kârın -%4439,4'lük negatif marja ve özkaynak kârlılığının -%61,4'e gerilemesine neden olurken, özkaynakların %19,6 azalması aktif toplamındaki %0,9 artışa rağmen özkaynak/aktif oranını zayıflattı. Net borçun %68,6 azalması borç/özkaynak oranını 0,02'ye indirirken, cari oran 1,39 seviyesinde sabit kaldı; böylece likidite göstergeleri kâr ve özkaynak erozyonundan bağımsız olarak iyileşti. Faaliyet nakit akışı -%0,49 milyar TL'ye düşmesi, yatırım harcamasının sıfır kalmasıyla birlikte nakit çıkışının azalmasına rağmen, kâr kayıplarının devam etmesi net kâr ve özkaynak kârlılığındaki dramatik düşüşleri açıklıyor.
+Hasılat %32,3 azaldı ve aynı dönemde net kâr -1,27 milyar TL'ye yükselirken, brüt kâr marjı -%18,7'ye (sektör medyanı %13,8) ve net kâr marjı -%4439,4'e (sektör medyanı -%434,2) iyileşti; bu iyileşme, faaliyet kârı ve FAVÖK'ün -0,04 milyar TL'ye (önceki -0,06 milyar TL) yükselmesiyle paralel seyretti. Özkaynak %19,6 azalarak 2,07 milyar TL oldu ve özkaynak kârlılığı -%61,4'e (sektör medyanı -%3,2) geriledi; aynı anda net borç %68,6 düşerek 0,05 milyar TL, borç/özkaynak oranı 0,02'ye (sektör medyanı 0,02) geriledi. Aktif toplamı %0,9 artarak 4,47 milyar TL oldu, cari oran 1,39'a (sektör medyanı 1,23) düşerken, faaliyet nakit akışı -0,49 milyar TL'ye (önceki -0,84 milyar TL) iyileşti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%32,3 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | -%19,6 |
 | Aktif toplamı | %0,9 |
 | Ticari alacaklar | -%20,3 |
 | Stoklar | -%77,2 |
 | Net borç | -%68,6 |
-| Yatırım harcaması | %21,7 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %17,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

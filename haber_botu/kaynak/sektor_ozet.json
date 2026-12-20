@@ -1103,10 +1103,10 @@
  "Gayrimenkul": {
   "sektor": "Gayrimenkul",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 51,
+  "sirket_sayisi": 53,
   "medyan": {
    "brut_marj": 54.05663498315201,
-   "net_marj": 17.952147421607968,
+   "net_marj": 12.969671790610718,
    "roe": 0.4155486756105951,
    "cari_oran": 3.003877809433365,
    "borc_ozkaynak": 0.023971444161513276
@@ -1415,6 +1415,16 @@
     "roe": 3.25264583862501,
     "cari_oran": 1.2290057313730376,
     "borc_ozkaynak": -0.3948014562695792
+   },
+   "TSGYO": {
+    "net_marj": -16.697588126159555,
+    "roe": -0.15065670873036313,
+    "borc_ozkaynak": 0.017460726242595932
+   },
+   "ZERGY": {
+    "net_marj": 5.531176006314128,
+    "roe": 4.2485601697484086,
+    "borc_ozkaynak": 0.4304334646862686
    }
   },
   "atlanan": [
@@ -1427,56 +1437,12 @@
     "eksik: hasilat"
    ],
    [
-    "SNGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
-    "SRVGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
-    "SURGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
-   ],
-   [
-    "SVGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "TEHOL",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
     "TRGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "TSGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "UFUK",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "VKGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "VRGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "YGGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "ZERGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "ZRGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+    "eksik: hasilat"
    ]
   ],
   "ana_donem": "2026-09-30",
@@ -1534,7 +1500,9 @@
    "PEKGY": "2026-06-30",
    "SNGYO": "2026-09-30",
    "SRVGY": "2026-09-30",
-   "TEHOL": "2026-06-30"
+   "TEHOL": "2026-06-30",
+   "TSGYO": "2026-09-30",
+   "ZERGY": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -1583,7 +1551,18 @@
    "PSGYO",
    "RGYAS",
    "RYGYO",
-   "SEGYO"
+   "SEGYO",
+   "SNGYO",
+   "SRVGY",
+   "SURGY",
+   "SVGYO",
+   "TEHOL",
+   "TSGYO",
+   "VKGYO",
+   "VRGYO",
+   "YGGYO",
+   "ZERGY",
+   "ZRGYO"
   ],
   "mali": {
    "MRGYO": 3
@@ -1849,6 +1828,10 @@
   },
   "atlanan": [
    [
+    "NATEN",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
     "TRCAS",
     "eksik: hasilat"
    ]
@@ -1928,7 +1911,6 @@
    "MASFN",
    "METEN",
    "MOGAN",
-   "NATEN",
    "ODAS",
    "PAMEL",
    "TATEN",
@@ -1941,13 +1923,13 @@
  "Sanayi": {
   "sektor": "Sanayi",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 83,
+  "sirket_sayisi": 104,
   "medyan": {
-   "brut_marj": 22.700108375909583,
-   "net_marj": -1.1305792972459638,
-   "roe": -0.30962368054505596,
-   "cari_oran": 1.3734009537506624,
-   "borc_ozkaynak": 0.1639968505656308
+   "brut_marj": 22.39678583933094,
+   "net_marj": -0.424336420595645,
+   "roe": -0.06101151398891269,
+   "cari_oran": 1.3727837068290922,
+   "borc_ozkaynak": 0.2048432422059484
   },
   "sirket": {
    "ADEL": {
@@ -2000,11 +1982,9 @@
     "borc_ozkaynak": 0.47046843177189407
    },
    "ALVES": {
-    "brut_marj": 16.326760563380283,
-    "net_marj": 0.42917505030181086,
-    "roe": 0.6593508500772798,
-    "cari_oran": 1.1683866753755716,
-    "borc_ozkaynak": 1.3752704791344668
+    "brut_marj": 2.918941798941799,
+    "net_marj": -86.39153439153439,
+    "cari_oran": 0.5669662590246058
    },
    "ANELE": {
     "brut_marj": -55.23836178748017,
@@ -2061,9 +2041,9 @@
     "cari_oran": 0.3956777371682822
    },
    "BRKSN": {
-    "brut_marj": 36.26215034593998,
-    "net_marj": 0.4838915064306635,
-    "roe": 0.11521785270307147,
+    "brut_marj": 36.113587164141094,
+    "net_marj": 1.2606647141219915,
+    "roe": 0.3001728267790546,
     "cari_oran": 3.423133611022108,
     "borc_ozkaynak": -0.15053111387364443
    },
@@ -2072,7 +2052,7 @@
     "net_marj": -1.1305792972459638,
     "roe": -1.4571603427172584,
     "cari_oran": 1.1537992065913947,
-    "borc_ozkaynak": 0.2535373317013464
+    "borc_ozkaynak": 0.5076866585067319
    },
    "BURCE": {
     "brut_marj": -0.861878453038674,
@@ -2226,7 +2206,7 @@
     "net_marj": -19.312587087784486,
     "roe": -2.201553123896929,
     "cari_oran": 1.181094527363184,
-    "borc_ozkaynak": 0.04973173314507589
+    "borc_ozkaynak": 0.05236498411577833
    },
    "GEREL": {
     "brut_marj": 66.32682843369129,
@@ -2289,7 +2269,7 @@
     "net_marj": -312.79231303542485,
     "roe": -81.93534691897138,
     "cari_oran": 0.6748991121872477,
-    "borc_ozkaynak": 2.0266254245511885
+    "borc_ozkaynak": 2.0320839398350317
    },
    "MEGMT": {
     "brut_marj": 7.214424951267056,
@@ -2397,11 +2377,11 @@
     "borc_ozkaynak": 0.2618628529519619
    },
    "TMSN": {
-    "brut_marj": -27.734342739160354,
-    "net_marj": -92.63592567102546,
-    "roe": -8.86517815978397,
-    "cari_oran": 1.681939163498099,
-    "borc_ozkaynak": 0.5012843311598498
+    "brut_marj": 10.212867355043686,
+    "net_marj": -38.67831612390786,
+    "roe": -3.1339940790320506,
+    "cari_oran": 1.2965959395512137,
+    "borc_ozkaynak": 0.4152400566353456
    },
    "TTRAK": {
     "brut_marj": 12.554296908270166,
@@ -2569,7 +2549,140 @@
     "net_marj": -16.077300613496934,
     "roe": -0.9121158330722914,
     "cari_oran": 2.0379723157500935,
-    "borc_ozkaynak": 0.07326581044864432
+    "borc_ozkaynak": 0.0739619226619331
+   },
+   "MZHLD": {
+    "brut_marj": 24.053853035970292,
+    "net_marj": 0.27810414892584967,
+    "roe": 0.05802968960863698,
+    "cari_oran": 0.6181307097680956,
+    "borc_ozkaynak": 0.05353801169590643
+   },
+   "ONRYT": {
+    "brut_marj": 67.27431429818377,
+    "net_marj": 7.788632624970624,
+    "roe": 0.7129686539643515,
+    "cari_oran": 5.7641459545214175,
+    "borc_ozkaynak": 0.016358328211432082
+   },
+   "ORGE": {
+    "brut_marj": 51.62315930388219,
+    "net_marj": 13.705488621151272,
+    "roe": 3.647310295689348,
+    "cari_oran": 4.680400890868597,
+    "borc_ozkaynak": -0.06369077306733167
+   },
+   "OZATD": {
+    "brut_marj": 20.952756445419638,
+    "net_marj": 10.754936917169502,
+    "roe": 1.29950289975145,
+    "cari_oran": 1.7940974605353466,
+    "borc_ozkaynak": 0.21188898094449046
+   },
+   "PRKAB": {
+    "brut_marj": 9.072757475083057,
+    "net_marj": -3.5925249169435216,
+    "roe": -37.79490405787983,
+    "cari_oran": 0.9572451346173237,
+    "borc_ozkaynak": 5.3056516724336795
+   },
+   "QUAGR": {
+    "brut_marj": 22.79746317512275,
+    "net_marj": -17.845744680851062,
+    "roe": -3.999908290535583,
+    "cari_oran": 1.2479063898130092,
+    "borc_ozkaynak": 0.5563096111518708
+   },
+   "RALYH": {
+    "brut_marj": 2.1762948207171315,
+    "net_marj": -51.04980079681274,
+    "roe": -5.5789702840970925,
+    "cari_oran": 0.6783542039355993,
+    "borc_ozkaynak": 0.36987046914117777
+   },
+   "SARAE": {
+    "brut_marj": 14.962007168458783,
+    "net_marj": 6.934050179211469,
+    "roe": 1.6834319526627217,
+    "cari_oran": 1.5815775726971966,
+    "borc_ozkaynak": 0.42246780368952314
+   },
+   "SISE": {
+    "brut_marj": 24.14209398484894,
+    "net_marj": -0.44558295355084054,
+    "roe": -0.09604900200379941,
+    "cari_oran": 2.2093504401677357,
+    "borc_ozkaynak": 0.4868907278736305
+   },
+   "TAVHL": {
+    "brut_marj": 39.61570285924428,
+    "net_marj": 27.847752137537924,
+    "roe": 9.327844956784167,
+    "cari_oran": 1.256326431771401,
+    "borc_ozkaynak": 0.9397339300745242
+   },
+   "TCKRC": {
+    "brut_marj": 38.450526315789475,
+    "net_marj": 31.842947368421054,
+    "roe": 9.035483870967742,
+    "cari_oran": 7.94297120045623,
+    "borc_ozkaynak": 0.10296535244922342
+   },
+   "TGSAS": {
+    "brut_marj": 100.03192848020434,
+    "net_marj": 8.812260536398467,
+    "roe": 1.2784288294965027,
+    "cari_oran": 1.0206424612600384,
+    "borc_ozkaynak": -0.028602529065727918
+   },
+   "THYAO": {
+    "brut_marj": 17.221017112557245,
+    "net_marj": 15.557965774885515,
+    "roe": 5.5524493570169025,
+    "cari_oran": 0.9685566573438427,
+    "borc_ozkaynak": 0.6112855361059739
+   },
+   "TLMAN": {
+    "brut_marj": 0.06733628864822401,
+    "net_marj": -18.057348072498737,
+    "roe": -1.5136406396989652,
+    "cari_oran": 6.454944487477408,
+    "borc_ozkaynak": -0.17402634054562557
+   },
+   "UCAYM": {
+    "brut_marj": 27.308420056764426,
+    "net_marj": 6.107852412488174,
+    "roe": 2.7137452711223204,
+    "cari_oran": 2.614194722474977,
+    "borc_ozkaynak": -0.2003825136612022
+   },
+   "ULUSE": {
+    "brut_marj": 17.172422954303933,
+    "net_marj": 13.655154091392136,
+    "roe": 33.35366645035691,
+    "cari_oran": 1.0262866629773104,
+    "borc_ozkaynak": 1.0421804023361454
+   },
+   "USAK": {
+    "brut_marj": 8.162436548223349,
+    "net_marj": -104.75888324873097,
+    "roe": -30.687732342007436,
+    "cari_oran": 3.2019774011299433,
+    "borc_ozkaynak": 0.49925650557620815
+   },
+   "YEOTK": {
+    "brut_marj": 25.455378622980867,
+    "net_marj": 9.469355023484935,
+    "roe": 11.210904652109047,
+    "cari_oran": 1.1504748338081672,
+    "borc_ozkaynak": 0.7322663773226638
+   },
+   "YYAPI": {
+    "brut_marj": -319.54887218045116,
+    "net_marj": -3343.1077694235582,
+    "roe": -2.1731834473769958,
+    "cari_oran": 5.698938401881635,
+    "borc_ozkaynak": -0.0055588139459107205
    }
   },
   "atlanan": [
@@ -2590,412 +2703,52 @@
     "eksik: hasilat, brut_kar, stoklar"
    ],
    [
-    "ASELS",
-    "eksik: aktif_toplami, ozkaynak, stoklar"
-   ],
-   [
-    "ASTOR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BERA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BETAE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BEYAZ",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BIENY",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BORLS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BRKSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BRLSM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BURCE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BURVA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "BVSAN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CELHA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CEMAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CLEBI",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "CUSAN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "DMSAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "DOCO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "DOGUB",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "DOHOL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EGGUB",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EGPRO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EKIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EKOS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EMKEL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ENKAI",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EPLAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ERBOS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ESCAR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EUPWR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "EUREN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "FORMT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GEREL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GESAN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GLRMK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GLYHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GRSEL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GSDDE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "GSDHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "HATSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "HKTM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "HOROZ",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "HRKET",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "IHLAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "IMASM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ISKPL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "IZINV",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KARSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KATMR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KCHOL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KLMSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KLRHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KLSER",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "KONTR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "LIDER",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "LRSHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
     "LYDHO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MAKIM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MAKTK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MANAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: stoklar"
    ],
    [
     "MARMR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MEGMT",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: hasilat, brut_kar, stoklar"
    ],
    [
     "MMCAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MZHLD",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "NIBAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ONRYT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ORGE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OZATD",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "OZYSR",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: hasilat, brut_kar, stoklar"
    ],
    [
     "PAHOL",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: stoklar"
    ],
    [
-    "PAPIL",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "BEYAZ",
+    "özdeşlik: Isletme sermayesi: -33,600,000 != -33,00"
    ],
    [
-    "PASEU",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "BIENY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
-    "PGSUS",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "DOCO",
+    "kaynakta sayfa yok: HTTP 404"
    ],
    [
-    "PKART",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "EKIM",
+    "kaynakta sayfa yok: HTTP 404"
    ],
    [
-    "PLTUR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PNLSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PRKAB",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PRZMA",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PSDTC",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "QUAGR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "RALYH",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "RYSAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SAMAT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SANEL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SARAE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SAYAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SDTTR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "SISE",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "OZYSR",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "SKYLP",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "eksik: stoklar"
    ],
    [
-    "TAVHL",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "YAYLA",
+    "özdeşlik: Isletme sermayesi: 680,000 != 690,000 (f"
    ],
    [
-    "TCKRC",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TGSAS",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "THYAO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TLMAN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TMSN",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TTRAK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TUCLK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TUREX",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "UCAYM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "ULUSE",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "USAK",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "YIGIT",
-    "eksik: hasilat, net_kar, aktif_toplami"
+    "ZEDUR",
+    "eksik: stoklar"
    ]
   ],
   "ana_donem": "2026-09-30",
@@ -3007,7 +2760,7 @@
    "ALARK": "2026-09-30",
    "ALCAR": "2026-09-30",
    "ALTNY": "2026-09-30",
-   "ALVES": "2026-06-30",
+   "ALVES": "2026-09-30",
    "ANELE": "2026-09-30",
    "ARSAN": "2026-09-30",
    "ASELS": "2026-09-30",
@@ -3064,7 +2817,7 @@
    "SANEL": "2026-09-30",
    "SAYAS": "2026-09-30",
    "SDTTR": "2026-09-30",
-   "TMSN": "2026-06-30",
+   "TMSN": "2026-09-30",
    "TTRAK": "2026-09-30",
    "TUCLK": "2026-09-30",
    "TUREX": "2026-09-30",
@@ -3088,7 +2841,26 @@
    "KONTR": "2026-06-30",
    "LIDER": "2026-09-30",
    "KLMSN": "2026-09-30",
-   "LRSHO": "2026-09-30"
+   "LRSHO": "2026-09-30",
+   "MZHLD": "2026-09-30",
+   "ONRYT": "2026-09-30",
+   "ORGE": "2026-09-30",
+   "OZATD": "2026-09-30",
+   "PRKAB": "2026-09-30",
+   "QUAGR": "2026-09-30",
+   "RALYH": "2026-09-30",
+   "SARAE": "2026-09-30",
+   "SISE": "2026-09-30",
+   "TAVHL": "2026-09-30",
+   "TCKRC": "2026-09-30",
+   "TGSAS": "2026-09-30",
+   "THYAO": "2026-09-30",
+   "TLMAN": "2026-09-30",
+   "UCAYM": "2026-09-30",
+   "ULUSE": "2026-09-30",
+   "USAK": "2026-09-30",
+   "YEOTK": "2026-09-30",
+   "YYAPI": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -3102,27 +2874,119 @@
    "ALTNY",
    "ALVES",
    "ANELE",
-   "ARSAN"
+   "ARSAN",
+   "ASELS",
+   "ASTOR",
+   "BERA",
+   "BETAE",
+   "BORLS",
+   "BRKSN",
+   "BRLSM",
+   "BURCE",
+   "BURVA",
+   "BVSAN",
+   "CELHA",
+   "CEMAS",
+   "CLEBI",
+   "CUSAN",
+   "DMSAS",
+   "DOGUB",
+   "DOHOL",
+   "EGGUB",
+   "EGPRO",
+   "EKOS",
+   "EMKEL",
+   "ENKAI",
+   "EPLAS",
+   "ERBOS",
+   "ESCAR",
+   "EUPWR",
+   "EUREN",
+   "FORMT",
+   "GEREL",
+   "GESAN",
+   "GLRMK",
+   "GLYHO",
+   "GRSEL",
+   "GSDDE",
+   "GSDHO",
+   "HATSN",
+   "HKTM",
+   "HOROZ",
+   "HRKET",
+   "IHLAS",
+   "IMASM",
+   "ISKPL",
+   "IZINV",
+   "KARSN",
+   "KATMR",
+   "KCHOL",
+   "KLMSN",
+   "KLRHO",
+   "KLSER",
+   "KONTR",
+   "LIDER",
+   "LRSHO",
+   "MAKIM",
+   "MAKTK",
+   "MANAS",
+   "MEGMT",
+   "MZHLD",
+   "NIBAS",
+   "ONRYT",
+   "ORGE",
+   "OZATD",
+   "PAPIL",
+   "PASEU",
+   "PGSUS",
+   "PKART",
+   "PLTUR",
+   "PNLSN",
+   "PRKAB",
+   "PRZMA",
+   "PSDTC",
+   "QUAGR",
+   "RALYH",
+   "RYSAS",
+   "SAMAT",
+   "SANEL",
+   "SARAE",
+   "SAYAS",
+   "SDTTR",
+   "SISE",
+   "TAVHL",
+   "TCKRC",
+   "TGSAS",
+   "THYAO",
+   "TLMAN",
+   "TMSN",
+   "TTRAK",
+   "TUCLK",
+   "TUREX",
+   "UCAYM",
+   "ULUSE",
+   "USAK",
+   "YEOTK",
+   "YIGIT",
+   "YYAPI"
   ],
   "mali": {},
   "donem_gruplari": {
    "2026-06-30": {
     "donem": "2026 2. çeyrek",
-    "sirket_sayisi": 6,
+    "sirket_sayisi": 4,
     "medyan": {
-     "brut_marj": -17.282688220971266,
-     "net_marj": -91.55659662877217,
-     "roe": -11.712567863196076,
-     "cari_oran": 1.210657289551974,
-     "borc_ozkaynak": 0.4906866390386544
+     "brut_marj": -25.382451614572503,
+     "net_marj": -135.18501449031038,
+     "roe": -22.925867171303473,
+     "cari_oran": 0.9696660861584159,
+     "borc_ozkaynak": 0.3588736057621329
     },
     "kodlar": [
-     "ALVES",
      "DENGE",
      "EMKEL",
      "KONTR",
-     "PAPIL",
-     "TMSN"
+     "PAPIL"
     ]
    }
   },
@@ -4765,12 +4629,12 @@
  "İletişim": {
   "sektor": "İletişim",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 7,
+  "sirket_sayisi": 9,
   "medyan": {
-   "brut_marj": 12.507235590837675,
-   "net_marj": -6.16183706943685,
-   "roe": -3.4411196911196913,
-   "cari_oran": 1.714222405753019,
+   "brut_marj": 12.685024394277681,
+   "net_marj": 4.175589666791464,
+   "roe": 0.7137055837563452,
+   "cari_oran": 1.484895429899303,
    "borc_ozkaynak": 0.07621862934362934
   },
   "sirket": {
@@ -4803,7 +4667,7 @@
     "borc_ozkaynak": 0.2821983406648477
    },
    "IHYAY": {
-    "brut_marj": 12.507235590837675,
+    "brut_marj": 12.685024394277681,
     "net_marj": -14.739932192177294,
     "roe": -3.4411196911196913,
     "cari_oran": 1.714222405753019,
@@ -4850,34 +4714,23 @@
     "roe": 18.136741289494267,
     "cari_oran": 2.1721050812305567,
     "borc_ozkaynak": 0.15442055398964036
+   },
+   "PCILT": {
+    "brut_marj": 6.283788843129915,
+    "net_marj": 4.175589666791464,
+    "roe": 4.486323411102172,
+    "cari_oran": 1.484895429899303,
+    "borc_ozkaynak": -0.5450522928399034
+   },
+   "TCELL": {
+    "brut_marj": 26.9916142557652,
+    "net_marj": 8.211447515967043,
+    "roe": 2.0214719508389543,
+    "cari_oran": 1.348280835022989,
+    "borc_ozkaynak": 0.32989870136105043
    }
   },
-  "atlanan": [
-   [
-    "IHYAY",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "MACKO",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "PCILT",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TCELL",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TSPOR",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ],
-   [
-    "TTKOM",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ]
-  ],
+  "atlanan": [],
   "ana_donem": "2026-09-30",
   "bitis": {
    "BIGTK": "2026-09-30",
@@ -4890,7 +4743,9 @@
    "HURGZ": "2026-09-30",
    "IHAAS": "2026-09-30",
    "IHGZT": "2026-09-30",
-   "MACKO": "2026-09-30"
+   "MACKO": "2026-09-30",
+   "PCILT": "2026-09-30",
+   "TCELL": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -4901,7 +4756,13 @@
    "GSRAY",
    "HURGZ",
    "IHAAS",
-   "IHGZT"
+   "IHGZT",
+   "IHYAY",
+   "MACKO",
+   "PCILT",
+   "TCELL",
+   "TSPOR",
+   "TTKOM"
   ],
   "mali": {
    "BJKAS": 5,
@@ -4928,7 +4789,7 @@
     ]
    }
   },
-  "tazelendi": "2026-12-02T02:06:02+00:00"
+  "tazelendi": "2026-12-20T22:16:00+00:00"
  },
  "İsteğe bağlı tüketim": {
   "sektor": "İsteğe bağlı tüketim",
