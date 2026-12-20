@@ -1,13 +1,13 @@
 ---
 slug: avtur-2026-3-ceyrek
 baslik: AVRASYA PETROL VE TURİSTİK TESİSLER YATIRIMLAR A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %51,1 artması, brüt kârın %889,7 yükselmesiyle birlikte FAVÖK ve faaliyet kârının da önceki dönemde sıfırdan %2330,3 ve %? (veri yok) artış göstermesi, kârların artışının gelir artışına paralel olduğunu gösteriyor; net kâr marjının %99,8 seviyesine çıkması ise bu yüksek kârlılığın…
+ozet: Özkaynak ve aktif toplamı sırasıyla %31,0 ve %25,7 artarken, net borç negatif kalmaya devam etmiş; bu durum özkaynak artışının bilanço büyüklüğüne paralel olarak net borç pozisyonunu iyileştirdiğini gösteriyor.…
 sirket: AVRASYA PETROL VE TURİSTİK TESİSLER YATIRIMLAR A.Ş.
 kod: AVTUR
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-06
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %51,1 artması, brüt kârın %889,7 yükselmesiyle birlikte FAVÖK ve faaliyet kârının da önceki dönemde sıfırdan %2330,3 ve %? (veri yok) artış göstermesi, kârların artışının gelir artışına paralel olduğunu gösteriyor; net kâr marjının %99,8 seviyesine çıkması ise bu yüksek kârlılığın doğrudan brüt kâr marjının %42,2 olması ve faaliyet nakit akışının %158,8 artmasıyla desteklendiğini ortaya koyuyor. Özkaynakların %31,0 artması ve aktif toplamının %25,7 yükselmesi, özkaynak kârlılığının %0,6 (sektör medyanı %1,9) altında kalmasına rağmen özkaynakların büyümesinin bilanço büyüklüğüne paralel olduğunu gösteriyor. Cari oranın 125,24 (sektör medyanı 20,06) ve borç/özkaynak oranının -0,04 (sektör medyanı -0,14) olması, likiditenin artarken borçlanmanın daha da azaldığını, bu da net borcun -0,05 milyar TL'ye (önceki -0,03 milyar TL) gerilemesiyle uyumlu olduğunu ortaya koyuyor.
+Özkaynak ve aktif toplamı sırasıyla %31,0 ve %25,7 artarken, net borç negatif kalmaya devam etmiş; bu durum özkaynak artışının bilanço büyüklüğüne paralel olarak net borç pozisyonunu iyileştirdiğini gösteriyor. Brüt kâr marjı %42,2'ye yükselmiş ve sektör medyanının %41,5'i üzerinde, aynı dönemde net kâr marjı %99,8'e çıkarak negatif %0,9'dan pozitif bir seviyeye geçmiştir; bu iki marjın yükselişi, kârlılık ölçütlerinin aynı anda iyileştiğini işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %51,1 |
-| Brüt kâr | %889,7 |
-| FAVÖK | %2330,3 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %31,0 |
 | Aktif toplamı | %25,7 |
-| Ticari alacaklar | %148,9 |
-| Stoklar | %126,1 |
-| Faaliyet nakit akışı | %158,8 |
-| Yatırım harcaması | %46266,7 |
-| Serbest nakit akışı | %24,6 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Stoklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | %100,1 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | -%3,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -77,15 +79,15 @@ Hasılatın %51,1 artması, brüt kârın %889,7 yükselmesiyle birlikte FAVÖK 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %42,2 | %48,0 |
-| Net kâr marjı | %99,8 | %13,9 |
-| Özkaynak kârlılığı | %0,6 | %1,9 |
-| Cari oran | 125,24 | 20,06 |
-| Borç / özkaynak | -0,04 | -0,14 |
+| Brüt kâr marjı | %42,2 | %41,5 |
+| Net kâr marjı | %99,8 | %7,1 |
+| Özkaynak kârlılığı | %0,6 | %0,1 |
+| Cari oran | 125,24 | 2,56 |
+| Borç / özkaynak | -0,04 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -93,12 +95,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 18 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %51,1 arttı.
-- Net kâr reel olarak %18340,0 arttı.
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı %0,6; sektör medyanı %1,9.
+- Hasılat reel olarak %16,6 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

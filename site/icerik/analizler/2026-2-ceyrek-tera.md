@@ -1,13 +1,13 @@
 ---
 slug: tera-2026-2-ceyrek
 baslik: TERA YATIRIM MENKUL DEĞERLER A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %57,4 artması, faaliyet kârının %1003,6 yükselmesine ve net kârın %102,7 artmasına paralel olarak özkaynak ve aktif toplamının da sırasıyla %379,8 ve %346,8 artmasını tetiklemiştir; bu büyüme net borcun -146,86 milyar TL'ye (önceki -10,56 milyar TL) gerilemesiyle özkaynak-özkaynak…
+ozet: Net kâr %102,7 artarken net kâr marjı %48,7'ye yükselmiş, bu artışın bir yansıması olarak faaliyet nakit akışı -36,82 milyar TL'den -10,30 milyar TL'ye iyileşmiş; aynı dönemde özkaynak %379,8 artarak 92,36 milyar TL'ye ulaşmış ve aktif toplamı %346,8 artışla 251,83 milyar TL olmuş, bu büyümeler net…
 sirket: TERA YATIRIM MENKUL DEĞERLER A.Ş.
 kod: TERA
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-12
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,4 artması, faaliyet kârının %1003,6 yükselmesine ve net kârın %102,7 artmasına paralel olarak özkaynak ve aktif toplamının da sırasıyla %379,8 ve %346,8 artmasını tetiklemiştir; bu büyüme net borcun -146,86 milyar TL'ye (önceki -10,56 milyar TL) gerilemesiyle özkaynak-özkaynak oranının -1,59'a (sektör medyanı 0,10) düşmesine yol açmıştır. Faaliyet nakit akışı negatiften -10,30 milyar TL'ye iyileşirken, yatırım harcaması neredeyse sıfıra (0,00 milyar TL) gerilemiş, bu da faaliyet kârının artışıyla birlikte nakit çıkışının sınırlı kalmasına işaret eder. Net kâr marjı %48,7 ve özkaynak kârlılığı %26,7, her ikisi de sektör medyanlarının çok üzerindedir; bu yüksek kârlılık oranları, artan özkaynak ve aktif büyüklüğüyle birlikte şirketin kârlı büyümesinin bir yansımasıdır.
+Net kâr %102,7 artarken net kâr marjı %48,7'ye yükselmiş, bu artışın bir yansıması olarak faaliyet nakit akışı -36,82 milyar TL'den -10,30 milyar TL'ye iyileşmiş; aynı dönemde özkaynak %379,8 artarak 92,36 milyar TL'ye ulaşmış ve aktif toplamı %346,8 artışla 251,83 milyar TL olmuş, bu büyümeler net borcun -10,56 milyar TL'den -146,86 milyar TL'ye derinleşmesine ve borç/özkaynak oranının -0,55'den -1,59'a kaymasına yol açmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %57,4 |
-| Faaliyet kârı | %1003,6 |
+| Faaliyet kârı | karşılaştırılamaz |
 | Net kâr | %102,7 |
 | Özkaynak | %379,8 |
 | Aktif toplamı | %346,8 |
 | Ticari alacaklar | %195,1 |
-| Yatırım harcaması | -%97,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -68,13 +68,13 @@ Hasılatın %57,4 artması, faaliyet kârının %1003,6 yükselmesine ve net kâ
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %48,7 | %19,9 |
-| Özkaynak kârlılığı | %26,7 | %9,8 |
-| Borç / özkaynak | -1,59 | 0,10 |
+| Net kâr marjı | %48,7 | %24,2 |
+| Özkaynak kârlılığı | %26,7 | %11,9 |
+| Borç / özkaynak | -1,59 | -0,91 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -84,7 +84,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 9 şirketin **m
 
 - Hasılat reel olarak %57,4 arttı.
 - Net kâr reel olarak %102,7 arttı.
-- Özkaynak kârlılığı %26,7; sektör medyanı %9,8.
+- Özkaynak kârlılığı %26,7; sektör medyanı %11,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

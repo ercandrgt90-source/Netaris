@@ -1,13 +1,13 @@
 ---
 slug: ismen-2026-3-ceyrek
 baslik: İŞ YATIRIM MENKUL DEĞERLER A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %55,5 artması, faaliyet kârının %17,2 yükselmesine paralel olarak net kârın %35,4 artmasına yol açmış; bu kâr artışı özkaynakların %46,4 büyümesiyle desteklenirken, aktif toplamındaki %75,5 artışın büyük bir kısmı net borcun negatiften pozitif 1,45 milyar TL'ye geçmesiyle finanse…
+ozet: Hasılatın %55,5 artmasıyla birlikte aktif toplamı da %75,5 yükselmiş; bu büyüme özkaynakların %46,4 artışıyla paralel seyretmiş ve net borç, önceki dönemde negatif (-8,38 milyar TL) iken pozitif 1,45 milyar TL'ye dönmüş.…
 sirket: İŞ YATIRIM MENKUL DEĞERLER A.Ş.
 kod: ISMEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-12
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %55,5 artması, faaliyet kârının %17,2 yükselmesine paralel olarak net kârın %35,4 artmasına yol açmış; bu kâr artışı özkaynakların %46,4 büyümesiyle desteklenirken, aktif toplamındaki %75,5 artışın büyük bir kısmı net borcun negatiften pozitif 1,45 milyar TL'ye geçmesiyle finanse edilmiştir. Faaliyet nakit akışının %3159,9 artması, net kâr marjının %0,3 seviyesinde düşük kalmasına rağmen özkaynak kârlılığının %4,2 (sektör medyanının %3,2'si üzerinde) olmasını mümkün kılmış; aynı zamanda düşük borç/özkaynak oranı (0,03) yatırım harcamasındaki %49,0 azalmaya rağmen likiditeyi korumuştur. Net borcun önceki dönemde negatif (-8,38 milyar TL) olması, aktif büyümesinin ve özkaynak artışının borç finansmanına daha az bağımlı olduğunu gösterirken, faaliyet nakit akışı ve özkaynak kârlılığı arasındaki pozitif ilişki şirketin kârını nakde dönüştürme kapasitesinin güçlendiğini ortaya koyar.
+Hasılatın %55,5 artmasıyla birlikte aktif toplamı da %75,5 yükselmiş; bu büyüme özkaynakların %46,4 artışıyla paralel seyretmiş ve net borç, önceki dönemde negatif (-8,38 milyar TL) iken pozitif 1,45 milyar TL'ye dönmüş. Faaliyet kârı %17,2 artarken net kâr %35,4 yükselmiş, fakat bu kâr artışları net kâr marjının %0,4'ten %0,3'e düşmesiyle, özkaynak kârlılığının %4,5'ten %4,2'ye gerilemesiyle birlikte kârlılık verimliliğinde gerileme görülmüş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -30,9 +30,9 @@ Hasılatın %55,5 artması, faaliyet kârının %17,2 yükselmesine paralel olar
 | Özkaynak | %46,4 |
 | Aktif toplamı | %75,5 |
 | Ticari alacaklar | %18,9 |
-| Faaliyet nakit akışı | %3159,9 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | -%49,0 |
-| Serbest nakit akışı | %3343,6 |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -71,13 +71,13 @@ Hasılatın %55,5 artması, faaliyet kârının %17,2 yükselmesine paralel olar
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %0,3 | %13,7 |
-| Özkaynak kârlılığı | %4,2 | %3,2 |
-| Borç / özkaynak | 0,03 | -0,13 |
+| Net kâr marjı | %0,3 | %7,1 |
+| Özkaynak kârlılığı | %4,2 | %0,1 |
+| Borç / özkaynak | 0,03 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -87,7 +87,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 23 şirketin **
 
 - Hasılat reel olarak %55,5 arttı.
 - Net kâr reel olarak %35,4 arttı.
-- Özkaynak kârlılığı %4,2; sektör medyanı %3,2.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

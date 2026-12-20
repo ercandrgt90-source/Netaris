@@ -1,13 +1,13 @@
 ---
 slug: smart-2026-3-ceyrek
 baslik: SMARTİKS YAZILIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı seviyede artarak %146,7 ve %171,2 oranlarıyla yükselmiş; bu artış brüt kâr marjının %97,8'e çıkarak sektör medyanının %20,3'ünden çok üstünde kalmasına yol açmış.…
+ozet: Hasılat ve brüt kârın %146,7 ve %171,2 artışları, brüt kâr marjının %89,0'dan %97,8'e yükselmesiyle birlikte, satışların maliyetine oranının azaldığını gösteriyor; bu artış FAVÖK'ün %138,3 artışı ve özkaynakların %36,7 büyümesiyle desteklenmiş.…
 sirket: SMARTİKS YAZILIM A.Ş.
 kod: SMART
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-12-01
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı seviyede artarak %146,7 ve %171,2 oranlarıyla yükselmiş; bu artış brüt kâr marjının %97,8'e çıkarak sektör medyanının %20,3'ünden çok üstünde kalmasına yol açmış. Faaliyet kârı, FAVÖK ve net kârda da benzer şekilde %1327,6, %138,3 ve %1933,5 oranlarıyla büyük sıçramalar görülmüş; bu kârların yükselişi özkaynak kârlılığının %13,8'e (sektör medyanı %2,0) ve özkaynakların %36,7 artarak 0,62 milyar TL'ye (aktif toplamı %119,7 artışla 1,34 milyar TL) yükselmesine paralel ilerlemiş. Net borçta %26,0 artışla 0,11 milyar TL'ye çıkması, borç/özkaynak oranının %0,18 (sektör medyanı %0,03) olmasına rağmen cari oranın 0,68 (sektör medyanı 1,27) seviyesinde düşmesine neden olmuş.
+Hasılat ve brüt kârın %146,7 ve %171,2 artışları, brüt kâr marjının %89,0'dan %97,8'e yükselmesiyle birlikte, satışların maliyetine oranının azaldığını gösteriyor; bu artış FAVÖK'ün %138,3 artışı ve özkaynakların %36,7 büyümesiyle desteklenmiş. Aktif toplamının %119,7 artışı net borcun %26,0 artışıyla birlikte, likiditeyi sınırlayan cari oran düşüşüne rağmen borç/özkaynak oranının sektör medyanının (%0,04) üzerinde kalması, finansal yapıdaki değişimin özkaynak artışına bağlı olarak daha az kaldıraçlı bir profil oluşturduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,15 +26,17 @@ Hasılat ve brüt kâr aynı seviyede artarak %146,7 ve %171,2 oranlarıyla yük
 | --- | ---: |
 | Hasılat | %146,7 |
 | Brüt kâr | %171,2 |
-| Faaliyet kârı | %1327,6 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %138,3 |
-| Net kâr | %1933,5 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %36,7 |
 | Aktif toplamı | %119,7 |
 | Ticari alacaklar | -%79,3 |
-| Stoklar | -%20,3 |
+| Stoklar | karşılaştırılamaz |
 | Net borç | %26,0 |
-| Yatırım harcaması | %400,0 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | %43,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -81,15 +83,15 @@ Hasılat ve brüt kâr aynı seviyede artarak %146,7 ve %171,2 oranlarıyla yük
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %97,8 | %20,3 |
+| Brüt kâr marjı | %97,8 | %20,6 |
 | Net kâr marjı | %53,4 | %0,5 |
-| Özkaynak kârlılığı | %13,8 | %2,0 |
-| Cari oran | 0,68 | 1,27 |
-| Borç / özkaynak | 0,18 | 0,03 |
+| Özkaynak kârlılığı | %13,8 | %1,6 |
+| Cari oran | 0,68 | 1,29 |
+| Borç / özkaynak | 0,18 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -100,7 +102,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin 
 - Hasılat reel olarak %146,7 arttı.
 - Net kâr reel olarak %1933,5 arttı.
 - Brüt marj 8,8 puan genişledi (%89,0 → %97,8).
-- Özkaynak kârlılığı %13,8; sektör medyanı %2,0.
+- Özkaynak kârlılığı %13,8; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 

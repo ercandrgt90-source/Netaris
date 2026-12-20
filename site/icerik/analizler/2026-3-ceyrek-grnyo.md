@@ -1,13 +1,13 @@
 ---
 slug: grnyo-2026-3-ceyrek
 baslik: GARANTİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %87,5 düşmesi brüt kârın da %42,8 azalmasına yol açarken, brüt kâr marjının %59,2 seviyesinde kalması sektör medyanının %42,2'sinin üzerinde kalmasını sağladı; aynı zamanda faaliyet nakit akışının %5450,0 artması özkaynak ve aktif toplamındaki %16,7 ve %13,8 düşüşe rağmen likiditeyi…
+ozet: Brüt kâr marjı %96,5'e (önceki %12,9) yükselirken net kâr marjı -%166,4 (önceki -%2,4) ve özkaynak kârlılığı -%15,3 (önceki -%3,7) gibi negatif kârlılık göstergeleri aynı dönemde artan brüt kâr marjının şirketin maliyet yapısındaki değişimle birlikte kârlılıkta gerilemeye yol açtığını gösteriyor.…
 sirket: GARANTİ YATIRIM ORTAKLIĞI A.Ş.
 kod: GRNYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-17
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,17 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %87,5 düşmesi brüt kârın da %42,8 azalmasına yol açarken, brüt kâr marjının %59,2 seviyesinde kalması sektör medyanının %42,2'sinin üzerinde kalmasını sağladı; aynı zamanda faaliyet nakit akışının %5450,0 artması özkaynak ve aktif toplamındaki %16,7 ve %13,8 düşüşe rağmen likiditeyi destekledi ve cari oranı %15,46 ile sektör medyanı %13,38'in üzerine çıkardı. Net kârın -%93,3 negatif marjda gerçekleşmesi ve özkaynak kârlılığının -%16,6 olması, faaliyet kârı ve FAVÖK'ün negatif değerlerine paralel olarak gerçekleşti. Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
+Brüt kâr marjı %96,5'e (önceki %12,9) yükselirken net kâr marjı -%166,4 (önceki -%2,4) ve özkaynak kârlılığı -%15,3 (önceki -%3,7) gibi negatif kârlılık göstergeleri aynı dönemde artan brüt kâr marjının şirketin maliyet yapısındaki değişimle birlikte kârlılıkta gerilemeye yol açtığını gösteriyor. Bu iki grup arasında, özkaynak ve aktif toplamındaki azalma ile negatif kârlılık oranlarının yükselmesi, şirketin varlık bazında küçülürken kârlılıkta daha da bozulduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%95,0 |
-| Brüt kâr | -%62,7 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%16,7 |
 | Aktif toplamı | -%13,8 |
-| Ticari alacaklar | -%98,1 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -68,14 +72,14 @@ Hasılatın %87,5 düşmesi brüt kârın da %42,8 azalmasına yol açarken, br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %96,5 | %41,5 |
-| Net kâr marjı | -%166,4 | %0,3 |
-| Özkaynak kârlılığı | -%15,3 | -%2,3 |
-| Cari oran | 15,46 | 5,14 |
+| Net kâr marjı | -%166,4 | %7,1 |
+| Özkaynak kârlılığı | -%15,3 | %0,1 |
+| Cari oran | 15,46 | 2,56 |
 | Borç / özkaynak | -1,01 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -85,7 +89,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%95,0 geriledi.
-- Özkaynak kârlılığı -%15,3; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

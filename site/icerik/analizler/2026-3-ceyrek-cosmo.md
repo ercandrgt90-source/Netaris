@@ -1,13 +1,13 @@
 ---
 slug: cosmo-2026-3-ceyrek
 baslik: COSMOS YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 milyar TL'ye çıkması, yatırım harcamasının %4317,2 artmasıyla birlikte özkaynak kârlılığının -%44,0 seviyesine düşmesine paralel gerçekleşti. Borç/özkaynak oranı -0,01 olarak sektör medyanı -0,02 ile benzer seyrediyor.
+ozet: Hasılat %77,3 azaldı ve aynı dönemde brüt kâr %30,8 düşmüş olsa da brüt kâr marjı %13,4'ten %40,8'e yükselerek sektör medyanına (%41,5) yaklaşmıştır; bu, gelir kaybına rağmen maliyet yapısının iyileştiğini gösterir.…
 sirket: COSMOS YATIRIM HOLDİNG A.Ş.
 kod: COSMO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-14
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 milyar TL'ye çıkması, yatırım harcamasının %4317,2 artmasıyla birlikte özkaynak kârlılığının -%44,0 seviyesine düşmesine paralel gerçekleşti. Borç/özkaynak oranı -0,01 olarak sektör medyanı -0,02 ile benzer seyrediyor.
+Hasılat %77,3 azaldı ve aynı dönemde brüt kâr %30,8 düşmüş olsa da brüt kâr marjı %13,4'ten %40,8'e yükselerek sektör medyanına (%41,5) yaklaşmıştır; bu, gelir kaybına rağmen maliyet yapısının iyileştiğini gösterir. Faaliyet kârı ve FAVÖK negatif değer alırken net kâr marjı -%158,5'e gerilemiş, bu da kâr kalemlerinin düşüşünün kâr marjındaki dramatik negatifliğe yansıdığını ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,12 +26,15 @@ Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 m
 | --- | ---: |
 | Hasılat | -%77,3 |
 | Brüt kâr | -%30,8 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %7,1 |
 | Aktif toplamı | -%51,4 |
 | Ticari alacaklar | -%16,7 |
 | Stoklar | -%88,8 |
-| Yatırım harcaması | %4317,2 |
-| Finansman gideri | %262,5 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -77,14 +80,14 @@ Net borçın 0,00 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,00 m
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %40,8 | %41,5 |
-| Net kâr marjı | -%158,5 | %0,3 |
-| Özkaynak kârlılığı | -%44,0 | -%2,3 |
-| Cari oran | 1,70 | 5,14 |
+| Net kâr marjı | -%158,5 | %7,1 |
+| Özkaynak kârlılığı | -%44,0 | %0,1 |
+| Cari oran | 1,70 | 2,56 |
 | Borç / özkaynak | -0,01 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -94,7 +97,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%77,3 geriledi.
-- Özkaynak kârlılığı -%44,0; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

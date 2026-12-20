@@ -1,13 +1,13 @@
 ---
 slug: arzum-2026-3-ceyrek
 baslik: ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %3,2 düşmesi, brüt kârın %39,6 artmasıyla birlikte brüt kâr marjının %34,6'ya yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının önceki dönemdeki –%0,18 milyar zarardan 0,02 milyar pozitif değere ve net kârın –%0,25 milyardan…
+ozet: Hasılat %25,4 azaldı ancak brüt kâr %7,2 artarak brüt kâr marjı %34,4'e yükseldi; bu, satışların düşmesine rağmen maliyet yapısının iyileştiğini gösteriyor.…
 sirket: ARZUM ELEKTRİKLİ EV ALETLERİ SANAYİ VE TİCARET A.Ş.
 kod: ARZUM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-11-13
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,20 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %3,2 düşmesi, brüt kârın %39,6 artmasıyla birlikte brüt kâr marjının %34,6'ya yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının önceki dönemdeki –%0,18 milyar zarardan 0,02 milyar pozitif değere ve net kârın –%0,25 milyardan –%0,08 milyara daralmasına yansımış. Net borcun %15,2 artması ve özkaynakların –%340,4 değişmesi, aktif toplamının %2,1 azalmasına rağmen yatırım harcamasının %1562,5 artmasıyla finanse edilmekte; bu durum, nakit akışının %98,7 düşmesiyle birlikte şirketin likidite pozisyonunun (cari oran 0,58, sektör medyanı 1,27) gerilediğini ortaya koyuyor. FAVÖK'ün önceki dönemdeki –%0,15 milyardan 0,05 milyara geçmesi, brüt kâr artışı ve faaliyet kârındaki iyileşmenin bir yansıması olarak, kâr üretimindeki pozitif hareketin nakit akışı ve borç yapısındaki gerilemeye rağmen sürdüğünü gösteriyor.
+Hasılat %25,4 azaldı ancak brüt kâr %7,2 artarak brüt kâr marjı %34,4'e yükseldi; bu, satışların düşmesine rağmen maliyet yapısının iyileştiğini gösteriyor. Faaliyet kârı ve FAVÖK negatiften pozitif seviyelere geçerken net kâr da -%26,3'ten -%8,8'e iyileşti; bu kâr kalemlerindeki dönüşüm, artan brüt kâr marjının kâr öncesi kalemlerdeki kayıpları azaltmasından kaynaklanıyor. Aktif toplamı %2,1 azaldı ve cari oran 0,84'ten 0,58'e geriledi, aynı zamanda net borç %15,2 artarak likidite baskısını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%3,2 |
-| Brüt kâr | %39,6 |
+| Hasılat | -%25,4 |
+| Brüt kâr | %7,2 |
 | Aktif toplamı | -%2,1 |
 | Ticari alacaklar | -%28,1 |
 | Stoklar | %9,1 |
 | Net borç | %15,2 |
-| Faaliyet nakit akışı | -%98,7 |
-| Yatırım harcaması | %1562,5 |
+| Faaliyet nakit akışı | -%99,0 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | -%86,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,17 +51,18 @@ Hasılatın %3,2 düşmesi, brüt kârın %39,6 artmasıyla birlikte brüt kâr 
 | Stoklar | 0,73 milyar TL |
 | Net borç | 1,39 milyar TL |
 | Faaliyet nakit akışı | 0,01 milyar TL |
-| Yatırım harcaması | 0,19 milyar TL |
-| Serbest nakit akışı | -0,17 milyar TL |
+| Yatırım harcaması | 0,18 milyar TL |
+| Serbest nakit akışı | -0,16 milyar TL |
+| Finansman gideri | 0,04 milyar TL |
 
 ## Son dört dönem
 
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,92 | 1,27 | 1,09 | 0,95 |
-| Brüt kâr | 0,32 | 0,42 | 0,33 | 0,01 |
-| Faaliyet kârı | 0,02 | 0,04 | -0,07 | -0,40 |
-| FAVÖK | 0,05 | 0,07 | -0,03 | -0,36 |
+| Brüt kâr | 0,32 | 0,41 | 0,33 | 0,01 |
+| Faaliyet kârı | 0,02 | 0,03 | -0,07 | -0,40 |
+| FAVÖK | 0,05 | 0,07 | -0,03 | -0,35 |
 | Net kâr | -0,08 | -0,07 | -0,09 | -0,45 |
 | Özkaynak | -0,37 | -0,52 | -0,42 | -0,27 |
 | Aktif toplamı | 3,17 | 3,15 | 2,87 | 2,68 |
@@ -68,21 +70,21 @@ Hasılatın %3,2 düşmesi, brüt kârın %39,6 artmasıyla birlikte brüt kâr 
 | Stoklar | 0,73 | 0,62 | 0,52 | 0,48 |
 | Net borç | 1,39 | 1,40 | 1,33 | 1,16 |
 | Faaliyet nakit akışı | 0,01 | 0,08 | 0,58 | 0,19 |
-| Yatırım harcaması | 0,19 | 0,00 | 0,00 | 0,04 |
-| Serbest nakit akışı | -0,17 | 0,08 | 0,57 | 0,16 |
-| Finansman gideri | — | 0,03 | 0,59 | 0,01 |
+| Yatırım harcaması | 0,18 | 0,00 | 0,00 | 0,04 |
+| Serbest nakit akışı | -0,16 | 0,08 | 0,57 | 0,16 |
+| Finansman gideri | 0,04 | 0,03 | 0,59 | 0,01 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 13 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %34,6 | %20,9 |
-| Net kâr marjı | -%8,8 | %0,6 |
-| Cari oran | 0,58 | 1,27 |
+| Brüt kâr marjı | %34,4 | %20,6 |
+| Net kâr marjı | -%8,8 | %0,5 |
+| Cari oran | 0,58 | 1,29 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,11 +92,11 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 13 şirketin 
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %67,7 arttı.
-- Brüt marj 10,6 puan genişledi (%24,0 → %34,6).
+- Brüt marj 10,5 puan genişledi (%24,0 → %34,4).
 
 **Dikkat gerektirenler**
 
+- Hasılat reel olarak -%25,4 geriledi.
 - Cari oran 0,58; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 

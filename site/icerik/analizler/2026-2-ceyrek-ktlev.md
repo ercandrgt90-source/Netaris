@@ -1,13 +1,13 @@
 ---
 slug: ktlev-2026-2-ceyrek
 baslik: KATILIMEVİM TASARRUF FİNANSMAN A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %86,9 artması, faaliyet kârı, FAVÖK ve net kârda %1.193,7-%1.043,8 gibi çok daha yüksek reel artışların temelini oluştururken, net kâr marjı %379,9'a yükselerek özkaynak kârlılığını %57,0 seviyesine taşıdı; bu iki kârlılık oranı sektör medyanı %22,0 ve %7,8'in çok üzerinde.…
+ozet: Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş.…
 sirket: KATILIMEVİM TASARRUF FİNANSMAN A.Ş.
 kod: KTLEV
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-27
+tarih: 2026-12-20
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %86,9 artması, faaliyet kârı, FAVÖK ve net kârda %1.193,7-%1.043,8 gibi çok daha yüksek reel artışların temelini oluştururken, net kâr marjı %379,9'a yükselerek özkaynak kârlılığını %57,0 seviyesine taşıdı; bu iki kârlılık oranı sektör medyanı %22,0 ve %7,8'in çok üzerinde. Faaliyet nakit akışı %21,0 düşse de (3,50 milyar TL) yatırım harcamasındaki %0,5 artış (3,10 milyar TL) şirketin büyüme ve kârlılık artışını finanse etme kapasitesini sürdürüyor.
+Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş. Net borçun negatif değerindeki artış (-45,43 milyar TL) borç/özkaynak oranını –1,32'ye (önceki –1,54) getirerek finansal kaldıraçta hafif bir azalma sağladı. Faaliyet nakit akışı %21,0 düşmüş olsa da yatırım harcamasındaki %0,5 artış, artan özkaynak ve aktif büyüklüğünün sürdürülebilirliğine işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %86,9 |
-| Faaliyet kârı | %1193,7 |
-| FAVÖK | %1176,2 |
-| Net kâr | %1043,8 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %423,2 |
 | Aktif toplamı | %282,9 |
 | Faaliyet nakit akışı | -%21,0 |
 | Yatırım harcaması | %0,5 |
 | Serbest nakit akışı | -%70,5 |
-| Finansman gideri | -%100,0 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -73,13 +73,13 @@ Hasılatın %86,9 artması, faaliyet kârı, FAVÖK ve net kârda %1.193,7-%1.04
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 6 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %379,9 | %22,0 |
-| Özkaynak kârlılığı | %57,0 | %7,8 |
-| Borç / özkaynak | -1,32 | -0,47 |
+| Net kâr marjı | %379,9 | %24,2 |
+| Özkaynak kârlılığı | %57,0 | %11,9 |
+| Borç / özkaynak | -1,32 | -0,91 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -89,7 +89,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 6 şirketin **m
 
 - Hasılat reel olarak %86,9 arttı.
 - Net kâr reel olarak %1043,8 arttı.
-- Özkaynak kârlılığı %57,0; sektör medyanı %7,8.
+- Özkaynak kârlılığı %57,0; sektör medyanı %11,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
