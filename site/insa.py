@@ -8716,6 +8716,18 @@ def insa() -> int:
             "       adiyla degistirin -- canonical, RSS, sitemap ve yapisal\n"
             "       veri bu adresi kullaniyor."
         )
+
+    # YAYIN OZETI EN SONDA: yukaridaki her dosya yazildiktan sonra.
+    # `dogrula.py` bir sonraki yayinda bunu canlidan okuyup YALNIZCA
+    # degisen dosyalari dogruluyor (eskiden ~9.900 dosyanin hepsi,
+    # gunde ~350 bin istek). Iki dagitim yolu da bu klasoru yukluyor.
+    try:
+        import dogrula as _dogrula                    # noqa: PLC0415
+        print(f"yayin ozeti: {_dogrula.ozet_yaz(CIKTI)} dosya")
+    except Exception as e:                            # noqa: BLE001
+        # Ozet yazilamazsa site yine uretilir; dogrulama bir sonraki
+        # kosuda yalnizca sabit adreslere bakar ve bunu yazar.
+        print(f"  (yayin ozeti yazilamadi: {type(e).__name__})")
     return 0
 
 

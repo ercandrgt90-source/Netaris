@@ -68,3 +68,4 @@ Clodflare token.txt
 *.token
 .env
 .env.*
+site/.dogrulama-onceki.json

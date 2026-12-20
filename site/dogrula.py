@@ -13,17 +13,38 @@ alarm, alarm olmamasindan daha kotudur: insani olmayan bir sorunu aramaya
 yonlendirir. Bu yuzden farkli cikan yollar bir sure sonra tekrar sorulur;
 kalici fark ancak butun denemeler tukendiginde bildirilir.
 
+YALNIZCA DEGISENLER -- NEDEN
+---------------------------
+Onceden her yayindan sonra ~9.900 dosyanin HEPSI, onbellegi atlatan
+rastgele bir parametreyle indiriliyordu. Saatlik hatta bu Cloudflare'de
+gunde ~350 bin "python-httpx" istegi demekti: sitenin trafigi bot
+trafigine gomuluyor, her istek kenari atlatip kaynaga gidiyordu.
+
+Artik bakilan:
+  * bu yayinda DEGISEN dosyalar -- yerel ozet ile bir onceki yayinin
+    ozeti (`dogrulama-ozeti.json`, yayindan ONCE canlidan cekilir)
+    karsilastirilarak bulunur;
+  * birkac SABIT adres (ana sayfa, site haritalari, RSS, robots.txt,
+    ozetin kendisi) -- her yayinda degismeseler de okurun ve arama
+    motorlarinin giris kapilari.
+
+Kapsam daralmiyor: degismeyen dosya, degistigi yayinda zaten
+dogrulanmisti. Onceki ozet alinamadiysa yalnizca sabit adreslere
+bakilir ve bu ACIKCA yazilir -- sessizce "her sey ayni" denmez.
+
 Kullanim:
     python dogrula.py
     python dogrula.py https://baska-adres.example
+    python dogrula.py --onceki-ozet   # yayindan ONCE: canli ozeti sakla
 """
 
 from __future__ import annotations
 
 import concurrent.futures
 import hashlib
+import json
 import pathlib
-import random
+import re
 import sys
 import time
 
@@ -61,6 +82,138 @@ SUNULMAYAN = frozenset({"_headers", "_redirects"})
 #: cogu kosuda HIC sonuc vermiyordu. Varliklar Worker'i cagirmadan
 #: kenardan sunuluyor; sekiz esanli istek kenarda iz birakmiyor.
 ESANLI = 8
+
+#: Isteklerin tarayici kimligi. Cloudflare panelinde dogrulama trafigi
+#: "python-httpx" olarak gorunuyor ve gercek bot trafigiyle
+#: karisiyordu; kendi adiyla gorunmesi ayiklamayi ve sinirlamayi
+#: mumkun kiliyor.
+TARAYICI_KIMLIGI = "Netaris-dogrulama/1.0"
+
+#: Yayinin dosya ozeti: goreli yol -> sha256'nin ilk 16 hanesi.
+#: `insa.py` her uretimin SONUNDA yazar; iki dagitim yolu (otomasyon ve
+#: bilanco) da ayni klasoru yukledigi icin ikisi de tasir.
+OZET_ADI = "dogrulama-ozeti.json"
+
+#: Bir onceki yayinin ozeti -- `--onceki-ozet` yayindan ONCE canlidan
+#: indirip buraya koyar. CIKTI'nin DISINDA: yuklenmez.
+ONCEKI_OZET = KOK / ".dogrulama-onceki.json"
+
+#: Her yayinda bakilan sabit adresler (dosya adlari, CIKTI'ye gore).
+#: Okurun ve arama motorlarinin giris kapilari; icerik degismese de
+#: canlida durduklari her kosuda gorulmeli. Kok dizindeki her
+#: `sitemap*.xml` ayrica ekleniyor (`sabit_dosyalar`).
+SABIT = ("index.html", "sitemap.xml", "rss.xml", "robots.txt", OZET_ADI)
+
+#: Tek yayinda bakilacak degisen dosya tavani. Stil ya da sablon
+#: degisince butun sayfalar degisir; o durumda hepsini indirmek eski
+#: davranisa donmek olurdu. Tavani asan kume, yola bagli SABIT bir
+#: siraya gore orneklenir (rastgele degil: ayni girdi ayni ornegi verir).
+EN_COK_DEGISEN = 1500
+
+
+#: Her uretimde degisen damga: `data-uretim="2026-12-20T16:35:31+00:00"`
+#: (tazelik uyarisi okuyor). OLCULDU (2026-12-20): 9.989 dosyanin 3.522'si
+#: bu damgayi tasiyor ve neredeyse hepsinde YALNIZCA burada. Ozete
+#: girerse her kosuda hemen her sayfa "degismis" gorunur ve dogrulama
+#: yine butun siteyi indirirdi. Yalnizca DEGISIKLIK TESPITINDE yok
+#: sayiliyor; secilen dosyanin canli/yerel karsilastirmasi tam icerikle.
+_URETIM_DAMGASI = re.compile(rb'data-uretim="[^"]*"')
+
+
+def _ozet_degeri(p: pathlib.Path) -> str:
+    veri = p.read_bytes()
+    if p.suffix == ".html":
+        veri = _URETIM_DAMGASI.sub(b'data-uretim=""', veri)
+    return hashlib.sha256(veri).hexdigest()[:16]
+
+
+def ozet_cikar(kok: pathlib.Path | None = None) -> dict[str, str]:
+    """CIKTI'deki her dosyanin ozeti. Ozet dosyasinin kendisi haric.
+
+    Varsayilan `None`, `CIKTI` DEGIL: varsayilan deger tanim aninda
+    baglanir ve CIKTI sonradan degistirilse de eski klasore bakardi
+    (sinamada boyle yakalandi).
+    """
+    kok = kok or CIKTI
+    return {
+        p.relative_to(kok).as_posix(): _ozet_degeri(p)
+        for p in sorted(kok.rglob("*"))
+        if p.is_file() and p.relative_to(kok).as_posix() != OZET_ADI
+    }
+
+
+def ozet_yaz(kok: pathlib.Path | None = None) -> int:
+    """Ozeti CIKTI'ye yazar; yazilan kayit sayisini dondurur."""
+    kok = kok or CIKTI
+    ozet = ozet_cikar(kok)
+    (kok / OZET_ADI).write_text(
+        json.dumps(ozet, separators=(",", ":"), sort_keys=True),
+        encoding="utf-8")
+    return len(ozet)
+
+
+def onceki_ozeti_kaydet(taban: str = VARSAYILAN) -> int:
+    """Canlidaki (yani BIR ONCEKI yayinin) ozetini indirip saklar.
+
+    Yayindan ONCE cagrilmali: sonra cagrilirsa yeni ozeti alir ve
+    "hicbir sey degismemis" sonucu cikar. Basarisizsa eski dosya
+    SILINIR -- bayat bir ozetle karsilastirmak, yanlis dosya kumesini
+    dogrulamak demek. Donus: kayit sayisi, alinamadiysa -1.
+    """
+    ONCEKI_OZET.unlink(missing_ok=True)
+    try:
+        r = httpx.get(f"{taban.rstrip('/')}/{OZET_ADI}",
+                      params={"dogrulama": f"once-{int(time.time())}"},
+                      headers={"User-Agent": TARAYICI_KIMLIGI},
+                      timeout=30.0, follow_redirects=True)
+        if r.status_code != 200:
+            return -1
+        ozet = r.json()
+    except (httpx.HTTPError, ValueError):
+        return -1
+    if not isinstance(ozet, dict) or not ozet:
+        return -1
+    ONCEKI_OZET.write_text(json.dumps(ozet), encoding="utf-8")
+    return len(ozet)
+
+
+def onceki_ozeti_oku() -> dict[str, str] | None:
+    try:
+        ozet = json.loads(ONCEKI_OZET.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return ozet if isinstance(ozet, dict) and ozet else None
+
+
+def sabit_dosyalar(dosyalar: set[str]) -> set[str]:
+    kok_haritalar = {d for d in dosyalar
+                     if "/" not in d and d.startswith("sitemap")
+                     and d.endswith(".xml")}
+    return ({d for d in SABIT if d in dosyalar} | kok_haritalar)
+
+
+def secilecek_dosyalar(yerel: dict[str, str],
+                       onceki: dict[str, str] | None,
+                       mevcut: set[str]) -> tuple[set[str], int, bool]:
+    """(bakilacak dosyalar, degisen toplami, orneklendi_mi).
+
+    `mevcut`: sunulan dosyalar (yollari_bul'dan). Onceki ozet yoksa
+    yalnizca sabitler ve degisen toplami -1. Toplam ORNEKLEMEDEN
+    ONCEKI sayi: tavan asildiysa raporda ikisi birlikte gorunur.
+    """
+    sabit = sabit_dosyalar(mevcut)
+    if onceki is None:
+        return sabit, -1, False
+    degisen = sorted(d for d in mevcut
+                     if d in yerel and onceki.get(d) != yerel[d])
+    toplam = len(degisen)
+    orneklendi = toplam > EN_COK_DEGISEN
+    if orneklendi:
+        degisen = sorted(
+            degisen,
+            key=lambda d: hashlib.sha256(d.encode()).hexdigest())[:EN_COK_DEGISEN]
+    return sabit | set(degisen), toplam, orneklendi
+
 
 def yollari_bul() -> list[tuple[str, str]]:
     """Kontrol edilecek yollari CIKTI klasorunden turetir.
@@ -114,10 +267,14 @@ def kenar_ekini_ayikla(yol: str, govde: bytes) -> bytes:
     return govde[i + len(CF_ROBOTS_SONU):].lstrip(b"\r\n")
 
 
-def _karsilastir(c: httpx.Client, taban: str, yol: str, yerel: pathlib.Path):
+def _karsilastir(c: httpx.Client, taban: str, yol: str, yerel: pathlib.Path,
+                 isaret: str = ""):
     """Tek bir yolu kontrol eder. (ayni_mi, durum_kodu) dondurur."""
-    # Sorgu parametresi kenar onbellegini atlatmak icin
-    r = c.get(f"{taban}{yol}?v={random.randint(1, 10**9)}")
+    # Sorgu parametresi kenar onbellegini atlatmak icin: yeni yuklenen
+    # dosyanin eski kopyasi kenarda `stale-while-revalidate` ile
+    # durabiliyor. RASTGELE DEGIL -- kosu ve deneme isareti: ayni
+    # denemede ayni adres, artik yalnizca degisen dosyalar icin.
+    r = c.get(f"{taban}{yol}", params={"dogrulama": isaret} if isaret else None)
     ayni = (
         r.status_code == 200
         and hashlib.sha256(kenar_ekini_ayikla(yol, r.content)).hexdigest()
@@ -127,24 +284,54 @@ def _karsilastir(c: httpx.Client, taban: str, yol: str, yerel: pathlib.Path):
 
 
 def main() -> int:
-    taban = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else VARSAYILAN
+    argumanlar = [a for a in sys.argv[1:] if not a.startswith("--")]
+    taban = argumanlar[0].rstrip("/") if argumanlar else VARSAYILAN
+
+    if "--onceki-ozet" in sys.argv:
+        n = onceki_ozeti_kaydet(taban)
+        if n < 0:
+            print("  onceki yayin ozeti ALINAMADI -- dogrulama yalnizca "
+                  "sabit adreslere bakacak")
+        else:
+            print(f"  onceki yayin ozeti: {n} dosya")
+        return 0
+
     print(f"{taban}\n")
 
-    yollar = yollari_bul()
-    if not yollar:
+    tum_yollar = yollari_bul()
+    if not tum_yollar:
         print(f"{CIKTI} bos -- once 'python site/insa.py' calistirin.")
         return 1
+
+    yerel = ozet_cikar()
+    onceki = onceki_ozeti_oku()
+    secilen, degisen, orneklendi = secilecek_dosyalar(
+        yerel, onceki, {d for _, d in tum_yollar})
+    yollar = [(y, d) for y, d in tum_yollar if d in secilen]
+    if degisen < 0:
+        print(f"  ONCEKI OZET YOK: yalnizca {len(yollar)} sabit adrese "
+              f"bakiliyor (toplam {len(tum_yollar)} dosya)")
+    else:
+        ek = (f", tavan {EN_COK_DEGISEN} -- SABIT ORNEK" if orneklendi else "")
+        print(f"  {degisen} dosya degismis{ek}; {len(yollar)} / "
+              f"{len(tum_yollar)} adrese bakiliyor")
+    # Kosu isareti: yerel ozetin kendisinden -- her yayinda farkli,
+    # ayni yayinda sabit.
+    kosu = hashlib.sha256(
+        json.dumps(yerel, sort_keys=True).encode()).hexdigest()[:8]
 
     eksik: list[tuple[str, str]] = []
     bekleyen = yollar
     durumlar: dict[str, int] = {}
 
-    with httpx.Client(timeout=30.0, headers={"Cache-Control": "no-cache"}) as c:
+    with httpx.Client(timeout=30.0, headers={
+            "Cache-Control": "no-cache",
+            "User-Agent": TARAYICI_KIMLIGI}) as c:
         for deneme in range(1, DENEME_SAYISI + 1):
             kalan = []
             with concurrent.futures.ThreadPoolExecutor(ESANLI) as h:
                 isler = {h.submit(_karsilastir, c, taban, yol,
-                                  CIKTI / dosya): (yol, dosya)
+                                  CIKTI / dosya, f"{kosu}-{deneme}"): (yol, dosya)
                          for yol, dosya in bekleyen}
                 for f in concurrent.futures.as_completed(isler):
                     yol, dosya = isler[f]

@@ -329,7 +329,8 @@ def yayini_dogrula(adres: str = "https://netaris.net/") -> int:
         try:
             import httpx
             y = httpx.get(istek, timeout=25, follow_redirects=True,
-                          headers={"cache-control": "no-cache"})
+                          headers={"cache-control": "no-cache",
+                                   "user-agent": "Netaris-dogrulama/1.0"})
             y.raise_for_status()
             canli = _surum_izi(y.text)
         except Exception as e:  # ag katmani cok cesitli hata atiyor
@@ -377,6 +378,15 @@ def main() -> int:
         print("\n  --zorla verildi, bulgulara ragmen devam ediliyor")
     else:
         print("  temiz")
+
+    # ONCEKI YAYININ OZETI -- YUKLEMEDEN ONCE. Yuklemeden sonra canlida
+    # yeni ozet olur ve dogrulama "hicbir sey degismemis" sanir.
+    # `dogrula.py` bununla yalnizca bu yayinda degisen dosyalara bakiyor.
+    if not args.kuru:
+        import dogrula                                  # noqa: PLC0415
+        n = dogrula.onceki_ozeti_kaydet()
+        print(f"  onceki yayin ozeti: "
+              f"{n if n >= 0 else 'ALINAMADI (dogrulama sabit adreslerle sinirli)'}")
 
     if dagit(args.kuru):
         return 1
