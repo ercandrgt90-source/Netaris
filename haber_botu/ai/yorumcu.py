@@ -69,12 +69,40 @@ CF_MODELLER = (
     "@cf/openai/gpt-oss-120b",
     "@cf/meta/llama-3.1-8b-instruct",
 )
-ANTHROPIC_MODEL = "claude-opus-5"
+ANTHROPIC_MODEL = "claude-opus-5-5"
 
 #: Anthropic'e ait model adlari. Bunun DISINDAKI her sey Cloudflare:
 #: `NETARIS_AI_MODEL` yalnizca ucretsiz saglayicinin model listesini
 #: degistiriyor (`_cf_modeller`), Anthropic'inkini degil.
-ANTHROPIC_MODELLER = (ANTHROPIC_MODEL,)
+#:
+#: ESKI MODEL LISTEDE KALIYOR. Depoda `claude-opus-5` ile yazilmis 309
+#: yorum var; ad listeden dusse `model_saglayicisi` onlari "cloudflare"
+#: sayar ve koken kaydi yalan soyler (`test_uret_ai_yorum` bunu tutuyor).
+ANTHROPIC_MODELLER = (ANTHROPIC_MODEL, "claude-opus-5")
+
+#: Anthropic jeton tavani -- Cloudflare'inkinden (`EN_COK_JETON`) AYRI.
+#:
+#: OLCULDU (2026-12-20): `claude-opus-5` ile uretilen 309 yorumun 13'u
+#: (%4,2) kelimenin ortasinda bitiyordu ("...enerji ithalati uz").
+#: 219 karakterlik bir yorum bile kesikti -- yani sebep metnin uzunlugu
+#: degil: bu modellerde DUSUNME kapatilamiyor ve dusunme jetonlari ayni
+#: `max_tokens` butcesinden yeniyor. 700 jetonun cogu dusunmeye gidince
+#: metne yer kalmiyordu. Kesik cevaplar "cumle bitmiyor" kapisinda
+#: reddedildi (yayinda 0), ama her biri bosa odenmis bir cagri ve
+#: yorumsuz kalan bir haberdi.
+#:
+#: Tavan odenen bir miktar DEGIL, yalnizca ust sinir: model kisa cevapta
+#: kullandigi kadarini oduyor. Metnin uzunlugunu `EN_COK_CUMLE` ve
+#: yonerge belirliyor. 8000, akissiz (non-streaming) istegin zaman
+#: asimi bolgesinin rahatca altinda.
+ANTHROPIC_EN_COK_JETON = 8000
+
+#: Dusunme derinligi. claude-opus-5-5'te varsayilan `medium` -- yine de
+#: ACIKCA yaziliyor: varsayilan model surumuyle degisti (Opus 5'te
+#: `high` idi) ve sessizce degisen bir varsayilan, maliyeti ve uslubu
+#: kimse fark etmeden kaydirir. Is kisa ve kurallari acik (verilen
+#: rakami cumleye cevirmek); `medium` yeterli.
+ANTHROPIC_EFFORT = "medium"
 
 
 def cf_modelleri() -> tuple[str, ...]:
@@ -1034,28 +1062,55 @@ def _yaniti_coz(d: dict) -> str:
     return "\n".join(parcalar).strip()
 
 
-def _anthropic_cagir(girdi: str, sistem: str = "") -> str:
+def _anthropic_cagir(girdi: str, sistem: str = "") -> tuple[str, str, str]:
+    """(metin, yaniti_yazan_model, durus_sebebi) dondurur.
+
+    `durus_sebebi` bos degilse metin KULLANILMAZ: "max_tokens" cevabin
+    tavanda kesildigini, "refusal" yedek model dahil reddedildigini
+    soyler. Onceden yalnizca metin donuyordu ve kesik cevap ancak uc
+    adim sonra "cumle bitmiyor" diye, ASIL SEBEP yazilmadan eleniyordu.
+
+    Model, ISTENEN degil YANITIN bildirdigi: `fallbacks` devreye girerse
+    yorumu baska bir model yazar ve koken kaydi onu gostermeli.
+    """
     anahtar = os.environ.get("ANTHROPIC_API_KEY", "").strip()
     if not anahtar:
-        return ""
+        return "", ANTHROPIC_MODEL, ""
     y = httpx.post(
         "https://api.anthropic.com/v1/messages",
         headers={
             "x-api-key": anahtar,
             "anthropic-version": "2023-06-01",
+            # Guvenlik siniflandiricisi reddederse ayni cagri icinde
+            # yedek modelde yeniden calistirilir (`istemci.py` ile ayni).
+            "anthropic-beta": "server-side-fallback-2026-07-01",
             "content-type": "application/json",
         },
         json={
             "model": ANTHROPIC_MODEL,
-            "max_tokens": EN_COK_JETON,
+            "max_tokens": ANTHROPIC_EN_COK_JETON,
+            # `thinking` GONDERILMIYOR: Opus 5.5'te dusunme kapatilamaz
+            # ({"type": "disabled"} 400 doner); derinlik yalnizca
+            # `effort` ile ayarlaniyor. `temperature` da yok -- bu
+            # modelde ornekleme parametreleri 400 ile reddediliyor.
+            "output_config": {"effort": ANTHROPIC_EFFORT},
+            "fallbacks": "default",
             "system": sistem or SISTEM,
             "messages": [{"role": "user", "content": girdi}],
         },
-        timeout=ZAMAN_ASIMI,
+        # Dusunme acik oldugu icin cevap Cloudflare'inkinden uzun
+        # surebilir; 60 sn'lik ortak sure dusunen modele dar.
+        timeout=max(ZAMAN_ASIMI, 120.0),
     )
     y.raise_for_status()
-    parcalar = y.json().get("content", [])
-    return "".join(p.get("text", "") for p in parcalar).strip()
+    d = y.json()
+    # YALNIZCA METIN BLOKLARI. Dusunme bloklari da `content` icinde
+    # geliyor; okura gidecek metin degiller.
+    metin = "".join(p.get("text", "") for p in d.get("content", [])
+                    if isinstance(p, dict) and p.get("type") == "text").strip()
+    durus = d.get("stop_reason") or ""
+    return metin, d.get("model") or ANTHROPIC_MODEL, (
+        durus if durus in ("max_tokens", "refusal") else "")
 
 
 #: Anthropic bu kosuda kullanilamaz durumda mi.
@@ -1124,7 +1179,11 @@ def model_saglayicisi(model: str) -> str:
     """
     if not model:
         return ""
-    return "anthropic" if model in ANTHROPIC_MODELLER else "cloudflare"
+    # `claude-` ONEKI DE: yedek model (`fallbacks`) yorumu listede
+    # olmayan bir Claude modeline yazdirabilir; o da Anthropic'tir.
+    if model in ANTHROPIC_MODELLER or model.startswith("claude-"):
+        return "anthropic"
+    return "cloudflare"
 
 
 def saglayici() -> str:
@@ -1295,7 +1354,11 @@ def yorumla(girdi: str, sistem_ozel: str = "",
 
     try:
         if s == "anthropic":
-            metin, model = _anthropic_cagir(girdi, sistem), ANTHROPIC_MODEL
+            metin, model, _durus = _anthropic_cagir(girdi, sistem)
+            if _durus:
+                # Kesik ya da reddedilmis cevap KULLANILMAZ ve sebebi
+                # adiyla yaziliyor; ham metin teshis icin donuyor.
+                return "", model, f"anthropic durdu: {_durus}", metin
         else:
             metin, model = _cf_cagir(girdi, sistem)
     except httpx.HTTPStatusError as e:

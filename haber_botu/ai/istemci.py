@@ -5,16 +5,16 @@ Oran hesaplama, ifade taramasi ve yayin bu modulun isi degil.
 
 Tasarim notlari
 ---------------
-* **Model:** claude-opus-5. Maliyet dusurmek icin kucuk modele gecis bilincli
+* **Model:** claude-opus-5-5. Maliyet dusurmek icin kucuk modele gecis bilincli
   bir karar olmali; MODEL sabitini degistirmek yeterli. Sonnet 5 ayni API ile
-  calisir ve belirgin olcude ucuzdur.
+  calisir ve belirgin olcude ucuzdur (Sonnet 5.5).
 
 * **Onbellek:** sistem talimati her istekte ayni oldugu icin onbellege
   aliniyor. Onbellekten okuma normal fiyatin onda birine denk geliyor, yani
   gunde 10 icerikte gercek bir tasarruf. `rapor()` cikitisinda
   `onbellekten` alani sifir kaliyorsa onbellek calismiyor demektir.
 
-* **Ornekleme parametreleri yok.** claude-opus-5 uzerinde temperature, top_p
+* **Ornekleme parametreleri yok.** claude-opus-5-5 uzerinde temperature, top_p
   ve top_k gonderilirse istek 400 ile reddedilir. Uslup prompt ile
   yonlendirilir.
 
@@ -32,11 +32,12 @@ from dataclasses import dataclass
 
 import anthropic
 
-MODEL = "claude-opus-5"
+MODEL = "claude-opus-5-5"
 
-# Dusunme derinligi. claude-opus-5'te dusunme varsayilan olarak acik.
-# "high" baslangic noktasi; maliyet icin "medium" ve "low" denenmeye deger --
-# bu modelde alt seviyeler beklenenden guclu.
+# Dusunme derinligi. claude-opus-5-5'te dusunme KAPATILAMAZ (`thinking`
+# disabled 400 doner); derinlik yalnizca `effort` ile ayarlanir. Bu modelin
+# varsayilani `medium` (Opus 5'te `high` idi) -- bu yuzden acikca yaziliyor:
+# varsayilana birakilsa model degisince sessizce bir kademe dusecekti.
 EFFORT = "high"
 
 # Dusunme + yanit metni birlikte bu siniri paylasir. Turkce metin ayni
@@ -46,8 +47,14 @@ MAX_TOKENS = 16_000
 # Milyon token basina dolar. Onbellek yazma girdinin 1.25 kati, onbellekten
 # okuma onda biri. Sonnet 5'in fiyatlari 31 Agustos 2026'ya kadar gecerli
 # tanitim fiyatlari -- o tarihten sonra $3.00 / $15.00'a cikacak.
+#
+# SIRA ONEMLI: `_fiyat` ONEKLE eslesiyor ve "claude-opus-5-5" de
+# "claude-opus-5" ile basliyor. Uzun ad once gelmezse Opus 5.5 cagrisi
+# Opus 5 tarifesiyle hesaplanir.
 FIYATLAR: dict[str, tuple[float, float]] = {
+    "claude-opus-5-5": (4.00, 20.00),
     "claude-opus-5": (5.00, 25.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
     "claude-sonnet-5": (2.00, 10.00),
 }
 
@@ -111,8 +118,10 @@ def _istemci() -> anthropic.Anthropic:
 
 # Yedek model parametresini destekleyen modeller. Sonnet 5'e `fallbacks`
 # gonderilirse istek 400 ile reddediliyor -- bu yuzden model bazinda
-# koşullu gonderiyoruz.
-_YEDEK_DESTEKLI = ("claude-opus-5", "claude-fable-5", "claude-mythos-5")
+# koşullu gonderiyoruz. Sonnet 5.5 `fallbacks: "default"` bicimini
+# kabul ediyor; listedeki "claude-opus-5" oneki Opus 5.5'i de kapsiyor.
+_YEDEK_DESTEKLI = ("claude-opus-5", "claude-sonnet-5-5", "claude-fable-5",
+                   "claude-mythos-5")
 
 
 def uret(sistem: str, kullanici: str, model: str = MODEL, effort: str = EFFORT) -> Sonuc:

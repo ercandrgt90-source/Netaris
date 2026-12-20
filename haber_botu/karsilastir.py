@@ -31,7 +31,7 @@ import istemci  # noqa: E402
 import prompt  # noqa: E402
 from oranlar import hesapla  # noqa: E402
 
-MODELLER = ["claude-opus-5", "claude-sonnet-5"]
+MODELLER = ["claude-opus-5-5", "claude-sonnet-5-5"]
 
 CIKTI = _KOK / "ciktilar" / "karsilastirma"
 

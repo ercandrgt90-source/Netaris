@@ -5,7 +5,7 @@ satirindan almaya yarar -- kalibrasyon ve karsilastirma icin.
 
 Kullanim:
     python tekrar_uret.py veri/ORNEK-2025-12.txt
-    python tekrar_uret.py veri/ORNEK-2025-12.txt claude-opus-5 high
+    python tekrar_uret.py veri/ORNEK-2025-12.txt claude-opus-5-5 high
 """
 
 from __future__ import annotations
