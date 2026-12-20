@@ -92,6 +92,18 @@ iddia(by.celiskili_cumleler(
     "brüt kârın %19,0 artması marjı yükseltti.", {}) == [],
     "-ken ile ayrilan iki zincir karistirilmiyor")
 
+# CI'da olculen yanlis alarmlar (2026-12-20, ilk kosu).
+iddia(by.celiskili_cumleler(
+    "Özkaynak %23,2 artışı ve cari oran yükselişi, borç/özkaynak "
+    "oranının 0,44'e düşmesiyle birlikte gerçekleşti.",
+    {"ozkaynak": 23.2}) == [],
+    "borç/özkaynak orani ozkaynak kalemi sayilmiyor")
+iddia(by.celiskili_cumleler(
+    "Faaliyet nakit akışının önceki dönemle karşılaştırılamaz olması, "
+    "yatırım harcamasının azalmasıyla birlikte görüldü.", {},
+    frozenset({"faaliyet_nakit_akisi"})) == [],
+    "model 'karşılaştırılamaz' yazinca yon iddiasi sayilmiyor")
+
 # --- yayindaki eski sayfa olcutu ---
 eski = ("## Özet\n\nbrüt kârdaki bu artış ise faaliyet kârının %7018 "
         "artmasına yol açtı.\n\n## Tablo\n\n| Faaliyet kârı | %7018,0 |\n")

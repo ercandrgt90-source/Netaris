@@ -290,7 +290,10 @@ KALEM_ADI = {
     "faaliyet_kari": r"faaliyet\s+k[âa]r(?!\s+marj)",
     "favok": r"fav[öo]k",
     "net_kar": r"net\s+k[âa]r(?!\s+marj)",
-    "ozkaynak": r"özkaynak(?!\s+k[âa]rl)",
+    # "borç/özkaynak" ORAN, kalem degil -- olculdu (CI 2026-12-20):
+    # "borç/özkaynak 0,44'e düştü" ozkaynak yonu sanilip DOGRU cumleler
+    # ("Özkaynak %23,2 artışı ...") atiliyordu.
+    "ozkaynak": r"(?<!/)(?<!/\s)özkaynak(?!\s*k[âa]rl)",
     "aktif_toplami": r"aktif\s+toplam",
     "net_borc": r"net\s+borç",
     "stoklar": r"stok",
@@ -344,6 +347,10 @@ def _kalem_yonleri(cumle: str) -> list[tuple[str, int]]:
         bitis = anmalar[i + 1][0] if i + 1 < len(anmalar) else len(kucuk)
         bitis = min(bitis, son + 70)
         for kelime in re.findall(r"\w+", kucuk[son:bitis]):
+            # Model kurala uyup "karşılaştırılamaz" yazdiysa bu bir yon
+            # iddiasi degil; pencerenin geri kalanina bakilmiyor.
+            if kelime.startswith("karşılaştırılama"):
+                break
             y = _kelime_yonu(kelime)
             if y:
                 sonuc.append((ad, y))

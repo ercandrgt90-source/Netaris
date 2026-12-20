@@ -754,6 +754,30 @@ jobs:
             fi
           done
 
+          # YALNIZCA BU KOSUNUN DEGISTIRDIGI DOSYALAR ASAMAYA GIRIYOR.
+          #
+          # OLCULDU (2026-12-20): bilanco akisi 21:39'da 25 bilanco
+          # sayfasini yeniden uretip gonderdi; otomasyon 21:40'ta
+          # (935ca1aa) 25'ini de ESKI haline dondurdu. Otomasyon o
+          # dosyalara dokunmamisti: `reset` indeksi uzak uca esitledi,
+          # `git add $YOLLAR` calisma agacindaki checkout-anı kopyasini
+          # "degismis" sanip asamaya aldi. Bu sinifin DORDUNCU yonu
+          # (bkz. bellek: geri yazma kaynagi yiyor).
+          #
+          # Olcut: checkout'a (GITHUB_SHA) gore degisen ya da yeni
+          # uretilen dosya. Liste ILK reset'TEN ONCE cikariliyor --
+          # sonra indeks uzak uca esit oldugu icin soru anlamini yitirir.
+          KENDI="${RUNNER_TEMP}/kendi-degisen.txt"
+          { git diff --name-only --diff-filter=d "${GITHUB_SHA}" -- $YOLLAR
+            git ls-files --others --exclude-standard -- $YOLLAR
+          } | sort -u > "$KENDI"
+          echo "bu kosunun degistirdigi veri dosyasi: $(wc -l < "$KENDI")"
+          kendi_asamala() {
+            grep -v '^site/icerik/sayfalar/' "$KENDI" \
+              | while IFS= read -r y; do [ -e "$y" ] && printf '%s\n' "$y"; done \
+              | xargs -r -d '\n' git add --ignore-removal -- ':!site/icerik/sayfalar'
+          }
+
           git reset "origin/${GITHUB_REF_NAME}"
 
           # `-A` DEGIL `--ignore-removal` ve sebebi olculdu.
@@ -794,7 +818,7 @@ jobs:
           # `insa.py` oraya yalnizca OKUYOR -- hicbir hat yazmiyor,
           # yani geri yazmanin faydasi yok, tek etkisi elle yapilan
           # duzenlemeyi yok etmek.
-          git add --ignore-removal $YOLLAR ':!site/icerik/sayfalar'
+          kendi_asamala
 
           # KAPI: veri disinda bir sey asamaya girmis mi?
           #
@@ -891,7 +915,7 @@ jobs:
               # `insa.py` oraya yalnizca OKUYOR -- hicbir hat yazmiyor,
               # yani geri yazmanin faydasi yok, tek etkisi elle yapilan
               # duzenlemeyi yok etmek.
-              git add --ignore-removal $YOLLAR ':!site/icerik/sayfalar'
+              kendi_asamala
               git diff --staged --quiet && { echo "eklenecek yeni sey yok"; break; }
               git commit -m "otomatik: veri güncellemesi $(date -u +'%Y-%m-%d %H:%M UTC')"
               sleep 3

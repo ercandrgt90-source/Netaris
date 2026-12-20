@@ -799,7 +799,7 @@ jobs:
             # `insa.py` oraya yalnizca OKUYOR -- hicbir hat yazmiyor,
             # yani geri yazmanin faydasi yok, tek etkisi elle yapilan
             # duzenlemeyi yok etmek.
-            git add --ignore-removal $YOLLAR ':!site/icerik/sayfalar'
+            kendi_asamala
 
             # Silmeler AYRICA ve yalnizca temizleyicinin BILDIRDIGI
             # yollar icin. `git add -A` gibi genis bir yetki degil:
@@ -819,6 +819,25 @@ jobs:
           # `--mixed` (varsayilan), `--soft` DEGIL. `--soft` indekse
           # dokunmadigi icin commit, kosu SURERKEN gonderilen kaynak
           # dosyalari sessizce geri aliyordu. Ana is akisinda olculdu.
+          # YALNIZCA BU KOSUNUN DEGISTIRDIGI DOSYALAR ASAMAYA GIRIYOR.
+          #
+          # Otomasyonun geri yazmasinda olculdu (2026-12-20, 935ca1aa):
+          # bilanco akisinin 21:39'da gonderdigi 25 sayfa, o dosyalara
+          # dokunmamis otomasyon kosusunca 21:40'ta ESKI haline dondu.
+          # Ayni yapi burada da var: `reset` + `git add $YOLLAR` calisma
+          # agacindaki checkout-ani kopyasini "degismis" sanar. Ters yonu
+          # (bilanco, otomasyonun `sektor_ozet.json` gibi ortak dosyasini
+          # geri almasi) bu kapatiyor.
+          KENDI="${RUNNER_TEMP}/kendi-degisen.txt"
+          { git diff --name-only --diff-filter=d "${GITHUB_SHA}" -- $YOLLAR
+            git ls-files --others --exclude-standard -- $YOLLAR
+          } | sort -u > "$KENDI"
+          echo "bu kosunun degistirdigi veri dosyasi: $(wc -l < "$KENDI")"
+          kendi_asamala() {
+            grep -v '^site/icerik/sayfalar/' "$KENDI" \
+              | while IFS= read -r y; do [ -e "$y" ] && printf '%s\n' "$y"; done \
+              | xargs -r -d '\n' git add --ignore-removal -- ':!site/icerik/sayfalar'
+          }
           git fetch origin "${GITHUB_REF_NAME}"
           git reset "origin/${GITHUB_REF_NAME}"
 

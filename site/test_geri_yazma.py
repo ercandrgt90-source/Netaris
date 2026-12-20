@@ -106,7 +106,7 @@ for p in sorted(AKISLAR.glob("*.yml")):
     # ("# `git add --ignore-removal` kullaniyor...") gercek bir
     # cagri sandi ve sinama kendi kendine kirmiziya dondu.
     cagrilar = re.findall(
-        r"(?m)^[ \t]*git add --ignore-removal[^\n]*", k)
+        r"(?m)^[ \t]*(?:\| xargs[^\n]*?)?git add --ignore-removal[^\n]*", k)
     esit(len(cagrilar) >= 1, True, f"{p.name}: {len(cagrilar)} git add")
     disalamayan = [c for c in cagrilar if f"':!{ELLE_DIZIN}'" not in c]
     esit(disalamayan, [],
@@ -133,6 +133,29 @@ for ad in geri_yazan:
     k = (AKISLAR / ad).read_text(encoding="utf-8")
     esit("--diff-filter=D" in k, True,
          f"{ad}: uzak ucta silinmis dosya diriltilmiyor")
+
+print("")
+print("4. YALNIZCA BU KOSUNUN DEGISTIRDIGI ASAMAYA GIRIYOR")
+# OLCULDU (2026-12-20, 935ca1aa): otomasyon, dokunmadigi 25 bilanco
+# sayfasini bilanco akisinin 1 dakika once gonderdigi halinden ESKI
+# haline dondurdu. `reset` + `git add $YOLLAR` calisma agacindaki
+# checkout-ani kopyasini "degismis" sayiyordu.
+for ad in geri_yazan:
+    k = (AKISLAR / ad).read_text(encoding="utf-8")
+    kod = "\n".join(x for x in k.splitlines()
+                    if not x.lstrip().startswith("#"))
+    esit(bool(re.search(r'git diff --name-only --diff-filter=d '
+                        r'"\$\{GITHUB_SHA\}"', kod)), True,
+         f"{ad}: kendi degisikligi checkout'a gore olculuyor")
+    esit("git ls-files --others --exclude-standard" in kod, True,
+         f"{ad}: kosunun URETTIGI yeni dosyalar da listede")
+    esit(bool(re.search(r"(?m)^[ \t]*git add --ignore-removal \$YOLLAR",
+                        kod)), False,
+         f"{ad}: butun veri yollari toptan asamaya alinmiyor")
+    kendi = kod.find('KENDI="${RUNNER_TEMP}')
+    reset = kod.find('git reset "origin/')
+    esit(0 <= kendi < reset, True,
+         f"{ad}: liste ILK reset'ten ONCE cikariliyor")
 
 print("")
 print(f"TUM TESTLER GECTI ({_gecti})")
