@@ -36,17 +36,6 @@
       "bayat": false
     },
     {
-      "kod": "DGS2",
-      "ad": "ABD 2Y",
-      "deger": "%4,81",
-      "fark": "+10 bp",
-      "yon": "artis",
-      "tarih": "2026-12-17",
-      "birim": "%",
-      "gun": 1,
-      "bayat": false
-    },
-    {
       "kod": "DGS10",
       "ad": "ABD 10Y",
       "deger": "%4,99",
@@ -62,17 +51,6 @@
     {
       "baslik": "Faiz",
       "kalemler": [
-        {
-          "kod": "DGS2",
-          "ad": "ABD 2 yıllık",
-          "deger": "%4,81",
-          "fark": "+10 bp",
-          "yon": "artis",
-          "tarih": "2026-12-17",
-          "birim": "%",
-          "gun": 1,
-          "bayat": false
-        },
         {
           "kod": "DGS10",
           "ad": "ABD 10 yıllık",
