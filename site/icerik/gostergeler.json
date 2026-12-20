@@ -36,18 +36,6 @@
       "bayat": false
     },
     {
-      "kod": "DCOILBRENTEU",
-      "ad": "BRENT",
-      "deger": "83,33",
-      "fark": "-%1,13",
-      "yon": "azalis",
-      "tarih": "2026-12-15",
-      "birim": "USD/varil",
-      "gun": 3,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-    },
-    {
       "kod": "DCOILWTICO",
       "ad": "WTI",
       "deger": "77,73",
@@ -60,34 +48,32 @@
       "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
     },
     {
-      "kod": "DTWEXBGS",
-      "ad": "DXY",
-      "deger": "125,16",
-      "fark": "-%0,03",
-      "yon": "azalis",
-      "tarih": "2026-12-11",
-      "birim": "endeks",
-      "gun": 5,
-      "bayat": true,
-      "ritim": "Fed bu endeksi haftalık yayımlıyor"
+      "kod": "DFF",
+      "ad": "FED",
+      "deger": "%4,14",
+      "fark": "0 bp",
+      "yon": "yatay",
+      "tarih": "2026-12-17",
+      "birim": "%",
+      "gun": 1,
+      "bayat": false
+    },
+    {
+      "kod": "DGS10",
+      "ad": "ABD 10Y",
+      "deger": "%4,99",
+      "fark": "+9 bp",
+      "yon": "artis",
+      "tarih": "2026-12-17",
+      "birim": "%",
+      "gun": 1,
+      "bayat": false
     }
   ],
   "gruplar": [
     {
       "baslik": "Emtia",
       "kalemler": [
-        {
-          "kod": "DCOILBRENTEU",
-          "ad": "Brent",
-          "deger": "83,33",
-          "fark": "-%1,13",
-          "yon": "azalis",
-          "tarih": "2026-12-15",
-          "birim": "USD/varil",
-          "gun": 3,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
-        },
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
@@ -103,20 +89,35 @@
       ]
     },
     {
-      "baslik": "Risk ve kur",
+      "baslik": "Faiz",
       "kalemler": [
         {
-          "kod": "DTWEXBGS",
-          "ad": "Dolar endeksi",
-          "deger": "125,16",
-          "fark": "-%0,03",
-          "yon": "azalis",
-          "tarih": "2026-12-11",
-          "birim": "endeks",
-          "gun": 5,
-          "bayat": true,
-          "ritim": "Fed bu endeksi haftalık yayımlıyor"
+          "kod": "DFF",
+          "ad": "Fed politika faizi",
+          "deger": "%4,14",
+          "fark": "0 bp",
+          "yon": "yatay",
+          "tarih": "2026-12-17",
+          "birim": "%",
+          "gun": 1,
+          "bayat": false
         },
+        {
+          "kod": "DGS10",
+          "ad": "ABD 10 yıllık",
+          "deger": "%4,99",
+          "fark": "+9 bp",
+          "yon": "artis",
+          "tarih": "2026-12-17",
+          "birim": "%",
+          "gun": 1,
+          "bayat": false
+        }
+      ]
+    },
+    {
+      "baslik": "Risk ve kur",
+      "kalemler": [
         {
           "kod": "ECB_EURUSD",
           "ad": "EUR/USD",
