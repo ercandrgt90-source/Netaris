@@ -22,6 +22,21 @@ sys.path.insert(0, str(KOK.parent / "analiz"))
 
 import httpx  # noqa: E402
 
+# `istemci` anthropic SDK'sini ice aktariyor; SDK CI'da KURULU DEGIL
+# (yorumcu ham httpx kullaniyor). Bu sinama yalnizca istemci'nin fiyat
+# tablosuna ve sabitlerine bakiyor, SDK'yi hic cagirmiyor.
+#
+# Olculdu (2026-12-20): bu satir yerelde gecti -- SDK bu makinede
+# kurulu -- ve CI'da `ModuleNotFoundError: anthropic` ile hatti
+# DAGITIMDAN ONCE durdurdu. Yoksa yerine bos bir golge konuyor.
+try:
+    import anthropic  # noqa: F401,E402
+except ImportError:
+    import types
+    _golge = types.ModuleType("anthropic")
+    _golge.Anthropic = object
+    sys.modules["anthropic"] = _golge
+
 import istemci  # noqa: E402
 import yorumcu  # noqa: E402
 
