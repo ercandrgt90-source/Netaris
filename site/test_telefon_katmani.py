@@ -73,6 +73,15 @@ if blok:
          re.search(r"\n  body \{[^}]*--p-l:", blok.group(1)) is not None
          and ":root {" not in blok.group(1))
 
+sina("telefon katmani yapiskan basligi kirmiyor (.ust'e position yok)",
+     re.search(r"header\.ust\s*\{[^}]*position", tel) is None
+     and re.search(r"\n  \.ust\s*\{[^}]*position", tel) is None)
+for ad in ("haber.html", "analiz.html"):
+    m = (SABLON / ad).read_text(encoding="utf-8")
+    sina(f"{ad} okuma cubugu bir kez", m.count('class="okuma-cubugu"') == 1)
+sina("okuma cubugu desteksiz tarayicida gorunmez (scaleX(0) temel)",
+     re.search(r"\.okuma-cubugu \{[^}]*transform: scaleX\(0\)", CSS) is not None)
+
 # Cikti katmani -- yalnizca uretilmis site varsa.
 if (CIKTI / "analiz").is_dir() and (CIKTI / "haber").is_dir():
     analiz = [p for p in (CIKTI / "analiz").glob("*/index.html")

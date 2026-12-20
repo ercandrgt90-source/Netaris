@@ -8776,7 +8776,8 @@ h1, h2, h3, h4, h5, h6 { text-wrap: balance}
     --b-8: 40px}
 
   /* --- Ust krom: ince yapay zeka seridi, daha az bosluk --- */
-  header.ust { position: relative}
+  /* `.ust` zaten `position: sticky` -- `::after` icin konum kapsami
+     o. `relative` vermek telefonda yapiskan basligi KIRIYORDU. */
   header.ust::after {
     content: ""; position: absolute; inset: auto 0 0 0; height: 2px;
     background: var(--ai-gecis); opacity: .9}
@@ -8891,3 +8892,16 @@ h1, h2, h3, h4, h5, h6 { text-wrap: balance}
   .yaz-cagri-simge { width: 44px; height: 44px}
   .yaz-cagri-dugmeler .dugme { flex: 1 1 0; justify-content: center; min-height: 44px}
 }
+
+/* --- OKUMA ILERLEME CUBUGU (haber + analiz) ---------------------------
+   JS YOK: `animation-timeline: scroll(root)`. Desteklemeyen tarayicida
+   `scaleX(0)` -- cubuk gorunmez, baska hicbir sey degismez. Ust barin
+   (z-index 50) ustunde, ekranin en tepesinde 3 px. */
+.okuma-cubugu {
+  position: fixed; inset: 0 0 auto 0; z-index: 51; height: 3px;
+  background: var(--ai-gecis);
+  transform-origin: 0 50%; transform: scaleX(0); pointer-events: none}
+@supports (animation-timeline: scroll()) {
+  .okuma-cubugu { animation: okuma-ilerle linear both; animation-timeline: scroll(root)}
+}
+@keyframes okuma-ilerle { to { transform: scaleX(1)} }

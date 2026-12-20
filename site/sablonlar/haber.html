@@ -203,6 +203,9 @@
    degisse bile liste dogru kaliyor.
    ==================================================================== #}
 {% set _yazi_ham %}
+{# Okuma ilerlemesi: yalnizca CSS (kaydirma zaman cizelgesi). Destek
+   yoksa cubuk HIC gorunmez; sayfa ayni kalir. #}
+<div class="okuma-cubugu" aria-hidden="true"></div>
 <article class="yazi">
   {# SIRA ONEMLI: OLCUM FOTOGRAFTAN ONCE GELIR.
      Once `{% if h.foto %}` ustteydi ve grafik yalnizca fotograf
