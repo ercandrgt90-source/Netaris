@@ -346,7 +346,13 @@ def yazimi_duzelt(metin: str) -> str:
     # "2025-de" / "2025-te" -> "2025'te". Model yil ekini bazen tireyle
     # yaziyor; kesme isareti dogrusu.
     metin = re.sub(r"\b(\d{4})[-‑]([dt]e|[dt]a)\b", r"\1'\2", metin)
-    return metin
+    # UNLU UYUMU VE OZEL AD KESMESI (2026-12-20) -- "faizının",
+    # "İrağın" yayindaydi. Kurallar ve gerekceleri `turkce_yazim`da.
+    _bura = str(pathlib.Path(__file__).resolve().parent)
+    if _bura not in sys.path:
+        sys.path.insert(0, _bura)
+    import turkce_yazim                              # noqa: PLC0415
+    return turkce_yazim.duzelt(metin)[0]
 
 
 def _sayilar(metin: str) -> set[float]:

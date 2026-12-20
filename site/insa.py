@@ -2241,6 +2241,59 @@ def serit_veri_tarihi(g: dict) -> str:
     return max(tarihler) if tarihler else ""
 
 
+def son_dakika_sec(haberler: list[dict], bugun: str = "") -> list[dict]:
+    """Son dakika seridi: KRITIK katman ve YALNIZCA BUGUNUN haberi.
+
+    Kontrol raporu (2026-12-20): 20 Aralik'ta serit hala 17 Aralik
+    tarihli PPK haberlerini "son dakika" diye donduruyordu -- kritik
+    katman zamandan bagimsizdi, yeni kritik haber gelmedikce eski
+    kaliyordu.
+
+    Istek "son 12 saat" idi; haber kayitlari SAAT tasimiyor (yalnizca
+    tarih), yani 12 saat olculemez. Olculebilen en siki pencere
+    Istanbul saatiyle BUGUN. Hicbiri yoksa liste bos ve serit hic
+    basilmiyor (bkz. temel.html).
+    """
+    if not bugun:
+        from datetime import datetime, timedelta, timezone  # noqa: PLC0415
+        bugun = (datetime.now(timezone.utc) + timedelta(hours=3)).strftime("%Y-%m-%d")
+    return [
+        h for h in haberler
+        if h.get("yorumlanir") and h.get("katman") == "kritik"
+        and (h.get("tarih") or "")[:10] == bugun
+    ][:6]
+
+
+def son_is_gunu_mu(veri_tarihi: str, bugun: str = "") -> bool:
+    """Hafta sonu seridin tarihi "son is gunu" diye isaretlensin mi?
+
+    Kontrol raporu (2026-12-20): pazar gunu serit "18 Aralik 2026
+    verileri" diyordu -- dogru, ama okura ESKI gibi gorunuyordu. Hafta
+    sonu yeni veri yok; etiketin bunu soylemesi yeter.
+
+    Yalnizca insa gunu cumartesi/pazar VE veri o hafta sonundan hemen
+    onceki cuma ise. "Piyasa kapali" yazilmiyor (bkz. yukaridaki
+    gerekce): "son is gunu" ise ne zaman okunursa okunsun dogru.
+    """
+    from datetime import date, timedelta                # noqa: PLC0415
+    if not veri_tarihi:
+        return False
+    b = date.fromisoformat(bugun) if bugun else date.today()
+    if b.weekday() < 5:
+        return False
+    cuma = b - timedelta(days=b.weekday() - 4)
+    return veri_tarihi == cuma.isoformat()
+
+
+#: Seritte GORUNEN ad -- veri anahtari degismiyor (`DXY` baska
+#: eslemelerde anahtar). FRED `DTWEXBGS` Fed'in GENIS dolar endeksi;
+#: piyasada bilinen ICE DXY (~100) degil, ~125'te. "DXY" yazmak okuru
+#: yanlis karsilastirmaya itiyordu (kontrol raporu 2026-12-20).
+SERIT_GORUNEN_AD = {
+    "DXY": "Dolar endeksi (Fed, geniş)",
+}
+
+
 #: Fotograf defteri. BIR KEZ aciliyor -- her yazi icin yeniden okumak
 #: ayni JSON'u onlarca kez ayristirmak olurdu. Hem analiz hem arsiv
 #: sayfalari ayni defteri kullaniyor; `Kayit()` var olan defteri acar,
@@ -3242,7 +3295,12 @@ def lastmod_kur(tarihler: dict, yol: str, tarih: str | None) -> None:
 #: Olculdu (2026-09-16): son iki gunde 247 haber -- sinirin cok
 #: altinda, yani pencereyi daraltmak gerekmiyor. Eski haberleri
 #: sonsuza kadar tasimak ise Google'in acikca istemedigi sey.
-NEWS_GUN = 2
+#: 2026-12-20: 2 -> 1. Haber kayitlari yalnizca TARIH tasiyor (saat
+#: yok); `>= bugun - 2 gun` takvimde UC gunu (bugun, dun, evvelsi gun)
+#: yani 72 saate kadar haberi aliyordu -- canli haritada 18 Aralik
+#: girdileri 20 Aralik aksaminda hala vardi. Tarih olceginde 48 saati
+#: ASMAYAN pencere bugun + dun.
+NEWS_GUN = 1
 NEWS_SINIR = 1000
 
 
@@ -4390,8 +4448,16 @@ def yorum_suz(hepsi: dict) -> dict:
         print(f"  ai yorumu: guvenlik suzgeci yuklenemedi ({e}); "
               f"{len(hepsi)} yorum DENETLENMEDEN basiliyor")
         return dict(hepsi)
+    # YAZIM DA HER INSADA (2026-12-20): kural depodaki eski yorumlari
+    # da duzeltsin -- "suzgec uretimde degil yayinda calismali".
+    try:
+        import turkce_yazim as _ty               # noqa: PLC0415
+    except Exception:                            # noqa: BLE001
+        _ty = None
     temiz, dusen = {}, []
     for adres, metin in hepsi.items():
+        if _ty is not None and metin:
+            metin = _ty.duzelt(metin)[0]
         yasak = [x for x in _g.tara(metin) if x.seviye is _g.Seviye.YASAK]
         if yasak:
             dusen.append((adres, yasak[0].aciklama))
@@ -5694,6 +5760,37 @@ def beklenti_oku(b, kod: str, an) -> tuple[str, str, str, bool]:
             else ("", "", "", False))
 
 
+#: Saati gecmis ama sonucu gelmemis kalem en cok bu kadar saat kalir.
+#:
+#: OLCULDU (2026-12-20): ana sayfada 18 Aralik'taki "Piyasa Katilimcilari
+#: Anketi" iki gun sonra hala "saati gecti" diye duruyordu. Sonucu
+#: gelmeyen gecmis kalem okura bilgi vermiyor, yalnizca yer kapliyor.
+#: Aciklanmis kalem (`aciklandi`) GERI_GUN boyunca kalmaya devam ediyor.
+TAKVIM_SONUCSUZ_SAAT = 24
+
+
+def takvim_tazele(kutular: list[dict], simdi: datetime | None = None
+                  ) -> list[dict]:
+    """Sonucsuz bayat kalemleri atar, kalanlari `TAKVIM_EN_COK`a keser.
+
+    Kesme ELEMEDEN SONRA: once kesilseydi atilan kalemlerin yeri bos
+    kalirdi ve bolum gereksiz kisalirdi.
+    """
+    simdi = simdi or datetime.now(timezone.utc)
+    sinir = simdi - timedelta(hours=TAKVIM_SONUCSUZ_SAAT)
+    kalan = []
+    for k in kutular:
+        try:
+            an = datetime.fromisoformat(k["an"])
+        except (KeyError, TypeError, ValueError):
+            kalan.append(k)
+            continue
+        if an < sinir and not k.get("aciklandi"):
+            continue
+        kalan.append(k)
+    return kalan[:TAKVIM_EN_COK]
+
+
 def takvim_kutulari() -> list[dict]:
     """Ana sayfadaki "Yaklaşan veriler" bolumu.
 
@@ -5811,17 +5908,17 @@ def takvim_kutulari() -> list[dict]:
     # bos kaliyordu. Hicbir hata mesaji yoktu -- sayfa yalnizca eksik
     # basiliyordu.
     if _beyin is None:
-        cikti = [kutula(y, None) for y in yayinlar[:TAKVIM_EN_COK]]
+        cikti = takvim_tazele([kutula(y, None) for y in yayinlar])
     else:
         try:
             with _beyin.baglan() as b:
                 yazilan = beklenti_yaz(b, yayinlar)
                 if yazilan:
                     print(f"takvim: {yazilan} beklenti depoya yazildi")
-                cikti = [kutula(y, b) for y in yayinlar[:TAKVIM_EN_COK]]
+                cikti = takvim_tazele([kutula(y, b) for y in yayinlar])
         except Exception as e:
             print(f"  takvim: depo acilamadi ({e}); beklenti kutulari yok")
-            cikti = [kutula(y, None) for y in yayinlar[:TAKVIM_EN_COK]]
+            cikti = takvim_tazele([kutula(y, None) for y in yayinlar])
 
     dolu = sum(1 for k in cikti if k["beklenti"])
     print(f"takvim: {len(cikti)} yaklasan veri, {dolu} beklenti kutusu")
@@ -6647,6 +6744,7 @@ def insa() -> int:
     ortam.globals["basmanset_yuvasi"] = BASMANSET_YUVASI
     ortam.globals["one_cikan_yuvasi"] = ONE_CIKAN_YUVASI
     ortam.globals["akis_yuvasi"] = AKIS_YUVASI
+    ortam.globals["serit_ad"] = SERIT_GORUNEN_AD
     ortam.filters["ld_baslik"] = ld_baslik
     # GUN SUZGECI -- ham ISO tarih sayfada gorunmesin.
     #
@@ -6733,6 +6831,7 @@ def insa() -> int:
     # ozniteligindeydi ve telefonda kimse goremiyordu.
     if gostergeler:
         gostergeler["veri_tarihi"] = serit_veri_tarihi(gostergeler)
+        gostergeler["son_is_gunu"] = son_is_gunu_mu(gostergeler["veri_tarihi"])
     gundem = gundem_yukle()
     yollar = ["/"]
     #: Yol -> son degisiklik tarihi. `sitemap.xml` icin.
@@ -7031,10 +7130,7 @@ def insa() -> int:
     # ayni renkte. Etiket her seye yapisinca hicbir seye yapismaz.
     # Artik yalnizca KRITIK katman giriyor; hicbiri yoksa serit
     # BASILMIYOR (bkz. temel.html).
-    son_dakika = [
-        h for h in gundem.get("haberler", [])
-        if h.get("yorumlanir") and h.get("katman") == "kritik"
-    ][:6]
+    son_dakika = son_dakika_sec(gundem.get("haberler", []))
 
     # VARLIK SURUMU -- ONBELLEK KIRICI.
     #
@@ -7704,6 +7800,17 @@ def insa() -> int:
         # secimini tasimaya devam ediyordu. Olculdu: akisin 24 gorselli
         # satirinda 16 farkli gorsel vardi ve ikisi DORDER kez
         # goruluyordu -- hepsi tek ekranda.
+        # "BU NEDEN KRITIK?" YALNIZCA HABERE OZELSE (kontrol raporu
+        # 2026-12-20). Olculdu: 1.272 haber sayfasinda kutu 33 FARKLI
+        # metinle basiliyordu; ayni jeopolitik paragrafi 507 sayfada
+        # kelimesi kelimesine. Metin KONUDAN turuyor (bkz. asagidaki
+        # 2026-10-04 notu). Kartlarda birakiliyor -- orada kaldirmak
+        # karti BOS birakiyor ve o daha agir kusur. Sayfada ise baska
+        # icerik var; tekrar eden paragraf yalnizca ince/tekrarli icerik.
+        # Olcut: metin baska BIR haberde bile birebir geciyorsa ozel degil.
+        from collections import Counter              # noqa: PLC0415
+        _neden_sayim = Counter((h.get("neden_onemli") or "").strip()
+                               for h in uretilecek)
         for h in uretilecek:
             f = foto_atamasi.get(h.get("adres", ""))
             if f is not None and not h.get("yorumlanir"):
@@ -7830,6 +7937,8 @@ def insa() -> int:
                 f"{h_yol}index.html",
                 ortam.get_template("haber.html").render(
                     **ortak, yol=h_yol, h=h,
+                    neden_ozel=bool((h.get("neden_onemli") or "").strip())
+                    and _neden_sayim[(h.get("neden_onemli") or "").strip()] == 1,
                     gorsel_svg=gundem_gorseller.get(h["adres"], ""),
                     desen_svg=gundem_desenler.get(h["adres"], ""),
                     olay=olay_haritasi.get(h.get("adres", "")),
@@ -8255,7 +8364,14 @@ def insa() -> int:
     yaz(
         "/404.html",
         ortam.get_template("bulunamadi.html").render(
-            **ortak, yol="/404.html", arama_disi=True),
+            **ortak, yol="/404.html", arama_disi=True,
+            # Kontrol raporu (2026-12-20): arama yapilmadan liste BOSTU.
+            # Son haberler sunucuda basiliyor -- JS olmadan da gorunur.
+            son_haberler=[
+                {"yol": y, "tarih": t, "baslik": b}
+                for y, (t, b, _k) in sorted(
+                    _haber_kaydi.items(), key=lambda x: x[1][0],
+                    reverse=True)[:8]]),
     )
 
     # Besleme ve arama motoru dosyalari

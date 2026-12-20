@@ -145,9 +145,9 @@ def _tablo(r: Rapor) -> str:
     if r.bb_genislik is not None:
         satirlar.append(f"| Bollinger bant genişliği | {bicim.yuzde(r.bb_genislik)} |")
     if r.donem_zirve is not None:
-        satirlar.append(f"| 90 günlük zirve | {_para(r.donem_zirve)} |")
+        satirlar.append(f"| 90 günün en yüksek kapanışı | {_para(r.donem_zirve)} |")
     if r.donem_dip is not None:
-        satirlar.append(f"| 90 günlük dip | {_para(r.donem_dip)} |")
+        satirlar.append(f"| 90 günün en düşük kapanışı | {_para(r.donem_dip)} |")
     return "\n".join(satirlar)
 
 
@@ -229,7 +229,7 @@ def _oynaklik(r: Rapor) -> str:
         )
     if r.zirveden_uzaklik is not None:
         p.append(
-            f"Fiyat, 90 günlük zirveye göre "
+            f"Fiyat, 90 günün en yüksek kapanışına göre "
             f"{bicim.yuzde(r.zirveden_uzaklik, isaretli=True)} konumda."
         )
     return " ".join(p)
@@ -239,8 +239,9 @@ def _seviyeler(r: Rapor) -> str:
     if not r.destek and not r.direnc:
         return ""
     p = [
-        "Aşağıdaki seviyeler, son 90 günün fiyat verisinden çıkarılmıştır: "
-        "birden çok kez tepki verilen salınım dipleri ve tepeleridir. "
+        "Aşağıdaki seviyeler, son 90 günün günlük kapanışlarından "
+        "çıkarılmıştır (grafikle aynı seri): birden çok kez tepki verilen "
+        "salınım dipleri ve tepeleridir. "
         "**Bunlar geçmiş fiyat noktalarıdır, gelecek için bir öngörü değildir.**"
     ]
     if r.direnc:

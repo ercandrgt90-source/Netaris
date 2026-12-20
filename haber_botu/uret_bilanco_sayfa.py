@@ -53,6 +53,7 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import sys
 
 _KOK = pathlib.Path(__file__).resolve().parent
@@ -349,6 +350,44 @@ def _degisim(simdi, once) -> float | None:
     return oranlar._yuzde_degisim(simdi, once)
 
 
+#: Bu yuzdenin USTUNDEKI degisim "karsilastirilamaz" yaziliyor.
+#:
+#: OLCULDU (2026-12-20, VBTYZ 2026 3. ceyrek): tabloda "Faaliyet kârı
+#: %7018,0", "Yatırım harcaması %10813,1"; ozet "faaliyet kârının %7018
+#: artmasına" diyordu. Taban sifira yakin oldugunda bolme bir olcum
+#: degil artik; okur dort haneli yuzdeyi buyume sanar.
+KARSILASTIRILAMAZ_YUZDE = 1000.0
+
+#: Bundan kucuk (mutlak) deger "sifira yakin": sayfada 0,00 ya da
+#: 0,01 milyar TL diye basiliyor. OSTIM'de faaliyet kari 0,00 milyar
+#: TL'ydi ve ozet "faaliyet kârının sıfıra yükselmesi" diyordu.
+SIFIRA_YAKIN_TL = 1e7
+
+
+def karsilastirilamaz_mi(simdi, once) -> bool:
+    """Iki donem var ama yuzde degisim okura bir sey olcmuyor mu.
+
+    Isaret degisimi BURADA DEGIL: o `oranlar._yuzde_degisim`de eleniyor
+    ve kendi diliyle anlatiliyor ("donem zararla kapandi").
+    """
+    if simdi is None or once is None:
+        return False
+    if abs(once) < SIFIRA_YAKIN_TL or abs(simdi) < SIFIRA_YAKIN_TL:
+        return True
+    y = oranlar._yuzde_degisim(simdi, once)
+    return y is not None and abs(y) > KARSILASTIRILAMAZ_YUZDE
+
+
+def karsilastirilamaz_kalemler(simdi, once) -> frozenset:
+    """Modele ve tabloya "karsilastirilamaz" diye gidecek alanlar."""
+    if once is None:
+        return frozenset()
+    return frozenset(
+        ad for ad, _e in KALEMLER
+        if karsilastirilamaz_mi(getattr(simdi, ad, None),
+                                getattr(once, ad, None)))
+
+
 #: Kota tukendiginde kac kez, kac dakika beklensin.
 #:
 #: OLCULEN ARALIK ~50 DAKIKA (gerekce uretim dongusunde, tabloyla).
@@ -429,8 +468,14 @@ def degisim_haritasi(simdi, once) -> dict:
     eliyor. Sayfadaki tablo da ayni cagriyi kullaniyor -- modele
     giden yuzde ile okura basilan yuzde AYNI hesabin sonucu.
     """
-    return {ad: _degisim(getattr(simdi, ad, None),
-                         getattr(once, ad, None) if once else None)
+    # KARSILASTIRILAMAZ KALEM MODELE YUZDE OLARAK GITMIYOR -- tablo
+    # ayni karari `govde_kur`da veriyor. `_degisim` SAF kaliyor:
+    # `oranlar._yuzde_degisim`in aynasi olmasi ayrica sinaniyor.
+    return {ad: (None if karsilastirilamaz_mi(
+                getattr(simdi, ad, None),
+                getattr(once, ad, None) if once else None)
+                 else _degisim(getattr(simdi, ad, None),
+                               getattr(once, ad, None) if once else None))
             for ad, _etiket in KALEMLER}
 
 
@@ -459,7 +504,11 @@ def govde_kur(kod, unvan, sektor, donem, d, oran, medyan, n, yorum,
     if once is not None:
         satir = []
         for ad, etiket in KALEMLER:
-            y = _degisim(getattr(d, ad, None), getattr(once, ad, None))
+            sv, ov = getattr(d, ad, None), getattr(once, ad, None)
+            if karsilastirilamaz_mi(sv, ov):
+                satir.append(f"| {etiket} | karşılaştırılamaz |")
+                continue
+            y = _degisim(sv, ov)
             if y is not None:
                 satir.append(f"| {etiket} | {bilanco_yorum._yuzde(y)} |")
         if satir:
@@ -1061,9 +1110,23 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
     girdi = bilanco_yorum.girdi_kur(
         kod, bilgi["unvan"], sektor, donem, simdi=d, once=once,
         oranlar_kendi=oran, medyanlar=medyan, sirket_sayisi=n,
-        degisimler=degisim_haritasi(d, once), oranlar_once=oran_once)
+        degisimler=degisim_haritasi(d, once), oranlar_once=oran_once,
+        karsilastirilamaz=karsilastirilamaz_kalemler(d, once))
 
     metin, model, sebep, ham = bilanco_yorum.yorum_uret(girdi)
+    # CELISKILI YON CUMLELERI YAYINDAN ONCE ATILIYOR (2026-12-20).
+    # Cumle duzeyinde: tek kotu cumle butun yorumu harcamasin. Hepsi
+    # giderse yorum yok -- ve yorumsuz sayfa yayimlanmiyor.
+    if metin:
+        _ozgun = metin
+        metin, _atilan = bilanco_yorum.celiskileri_ayikla(
+            metin, degisim_haritasi(d, once),
+            karsilastirilamaz_kalemler(d, once))
+        for _a in _atilan:
+            print(f"  {kod}: cümle atıldı -- {_a[:140]}")
+        if not metin:
+            sebep = "çelişkili yön: " + _atilan[0][:120]
+            ham = ham or _ozgun
     # ORAN YONU VERIYE KARSI. Sayi denetimi gecirir (her sayi girdide);
     # yanlis olan fiil. Ret ayni defterden gidiyor: "yorum yok" ile
     # ayni sonuc, ayri tani.
@@ -1154,6 +1217,73 @@ def _tazelik(iso: str) -> int:
         return 0
 
 
+_DORT_HANE = re.compile(r"-?%\s?(\d{1,3}(?:\.\d{3})+|\d{4,})(?:,\d+)?")
+
+
+def _ozet_bolumu(metin: str) -> str:
+    if OZET_BASLIGI not in metin:
+        return ""
+    return metin.split(OZET_BASLIGI, 1)[1].split("\n## ", 1)[0]
+
+
+def ozet_kusuru(metin: str) -> bool:
+    """AI OZETI okura yanlis bir sey soyluyor mu (tablo haric).
+
+    Yeniden uretim kuyrugunda ONCELIK bunlarin: tablodaki dort haneli
+    yuzde "karsilastirilamaz" yazilinca duzeliyor ama ozetteki
+    "faaliyet kârının %7018 artmasına" cumlesi ancak yeni model
+    cagrisiyla duzeliyor ve okurun ilk gordugu metin o.
+    """
+    ozet = _ozet_bolumu(metin)
+    if not ozet.strip():
+        return False
+    for m in _DORT_HANE.finditer(ozet):
+        try:
+            if float(m.group(1).replace(".", "")) > KARSILASTIRILAMAZ_YUZDE:
+                return True
+        except ValueError:
+            continue
+    if re.search(r"sıfıra\s+(yüksel|çık)", ozet, re.I):
+        return True
+    return bool(bilanco_yorum.celiskili_cumleler(" ".join(ozet.split())))
+
+
+def karsilastirilamaz_izi(metin: str) -> bool:
+    """Yayindaki sayfa 2026-12-20 kuralindan ONCEKI kusuru tasiyor mu.
+
+    Uc iz: %1000'i asan yuzde (tablo ya da ozet), ozette "sıfıra
+    yüksel/çık", ozette celiskili yon cumlesi. Yeni kural URETIMI
+    duzeltiyor; yayindaki sayfa ancak yeniden uretimle duzeliyor
+    (bkz. `anlamsiz_yuzde_sayfalari`).
+    """
+    for m in _DORT_HANE.finditer(metin):
+        try:
+            if float(m.group(1).replace(".", "")) > KARSILASTIRILAMAZ_YUZDE:
+                return True
+        except ValueError:
+            continue
+    return ozet_kusuru(metin)
+
+
+def acil_yeniden_kodlar() -> set[str]:
+    """Ozeti yanlis olan yayimlanmis bilanco sayfalarinin kodlari."""
+    kodlar: set[str] = set()
+    if not SITE.exists():
+        return kodlar
+    for yol in SITE.glob("*.md"):
+        try:
+            metin = yol.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        if not ozet_kusuru(metin):
+            continue
+        for satir in metin.splitlines()[:25]:
+            if satir.startswith("kod:"):
+                kodlar.add(satir[4:].strip().upper())
+                break
+    return kodlar
+
+
 def anlamsiz_yuzde_sayfalari() -> set[tuple[str, str]]:
     """ISARET DEGISIMINDE ANLAMSIZ YUZDE tasiyan yayimlanmis sayfalar.
 
@@ -1214,7 +1344,8 @@ def anlamsiz_yuzde_sayfalari() -> set[tuple[str, str]]:
         #
         # Bu depoda yazili kural: denetleyen, URETICININ (burada
         # duzelticinin) olcutunu kullanmali.
-        if not bilanco_tazele._anlamsiz_yuzde(metin, ozet_dahil=True):
+        if not (bilanco_tazele._anlamsiz_yuzde(metin, ozet_dahil=True)
+                or karsilastirilamaz_izi(metin)):
             continue
         kod = donem = kat = ""
         for satir in metin.splitlines()[:25]:
@@ -1600,6 +1731,10 @@ def main() -> int:
     a.add_argument("--anlamsiz-yuzde", action="store_true",
                    help="işaret değişiminde anlamsız yüzde taşıyan "
                         "yayımlanmış sayfaları YENİDEN ÜRETİR")
+    # ELLE ONCELIK: yeniden uretimde once bu kodlar (virgulle).
+    # Bilanco is akisinin `once` girdisinden geliyor; bos varsayilan.
+    a.add_argument("--once", default="",
+                   help="yeniden üretimde önce bu kodlar: VBTYZ,OSTIM")
     n = a.parse_args()
 
     # SAGLAYICI DURUMU EN BASTA, TEK SATIRDA.
@@ -1761,6 +1896,21 @@ def main() -> int:
               f"yeniden üretim kuyruğuna giriyor (ağ isteği YOK)")
     kuyruk = kuyruk_kur(ozet, _bekleyen, n.sektor, _sayfasi_olan,
                         _bitisler, var)
+    # Ayri degisken: `main` icindeki `_yenilenecek`e bakan TEK `if`
+    # atlama kosulu olmali (bkz. test_bilanco_tazele, AST sinamasi).
+    _yeniden_kuyruk = len(_yenilenecek) > 0
+    if _yeniden_kuyruk:
+        # OZETI YANLIS OLAN SAYFA ONCE (2026-12-20). Kararli siralama:
+        # geri kalan duzen `kuyruk_kur`unki.
+        _elle = {k.strip().upper() for k in n.once.split(",") if k.strip()}
+        _acil = ((acil_yeniden_kodlar() | _elle)
+                 & {k for k, _d in _yenilenecek})
+        # Elle istenen once, sonra ozeti yanlis olanlar.
+        kuyruk.sort(key=lambda t: t[4].upper() not in _elle)
+        if _acil:
+            kuyruk.sort(key=lambda t: (t[4].upper() not in _elle,
+                                       t[4].upper() not in _acil))
+            print(f"  özeti yanlış {len(_acil)} sayfa kuyruğun başında")
     _gecikme_bildir(ozet, var, _sayfasi_olan, _bitisler)
 
     for _oncelik, _sira, sektor, v, kod, oran in kuyruk:

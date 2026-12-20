@@ -161,11 +161,23 @@
     k.appendChild(d);
   }
 
+  /* KART ESIGI (kontrol raporu 2026-12-20): kartlarin cogunda
+   * "0 görüntülenme · 0 beğeni" yaziyordu ve site BOS gorunuyordu.
+   * Kart sayaci ancak goruntulenme bu esige ulasinca gosteriliyor.
+   * Yazinin KENDI sayfasindaki (birincil) kutu etkilenmiyor: oradaki
+   * begeni dugmesi bir islev, sayi gostergesi degil. */
+  var KART_ESIGI = 50;
+
   function yaz(yol, sayilar, benimMi) {
     var kutular = document.querySelectorAll(
       '[data-sayac-yol="' + yol.replace(/"/g, '\\"') + '"]');
     for (var i = 0; i < kutular.length; i++) {
       var k = kutular[i];
+      if (!k.hasAttribute("data-sayac-birincil") &&
+          (sayilar.g || 0) < KART_ESIGI) {
+        k.hidden = true;
+        continue;
+      }
       icKur(k);
       var g = k.querySelector("[data-sayac-goruntulenme]");
       var b = k.querySelector("[data-sayac-begeni]");

@@ -61,14 +61,16 @@ print("\nPencere dogru")
 _girdi = [
     ("2026-09-16", "Bugunku haber", "/haber/a/"),
     ("2026-09-15", "Dunku haber", "/haber/b/"),
-    ("2026-09-14", "Iki gun oncesi -- SINIRDA", "/haber/c/"),
+    ("2026-09-14", "Iki gun oncesi -- DISARIDA (48 saati asar)", "/haber/c/"),
     ("2026-09-13", "Uc gun oncesi -- DISARIDA", "/haber/d/"),
     ("2026-08-01", "Cok eski", "/haber/e/"),
 ]
 _x = insa.news_sitemap_uret(_girdi, bugun="2026-09-16")
 _k = ET.fromstring(_x)
 _yollar = [u.find(_AD + "loc").text for u in _k.findall(_AD + "url")]
-esit(len(_yollar), 3, "iki gunluk pencere: 5 haberin 3'u giriyor")
+esit(len(_yollar), 2, "48 saatlik pencere: bugun + dun, 5 haberin 2'si")
+esit(any("/haber/c/" in y for y in _yollar), False,
+     "iki gun onceki haber GIRMIYOR (takvimde 72 saate varir)")
 esit(any("/haber/d/" in y for y in _yollar), False,
      "uc gun onceki haber GIRMIYOR")
 esit(any("/haber/e/" in y for y in _yollar), False, "cok eski haber GIRMIYOR")
@@ -79,7 +81,7 @@ _cok = [("2026-09-16", f"Haber {i}", f"/haber/{i}/") for i in range(1500)]
 _x2 = insa.news_sitemap_uret(_cok, bugun="2026-09-16")
 esit(len(ET.fromstring(_x2).findall(_AD + "url")), insa.NEWS_SINIR,
      f"ust sinir {insa.NEWS_SINIR} adres")
-esit(insa.NEWS_GUN <= 2, True, "pencere en fazla 2 gun (Google'in kurali)")
+esit(insa.NEWS_GUN <= 1, True, "pencere bugun + dun: 48 saati asmiyor")
 
 print("\nUretilen dosyada")
 _d = _CIKTI / "news-sitemap.xml"

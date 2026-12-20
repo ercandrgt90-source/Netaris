@@ -124,6 +124,10 @@ def atr(mumlar, n: int = 14) -> float | None:
     return sum(araliklar[-n:]) / n
 
 
+#: Zirve/dip, seviyeler ve grafik icin ortak pencere (gun).
+DONEM_GUN = 90
+
+
 def seviyeler(mumlar, pencere: int = 90, tolerans: float = 0.015,
               en_fazla: int = 3) -> tuple[list[float], list[float]]:
     """Destek ve direnc seviyeleri -- salinim dipleri ve tepeleri.
@@ -134,6 +138,9 @@ def seviyeler(mumlar, pencere: int = 90, tolerans: float = 0.015,
 
     Bunlar TAHMIN DEGIL, gecmis fiyat noktalaridir.
     """
+    # KAPANIS ESASI (2026-12-20). Seviyeler gun ici yuksek/dusukten
+    # cikiyordu, grafik ise kapanis serisini ciziyor: sayfada grafik
+    # "dip 43.028", metin "40.703 $" diyordu. Tek seri, tek olcu.
     veri = mumlar[-pencere:] if len(mumlar) > pencere else mumlar
     if len(veri) < 11:
         return [], []
@@ -141,10 +148,10 @@ def seviyeler(mumlar, pencere: int = 90, tolerans: float = 0.015,
     dipler, tepeler = [], []
     for i in range(k, len(veri) - k):
         cevre = veri[i - k:i + k + 1]
-        if veri[i].dusuk == min(m.dusuk for m in cevre):
-            dipler.append(veri[i].dusuk)
-        if veri[i].yuksek == max(m.yuksek for m in cevre):
-            tepeler.append(veri[i].yuksek)
+        if veri[i].kapanis == min(m.kapanis for m in cevre):
+            dipler.append(veri[i].kapanis)
+        if veri[i].kapanis == max(m.kapanis for m in cevre):
+            tepeler.append(veri[i].kapanis)
 
     def kumele(noktalar: list[float]) -> list[float]:
         if not noktalar:
@@ -198,6 +205,8 @@ class Rapor:
     atr14: float | None = None
 
     destek: list[float] = field(default_factory=list)
+    #: Grafigin cizdigi seri (son DONEM_GUN kapanis); bkz. `tutarsizlik`.
+    grafik_serisi: list[float] = field(default_factory=list)
     direnc: list[float] = field(default_factory=list)
     donem_zirve: float | None = None
     donem_dip: float | None = None
@@ -245,7 +254,8 @@ def hesapla(seri) -> Rapor:
     """Fiyat serisinden teknik gosterge raporu uretir."""
     k = seri.kapanislar
     m = seri.mumlar
-    pencere = m[-90:] if len(m) > 90 else m
+    # Grafik, tablo ve seviye metni AYNI SERIDEN: son 90 kapanis.
+    grafik = list(k[-DONEM_GUN:])
 
     bb = bollinger(k)
     mc = macd(k)
@@ -269,6 +279,28 @@ def hesapla(seri) -> Rapor:
         bb_genislik=bb[3] if bb else None,
         atr14=atr(m),
         destek=destek, direnc=direnc,
-        donem_zirve=max(x.yuksek for x in pencere),
-        donem_dip=min(x.dusuk for x in pencere),
+        donem_zirve=max(grafik) if grafik else None,
+        donem_dip=min(grafik) if grafik else None,
+        grafik_serisi=grafik,
     )
+
+
+def tutarsizlik(r: "Rapor") -> list[str]:
+    """Grafik ile tablo/metin ayni zirve ve dibi mi gosteriyor.
+
+    Bos liste: tutarli. Yayin oncesi kapi -- `uret_teknik` dolu listede
+    yayimlamiyor. OLCULDU (2026-12-20, BTC): grafik 86.510 / 43.028,
+    tablo 87.274 / 40.703; ikisi farkli seriden (kapanis / gun ici).
+    """
+    s = r.grafik_serisi
+    if not s:
+        return ["grafik serisi bos"]
+    hata = []
+    if r.donem_zirve is None or abs(max(s) - r.donem_zirve) > 1e-9:
+        hata.append(f"zirve: grafik {max(s)} tablo {r.donem_zirve}")
+    if r.donem_dip is None or abs(min(s) - r.donem_dip) > 1e-9:
+        hata.append(f"dip: grafik {min(s)} tablo {r.donem_dip}")
+    for d in list(r.destek) + list(r.direnc):
+        if not (min(s) - 1e-9 <= d <= max(s) + 1e-9):
+            hata.append(f"seviye {d} grafik araliginin disinda")
+    return hata

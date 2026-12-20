@@ -837,8 +837,11 @@
 
     {{ asama("Etki", "Hangi mekanizmayla neyi etkiler") }}
 
-    <h2>Bu neden kritik?</h2>
-    <p>{{ h.neden_onemli }}</p>
+    {# Paragraf yalnizca HABERE OZELSE (bkz. insa.py `_neden_sayim`).
+       Konu tablosundan gelen ayni metin yuzlerce sayfada tekrar
+       ediyordu. Kanallar varsa baslik onlarla kaliyor. #}
+    {% if neden_ozel or h.kanallar %}<h2>Bu neden kritik?</h2>{% endif %}
+    {% if neden_ozel %}<p>{{ h.neden_onemli }}</p>{% endif %}
 
     {# AKTARIM KANALLARI "Neden onemli"nin ICINE alindi.
        Ayri baslik altinda dururken gerekce tek cumle kaliyor ve zayif

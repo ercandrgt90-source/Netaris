@@ -88,6 +88,13 @@ def _isle(sembol: str, yayinla: bool) -> int:
         print(f"  SMA 20/50/200  {r.sma20:,.0f} / {r.sma50:,.0f} / {r.sma200:,.0f}")
     print(f"  destek {len(r.destek)}, direnc {len(r.direnc)} seviye")
 
+    # YAYIN ONCESI KAPI: grafik = tablo = seviye metni.
+    tutarsiz = teknik.tutarsizlik(r)
+    if tutarsiz:
+        print("DURUM: ENGELLENDI -- grafik/tablo tutarsiz: "
+              + "; ".join(tutarsiz))
+        return 1
+
     govde = yazar_teknik.yaz(r)
     # Tarama yayimlanan sayfanin hali uzerinden -- yasal uyari altbilgide
     metin = f"{govde}\n\n{prompt.UYARI_METNI_SKORSUZ}\n"
@@ -106,7 +113,7 @@ def _isle(sembol: str, yayinla: bool) -> int:
     if yayinla:
         # Grafik: son 90 gunun kapanis serisi
         seriler = ";".join(
-            f"{d:.2f}".replace(".", ",") for d in seri.kapanislar[-90:]
+            f"{d:.2f}".replace(".", ",") for d in r.grafik_serisi
         )
         dosya = yayin.yaz_makro(
             govde,

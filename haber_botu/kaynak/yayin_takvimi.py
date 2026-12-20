@@ -509,7 +509,13 @@ YERLI_RITIM: tuple[tuple[str, str, int, int, int], ...] = (
     ("TP.FE25.OKTG04", "Çekirdek enflasyon (C)", 3, 10, 2),
     ("TP.YISGUCU2.G8", "İşsizlik oranı (TÜİK)", 10, 10, 2),
     ("TP.HARICCARIACIK.K1", "Cari işlemler dengesi", 11, 10, 2),
-    ("TP.ENFBEK.PKA12ENF", "TCMB Piyasa Katılımcıları Anketi", 18, 14, 2),
+    # 18 -> 23, 14:00 -> 10:00, ad degisti (2026-12-20). Seri
+    # `bie_enfbek` grubundan ("Sektorel Enflasyon Beklentileri"); bu
+    # grup ayin ~23'unde 10:00'da guncelleniyor -- depodaki kayit
+    # anlari: 24 Agu (23'u Pazar), 23 Eyl, 23 Eki, 23 Kas. 18'inde
+    # beklenen yayin 48 saatlik pencerede HIC gozlem bulamiyor, kalem
+    # her ay "saati gecti" diye sonucsuz kaliyordu.
+    ("TP.ENFBEK.PKA12ENF", "TCMB Sektörel Enflasyon Beklentileri", 23, 10, 2),
 )
 
 

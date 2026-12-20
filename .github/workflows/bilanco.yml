@@ -192,6 +192,11 @@ on:
         description: "Bu koşuda en fazla kaç sayfa"
         type: string
         default: "60"
+      once:
+        # Yeniden uretimde ONCE bu kodlar (virgulle). Bos: kural sirasi.
+        description: "Yeniden üretimde önce bu kodlar (VBTYZ,OSTIM)"
+        type: string
+        default: ""
       saglayici:
         # "VARSAYILAN" SECENEGI KALDIRILDI -- yanlis sey vaat ediyordu.
         #
@@ -588,9 +593,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           NETARIS_AI_SAGLAYICI: ${{ inputs.saglayici || 'cloudflare' }}
+          ONCE: ${{ inputs.once || '' }}
         run: |
           python haber_botu/uret_bilanco_sayfa.py \
-            --anlamsiz-yuzde --sinir 25
+            --anlamsiz-yuzde --sinir 25 --once "$ONCE"
 
       # CIRCIR SIKISIYOR -- onarilan sayfa miras listesinden cikiyor.
       #

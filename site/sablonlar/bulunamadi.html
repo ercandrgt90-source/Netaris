@@ -35,6 +35,17 @@
 
 <ul class="izgara ara-sonuc" data-ara-sonuc></ul>
 
+{% if son_haberler %}
+<section class="giris bulunamadi-son">
+  <h2>Son haberler</h2>
+  <ul>
+    {% for s in son_haberler %}
+    <li><a href="{{ s.yol }}">{{ s.baslik }}</a> <span class="ara-sayac">{{ s.tarih|gun }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <div class="giris">
   <h2>Bölümler</h2>
   <ul>

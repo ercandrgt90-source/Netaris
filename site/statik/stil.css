@@ -8905,3 +8905,8 @@ h1, h2, h3, h4, h5, h6 { text-wrap: balance}
   .okuma-cubugu { animation: okuma-ilerle linear both; animation-timeline: scroll(root)}
 }
 @keyframes okuma-ilerle { to { transform: scaleX(1)} }
+
+/* 404 "Son haberler" listesi (2026-12-20): JS yuklenmeden de sayfa bos
+   kalmasin diye insa basiyor; satirlar arasi bosluk dokunma hedefini
+   ayiriyor (olculdu: baglanti yuksekligi 17px, satirlar bitisikti). */
+.bulunamadi-son li { margin-block: var(--b-2); }

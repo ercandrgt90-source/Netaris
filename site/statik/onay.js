@@ -138,9 +138,13 @@
     b.setAttribute("role", "region");
     b.setAttribute("aria-label", "Çerez tercihi");
     b.innerHTML =
-      '<p class="onay-metin">Ziyaret sayımı için Google Analytics kullanıyoruz. ' +
-      '<b>Onay vermezseniz çerez yazılmaz</b>; yalnızca kimliksiz bir ' +
-      'sayfa sayısı tutulur. ' +
+      /* Gizlilik sayfasiyla AYNI seyi soyluyor (2026-12-20): iki olcum
+         araci var. Cloudflare Web Analytics cerezsiz ve bu bandin
+         secimiyle degismiyor; onay yalnizca Google'in cerezlerine dair. */
+      '<p class="onay-metin">Ziyaretleri saymak için çerezsiz Cloudflare Web ' +
+      'Analytics ve Google Analytics kullanıyoruz. ' +
+      '<b>Onay vermezseniz çerez yazılmaz</b>; Google yalnızca kimliksiz bir ' +
+      'sayfa sayısı tutar. ' +
       '<a href="/gizlilik/">Ayrıntı</a>.</p>' +
       '<div class="onay-dugmeler">' +
       '<button type="button" class="dugme dugme-sade" data-onay="ret">Sadece gerekli</button>' +

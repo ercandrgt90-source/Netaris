@@ -66,6 +66,11 @@ KURALLAR — hepsi zorunlu:
   verilmişse yaz ve o iki değeri karşılaştırarak yaz. Önceki değeri
   verilmeyen oranın yönünü YAZMA; yalnızca bugünkü değerini ve sektör
   medyanına göre konumunu söyle.
+- "karşılaştırılamaz" yazan kalemin değişimine YÜZDE ya da YÖN
+  yazma; o kalemi değişim üzerinden anlatma.
+- Bir kalemin artışını başka bir kâr kalemindeki DÜŞÜŞÜN sebebi
+  (ya da tersi) olarak yazma; aynı cümlede iki kâr kalemi zıt yönde
+  hareket ediyorsa nedensellik kurma.
 - EN FAZLA 3 CÜMLE. Madde işareti yok, tek paragraf.
 - Türkçe yaz. Yüzde işareti sayıdan ÖNCE gelir: %19,3. Ondalık ayracı
   virgüldür."""
@@ -90,7 +95,8 @@ def _yuzde(d, basamak=1) -> str:
 def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
               simdi, once=None, oranlar_kendi=None,
               medyanlar=None, sirket_sayisi=0,
-              degisimler=None, oranlar_once=None) -> str:
+              degisimler=None, oranlar_once=None,
+              karsilastirilamaz=frozenset()) -> str:
     """Modele gidecek metin -- SAYFADA NE VARSA O.
 
     Girdi sayfanin kendisinden turetiliyor. Ikisi ayri kaynaktan
@@ -111,6 +117,16 @@ def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
     for ad, etiket in ALAN:
         d = getattr(simdi, ad, None)
         if d is None:
+            continue
+        # KARSILASTIRILAMAZ KALEM (2026-12-20). Taban ya da bugunku
+        # deger sifira cok yakin, ya da degisim %1000'i asiyor. Model
+        # "0,00 milyar" gorunce "faaliyet karinin sifira yukselmesi",
+        # %7018 gorunce "faaliyet karinin %7018 artmasi" yaziyordu
+        # (OSTIM, VBTYZ 2026 3. ceyrek). Seviye de degisim de verilmiyor;
+        # yalnizca neden anlatilamayacagi.
+        if ad in karsilastirilamaz:
+            p.append(f"{etiket}: önceki dönemle karşılaştırılamaz "
+                     "(değer ya da taban sıfıra çok yakın)")
             continue
         satir = f"{etiket}: {_sayi(d / 1e9)} milyar TL"
         # DEGISIM YUZDESI DE VERILIYOR -- model kendisi HESAPLAMASIN.
@@ -265,6 +281,124 @@ def oran_yonu_kusuru(metin: str, simdi: dict | None,
                 return (f"{anahtar}: yön yanlış ({h.group(2)}; "
                         f"önceki {o:.2f}, şimdi {s:.2f})")
     return ""
+
+
+#: Ozetteki KALEM adlari (oranlar degil -- "brüt kâr marjı" haric).
+KALEM_ADI = {
+    "hasilat": r"hasılat",
+    "brut_kar": r"brüt\s+k[âa]r(?!\s+marj)",
+    "faaliyet_kari": r"faaliyet\s+k[âa]r(?!\s+marj)",
+    "favok": r"fav[öo]k",
+    "net_kar": r"net\s+k[âa]r(?!\s+marj)",
+    "ozkaynak": r"özkaynak(?!\s+k[âa]rl)",
+    "aktif_toplami": r"aktif\s+toplam",
+    "net_borc": r"net\s+borç",
+    "stoklar": r"stok",
+    "ticari_alacaklar": r"ticari\s+alacak",
+    "faaliyet_nakit_akisi": r"faaliyet\s+nakit\s+akış",
+    "yatirim_harcamasi": r"yatırım\s+harcama",
+    "finansman_gideri": r"finansman\s+gider",
+}
+#: Kar kalemleri: ayni cumlede biri digerinin NEDENI gosterilip zit
+#: yonde hareket edemezler (bkz. `celiskili_cumleler`). HASILAT YOK:
+#: "hasılat arttı, maliyet yüzünden net kâr düştü" mesru bir karsitlik
+#: ve yayindaki 164 ozetin cogu bu kalipta -- olculdu, genis kural
+#: onlari da atiyordu.
+KAR_KALEMLERI = ("brut_kar", "faaliyet_kari", "favok", "net_kar")
+#: Yalnizca DOGRUDAN nedensellik fiilleri. "yansıdı", "ile birlikte"
+#: eszamanlilik da anlatabiliyor; onlar celiski sayilmiyor.
+_NEDEN = re.compile(r"yol\s+aç|neden\s+ol", re.I)
+#: Yan cumle sinirlari: ";" ve "-ken" zarf-fiili ("yol açarken, ...")
+#: -- iki ayri nedensellik zinciri tek cumlede birlesebiliyor.
+_YAN_CUMLE = re.compile(r";|\b\w+(?:arken|erken)\b", re.I)
+_KARSITLIK = re.compile(r"rağmen|karşın|zarar|negatif", re.I)
+_YON_YUKARI = re.compile(r"^(art|yüksel|iyileş|büyü|çıkm|çıkt|çıkar[ak]|"
+                         r"çıkış|pozitifleş)", re.I)
+_YON_ASAGI = re.compile(r"^(düş|geril|azal|daral|kötüleş|in(?:di|er|me)|"
+                        r"negatifleş|zayıfla)", re.I)
+_CUMLE = re.compile(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9%])")
+
+
+def _kelime_yonu(kelime: str) -> int:
+    if _YON_YUKARI.match(kelime):
+        return 1
+    if _YON_ASAGI.match(kelime):
+        return -1
+    return 0
+
+
+def _kalem_yonleri(cumle: str) -> list[tuple[str, int]]:
+    """Cumledeki (kalem, iddia edilen yon) ciftleri, gecis sirasiyla.
+
+    Yon, kalem adindan SONRA ve bir SONRAKI kalem adindan ONCE gelen
+    ilk yon sozcugu. "brüt kârdaki bu artış" -> (brut_kar, +1).
+    """
+    kucuk = cumle.lower()
+    anmalar = []
+    for ad, desen in KALEM_ADI.items():
+        for m in re.finditer(desen, kucuk):
+            anmalar.append((m.start(), m.end(), ad))
+    anmalar.sort()
+    sonuc = []
+    for i, (bas, son, ad) in enumerate(anmalar):
+        bitis = anmalar[i + 1][0] if i + 1 < len(anmalar) else len(kucuk)
+        bitis = min(bitis, son + 70)
+        for kelime in re.findall(r"\w+", kucuk[son:bitis]):
+            y = _kelime_yonu(kelime)
+            if y:
+                sonuc.append((ad, y))
+                break
+    return sonuc
+
+
+def celiskili_cumleler(metin: str, degisimler: dict | None = None,
+                       karsilastirilamaz=frozenset()) -> list[str]:
+    """Yayindan ONCE atilacak cumleler -- sebebiyle birlikte.
+
+    Uc durum:
+      * kalemin iddia edilen yonu verideki reel degisimin TERSI;
+      * karsilastirilamaz kalem icin yon iddiasi;
+      * nedensellik kuran cumlede iki KAR kalemi zit yonde ("brüt
+        kârdaki artış ... FAVÖK'ün düşmesine yol açtı" -- OLCULDU,
+        VBTYZ 2026 3. ceyrek).
+    Doner: ["sebep: cumle", ...]; bos liste temiz demek.
+    """
+    degisimler = degisimler or {}
+    atilan = []
+    for cumle in _CUMLE.split(metin.strip()):
+        yonler = _kalem_yonleri(cumle)
+        sebep = ""
+        for ad, y in yonler:
+            if ad in karsilastirilamaz:
+                sebep = f"{ad} karşılaştırılamaz ama yön iddiası var"
+                break
+            d = degisimler.get(ad)
+            if d is not None and abs(d) >= 0.5 and d * y < 0:
+                sebep = f"{ad} yönü veriyle çelişiyor (reel {d:+.1f})"
+                break
+        # NEDENSELLIK YAN CUMLE ICINDE araniyor (";" ayiriyor) ve
+        # "rağmen/karşın" varsa aranmiyor: "brüt kâr artışına rağmen
+        # faaliyet kârı düştü" dogru bir karsitlik (olculdu, yayinda).
+        for yan in _YAN_CUMLE.split(cumle):
+            if sebep or not _NEDEN.search(yan) or _KARSITLIK.search(yan):
+                continue
+            kar = {y for ad, y in _kalem_yonleri(yan) if ad in KAR_KALEMLERI}
+            if len(kar) > 1:
+                sebep = "kâr kalemleri zıt yönde, nedensellik kurulmuş"
+        if sebep:
+            atilan.append(f"{sebep}: {cumle}")
+    return atilan
+
+
+def celiskileri_ayikla(metin: str, degisimler: dict | None = None,
+                       karsilastirilamaz=frozenset()) -> tuple[str, list[str]]:
+    """Celiskili cumleleri cikarir: (kalan metin, atilanlar)."""
+    atilan = celiskili_cumleler(metin, degisimler, karsilastirilamaz)
+    if not atilan:
+        return metin, []
+    kotu = {a.split(": ", 1)[1] for a in atilan}
+    kalan = [c for c in _CUMLE.split(metin.strip()) if c not in kotu]
+    return " ".join(kalan).strip(), atilan
 
 
 def yorum_uret(girdi: str):

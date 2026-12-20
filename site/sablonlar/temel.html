@@ -521,15 +521,15 @@
          okunsun dogru kalir. #}
       {% if gostergeler and gostergeler.veri_tarihi %}
       <span class="serit-tarih" title="Şeritteki en yeni verinin tarihi">
-        {{ gostergeler.veri_tarihi|gun }} verileri
+        {{ gostergeler.veri_tarihi|gun }} verileri{% if gostergeler.son_is_gunu %} · son iş günü{% endif %}
       </span>
       {% endif %}
       {% if gostergeler and gostergeler.kalemler %}
       {% for k in gostergeler.kalemler %}
       <span class="kalem{% if k.bayat %} kalem-bayat{% endif %}"
-            title="{{ k.ad }} — son veri {{ k.tarih|gun }}{% if k.ritim %} · {{ k.ritim }}{% endif %}">
+            title="{{ serit_ad.get(k.ad, k.ad) }} — son veri {{ k.tarih|gun }}{% if k.ritim %} · {{ k.ritim }}{% endif %}">
         <span class="nokta {% if k.bayat %}nokta-bayat{% else %}nokta-gecmis{% endif %}"></span>
-        <span class="kalem-ad">{{ k.ad }}</span>
+        <span class="kalem-ad">{{ serit_ad.get(k.ad, k.ad) }}</span>
         <span class="kalem-deger">{{ k.deger }}</span>
         {% if k.bayat %}<span class="kalem-yas">{{ k.gun }}g</span>{% endif %}
         {% if kivilcimlar and kivilcimlar[k.kod] %}
