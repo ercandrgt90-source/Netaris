@@ -657,6 +657,7 @@ SENARYOLAR: dict[str, tuple[tuple[str, str], ...]] = {
 if str(pathlib.Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import tazelik as _tazelik  # noqa: E402
+import bicim as _bicim      # noqa: E402
 
 _FREKANS: dict[str, str] = {}
 
@@ -863,7 +864,9 @@ def _bant(seri: list[tuple[str, float]], ay: int = 6) -> tuple[float, float, int
 
 
 def _vir(x: float, b: int = 1) -> str:
-    return f"{x:.{b}f}".replace(".", ",")
+    # Binlik ayraci da burada: "45796,20 $" degil "45.796,20 $".
+    # Kural `bicim.binlikli`de, tek yerde.
+    return _bicim.binlikli(x, b)
 
 
 # --------------------------------------------------------------------------

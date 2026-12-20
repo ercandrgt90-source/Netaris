@@ -29,6 +29,16 @@ cikacagini soylemeyi -- ters cevirirdi.
 from __future__ import annotations
 
 import datetime as _dt
+import pathlib as _pl
+import sys as _sys
+
+# Binlik ayraci TEK KAYNAKTAN (`bicim.binlikli`). Modul tek basina da
+# ice aktarilabiliyor; yolu cagirana birakmak yeterli degil.
+_ANALIZ = str(_pl.Path(__file__).resolve().parent.parent
+              / "haber_botu" / "analiz")
+if _ANALIZ not in _sys.path:
+    _sys.path.insert(0, _ANALIZ)
+import bicim as _bicim  # noqa: E402
 import pathlib
 import re
 import sqlite3
@@ -146,7 +156,7 @@ def _tr(d: float, basamak: int | None = None) -> str:
     """
     if basamak is None:
         basamak = _basamak(d)
-    return f"{d:,.{basamak}f}".replace(",", " ").replace(".", ",")
+    return _bicim.binlikli(d, basamak)
 
 
 def kutuya_ekle(kutu: dict, b=None) -> dict:

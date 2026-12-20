@@ -656,6 +656,34 @@ def _binligi_birlestir(cikti: str, girdi_degerleri: set[float]) -> str:
     return _BOSLUKLU_BINLIK.sub(_degistir, cikti)
 
 
+def binligi_noktala(cikti: str, girdi: str) -> str:
+    """Bosluklu binligi, GIRDIDE KARSILIGI VARSA noktali yazar.
+
+    `_binligi_birlestir` yalnizca DENETIM icin birlestiriyordu; depoya
+    modelin yazdigi "45 796,20 $" giriyordu. Yorum kapisi
+    (`yorum_denetimi`) o metni sayfada ararken "45" ile "796,20"ye
+    boluyor ve "796,20" sayfada olmadigi icin yorumu siliyordu --
+    sonraki kosu ayni yorumu yeniden yaziyordu (olculdu, 2026-12-19).
+
+    Sitenin yazimi "45.796,20" (bkz. `bicim.binlikli`). Belirsizlik
+    ayni yolla cozuluyor: birlesik deger girdide yoksa dokunulmuyor,
+    cunku "75 100" iki ayri sayi da olabilir.
+    """
+    g = _sayilar(girdi)
+
+    def _degistir(m: "re.Match[str]") -> str:
+        ham = m.group(0)
+        duz = re.sub("[" + _BINLIK_BOSLUK + "]", "", ham)
+        if not any(abs(d - x) <= max(abs(x), 1.0) * _TOLERANS
+                   for d in _sayilar(duz) for x in g):
+            return ham
+        tam, _, kesir = duz.partition(",")
+        tam = f"{int(tam):,}".replace(",", ".")
+        return f"{tam},{kesir}" if kesir else tam
+
+    return _BOSLUKLU_BINLIK.sub(_degistir, cikti)
+
+
 def sayi_denetimi(cikti: str, girdi: str) -> list[str]:
     """Ciktida olup girdide olmayan sayilari dondurur.
 
@@ -1412,6 +1440,9 @@ def yorumla(girdi: str, sistem_ozel: str = "",
                            "sayi", ", ".join(kacak[:6])))
     if kacak:
         return "", model, f"girdide olmayan sayi: {', '.join(kacak[:4])}", metin
+    # Denetimden GECEN metin sitenin yazimiyla saklaniyor: kapi sayiyi
+    # sayfada ararken bosluklu binligi boluyor. Gerekce islevin basinda.
+    metin = binligi_noktala(metin, girdi)
 
     # --- 1b. cevapsiz cikti ---
     #

@@ -233,7 +233,7 @@ def test_bicimli_esikle_surpriz_uretiliyor():
     for ham, deger, birim, yon, metin in (
         ("-0.1%", 0.1, "%", "ust", "0,2 puan"),
         ("0.3%", 0.3, "%", "tam", None),
-        ("215K", 181000.0, "kişi", "alt", "34 000 kişi"),
+        ("215K", 181000.0, "kişi", "alt", "34.000 kişi"),
     ):
         esik = BK.kaynak_bicimi(ham)
         k = T.kutuya_ekle({"seri": "S", "an": an, "kiyas": True,

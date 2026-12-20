@@ -52,7 +52,15 @@ CIKTI = KOK / "site" / "cikti"
 #: Ondalikli sayilar. Tam sayilar DISARIDA: "2026", "3 uye", "bir kac
 #: hafta" gibi ifadeler olcum degil ve onlari aramak yanlis alarm
 #: uretir. Olcumler bu sitede neredeyse her zaman ondalikli.
-SAYI = re.compile(r"\d+[.,]\d+")
+#:
+#: GRUPLU SAYI BUTUN OKUNUYOR. Desen yalnizca `\d+[.,]\d+` idi ve
+#: "75.817,70"yi "75.817" diye kesiyordu: anahtar 75817, sayfadaki
+#: "75817,70"nin anahtari 75817.70 -- ayni sayi, iki anahtar, sahte
+#: ihlal. Site binligi noktayla yazmaya gecince (bkz.
+#: `bicim.binlikli`) bu her gun tekrarlardi.
+SAYI = re.compile(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?"
+                  r"|\d{1,3}(?:,\d{3})+(?:\.\d+)?"
+                  r"|\d+[.,]\d+")
 
 
 #: Yorum blogu. Sayfadan CIKARILIYOR -- asagiya bak.

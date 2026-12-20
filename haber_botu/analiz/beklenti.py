@@ -177,9 +177,11 @@ class Beklenti:
 
 
 def _vir(x: float, basamak: int = 2) -> str:
-    """Turkce sayi bicimi: binlik nokta, ondalik virgul."""
-    s = f"{x:,.{basamak}f}"
-    return s.replace(",", " ").replace(".", ",").replace(" ", ".")
+    """Turkce sayi bicimi: binlik nokta, ondalik virgul.
+
+    Kural `bicim.binlikli`de; burada ikinci bir kopyasi vardi."""
+    import bicim as _bicim
+    return _bicim.binlikli(x, basamak)
 
 
 def bicimle(deger: float, birim: str) -> str:

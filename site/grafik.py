@@ -42,6 +42,16 @@ jetonlarindan aliyor -- karanlik temada kendiliginden dogru gorunuyor.
 from __future__ import annotations
 
 import datetime as _dt
+import pathlib as _pl
+import sys as _sys
+
+# Binlik ayraci TEK KAYNAKTAN (`bicim.binlikli`). Modul tek basina da
+# ice aktarilabiliyor; yolu cagirana birakmak yeterli degil.
+_ANALIZ = str(_pl.Path(__file__).resolve().parent.parent
+              / "haber_botu" / "analiz")
+if _ANALIZ not in _sys.path:
+    _sys.path.insert(0, _ANALIZ)
+import bicim as _bicim  # noqa: E402
 
 #: Cizim alani. 16:9'a yakin -- kart gorselleriyle ayni oran, boylece
 #: grafik ile fotograf yan yana geldiginde izgara kaymiyor.
@@ -61,7 +71,7 @@ def _tr_sayi(d: float) -> str:
     fiyatlarda gereksiz; 0,25 gibi oranlarda ise iki basamak SART.
     """
     b = 0 if abs(d) >= 1000 else (2 if abs(d) < 100 else 1)
-    return f"{d:,.{b}f}".replace(",", " ").replace(".", ",")
+    return _bicim.binlikli(d, b)
 
 
 def cizgi(seri: list[tuple[str, float]], ad: str, birim: str = "") -> str:

@@ -88,6 +88,27 @@ def sayi(d: float | None, basamak: int = 1, isaretli: bool = False) -> str:
     return bicim.replace(".", ",")
 
 
+def binlikli(d: float, basamak: int = 0) -> str:
+    """Binlik ayraci NOKTA, ondalik ayraci VIRGUL: "193.000", "75.817,70".
+
+    SITEDE UC AYRI YAZIM VARDI (olculdu, 2026-12-20, 3.476 sayfa):
+
+        193 000 kişi    gosterge paneli, takvim, grafik (bosluk)
+        45796,20 $      acilis cumlesi, bulgular (ayracsiz)
+        1.459 mn $      cari islemler (nokta)
+
+    Okur ayni sayfada uc yazim goruyordu. Daha somut zarari: AI yorumu
+    sayiyi bir bicimde, sayfa baska bicimde yazinca yorum kapisi ikisini
+    eslestiremedi ve yorum her kosuda silinip yeniden yazildi
+    ("796,20" -- sayfa "45796,20", 2026-12-19).
+
+    Turkce yazimda binlik ayraci noktadir. Isaret ve birim CAGIRANIN
+    isi; bu islev yalnizca govdeyi yaziyor.
+    """
+    s = f"{d:,.{basamak}f}"
+    return s.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
+
+
 #: Sayinin OKUNUSUNDA son kelimenin (son unlu, unluyle mi bitiyor).
 #: "%40" "yuzde kirk" okunur ve eki "kirk"a gore alir: "%40'ı".
 _BIRLER = {1: ("i", False), 2: ("i", True), 3: ("ü", False),

@@ -483,6 +483,14 @@ try:
 except ImportError:
     _bicim = None
 
+# Binlik ayraci: TEK KAYNAK `bicim.binlikli`. `bicim` yoksa ayni kural.
+def _binlikli(d: float, b: int = 0) -> str:
+    if _bicim is not None:
+        return _bicim.binlikli(d, b)
+    return (f"{d:,.{b}f}".replace(",", "\x00").replace(".", ",")
+            .replace("\x00", "."))
+
+
 # Veri basligi ("X Actual 181k (Forecast ...)") -- kayitli basliklar
 # bugunku kurallarla yeniden kuruluyor; bkz. `tazele()`.
 try:
@@ -5093,10 +5101,10 @@ def olcum_bicimi(deger, birim: str = "", basamak: int = 2) -> str:
 
         %31,75        yuzde ONDE ve bitisik
         95,29 $       para birimi ARKADA, bosluklu
-        206 000 kişi  sayim birimi ARKADA, bosluklu
+        206.000 kişi  sayim birimi ARKADA, bosluklu
         7.543,59      birimsiz
 
-    Ondalik ayraci VIRGUL, binlik ayraci BOSLUK.
+    Ondalik ayraci VIRGUL, binlik ayraci NOKTA (`bicim.binlikli`).
     """
     try:
         d = float(deger)
@@ -5125,7 +5133,7 @@ def olcum_bicimi(deger, birim: str = "", basamak: int = 2) -> str:
     sayim = any(k in b for k in _SAYIM_BIRIM)
     bas = basamak if (b in _ORAN_BIRIM or not float(d).is_integer()
                       or (abs(d) < 100 and not sayim)) else 0
-    sayi = f"{d:,.{bas}f}".replace(",", " ").replace(".", ",")
+    sayi = _binlikli(d, bas)
     if b == "%":
         return f"%{sayi}"
     if b in ("", "endeks", None):
@@ -5174,7 +5182,7 @@ def _olcum_bicimi(d: float, birim: str = "") -> str:
     hata birden uretti:
 
         -23,00 bin kişi    (sayim, ondalik anlamsiz)
-        206 000 kişi       (dogru, ama yalnizca tesadufen)
+        206.000 kişi       (dogru, ama yalnizca tesadufen)
 
     Dogru olcut buyukluk degil BIRIM: oran birimlerinde ondalik bir
     olcum, sayim birimlerinde bicimlendirme artigi.
@@ -5183,7 +5191,7 @@ def _olcum_bicimi(d: float, birim: str = "") -> str:
         b = 2 if (birim or "").strip() in _ORAN_BIRIMLERI else 0
         if b == 0 and not float(d).is_integer():
             b = 2                     # kesirli sayim: veriyi kirpma
-        return f"{d:,.{b}f}".replace(",", " ").replace(".", ",")
+        return _binlikli(d, b)
     except (TypeError, ValueError):
         return str(d)
 
@@ -6655,12 +6663,15 @@ def insa() -> int:
     #
     # Olculdu: 544 sayfada "31,75%" yaziyordu. Turkce'de yuzde isareti
     # sayinin ONUNE gelir: %31,75. Para birimi ve diger birimler arkada
-    # ve ONLERINDE BOSLUK olur ("95,29 $", "206 000 kişi").
+    # ve ONLERINDE BOSLUK olur ("95,29 $", "206.000 kişi").
     #
     # Sablonlarda `{{ deger }}{{ birim }}` diye bitisik yaziliyordu ve
     # kural sekiz ayri yerde tekrarlanmasi gerekiyordu. Suzgec bir
     # yerde tanimli: yamalar ayrisir, suzgec ayrismaz.
     ortam.filters["olcum"] = olcum_bicimi
+    # Binlik ayraci sablonda da ayni kaynaktan: `{{ d|binlik(1) }}`.
+    # Seyir cizelgesi `"%.1f"|format(d)` yaziyordu -> "4578,0".
+    ortam.filters["binlik"] = _binlikli
     # OZET SUZGECI -- kelime ortasindan kesilmis metni toparlar.
     #
     # Olculdu: 84 sayfada "Ne oldu?" satiri kelime ortasinda bitiyordu
