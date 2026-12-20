@@ -4480,14 +4480,13 @@ def tazele(h: dict, foto_kayit) -> dict:
     # onarilan baslik adresi degistirseydi yayimlanmis her veri haberinin
     # baglantisi kirilirdi. `baslik_adres` ILK gorulen basligi tutuyor --
     # tazele iki kez kossa da degismiyor.
+    # Onarim `veri_basligi.kaydi_onar`da -- AI yorum hatti da AYNI islevi
+    # cagiriyor; model okurun gordugu metni gormeli.
     if _vb is not None and h.get("baslik") and h.get("baslik_kaynak"):
-        _onarim = _vb.onar(h["baslik"], h["baslik_kaynak"])
-        if _onarim:
-            h.setdefault("baslik_adres", _bicim.manset_kisalt(h["baslik"])
-                         if _bicim is not None else h["baslik"])
-            h["baslik"] = _onarim[0]
-            if (h.get("ozet") or "").startswith("Açıklanan değer"):
-                h["ozet"] = _onarim[1]
+        _eski_baslik = h["baslik"]
+        if _vb.kaydi_onar(h):
+            h.setdefault("baslik_adres", _bicim.manset_kisalt(_eski_baslik)
+                         if _bicim is not None else _eski_baslik)
     if _bicim is not None and h.get("baslik"):
         h["baslik"] = _bicim.manset_kisalt(h["baslik"])
 

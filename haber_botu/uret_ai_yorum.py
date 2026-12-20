@@ -47,6 +47,7 @@ import dosya      # noqa: E402
 import olay       # noqa: E402
 import yorumcu    # noqa: E402
 import baglam as _baglam   # noqa: E402  (analiz/ yolda)
+import veri_basligi       # noqa: E402  (analiz/ yolda)
 
 GUNDEM = _KOK.parent / "site" / "icerik" / "gundem.json"
 
@@ -455,6 +456,15 @@ def main() -> int:
         print(f"  arsiv adaylari okunamadi: {e}")
     if arsiv_sayisi:
         print(f"  {arsiv_sayisi} arsiv haberi aday havuzuna eklendi")
+
+    # MODEL OKURUN GORDUGU METNI GORMELI.
+    #
+    # Sayfa veri basligini yayin aninda onariyor ("181,00" -> "181 bin",
+    # bkz. `insa.tazele`). Burada ham kayit veriliyordu; model eski
+    # bicimi yaziyor, kapi sayfada bulamayip yorumu siliyor, sonraki
+    # kosu ayni girdiyle ayni yorumu yeniden yaziyordu (2026-12-19).
+    for h in havuz:
+        veri_basligi.kaydi_onar(h)
 
     for h in havuz:
         if h.get("yorumlanir") and h.get("adres"):

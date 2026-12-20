@@ -273,6 +273,37 @@ def onar(baslik: str, baslik_kaynak: str) -> tuple[str, str] | None:
     return turkce_baslik(v, ad), ozet(v)
 
 
+def kaydi_onar(h: dict) -> bool:
+    """Haber kaydinin baslik ve ozetini YERINDE onarir. Degistiyse True.
+
+    TEK YERDE, CUNKU IKI TUKETICI VAR
+    ---------------------------------
+    Onarim yalnizca sayfa uretiminde (`insa.tazele`) yapiliyordu. AI
+    yorumu ureten hat (`uret_ai_yorum.py`) arsiv kaydini ham haliyle
+    okuyordu. Sonuc, olculdu (2026-12-19, art arda iki kosu):
+
+        model girdisi : "Acıklanan deger 181,00."   (depodaki eski bicim)
+        sayfa         : "Acıklanan deger 181 bin."  (onarilmis)
+
+    Model "181,00" yazdi, kapi (`yorum_denetimi`) sayfada bulamadi,
+    yorum silindi, site yeniden uretildi -- ve bir sonraki kosuda ayni
+    girdiyle ayni yorum yeniden yazildi. Her kosuda bir AI cagrisi ve
+    bir tam yeniden uretim, sonsuza dek.
+
+    Kural: modelin gordugu metin okurun gordugu metinle AYNI olmali.
+    Ikisi de bu islevi cagiriyor.
+    """
+    if not h.get("baslik") or not h.get("baslik_kaynak"):
+        return False
+    o = onar(h["baslik"], h["baslik_kaynak"])
+    if not o:
+        return False
+    h["baslik"] = o[0]
+    if (h.get("ozet") or "").startswith("Açıklanan değer"):
+        h["ozet"] = o[1]
+    return True
+
+
 #: Gosterge adindaki donem eklerinin Turkcesi. Ceviriye birakildiginda
 #: "YoY" cogu zaman oldugu gibi kaliyor ya da "Yillik Yillik" oluyor.
 _DONEM_EKI = (
