@@ -2241,6 +2241,19 @@ def serit_veri_tarihi(g: dict) -> str:
     return max(tarihler) if tarihler else ""
 
 
+def istanbul_bugun():
+    """Istanbul takvim gunu (UTC+3, yaz saati yok).
+
+    `date.today()` CI kosucusunda UTC gunu veriyor; haber kayitlarinin
+    `tarih`i ise Istanbul gunu. OLCULDU (2026-12-20 21:20 UTC = 21
+    Aralik 00:20 TR): haber haritasi 19, 20 ve 21 Aralik'i birlikte
+    tasiyordu -- pencere UTC'nin "bugun"unden sayildigi icin bir gun
+    geride kaliyordu.
+    """
+    from datetime import datetime, timedelta, timezone  # noqa: PLC0415
+    return (datetime.now(timezone.utc) + timedelta(hours=3)).date()
+
+
 def son_dakika_sec(haberler: list[dict], bugun: str = "") -> list[dict]:
     """Son dakika seridi: KRITIK katman ve YALNIZCA BUGUNUN haberi.
 
@@ -2278,7 +2291,7 @@ def son_is_gunu_mu(veri_tarihi: str, bugun: str = "") -> bool:
     from datetime import date, timedelta                # noqa: PLC0415
     if not veri_tarihi:
         return False
-    b = date.fromisoformat(bugun) if bugun else date.today()
+    b = date.fromisoformat(bugun) if bugun else istanbul_bugun()
     if b.weekday() < 5:
         return False
     cuma = b - timedelta(days=b.weekday() - 4)
@@ -3521,7 +3534,7 @@ def news_sitemap_uret(haberler: list[tuple[str, str, str]],
     ayrisirsa Google "sayfayla uyusmuyor" diyor.
     """
     from datetime import date, timedelta                # noqa: PLC0415
-    _b = date.fromisoformat(bugun) if bugun else date.today()
+    _b = date.fromisoformat(bugun) if bugun else istanbul_bugun()
     _esik = (_b - timedelta(days=NEWS_GUN)).isoformat()
     secilen = sorted((x for x in haberler if x[0] and x[0] >= _esik),
                      key=lambda x: x[0], reverse=True)[:NEWS_SINIR]

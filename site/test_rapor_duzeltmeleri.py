@@ -116,5 +116,16 @@ iddia("{% if son_haberler %}" in dort and "Son haberler" in dort,
       "404 sayfasi JS'siz de son haberleri listeliyor")
 iddia("son_haberler=[" in oku("insa.py"), "insa 404'e son haberleri veriyor")
 
+# --- Gun: Istanbul takvimi, kosucunun UTC'si degil ---
+# OLCULDU (2026-12-20 21:20 UTC): haber haritasi 19-20-21 Aralik'i
+# birlikte tasiyordu; pencere UTC gununden sayiliyordu.
+import inspect  # noqa: E402
+
+beklenen = (datetime.now(timezone.utc) + timedelta(hours=3)).date()
+iddia(insa.istanbul_bugun() == beklenen, "istanbul_bugun UTC+3")
+for _f in (insa.news_sitemap_uret, insa.son_is_gunu_mu, insa.son_dakika_sec):
+    iddia("date.today()" not in inspect.getsource(_f),
+          f"{_f.__name__} kosucunun gununu kullanmiyor")
+
 print(f"\n{'TAMAM' if not _kaldi else f'{_kaldi} KALDI'}")
 sys.exit(1 if _kaldi else 0)
