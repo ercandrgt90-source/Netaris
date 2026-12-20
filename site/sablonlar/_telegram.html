@@ -1,0 +1,16 @@
+{# TELEGRAM KANALI DAVETI -- haber ve analiz sayfalarinin SONU icin ORTAK.
+
+   Tek makro, iki sablon: `_paylas.html` ile ayni gerekce -- ayni blogu
+   iki yerde yazmak, birini duzeltip digerini unutmak demek. Kanal adresi
+   ve adi `insa.SITE`ten geliyor; bossa satir hic basilmiyor.
+
+   Sayfa sablondan uretildigi icin YENI her yazi ve analiz satiri
+   kendiliginden tasiyor; elle eklenecek bir sey yok. #}
+{% macro davet(site) %}
+{% if site.telegram %}
+<p class="telegram-davet" data-bolum="hayir">
+  Günün piyasa özeti ve yeni analizler için Telegram kanalımıza katıl:
+  <a href="{{ site.telegram }}" rel="noopener" target="_blank">{{ site.telegram_ad or "Telegram" }}</a>
+</p>
+{% endif %}
+{% endmacro %}

@@ -1448,6 +1448,20 @@ main.kabuk {
   font-size: var(--p-s);
   color: var(--yazi-3)}
 
+/* Telegram kanali daveti -- her haber/analiz sonunda, kaynak notunun
+   USTUNDE. Kaynak notuyla ayni olcekte (kucuk yazi, ince cizgi) ama
+   baglanti vurgu renginde: reklam kutusu degil, yazinin son satiri. */
+.telegram-davet {
+  margin: var(--b-6) 0 0;
+  padding: var(--b-3) 18px;
+  border-left: 3px solid var(--vurgu);
+  background: var(--vurgu-zar);
+  border-radius: var(--r-mini);
+  font-size: var(--p-s);
+  color: var(--yazi-2)}
+.telegram-davet a { color: var(--vurgu); font-weight: 600}
+.telegram-davet + .kaynak-not { margin-top: var(--b-3)}
+
 /* ------------------------------------------------------------------- skor */
 
 .skor {

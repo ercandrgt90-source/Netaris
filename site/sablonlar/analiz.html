@@ -1,4 +1,5 @@
 {% import "_paylas.html" as pl %}
+{% import "_telegram.html" as tg %}
 {% import "_sayac.html" as sy %}
 {% import "_yapisal.html" as yv %}
 {% import "_tradingview.html" as tv %}
@@ -494,6 +495,7 @@
   </section>
   {% endif %}
 
+  {{ tg.davet(site) }}
   <p class="kaynak-not">Veri: {{ a.veri_kaynagi }} · Yayın: {{ a.tarih_tr }}</p>
   {% if a.foto_atif %}
   {# CC BY geregi ZORUNLU -- `_lisans_denetimi` "hata" seviyesinde tutuyor. #}

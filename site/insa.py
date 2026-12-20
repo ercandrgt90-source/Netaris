@@ -662,6 +662,12 @@ SITE = {
     # tamamina uygulaniyor (stil.css .marka), yani ad bitisik okunuyor.
     "ad_html": '<span class="marka">Netaris</span>',
     "slogan": "Yapay zekâ destekli finans araştırma platformu",
+    #: Telegram kanali -- TEK KAYNAK. Alt bilgi ve her yazi/analiz
+    #: sonundaki davet satiri (`_telegram.html`) buradan okuyor; kanal
+    #: degisirse yalnizca burasi degisir. Bos birakilirsa ikisi de
+    #: basilmaz (kirik baglanti yerine hic baglanti).
+    "telegram": "https://t.me/netarispiyasa",
+    "telegram_ad": "Netaris Piyasa",
     #: Hero altindaki tek satirlik konumlandirma
     "hero_satirlar": (
         "Bilançoları okur.",
