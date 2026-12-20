@@ -118,6 +118,30 @@ ZORUNLU_BEYAN = (
      re.compile(r"`?_ga`?", re.I)),
 )
 
+#: KENARDA EKLENEN betikler -- uretilen sayfalarda HIC GORUNMEZLER.
+#:
+#: Olculdu (2026-12-20): Cloudflare Web Analytics "otomatik kurulum"
+#: ile acik. Beacon'u depo degil Cloudflare ekliyor: tarayicidan gelen
+#: her HTML cevabina `static.cloudflareinsights.com/beacon.min.js`
+#: yapistiriliyor. `site/cikti`da, sablonlarda ve `statik/*.js`te tek
+#: iz yok.
+#:
+#: Sonuc: 2026-08-25'te GA4'e gecilince beacon sablondan silindi,
+#: gizlilik metnine "Cloudflare Web Analytics ... degistirildi" yazildi
+#: ve bu denetim dort ay "uyusuyor" dedi -- cunku iz aradigi yerde
+#: beacon hic yoktu. Canlida ise her sayfada calisiyordu.
+#:
+#: Iz aranamadigi icin beyan KOSULSUZ isteniyor: arac Cloudflare
+#: panelinden kapatilirsa once bu satir ve metin birlikte degismeli.
+#: (adi, beyanda GECMESI ZORUNLU, beyanda YASAK)
+KENAR_BETIKLERI = (
+    ("Cloudflare Web Analytics",
+     re.compile(r"Cloudflare Web Analytics", re.I),
+     re.compile(r"Cloudflare Web Analytics[^.]{0,80}"
+                r"(kullanılıyordu|değiştirildi|kaldırıldı|kullanılmıyor"
+                r"|kullanılmamakta)", re.I)),
+)
+
 #: Yayina cikmamasi gereken yer tutucular.
 YER_TUTUCU = ("GÜNCELLENECEK", "TODO", "XXX", "LOREM", "PLACEHOLDER",
               "DOLDURULACAK", "EKLENECEK:")
@@ -200,6 +224,17 @@ def denetle() -> list[str]:
             bulgular.append(
                 f"EKSIK BEYAN: site {ad} kullaniyor ama gizlilik "
                 f"metninde HIC gecmiyor")
+
+    # KENAR BETIKLERI -- kaynakta iz yok, beyan kosulsuz denetleniyor.
+    for ad, gerekli, yasak in KENAR_BETIKLERI:
+        if not gerekli.search(beyan):
+            bulgular.append(
+                f"EKSIK BEYAN: {ad} Cloudflare tarafindan her sayfaya "
+                f"ekleniyor ama gizlilik metninde HIC gecmiyor")
+        elif yasak.search(beyan):
+            bulgular.append(
+                f"BEYAN CELISKISI: {ad} canlida CALISIYOR ama gizlilik "
+                f"metni kullanilmadigini/degistirildigini soyluyor")
     return bulgular
 
 

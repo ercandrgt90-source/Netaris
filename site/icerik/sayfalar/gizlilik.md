@@ -4,13 +4,14 @@ baslik: Gizlilik ve Çerez Politikası
 ozet: Hangi verilerin işlendiği, çerez kullanımı ve KVKK kapsamındaki haklar.
 ---
 
-Son güncelleme: 23 Ağustos 2026
+Son güncelleme: 20 Aralık 2026
 
 ## Kısaca
 
 Netaris'i **üye olmadan** kullanırken sizden hiçbir kişisel veri istenmez.
-Ziyaret sayımı için Google Analytics kullanılır ve **onayınız olmadan çerez
-yazılmaz**: onay vermezseniz yalnızca kimliksiz bir sayfa sayısı tutulur.
+Ziyaret sayımı için iki araç kullanılır: **çerezsiz** çalışan Cloudflare Web
+Analytics ve Google Analytics. Google Analytics **onayınız olmadan çerez
+yazmaz**: onay vermezseniz yalnızca kimliksiz bir sayfa sayısı tutulur.
 Sayfa üstündeki fiyat şeridi ve ziyaret sayımı için tarayıcınız birkaç dış
 servise istek gönderir; ayrıntısı aşağıda.
 
@@ -66,11 +67,24 @@ deposuna bir gün işareti yazılır. Ayrıntısı aşağıda.)
 
 ## Ziyaret sayımı (analitik)
 
-Site **Google Analytics 4** kullanır (ölçüm kimliği `G-LSJK3F2FC5`).
-Daha önce Cloudflare Web Analytics kullanılıyordu; 25 Ağustos 2026'da
-değiştirildi.
+Site ziyaretleri saymak için iki araç kullanır.
 
-Google Analytics **onay moduyla** çalışır ve varsayılan durumu
+### Cloudflare Web Analytics
+
+Sitenin barındırıldığı Cloudflare'in ölçüm aracıdır. Sayfa açıldığında
+tarayıcınız `static.cloudflareinsights.com` adresinden küçük bir betik yükler
+ve sayfa görüntülemesini Cloudflare'e bildirir.
+
+- **Çerez kullanmaz** ve tarayıcınıza hiçbir kayıt yazmaz.
+- **Kişisel veri toplamaz**: size kimlik atamaz, sizi siteler arasında veya
+  ziyaretler boyunca izlemez, parmak izi çıkarmaz.
+- Yalnızca toplu sayılar üretir: **sayfa görüntüleme ve ziyaret sayısı**,
+  hangi sayfaların açıldığı, yönlendiren site, ülke ve cihaz türü.
+- Çerez yazmadığı için onay bandındaki seçiminizden etkilenmez.
+
+### Google Analytics 4
+
+Ölçüm kimliği `G-LSJK3F2FC5`. Google Analytics **onay moduyla** çalışır ve varsayılan durumu
 **reddedilmiştir**:
 
 | | Onay vermeden | Onay verdikten sonra |
@@ -88,9 +102,10 @@ Reklam ve kişiselleştirme sinyalleri (`ad_storage`, `ad_user_data`,
 `ad_personalization`) **her durumda kapalıdır**; onay verseniz bile
 açılmaz. Netaris reklam göstermiyor.
 
-Analitiği tümüyle kapatmak isterseniz bandda "Sadece gerekli" seçeneği ya da
-tarayıcınızın betik engelleme özelliği yeterlidir; sitenin işleyişi
-etkilenmez.
+Bandda "Sadece gerekli" seçeneği Google Analytics çerezlerini engeller.
+Ziyaret ölçümünün tamamını (Cloudflare Web Analytics dahil) kapatmak
+isterseniz tarayıcınızın betik veya izleyici engelleme özelliği yeterlidir;
+sitenin işleyişi etkilenmez.
 
 ## Görüntülenme ve beğeni sayacı
 
