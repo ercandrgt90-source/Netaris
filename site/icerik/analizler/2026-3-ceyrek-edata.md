@@ -1,13 +1,13 @@
 ---
 slug: edata-2026-3-ceyrek
 baslik: E-DATA TEKNOLOJİ PAZARLAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %31,9 artarken brüt kâr %0,4 düşmüş, bu durum brüt kâr marjının %12,8'e gerilemesiyle yansımış; aynı dönemde faaliyet kârı ve FAVÖK de sırasıyla %44,3 ve %37,4 azalarak kârlılık baskısını artırmış.…
+ozet: Hasılatın %71,1 artması brüt kârı %29,2 yükselterek brüt kâr marjını %12,8 seviyesinde sabit tutmuş; brüt kârdaki bu artış faaliyet kârını %48,9 artırarak FAVÖK ve net kârda da sırasıyla %36,1 ve %8788 artışa yol açmış.…
 sirket: E-DATA TEKNOLOJİ PAZARLAMA A.Ş.
 kod: EDATA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-12-20
+tarih: 2026-11-04
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılat %31,9 artarken brüt kâr %0,4 düşmüş, bu durum brüt kâr marjının %12,8'e gerilemesiyle yansımış; aynı dönemde faaliyet kârı ve FAVÖK de sırasıyla %44,3 ve %37,4 azalarak kârlılık baskısını artırmış. Özkaynak %17,3 yükselmiş ve özkaynak kârlılığı %2,2'ye ulaşmış; bu artış, cari oranın %2,70'den 2,16'ya düşmesine rağmen sektörel medyanın (1,29) üzerinde kalmasını sağlamış.
+Hasılatın %71,1 artması brüt kârı %29,2 yükselterek brüt kâr marjını %12,8 seviyesinde sabit tutmuş; brüt kârdaki bu artış faaliyet kârını %48,9 artırarak FAVÖK ve net kârda da sırasıyla %36,1 ve %8788 artışa yol açmış. Özkaynakların %17,3 yükselmesi aktif toplamının %33,8 artışıyla uyumlu olup, net borcun -0,06 milyar TL'den +0,01 milyar TL'ye geçmesi likiditeyi etkilemeden cari oranı %2,16'da sabit tutmuş. Net kâr marjı %2,4 seviyesinde sektör medyanının %6,0 altında kalırken, özkaynak kârlılığı %2,2 ve borç/özkaynak oranı 0,01 sektör medyanlarıyla paralel seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %31,9 |
-| Brüt kâr | -%0,4 |
-| Faaliyet kârı | -%44,3 |
-| FAVÖK | -%37,4 |
-| Net kâr | karşılaştırılamaz |
+| Hasılat | %71,1 |
+| Brüt kâr | %29,2 |
+| Faaliyet kârı | %48,9 |
+| FAVÖK | %36,1 |
+| Net kâr | %8788,0 |
 | Özkaynak | %17,3 |
 | Aktif toplamı | %33,8 |
 | Ticari alacaklar | %35,3 |
 | Stoklar | %64,4 |
-| Yatırım harcaması | karşılaştırılamaz |
+| Yatırım harcaması | %32,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,8 +43,8 @@ Hasılat %31,9 artarken brüt kâr %0,4 düşmüş, bu durum brüt kâr marjın�
 | --- | ---: |
 | Hasılat | 0,94 milyar TL |
 | Brüt kâr | 0,12 milyar TL |
-| Faaliyet kârı | 0,03 milyar TL |
-| FAVÖK | 0,04 milyar TL |
+| Faaliyet kârı | 0,06 milyar TL |
+| FAVÖK | 0,07 milyar TL |
 | Net kâr | 0,02 milyar TL |
 | Özkaynak | 1,02 milyar TL |
 | Aktif toplamı | 1,76 milyar TL |
@@ -61,8 +61,8 @@ Hasılat %31,9 artarken brüt kâr %0,4 düşmüş, bu durum brüt kâr marjın�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,94 | 0,55 | 0,45 | 0,89 |
 | Brüt kâr | 0,12 | 0,07 | 0,07 | 0,03 |
-| Faaliyet kârı | 0,03 | 0,01 | -0,01 | -0,03 |
-| FAVÖK | 0,04 | 0,02 | -0,01 | -0,03 |
+| Faaliyet kârı | 0,06 | 0,04 | -0,01 | -0,03 |
+| FAVÖK | 0,07 | 0,05 | 0,00 | -0,01 |
 | Net kâr | 0,02 | -0,05 | -0,06 | -0,01 |
 | Özkaynak | 1,02 | 0,94 | 0,92 | 0,89 |
 | Aktif toplamı | 1,76 | 1,24 | 1,29 | 1,41 |
@@ -78,15 +78,15 @@ Hasılat %31,9 artarken brüt kâr %0,4 düşmüş, bu durum brüt kâr marjın�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %12,8 | %20,6 |
-| Net kâr marjı | %2,4 | %0,5 |
-| Özkaynak kârlılığı | %2,2 | %1,6 |
-| Cari oran | 2,16 | 1,29 |
-| Borç / özkaynak | 0,01 | 0,04 |
+| Brüt kâr marjı | %12,8 | %12,8 |
+| Net kâr marjı | %2,4 | %6,0 |
+| Özkaynak kârlılığı | %2,2 | %2,2 |
+| Cari oran | 2,16 | 2,16 |
+| Borç / özkaynak | 0,01 | 0,00 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,10 +94,9 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin 
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %31,9 arttı.
-- Net kâr reel olarak %6633,3 arttı.
+- Hasılat reel olarak %71,1 arttı.
+- Net kâr reel olarak %8788,0 arttı.
 - Cari oran 2,16; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
-- Özkaynak kârlılığı %2,2; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 
