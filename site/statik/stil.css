@@ -8730,3 +8730,164 @@ h1, h2, h3, h4, h5, h6 { text-wrap: balance}
      kalIyor ki metin icinde baglanti oldugu anlasilsin. */
   a { color: #000; text-decoration: underline}
 }
+
+/* ====================================================================
+   TELEFON KATMANI -- 2026-12-20
+   --------------------------------------------------------------------
+   Kullanici geri bildirimi: "telefondan girdigimizde tasarimda cok
+   fazla hata ve buyuk puntolar ile karsi karsiya kaliyoruz".
+
+   Olculdu (390x844, dokunmatik):
+     - icerik ustunde 145 px sabit serit (baslik + fiyat + son dakika)
+       ve ALTINDA 48 px bos `main` dolgusu: ilk ekranin %23'u bos/krom;
+     - govde 18 px / 1.7 satir; ana mansetin ozeti tek basina 400 px;
+     - paylasim blogu yazinin USTUNDE 155 px;
+     - kaydirmali kartlarda baslik kartin DIBINE itiliyordu (izgara
+       satirlari en uzun kartin boyunu paylasiyordu);
+     - cerez bandi 139 px ve "Sadece gerekli" dugmesi koyu ustune
+       koyuydu.
+
+   Olcek DISINA cikilmiyor: yalnizca jetonlar telefonda bir basamak
+   asagi kayiyor (bkz. `test_punto_olcegi`). Masaustu degismiyor.
+   ================================================================== */
+:root {
+  /* Yapay zeka vurgusu: turkuaz -> indigo. Iki temada da ayni; yalnizca
+     ince serit, kenar ve rozet zemini olarak kullaniliyor -- METIN
+     rengi olarak DEGIL, yani kontrast yukunu tasimiyor. */
+  --ai-renk-1: #14b8a6;
+  --ai-renk-2: #6366f1;
+  --ai-renk-3: #a855f7;
+  --ai-gecis: linear-gradient(120deg, var(--ai-renk-1), var(--ai-renk-2) 55%, var(--ai-renk-3))}
+
+@media (max-width: 640px) {
+  /* `body`, `:root` DEGIL: `tema_yedek_yaz.py` kok jetonlarini mobil
+     uygulamanin paletine kopyaliyor ve bu deger yalnizca dar EKRANIN
+     olcusu -- uygulamanin temel boslugu degil. Ozel ozellikler
+     miras kaldigi icin etki ayni. */
+  body {
+    --p-l: 1.0625rem;   /* 17 px -- telefonda govde */
+    --p-xl: 1.1875rem;  /* 19 px */
+    --p-2xl: 1.375rem;  /* 22 px */
+    --p-3xl: 1.625rem;  /* 26 px */
+    --satir-genis: 1.6;
+    --b-6: 24px;
+    --b-7: 32px;
+    --b-7b: 36px;
+    --b-8: 40px}
+
+  /* --- Ust krom: ince yapay zeka seridi, daha az bosluk --- */
+  header.ust { position: relative}
+  header.ust::after {
+    content: ""; position: absolute; inset: auto 0 0 0; height: 2px;
+    background: var(--ai-gecis); opacity: .9}
+  main.kabuk { padding-top: var(--b-4)}
+
+  /* --- Sayfa girisi (liste sayfalari): ustte 46 px bosluk vardi --- */
+  .giris { margin-top: 0; padding: var(--b-1) 0 var(--b-4)}
+  .giris h1 { font-size: var(--p-3xl); line-height: 1.18}
+
+  /* --- Ana sayfa girisi --- */
+  .hero-dar {
+    padding: var(--b-4b) var(--b-4) var(--b-4);
+    background:
+      radial-gradient(120% 90% at 100% 0%, rgba(99, 102, 241, .16), transparent 60%),
+      radial-gradient(90% 80% at 0% 100%, rgba(20, 184, 166, .16), transparent 60%),
+      var(--panel);
+    border: 1px solid var(--cizgi); border-radius: var(--r)}
+  .hero .ust-etiket {
+    display: inline-flex; align-items: center; gap: 6px;
+    margin: 0 0 var(--b-3); padding: 4px 10px;
+    font-size: var(--p-xs); letter-spacing: .08em;
+    color: var(--zit-yazi); background: var(--ai-gecis);
+    border-radius: 999px}
+  .hero .ust-etiket::before { content: "\2726"; font-size: 1em}
+  .hero-dar h1 { font-size: var(--p-3xl); line-height: 1.2; letter-spacing: -0.02em}
+  .hero-dar > .hero-ozet {
+    font-size: var(--p-ml); line-height: var(--satir-metin); margin-bottom: 0;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden}
+  .hero-butonlar { margin-top: var(--b-4)}
+  .hero-alt, .hero-alt a { font-size: var(--p-m)}
+  .hero-alt { margin-top: var(--b-2)}
+  .masa { margin-top: var(--b-4); padding-top: 0}
+
+  /* --- Ana manset: ozet uc satir, baslik bir basamak kucuk --- */
+  .basmanset-ic { padding: var(--b-4) var(--b-4) var(--b-4b)}
+  .basmanset-baslik { font-size: var(--p-xl); line-height: var(--satir-sik); margin: var(--b-2) 0 6px}
+  .basmanset-ozet {
+    margin-top: var(--b-2); font-size: var(--p-m);
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden}
+
+  /* --- Kaydirmali kartlar: baslik ustte kalsin --- */
+  .serit-yatay .onem-kart { align-content: start}
+
+  /* --- Yazi sayfasi --- */
+  .yazi h1 { font-size: var(--p-3xl); line-height: 1.2; letter-spacing: -0.015em}
+  .govde { line-height: var(--satir-metin)}
+  .govde h2 { font-size: var(--p-xl); line-height: var(--satir-sik)}
+  .ozet-kutu h2 { padding: 0; border: 0; font-size: var(--p-xs); letter-spacing: .08em}
+  .ozet-kutu dd { font-size: var(--p-ml)}
+
+  /* Paylasim: tek satir, baslik solda etiket -- yazinin ustunde 155 px degil ~60 px. */
+  .sayfa-paylas-dar {
+    display: flex; align-items: center; gap: var(--b-2); flex-wrap: nowrap;
+    padding: var(--b-2) 0}
+  .sayfa-paylas-dar .sayfa-paylas-bas { flex: none; margin: 0}
+  .sayfa-paylas-dar .sp-yerel { flex: 1 1 auto; width: auto}
+  .sayfa-paylas-dar .sayfa-paylas-dugmeler { flex-wrap: nowrap}
+
+  /* --- Cerez bandi: yarim ekran degil, ince bir serit --- */
+  .onay-bandi { gap: var(--b-2); padding: 10px var(--b-4); justify-content: space-between}
+  .onay-metin { flex: 1 1 100%}
+  .onay-dugmeler { flex: 1 1 100%; flex-wrap: nowrap}
+  .onay-dugmeler .dugme { flex: 1 1 0; min-height: 40px; padding: 8px 12px; justify-content: center; text-align: center}
+  .onay-bandi .dugme-sade {
+    color: var(--ust-yazi); border-color: rgba(255, 255, 255, .35);
+    background: transparent}
+
+  /* --- Son dakika: parmakla dokunulabilir --- */
+  .sondakika-oge { display: inline-flex; align-items: center; min-height: 32px}
+}
+
+/* ILK KART SIFIR GENISLIKTE (olculdu 2026-12-20, 390 px).
+   `.onem-izgara` dar ekranda `grid-template-columns: 1fr`, 561-899 px
+   arasinda iki `1fr` tanimliyor; `.serit-yatay` ise kartlari
+   `grid-auto-flow: column` ile ORTUK sutunlara diziyor. Ilk kart(lar)
+   TANIMLI `1fr` sutuna dusuyor ve ortuk sutunlardan artan genisligi --
+   yani SIFIRI -- aliyordu: baslik harf harf kiriliyor, butun serit
+   296 px'e uzuyor, solda ikinci bir renk cizgisi gorunuyordu.
+   Serit olarak calistigi araliklarda tanimli sutun kaldiriliyor. */
+@media (max-width: 899px) {
+  .onem-izgara.serit-yatay { grid-template-columns: none}
+}
+
+/* --- YAZMAYA CAGRI (`_yaz_cagri.html`) --------------------------------
+   Her haber ve analiz sonunda. Kenarlik yapay zeka gecisi: ic zemin
+   `padding-box`, gecis `border-box` -- tek ogeyle, sahte cerceve
+   katmani olmadan. Metin renkleri tema jetonlarindan; gecis yalnizca
+   kenar ve simgede, yani kontrast yukunu tasimiyor. */
+.yaz-cagri {
+  display: flex; gap: var(--b-4); align-items: flex-start;
+  margin: var(--b-6) 0 0; padding: var(--b-4b);
+  border: 1.5px solid transparent; border-radius: var(--r);
+  background:
+    linear-gradient(var(--panel), var(--panel)) padding-box,
+    var(--ai-gecis) border-box;
+  box-shadow: var(--golge)}
+.yaz-cagri-simge { flex: none; width: 56px; height: 56px}
+.yaz-cagri-ic { min-width: 0}
+.yaz-cagri-etiket {
+  margin: 0 0 2px; font-size: var(--p-xs); font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--vurgu)}
+.yaz-cagri-baslik {
+  margin: 0 0 6px; font-size: var(--p-xl); font-weight: 800;
+  line-height: var(--satir-sik); color: var(--yazi)}
+.yaz-cagri-metin {
+  margin: 0; font-size: var(--p-m); line-height: var(--satir-metin);
+  color: var(--yazi-2)}
+.yaz-cagri-dugmeler { display: flex; gap: var(--b-2); flex-wrap: wrap; margin: var(--b-4) 0 0}
+.yaz-cagri + .telegram-davet { margin-top: var(--b-4)}
+@media (max-width: 640px) {
+  .yaz-cagri { flex-direction: column; gap: var(--b-3); padding: var(--b-4)}
+  .yaz-cagri-simge { width: 44px; height: 44px}
+  .yaz-cagri-dugmeler .dugme { flex: 1 1 0; justify-content: center; min-height: 44px}
+}

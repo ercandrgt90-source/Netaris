@@ -12,6 +12,10 @@
 export type Palet = Record<string, string>;
 
 export const ACIK_YEDEK: Palet = {
+  "ai-gecis": "linear-gradient(120deg, var(--ai-renk-1), var(--ai-renk-2) 55%, var(--ai-renk-3))",
+  "ai-renk-1": "#14b8a6",
+  "ai-renk-2": "#6366f1",
+  "ai-renk-3": "#a855f7",
   "artis": "#2f7a2e",
   "artis-zar": "rgba(47, 122, 46, 0.10)",
   "azalis": "#bb1f2e",
@@ -91,6 +95,10 @@ export const ACIK_YEDEK: Palet = {
 };
 
 export const KOYU_YEDEK: Palet = {
+  "ai-gecis": "linear-gradient(120deg, var(--ai-renk-1), var(--ai-renk-2) 55%, var(--ai-renk-3))",
+  "ai-renk-1": "#14b8a6",
+  "ai-renk-2": "#6366f1",
+  "ai-renk-3": "#a855f7",
   "artis": "#5fc45c",
   "artis-zar": "rgba(95, 196, 92, 0.14)",
   "azalis": "#fa6b73",

@@ -1,6 +1,7 @@
 {% import "_sayac.html" as sy %}
 {% import "_paylas.html" as pl %}
 {% import "_telegram.html" as tg %}
+{% import "_yaz_cagri.html" as yc %}
 {% import "_yapisal.html" as yv %}
 {% extends "temel.html" %}
 
@@ -1288,6 +1289,7 @@
      cikmiyor. Atif duruyor cunku bilginin nereden geldigini soylemek hem
      ECB'nin yeniden kullanim sartidir hem de haberin degerini artirir --
      "Fed acikladi" bilgisi haberin kendisidir. #}
+  {{ yc.cagri(senaryo_acik) }}
   {{ tg.davet(site) }}
   <p class="kaynak-not">
     Kaynak: {{ h.kurum_tam or h.kurum }} ·
