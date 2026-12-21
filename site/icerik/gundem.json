@@ -1,6 +1,7 @@
 {
   "guncelleme": "2026-12-21",
   "kaynaklar": [
+    "AA",
     "BloombergHT",
     "BoE",
     "BoJ",
@@ -27,13 +28,13 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 21,
+  "yorumlanan": 19,
   "haberler": [
     {
-      "baslik": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "baslik": "Fed Kurulu, gerekliliği gözden geçiren nihai kuralı yürürlüğe girene kadar, en büyük ve en karmaşık bankalar için ek sermaye gerekliliğinin 31 Aralık 2027 tarihine kadar 2026 seviyelerinde tutulacağını duyurmuştur",
       "baslik_kaynak": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "ozet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -51,10 +52,10 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
-      "baslik": "North Korea's Kim Jong Un: Country's nuclear response readiness is very satisfactory - KCNA",
+      "baslik": "Kuzey Kore lideri Kim Jong Un: Ülkenin nükleer karşılık verme hazırlığı son derece tatmin edici - KCNA",
       "baslik_kaynak": "North Korea's Kim Jong Un: Country's nuclear response readiness is very satisfactory - KCNA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -77,10 +78,10 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "North Korea's Kim Jong Un: No change in military and foreign policy set out at Party Congress - KCNA",
+      "baslik": "Kuzey Kore lideri Kim Jong Un: Parti Kongresi'nde belirlenen askeri ve dış politikada değişiklik yok - KCNA",
       "baslik_kaynak": "North Korea's Kim Jong Un: No change in military and foreign policy set out at Party Congress - KCNA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -103,10 +104,10 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
+      "baslik": "Kuzey Kore lideri Kim Jong Un: Parti, nükleer duruşu güçlendirmeye yönelik ek tedbirler almaya karar verdi - KCNA",
       "baslik_kaynak": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -129,10 +130,10 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
+      "baslik": "ABD Enerji Bakanlığı, beş eyaletteki yedi rafinerinin kapasitesini artırmak için Savunma Üretimi Yasası kapsamında sağlanan fonu kullanacak - Açıklama",
       "baslik_kaynak": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -402,7 +403,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -412,8 +413,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
+      "foto_atif": "Innotata · CC BY-SA 3.0"
     },
     {
       "baslik": "(Araştırma Makalesi) IMES DPS: Küresel Değer Zincirlerinde Arz Şokları ve Enflasyonist Baskılar: Ağ Merkeziliğinin Rolü",
@@ -423,7 +424,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -438,8 +439,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-11-93446832.jpg",
-      "foto_atif": "Wikimedia Commons · CC BY-SA 2.5"
+      "foto": "/statik/foto/enflasyon-13-981f6df7.jpg",
+      "foto_atif": "Alexander Davronov · CC BY-SA 4.0"
     },
     {
       "baslik": "Japonya'daki Menkul Kıymet Finansman İşlemlerine İlişkin İstatistikler",
@@ -449,7 +450,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Piyasa düzenlemesi",
@@ -459,8 +460,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/piyasa-duzenlemesi-9-29b01285.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/piyasa-duzenlemesi-7-845579cb.jpg",
+      "foto_atif": "Arild Vågen · CC BY-SA 4.0"
     },
     {
       "baslik": "ESMA, MiFIR şeffaflık gerekliliklerine ilişkin güncellenmiş rehberini yayımladı",
@@ -547,10 +548,10 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
-      "baslik": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+      "baslik": "ABD-Kolombiya Ticaret Anlaşması, Amerikalı Çiftçiler, Üreticiler ve İmalatçılardan Övgü Topluyor",
       "baslik_kaynak": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
       "ozet": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers pbrouillette Mon, 12/21/2026 - 15:26 WASHINGTON — Last week, President Trump announced an Agreement on Reciprocal Trade with Colombia, eliminating all tariffs on U.S. agricultural exports and unlocking greater access for U.S.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -568,10 +569,10 @@
       "foto_atif": "Paul Harrison · CC BY-SA 4.0"
     },
     {
-      "baslik": "RBNZ's Governor Breman: GDP data shows recovery is weaker than expected",
+      "baslik": "RBNZ Başkanı Breman: GSYİH verileri toparlanmanın beklenenden daha zayıf olduğunu gösteriyor",
       "baslik_kaynak": "RBNZ's Governor Breman: GDP data shows recovery is weaker than expected.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -589,10 +590,10 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "RBNZ's Governor Breman: I still expect to see inflation slow in 2027",
+      "baslik": "RBNZ Başkanı Breman: Hâlâ 2027'de enflasyonun yavaşlamasını bekliyorum",
       "baslik_kaynak": "RBNZ's Governor Breman: I still expect to see inflation slow in 2027.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -610,10 +611,10 @@
       "foto_atif": "KOMUnews · CC BY 2.0"
     },
     {
-      "baslik": "RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation",
+      "baslik": "RBNZ Başkanı Breman: Yeni Zelanda dolarındaki sürekli zayıflık enflasyonu etkileyebilir",
       "baslik_kaynak": "RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -631,10 +632,10 @@
       "foto_atif": "Wikimedia Commons · CC BY-SA 2.5"
     },
     {
-      "baslik": "RBNZ's Breman: Gradual tightening still appropriate",
+      "baslik": "RBNZ'den Breman: Kademeli sıkılaştırma hâlâ uygun",
       "baslik_kaynak": "RBNZ's Breman: Gradual tightening still appropriate",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -673,10 +674,10 @@
       "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
-      "baslik": "Michael Burry: I sold Nvidia calls, has no position currently. $NVDA",
+      "baslik": "Michael Burry: Nvidia alım opsiyonlarını sattım, şu anda herhangi bir pozisyonum yok. $NVDA",
       "baslik_kaynak": "Michael Burry: I sold Nvidia calls, has no position currently. $NVDA",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -715,10 +716,10 @@
       "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
     },
     {
-      "baslik": "Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official",
+      "baslik": "Trump ve Eisenkot yarın İran ve Gazze hakkında konuşacak - Beyaz Saray Yetkilisi",
       "baslik_kaynak": "Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -741,10 +742,10 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching",
+      "baslik": "OpenAI, güvenlik açığı bulma ve yamalama için GPT-6.2 Cyber'ı piyasaya sürüyor",
       "baslik_kaynak": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1753,10 +1754,10 @@
       "foto_atif": "Myotus · CC BY-SA 4.0"
     },
     {
-      "baslik": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "baslik": "Temsilciler Meclisi, savaş ve ölümle ilgili tahmin piyasası bahislerini yasaklayan tasarıyı onaylayarak Trump'ın masasına gönderdi",
       "baslik_kaynak": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
       "ozet": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1926,10 +1927,10 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
-      "baslik": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "baslik": "JPMorgan, blokchain mevduat hizmetlerini Japon kredi kuruluşlarına genişletiyor",
       "baslik_kaynak": "JPMorgan extends blockchain deposit services to Japanese lenders",
       "ozet": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -2094,16 +2095,16 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Avrupa borsaları günü yükselişle kapattı",
-      "baslik_kaynak": "Avrupa borsaları günü yükselişle kapattı",
-      "ozet": "Noel tatili öncesinde Avrupa borsaları haftanın ilk iş gününü yükselişle tamamladı.",
+      "baslik": "Borsa günü yükselişle tamamladı",
+      "baslik_kaynak": "Borsa günü yükselişle tamamladı",
+      "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/ekonomi/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-938968",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
       "konu": "Borsa",
       "tarih": "2026-12-21",
       "tarih_gorunur": "21 Aralık 2026",
@@ -2118,6 +2119,126 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-12-5544ef41.jpg",
       "foto_atif": "Bernard Lee · CC0"
+    },
+    {
+      "baslik": "Volkswagen'de ocak ayında grev yolu açıldı",
+      "baslik_kaynak": "Volkswagen'de ocak ayında grev yolu açıldı",
+      "ozet": "Almanya'nın en büyük sendikası IG Metall, Alman otomotiv üreticisi Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle süren anlaşmazlıkta ocak ayından itibaren uyarı grevlerine gidilmesinin önünü açtı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-0b714338.jpg",
+      "foto_atif": "Unknown author Unknown author · PDM"
+    },
+    {
+      "baslik": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
+      "baslik_kaynak": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
+      "ozet": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
+      "kanallar": [
+        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
+        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
+        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
+        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enflasyon-15-0af2c135.jpg",
+      "foto_atif": "Marek Ślusarczyk ( Tupungato ) Photo portfolio · CC BY 3.0"
+    },
+    {
+      "baslik": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
+      "baslik_kaynak": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
+      "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Ukrayna ordusunun son 8 ayda Zaporijya Nükleer Güç Santrali (NGS) ve çevresine binden fazla saldırı düzenlediğini bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
+    },
+    {
+      "baslik": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
+      "baslik_kaynak": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
+      "ozet": "Almanya Merkez Bankası (Bundesbank), Çinli şirketlerin küresel pazarlarda artan rekabet gücünün son 15 yılda Alman mal ihracatının büyümesini belirgin şekilde yavaşlattığını bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Dış ticaret",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/dis-ticaret-7-9d7c2bb7.jpg",
+      "foto_atif": "King of Hearts · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "IEA Başkanı Birol, 2027'de küresel enerji sektöründe siber güvenliğin öne çıkacağını belirtti",
+      "baslik_kaynak": "IEA Başkanı Birol, 2027'de küresel enerji sektöründe siber güvenliğin öne çıkacağını belirtti",
+      "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, siber güvenliğin 2027'de küresel enerji sektörünün önemli gündem maddelerinden biri olacağını söyledi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Enerji",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
+      "foto_atif": "Colin Stepney · CC BY-SA 4.0"
     },
     {
       "baslik": "Volkswagen'de Ocak ayı için grev ihtimali güçlendi",
@@ -2228,136 +2349,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/konut-ve-kira-7-63b59cb3.jpg",
       "foto_atif": "Joseph23gt · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Paslanmaz çelikte vergi artışının ihracat faturası 360 milyon doları aşacak",
-      "baslik_kaynak": "Paslanmaz çelikte vergi artışının ihracat faturası 360 milyon doları aşacak",
-      "ozet": "Paslanmaz çelik yassı hadde mamullerine uygulanan gümrük vergilerinin artırılması, bu ürünleri ham madde olarak kullanan sektörlerin uluslararası pazarlardaki rekabet gücünü olumsuz etkiliyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/haberler/paslanmaz-celikte-vergi-artisinin-ihracat-faturasi-360-milyon-dolari-asacak-82168",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Ticaret politikası kararları tarafların birbirine bağımlılığı ölçüsünde fiyatlanır; etki önce ilgili sektör hisselerinde ve para birimlerinde görülür.",
-      "kanallar": [
-        "Sektör maruziyeti: gümrük vergisi ihracatçı sektörün marjını doğrudan sıkıştırır; otomotiv, çelik ve tarım en sık hedef alınan kalemlerdir.",
-        "Para birimi: ticaret dengesinde beklenen değişim ilgili ülke kurunu yeniden fiyatlar.",
-        "Tedarik zinciri: ara mal akışı kesilirse maliyet üretici fiyatlarına yazılır ve etki üçüncü ülkelere yayılır.",
-        "Anlaşma yapısı: USMCA ya da gümrük birliği gibi çerçeveler, etkinin hangi kalemlerde ve hangi takvimde doğacağını belirler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
-      "foto_atif": "Huhu Uet · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Asgari Ücret Tespit Komisyonunun yapısı değişecek mi? Bakan Işıkhan'dan önemli açıklama",
-      "baslik_kaynak": "Asgari Ücret Tespit Komisyonunun yapısı değişecek mi? Bakan Işıkhan'dan önemli açıklama",
-      "ozet": "Asgari ücret görüşmelerinde süreç devam ederken, Asgari Ücret Tespit Komisyonunun yapısı da gündeme geldi. Bakan Işıkhan, komisyonun bu hafta toplanacağını açıklarken, mevcut yapının değerlendirilmesi için ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını belirtti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/ekonomi-haberleri/asgari-ucret-tespit-komisyonunun-yapisi-degisecek-mi-bakan-isikhan-dan-onemli-aciklama-82160",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
-      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Yeni tarife artışları gelecek yılın enflasyon görünümünü nasıl etkiler?",
-      "baslik_kaynak": "Yeni tarife artışları gelecek yılın enflasyon görünümünü nasıl etkiler?",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/economy-news/yeni-tarife-artslar-gelecek-yln-enflasyon-gorunumunu-nasl-etkiler-4201514",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Enflasyon",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
-      "kanallar": [
-        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
-        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
-        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
-        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-8-9782cbcb.jpg",
-      "foto_atif": "Basile Morin · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Avro Bölgesi tahvil getirileri, ECB faiz artışı beklentileriyle yükseldi",
-      "baslik_kaynak": "Avro Bölgesi tahvil getirileri, ECB faiz artışı beklentileriyle yükseldi",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/eurozone-tahvil-getirileri-ecb-faiz-arts-beklentileriyle-yukseldi-4201368",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Para politikası",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
-      "kanallar": [
-        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
-        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
-        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
-        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Portekiz Merkez Bankası 2026 büyüme tahminini %2,4’e yükseltti",
-      "baslik_kaynak": "Portekiz Merkez Bankası 2026 büyüme tahminini %2,4’e yükseltti",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/economy-news/portekiz-merkez-bankas-2026-buyume-tahminini-24e-yukseltti-93CH-4201286",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Para politikası",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
-      "kanallar": [
-        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
-        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
-        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
-        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "SEC, NMS Yönetmeliği 611 ve 610(e) sayılı Kuralları İptal Ediyor",
@@ -2577,7 +2568,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2587,8 +2578,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
+      "foto_atif": "Kidfly182 · CC BY 4.0"
     },
     {
       "baslik": "ESMA, CSD temerrüt yönetiminin güçlendirilmesi konusunda istişarede bulunuyor",

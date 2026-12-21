@@ -65,9 +65,9 @@
       "deger": "%4,14",
       "fark": "0 bp",
       "yon": "yatay",
-      "tarih": "2026-12-17",
+      "tarih": "2026-12-18",
       "birim": "%",
-      "gun": 2,
+      "gun": 1,
       "bayat": false
     },
     {
@@ -84,12 +84,12 @@
     {
       "kod": "DGS10",
       "ad": "ABD 10Y",
-      "deger": "%4,99",
-      "fark": "+9 bp",
-      "yon": "artis",
-      "tarih": "2026-12-17",
+      "deger": "%4,98",
+      "fark": "-1 bp",
+      "yon": "azalis",
+      "tarih": "2026-12-18",
       "birim": "%",
-      "gun": 2,
+      "gun": 1,
       "bayat": false
     },
     {
@@ -155,9 +155,9 @@
           "deger": "%4,14",
           "fark": "0 bp",
           "yon": "yatay",
-          "tarih": "2026-12-17",
+          "tarih": "2026-12-18",
           "birim": "%",
-          "gun": 2,
+          "gun": 1,
           "bayat": false
         },
         {
@@ -174,12 +174,12 @@
         {
           "kod": "DGS10",
           "ad": "ABD 10 yıllık",
-          "deger": "%4,99",
-          "fark": "+9 bp",
-          "yon": "artis",
-          "tarih": "2026-12-17",
+          "deger": "%4,98",
+          "fark": "-1 bp",
+          "yon": "azalis",
+          "tarih": "2026-12-18",
           "birim": "%",
-          "gun": 2,
+          "gun": 1,
           "bayat": false
         },
         {
