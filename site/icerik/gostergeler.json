@@ -79,18 +79,6 @@
       "birim": "puan",
       "gun": 1,
       "bayat": false
-    },
-    {
-      "kod": "DTWEXBGS",
-      "ad": "DXY",
-      "deger": "125,16",
-      "fark": "-%0,03",
-      "yon": "azalis",
-      "tarih": "2026-12-11",
-      "birim": "endeks",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "Fed bu endeksi haftalık yayımlıyor"
     }
   ],
   "gruplar": [
@@ -152,18 +140,6 @@
     {
       "baslik": "Risk ve kur",
       "kalemler": [
-        {
-          "kod": "DTWEXBGS",
-          "ad": "Dolar endeksi",
-          "deger": "125,16",
-          "fark": "-%0,03",
-          "yon": "azalis",
-          "tarih": "2026-12-11",
-          "birim": "endeks",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "Fed bu endeksi haftalık yayımlıyor"
-        },
         {
           "kod": "ECB_EURUSD",
           "ad": "EUR/USD",
