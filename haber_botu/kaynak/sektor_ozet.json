@@ -1442,7 +1442,7 @@
     "eksik: hasilat"
    ],
    [
-    "SNGYO",
+    "TSGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
@@ -1558,12 +1558,12 @@
    "RGYAS",
    "RYGYO",
    "SEGYO",
+   "SNGYO",
    "SRVGY",
    "SURGY",
    "SVGYO",
    "TEHOL",
    "TRGYO",
-   "TSGYO",
    "VKGYO",
    "VRGYO",
    "YGGYO",
@@ -2707,7 +2707,7 @@
    ],
    [
     "LYDHO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+    "eksik: stoklar"
    ],
    [
     "MARMR",
@@ -2730,15 +2730,15 @@
     "kaynakta sayfa yok: HTTP 404"
    ],
    [
-    "EKIM",
-    "kaynakta sayfa yok: HTTP 404"
-   ],
-   [
-    "EMKEL",
+    "EGPRO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
-    "SANEL",
+    "EKIM",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "PSDTC",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
@@ -2897,8 +2897,8 @@
    "DOGUB",
    "DOHOL",
    "EGGUB",
-   "EGPRO",
    "EKOS",
+   "EMKEL",
    "ENKAI",
    "EPLAS",
    "ERBOS",
@@ -2948,11 +2948,11 @@
    "PNLSN",
    "PRKAB",
    "PRZMA",
-   "PSDTC",
    "QUAGR",
    "RALYH",
    "RYSAS",
    "SAMAT",
+   "SANEL",
    "SARAE",
    "SAYAS",
    "SDTTR",
@@ -2998,13 +2998,13 @@
  "Sağlık": {
   "sektor": "Sağlık",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 14,
+  "sirket_sayisi": 15,
   "medyan": {
-   "brut_marj": 34.539395525501284,
-   "net_marj": 3.5187824388464612,
-   "roe": 0.8894804242122731,
-   "cari_oran": 1.902095606707748,
-   "borc_ozkaynak": 0.003270239648495892
+   "brut_marj": 32.84837861524978,
+   "net_marj": 2.116213847502191,
+   "roe": 0.8751721638274738,
+   "cari_oran": 1.4516374499746352,
+   "borc_ozkaynak": 0.026145331983300275
   },
   "sirket": {
    "ANGEN": {
@@ -3104,14 +3104,16 @@
     "roe": -0.8054322108060804,
     "cari_oran": 9.860782715042804,
     "borc_ozkaynak": -0.4400868635140829
+   },
+   "TRILC": {
+    "brut_marj": 20.974727723813128,
+    "net_marj": -95.1768218325554,
+    "roe": -47.35146443514645,
+    "cari_oran": 0.8004818551422979,
+    "borc_ozkaynak": 0.8019525801952581
    }
   },
-  "atlanan": [
-   [
-    "TRILC",
-    "eksik: hasilat, net_kar, aktif_toplami"
-   ]
-  ],
+  "atlanan": [],
   "ana_donem": "2026-09-30",
   "bitis": {
    "ANGEN": "2026-09-30",
@@ -3127,7 +3129,8 @@
    "MPARK": "2026-09-30",
    "ONCSM": "2026-09-30",
    "SELEC": "2026-09-30",
-   "SEYKM": "2026-09-30"
+   "SEYKM": "2026-09-30",
+   "TRILC": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -3145,11 +3148,12 @@
    "RTALB",
    "SELEC",
    "SEYKM",
-   "TNZTP"
+   "TNZTP",
+   "TRILC"
   ],
   "mali": {},
   "donem_gruplari": {},
-  "tazelendi": "2026-12-04T01:26:25+00:00"
+  "tazelendi": "2026-12-21T08:32:21+00:00"
  },
  "Temel malzeme": {
   "sektor": "Temel malzeme",

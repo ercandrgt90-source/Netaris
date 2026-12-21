@@ -3,111 +3,6 @@
  "sinir": 80,
  "kayitlar": [
   {
-   "kod": "MARTI",
-   "unvan": "MARTI OTEL İŞLETMELERİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 137, 300",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %3,0 düşmesi brüt kârın %63,9 gerilemesine eşlik eder; brüt kâr marjının %8,9 seviyesinde kalması, gelir azalımının kâr üzerindeki etkisini artırarak faaliyet ve net kârların sırasıyla -%300 ve -%213,8 oranında bozulmasına yol açtı. Özkaynakların %35,4 artması aktif toplamının %33,2 yükselmesiyle paralel seyretse de, net borçta sadece %0,4 azalma ve cari oranın 0,12'ye gerilemesi likiditeyi sınırlı tutarak borç/özkaynak oranının %0,28 (sektör medyanı %0,19) üzerine çıkmasına neden oldu. Faaliyet nakit akışının negatiften pozitif (+%137) dönüşü, yatırım harcamasının sabit kalmasıyla birlikte özkaynak kârlılığının -%0,6 (sektör medyanı %0,5) seviyesinde kalmasına rağmen, kârlılık ve ",
-   "an": "2026-11-02T16:23:44+00:00",
-   "yakin": {
-    "137": [
-     63.9,
-     213.8,
-     42.0
-    ],
-    "300": [
-     213.8,
-     63.9,
-     42.0
-    ]
-   }
-  },
-  {
-   "kod": "PATEK",
-   "unvan": "PASİFİK TEKNOLOJİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "cop cikti: model dusunme kanali sizmis: 'analysis'",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "analysis: we need to produce 3 sentences max, Turkish, describing relationships between items based sentences about movement: which item moves together etc. Use given numbers only, no new numbers. no judgement words. Provide analysis channel then final.<|end|><|start|>assistantfinal:\n\n- Hasıltı decline %20,5 while net profit loss (-%200, F F FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF...??? )??? Sorry.<|end|><|start|>assistantanalysis: we need to obey rules:  max 3 sentences, no judgement words like good etc. Must use given numbers only, no new numbers or percentages beyond given. Must describe relationships between items: which item moves together, one rises while other falls etc. So we can say: Hasıla",
-   "an": "2026-11-02T16:23:56+00:00",
-   "yakin": {}
-  },
-  {
-   "kod": "BASGZ",
-   "unvan": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 140.9",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %10,9 artması net kârın %63,1 yükselmesine paralel olarak özkaynak ve aktif toplamının da sırasıyla %42,5 ve %36,5 artmasına yol açtı; bu büyüme net borcun -%140,9 (-2,24 bn TL) seviyesine gerilemesiyle birlikte özkaynak-özkaynak oranının negatifleşmesine (-0,06) neden oldu. Net kâr marjı %10,0 seviyesinde sektör medyanının (%11,3) altında kalırken, özkaynak kârlılığı %3,3 ile medyanın (%0,8) çok üzerindedir; bu durum kâr artışının özkaynak verimliliğini artırdığını gösterir. Faaliyet nakit akışının -1,32 bn TL'ye düşmesi ve cari oranın 0,28 (medyan 0,92) olması, artan kâr ve varlıkların likiditeye dönüşümünün sınırlı kaldığını ve kısa vadeli likidite baskısının sürdüğünü ortaya ko",
-   "an": "2026-11-02T16:24:07+00:00",
-   "yakin": {
-    "140.9": [
-     66.28,
-     63.1,
-     58.0
-    ]
-   }
-  },
-  {
-   "kod": "ANELE",
-   "unvan": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 200, 307.5, 1944",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %86,3 düşmesi brüt kârın da %42,4 seviyesinde kalmasına rağmen negatif bir değere kaymasına yol açtı; bu düşüşle birlikte faaliyet ve FAVÖK kârları da artan zararlarla (faaliyet kârı -%307,5, FAVÖK -%200) genişledi. Net kârın -%1944 artışı özkaynakların %71,7 azalmasıyla paralel seyrederek özkaynak kârlılığının -%238,7'ye gerilemesine neden oldu; aynı zamanda aktif toplamındaki %20,1 azalma net borcun %98,7 düşmesiyle birlikte cari oranı 1,06'ya, borç/özkaynak oranını ise sektör medyanının altında %0,03 seviyesine çekti. Faaliyet nakit akışının -%141,3 gerilemesi ise zararların artması ve likidite sıkışıklığının artmasıyla birlikte, yatırım harcamasının sabit kalmasına rağmen şirke",
-   "an": "2026-11-02T16:24:30+00:00",
-   "yakin": {
-    "200": [
-     238.7,
-     141.3,
-     98.7
-    ],
-    "307.5": [
-     238.7,
-     141.3,
-     98.7
-    ],
-    "1944": [
-     2026.0,
-     606.5,
-     238.7
-    ]
-   }
-  },
-  {
-   "kod": "BURCE",
-   "unvan": "BURÇELİK BURSA ÇELİK DÖKÜM SANAYİİ A.Ş.",
-   "donem": "2026 1. çeyrek",
-   "neden": "girdide olmayan sayi: 100",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %23,0 artması brüt kârın %2781,7 yükselmesine yol açtı; brüt kâr marjının %8,9 seviyesinde kalması ise faaliyet ve net kârların negatif kalmasını engelleyemedi, bu yüzden faaliyet kârı ve net kâr her ikisi de önceki döneme göre iyileşse de hâlâ zarar gösterdi. Özkaynakların %17,2 artması aktif toplamının %41,6 yükselmesiyle paralel seyredirken, net borcun %13 807,3 artması özkaynak/borç oranının %0,17'ye düşmesine rağmen cari oranın 0,99'a gerilemesine neden oldu. Faaliyet nakit akışının -%100 artması (-0,08 milyar TL) yatırım harcamasındaki -%62,5 değişimle (0,00 milyar TL) birlikte, şirketin likidite pozisyonunun daraldığını gösteriyor.",
-   "an": "2026-11-02T16:25:19+00:00",
-   "yakin": {
-    "100": [
-     62.5,
-     41.6,
-     23.0
-    ]
-   }
-  },
-  {
-   "kod": "SANKO",
-   "unvan": "SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "girdide olmayan sayi: 433.3",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %184,1 artması brüt kârın %156,7 yükselmesine yol açmış, ancak brüt kâr marjının %2,5 seviyesinde kalması sektör medyanının %24,3'ünden çok daha düşük olduğu için faaliyet ve net kârda negatif değerler artmış; net kâr %433,3 düşerken faaliyet nakit akışı %79,2 azalmış. Özkaynak %22,2 artarak 2,69 milyar TL'ye yükselmiş, bu da cari oranın %1,54'e (sektör medyanı 1,26) çıkmasını ve borç/özkaynak oranının –%0,04 (sektör medyanı %0,06) negatif seyretmesini sağlamış. Net borcun –0,10 milyar TL'ye (önceki –0,26 milyar TL) gerilemesi, artan özkaynak ve azalan borç yapısının nakit pozisyonunu iyileştirdiğini, fakat aynı zamanda faaliyet nakit akışının ve yatırım harcamasının düşmesiyle lik",
-   "an": "2026-11-03T14:29:20+00:00",
-   "yakin": {
-    "433.3": [
-     184.1,
-     156.7,
-     79.2
-    ]
-   }
-  },
-  {
    "kod": "VESBE",
    "unvan": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
    "donem": "2026 3. çeyrek",
@@ -1143,6 +1038,66 @@
    "model": "@cf/openai/gpt-oss-120b",
    "ham": "Özkaynak ve aktif toplamı her ikisi de önceki döneme göre sırasıyla %16,7 ve %13,8 azalarak 0,08 milyar TL'ye geriledi; bu düşüş, net borcun -0,08 milyar TL'ye (önceki dönemde -0,05 milyar TL) artmasıyla birlikte şirketin likidite pozisyonunun güçlendiğini gösteriyor. Cari oran 15,46'dan 25,17'ye gerilerken (sektör medyanı 2,56) borç/özkaynak oranı -1,01'e (önceki -0,57, sektör medyanı -0,01) yükseldi; bu, kısa vadeli varlıkların azalmasıyla likidite baskısının artmasına ve özkaynakların daha fazla negatif borçla finanse edilmesine işaret ediyor.",
    "an": "2026-12-21T02:22:12+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "TRGYO",
+   "unvan": "TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T07:05:56+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ONRYT",
+   "unvan": "ONUR YÜKSEK TEKNOLOJİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T07:26:37+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "SISE",
+   "unvan": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T07:47:18+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "VBTYZ",
+   "unvan": "VBT YAZILIM A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T08:33:06+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "BULGS",
+   "unvan": "BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T08:53:47+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "GRNYO",
+   "unvan": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "cloudflare HTTP 429",
+   "model": "",
+   "ham": "",
+   "an": "2026-12-21T09:14:29+00:00",
    "yakin": {}
   }
  ]

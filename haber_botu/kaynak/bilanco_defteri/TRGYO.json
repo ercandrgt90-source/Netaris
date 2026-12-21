@@ -1,6 +1,6 @@
 {
  "kod": "TRGYO",
- "cekildi": "2026-12-21T01:35:29Z",
+ "cekildi": "2026-12-21T07:51:03Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -26,9 +26,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -95,33 +92,6 @@
    "Shareholders' Equity": 130571000000.0,
    "Total Liabilities & Equity": 156880000000.0,
    "Net Cash (Debt)": 14538000000.0
-  },
-  "nakit": {
-   "Net Income": 3720000000.0,
-   "Depreciation & Amortization": 45760000.0,
-   "Operating Cash Flow": 1633000000.0
-  },
-  "nakit_onceki": {
-   "Net Income": 3056000000.0,
-   "Depreciation & Amortization": 1790000.0,
-   "Operating Cash Flow": -370240000.0,
-   "Cash Interest Paid": 423790000.0
-  },
-  "nakit_g1": {
-   "Net Income": 4351000000.0,
-   "Depreciation & Amortization": 35440000.0,
-   "Operating Cash Flow": 311790000.0,
-   "Cash Interest Paid": 591310000.0
-  },
-  "nakit_g2": {
-   "Net Income": 1627000000.0,
-   "Depreciation & Amortization": 31020000.0,
-   "Operating Cash Flow": 9218000000.0
-  },
-  "nakit_g3": {
-   "Net Income": 1029000000.0,
-   "Depreciation & Amortization": 81980000.0,
-   "Operating Cash Flow": 1839000000.0
   }
  }
 }
