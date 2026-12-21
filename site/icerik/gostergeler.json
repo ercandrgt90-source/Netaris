@@ -1,27 +1,27 @@
 {
-  "guncelleme": "2026-12-18",
+  "guncelleme": "2026-12-21",
   "kaynak": "FRED (St. Louis Fed)",
   "kalemler": [
     {
       "kod": "TCMB_USDTRY",
       "ad": "USD/TRY",
-      "deger": "51,32",
-      "fark": "+%0,04",
+      "deger": "51,44",
+      "fark": "+%0,23",
       "yon": "artis",
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-21",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
       "kod": "TCMB_EURTRY",
       "ad": "EUR/TRY",
-      "deger": "55,03",
-      "fark": "+%0,31",
-      "yon": "artis",
-      "tarih": "2026-12-18",
+      "deger": "55,00",
+      "fark": "-%0,06",
+      "yon": "azalis",
+      "tarih": "2026-12-21",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
@@ -34,6 +34,30 @@
       "birim": "USD",
       "gun": 1,
       "bayat": false
+    },
+    {
+      "kod": "DCOILBRENTEU",
+      "ad": "BRENT",
+      "deger": "83,33",
+      "fark": "-%1,13",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
+      "birim": "USD/varil",
+      "gun": 4,
+      "bayat": true,
+      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+    },
+    {
+      "kod": "DCOILWTICO",
+      "ad": "WTI",
+      "deger": "77,73",
+      "fark": "-%1,84",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
+      "birim": "USD/varil",
+      "gun": 4,
+      "bayat": true,
+      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
     },
     {
       "kod": "DGS2",
@@ -71,6 +95,35 @@
     }
   ],
   "gruplar": [
+    {
+      "baslik": "Emtia",
+      "kalemler": [
+        {
+          "kod": "DCOILBRENTEU",
+          "ad": "Brent",
+          "deger": "83,33",
+          "fark": "-%1,13",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
+          "birim": "USD/varil",
+          "gun": 4,
+          "bayat": true,
+          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+        },
+        {
+          "kod": "DCOILWTICO",
+          "ad": "WTI",
+          "deger": "77,73",
+          "fark": "-%1,84",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
+          "birim": "USD/varil",
+          "gun": 4,
+          "bayat": true,
+          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+        }
+      ]
+    },
     {
       "baslik": "Faiz",
       "kalemler": [
