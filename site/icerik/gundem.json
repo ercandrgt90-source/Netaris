@@ -335,6 +335,27 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
+      "baslik": "İran'ın başkenti yakınlarında pazar günü meydana gelen patlama güvenlik kaynaklıydı; hayatını kaybeden iki kişi özel bir bilim şirketi için çalışıyordu - İran devlet medyası tarafından aktarılan yerel vali açıklaması",
+      "baslik_kaynak": "Sunday's explosion near Iran's capital was security-related, the two people killed worked for a private science-based firm- local governor cited by Iranian state media",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9903511/Sundays-explosion-near-Irans-capital-was-security-related-the-two-people-killed-worked-for-a-private-science-based-firm--local-governor-cited-by-Iranian-state-media.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-9-c71a9b17.jpg",
+      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
+    },
+    {
       "baslik": "ABD, Çin adına hareket eden kişilerin vizelerini iptal ediyor",
       "baslik_kaynak": "US revokes visas for those acting on behalf of China.",
       "ozet": "",
@@ -377,7 +398,7 @@
       "foto_atif": "Rodhullandemu · CC BY-SA 4.0"
     },
     {
-      "baslik": "ABD kuvvetleri Irak'ta pazartesi günü saldırı düzenledi - Axios",
+      "baslik": "ABD kuvvetleri Irak'taki saldırıyı pazartesi günü gerçekleştirdi - Axios",
       "baslik_kaynak": "US forces conducted the strike in Iraq on Monday - Axios.",
       "ozet": "",
       "cevrildi": true,
@@ -419,7 +440,7 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
-      "baslik": "JPMorgan, blokzincir ödeme sistemini Japon bankalarına açacak - Nikkei. $JPM",
+      "baslik": "JPMorgan, Japon bankalarına blokzincir ödeme sistemi açacak - Nikkei. $JPM",
       "baslik_kaynak": "JPMorgan to open blockchain payment system to Japanese banks - Nikkei. $JPM",
       "ozet": "",
       "cevrildi": true,
@@ -529,7 +550,7 @@
       "foto_atif": "Myotus · CC BY-SA 4.0"
     },
     {
-      "baslik": "İsrail Başbakanı Eisenkot: İran'ın nükleer silah edinmesini engellemek için her şeyi yapacağız",
+      "baslik": "İsrail Başbakanı Eisenkot: İran'ın nükleer silah edinmesini engellemek için elimizden geleni yapacağız",
       "baslik_kaynak": "Israel's PM Eisenkot: Will do all to stop Iran obtaining nuclear arms",
       "ozet": "",
       "cevrildi": true,
@@ -1628,28 +1649,7 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
-      "baslik": "TBS'nin haberine göre Japonya, bu yılki ek bütçeyle birlikte gelecek mali yıl için 150 trilyon yenin üzerinde bir bütçe planlıyor",
-      "baslik_kaynak": "Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-7-c3df51bc.jpg",
-      "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Arch Network, Arch'in değerini 200 milyon dolar olarak belirleyen anlaşmayla kripto niceliksel ticaret şirketi Velox'u 35 milyon dolara satın aldı",
+      "baslik": "Arch Network, Arch'in değerini 200 milyon dolar olarak belirleyen anlaşmayla kripto kantitatif ticaret şirketi Velox'u 35 milyon dolara satın aldı",
       "baslik_kaynak": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
       "ozet": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
       "cevrildi": true,
