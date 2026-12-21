@@ -1,13 +1,13 @@
 ---
 slug: emkel-2026-2-ceyrek
 baslik: EMEK ELEKTRİK ENDÜSTRİSİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %57,3 artması brüt kârı %99,8 yükselterek brüt kâr marjının %36,0 seviyesine, sektör medyanının %20,8'inin çok üzerine çıkmasını sağladı; aynı artış FAVÖK'ün %3938,7 yükselmesine yol açarken, faaliyet kârı negatiften pozitif 0,09 milyar TL'ye geçti.…
+ozet: Hasılat %57,3 artarken brüt kâr %99,8 yükselmiş ve brüt kâr marjı %28,3'ten %36,0'a çıkmıştır; bu artış net kârın –%43,7'ye gerilemesi ve özkaynak kârlılığının –%14,6'ya düşmesiyle birlikte, faaliyet kârının negatiften pozitif (+%? not given) dönüşmesiyle çelişir.…
 sirket: EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.
 kod: EMKEL
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-10-31
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,3 artması brüt kârı %99,8 yükselterek brüt kâr marjının %36,0 seviyesine, sektör medyanının %20,8'inin çok üzerine çıkmasını sağladı; aynı artış FAVÖK'ün %3938,7 yükselmesine yol açarken, faaliyet kârı negatiften pozitif 0,09 milyar TL'ye geçti. Net kâr ise önceki dönemde 0,15 milyar TL pozitif iken, artan faaliyet giderleri ve yüksek vergi/finansman maliyetleri nedeniyle -0,14 milyar TL'ye geriledi ve net kâr marjı -%43,7 olarak sektör medyanının %1,3'ünden çok daha düşük kaldı. Aktif toplamındaki %14,2 artış ve özkaynakların %6,1 yükselmesi net borcun %13,9 artmasına rağmen cari oranı 1,32 (sektör medyanı aynı) ve borç/özkaynak oranını %0,48 (sektör medyanı %0,17) seviyelerinde tutarak likiditeyi korudu.
+Hasılat %57,3 artarken brüt kâr %99,8 yükselmiş ve brüt kâr marjı %28,3'ten %36,0'a çıkmıştır; bu artış net kârın –%43,7'ye gerilemesi ve özkaynak kârlılığının –%14,6'ya düşmesiyle birlikte, faaliyet kârının negatiften pozitif (+%? not given) dönüşmesiyle çelişir. Aktif toplamı %14,2 artış göstermiş, özkaynak %6,1 yükselmiş ve cari oran 1,44'ten 1,32'ye gerilemişken, net borç %13,9 artmış ve borç/özkaynak oranı 0,45'ten 0,48'e yükselmiştir; bu durum varlık büyümesinin finansal yükümlülüklerdeki artışla paralel olduğunu gösterir. Yatırım harcaması %96,4 azalarak 0,01 milyar TL'ye düşmüş, bu da faaliyet nakit akışı ve FAVÖK'ün önceki dönemle karşılaştırılamaz olmasıyla birlikte, işletmenin kısa vadeli nakit kullanımında belirgin bir daralma olduğunu ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -26,12 +26,13 @@ Hasılatın %57,3 artması brüt kârı %99,8 yükselterek brüt kâr marjının
 | --- | ---: |
 | Hasılat | %57,3 |
 | Brüt kâr | %99,8 |
-| FAVÖK | %1880,2 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %6,1 |
 | Aktif toplamı | %14,2 |
 | Ticari alacaklar | %80,3 |
 | Stoklar | %26,1 |
 | Net borç | %13,9 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | -%96,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -76,15 +77,15 @@ Hasılatın %57,3 artması brüt kârı %99,8 yükselterek brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 4 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %36,0 | %22,8 |
-| Net kâr marjı | -%43,7 | -%32,0 |
-| Özkaynak kârlılığı | -%14,6 | -%3,9 |
-| Cari oran | 1,32 | 1,29 |
-| Borç / özkaynak | 0,48 | 0,31 |
+| Brüt kâr marjı | %36,0 | -%25,4 |
+| Net kâr marjı | -%43,7 | -%135,2 |
+| Özkaynak kârlılığı | -%14,6 | -%22,9 |
+| Cari oran | 1,32 | 0,97 |
+| Borç / özkaynak | 0,48 | 0,36 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,10 +95,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **m
 
 - Hasılat reel olarak %57,3 arttı.
 - Brüt marj 7,6 puan genişledi (%28,3 → %36,0).
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%14,6; sektör medyanı -%3,9.
+- Özkaynak kârlılığı -%14,6; sektör medyanı -%22,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

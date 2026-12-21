@@ -1,13 +1,13 @@
 ---
 slug: iskpl-2026-3-ceyrek
 baslik: IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %27,8 seviyesinde sektör medyanının %23,0 üzeri olması, satış büyümesinin kârlılığı artırdığını gösteriyor.…
+ozet: Hasılatın %38,3 artmasıyla birlikte brüt kâr %45,4, faaliyet kârı %404,1 ve FAVÖK %166,1 yükselmiş; bu yükselişler brüt kâr marjının %26,5'ten %27,8'e çıkmasıyla sektör medyanı %22,4'ün üzerinde kalmasını desteklemiş.…
 sirket: IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.
 kod: ISKPL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-17
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,24 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %27,8 seviyesinde sektör medyanının %23,0 üzeri olması, satış büyümesinin kârlılığı artırdığını gösteriyor. Brüt kârdan kaynaklanan faaliyet kârı %554 artarak FAVÖK %126,8 yükselmesine yol açtı, ancak faaliyet nakit akışı %44,4 azaldığı için net kâr sadece %2,6 düşüşle %0,04 milyar TL kaldı. Özkaynak %45,1 artarken borç %55,5 yükseldi, bu da borç/özkaynak oranının %0,62'ye (sektör medyanı %0,16'nın üzerinde) çıkmasına ve cari oranın %1,05 (sektör medyanı 1,43 altında) seyretmesine neden oldu.
+Hasılatın %38,3 artmasıyla birlikte brüt kâr %45,4, faaliyet kârı %404,1 ve FAVÖK %166,1 yükselmiş; bu yükselişler brüt kâr marjının %26,5'ten %27,8'e çıkmasıyla sektör medyanı %22,4'ün üzerinde kalmasını desteklemiş. Özkaynak ve aktif toplamının sırasıyla %45,1 ve %51,3 artması net borcun %55,5 yükselmesine yol açarken, cari oran %1,17'den 1,05'e düşmüş ve borç/özkaynak oranı %0,58'den %0,62'ye çıkmıştır; her iki likidite göstergesi de sektör medyanı (1,37 ve 0,20) altında seyretmektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %79,5 |
-| Brüt kâr | %88,7 |
-| Faaliyet kârı | %554,0 |
-| FAVÖK | %126,8 |
-| Net kâr | -%2,6 |
+| Hasılat | %38,3 |
+| Brüt kâr | %45,4 |
+| Faaliyet kârı | %404,1 |
+| FAVÖK | %166,1 |
+| Net kâr | -%24,9 |
 | Özkaynak | %45,1 |
 | Aktif toplamı | %51,3 |
 | Ticari alacaklar | %71,0 |
 | Stoklar | %24,8 |
 | Net borç | %55,5 |
-| Faaliyet nakit akışı | -%44,4 |
-| Yatırım harcaması | %81,8 |
+| Faaliyet nakit akışı | -%56,0 |
+| Yatırım harcaması | %95,6 |
+| Finansman gideri | -%68,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -46,7 +47,7 @@ Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yans
 | Hasılat | 1,01 milyar TL |
 | Brüt kâr | 0,28 milyar TL |
 | Faaliyet kârı | 0,19 milyar TL |
-| FAVÖK | 0,28 milyar TL |
+| FAVÖK | 0,23 milyar TL |
 | Net kâr | 0,04 milyar TL |
 | Özkaynak | 3,60 milyar TL |
 | Aktif toplamı | 6,64 milyar TL |
@@ -56,6 +57,7 @@ Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yans
 | Faaliyet nakit akışı | 0,08 milyar TL |
 | Yatırım harcaması | 0,12 milyar TL |
 | Serbest nakit akışı | -0,04 milyar TL |
+| Finansman gideri | 0,01 milyar TL |
 
 ## Son dört dönem
 
@@ -64,7 +66,7 @@ Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yans
 | Hasılat | 1,01 | 1,05 | 0,84 | 0,76 |
 | Brüt kâr | 0,28 | 0,37 | 0,20 | 0,27 |
 | Faaliyet kârı | 0,19 | 0,22 | 0,07 | -0,02 |
-| FAVÖK | 0,28 | 0,32 | 0,17 | 0,07 |
+| FAVÖK | 0,23 | 0,27 | 0,11 | 0,06 |
 | Net kâr | 0,04 | 0,12 | 0,15 | 0,02 |
 | Özkaynak | 3,60 | 3,42 | 3,13 | 2,85 |
 | Aktif toplamı | 6,64 | 6,32 | 5,55 | 5,07 |
@@ -74,21 +76,21 @@ Hasılatın %79,5 artması brüt kârın %88,7 yükselmesine paralel olarak yans
 | Faaliyet nakit akışı | 0,08 | 0,06 | -0,06 | 0,08 |
 | Yatırım harcaması | 0,12 | 0,06 | 0,06 | 0,06 |
 | Serbest nakit akışı | -0,04 | 0,00 | -0,11 | 0,02 |
-| Finansman gideri | — | 0,04 | 0,03 | — |
+| Finansman gideri | 0,01 | 0,04 | 0,03 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %27,8 | %23,0 |
-| Net kâr marjı | %3,6 | -%0,1 |
-| Özkaynak kârlılığı | %1,0 | %0,0 |
-| Cari oran | 1,05 | 1,43 |
-| Borç / özkaynak | 0,62 | 0,16 |
+| Brüt kâr marjı | %27,8 | %22,4 |
+| Net kâr marjı | %3,6 | -%0,4 |
+| Özkaynak kârlılığı | %1,0 | -%0,1 |
+| Cari oran | 1,05 | 1,37 |
+| Borç / özkaynak | 0,62 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,11 +98,12 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %79,5 arttı.
+- Hasılat reel olarak %38,3 arttı.
 - Faaliyet nakit akışı net kârın 2,15 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**
 
+- Net kâr reel olarak -%24,9 geriledi.
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

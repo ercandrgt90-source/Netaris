@@ -1,6 +1,6 @@
 {
  "kod": "NATEN",
- "cekildi": "2026-12-02T02:03:11Z",
+ "cekildi": "2026-12-21T01:42:53Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -14,14 +14,14 @@
    "Net Income": -320130000.0,
    "Net Cash (Debt)": -10336000000.0,
    "Operating Cash Flow": 1015000000.0,
-   "Capital Expenditures": -93650000.0
+   "Capital Expenditures": -87980000.0
   },
   "gelir_onceki": {
    "Revenue": 551290000.0,
    "Net Income": -133820000.0,
    "Net Cash (Debt)": -4142000000.0,
    "Operating Cash Flow": -575440000.0,
-   "Capital Expenditures": -12670000.0
+   "Capital Expenditures": -7420000.0
   },
   "_donem": {
    "gelir": [
@@ -135,14 +135,14 @@
    "Net Income": -296550000.0,
    "Depreciation & Amortization": 509780000.0,
    "Operating Cash Flow": 1015000000.0,
-   "Capital Expenditures": -93650000.0,
+   "Capital Expenditures": -87980000.0,
    "Cash Interest Paid": 625950000.0
   },
   "nakit_onceki": {
    "Net Income": -125410000.0,
    "Depreciation & Amortization": 186740000.0,
    "Operating Cash Flow": -575440000.0,
-   "Capital Expenditures": -12670000.0,
+   "Capital Expenditures": -7420000.0,
    "Cash Interest Paid": 144420000.0
   },
   "nakit_g1": {

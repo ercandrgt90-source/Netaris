@@ -1,13 +1,13 @@
 ---
 slug: kchol-2026-3-ceyrek
 baslik: KOÇ HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,3 artması brüt kârı %41,6 yükselterek brüt kâr marjının %20,2'ye (sektör medyanı %23,0 altında) gerilemesine yol açtı; brüt kârdaki bu artış faaliyet kârını %155,7 artırıp FAVÖK'ü %88,6 yükselterek net kârın %252,0 artmasına ve net kâr marjının %3,4 (sektör medyanı -%0,1) pozitif…
+ozet: Hasılatın %15,3 artması, brüt kârın %41,6 yükselmesiyle birlikte brüt kâr marjının %16,5'ten %20,2'ye çıkmasına yol açmış; bu artış, faaliyet kârının %155,7 ve net kârın %252,0 yükselmesiyle net kâr marjının %1,1'den %3,4'e ve özkaynak kârlılığının %1,0'dan %2,5'e yükselmesine paralel bir şekilde…
 sirket: KOÇ HOLDİNG A.Ş.
 kod: KCHOL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,3 artması brüt kârı %41,6 yükselterek brüt kâr marjının %20,2'ye (sektör medyanı %23,0 altında) gerilemesine yol açtı; brüt kârdaki bu artış faaliyet kârını %155,7 artırıp FAVÖK'ü %88,6 yükselterek net kârın %252,0 artmasına ve net kâr marjının %3,4 (sektör medyanı -%0,1) pozitif seviyeye gelmesine neden oldu. Net kâr ve özkaynak kârlılığının yükselmesi özkaynakların %34,2 artmasıyla desteklenirken, aktif toplamının %31,9 artması net borcun %35,5 yükselmesine ve cari oranın %0,93 (sektör medyanı 1,39) düşmesine yol açtı. Net borç artışı ve özkaynak artışı arasındaki fark, borç/özkaynak oranının %0,74 (sektör medyanı %0,16) seviyesinde kalmasına rağmen faaliyet nakit akışının %2043,6 artmasıyla likidite ihtiyacının karşılandığını gösteriyor.
+Hasılatın %15,3 artması, brüt kârın %41,6 yükselmesiyle birlikte brüt kâr marjının %16,5'ten %20,2'ye çıkmasına yol açmış; bu artış, faaliyet kârının %155,7 ve net kârın %252,0 yükselmesiyle net kâr marjının %1,1'den %3,4'e ve özkaynak kârlılığının %1,0'dan %2,5'e yükselmesine paralel bir şekilde gerçekleşmiştir. Aktif toplamının %31,9 artması net borcun %35,5 artmasına neden olurken, borç/özkaynak oranı %0,74 seviyesinde sabit kalmış ve cari oran %0,90'dan %0,93'e hafif yükselmiştir; bu oranlar sektör medyanı (1,37 ve %0,20) altında kalmaktadır. Yatırım harcaması %26,8 artarak 38,80 milyar TL'ye ulaşmış, bu da büyüyen faaliyet kârı ve nakit akışıyla desteklenmiş gibi görünmektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -34,7 +34,7 @@ Hasılatın %15,3 artması brüt kârı %41,6 yükselterek brüt kâr marjının
 | Ticari alacaklar | %34,3 |
 | Stoklar | %29,7 |
 | Net borç | %35,5 |
-| Faaliyet nakit akışı | %2043,6 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | %26,8 |
 | Finansman gideri | -%14,3 |
 
@@ -82,15 +82,15 @@ Hasılatın %15,3 artması brüt kârı %41,6 yükselterek brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %20,2 | %23,0 |
-| Net kâr marjı | %3,4 | -%0,1 |
-| Özkaynak kârlılığı | %2,5 | %0,0 |
-| Cari oran | 0,93 | 1,39 |
-| Borç / özkaynak | 0,74 | 0,16 |
+| Brüt kâr marjı | %20,2 | %22,4 |
+| Net kâr marjı | %3,4 | -%0,4 |
+| Özkaynak kârlılığı | %2,5 | -%0,1 |
+| Cari oran | 0,93 | 1,37 |
+| Borç / özkaynak | 0,74 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: izinv-2026-3-ceyrek
 baslik: İZ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %56,1 düşmesi brüt kârın %52,0 azalmasına paralel olarak yansırken, bu düşüş FAVÖK'te %81,9'luk daha büyük bir gerilemeye neden oldu; aynı zamanda net kâr marjının -%123,0 seviyesine gerilemesi, net kârın aynı -0,01 milyar TL seviyesinde kalmasına rağmen özkaynak kârlılığının -%3,8'e…
+ozet: Hasılatın %66,2 düşmesi, brüt kâr, faaliyet kârı, FAVÖK ve net kâr gibi kâr kalemlerinin önceki dönemle karşılaştırılamaz seviyelere gerilemesine paralel olarak gerçekleşti; aynı zamanda brüt kâr marjı %34,6'ya yükselerek sektör medyanının %22,4'ünün üzerinde kalırken, net kâr marjı –%123,0'a…
 sirket: İZ YATIRIM HOLDİNG A.Ş.
 kod: IZINV
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,20 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %56,1 düşmesi brüt kârın %52,0 azalmasına paralel olarak yansırken, bu düşüş FAVÖK'te %81,9'luk daha büyük bir gerilemeye neden oldu; aynı zamanda net kâr marjının -%123,0 seviyesine gerilemesi, net kârın aynı -0,01 milyar TL seviyesinde kalmasına rağmen özkaynak kârlılığının -%3,8'e düşmesinde etkili oldu. Özkaynakların %9,6 artması ve aktif toplamının %30,5 yükselmesi, cari oranın 2,42'ye (sektör medyanı 1,39) ve borç/özkaynak oranının 0,12'ye (sektör medyanı 0,16) gerilemesine rağmen net borcun 0,05 milyar TL'ye (önceki dönem -0,01 milyar TL) yükselmesiyle birlikte likidite pozisyonunun güçlenmesine işaret ediyor. Brüt kâr marjının %34,6 (sektör medyanı %23,0) olması, satışların azalmasına rağmen kârlılık potansiyelinin hâlâ sektöre göre daha yüksek bir seviyede olduğunu gösteriyor.
+Hasılatın %66,2 düşmesi, brüt kâr, faaliyet kârı, FAVÖK ve net kâr gibi kâr kalemlerinin önceki dönemle karşılaştırılamaz seviyelere gerilemesine paralel olarak gerçekleşti; aynı zamanda brüt kâr marjı %34,6'ya yükselerek sektör medyanının %22,4'ünün üzerinde kalırken, net kâr marjı –%123,0'a derinleşti ve özkaynak kârlılığı –%3,8'e geriledi. Özkaynak ve aktif toplamı sırasıyla %9,6 ve %30,5 artarken, net borç 0,05 milyar TL'ye yükseldi; bu artışlar, cari oranın 2,42'ye (önceki 39,61) ve borç/özkaynak oranının 0,12'ye (sektör medyanı 0,20) gerilemesiyle likidite ve finansal yapıdaki değişimlerin bir yansımasıdır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%56,1 |
-| Brüt kâr | -%52,0 |
-| FAVÖK | -%81,9 |
+| Hasılat | -%66,2 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %9,6 |
 | Aktif toplamı | %30,5 |
 | Ticari alacaklar | %136,8 |
 | Stoklar | %162,5 |
-| Finansman gideri | %79,2 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -49,7 +52,7 @@ Hasılatın %56,1 düşmesi brüt kârın %52,0 azalmasına paralel olarak yans�
 | Ticari alacaklar | 0,12 milyar TL |
 | Stoklar | 0,05 milyar TL |
 | Net borç | 0,05 milyar TL |
-| Faaliyet nakit akışı | 0,00 milyar TL |
+| Faaliyet nakit akışı | 0,01 milyar TL |
 | Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
@@ -66,24 +69,24 @@ Hasılatın %56,1 düşmesi brüt kârın %52,0 azalmasına paralel olarak yans�
 | Ticari alacaklar | 0,12 | 0,11 | 0,08 | 0,06 |
 | Stoklar | 0,05 | 0,05 | 0,05 | 0,05 |
 | Net borç | 0,05 | 0,05 | 0,05 | 0,02 |
-| Faaliyet nakit akışı | 0,00 | -0,01 | -0,04 | 0,01 |
-| Yatırım harcaması | — | — | 0,00 | 0,00 |
-| Serbest nakit akışı | — | — | -0,04 | 0,01 |
+| Faaliyet nakit akışı | 0,01 | 0,00 | -0,01 | -0,04 |
+| Yatırım harcaması | — | — | — | 0,00 |
+| Serbest nakit akışı | — | — | — | -0,04 |
 | Finansman gideri | 0,00 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %34,6 | %23,0 |
-| Net kâr marjı | -%123,0 | -%0,1 |
-| Özkaynak kârlılığı | -%3,8 | %0,0 |
-| Cari oran | 2,42 | 1,39 |
-| Borç / özkaynak | 0,12 | 0,16 |
+| Brüt kâr marjı | %34,6 | %22,4 |
+| Net kâr marjı | -%123,0 | -%0,4 |
+| Özkaynak kârlılığı | -%3,8 | -%0,1 |
+| Cari oran | 2,42 | 1,37 |
+| Borç / özkaynak | 0,12 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -91,12 +94,12 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Brüt marj 2,9 puan genişledi (%31,6 → %34,6).
+- Brüt marj 2,9 puan genişledi (%31,7 → %34,6).
 - Cari oran 2,42; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%56,1 geriledi.
+- Hasılat reel olarak -%66,2 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

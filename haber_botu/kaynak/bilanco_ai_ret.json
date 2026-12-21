@@ -3,79 +3,6 @@
  "sinir": 80,
  "kayitlar": [
   {
-   "kod": "BASGZ",
-   "unvan": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 140.9",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %10,9 artması net kârın %63,1 yükselmesine ve özkaynakların %42,5 artmasına paralel olarak, aktif toplamındaki %36,5 artışla birlikte şirketin büyüklüğü genişledi; bu büyüme net borcun -%140,9 (-2,24 bn TL) seviyesine derinleşmesiyle finansal kaldıraçta negatif bir hareketi yansıttı. Net kâr marjı %10,0 seviyesinde sektör medyanının %11,4 altında kalırken, özkaynak kârlılığı %3,3 ile medyanın %1,0 üzerindedir; bu durum kâr artışının özkaynak verimliliğini artırdığını, fakat satış gelirine oranla kârın daha düşük kalmasını gösterir. Cari oran 0,28 ve borç/özkaynak -0,06 değerleri, sektör medyanı 0,90 ve 0,12 iken, likidite ve borç yapısının şirketin negatif net borçlu konumundan kay",
-   "an": "2026-11-01T13:45:17+00:00"
-  },
-  {
-   "kod": "ESEN",
-   "unvan": "ESENBOĞA ELEKTRİK ÜRETİM A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "cop cikti: model dusunme kanali sizmis: 'analysis'",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "analysis: need to produce final answer with up. 3 sentences max, Turkish, describing relationships between items based liquidity/liability/li profitability profitability ratios etc. Use given numbers only. no new numbers. no evaluation words. Must avoid prohibited words like \" iyi etc. Also no predictions etc. Provide relationship: revenue down while assets up etc. 3 sentences max. Let's craft.<|end|><|start|>assistantfinal: ESEN's revenue decreased %13,0 while total assets grew %58, net debt ratio ( Bor Bor / özkay kaynak) rose from 012 to  current 0,23, indicating higher leverage despite asset expansion; simultaneously net profit margin worsened to -%147, equity return remained negative (-",
-   "an": "2026-11-01T13:48:40+00:00"
-  },
-  {
-   "kod": "ANELE",
-   "unvan": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 162.5",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %86,3 düşmesi brüt kârın %42,4 gibi yüksek bir marjda kalmasına rağmen brüt kâr tutarının %162,5 artmasına (-0,08 bn'dan 0,13 bn'a) yol açtı; bu artış aynı zamanda faaliyet ve FAVÖK kayıplarının (-0,13 bn'dan -0,40 bn ve -0,39 bn'a) büyümesine, net kârın ise -0,09 bn'dan -1,84 bn'a sıçramasına neden oldu. Özkaynakların %71,7 azalması (2,73 bn'dan 0,77 bn'a) ve aktif toplamının %20,1 düşmesi (12,65 bn'dan 10,11 bn'a) net borcun %98,7 azalması (2,00 bn'dan 0,03 bn'a) ile birlikte cari oranı 1,06'ya, borç/özkaynak oranını ise 0,03'e çekti; bu da likiditeyi sınırlı tutarken borç yükünün sektörel medyanın çok altında kalmasını sağladı. Faaliyet nakit akışının %141,3 düşmesi (0,11 bn'dan",
-   "an": "2026-11-01T13:53:36+00:00"
-  },
-  {
-   "kod": "VSNMD",
-   "unvan": "VİŞNE MADENCİLİK ÜRETİM SANAYİ VE TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 133.3, 44.7",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %4,5 düşmesi brüt kârın %13,7 azalmasına eşlik ederken, brüt kâr marjının %9,0 seviyesinde kalması sektör medyanı %14,1'in altında kalmasına yol açtı; bu durum net kâr marjının -%13,1 ve özkaynak kârlılığının -%1,2 olarak negatif seyretmesine neden oldu. Özkaynak ve aktif toplamının sırasıyla %29,5 ve %30,2 artması bilanço büyüklüğünü yükseltirken, net borcun -%44,7 (negatif borç) ve cari oranın 3,63'e (sektör medyanı 1,36) yükselmesi likiditeyi güçlendirdi. Faaliyet kârının -%133,3 artması ve FAVÖK'ün %83,9 düşmesi, faaliyet nakit akışının -%810,2 gerilemesiyle birlikte yatırım harcamasının %34,8 artmasına rağmen nakit çıkışının artmasına işaret etti.",
-   "an": "2026-11-01T13:57:21+00:00"
-  },
-  {
-   "kod": "SANFM",
-   "unvan": "SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 65, 44",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %3,7 artması, özkaynakların %34,8 yükselmesiyle birlikte aktif toplamının %25,4 artmasına yol açarken, brüt kâr, faaliyet kârı, FAVÖK ve net kârda %65-%44 arasında düşüşler görülmüş; bu düşüşler, brüt kâr marjının %15,9 seviyesinde sektör medyanının (%16,5) altında kalmasına ve net kâr marjının %6,2 ile sektördeki ortalamanın (%0,2) çok üzerindeki farkına rağmen kârlılık oranlarının (%3,1 özkaynak kârlılığı) düşük seyretmesine yansımıştır. Net borcun %58,8 artması, borç/özkaynak oranının %0,74'ye (sektör medyanı %0,28) yükselmesine neden olurken, cari oran 1,63 (sektör medyanı 1,36) ile likiditeyi bir ölçüde korumuştur. Faaliyet nakit akışının önceki dönemde negatiften (+0,11 milya",
-   "an": "2026-11-02T16:22:59+00:00",
-   "yakin": {
-    "65": [
-     65.1,
-     64.7,
-     58.8
-    ],
-    "44": [
-     43.6,
-     34.8,
-     31.0
-    ]
-   }
-  },
-  {
-   "kod": "BRKO",
-   "unvan": "BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş.",
-   "donem": "2026 2. çeyrek",
-   "neden": "girdide olmayan sayi: 300",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılat, brüt kâr ve FAVÖK oranındaki %300-den fazla artışlar, brüt kâr marjının %42,4 ile sektör medyanının %16,3'ünün çok üzerinde kalmasına yol açtı; aynı zamanda faaliyet kârı negatiften pozitife geçerek özkaynak kârlılığının %0,0'dan negatif olmasına rağmen özkaynakların %54,3 artmasıyla desteklendi. Net borç, önceki dönemde %4609 artarak 0,90 milyar TL'ye yükselmiş, bu durum cari oranı %0,55 seviyesine düşürürken borç/özkaynak oranının %0,34'a çıkmasıyla likidite baskısını artırdı. Faaliyet nakit akışı ve yatırım harcamasındaki büyük negatif ve pozitif değişimler, artan faaliyet kârı ve FAVÖK ile birlikte şirketin büyüme harcamalarına yöneldiğini gösteriyor.",
-   "an": "2026-11-02T16:23:25+00:00",
-   "yakin": {
-    "300": [
-     331.0,
-     334.9,
-     189.4
-    ]
-   }
-  },
-  {
    "kod": "MARTI",
    "unvan": "MARTI OTEL İŞLETMELERİ A.Ş.",
    "donem": "2026 2. çeyrek",
@@ -1156,6 +1083,66 @@
    "model": "@cf/openai/gpt-oss-120b",
    "ham": "Hasılatın %894,1 artmasıyla birlikte net kâr 0,64 milyar TL'ye yükselmiş ve negatif %130,8'den %25,5'e çıkan net kâr marjı, gelir artışının kârlılığı da olumlu yönde etkilediğini gösteriyor; özkaynak kârlılığı da –%1,6'dan %2,3'e yükselerek özkaynakların getirisi artmış. Aktif toplamının %47,5 artması özkaynakların %36,4 artışını takip ederken, net borç %86,9 artarak borç/özkaynak oranı 0,14'ten 0,20'ye çıkmış ve sektör medyanı 0,02'nin çok üzerindedir. Faaliyet nakit akışı ise önceki dönemde +0,76 milyar TL iken –0,17 milyar TL'ye gerileyerek kâr artışının nakit akışıyla tam olarak desteklenmediğini ortaya koyuyor.",
    "an": "2026-12-20T22:48:08+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ONRYT",
+   "unvan": "ONUR YÜKSEK TEKNOLOJİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: borc_ozkaynak: yön yanlış (gerilemesine; önceki -0.13, şimdi 0.02)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %20,8 düşmesi brüt kârın 0,04 milyar TL artmasıyla birlikte brüt kâr marjının %67,3'e yükselmesine yol açtı; bu yüksek marj, net kârın %7,8'e çıkmasını ve net kâr marjının da %16,1 iyileşmesini destekledi. Özkaynakların %25,4 artması ve aktif toplamının %30,9 büyümesi, cari oranın 4,40'tan 5,76'ya yükselmesine ve borç/özkaynak oranının 0,13'ten 0,02'ye gerilemesine eşlik etti. Faaliyet nakit akışının -0,09 milyar TL'ye düşmesi, yatırım harcamasının karşılaştırılamaz olmasıyla birlikte faaliyet kârı ve FAVÖK'ün önceki döneme göre artış göstermesine rağmen nakit akışında ters bir hareket oluştu.",
+   "an": "2026-12-21T01:24:18+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "SISE",
+   "unvan": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor: -%0,4'ten %2,7'ye gerilemesiyle",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %5,3 düşmesi ve brüt kârın %24,9 gerilemesi, brüt kâr marjının %30,4'ten %24,1'e düşmesine yol açtı; bu düşüş, faaliyet kârının negatif (-%0,91 milyar) ve net kârın -%0,4'ten %2,7'ye gerilemesiyle birlikte net kâr marjının sektör medyanı ile aynı seviyeye (-%0,4) inmesine neden oldu. Özkaynakların %20,2 artması ve aktif toplamının %18,2 yükselmesi, cari oranı 1,25'ten 2,21'e çıkararak sektör medyanının (1,37) üzerinde tutarken, net borcun %31,4 artması borç/özkaynak oranını 0,45'ten 0,49'a yükseltti; bu durum likidite iyileşmesinin borç yükünün artışıyla dengelendiğini gösteriyor. Faaliyet nakit akışı ve yatırım harcamasının sırasıyla %41,1 ve %57,7 azalması, operasyonel kârlılığın",
+   "an": "2026-12-21T01:25:05+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "TCELL",
+   "unvan": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: cari_oran: yön yanlış (yükseltti; önceki 1.75, şimdi 1.35)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılatın %6,2 artması, brüt kârın %2,0 düşmesiyle birlikte brüt kâr marjının %29,2'den %27,0'ye gerilemesine yol açtı; bu durum faaliyet kârının %5,9 ve FAVÖK'ün %20,3 düşmesine, dolayısıyla net kârın %3,8 azalmasına eşlik etti. Özkaynakların %37,1 artması ve aktif toplamının %45,5 yükselmesi net borcun %164,0 artışıyla birlikte cari oranı 1,75'den 1,35'e, borç/özkaynak oranını 0,17'den 0,33'e yükseltti. Faaliyet nakit akışı %16,6 artarken yatırım harcaması %30,5 yükseldi, bu da artan varlık ve özkaynak büyüklüğünün finansman yapısındaki değişimle paralel bir likidite akışı gösterdi.",
+   "an": "2026-12-21T01:26:21+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ALVES",
+   "unvan": "ALVES KABLO SANAYİ VE TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor: %2,9'dan %18,2'ye düşmesiyle",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %36,0 artarken brüt kâr %78,2 azaldı; bu durum brüt kâr marjının %2,9'dan %18,2'ye düşmesiyle tutarlı ve faaliyet kârı ile net kârın da negatif büyük rakamlara kaymasına yol açtı. Aktif toplamı %10,6 gerilemişken net borç %21,5 artarak cari oranı 0,57'ye (önceki 1,20) düşürdü; bu da likidite sıkıntısının artışını gösteriyor. Yatırım harcaması %15,3 yükselmiş olsa da faaliyet nakit akışı karşılaştırılamaz olduğundan, nakit akışı üzerindeki etkisi belirlenemiyor.",
+   "an": "2026-12-21T01:26:31+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "BULGS",
+   "unvan": "BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: borc_ozkaynak: yön yanlış (düşmüş; önceki -0.17, şimdi -0.13)",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre %80 civarında azalarak birlikte düşmüş; bu düşüş net kârın -4,29 milyar TL'ye gerilemesine ve özkaynakların 3,84 milyar TL'ye düşmesine paralel olarak gerçekleşmiş. Brüt kâr marjı %53,3'e yükselirken net kâr marjı -%2156,8 ve özkaynak kârlılığı -%111,6'ya gerilemiş; aynı anda cari oran 99,54'e, borç/özkaynak oranı ise -0,13'e düşmüş, bu da likidite ve finansal yapıdaki zayıflamayı gösteriyor. Faaliyet nakit akışı -5,57 milyar TL'ye kaymışken net borç -0,51 milyar TL'ye iyileşmiş, ancak yatırım harcaması karşılaştırılamaz olarak kalmış.",
+   "an": "2026-12-21T02:22:05+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "GRNYO",
+   "unvan": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor:  15,46'dan 25,17'ye gerilerken",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Özkaynak ve aktif toplamı her ikisi de önceki döneme göre sırasıyla %16,7 ve %13,8 azalarak 0,08 milyar TL'ye geriledi; bu düşüş, net borcun -0,08 milyar TL'ye (önceki dönemde -0,05 milyar TL) artmasıyla birlikte şirketin likidite pozisyonunun güçlendiğini gösteriyor. Cari oran 15,46'dan 25,17'ye gerilerken (sektör medyanı 2,56) borç/özkaynak oranı -1,01'e (önceki -0,57, sektör medyanı -0,01) yükseldi; bu, kısa vadeli varlıkların azalmasıyla likidite baskısının artmasına ve özkaynakların daha fazla negatif borçla finanse edilmesine işaret ediyor.",
+   "an": "2026-12-21T02:22:12+00:00",
    "yakin": {}
   }
  ]

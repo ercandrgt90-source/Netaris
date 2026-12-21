@@ -1,13 +1,13 @@
 ---
 slug: kuyas-2026-2-ceyrek
 baslik: KUYAŞ YATIRIM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat %32,3 azaldı ve aynı dönemde net kâr -1,27 milyar TL'ye yükselirken, brüt kâr marjı -%18,7'ye (sektör medyanı %13,8) ve net kâr marjı -%4439,4'e (sektör medyanı -%434,2) iyileşti; bu iyileşme, faaliyet kârı ve FAVÖK'ün -0,04 milyar TL'ye (önceki -0,06 milyar TL) yükselmesiyle paralel…
+ozet: Hasılatın %32,3 düşmesiyle birlikte brüt kâr marjı –%18,7'ye yükselmiş; bu, önceki dönemdeki –%76,0 seviyesinden iyileşme, ancak hâlen sektör medyanı %13,8'nin altında.…
 sirket: KUYAŞ YATIRIM A.Ş.
 kod: KUYAS
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-12-20
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %32,3 azaldı ve aynı dönemde net kâr -1,27 milyar TL'ye yükselirken, brüt kâr marjı -%18,7'ye (sektör medyanı %13,8) ve net kâr marjı -%4439,4'e (sektör medyanı -%434,2) iyileşti; bu iyileşme, faaliyet kârı ve FAVÖK'ün -0,04 milyar TL'ye (önceki -0,06 milyar TL) yükselmesiyle paralel seyretti. Özkaynak %19,6 azalarak 2,07 milyar TL oldu ve özkaynak kârlılığı -%61,4'e (sektör medyanı -%3,2) geriledi; aynı anda net borç %68,6 düşerek 0,05 milyar TL, borç/özkaynak oranı 0,02'ye (sektör medyanı 0,02) geriledi. Aktif toplamı %0,9 artarak 4,47 milyar TL oldu, cari oran 1,39'a (sektör medyanı 1,23) düşerken, faaliyet nakit akışı -0,49 milyar TL'ye (önceki -0,84 milyar TL) iyileşti.
+Hasılatın %32,3 düşmesiyle birlikte brüt kâr marjı –%18,7'ye yükselmiş; bu, önceki dönemdeki –%76,0 seviyesinden iyileşme, ancak hâlen sektör medyanı %13,8'nin altında. Faaliyet ve FAVÖK kârları negatif kalırken net kâr –1,27 milyar TL'ye gerilemiş; aynı zamanda özkaynak %19,6 azalarak 2,07 milyar TL'ye düşmüş, bu da özkaynak kârlılığının –%61,4'e (sektör medyanı –%3,2) gerilemesine yol açmış. Aktif toplamı %0,9 artarak 4,47 milyar TL'ye ulaşmış, net borç %68,6 azalarak 0,05 milyar TL olmuş; bu durum cari oranı 1,39'a (sektör medyanı 1,23) yükseltirken borç/özkaynak oranı 0,02'ye (sektör medyanı 0,02) gerilemiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,13 +1,13 @@
 ---
 slug: mogan-2026-3-ceyrek
 baslik: MOGAN ENERJİ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye gerilemesi ve yatırım harcamasının %1270,0 artmasıyla birlikte likidite baskısını artırmış, bu da cari orandaki düşüşle tutarlıdır.…
+ozet: Hasılat %14,1 azaldı ve net kâr -2,71 milyar TL'ye yükselerek zarar seviyesini daralttı; aynı dönemde özkaynak %35,3 artarak 107,58 milyar TL'ye, aktif toplamı %29,1 artarak 179,82 milyar TL'ye yükseldi, bu büyüme bilanço kalemlerinin genişlemesiyle birlikte net borç %3,4 artış gösterdi.…
 sirket: MOGAN ENERJİ YATIRIM HOLDİNG A.Ş.
 kod: MOGAN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-12-02
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye gerilemesi ve yatırım harcamasının %1270,0 artmasıyla birlikte likidite baskısını artırmış, bu da cari orandaki düşüşle tutarlıdır. Dolayısıyla gelir kaybı, negatif kâr marjı ve özkaynak artışı arasında bir denge oluşmuş; özkaynak büyümesi borç/özkaynak oranını yükseltirken, nakit çıkışı ve düşük cari oran likidite riskini ortaya koymaktadır.
+Hasılat %14,1 azaldı ve net kâr -2,71 milyar TL'ye yükselerek zarar seviyesini daralttı; aynı dönemde özkaynak %35,3 artarak 107,58 milyar TL'ye, aktif toplamı %29,1 artarak 179,82 milyar TL'ye yükseldi, bu büyüme bilanço kalemlerinin genişlemesiyle birlikte net borç %3,4 artış gösterdi. Net kâr marjı -%80,8'e (sektör medyanı %2,1) ve özkaynak kârlılığı -%2,5'e (sektör medyanı %0,3) iyileşirken, cari oran 0,54'e (sektör medyanı 0,86) ve borç/özkaynak oranı 0,31'e (sektör medyanı 0,13) yükselerek likidite ve finansal kaldıraçta değişim oldu. Faaliyet nakit akışı -0,42 milyar TL'ye gerileyerek önceki dönemdeki 3,92 milyar TL pozitif akıştan farklı bir seyir izledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -30,7 +30,7 @@ Net borçtaki %3,4 artış, faaliyet nakit akışının -0,42 milyar TL'ye geril
 | Ticari alacaklar | -%36,0 |
 | Stoklar | -%16,2 |
 | Net borç | %3,4 |
-| Yatırım harcaması | %1270,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%72,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

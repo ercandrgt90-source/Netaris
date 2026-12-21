@@ -1,13 +1,13 @@
 ---
 slug: hrket-2026-3-ceyrek
 baslik: HAREKET PROJE TAŞIMACILIĞI VE YÜK MÜHENDİSLİĞİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %64,8 artması, brüt kârın %113,0 yükselmesiyle birlikte brüt kâr marjının %24,2'ye (sektör medyanı %22,7) çıkmasını sağladı; faaliyet kârı ve FAVÖK de sırasıyla %1113,4 ve %99,6 artarak kârlılık kalemlerinin büyümesinde etkili oldu.…
+ozet: Hasılatın %27,0 artması brüt kârın %63,0 yükselmesine, ardından faaliyet kârının %553,5 artarak FAVÖK'ün %70,5 artmasına zemin hazırladı; bu kâr artışları net kârın %19,9 düşmesiyle sonuçlandı ve net kâr marjı %4,7'ye geriledi.…
 sirket: HAREKET PROJE TAŞIMACILIĞI VE YÜK MÜHENDİSLİĞİ A.Ş.
 kod: HRKET
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-22
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,24 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %64,8 artması, brüt kârın %113,0 yükselmesiyle birlikte brüt kâr marjının %24,2'ye (sektör medyanı %22,7) çıkmasını sağladı; faaliyet kârı ve FAVÖK de sırasıyla %1113,4 ve %99,6 artarak kârlılık kalemlerinin büyümesinde etkili oldu. Aktif toplamının %30,3 artması özkaynakların %6,8 yükselmesiyle desteklenirken, net borçtaki %35,5 artış borç/özkaynak oranını %0,80 (sektör medyanı %0,16) seviyesine taşıdı. Faaliyet nakit akışının %32,6 düşmesi ve yatırım harcamasının %64,3 azalması, artan kârlılık ve varlık büyüklüğüne rağmen nakit akışı ve sermaye harcamalarında ters bir hareketle sonuçlandı.
+Hasılatın %27,0 artması brüt kârın %63,0 yükselmesine, ardından faaliyet kârının %553,5 artarak FAVÖK'ün %70,5 artmasına zemin hazırladı; bu kâr artışları net kârın %19,9 düşmesiyle sonuçlandı ve net kâr marjı %4,7'ye geriledi. Aktif toplamının %30,3 artması özkaynakların %6,8 yükselmesiyle birlikte net borcun %35,5 artmasına yol açtı; bu durum cari oranı %0,98'e (önceki %0,91) yükseltirken borç/özkaynak oranı %0,80'e (önceki %0,63) çıkmasına neden oldu. Faaliyet nakit akışı %48,8 azalırken yatırım harcaması %72,2 düştü; bu iki kalemin gerilemesi brüt kâr marjının %24,0 (sektör medyanı %22,4) ve özkaynak kârlılığının %1,3 (sektör medyanı -%0,1) seviyelerinde kalmasına rağmen net kâr marjının %4,7 (sektör medyanı -%0,4) seviyesinde bulunmasını etkiledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %64,8 |
-| Brüt kâr | %113,0 |
-| Faaliyet kârı | %1113,4 |
-| FAVÖK | %99,6 |
-| Net kâr | %4,0 |
+| Hasılat | %27,0 |
+| Brüt kâr | %63,0 |
+| Faaliyet kârı | %553,5 |
+| FAVÖK | %70,5 |
+| Net kâr | -%19,9 |
 | Özkaynak | %6,8 |
 | Aktif toplamı | %30,3 |
 | Ticari alacaklar | %67,2 |
 | Stoklar | %25,8 |
 | Net borç | %35,5 |
-| Faaliyet nakit akışı | -%32,6 |
-| Yatırım harcaması | -%64,3 |
+| Faaliyet nakit akışı | -%48,8 |
+| Yatırım harcaması | -%72,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -45,8 +45,8 @@ Hasılatın %64,8 artması, brüt kârın %113,0 yükselmesiyle birlikte brüt k
 | --- | ---: |
 | Hasılat | 2,45 milyar TL |
 | Brüt kâr | 0,59 milyar TL |
-| Faaliyet kârı | 0,48 milyar TL |
-| FAVÖK | 0,88 milyar TL |
+| Faaliyet kârı | 0,33 milyar TL |
+| FAVÖK | 0,74 milyar TL |
 | Net kâr | 0,12 milyar TL |
 | Özkaynak | 8,72 milyar TL |
 | Aktif toplamı | 22,02 milyar TL |
@@ -63,8 +63,8 @@ Hasılatın %64,8 artması, brüt kârın %113,0 yükselmesiyle birlikte brüt k
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 2,45 | 1,85 | 1,74 | 2,10 |
 | Brüt kâr | 0,59 | 0,35 | 0,38 | 0,60 |
-| Faaliyet kârı | 0,48 | 0,06 | 0,01 | 0,26 |
-| FAVÖK | 0,88 | 0,46 | 0,41 | 0,66 |
+| Faaliyet kârı | 0,33 | -0,09 | 0,01 | 0,26 |
+| FAVÖK | 0,74 | 0,27 | 0,34 | 0,62 |
 | Net kâr | 0,12 | -0,04 | 0,26 | -1,73 |
 | Özkaynak | 8,72 | 8,09 | 7,55 | 6,67 |
 | Aktif toplamı | 22,02 | 19,98 | 18,64 | 17,29 |
@@ -79,15 +79,15 @@ Hasılatın %64,8 artması, brüt kârın %113,0 yükselmesiyle birlikte brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 71 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %24,2 | %22,7 |
-| Net kâr marjı | %4,7 | -%0,1 |
-| Özkaynak kârlılığı | %1,3 | -%0,0 |
-| Cari oran | 0,98 | 1,40 |
-| Borç / özkaynak | 0,80 | 0,16 |
+| Brüt kâr marjı | %24,0 | %22,4 |
+| Net kâr marjı | %4,7 | -%0,4 |
+| Özkaynak kârlılığı | %1,3 | -%0,1 |
+| Cari oran | 0,98 | 1,37 |
+| Borç / özkaynak | 0,80 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,12 +95,13 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 71 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %64,8 arttı.
-- Brüt marj 5,5 puan genişledi (%18,7 → %24,2).
+- Hasılat reel olarak %27,0 arttı.
+- Brüt marj 5,3 puan genişledi (%18,7 → %24,0).
 - Faaliyet nakit akışı net kârın 2,60 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**
 
+- Net kâr reel olarak -%19,9 geriledi.
 - Cari oran 0,98; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 

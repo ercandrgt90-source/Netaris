@@ -1,13 +1,13 @@
 ---
 slug: idgyo-2026-3-ceyrek
 baslik: İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %96,2 düşmesiyle brüt kâr da sıfıra gerileyerek brüt kâr marjı %100,0 seviyesine yükselmiş; bu durum, gelir kaybının kârın negatif bir tutara dönüşmesini engellediği anlamına gelir.…
+ozet: Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve borç/özkaynak oranı 2,18'e (önceki…
 sirket: İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: IDGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-21
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,16 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %96,2 düşmesiyle brüt kâr da sıfıra gerileyerek brüt kâr marjı %100,0 seviyesine yükselmiş; bu durum, gelir kaybının kârın negatif bir tutara dönüşmesini engellediği anlamına gelir. Aktif toplamının %33,7 artması net borcun %171,0 yükselmesine paralel olarak gerçekleşmiş, bu da borç/özkaynak oranının %2,18'e çıkmasına ve cari oranın 0,16'ya gerilemesine yol açmıştır. Net kârın sıfıra çıkması, net kâr marjının %269,0'a yükselmesiyle özkaynak kârlılığının %1,4'e (sektör medyanının %0,7'si üzerinde) yükselmesine rağmen, düşük cari oran ve yüksek borç/özkaynak oranı likidite ve finansal risk profilinde zayıflık olduğunu gösterir.
+Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve borç/özkaynak oranı 2,18'e (önceki 0,60) yükselmiştir. Brüt kâr marjı %100,0 ve net kâr marjı %269,0 seviyelerine (önceki dönemlerde negatif) ulaşmış, bu yüksek kârlılık oranları özkaynak kârlılığının %1,4'e (önceki -%6,4) çıkmasıyla paralel bir artış göstermektedir; sektör medyanı sırasıyla %54,1 ve %15,5 iken bu değerler çok üzerindedir. Faaliyet nakit akışı -0,02 milyar TL (önceki -0,05 milyar TL) olarak iyileşmiş, ancak yatırım harcaması sıfır olduğu için nakit çıkışı artıran yeni borçlanma net borç artışını tetiklemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%96,2 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%26,1 |
 | Aktif toplamı | %33,7 |
-| Ticari alacaklar | %28,3 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Net borç | %171,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -56,7 +60,7 @@ Hasılatın %96,2 düşmesiyle brüt kâr da sıfıra gerileyerek brüt kâr mar
 | Hasılat | 0,00 | 0,00 | 0,00 | 0,00 |
 | Brüt kâr | 0,00 | 0,00 | 0,00 | 0,00 |
 | Faaliyet kârı | -0,01 | -0,01 | -0,07 | 0,00 |
-| FAVÖK | -0,01 | -0,01 | -0,07 | 0,00 |
+| FAVÖK | -0,01 | -0,01 | — | 0,00 |
 | Net kâr | 0,00 | -0,08 | 0,00 | -0,08 |
 | Özkaynak | 0,22 | 0,21 | 0,50 | 0,19 |
 | Aktif toplamı | 0,86 | 0,79 | 1,03 | 0,60 |
@@ -71,15 +75,15 @@ Hasılatın %96,2 düşmesiyle brüt kâr da sıfıra gerileyerek brüt kâr mar
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %100,0 | %65,1 |
-| Net kâr marjı | %269,0 | %22,3 |
-| Özkaynak kârlılığı | %1,4 | %0,7 |
-| Cari oran | 0,16 | 4,97 |
-| Borç / özkaynak | 2,18 | 0,04 |
+| Brüt kâr marjı | %100,0 | %54,1 |
+| Net kâr marjı | %269,0 | %15,5 |
+| Özkaynak kârlılığı | %1,4 | %0,4 |
+| Cari oran | 0,16 | 3,00 |
+| Borç / özkaynak | 2,18 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -87,7 +91,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirket
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %116,0 arttı.
 - Brüt marj 127,0 puan genişledi (-%27,0 → %100,0).
 
 **Dikkat gerektirenler**

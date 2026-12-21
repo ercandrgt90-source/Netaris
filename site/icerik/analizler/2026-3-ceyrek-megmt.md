@@ -1,13 +1,13 @@
 ---
 slug: megmt-2026-3-ceyrek
 baslik: MEGA METAL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %71,4 artması, brüt kârın %52,4 yükselmesiyle birlikte brüt kâr marjının %7,2 seviyesinde kalması, satış hacmindeki artışın kâr marjını artırmadığını gösteriyor; bu durum, faaliyet kârının %125,1 artarak %0,39 milyara ulaşması ve FAVÖK'ün %55,6 artmasıyla, maliyet ve gider kalemlerinin…
+ozet: Hasılatın %71,4 artmasıyla birlikte aktif toplamı %73,5 yükselerek 21,74 milyar TL'ye, özkaynak %27 artarak 5,47 milyar TL'ye ve net borç %95,2 artarak 7,74 milyar TL'ye ulaşmış; bu büyüme, brüt kâr, faaliyet kârı, FAVÖK ve net kârın da sırasıyla %51,8, %125,1, %174,1 ve %5,4 artışlarıyla paralel…
 sirket: MEGA METAL SANAYİ VE TİCARET A.Ş.
 kod: MEGMT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-11
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %71,4 artması, brüt kârın %52,4 yükselmesiyle birlikte brüt kâr marjının %7,2 seviyesinde kalması, satış hacmindeki artışın kâr marjını artırmadığını gösteriyor; bu durum, faaliyet kârının %125,1 artarak %0,39 milyara ulaşması ve FAVÖK'ün %55,6 artmasıyla, maliyet ve gider kalemlerinin daha düşük oranda yükseldiğini işaret ediyor. Net kârın sadece %5,4 artması, özkaynakların %27,0 artışı ve aktif toplamının %73,5 büyümesiyle birlikte, özkaynak kârlılığının %5,3'e yükselmesi ve net kâr marjının %2,8 olması, şirketin büyüme odaklı yatırımlarının (yatırım harcaması %1508,2 artış) kârlılık üzerindeki etkisini sınırlı tuttuğunu ortaya koyuyor. Net borcun %50,1 artması ve borç/özkaynak oranının 1,09'a yükselmesi, cari oranın 1,26 ile sektör medyanının (1,39) altında kalmasıyla birleşince, likidite ve finansal kaldıraçta artan risklerin, faaliyet nakit akışının -0,68 milyar TL olarak negatif seyretmesiyle birlikte şirketin likidite baskısı yaşadığını gösteriyor.
+Hasılatın %71,4 artmasıyla birlikte aktif toplamı %73,5 yükselerek 21,74 milyar TL'ye, özkaynak %27 artarak 5,47 milyar TL'ye ve net borç %95,2 artarak 7,74 milyar TL'ye ulaşmış; bu büyüme, brüt kâr, faaliyet kârı, FAVÖK ve net kârın da sırasıyla %51,8, %125,1, %174,1 ve %5,4 artışlarıyla paralel seyretmiştir. Gelir artışına rağmen brüt kâr marjı %8,1'den %7,2'ye ve net kâr marjı %4,6'dan %2,8'e düşmüş; aynı dönemde özkaynak kârlılığı %6,4'ten %5,3'e gerilemiş, bu da kârın daha büyük bir ciro bazına yayılmasıyla ilişkilendirilebilir. Cari oran 1,14'den 1,26'ya yükselirken borç/özkaynak oranı 0,92'den 1,42'ye çıkarak sektör medyanının (1,37 ve 0,20) üzerinde bir finansal kaldıraç artışı göstermiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %71,4 |
-| Brüt kâr | %52,4 |
+| Brüt kâr | %51,8 |
 | Faaliyet kârı | %125,1 |
-| FAVÖK | %55,6 |
+| FAVÖK | %174,1 |
 | Net kâr | %5,4 |
 | Özkaynak | %27,0 |
 | Aktif toplamı | %73,5 |
 | Ticari alacaklar | %34,8 |
 | Stoklar | %96,5 |
-| Net borç | %50,1 |
-| Yatırım harcaması | %1508,2 |
+| Net borç | %95,2 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | %6,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -51,10 +52,11 @@ Hasılatın %71,4 artması, brüt kârın %52,4 yükselmesiyle birlikte brüt k�
 | Aktif toplamı | 21,74 milyar TL |
 | Ticari alacaklar | 3,34 milyar TL |
 | Stoklar | 5,21 milyar TL |
-| Net borç | 5,95 milyar TL |
+| Net borç | 7,74 milyar TL |
 | Faaliyet nakit akışı | -0,68 milyar TL |
 | Yatırım harcaması | 1,28 milyar TL |
 | Serbest nakit akışı | -1,96 milyar TL |
+| Finansman gideri | 0,23 milyar TL |
 
 ## Son dört dönem
 
@@ -63,31 +65,31 @@ Hasılatın %71,4 artması, brüt kârın %52,4 yükselmesiyle birlikte brüt k�
 | Hasılat | 10,26 | 9,57 | 8,13 | 6,16 |
 | Brüt kâr | 0,74 | 0,65 | 0,66 | 0,46 |
 | Faaliyet kârı | 0,39 | 0,22 | 0,37 | 0,26 |
-| FAVÖK | 0,60 | 0,44 | 0,59 | 0,47 |
+| FAVÖK | 0,60 | 0,41 | 0,54 | 0,42 |
 | Net kâr | 0,29 | 0,12 | 0,48 | 0,31 |
 | Özkaynak | 5,47 | 5,04 | 4,61 | 3,97 |
 | Aktif toplamı | 21,74 | 18,75 | 16,38 | 14,71 |
 | Ticari alacaklar | 3,34 | 3,17 | 2,40 | 2,27 |
 | Stoklar | 5,21 | 4,76 | 3,80 | 3,67 |
-| Net borç | 5,95 | 7,62 | 6,34 | 5,24 |
+| Net borç | 7,74 | 7,62 | 6,34 | 5,24 |
 | Faaliyet nakit akışı | -0,68 | 0,02 | 0,30 | 2,04 |
 | Yatırım harcaması | 1,28 | 0,99 | 1,02 | 1,62 |
 | Serbest nakit akışı | -1,96 | -0,97 | -0,73 | 0,42 |
-| Finansman gideri | — | 0,19 | 0,19 | 0,06 |
+| Finansman gideri | 0,23 | 0,19 | 0,19 | 0,06 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %7,2 | %14,2 |
-| Net kâr marjı | %2,8 | -%2,0 |
-| Özkaynak kârlılığı | %5,3 | -%0,8 |
-| Cari oran | 1,26 | 1,39 |
-| Borç / özkaynak | 1,09 | 0,09 |
+| Brüt kâr marjı | %7,2 | %22,4 |
+| Net kâr marjı | %2,8 | -%0,4 |
+| Özkaynak kârlılığı | %5,3 | -%0,1 |
+| Cari oran | 1,26 | 1,37 |
+| Borç / özkaynak | 1,42 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

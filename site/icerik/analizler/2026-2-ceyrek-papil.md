@@ -1,13 +1,13 @@
 ---
 slug: papil-2026-2-ceyrek
 baslik: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %85,1 düşmesiyle birlikte brüt kâr –%311,2 negatif bir marj elde ederken, faaliyet ve FAVÖK kârları da sırasıyla –%0,04 milyar ve –%0,04 milyar olarak gerilemiş; bu kâr kayıpları net kârın –%1574,9 negatif marjla –%0,11 milyar seviyesine inmesine yol açmıştır.…
+ozet: FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu kayıplar özkaynakların %27,0 azalarak 0,34 milyar TL'ye inmesiyle paralel bir azalmaya işaret ediyor; aynı dönemde aktif toplamı %24,4 artarak 0,64 milyar TL'ye yükselmiş, bu da varlıkların büyümesinin özkaynak erozyonundan…
 sirket: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.
 kod: PAPIL
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,16 +18,18 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %85,1 düşmesiyle birlikte brüt kâr –%311,2 negatif bir marj elde ederken, faaliyet ve FAVÖK kârları da sırasıyla –%0,04 milyar ve –%0,04 milyar olarak gerilemiş; bu kâr kayıpları net kârın –%1574,9 negatif marjla –%0,11 milyar seviyesine inmesine yol açmıştır. Özkaynakların %27,0 azalması (%0,34 milyar) aktif toplamının %24,4 artışı (%0,64 milyar) ile birlikte özkaynak kârlılığının –%33,1'e gerilemesine ve cari oranın sektörel medyanın (1,29) altında 1,25 kalmasına neden olmuştur. Net borçun %0,08 milyar pozitifleşmesi, faaliyet nakit akışının %0,16 milyar pozitifleşmesi ve yatırım harcamasının %0,02 milyar sabit kalması, likidite ve borç/özkaynak oranının (%0,24) sektör medyanının (%0,31) altında kalmasına rağmen, likidite durumunun hafifçe iyileştiğini göstermektedir.
+FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu kayıplar özkaynakların %27,0 azalarak 0,34 milyar TL'ye inmesiyle paralel bir azalmaya işaret ediyor; aynı dönemde aktif toplamı %24,4 artarak 0,64 milyar TL'ye yükselmiş, bu da varlıkların büyümesinin özkaynak erozyonundan bağımsız olduğunu gösteriyor. Cari oran 1,25'e gerileyip önceki 23,27'den çok daha düşük bir seviyeye düşmüş, bu durum net borcun 0,08 milyar TL'ye yükselmesi ve faaliyet nakit akışının 0,16 milyar TL'ye pozitif dönüşmesiyle likidite yapısının yeniden şekillendiğini yansıtıyor. Brüt kâr marjı –%311,2'ye, net kâr marjı –%1574,9'a ve özkaynak kârlılığı –%33,1'e gerilemiş; bu negatif kârlılık oranları, artan aktif toplamı ve borç/özkaynak oranının (0,24) sektör medyanı (0,36) altında kalmasına rağmen, kâr üretimindeki bozulmanın varlık büyümesinden bağımsız olduğunu ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%85,1 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
 | Özkaynak | -%27,0 |
 | Aktif toplamı | %24,4 |
-| Ticari alacaklar | -%95,3 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %242,3 |
 | Yatırım harcaması | %24,9 |
 
@@ -75,15 +77,15 @@ Hasılatın %85,1 düşmesiyle birlikte brüt kâr –%311,2 negatif bir marj el
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 4 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%311,2 | %22,8 |
-| Net kâr marjı | -%1574,9 | -%32,0 |
-| Özkaynak kârlılığı | -%33,1 | -%3,9 |
-| Cari oran | 1,25 | 1,29 |
-| Borç / özkaynak | 0,24 | 0,31 |
+| Brüt kâr marjı | -%311,2 | -%25,4 |
+| Net kâr marjı | -%1574,9 | -%135,2 |
+| Özkaynak kârlılığı | -%33,1 | -%22,9 |
+| Cari oran | 1,25 | 0,97 |
+| Borç / özkaynak | 0,24 | 0,36 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -93,7 +95,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **m
 
 - Hasılat reel olarak -%85,1 geriledi.
 - Brüt marj 305,2 puan daraldı (-%6,0 → -%311,2).
-- Özkaynak kârlılığı -%33,1; sektör medyanı -%3,9.
+- Özkaynak kârlılığı -%33,1; sektör medyanı -%22,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

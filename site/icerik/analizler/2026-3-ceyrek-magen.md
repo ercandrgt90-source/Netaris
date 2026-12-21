@@ -1,13 +1,13 @@
 ---
 slug: magen-2026-3-ceyrek
 baslik: MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın sabit kalmasıyla birlikte net kârın -%104,0 seviyesine gerilemesi, özkaynakların %3,6 azalarak 14,14 milyar TL'ye düşmesi ve aktif toplamının %41,4 artarak 31,64 milyar TL'ye yükselmesi, özkaynak kârlılığının -%3,9'a inmesine ve borç/özkaynak oranının sektörel medyanın çok üzerindeki…
+ozet: Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (%14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu.…
 sirket: MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.
 kod: MAGEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-11-29
+tarih: 2026-12-21
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın sabit kalmasıyla birlikte net kârın -%104,0 seviyesine gerilemesi, özkaynakların %3,6 azalarak 14,14 milyar TL'ye düşmesi ve aktif toplamının %41,4 artarak 31,64 milyar TL'ye yükselmesi, özkaynak kârlılığının -%3,9'a inmesine ve borç/özkaynak oranının sektörel medyanın çok üzerindeki 0,72'ye çıkmasına paralel bir likidite sıkışması (cari oran 0,22) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle ilişkilidir; aynı zamanda faaliyet nakit akışının pozitif 0,65 milyar TL'ye dönmesi, yatırım harcamasının %1013,2 artarak 0,07 milyar TL'ye çıkmasıyla birlikte varlık büyümesinin finansmanını büyük ölçüde borçlanma yoluyla desteklediğini gösterir.
+Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (%14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu. Aktif toplamı %41,4 artışla 31,64 milyar TL'ye ulaşırken, özkaynak kârlılığı -%3,9'a geriledi; artan varlıkların büyük bir kısmı borç finansmanı (borç/özkaynak 0,72) ile desteklendiği için özkaynak getirisi düşüşle birlikte negatif kaldı. Faaliyet nakit akışı pozitif 0,65 milyar TL'ye geçse de, bu artış net kârın iyileşmesinden ziyade önceki dönemdeki negatif akışın tersine dönmesinden kaynaklanıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -30,7 +30,7 @@ Hasılatın sabit kalmasıyla birlikte net kârın -%104,0 seviyesine gerilemesi
 | Ticari alacaklar | -%20,2 |
 | Stoklar | %30,6 |
 | Net borç | %151,5 |
-| Yatırım harcaması | %1013,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %468,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -71,14 +71,14 @@ Hasılatın sabit kalmasıyla birlikte net kârın -%104,0 seviyesine gerilemesi
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 32 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%104,0 | %3,6 |
+| Net kâr marjı | -%104,0 | %2,1 |
 | Özkaynak kârlılığı | -%3,9 | %0,3 |
-| Cari oran | 0,22 | 0,87 |
-| Borç / özkaynak | 0,72 | 0,09 |
+| Cari oran | 0,22 | 0,86 |
+| Borç / özkaynak | 0,72 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

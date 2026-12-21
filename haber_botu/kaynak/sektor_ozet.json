@@ -1103,13 +1103,13 @@
  "Gayrimenkul": {
   "sektor": "Gayrimenkul",
   "donem": "2026 3. çeyrek",
-  "sirket_sayisi": 53,
+  "sirket_sayisi": 54,
   "medyan": {
    "brut_marj": 54.05663498315201,
-   "net_marj": 12.969671790610718,
-   "roe": 0.4155486756105951,
+   "net_marj": 15.460909606109343,
+   "roe": 0.4283828436056215,
    "cari_oran": 3.003877809433365,
-   "borc_ozkaynak": 0.023971444161513276
+   "borc_ozkaynak": 0.023099758352751597
   },
   "sirket": {
    "AAGYO": {
@@ -1425,6 +1425,11 @@
     "net_marj": 5.531176006314128,
     "roe": 4.2485601697484086,
     "borc_ozkaynak": 0.4304334646862686
+   },
+   "TRGYO": {
+    "net_marj": 71.45569620253166,
+    "roe": 2.0332817058675214,
+    "borc_ozkaynak": -0.031126559329563326
    }
   },
   "atlanan": [
@@ -1437,7 +1442,7 @@
     "eksik: hasilat"
    ],
    [
-    "TRGYO",
+    "SNGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
@@ -1502,7 +1507,8 @@
    "SRVGY": "2026-09-30",
    "TEHOL": "2026-06-30",
    "TSGYO": "2026-09-30",
-   "ZERGY": "2026-09-30"
+   "ZERGY": "2026-09-30",
+   "TRGYO": "2026-09-30"
   },
   "onceki_yok": [],
   "kirpilan": [],
@@ -1552,11 +1558,11 @@
    "RGYAS",
    "RYGYO",
    "SEGYO",
-   "SNGYO",
    "SRVGY",
    "SURGY",
    "SVGYO",
    "TEHOL",
+   "TRGYO",
    "TSGYO",
    "VKGYO",
    "VRGYO",
@@ -1828,10 +1834,6 @@
   },
   "atlanan": [
    [
-    "NATEN",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
     "TRCAS",
     "eksik: hasilat"
    ]
@@ -1911,6 +1913,7 @@
    "MASFN",
    "METEN",
    "MOGAN",
+   "NATEN",
    "ODAS",
    "PAMEL",
    "TATEN",
@@ -1918,7 +1921,7 @@
   ],
   "mali": {},
   "donem_gruplari": {},
-  "tazelendi": "2026-12-02T02:03:33+00:00"
+  "tazelendi": "2026-12-21T01:43:13+00:00"
  },
  "Sanayi": {
   "sektor": "Sanayi",
@@ -2704,7 +2707,7 @@
    ],
    [
     "LYDHO",
-    "eksik: stoklar"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
     "MARMR",
@@ -2723,10 +2726,6 @@
     "özdeşlik: Isletme sermayesi: -33,600,000 != -33,00"
    ],
    [
-    "BIENY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
-   ],
-   [
     "DOCO",
     "kaynakta sayfa yok: HTTP 404"
    ],
@@ -2735,7 +2734,11 @@
     "kaynakta sayfa yok: HTTP 404"
    ],
    [
-    "OZYSR",
+    "EMKEL",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "SANEL",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
@@ -2879,6 +2882,7 @@
    "ASTOR",
    "BERA",
    "BETAE",
+   "BIENY",
    "BORLS",
    "BRKSN",
    "BRLSM",
@@ -2895,7 +2899,6 @@
    "EGGUB",
    "EGPRO",
    "EKOS",
-   "EMKEL",
    "ENKAI",
    "EPLAS",
    "ERBOS",
@@ -2936,6 +2939,7 @@
    "ONRYT",
    "ORGE",
    "OZATD",
+   "OZYSR",
    "PAPIL",
    "PASEU",
    "PGSUS",
@@ -2949,7 +2953,6 @@
    "RALYH",
    "RYSAS",
    "SAMAT",
-   "SANEL",
    "SARAE",
    "SAYAS",
    "SDTTR",
