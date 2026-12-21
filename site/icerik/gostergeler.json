@@ -36,6 +36,18 @@
       "bayat": false
     },
     {
+      "kod": "DCOILBRENTEU",
+      "ad": "BRENT",
+      "deger": "83,33",
+      "fark": "-%1,13",
+      "yon": "azalis",
+      "tarih": "2026-12-15",
+      "birim": "USD/varil",
+      "gun": 4,
+      "bayat": true,
+      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+    },
+    {
       "kod": "DCOILWTICO",
       "ad": "WTI",
       "deger": "77,73",
@@ -53,6 +65,17 @@
       "deger": "%4,14",
       "fark": "0 bp",
       "yon": "yatay",
+      "tarih": "2026-12-17",
+      "birim": "%",
+      "gun": 2,
+      "bayat": false
+    },
+    {
+      "kod": "DGS2",
+      "ad": "ABD 2Y",
+      "deger": "%4,81",
+      "fark": "+10 bp",
+      "yon": "artis",
       "tarih": "2026-12-17",
       "birim": "%",
       "gun": 2,
@@ -79,12 +102,36 @@
       "birim": "puan",
       "gun": 1,
       "bayat": false
+    },
+    {
+      "kod": "DTWEXBGS",
+      "ad": "DXY",
+      "deger": "125,16",
+      "fark": "-%0,03",
+      "yon": "azalis",
+      "tarih": "2026-12-11",
+      "birim": "endeks",
+      "gun": 6,
+      "bayat": true,
+      "ritim": "Fed bu endeksi haftalık yayımlıyor"
     }
   ],
   "gruplar": [
     {
       "baslik": "Emtia",
       "kalemler": [
+        {
+          "kod": "DCOILBRENTEU",
+          "ad": "Brent",
+          "deger": "83,33",
+          "fark": "-%1,13",
+          "yon": "azalis",
+          "tarih": "2026-12-15",
+          "birim": "USD/varil",
+          "gun": 4,
+          "bayat": true,
+          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · sonraki 23 Aralık"
+        },
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
@@ -108,6 +155,17 @@
           "deger": "%4,14",
           "fark": "0 bp",
           "yon": "yatay",
+          "tarih": "2026-12-17",
+          "birim": "%",
+          "gun": 2,
+          "bayat": false
+        },
+        {
+          "kod": "DGS2",
+          "ad": "ABD 2 yıllık",
+          "deger": "%4,81",
+          "fark": "+10 bp",
+          "yon": "artis",
           "tarih": "2026-12-17",
           "birim": "%",
           "gun": 2,
@@ -140,6 +198,18 @@
     {
       "baslik": "Risk ve kur",
       "kalemler": [
+        {
+          "kod": "DTWEXBGS",
+          "ad": "Dolar endeksi",
+          "deger": "125,16",
+          "fark": "-%0,03",
+          "yon": "azalis",
+          "tarih": "2026-12-11",
+          "birim": "endeks",
+          "gun": 6,
+          "bayat": true,
+          "ritim": "Fed bu endeksi haftalık yayımlıyor"
+        },
         {
           "kod": "ECB_EURUSD",
           "ad": "EUR/USD",
