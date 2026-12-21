@@ -127,5 +127,84 @@ iddia("bilanco_yorum.celiskileri_ayikla(" in kaynak,
 iddia("karsilastirilamaz=karsilastirilamaz_kalemler(d, once)" in kaynak,
       "uretim yolu kalem kumesini modele veriyor")
 
+# --- yon sozcugu: boyut/seviye bildiren komsular yon degil (2026-12-21) ---
+for kelime in ("büyük", "büyüklüğü", "düşük", "gerilim", "çıkışı"):
+    iddia(by._kelime_yonu(kelime) == 0, f"'{kelime}' yon sayilmiyor")
+for kelime, y in (("büyümesi", 1), ("düşüşü", -1), ("geriledi", -1),
+                  ("çıkması", 1), ("artış", 1)):
+    iddia(by._kelime_yonu(kelime) == y, f"'{kelime}' yonu {y}")
+for kelime in ("artmadığını", "iyileşmemiştir", "yükseltemediğini",
+               "düşmemesini"):
+    iddia(by._kelime_yonu(kelime) == 0 and by._olumsuz_yon(kelime),
+          f"olumsuz '{kelime}' yon degil")
+iddia(by._kalem_yonleri("yatırım harcamasının büyük ölçüde azalması")
+      == [("yatirim_harcamasi", -1)], "RALYH: 'büyük ölçüde azalması' -1")
+iddia(by._kalem_yonleri("net kârın artmadığını, faaliyet kârının arttığını")
+      == [("faaliyet_kari", 1)], "olumsuz fiil kalemi yonsuz birakiyor")
+iddia(by.celiskili_cumleler(
+    "Faaliyet kârı ve FAVÖK büyük düşüşler (%91,9 ve %76,9) kaydetti.",
+    {"faaliyet_kari": -91.9, "favok": -76.9}) == [],
+    "ULUSE: dogru cumle atilmiyor")
+iddia(by.celiskili_cumleler(
+    "Hasılatın düşmesi brüt kârdaki bu büyük azalma ise faaliyet "
+    "kârının düşüşüne yol açtı.") == [], "MAKTK: 'büyük azalma' artis degil")
+
+# --- yan cumle: -ken butun cekimleriyle, parantez ici ara not ---
+desa = ("Brüt kârın %1,7 artmasıyla marjın sabit kalması verimliliği "
+        "gösterirken, FAVÖK'teki düşüş net kârın azalmasına yol açtı.")
+iddia(by.celiskili_cumleler(desa) == [], "DESA: '-irken' yan cumleyi boluyor")
+atakp = ("Bu durum FAVÖK'ün %24,0 düşmesine, ancak net kârın %66,3 "
+         "artmasına yol açtı.")
+iddia(by.celiskili_cumleler(atakp) == [], "ATAKP: 'ancak' karsitlik")
+megmt = ("Brüt kârdaki artış FAVÖK'ün artmasına ve net kârın düşmesine "
+         "(net kâr marjı sabit kalırken) neden oldu.")
+iddia(len(by.celiskili_cumleler(megmt)) == 1,
+      "MEGMT: parantezdeki -ken zinciri koparmiyor")
+iddia(len(by.celiskili_cumleler(
+    "Brüt kârın düşmesi FAVÖK'ün yükselmesine yol açtı.")) == 1,
+    "gercek zit yon nedenselligi hala yakalaniyor")
+iddia(by._YAN_CUMLE.split("dikkat çeken bir artış") == [
+    "dikkat çeken bir artış"], "'çeken' yan cumle siniri degil")
+
+# --- kar kalemine oran degeri yazilmis (VBTYZ, 2026-12-21) ---
+vbtyz = "Net kâr ise -%23,2'den -%1,9'a yükseldi."
+iddia(len(by.celiskili_cumleler(vbtyz)) == 1,
+      "kalem adina yazilmis oran gecisi ataliyor")
+metin, d = by.marj_etiketini_duzelt(vbtyz, {"net_marj": -1.93},
+                                    {"net_marj": -23.24})
+iddia(metin == "Net kâr marjı ise -%23,2'den -%1,9'a yükseldi." and d,
+      "degerler marjla esitse etiket duzeliyor")
+iddia(by.celiskili_cumleler(metin) == [], "duzeltilen cumle temiz")
+metin, d = by.marj_etiketini_duzelt(vbtyz, {"net_marj": -5.0},
+                                    {"net_marj": -23.2})
+iddia(metin == vbtyz and not d, "deger marjla esit degilse dokunulmuyor")
+metin, d = by.marj_etiketini_duzelt(vbtyz, {"net_marj": -1.9},
+                                    {"net_marj": -20.0})
+iddia(metin == vbtyz and not d, "ONCEKI deger marjla esit degilse de")
+for ornek, beklenen in (
+        ("net kârda keskin bir azalma (%9,67'den %3,96'ya)", "net kâr marjında"),
+        ("Net kârın -%2,6'dan -%0,6'ya", "Net kâr marjının"),
+        ("brüt kârı %20,0'den %25,0'e", "brüt kâr marjını")):
+    a, b = [float(x.replace(",", ".")) for x in
+            by.re.findall(r"-?\d+,\d+", ornek.replace("%", ""))]
+    anahtar = "brut_marj" if ornek.lower().startswith("brüt") else "net_marj"
+    metin, _ = by.marj_etiketini_duzelt(ornek, {anahtar: b}, {anahtar: a})
+    iddia(beklenen in metin, f"ek cekimi: {beklenen}")
+metin, d = by.marj_etiketini_duzelt(
+    "faaliyet kârını da %0,03'den -%0,30'a çekti.", {}, {})
+iddia(not d and by.celiskili_cumleler(metin),
+      "faaliyet kari: marj girdide yok, onarilmiyor, ataliyor")
+for temiz in ("Net kâr marjı %6,6'dan %3,6'ya düştü.",
+              "Net kârlılık %6,6'dan %3,6'ya düştü.",
+              "Net kâr %24,9 geriledi."):
+    iddia(by.celiskili_cumleler(temiz) == [], f"temiz: {temiz}")
+iddia(u.ozet_kusuru("## Özet\n\n" + vbtyz + "\n\n## Tablo\n"),
+      "etiket kusurlu yayindaki ozet acil kuyruga giriyor")
+iddia("bilanco_yorum.marj_etiketini_duzelt(" in kaynak
+      and kaynak.index("marj_etiketini_duzelt(")
+      < kaynak.index("celiskileri_ayikla("),
+      "uretim yolu once onariyor sonra ayikliyor")
+iddia("cümle atıldı -- {_a}\")" in kaynak, "gunluk cumleyi kesmiyor")
+
 print(f"\n{'TAMAM' if not _kaldi else f'{_kaldi} KALDI'}")
 sys.exit(1 if _kaldi else 0)

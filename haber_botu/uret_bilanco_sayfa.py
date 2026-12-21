@@ -1119,11 +1119,19 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
     # giderse yorum yok -- ve yorumsuz sayfa yayimlanmiyor.
     if metin:
         _ozgun = metin
+        # ONCE ONARIM, SONRA ELEME: dogrulanabilen etiket kusuru
+        # duzeltiliyor; dogrulanamayani asagidaki suzgec atiyor.
+        metin, _etiket = bilanco_yorum.marj_etiketini_duzelt(
+            metin, oran, oran_once)
+        for _e in _etiket:
+            print(f"  {kod}: etiket düzeltildi -- {_e}")
         metin, _atilan = bilanco_yorum.celiskileri_ayikla(
             metin, degisim_haritasi(d, once),
             karsilastirilamaz_kalemler(d, once))
         for _a in _atilan:
-            print(f"  {kod}: cümle atıldı -- {_a[:140]}")
+            # TAM CUMLE: 140 karakterde kesilen gunluk 2026-12-21'de
+            # uc atmanin (TERA, GRNYO, OZATD) sebebini okunamaz kildi.
+            print(f"  {kod}: cümle atıldı -- {_a}")
         if not metin:
             sebep = "çelişkili yön: " + _atilan[0][:120]
             ham = ham or _ozgun

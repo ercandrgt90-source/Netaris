@@ -314,16 +314,41 @@ KAR_KALEMLERI = ("brut_kar", "faaliyet_kari", "favok", "net_kar")
 _NEDEN = re.compile(r"yol\s+aç|neden\s+ol", re.I)
 #: Yan cumle sinirlari: ";" ve "-ken" zarf-fiili ("yol açarken, ...")
 #: -- iki ayri nedensellik zinciri tek cumlede birlesebiliyor.
-_YAN_CUMLE = re.compile(r";|\b\w+(?:arken|erken)\b", re.I)
-_KARSITLIK = re.compile(r"rağmen|karşın|zarar|negatif", re.I)
-_YON_YUKARI = re.compile(r"^(art|yüksel|iyileş|büyü|çıkm|çıkt|çıkar[ak]|"
-                         r"çıkış|pozitifleş)", re.I)
-_YON_ASAGI = re.compile(r"^(düş|geril|azal|daral|kötüleş|in(?:di|er|me)|"
-                        r"negatifleş|zayıfla)", re.I)
+# -KEN BUTUN CEKIMLERIYLE: yalnizca "-arken/-erken" taniniyordu ve
+# "gösterirken", "kalırken" iki ayri zinciri birlestiriyordu -- olculdu
+# (DESA, 2026-12-21: dogru cumle "brüt kâr artışı net kârı düşürdü"
+# diye okundu). "çeken" gibi -ken ile BITEN kokler eslesmiyor: once
+# zaman/kip eki (-r, -yor, -mış, -dır) araniyor.
+_YAN_CUMLE = re.compile(
+    r";|\b\w+(?:[aeıiuü]r|yor|m[ıiuü]ş|d[ıiuü]r)ken\b", re.I)
+# "ancak": ayni nedenin IKI sonucu ("faaliyet kârının düşmesine, ancak
+# net kârın artmasına yol açtı" -- ATAKP); biri digerinin nedeni degil.
+_KARSITLIK = re.compile(r"rağmen|karşın|zarar|negatif|\bancak\b", re.I)
+# YON BILDIRMEYEN KOMSULAR DISARIDA -- olculdu (2026-12-21, yayindaki
+# butun ozetler): "büyük/büyüklüğü" ~180, "düşük" 132, "gerilim" 1,
+# "nakit çıkışı" ~55 kez yon sanilmisti. "Faaliyet kârı ve FAVÖK büyük
+# düşüşler" (ULUSE) ve "yatırım harcamasının büyük ölçüde azalması"
+# (RALYH) DOGRU cumlelerdi ve "artış" diye okunup atildilar.
+_YON_YUKARI = re.compile(r"^(art|yüksel|iyileş|büyü(?!k)|çıkm|çıkt|"
+                         r"çıkar[ak]|pozitifleş)", re.I)
+_YON_ASAGI = re.compile(r"^(düş(?!ük)|geril(?!im)|azal|daral|kötüleş|"
+                        r"in(?:di|er|me)|negatifleş|zayıfla)", re.I)
+#: Olumsuz cekim: "artmadığını", "iyileşmemiştir", "yükseltemediğini".
+#: Kokten SONRA araniyor; yayindaki 341 yon sozcugunde tam olarak 10
+#: olumsuzu yakaliyor, olumlu hicbirine dokunmuyor (olculdu).
+_OLUMSUZ = re.compile(r"m[ae](?:d[ıi]|m[ıi]ş|m[ae]|z)|[ae]m[ae]d")
 _CUMLE = re.compile(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9%])")
 
 
+def _olumsuz_yon(kelime: str) -> bool:
+    """Yon fiili OLUMSUZ cekilmis mi ("artmadığını")."""
+    return bool((_YON_YUKARI.match(kelime) or _YON_ASAGI.match(kelime))
+                and _OLUMSUZ.search(kelime[3:]))
+
+
 def _kelime_yonu(kelime: str) -> int:
+    if _olumsuz_yon(kelime):
+        return 0
     if _YON_YUKARI.match(kelime):
         return 1
     if _YON_ASAGI.match(kelime):
@@ -352,11 +377,81 @@ def _kalem_yonleri(cumle: str) -> list[tuple[str, int]]:
             # iddiasi degil; pencerenin geri kalanina bakilmiyor.
             if kelime.startswith("karşılaştırılama"):
                 break
+            # "net kârın artmadığını" bir yon iddiasi degil; ilerideki
+            # baska bir fiili bu kaleme baglamak da yanlis olurdu.
+            if _olumsuz_yon(kelime):
+                break
             y = _kelime_yonu(kelime)
             if y:
                 sonuc.append((ad, y))
                 break
     return sonuc
+
+
+#: KAR KALEMINE ORAN DEGERI YAZILMIS: "Net kâr ise -%23,2'den -%1,9'a"
+#: (VBTYZ, 2026-12-20; dogrusu net kâr MARJI). Kalem TL ile olculur;
+#: "%A'dan %B'ye" gecisi ancak bir orana ait olabilir. Sayi denetimi
+#: GECIRIR -- iki sayi da girdide var, yanlis olan AD. Olculdu
+#: (2026-12-21): yayinda 18 sayfada 18 cumle, incelenen 12'sinin 12'si
+#: gercek kusur.
+_ORAN_SAYISI = r"[-−]?%\s?[-−]?\d[\d.,]*"
+_KALEM_GECISI = re.compile(
+    r"(?P<ad>(?:brüt|net)\s+k[âa]r|faaliyet\s+k[âa]r|fav[öo]k)"
+    r"(?!l[ıi])(?P<ek>['’]?\w*)(?!\s*marj)"
+    r"(?P<ara>[^.;%]{0,25}?)(?:\bise\s+|\s|\()"
+    r"(?P<a>" + _ORAN_SAYISI + r")\s*['’]?[dt][ae]n\s+"
+    r"(?P<b>" + _ORAN_SAYISI + r")", re.I)
+#: Kalemin marji -- girdide (`uret_bilanco._oranlari`) YALNIZCA bu ikisi
+#: var. Faaliyet kâri ve FAVÖK icin marj modele verilmiyor; onlara
+#: yazilmis gecis dogrulanamaz, onarilmaz, atilir.
+_KALEM_MARJI = {"brüt": "brut_marj", "net": "net_marj"}
+#: Kâr kelimesinin ekine gore "marj" cekimi: kârın -> kâr marjının.
+_MARJ_EKI = {"": "marjı", "ın": "marjının", "in": "marjının",
+             "ı": "marjını", "i": "marjını", "ını": "marjını",
+             "a": "marjına", "e": "marjına",
+             "da": "marjında", "de": "marjında", "ta": "marjında",
+             "dan": "marjından", "den": "marjından", "tan": "marjından"}
+
+
+def _yuvarlama_payi(t: str) -> float:
+    """Metinde yazili sayinin gosterim hassasiyetinin yarisi."""
+    t = t.replace(".", "")
+    hane = len(t.split(",", 1)[1]) if "," in t else 0
+    return 0.5 * 10 ** -hane + 1e-9
+
+
+def marj_etiketini_duzelt(metin: str, simdi: dict | None,
+                          once: dict | None) -> tuple[str, list[str]]:
+    """"net kârın -%2,6'dan -%0,6'ya" -> "net kâr marjının ...".
+
+    YALNIZCA iki deger de o marjin ONCEKI ve SIMDIKI degerine
+    (gosterim yuvarlamasi icinde) esitse. Esit degilse ya da kalemin
+    marji girdide yoksa dokunulmuyor -- `celiskili_cumleler` o
+    cumleyi atiyor. Ad yanlis ama sayi dogru: en kucuk dogru mudahale
+    adi duzeltmek, cumleyi atmak bilgi kaybi olurdu.
+    Doner: (metin, ["eski -> yeni", ...]).
+    """
+    simdi, once = simdi or {}, once or {}
+    degisen = []
+
+    def _degistir(m):
+        ilk = m.group("ad").split()[0].lower()
+        anahtar = _KALEM_MARJI.get(ilk)
+        ek = m.group("ek").lower()
+        if not anahtar or ek not in _MARJ_EKI:
+            return m.group(0)
+        a, b = _metin_sayisi(m.group("a")), _metin_sayisi(m.group("b"))
+        o, s = once.get(anahtar), simdi.get(anahtar)
+        if None in (a, b, o, s):
+            return m.group(0)
+        if (abs(a - o) > _yuvarlama_payi(m.group("a"))
+                or abs(b - s) > _yuvarlama_payi(m.group("b"))):
+            return m.group(0)
+        yeni = m.group("ad") + " " + _MARJ_EKI[ek]
+        degisen.append(f"{m.group('ad')}{m.group('ek')} -> {yeni}")
+        return yeni + m.group(0)[m.end("ek") - m.start():]
+
+    return _KALEM_GECISI.sub(_degistir, metin), degisen
 
 
 def celiskili_cumleler(metin: str, degisimler: dict | None = None,
@@ -384,10 +479,15 @@ def celiskili_cumleler(metin: str, degisimler: dict | None = None,
             if d is not None and abs(d) >= 0.5 and d * y < 0:
                 sebep = f"{ad} yönü veriyle çelişiyor (reel {d:+.1f})"
                 break
+        if not sebep and _KALEM_GECISI.search(cumle):
+            sebep = "kâr kalemine oran değeri yazılmış"
         # NEDENSELLIK YAN CUMLE ICINDE araniyor (";" ayiriyor) ve
         # "rağmen/karşın" varsa aranmiyor: "brüt kâr artışına rağmen
         # faaliyet kârı düştü" dogru bir karsitlik (olculdu, yayinda).
-        for yan in _YAN_CUMLE.split(cumle):
+        # PARANTEZ ICI ATILIYOR: "(net kâr marjı sabit kalırken)" bir
+        # ara not; -ken onu bolerse "net kârın düşmesine ... neden oldu"
+        # zinciri koparsin (MEGMT -- olculdu).
+        for yan in _YAN_CUMLE.split(re.sub(r"\([^()]*\)", " ", cumle)):
             if sebep or not _NEDEN.search(yan) or _KARSITLIK.search(yan):
                 continue
             kar = {y for ad, y in _kalem_yonleri(yan) if ad in KAR_KALEMLERI}
