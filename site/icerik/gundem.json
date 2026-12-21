@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 22,
+  "yorumlanan": 23,
   "haberler": [
     {
       "baslik": "İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026)",
@@ -333,6 +333,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-7-912e1aa5.jpg",
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Trump, Trump Hesapları Hakkında Konuşuyor - Canlı İzleyin",
+      "baslik_kaynak": "Trump Speaking About Trump Accounts - WATCH LIVE",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9903568/Trump-Speaking-About-Trump-Accounts---WATCH-LIVE.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "SpaceX, 17 Aralık itibarıyla Amerikalı çocuklar için açılan 9,2 milyon Trump Hesabının her birine bir adet A Sınıfı hisse dağıtıyor - Web sitesi. $SPCX",
@@ -1626,27 +1652,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
       "foto_atif": "Peter Griffin · CC0"
-    },
-    {
-      "baslik": "Maroš Šefčovič, FT'ye Brüksel'in Çin gibi diğer ülkelerle günde 1 milyar avroluk bir açığı önlemeyi amaçladığını söyledi",
-      "baslik_kaynak": "Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9902709/Maros-Sefcovic-tells-FT-Brussels-aims-to-prevent-a-1bn-a-day-shortfall-with-other-nations-like-China.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-12-22856bbd.jpg",
-      "foto_atif": "Diliff · CC BY-SA 3.0"
     },
     {
       "baslik": "Arch Network, Arch'in değerini 200 milyon dolar olarak belirleyen anlaşmayla kripto kantitatif ticaret şirketi Velox'u 35 milyon dolara satın aldı",
