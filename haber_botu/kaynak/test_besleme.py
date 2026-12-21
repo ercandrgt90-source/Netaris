@@ -99,6 +99,18 @@ esit(besleme.konu_bul("Markete idari para cezası kesildi", "X"),
 esit(besleme.konu_bul("Kaçak yapı ve usulsüz işgallere karşı yeni adım", "X"),
      "Konut ve kira", "usulsuz isgal imar konusudur")
 
+# "Trump Accounts" bir yatirim hesabi PROGRAMI -- aktor isareti
+# " trump " onu Jeopolitik'e atiyordu (olculdu 2026-12-21).
+esit(besleme.konu_bul("Treasury proposes eligible investments for Trump accounts.", "X"),
+     "Vergi ve kamu maliyesi", "Trump Accounts programi jeopolitik degildir")
+esit(besleme.konu_bul("Musk's SpaceX pledge to donate a share each to active Trump Accounts $SPCX", "X"),
+     "Vergi ve kamu maliyesi", "Trump Accounts bagisi jeopolitik degildir")
+esit(besleme.konu_bul("Trump, Amerikalı çocuklar için Trump Hesaplarına otomatik kaydolma", "X"),
+     "Vergi ve kamu maliyesi", "ceviri de ayni konuya dusuyor")
+# Trump'in GERCEK jeopolitik haberi bozulmadi.
+esit(besleme.konu_bul("Trump threatens new sanctions on Iran", "X"),
+     "Jeopolitik", "Trump yaptirim haberi jeopolitik kaliyor")
+
 # GERCEK yaptirim HALA jeopolitik -- suzgec fazla genis olmamali.
 esit(besleme.konu_bul("AB, Rusya'ya yaptırımları genişletmeyi planlıyor", "X"),
      "Jeopolitik", "ulkeye yaptirim jeopolitiktir")

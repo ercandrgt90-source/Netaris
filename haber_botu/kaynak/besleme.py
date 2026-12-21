@@ -1169,6 +1169,18 @@ MECAZ: tuple[tuple[str, str], ...] = (
     # ayni kelime. "Kacak yapi ve usulsuz isgal" bir imar haberi.
     ("usulsuz isgal", "Konut ve kira"),
     ("kacak yapi", "Konut ve kira"),
+
+    # "TRUMP ACCOUNTS" BIR AKTOR DEGIL, BIR PROGRAM.
+    # ---------------------------------------------
+    # ABD'de cocuklar icin acilan vergi avantajli yatirim hesaplari.
+    # " trump " Jeopolitik'te aktor isareti oldugu icin olculdu
+    # (2026-12-21): veritabanindaki bu basliklarin HEPSI Jeopolitik --
+    #   "Treasury proposes eligible investments for Trump accounts."
+    #   "Musk's SpaceX pledge to donate a share each to active Trump Accounts"
+    # Sayfa "Bu neden kritik?" altinda enerji arzi anlatiyor, fotografi
+    # BM Guvenlik Konseyi'ydi. Ayni aile: isaret dogru, BAGLAM yanlis.
+    ("trump account", "Vergi ve kamu maliyesi"),
+    ("trump hesap", "Vergi ve kamu maliyesi"),
 )
 
 
