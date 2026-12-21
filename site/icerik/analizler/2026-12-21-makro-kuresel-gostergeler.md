@@ -29,7 +29,7 @@ Brent petrol 15 Aralık 2026 itibarıyla 83,33 USD/varil seviyesinde. İzlenen 1
 |---|---|---|---|
 | Brent petrol | 83,33 USD/varil | 15 Aralık 2026 | %15,1 geriledi |
 | ABD efektif fed fonu oranı | %4,14 | 18 Aralık 2026 | 25 baz puan yükseldi |
-| ABD 2 yıllık tahvil getirisi | %4,81 | 17 Aralık 2026 | 7 baz puan yükseldi |
+| ABD 2 yıllık tahvil getirisi | %4,81 | 18 Aralık 2026 | 3 baz puan geriledi |
 | ABD 10 yıllık tahvil getirisi | %4,98 | 18 Aralık 2026 | 8 baz puan geriledi |
 
 Her göstergenin son gözlem tarihi farklı olabilir; tabloda her satır kendi tarihini taşır. Dönem değişimi, yukarıdaki pencerenin ilk gözlemine göre hesaplanmıştır.
@@ -40,7 +40,7 @@ Zirveden bugüne %18,2 geri çekilme var; son değer 83,33 dolar. **Bu hareketin
 
 ## ABD faiz tarafı
 
-Efektif fed fonu faizi %4,14 (18 Aralık 2026); dönem içinde 25 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,81, 10 yıllık %4,98. Dönem içinde 2 yıllık 7 baz puan yükseldi, 10 yıllık 8 baz puan geriledi. Aradaki 17 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
+Efektif fed fonu faizi %4,14 (18 Aralık 2026); dönem içinde 25 baz puan yükseldi. Piyasa tarafında 2 yıllık getiri %4,81, 10 yıllık %4,98. Dönem içinde 2 yıllık 3 baz puan geriledi, 10 yıllık 8 baz puan geriledi. Aradaki 17 baz puanlık pozitif fark, uzun vadeli borçlanma faizinin kısa vadeliden yüksek olduğu normal eğim anlamına gelir.
 
 ## Türkiye'ye hangi kanallardan geliyor
 

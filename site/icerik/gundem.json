@@ -31,7 +31,7 @@
   "yorumlanan": 19,
   "haberler": [
     {
-      "baslik": "Fed Kurulu, gerekliliği gözden geçiren nihai kuralı yürürlüğe girene kadar, en büyük ve en karmaşık bankalar için ek sermaye gerekliliğinin 31 Aralık 2027 tarihine kadar 2026 seviyelerinde tutulacağını duyurmuştur",
+      "baslik": "Fed Kurulu, en büyük ve en karmaşık bankalar için ek sermaye gereksiniminin, gereksinimi gözden geçiren nihai kural yürürlüğe girene kadar 31 Aralık 2027 tarihine kadar 2026 seviyelerinde tutulacağını duyurdu",
       "baslik_kaynak": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "ozet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "cevrildi": true,
@@ -50,6 +50,48 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
+    },
+    {
+      "baslik": "ABD Temsilciler Meclisi çip ihracatına yönelik kontrol yasasını onaylayarak Trump'a gönderdi",
+      "baslik_kaynak": "US House approves chips export controls legislation, sends to Trump.",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Dış ticaret",
+      "tarih": "2026-12-22",
+      "tarih_gorunur": "22 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/dis-ticaret-7-912e1aa5.jpg",
+      "foto_atif": "Olga Ernst · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Yapay zekâ çipi ihracat kontrolleri yasası Temsilciler Meclisi'nde nihai onay için doğru yolda",
+      "baslik_kaynak": "AI chip export controls bill on track for final House passage",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9903674/AI-chip-export-controls-bill-on-track-for-final-House-passage.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Dış ticaret",
+      "tarih": "2026-12-22",
+      "tarih_gorunur": "22 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/dis-ticaret-11-d3b27589.jpg",
+      "foto_atif": "Niels Johannes · CC BY-SA 4.0"
     },
     {
       "baslik": "Kuzey Kore lideri Kim Jong Un: Ülkenin nükleer karşılık verme hazırlığı son derece tatmin edici - KCNA",
@@ -104,7 +146,7 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
-      "baslik": "Kuzey Kore lideri Kim Jong Un: Parti, nükleer duruşu güçlendirmeye yönelik ek tedbirler almaya karar verdi - KCNA",
+      "baslik": "Kuzey Kore lideri Kim Jong Un: Parti, nükleer duruşu güçlendirecek ek tedbirler almaya karar verdi - KCNA",
       "baslik_kaynak": "North Korea's Kim Jong Un: Party decides on additional measures to strengthen nuclear posture - KCNA",
       "ozet": "",
       "cevrildi": true,
@@ -130,7 +172,7 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "ABD Enerji Bakanlığı, beş eyaletteki yedi rafinerinin kapasitesini artırmak için Savunma Üretimi Yasası kapsamında sağlanan fonu kullanacak - Açıklama",
+      "baslik": "ABD Enerji Bakanlığı, beş eyaletteki yedi rafineride kapasiteyi artırmak için Savunma Üretimi Yasası kapsamında sağlanan fonu kullanacak - Açıklama",
       "baslik_kaynak": "US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement",
       "ozet": "",
       "cevrildi": true,
@@ -403,7 +445,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -413,8 +455,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
-      "foto_atif": "Innotata · CC BY-SA 3.0"
+      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
     },
     {
       "baslik": "(Araştırma Makalesi) IMES DPS: Küresel Değer Zincirlerinde Arz Şokları ve Enflasyonist Baskılar: Ağ Merkeziliğinin Rolü",
@@ -424,7 +466,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "adres": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -439,8 +481,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-13-981f6df7.jpg",
-      "foto_atif": "Alexander Davronov · CC BY-SA 4.0"
+      "foto": "/statik/foto/enflasyon-11-93446832.jpg",
+      "foto_atif": "Wikimedia Commons · CC BY-SA 2.5"
     },
     {
       "baslik": "Japonya'daki Menkul Kıymet Finansman İşlemlerine İlişkin İstatistikler",
@@ -450,7 +492,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Piyasa düzenlemesi",
@@ -460,8 +502,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/piyasa-duzenlemesi-7-845579cb.jpg",
-      "foto_atif": "Arild Vågen · CC BY-SA 4.0"
+      "foto": "/statik/foto/piyasa-duzenlemesi-9-29b01285.jpg",
+      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "ESMA, MiFIR şeffaflık gerekliliklerine ilişkin güncellenmiş rehberini yayımladı",
@@ -548,7 +590,7 @@
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
     },
     {
-      "baslik": "ABD-Kolombiya Ticaret Anlaşması, Amerikalı Çiftçiler, Üreticiler ve İmalatçılardan Övgü Topluyor",
+      "baslik": "ABD-Kolombiya Ticaret Anlaşması Amerikan Çiftçilerinden, Üreticilerinden ve İmalatçılarından Övgü Topluyor",
       "baslik_kaynak": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
       "ozet": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers pbrouillette Mon, 12/21/2026 - 15:26 WASHINGTON — Last week, President Trump announced an Agreement on Reciprocal Trade with Colombia, eliminating all tariffs on U.S. agricultural exports and unlocking greater access for U.S.",
       "cevrildi": true,
@@ -611,7 +653,7 @@
       "foto_atif": "KOMUnews · CC BY 2.0"
     },
     {
-      "baslik": "RBNZ Başkanı Breman: Yeni Zelanda dolarındaki sürekli zayıflık enflasyonu etkileyebilir",
+      "baslik": "RBNZ Başkanı Breman: NZ$'ın sürekli zayıflaması enflasyonu etkileyebilir",
       "baslik_kaynak": "RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation.",
       "ozet": "",
       "cevrildi": true,
@@ -742,7 +784,7 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "OpenAI, güvenlik açığı bulma ve yamalama için GPT-6.2 Cyber'ı piyasaya sürüyor",
+      "baslik": "OpenAI, güvenlik açığı bulma ve düzeltme için GPT-6.2 Cyber'ı piyasaya sürüyor",
       "baslik_kaynak": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching.",
       "ozet": "",
       "cevrildi": true,
@@ -1712,49 +1754,7 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
-      "baslik": "Strategy, toplam 68,3 milyon $ satın alma bedeli karşılığında 1.500 Bitcoin satın aldı",
-      "baslik_kaynak": "Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
-      "ozet": "Average purchase price $45,551 December 14 to December 20",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
-      "foto_atif": "Satheesh Sankaran · CC BY 2.0"
-    },
-    {
-      "baslik": "Teminatlı Gecelik Finansman Oranı %4,18 (18 Aralık) - %4,17 (17 Aralık)",
-      "baslik_kaynak": "Secured Overnight Financing Rate 4.18% December 18 vs 4.17% December 17.",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9903165/Secured-Overnight-Financing-Rate-418-December-18-vs-417-December-17.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Şirket haberleri",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-7-0e2a9249.jpg",
-      "foto_atif": "Myotus · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Temsilciler Meclisi, savaş ve ölümle ilgili tahmin piyasası bahislerini yasaklayan tasarıyı onaylayarak Trump'ın masasına gönderdi",
+      "baslik": "Temsilciler Meclisi, savaş ve ölümle ilgili tahmin piyasası bahislerini yasaklayan tasarıyı kabul ederek Trump'ın masasına gönderdi",
       "baslik_kaynak": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
       "ozet": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
       "cevrildi": true,
@@ -1927,7 +1927,7 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
-      "baslik": "JPMorgan, blokchain mevduat hizmetlerini Japon kredi kuruluşlarına genişletiyor",
+      "baslik": "JPMorgan, blokzincir mevduat hizmetlerini Japon kredi kuruluşlarına genişletiyor",
       "baslik_kaynak": "JPMorgan extends blockchain deposit services to Japanese lenders",
       "ozet": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
       "cevrildi": true,
@@ -2568,7 +2568,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2578,8 +2578,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
-      "foto_atif": "Kidfly182 · CC BY 4.0"
+      "foto": "/statik/foto/para-politikasi-7-d50cfe6c.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
     },
     {
       "baslik": "ESMA, CSD temerrüt yönetiminin güçlendirilmesi konusunda istişarede bulunuyor",
