@@ -206,5 +206,25 @@ iddia("bilanco_yorum.marj_etiketini_duzelt(" in kaynak
       "uretim yolu once onariyor sonra ayikliyor")
 iddia("cümle atıldı -- {_a}\")" in kaynak, "gunluk cumleyi kesmiyor")
 
+# --- yeniden uretim kota gununun sonunda (2026-12-21) ---
+from datetime import datetime, timezone, timedelta  # noqa: E402
+_utc = lambda h: datetime(2026, 12, 21, h, 23, tzinfo=timezone.utc)  # noqa
+iddia(not u.yeniden_uretim_saati_mi(_utc(1), "cloudflare"),
+      "01:23 UTC: kuyruk haber kotasini yemiyor")
+iddia(not u.yeniden_uretim_saati_mi(_utc(17), "cloudflare"), "17 UTC: hayir")
+iddia(u.yeniden_uretim_saati_mi(_utc(21), "cloudflare"), "21 UTC: evet")
+iddia(u.yeniden_uretim_saati_mi(
+    datetime(2026, 12, 22, 0, 30, tzinfo=timezone(timedelta(hours=3))),
+    "cloudflare") is True, "TR 00:30 = 21:30 UTC: saat UTC'ye cevriliyor")
+iddia(u.yeniden_uretim_saati_mi(_utc(1), "cloudflare", once="VBTYZ"),
+      "elle istenen kod saatten bagimsiz")
+iddia(u.yeniden_uretim_saati_mi(_utc(1), "anthropic"),
+      "kota paylasimi yoksa saatten bagimsiz")
+_ana = kaynak[kaynak.index("def main"):]
+iddia("yeniden_uretim_saati_mi(once=n.once)" in _ana
+      and _ana.index("yeniden_uretim_saati_mi(") < _ana.index(
+          "anlamsiz_yuzde_sayfalari()"),
+      "ana akis kapiyi kuyruktan ONCE uyguluyor")
+
 print(f"\n{'TAMAM' if not _kaldi else f'{_kaldi} KALDI'}")
 sys.exit(1 if _kaldi else 0)

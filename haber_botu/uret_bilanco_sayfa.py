@@ -1273,6 +1273,39 @@ def karsilastirilamaz_izi(metin: str) -> bool:
     return ozet_kusuru(metin)
 
 
+#: YENIDEN URETIM KOTA GUNUNUN SONUNDA -- olculdu (2026-12-21).
+#:
+#: Cloudflare Workers AI ucretsiz kotasi gunde 10.000 neuron ve
+#: 00:00 UTC'de sifirlaniyor. Haber yorumlari da AYNI kotayi
+#: kullaniyor. 01:23 UTC'deki bilanco kosusu 25 sayfalik yeniden
+#: uretimle gunun hakkini sifirlanir sifirlanmaz harciyordu; haber
+#: yorumlari ardindan butun gun HTTP 429 aldi:
+#:
+#:     12-17  11:13'ten   12-18  00:05'ten   12-19  03:50'ten
+#:     12-21  04:20'den itibaren (gunluk: "daily free allocation")
+#:
+#: Sabah kosusu olmayan 12-20'de haber yorumlari gun boyu 429 almadi.
+#: Birikmis kuyruk ZAMANA DUYARLI DEGIL; haber yorumu oyle. Kuyruk
+#: gunun son saatlerinde, sifirlanmadan once ARTAN hakki kullaniyor.
+#: Yeni bildirilen bilancolarin ILK uretimi bu kapiya tabi degil.
+YENIDEN_URETIM_UTC_SAATI = 18
+
+
+def yeniden_uretim_saati_mi(simdi=None, saglayici=None,
+                            once: str = "") -> bool:
+    """Birikmis yeniden uretim kuyrugu bu saatte calissin mi."""
+    import os                                        # noqa: PLC0415
+    from datetime import datetime, timezone          # noqa: PLC0415
+    if once.strip():
+        return True        # elle istenen kod: bilerek, simdi
+    saglayici = (saglayici if saglayici is not None
+                 else os.environ.get("NETARIS_AI_SAGLAYICI", "cloudflare"))
+    if (saglayici or "cloudflare").strip().lower() != "cloudflare":
+        return True        # kota paylasimi yalnizca Cloudflare'de
+    simdi = simdi or datetime.now(timezone.utc)
+    return simdi.astimezone(timezone.utc).hour >= YENIDEN_URETIM_UTC_SAATI
+
+
 def acil_yeniden_kodlar() -> set[str]:
     """Ozeti yanlis olan yayimlanmis bilanco sayfalarinin kodlari."""
     kodlar: set[str] = set()
@@ -1744,6 +1777,11 @@ def main() -> int:
     a.add_argument("--once", default="",
                    help="yeniden üretimde önce bu kodlar: VBTYZ,OSTIM")
     n = a.parse_args()
+    if n.anlamsiz_yuzde and not yeniden_uretim_saati_mi(once=n.once):
+        print("yeniden üretim ERTELENDİ: haber yorumlarıyla aynı AI "
+              f"kotası; kuyruk {YENIDEN_URETIM_UTC_SAATI}:00 UTC'den "
+              "sonraki koşuda işlenir (bkz. YENIDEN_URETIM_UTC_SAATI)")
+        return 0
 
     # SAGLAYICI DURUMU EN BASTA, TEK SATIRDA.
     #
