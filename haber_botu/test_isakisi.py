@@ -1482,9 +1482,13 @@ _kur = ["\n".join(x for x in (a.get("run") or "").splitlines()
         for a in _bil_adim if "site/insa.py" in (a.get("run") or "")]
 dogru(f"bilanco.yml siteyi kuruyor ({len(_kur)})", len(_kur) >= 1)
 for _r in _kur:
-    _i = _r.find(":haber_botu/netaris.db")
+    # Veritabani parcalar halinde (2026-12-21): origin'deki parca
+    # dizini aciliyor ve dogrulanarak birlestiriliyor.
+    _i = _r.find('git archive "origin/')
+    _j = _r.find("db_parca.py birlestir")
     dogru("bilanco.yml insa'dan ONCE origin'deki veritabanini aliyor",
-          0 <= _i < _r.find("site/insa.py"))
+          0 <= _i < _j < _r.find("site/insa.py")
+          and "haber_botu/netaris_db_parca" in _r[_i:_j])
 
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)

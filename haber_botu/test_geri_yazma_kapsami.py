@@ -64,8 +64,10 @@ def esit(bulunan, beklenen, aciklama: str) -> None:
 #: dakikada yaziyor ve 47 MB'lik ikili bir dosyayi iki akisin
 #: yazmasi, birinin otekinin satirlarini SESSIZCE ezmesi demek.
 #: Bilanco redleri bu yuzden `bilanco_ai_ret.json`a da yaziliyor.
+#: Veritabani 2026-12-21'den beri PARCALAR halinde yaziliyor
+#: (`haber_botu/db_parca.py`); muaf olan yol parca dizini.
 MUAF = {
-    "haber_botu/netaris.db":
+    "haber_botu/netaris_db_parca":
         "haber hatti ayni dosyayi yaziyor -- iki yazici birbirini ezer",
 }
 
@@ -201,7 +203,7 @@ print("3. MUAF listesi GERCEKTEN muaf -- sessizce genisletilemez")
 # (iki yazici birbirini ezer) ihlal edilmis olur.
 for _m in MUAF:
     esit(_m in _liste, False, f"muaf yol listede değil: {_m}")
-esit(sorted(MUAF), ["haber_botu/netaris.db"],
+esit(sorted(MUAF), ["haber_botu/netaris_db_parca"],
      "muaf listesi tek yoldan oluşuyor (büyürse gerekçesi yazılmalı)")
 
 # ---------------------------------------------------------------

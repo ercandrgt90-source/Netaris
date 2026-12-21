@@ -219,6 +219,15 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      # VERITABANI DEPODA PARCALAR HALINDE (haber_botu/db_parca.py).
+      #
+      # GitHub 100 MB ustu dosyayi reddediyor ve netaris.db oraya
+      # yuruyordu. Parcalar TESTLERDEN ONCE birlestiriliyor: veritabanina
+      # bakan sinamalar dosyayi burada buluyor. Kunye tutmazsa adim
+      # KIRMIZI duser -- bozuk birlesimle uretim yapmaktan iyidir.
+      - name: Veritabanını parçalardan birleştir
+        run: python haber_botu/db_parca.py birlestir
+
       - name: Bağımlılıkları kur
         run: |
           python -m pip install --upgrade pip
@@ -657,7 +666,14 @@ jobs:
           # SOGUK baslar: her sirket 'ilk gorulme' sayilir, hicbir gecis
           # fark edilmez, nobetci hicbir zaman tetiklemez. Yani dosya bu
           # listede olmadan duzenegin tamami OLU olurdu.
-          for y in haber_botu/netaris.db \
+          # VERITABANI PARCA OLARAK YAZILIYOR (bkz. haber_botu/db_parca.py).
+          # `netaris.db` artik `.gitignore`da; bolme YOLLAR'dan ONCE,
+          # parcalar da listede. Bolme duserse adim KIRMIZI -- yarim
+          # islem gunluguyle bolunmus bir dosyayi itmektense.
+          if [ -e haber_botu/netaris.db ]; then
+            python haber_botu/db_parca.py bol
+          fi
+          for y in haber_botu/netaris_db_parca \
                    haber_botu/kaynak/ceviri_onbellek.json \
                    haber_botu/kaynak/foto_kayit.json \
                    haber_botu/kaynak/bilanco_nobet.json \
@@ -673,18 +689,20 @@ jobs:
             exit 0
           fi
 
-          # DEPO BOYUTU SAAT BOMBASI.
+          # DEPO BOYUTU SAAT BOMBASI -- PARCALAMAYLA KAPANDI.
           #
-          # GitHub 100 MB ustundeki dosyayi REDDEDIYOR; o gun bu adim
-          # itemez ve hat durur. Olculdu (2026-12-20): netaris.db 69 MB,
-          # Aralik'ta gunde ~0,58 MB buyuyor -> sinira ~53 gun. Push
-          # zaten "50 MB'tan buyuk" uyarisi veriyordu ama kimse okumuyor.
-          DB_MB=$(( $(stat -c %s haber_botu/netaris.db 2>/dev/null || echo 0) / 1048576 ))
-          if [ "$DB_MB" -ge 95 ]; then
-            echo "::error::netaris.db ${DB_MB} MB -- GitHub 100 MB ustunu reddeder, geri yazma kirilmak uzere"
-          elif [ "$DB_MB" -ge 80 ]; then
-            echo "::warning::netaris.db ${DB_MB} MB -- GitHub siniri 100 MB"
-          fi
+          # GitHub 100 MB ustundeki dosyayi REDDEDIYOR. netaris.db 70 MB
+          # olup haftada ~4 MB buyurken (2026-12-21) parcalara bolundu;
+          # her parca 32 MiB'ta sabit. Bu kontrol parcalamanin kendisini
+          # dogruluyor: sinirli boyu asan bir parca varsa bolme bozulmus
+          # demektir.
+          for p in haber_botu/netaris_db_parca/*.parca; do
+            [ -e "$p" ] || continue
+            P_MB=$(( $(stat -c %s "$p") / 1048576 ))
+            if [ "$P_MB" -ge 50 ]; then
+              echo "::error::$p ${P_MB} MB -- parca siniri asildi, bolme bozuk"
+            fi
+          done
 
           # REBASE KULLANILMIYOR -- bilincli.
           #
@@ -771,6 +789,17 @@ jobs:
           { git diff --name-only --diff-filter=d "${GITHUB_SHA}" -- $YOLLAR
             git ls-files --others --exclude-standard -- $YOLLAR
           } | sort -u > "$KENDI"
+          # VERITABANI BIR BUTUN: bir parca degistiyse HEPSI yaziliyor.
+          #
+          # Yalnizca degisen parcayi yazmak, araya baska bir yazici
+          # girdiginde iki surumun parcalarini KARISTIRIR -- depoda
+          # SQLite'in her zaman fark etmedigi bozuk bir dosya kalir.
+          # Tek dosyadaki "son yazan kazanir" anlami boyle korunuyor;
+          # kunyedeki SHA-256 da birlestirirken ayni seyi denetliyor.
+          if grep -q '^haber_botu/netaris_db_parca/' "$KENDI"; then
+            ls haber_botu/netaris_db_parca/* >> "$KENDI"
+            sort -u -o "$KENDI" "$KENDI"
+          fi
           echo "bu kosunun degistirdigi veri dosyasi: $(wc -l < "$KENDI")"
           kendi_asamala() {
             grep -v '^site/icerik/sayfalar/' "$KENDI" \

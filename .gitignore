@@ -50,11 +50,18 @@ haber_botu/kaynak/_onbellek/
 # Node
 node_modules/
 
-# NOT: haber_botu/netaris.db BILINCLI OLARAK depoda tutuluyor.
-# Beynin butun gecmisi orada; her calistirmada ustune yazilan bir dosya
-# degil, biriktiren bir depo. GitHub Actions calisip veri ekledikten
-# sonra geri commit ediyor -- boylece gecmis makineden bagimsiz kaliyor
-# ve git gecmisi denetim izi oluyor.
+# NOT: haber_botu/netaris.db'nin ICERIGI depoda -- ama PARCALAR halinde,
+# haber_botu/netaris_db_parca/ altinda (bkz. haber_botu/db_parca.py).
+# Beynin butun gecmisi orada; GitHub Actions veri ekledikten sonra
+# parcalari geri commit ediyor, git gecmisi denetim izi olmaya devam
+# ediyor. Dosyanin kendisi depoda DEGIL: GitHub 100 MB ustunu
+# reddediyor ve dosya oraya yuruyordu (2026-12-21: 70 MB, haftada
+# ~4 MB). Yerelde `git pull` sonrasi:
+#     python haber_botu/db_parca.py birlestir
+haber_botu/netaris.db
+haber_botu/netaris.db-journal
+haber_botu/netaris.db.birlesiyor
+haber_botu/netaris_db_parca/*.gecici
 
 haber_botu/*.db.yedek
 site/yonlendirme.json

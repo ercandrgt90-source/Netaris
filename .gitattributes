@@ -18,6 +18,8 @@
 *.db binary
 *.sqlite binary
 *.sqlite3 binary
+# netaris.db'nin parcalari (haber_botu/db_parca.py) -- ham SQLite sayfalari.
+*.parca binary
 
 *.jpg binary
 *.jpeg binary

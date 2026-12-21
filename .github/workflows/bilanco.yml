@@ -317,6 +317,11 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      # VERITABANI DEPODA PARCALAR HALINDE (haber_botu/db_parca.py).
+      # Bu akis onu yazmiyor ama okuyor (nobetci, sayfa uretimi, insa).
+      - name: Veritabanını parçalardan birleştir
+        run: python haber_botu/db_parca.py birlestir
+
       - name: Bağımlılıkları kur
         run: |
           python -m pip install --upgrade pip
@@ -661,11 +666,17 @@ jobs:
       # eski veriden kotu.
       - name: Siteyi kur ve denetle
         run: |
+          # Veritabani parcalar halinde: origin'deki parca dizini gecici
+          # bir yere aciliyor ve KUNYEYLE DOGRULANARAK birlestiriliyor.
+          # Tutmazsa (yarim itilmis, karisik surum) checkout surumu kalir.
+          TAZE="${RUNNER_TEMP}/taze-db"
+          rm -rf "$TAZE" && mkdir -p "$TAZE"
           if git fetch --quiet origin "${GITHUB_REF_NAME}" \
-             && git show "origin/${GITHUB_REF_NAME}:haber_botu/netaris.db" \
-                  > "${RUNNER_TEMP}/netaris.db" \
-             && [ -s "${RUNNER_TEMP}/netaris.db" ]; then
-            mv "${RUNNER_TEMP}/netaris.db" haber_botu/netaris.db
+             && git archive "origin/${GITHUB_REF_NAME}" haber_botu/netaris_db_parca \
+                  | tar -x -C "$TAZE" \
+             && python haber_botu/db_parca.py birlestir \
+                  --dizin "$TAZE/haber_botu/netaris_db_parca" \
+                  --hedef haber_botu/netaris.db; then
             echo "veritabani: origin/${GITHUB_REF_NAME} ($(git rev-parse --short "origin/${GITHUB_REF_NAME}"))"
           else
             echo "::warning::taze veritabani alinamadi; checkout surumuyle kuruluyor"
