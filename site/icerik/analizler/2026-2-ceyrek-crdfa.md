@@ -85,7 +85,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **
 | Net kâr marjı | %220,4 | %11,6 |
 | Özkaynak kârlılığı | %30,1 | %3,9 |
 | Cari oran | 1,24 | 5,73 |
-| Borç / özkaynak | 0,79 | -0,02 |
+| Net borç / özkaynak | 0,79 | -0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

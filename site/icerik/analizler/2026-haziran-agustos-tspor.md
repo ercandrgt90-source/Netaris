@@ -86,7 +86,7 @@ Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 4 şirketin
 | Net kâr marjı | %54,3 | %16,8 |
 | Özkaynak kârlılığı | %6,4 | %3,5 |
 | Cari oran | 0,68 | 0,67 |
-| Borç / özkaynak | 0,00 | 0,33 |
+| Net borç / özkaynak | 0,00 | 0,33 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

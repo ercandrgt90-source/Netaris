@@ -60,7 +60,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründeki 63 şirketin **medyan
 | Net kâr marjı | -%1,5 | %1,7 |
 | Özkaynak kârlılığı | -%0,4 | %0,7 |
 | Cari oran | 1,16 | 1,29 |
-| Borç / özkaynak | 0,00 | 0,13 |
+| Net borç / özkaynak | 0,00 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

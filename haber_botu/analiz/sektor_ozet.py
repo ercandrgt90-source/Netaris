@@ -46,7 +46,11 @@ ORANLAR = (
     ("net_marj", "Net kâr marjı"),
     ("roe", "Özkaynak kârlılığı"),
     ("cari_oran", "Cari oran"),
-    ("borc_ozkaynak", "Borç / özkaynak"),
+    # NET borc: `uret_bilanco._oranlari` (finansal borc - nakit) / ozkaynak.
+    # "Borç / özkaynak" yaziyordu; olculdu (2026-12-21): ALCTL sayfasi
+    # ozkaynak 3,59 milyar TL iken "-0,35x" gosteriyordu -- brut borcla
+    # imkansiz, net nakitle dogru. Sayi dogru, ADI yanlisti.
+    ("borc_ozkaynak", "Net borç / özkaynak"),
 )
 
 

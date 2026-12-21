@@ -83,7 +83,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 21 şirketin 
 | Net kâr marjı | -%1,3 | %0,5 |
 | Özkaynak kârlılığı | -%0,7 | %2,0 |
 | Cari oran | 2,38 | 1,36 |
-| Borç / özkaynak | -0,09 | 0,01 |
+| Net borç / özkaynak | -0,09 | 0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

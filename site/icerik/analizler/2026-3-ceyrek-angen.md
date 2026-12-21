@@ -86,7 +86,7 @@ Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 5 şirketin *
 | Net kâr marjı | %21,6 | -%11,2 |
 | Özkaynak kârlılığı | %2,7 | -%0,8 |
 | Cari oran | 1,40 | 1,40 |
-| Borç / özkaynak | 0,31 | 0,01 |
+| Net borç / özkaynak | 0,31 | 0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

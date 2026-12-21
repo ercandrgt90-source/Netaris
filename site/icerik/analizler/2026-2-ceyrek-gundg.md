@@ -83,7 +83,7 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 4 şirk
 | --- | ---: | ---: |
 | Özkaynak kârlılığı | -%4,7 | -%0,8 |
 | Cari oran | 17,02 | 1,88 |
-| Borç / özkaynak | -0,77 | 0,23 |
+| Net borç / özkaynak | -0,77 | 0,23 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

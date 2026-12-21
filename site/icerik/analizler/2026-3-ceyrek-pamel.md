@@ -72,7 +72,7 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şi
 | Net kâr marjı | -%698,2 | %5,0 |
 | Özkaynak kârlılığı | -%14,1 | %0,4 |
 | Cari oran | 1,22 | 0,86 |
-| Borç / özkaynak | -0,01 | 0,13 |
+| Net borç / özkaynak | -0,01 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

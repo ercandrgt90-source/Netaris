@@ -84,7 +84,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 | Net kâr marjı | -%7,9 | -%1,9 |
 | Özkaynak kârlılığı | -%0,8 | -%0,4 |
 | Cari oran | 1,62 | 1,35 |
-| Borç / özkaynak | 0,34 | 0,22 |
+| Net borç / özkaynak | 0,34 | 0,22 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

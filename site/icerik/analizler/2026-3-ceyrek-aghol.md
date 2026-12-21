@@ -91,7 +91,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 18 şirketin **
 | Net kâr marjı | %1,0 | -%2,3 |
 | Özkaynak kârlılığı | %0,6 | -%1,3 |
 | Cari oran | 0,97 | 1,43 |
-| Borç / özkaynak | 0,21 | 0,08 |
+| Net borç / özkaynak | 0,21 | 0,08 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -90,7 +90,7 @@ Karşılaştırma Enerji sektöründe **aynı dönemi bildiren** 3 şirketin **m
 | Net kâr marjı | %14,5 | %1,8 |
 | Özkaynak kârlılığı | %12,9 | %1,2 |
 | Cari oran | 1,38 | 1,88 |
-| Borç / özkaynak | -0,38 | -0,07 |
+| Net borç / özkaynak | -0,38 | -0,07 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

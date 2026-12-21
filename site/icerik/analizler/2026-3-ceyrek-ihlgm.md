@@ -83,7 +83,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 25 şirket
 | Net kâr marjı | %51,0 | %22,4 |
 | Özkaynak kârlılığı | %5,6 | %0,9 |
 | Cari oran | 3,47 | 8,78 |
-| Borç / özkaynak | 0,05 | 0,00 |
+| Net borç / özkaynak | 0,05 | 0,00 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

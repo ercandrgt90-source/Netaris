@@ -89,7 +89,7 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 27 şirk
 | Net kâr marjı | %2,2 | %3,3 |
 | Özkaynak kârlılığı | %1,3 | %1,3 |
 | Cari oran | 0,48 | 1,32 |
-| Borç / özkaynak | 1,28 | 0,19 |
+| Net borç / özkaynak | 1,28 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

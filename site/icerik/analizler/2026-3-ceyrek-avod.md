@@ -86,7 +86,7 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 35 şir
 | Net kâr marjı | -%14,2 | -%1,2 |
 | Özkaynak kârlılığı | -%3,3 | -%0,1 |
 | Cari oran | 1,18 | 1,61 |
-| Borç / özkaynak | 0,33 | 0,16 |
+| Net borç / özkaynak | 0,33 | 0,16 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

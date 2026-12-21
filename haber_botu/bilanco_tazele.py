@@ -965,6 +965,8 @@ def _bos_tablolari_at(metin: str) -> str:
 #: Sayfanin KENDI oran tablosundaki satir adi -> `_oranlari` anahtari.
 _ORAN_SATIRI = {"Brüt kâr marjı": "brut_marj", "Net kâr marjı": "net_marj",
                 "Özkaynak kârlılığı": "roe", "Cari oran": "cari_oran",
+                "Net borç / özkaynak": "borc_ozkaynak",
+                # 2026-12-21 oncesi sayfalarin adi -- ayni oran.
                 "Borç / özkaynak": "borc_ozkaynak"}
 #: Cumle siniri: noktadan sonra BUYUK harf. "3. çeyrek" (kucuk harf)
 #: ve "A.Ş. 2026" (rakam) bolunmuyor; ondalik virgul zaten nokta degil.

@@ -60,7 +60,7 @@ Karşılaştırma Temel malzeme sektöründeki 42 şirketin **medyanına** göre
 | Net kâr marjı | -%18,1 | -%0,2 |
 | Özkaynak kârlılığı | -%10,3 | -%0,1 |
 | Cari oran | 2,98 | 1,36 |
-| Borç / özkaynak | -0,31 | 0,21 |
+| Net borç / özkaynak | -0,31 | 0,21 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
