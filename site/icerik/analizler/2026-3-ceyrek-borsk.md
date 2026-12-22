@@ -1,13 +1,13 @@
 ---
 slug: borsk-2026-3-ceyrek
 baslik: BOR ŞEKER A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,2 düşmesi, brüt kârın %21,3 artması ve faaliyet kârının %97,7 yükselmesi, satışların azalmasına rağmen maliyet ve giderlerdeki iyileşmenin kâr kalemlerini desteklediğini gösteriyor; bu iyileşme, FAVÖK'ün %42,3 gerilemesiyle birlikte, yatırım harcaması ve faaliyet nakit akışının…
+ozet: Cari oran 4,61'den 1,57'ye gerilemiş, ancak sektör medyanı 1,57 olduğu için likidite seviyesi sektörel ortalamaya eşitlenmiş; net borç/özkaynak oranı 0,07 olarak düşük kalmış, bu da borç yükünün hafif olduğunu işaret ediyor.
 sirket: BOR ŞEKER A.Ş.
 kod: BORSK
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-12-17
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,2 düşmesi, brüt kârın %21,3 artması ve faaliyet kârının %97,7 yükselmesi, satışların azalmasına rağmen maliyet ve giderlerdeki iyileşmenin kâr kalemlerini desteklediğini gösteriyor; bu iyileşme, FAVÖK'ün %42,3 gerilemesiyle birlikte, yatırım harcaması ve faaliyet nakit akışının sırasıyla %449,9 ve %373,5 artmasıyla finanse edildi. Özkaynak %20,6 artarak 8,13 milyar TL'ye yükselirken, aktif toplamı %56,0 artışla 11,86 milyar TL oldu; net borç ise %4430,2 artışla 0,55 milyar TL'ye çıktı, ancak net borç/özkaynak oranı 0,07 ile sektör medyanı 0,14 altında kaldı. Brüt kâr marjı %10,4 (sektör medyanı %19,5) ve net kâr marjı –%15,4 (sektör medyanı %0,1) arasındaki fark, kârlılıkta sektör ortalamasının altında kalındığını, cari oran ise sektör medyanı 1,57 ile eşit olduğunu ortaya koyuyor.
+Cari oran 4,61'den 1,57'ye gerilemiş, ancak sektör medyanı 1,57 olduğu için likidite seviyesi sektörel ortalamaya eşitlenmiş; net borç/özkaynak oranı 0,07 olarak düşük kalmış, bu da borç yükünün hafif olduğunu işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,7 @@ Hasılatın %15,2 düşmesi, brüt kârın %21,3 artması ve faaliyet kârının
 | Aktif toplamı | %56,0 |
 | Ticari alacaklar | %17,9 |
 | Stoklar | %73,6 |
-| Net borç | %4430,2 |
+| Net borç | karşılaştırılamaz |
 | Faaliyet nakit akışı | %373,5 |
 | Yatırım harcaması | %449,9 |
 

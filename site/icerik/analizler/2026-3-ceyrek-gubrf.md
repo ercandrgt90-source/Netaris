@@ -1,13 +1,13 @@
 ---
 slug: gubrf-2026-3-ceyrek
 baslik: GÜBRE FABRİKALARI T.A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,7 artması, aktif toplamındaki %39,1 yükselişle birlikte özkaynakların %43,7 artmasına yol açarken, brüt kârın %15,4 düşmesi brüt kâr marjının %18,3 seviyesinde sektör medyanının %16,5'ini aşmasına rağmen faaliyet ve FAVÖK kârlarındaki %44,4 ve %39,3 gerilemelerin nedeni oldu; net…
+ozet: Hasılat %17,7 artarak 18,13 milyar TL'ye yükselirken brüt kâr %15,4 düşmüş, bu durum brüt kâr marjının %25,4'ten %18,3'e gerilemesine yansımıştır; aynı şekilde faaliyet kârı ve FAVÖK de büyük düşüşler (%44,4 ve %41,1) göstermiştir.…
 sirket: GÜBRE FABRİKALARI T.A.Ş.
 kod: GUBRF
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-18
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,7 artması, aktif toplamındaki %39,1 yükselişle birlikte özkaynakların %43,7 artmasına yol açarken, brüt kârın %15,4 düşmesi brüt kâr marjının %18,3 seviyesinde sektör medyanının %16,5'ini aşmasına rağmen faaliyet ve FAVÖK kârlarındaki %44,4 ve %39,3 gerilemelerin nedeni oldu; net kârın sadece %1,0 artması ise net kâr marjının %13,5 ile sektör ortalamasının %1,0'ını çok üstünde kalmasını sağladı. Net borcun -%3687,5 değişmesi ve net borç/özkaynak oranının -0,11'e gerilemesi, cari oranın 1,52'ye yükselmesiyle birlikte likidite pozisyonunun güçlenmesine işaret ederken, faaliyet nakit akışındaki %3,8 düşüş yatırım harcamasındaki %268,5 artışla dengelenmiştir. Özkaynak kârlılığı %5,0, sektör medyanı %0,4 olduğu için özkaynakların büyümesi ve kârlılık artışı, brüt ve net kâr marjlarındaki yüksek oranlarla paralel bir ilişki göstermektedir.
+Hasılat %17,7 artarak 18,13 milyar TL'ye yükselirken brüt kâr %15,4 düşmüş, bu durum brüt kâr marjının %25,4'ten %18,3'e gerilemesine yansımıştır; aynı şekilde faaliyet kârı ve FAVÖK de büyük düşüşler (%44,4 ve %41,1) göstermiştir. Net kâr ise %1,0 artışla 2,44 milyar TL'ye ulaşmış, bu da net kâr marjının %15,7'den %13,5'e gerilemesiyle uyumludur. Özkaynak %43,7 artarak 48,51 milyar TL, aktif toplamı %39,1 artarak 85,52 milyar TL olmuş; bu büyüme cari oranı 0,83'ten 1,52'ye yükseltirken net borç –5,48 milyar TL'ye (net borç/özkaynak –0,11) dönüşmüş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %17,7 artması, aktif toplamındaki %39,1 yükselişle birlikte özk
 | Hasılat | %17,7 |
 | Brüt kâr | -%15,4 |
 | Faaliyet kârı | -%44,4 |
-| FAVÖK | -%39,3 |
+| FAVÖK | -%41,1 |
 | Net kâr | %1,0 |
 | Özkaynak | %43,7 |
 | Aktif toplamı | %39,1 |
@@ -66,7 +66,7 @@ Hasılatın %17,7 artması, aktif toplamındaki %39,1 yükselişle birlikte özk
 | Hasılat | 18,13 | 15,98 | 23,96 | 15,67 |
 | Brüt kâr | 3,31 | 4,33 | 6,33 | 3,51 |
 | Faaliyet kârı | 1,87 | 3,81 | 5,00 | 2,43 |
-| FAVÖK | 2,30 | 4,24 | 5,43 | 2,87 |
+| FAVÖK | 2,30 | 4,29 | 5,30 | 2,84 |
 | Net kâr | 2,44 | 1,75 | 3,29 | 1,24 |
 | Özkaynak | 48,51 | 46,06 | 42,12 | 35,97 |
 | Aktif toplamı | 85,52 | 78,74 | 71,72 | 64,46 |
@@ -82,14 +82,14 @@ Hasılatın %17,7 artması, aktif toplamındaki %39,1 yükselişle birlikte özk
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %18,3 | %16,5 |
-| Net kâr marjı | %13,5 | %1,0 |
-| Özkaynak kârlılığı | %5,0 | %0,4 |
-| Cari oran | 1,52 | 1,47 |
+| Brüt kâr marjı | %18,3 | %18,4 |
+| Net kâr marjı | %13,5 | %1,3 |
+| Özkaynak kârlılığı | %5,0 | %0,5 |
+| Cari oran | 1,52 | 1,48 |
 | Net borç / özkaynak | -0,11 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

@@ -1,13 +1,13 @@
 ---
 slug: cvkmd-2026-3-ceyrek
 baslik: CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,7'ye (sektör medyanı %18,4) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %2,3) ile pozitif 1,11 milyar TL'ye dönmesine…
+ozet: Hasılatın %187,8 artması brüt kârı %430,1 yükselterek brüt kâr marjını %25,9'dan %47,7'ye, ardından faaliyet kârı, FAVÖK ve net kârı sırasıyla %693,4, %504,8 ve negatiften %39,8'e taşıdı; bu kâr artışları özkaynakların %68,3 artmasıyla birlikte aktif toplamının %53,8 yükselmesine paralel…
 sirket: CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.
 kod: CVKMD
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-10-31
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,7'ye (sektör medyanı %18,4) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %2,3) ile pozitif 1,11 milyar TL'ye dönmesine yol açtı. Özkaynakların %68,3 artması aktif toplamının %53,8 yükselmesiyle birlikte net borç/özkaynak oranını 0,09 (sektör medyanı aynı) seviyesinde tutarken, cari oran 0,67 (sektör medyanı 1,24) düşük kalmaya devam etti. Faaliyet nakit akışının %1080,6 artması yatırım harcamasının %158,8 yükselmesiyle uyumlu olup, artan kârlılık ve likidite akışının özkaynak kârlılığı %7,2 (sektör medyanı %0,6) üzerinde kalmasını destekledi.
+Hasılatın %187,8 artması brüt kârı %430,1 yükselterek brüt kâr marjını %25,9'dan %47,7'ye, ardından faaliyet kârı, FAVÖK ve net kârı sırasıyla %693,4, %504,8 ve negatiften %39,8'e taşıdı; bu kâr artışları özkaynakların %68,3 artmasıyla birlikte aktif toplamının %53,8 yükselmesine paralel gerçekleşti. Faaliyet nakit akışı %990,4 artarak kâr artışını destekledi ve yatırım harcaması da %94,2 artarak büyümenin sürdürülebilirliğine işaret etti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjın�
 | Hasılat | %187,8 |
 | Brüt kâr | %430,1 |
 | Faaliyet kârı | %693,4 |
-| FAVÖK | %260,2 |
+| FAVÖK | %504,8 |
 | Özkaynak | %68,3 |
 | Aktif toplamı | %53,8 |
 | Ticari alacaklar | -%2,9 |
@@ -65,7 +65,7 @@ Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjın�
 | Hasılat | 2,79 | 2,02 | 0,76 | 0,88 |
 | Brüt kâr | 1,33 | 0,80 | 0,26 | 0,16 |
 | Faaliyet kârı | 1,14 | 0,54 | 0,17 | 0,08 |
-| FAVÖK | 1,38 | 0,77 | 0,41 | 0,32 |
+| FAVÖK | 1,38 | 0,75 | 0,29 | 0,23 |
 | Net kâr | 1,11 | 0,67 | 0,08 | -0,25 |
 | Özkaynak | 15,44 | 13,00 | 10,40 | 9,32 |
 | Aktif toplamı | 32,27 | 26,89 | 25,08 | 22,04 |
@@ -81,15 +81,15 @@ Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjın�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %47,7 | %18,4 |
-| Net kâr marjı | %39,8 | %2,3 |
-| Özkaynak kârlılığı | %7,2 | %0,6 |
-| Cari oran | 0,67 | 1,24 |
-| Net borç / özkaynak | 0,09 | 0,11 |
+| Net kâr marjı | %39,8 | %1,3 |
+| Özkaynak kârlılığı | %7,2 | %0,5 |
+| Cari oran | 0,67 | 1,48 |
+| Net borç / özkaynak | 0,09 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -98,7 +98,6 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirk
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %187,8 arttı.
-- Net kâr reel olarak %734,9 arttı.
 - Brüt marj 21,8 puan genişledi (%25,9 → %47,7).
 - Faaliyet nakit akışı net kârın 2,71 katı; kâr nakde dönüyor.
 

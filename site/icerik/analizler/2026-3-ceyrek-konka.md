@@ -1,13 +1,13 @@
 ---
 slug: konka-2026-3-ceyrek
 baslik: KONYA KAĞIT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %16,7 artması brüt kârı %44,3 yükselterek brüt kâr marjının %19,7'ye (sektör medyanı %17,5) çıkmasını sağladı; bu kâr artışı faaliyet kârını %79,5 artırıp FAVÖK'ü %50,7 yükseltti.…
+ozet: Hasılatın %16,7 artması brüt kârın %44,3 yükselmesine ve brüt kâr marjının %15,9'dan %19,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %79,5 ve FAVÖK'ün %50,7 yükselmesini destekledi.…
 sirket: KONYA KAĞIT SANAYİ VE TİCARET A.Ş.
 kod: KONKA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-26
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,7 artması brüt kârı %44,3 yükselterek brüt kâr marjının %19,7'ye (sektör medyanı %17,5) çıkmasını sağladı; bu kâr artışı faaliyet kârını %79,5 artırıp FAVÖK'ü %50,7 yükseltti. Net kârda ise zarar %0,04'ten -%0,04'e daralması, faaliyet nakit akışının negatiften çıkması ve yatırım harcamasının %82,7 düşmesiyle birlikte özkaynak kârlılığının -%0,4 (sektör medyanı %0,5) seviyesine gerilemesine yol açtı. Aktif toplamındaki %24,0 artış ve özkaynakta %18,4 yükseliş, net borcun 0,01 milyar TL'ye (önceki dönem -0,09 milyar TL) dönüşmesiyle cari oran 4,22'ye (sektör medyanı 1,52) ve net borç/özkaynak oranının 0,00'a (sektör medyanı 0,15) düşmesine neden oldu.
+Hasılatın %16,7 artması brüt kârın %44,3 yükselmesine ve brüt kâr marjının %15,9'dan %19,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %79,5 ve FAVÖK'ün %50,7 yükselmesini destekledi. Net kârın -0,13 milyar TL'den -0,04 milyar TL'ye iyileşmesi net kâr marjını -%12,7'den -%3,1'e ve özkaynak kârlılığını -%1,6'dan -%0,4'e çekti; aynı dönemde özkaynak %18,4 artarak 9,71 milyar TL'ye, aktif toplamı %24 artarak 11,80 milyar TL'ye yükseldi. Cari oran 6,63'ten 4,22'ye gerilemiş olsa da sektör medyanı 1,48'in çok üzerindeydi ve net borç/özkaynak 0,00 seviyesinde, sektör medyanı 0,14'tü.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,9 @@ Hasılatın %16,7 artması brüt kârı %44,3 yükselterek brüt kâr marjının
 | Aktif toplamı | %24,0 |
 | Ticari alacaklar | %30,1 |
 | Stoklar | %63,5 |
-| Yatırım harcaması | -%82,7 |
+| Net borç | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -76,15 +78,15 @@ Hasılatın %16,7 artması brüt kârı %44,3 yükselterek brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %19,7 | %17,5 |
-| Net kâr marjı | -%3,1 | %1,0 |
+| Brüt kâr marjı | %19,7 | %18,4 |
+| Net kâr marjı | -%3,1 | %1,3 |
 | Özkaynak kârlılığı | -%0,4 | %0,5 |
-| Cari oran | 4,22 | 1,52 |
-| Net borç / özkaynak | 0,00 | 0,15 |
+| Cari oran | 4,22 | 1,48 |
+| Net borç / özkaynak | 0,00 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

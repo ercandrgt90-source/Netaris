@@ -1,13 +1,13 @@
 ---
 slug: paseu-2026-3-ceyrek
 baslik: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt kâr marjının %25,0 seviyesinde sektör medyanının (%23,2) üzerinde kalmasını sağladı; bu artış faaliyet kârı ve FAVÖKte sırasıyla %18,7 ve %18,5 artışa yansırken net kâr %47,7 düşerek net kâr marjını %2,6'ya (sektör medyanı…
+ozet: Hasılatın %19,4 artmasıyla birlikte aktif toplamı %94,5 ve özkaynak %84,2 yükselmiş; bu büyüme net borcun %451,5 artması ve net borç/özkaynak oranının 0,14'ten 0,42'ye çıkmasıyla finansal kaldıraçta belirgin bir artışa yol açmıştır.…
 sirket: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.
 kod: PASEU
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt kâr marjının %25,0 seviyesinde sektör medyanının (%23,2) üzerinde kalmasını sağladı; bu artış faaliyet kârı ve FAVÖKte sırasıyla %18,7 ve %18,5 artışa yansırken net kâr %47,7 düşerek net kâr marjını %2,6'ya (sektör medyanı %0,0) yükseltti. Özkaynakların %84,2 artması aktif toplamının %94,5 yükselmesiyle birlikte cari oranı 1,95 (sektör medyanı 1,40) seviyesine, net borç/özkaynak oranını ise 0,42 (sektör medyanı 0,16) olarak artırdı. Net borçtaki %451,5 artış, faaliyet nakit akışının negatif kalmasıyla birlikte likidite baskısının artmasına rağmen, özkaynak artışı ve yüksek cari oran sayesinde bilanço likiditesi hâlâ sektör ortalamasının üzerindedir.
+Hasılatın %19,4 artmasıyla birlikte aktif toplamı %94,5 ve özkaynak %84,2 yükselmiş; bu büyüme net borcun %451,5 artması ve net borç/özkaynak oranının 0,14'ten 0,42'ye çıkmasıyla finansal kaldıraçta belirgin bir artışa yol açmıştır. Brüt kâr ve faaliyet kârı artarken net kâr %47,7 azaldığı için brüt kâr marjı %28,0'dan %25,0'e ve net kâr marjı %5,9'dan %2,6'ya gerilemiş, özkaynak kârlılığı da %1,7'den %0,5'e düşmüştür. Cari oran 2,06'dan 1,95'e hafif gerilemiş ancak sektör medyanı 1,37'nin hâlâ üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,9 +32,9 @@ Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt
 | Özkaynak | %84,2 |
 | Aktif toplamı | %94,5 |
 | Ticari alacaklar | %2,9 |
-| Stoklar | -%93,4 |
+| Stoklar | karşılaştırılamaz |
 | Net borç | %451,5 |
-| Yatırım harcaması | %37,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %270,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -81,15 +81,15 @@ Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 75 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,0 | %23,2 |
-| Net kâr marjı | %2,6 | %0,0 |
-| Özkaynak kârlılığı | %0,5 | %0,0 |
-| Cari oran | 1,95 | 1,40 |
-| Net borç / özkaynak | 0,42 | 0,16 |
+| Brüt kâr marjı | %25,0 | %22,4 |
+| Net kâr marjı | %2,6 | -%0,4 |
+| Özkaynak kârlılığı | %0,5 | -%0,1 |
+| Cari oran | 1,95 | 1,37 |
+| Net borç / özkaynak | 0,42 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: bascm-2026-2-ceyrek
 baslik: BAŞTAŞ BAŞKENT ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %31,9 artması brüt kârı sadece %3,4 yükseltirken, faaliyet kârı ve FAVÖK'ün sırasıyla %23,5 ve %14,1 artması, satışların maliyet dışı kalemlerde daha fazla verimlilik sağlandığını gösteriyor; bu verimlilik net kârda %1486,5 artışa ve özkaynak kârlılığının %1,7'ye (sektör medyanı %1,1)…
+ozet: Hasılatın %31,9 artması, aktif toplamının %48,3 yükselmesi ve özkaynakların %23,0 artmasıyla paralel seyredirken, brüt kâr marjı %19,5'ten %15,3'e gerilemiş; bu, satış hacmindeki büyümenin kâr oranını aşağı çektiğini gösteriyor.…
 sirket: BAŞTAŞ BAŞKENT ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: BASCM
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-10-31
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,9 artması brüt kârı sadece %3,4 yükseltirken, faaliyet kârı ve FAVÖK'ün sırasıyla %23,5 ve %14,1 artması, satışların maliyet dışı kalemlerde daha fazla verimlilik sağlandığını gösteriyor; bu verimlilik net kârda %1486,5 artışa ve özkaynak kârlılığının %1,7'ye (sektör medyanı %1,1) yükselmesine yansımış. Aktif toplamının %48,3 artışı özkaynakların %23,0 artmasıyla birlikte cari oranı 1,40 (sektör medyanı 1,36) tuttururken, net borçta hafif bir artış (0,46 milyar TL) net borç/özkaynak oranını 0,06 (sektör medyanı 0,20) seviyesine çekmiş. Faaliyet nakit akışının önceki dönemdeki pozitiften -0,22 milyar TL'ye düşmesi, yatırım harcamasının %2920,5 artmasıyla paralel bir likidite çıkışı olduğunu, ancak brüt kâr marjının %15,3 (sektör medyanı %13,7) ve net kâr marjının %3,6 (sektör medyanı %2,8) olarak sektör ortalamalarının üzerinde kalmasını işaret ediyor.
+Hasılatın %31,9 artması, aktif toplamının %48,3 yükselmesi ve özkaynakların %23,0 artmasıyla paralel seyredirken, brüt kâr marjı %19,5'ten %15,3'e gerilemiş; bu, satış hacmindeki büyümenin kâr oranını aşağı çektiğini gösteriyor. Faaliyet kârı ve FAVÖK artışları (%23,5 ve %12,4) net kâr marjının %0,3'ten %3,6'ya yükselmesiyle uyumlu, ancak cari oran 2,05'ten 1,40'a düşmüş; bu, likidite rezervlerinin azaldığını ancak net borç/özkaynak oranının 0,00'dan 0,06'ya çıkmasıyla finansal kaldıraçta hafif bir artış olduğunu işaret ediyor. Brüt kâr marjı (%15,3) ve özkaynak kârlılığı (%1,7) sektör medyanı (%15,0 ve %1,7) ile eşleşirken, net kâr marjı da aynı seviyede (%3,6) bulunuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -27,13 +27,13 @@ Hasılatın %31,9 artması brüt kârı sadece %3,4 yükseltirken, faaliyet kâr
 | Hasılat | %31,9 |
 | Brüt kâr | %3,4 |
 | Faaliyet kârı | %23,5 |
-| FAVÖK | %14,1 |
-| Net kâr | %1486,5 |
+| FAVÖK | %12,4 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %23,0 |
 | Aktif toplamı | %48,3 |
 | Ticari alacaklar | %69,5 |
 | Stoklar | %138,9 |
-| Yatırım harcaması | %2920,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%25,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -64,7 +64,7 @@ Hasılatın %31,9 artması brüt kârı sadece %3,4 yükseltirken, faaliyet kâr
 | Hasılat | 3,92 | 3,23 | 3,60 | 3,60 |
 | Brüt kâr | 0,60 | 0,34 | 0,54 | 0,54 |
 | Faaliyet kârı | 0,28 | 0,01 | 0,34 | 0,34 |
-| FAVÖK | 0,43 | 0,16 | 0,49 | 0,49 |
+| FAVÖK | 0,43 | 0,16 | 0,46 | 0,46 |
 | Net kâr | 0,14 | -0,15 | 0,21 | 0,21 |
 | Özkaynak | 8,14 | 7,84 | 7,84 | 7,84 |
 | Aktif toplamı | 12,09 | — | 9,89 | 9,89 |
@@ -80,15 +80,15 @@ Hasılatın %31,9 artması brüt kârı sadece %3,4 yükseltirken, faaliyet kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 34 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,3 | %13,7 |
-| Net kâr marjı | %3,6 | %2,8 |
-| Özkaynak kârlılığı | %1,7 | %1,1 |
-| Cari oran | 1,40 | 1,36 |
-| Net borç / özkaynak | 0,06 | 0,20 |
+| Brüt kâr marjı | %15,3 | %15,0 |
+| Net kâr marjı | %3,6 | %3,6 |
+| Özkaynak kârlılığı | %1,7 | %1,7 |
+| Cari oran | 1,40 | 1,52 |
+| Net borç / özkaynak | 0,06 | 0,06 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -98,7 +98,6 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 34 şirk
 
 - Hasılat reel olarak %31,9 arttı.
 - Net kâr reel olarak %1486,5 arttı.
-- Özkaynak kârlılığı %1,7; sektör medyanı %1,1.
 
 **Dikkat gerektirenler**
 

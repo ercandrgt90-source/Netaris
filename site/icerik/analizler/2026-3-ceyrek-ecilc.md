@@ -1,13 +1,13 @@
 ---
 slug: ecilc-2026-3-ceyrek
 baslik: EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,9 düşmesi, brüt kârın %6,3 artmasıyla birlikte brüt kâr marjının %40,9'a yükselmesi, satışların azalmasına rağmen maliyet yapısının daha verimli hale geldiğini gösteriyor; bu durum FAVÖK'ün %16,5 artması ve faaliyet kârının -0,02 milyar TL'ye iyileşmesiyle de tutarlı.…
+ozet: Hasılat %17,9 azalsa da brüt kâr %6,3 artmış; bu durum brüt kâr marjının %31,6'dan %40,9'a yükselmesiyle tutarlı ve maliyet yapısındaki iyileşmenin brüt kâr üzerindeki olumlu etkisini gösteriyor.…
 sirket: EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.
 kod: ECILC
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sağlık
-tarih: 2026-11-24
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,9 düşmesi, brüt kârın %6,3 artmasıyla birlikte brüt kâr marjının %40,9'a yükselmesi, satışların azalmasına rağmen maliyet yapısının daha verimli hale geldiğini gösteriyor; bu durum FAVÖK'ün %16,5 artması ve faaliyet kârının -0,02 milyar TL'ye iyileşmesiyle de tutarlı. Net kârın -0,54 milyar TL'ye gerilemesi, faaliyet nakit akışının %75,9 düşmesi ve yatırım harcamasının %1172,5 artması arasında bir ilişki kurularak, kâr kaybının büyük ölçüde yüksek yatırım harcamalarına ve azalan nakit akışına bağlanabileceği görülüyor. Özkaynak ve aktif toplamının sırasıyla %25,6 ve %27,1 artması, özkaynak/kârlılık oranının -%0,8'e düşmesi ve cari oranın 1,33'e gerilemesiyle birlikte, şirketin bilançosunun büyümesine rağmen likidite ve kârlılık açısından sektör medyanının gerisinde kaldığını ortaya koyuyor.
+Hasılat %17,9 azalsa da brüt kâr %6,3 artmış; bu durum brüt kâr marjının %31,6'dan %40,9'a yükselmesiyle tutarlı ve maliyet yapısındaki iyileşmenin brüt kâr üzerindeki olumlu etkisini gösteriyor. Faaliyet kârı negatiften -0,08 milyar TL'den -0,02 milyar TL'ye daralırken faaliyet nakit akışı %75,9 düşmüş, bu da nakit üretimindeki gerilemenin kâr öncesi performans üzerindeki sınırlı iyileşmeye rağmen hâlâ zayıf kaldığını yansıtıyor. Net kârın -0,54 milyar TL'ye gerilemesi özkaynak kârlılığının -%0,8'e düşmesiyle paralel seyretmiş; aynı dönemde özkaynak %25,6 artarak 72,10 milyar TL'ye ulaşmış, bu büyüme net kâr kaybına rağmen özkaynak bazında şirketin sermaye yapısının genişlediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,7 @@ Hasılatın %17,9 düşmesi, brüt kârın %6,3 artmasıyla birlikte brüt kâr 
 | Ticari alacaklar | %4,5 |
 | Stoklar | %29,3 |
 | Faaliyet nakit akışı | -%75,9 |
-| Yatırım harcaması | %1172,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %683,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,15 +79,15 @@ Hasılatın %17,9 düşmesi, brüt kârın %6,3 artmasıyla birlikte brüt kâr 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %40,9 | %38,9 |
+| Brüt kâr marjı | %40,9 | %32,8 |
 | Net kâr marjı | -%22,6 | %2,1 |
-| Özkaynak kârlılığı | -%0,8 | %0,5 |
-| Cari oran | 1,33 | 2,36 |
-| Net borç / özkaynak | 0,03 | -0,02 |
+| Özkaynak kârlılığı | -%0,8 | %0,9 |
+| Cari oran | 1,33 | 1,45 |
+| Net borç / özkaynak | 0,03 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: klser-2026-3-ceyrek
 baslik: KALESERAMİK ÇANAKKALE KALEBODUR SERAMİK SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %12,5 düşmesi brüt kârın sadece %1,0 azalmasına yol açarken, brüt kâr marjının %15,4 seviyesinde kalması aktif toplamındaki %16,9 artış ve net borçtaki %45,6 yükselişle birlikte özkaynakların %12,2 azalmasına ve özkaynak kârlılığının -%12,1'e gerilemesine zemin hazırladı.…
+ozet: Hasılat %12,5 azalarak 3,98 milyar TL'ye geriledi; aynı dönemde brüt kâr %1,0 azalarak 0,61 milyar TL, faaliyet kârı ise -0,31 milyar TL'ye düşmüş, bu da brüt kâr marjının %13,6'dan %15,4'e yükselmesine rağmen net kâr marjının -%13,5'ten -%18,9'a ve özkaynak kârlılığının -%8,7'den -%12,1'e…
 sirket: KALESERAMİK ÇANAKKALE KALEBODUR SERAMİK SANAYİ A.Ş.
 kod: KLSER
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-25
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %12,5 düşmesi brüt kârın sadece %1,0 azalmasına yol açarken, brüt kâr marjının %15,4 seviyesinde kalması aktif toplamındaki %16,9 artış ve net borçtaki %45,6 yükselişle birlikte özkaynakların %12,2 azalmasına ve özkaynak kârlılığının -%12,1'e gerilemesine zemin hazırladı. FAVÖK'teki %67,1 düşüş faaliyet kârının -%0,31'den -%0,25'e derinleşmesiyle birleşerek net kârın -%18,9'dan daha da kötüleşmesine ve cari oranın 0,81'e gerilemesine, sektör medyanı 1,40'ın altında kalmasına neden oldu. Net borç/özkaynak oranının 1,44'e çıkması ise artan net borç (45,6 %) ve azalan özkaynak (12,2 %) dengesizliğinin bir göstergesi olarak, likidite sıkıntısının (cari oran 0,81) ve yatırım harcamasının %30,7 azalmasının birbirini beslediğini ortaya koymaktadır.
+Hasılat %12,5 azalarak 3,98 milyar TL'ye geriledi; aynı dönemde brüt kâr %1,0 azalarak 0,61 milyar TL, faaliyet kârı ise -0,31 milyar TL'ye düşmüş, bu da brüt kâr marjının %13,6'dan %15,4'e yükselmesine rağmen net kâr marjının -%13,5'ten -%18,9'a ve özkaynak kârlılığının -%8,7'den -%12,1'e gerilemesine yansımıştır (sektör medyanları sırasıyla %22,4, -%0,4 ve -%0,1). Aktif toplamı %16,9 artışla 21,54 milyar TL olurken net borç %45,6 artışla 8,98 milyar TL'ye yükselmiş, bu da net borç/özkaynak oranının 0,87'den 1,44'e çıkmasına ve cari oranın 0,88'den 0,81'e düşmesine neden olmuştur (sektör medyanları sırasıyla 0,20 ve 1,37). FAVÖK %67,1 azalarak 0,07 milyar TL'ye gerilemiş, yatırım harcaması %30,7 azalarak 0,28 milyar TL olmuş ve faaliyet nakit akışı %23,1 azalarak 0,15 milyar TL'ye düşmüştür.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -80,15 +80,15 @@ Hasılatın %12,5 düşmesi brüt kârın sadece %1,0 azalmasına yol açarken, 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,4 | %23,2 |
-| Net kâr marjı | -%18,9 | -%0,1 |
-| Özkaynak kârlılığı | -%12,1 | -%0,0 |
-| Cari oran | 0,81 | 1,40 |
-| Net borç / özkaynak | 1,44 | 0,16 |
+| Brüt kâr marjı | %15,4 | %22,4 |
+| Net kâr marjı | -%18,9 | -%0,4 |
+| Özkaynak kârlılığı | -%12,1 | -%0,1 |
+| Cari oran | 0,81 | 1,37 |
+| Net borç / özkaynak | 1,44 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

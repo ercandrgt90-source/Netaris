@@ -1,13 +1,13 @@
 ---
 slug: anele-2026-3-ceyrek
 baslik: ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'ten -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır.…
+ozet: Cari oran 0,98 (sektör medyanı 1,37) sabit kalmışken, faaliyet nakit akışı -0,66 milyar TL'ye (önceki dönem 0,08 milyar TL) gerilemiştir.
 sirket: ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.
 kod: ANELE
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-25
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'ten -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır. Özkaynakların %97,9 azalması aktif toplamının %23,4 düşüşüne paralel olarak özkaynak kârlılığının %442,0 negatif olmasına yol açmış; aynı zamanda borçların %81,3 azalması net borcun %0,39'a gerilemesiyle net borç/özkaynak oranının 6,32'ye yükselmesine ve cari oranın 0,98'e düşmesine neden olmuştur. Faaliyet nakit akışının -%0,08'den -%0,66'ya genişlemesi, negatif kârlılık ve özkaynak erozyonunun nakit çıkışını artırdığını göstermektedir.
+Cari oran 0,98 (sektör medyanı 1,37) sabit kalmışken, faaliyet nakit akışı -0,66 milyar TL'ye (önceki dönem 0,08 milyar TL) gerilemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%95,6 |
+| Hasılat | -%96,5 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | -%97,9 |
 | Aktif toplamı | -%23,4 |
 | Ticari alacaklar | %7,6 |
-| Stoklar | -%95,0 |
-| Net borç | -%81,3 |
+| Stoklar | -%60,2 |
+| Net borç | -%80,0 |
+| Finansman gideri | -%74,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -45,9 +47,10 @@ Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek 
 | Özkaynak | 0,06 milyar TL |
 | Aktif toplamı | 10,03 milyar TL |
 | Ticari alacaklar | 7,80 milyar TL |
-| Stoklar | 0,04 milyar TL |
-| Net borç | 0,39 milyar TL |
+| Stoklar | 0,34 milyar TL |
+| Net borç | 0,42 milyar TL |
 | Faaliyet nakit akışı | -0,66 milyar TL |
+| Finansman gideri | 0,03 milyar TL |
 
 ## Son dört dönem
 
@@ -61,26 +64,26 @@ Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek 
 | Özkaynak | 0,06 | 2,38 | 2,50 |
 | Aktif toplamı | 10,03 | 12,99 | 12,40 |
 | Ticari alacaklar | 7,80 | 7,96 | 7,62 |
-| Stoklar | 0,04 | 0,33 | 0,29 |
-| Net borç | 0,39 | 2,10 | 2,24 |
+| Stoklar | 0,34 | 0,33 | 0,29 |
+| Net borç | 0,42 | 2,10 | 2,24 |
 | Faaliyet nakit akışı | -0,66 | -0,04 | 0,32 |
 | Yatırım harcaması | — | 0,00 | 0,00 |
 | Serbest nakit akışı | — | -0,04 | 0,32 |
-| Finansman gideri | — | 0,03 | 0,24 |
+| Finansman gideri | 0,03 | 0,03 | 0,24 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 75 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%55,2 | %23,2 |
-| Net kâr marjı | -%254,1 | %0,0 |
-| Özkaynak kârlılığı | -%442,0 | %0,0 |
-| Cari oran | 0,98 | 1,40 |
-| Net borç / özkaynak | 6,32 | 0,16 |
+| Brüt kâr marjı | -%55,2 | %22,4 |
+| Net kâr marjı | -%254,1 | -%0,4 |
+| Özkaynak kârlılığı | -%442,0 | -%0,1 |
+| Cari oran | 0,98 | 1,37 |
+| Net borç / özkaynak | 6,74 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -88,8 +91,8 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 75 şirketin **
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%95,6 geriledi.
-- Brüt marj 57,3 puan daraldı (%2,1 → -%55,2).
+- Hasılat reel olarak -%96,5 geriledi.
+- Brüt marj 55,1 puan daraldı (-%0,1 → -%55,2).
 - Cari oran 0,98; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

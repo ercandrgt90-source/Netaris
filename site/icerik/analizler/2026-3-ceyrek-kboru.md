@@ -1,13 +1,13 @@
 ---
 slug: kboru-2026-3-ceyrek
 baslik: KUZEY BORU A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %92,6 artması brüt kârı %161,3 yükselterek brüt kâr marjının %48,6'ya (sektör medyanı %16,1) çıkmasını sağladı; bu yüksek marj, faaliyet kârı ve FAVÖK'ün sırasıyla %350,7 ve %265,6 artmasına, dolayısıyla net kârın %1105,6 yükselerek %8,2 net kâr marjına (sektör medyanı %1,3) ulaşmasına…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki çeyrekte %92,6, %161,3, %350,7 ve %265,6 artış gösterirken özkaynak %47,2 yükselmiş, bu da aktif toplamının %73,6 artışıyla birlikte şirketin büyümesinin finansal tabanını güçlendirdi; aynı zamanda brüt kâr marjı %48,6'ya, net kâr marjı %8,2'ye…
 sirket: KUZEY BORU A.Ş.
 kod: KBORU
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-24
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %92,6 artması brüt kârı %161,3 yükselterek brüt kâr marjının %48,6'ya (sektör medyanı %16,1) çıkmasını sağladı; bu yüksek marj, faaliyet kârı ve FAVÖK'ün sırasıyla %350,7 ve %265,6 artmasına, dolayısıyla net kârın %1105,6 yükselerek %8,2 net kâr marjına (sektör medyanı %1,3) ulaşmasına zemin hazırladı. Özkaynakların %47,2 artması aktif toplamının %73,6 büyümesiyle birlikte net borç/özkaynak oranını 0,86'ya (sektör medyanı 0,16) yükseltti; net borç ise %136,3 artarak 5,38 milyar TL'ye çıktı ve cari oranı 1,45 (sektör medyanı 1,48) hafifçe aşağı çekti. Faaliyet nakit akışı negatif kalırken yatırım harcaması %27 azalarak 0,30 milyar TL'ye düştü, bu da artan kârlılık ve borçlanma seviyesinin nakit akışı üzerindeki baskıyı artırdığını gösteriyor.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki çeyrekte %92,6, %161,3, %350,7 ve %265,6 artış gösterirken özkaynak %47,2 yükselmiş, bu da aktif toplamının %73,6 artışıyla birlikte şirketin büyümesinin finansal tabanını güçlendirdi; aynı zamanda brüt kâr marjı %48,6'ya, net kâr marjı %8,2'ye ve özkaynak kârlılığı %3,7'ye yükselerek sektör medyanlarının çok üzerinde konumlandılar. Net borç %136,3 artarak 5,38 milyar TL'ye ulaşmış, bu da net borç/özkaynak oranını 0,86'ya çıkarıp sektör medyanı 0,14'ten çok daha yüksek bir seviyeye taşırken cari oran 1,45 ile sektörel ortalamanın (1,48) hemen altında kaldı. Faaliyet nakit akışı negatif kalmış (-0,41 milyar TL) ve yatırım harcaması %27 azalarak 0,30 milyar TL'ye düşmüş, bu da artan kârlılık ve borçlanma artışının nakit akışı üzerindeki baskısını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,7 +28,7 @@ Hasılatın %92,6 artması brüt kârı %161,3 yükselterek brüt kâr marjını
 | Brüt kâr | %161,3 |
 | Faaliyet kârı | %350,7 |
 | FAVÖK | %265,6 |
-| Net kâr | %1105,6 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %47,2 |
 | Aktif toplamı | %73,6 |
 | Ticari alacaklar | %29,4 |
@@ -79,15 +79,15 @@ Hasılatın %92,6 artması brüt kârı %161,3 yükselterek brüt kâr marjını
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %48,6 | %16,1 |
+| Brüt kâr marjı | %48,6 | %18,4 |
 | Net kâr marjı | %8,2 | %1,3 |
 | Özkaynak kârlılığı | %3,7 | %0,5 |
 | Cari oran | 1,45 | 1,48 |
-| Net borç / özkaynak | 0,86 | 0,16 |
+| Net borç / özkaynak | 0,86 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

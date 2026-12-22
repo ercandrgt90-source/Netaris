@@ -1,13 +1,13 @@
 ---
 slug: makim-2026-3-ceyrek
 baslik: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr birlikte yükselirken, faaliyet kârı, FAVÖK ve net kâr aynı seviyede kalıp net kârda büyük düşüş yaşandı; bu, satış artışının maliyet artışları ve diğer giderlerle dengelendiğini gösteriyor.…
+ozet: Hasılat %11,4 azaldı ve bu düşüş brüt kârın %14,6, faaliyet kârının %28,8 ve FAVÖK'ün %23,5 gerilemesiyle paralel seyretmiştir; brüt kâr marjı %32,0'dan %30,9'a gerileyerek sektör medyanı %22,4'ün üzerinde kalmıştır.…
 sirket: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.
 kod: MAKIM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-12
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte yükselirken, faaliyet kârı, FAVÖK ve net kâr aynı seviyede kalıp net kârda büyük düşüş yaşandı; bu, satış artışının maliyet artışları ve diğer giderlerle dengelendiğini gösteriyor. Özkaynak ve aktif toplamı %37,2 ve %35,2 artışla büyürken, net borç %75,6 yükselmiş, bu da özkaynak artışının borçlanmayla desteklendiğini, ancak cari oran 1,97 ile likiditenin sektör medyanının üzerindeki seviyede sürdüğünü ortaya koyuyor. Brüt kâr marjı %31,6 sektör medyanının (%22,7) üzerinde iken net kâr marjı %0,3 ve özkaynak kârlılığı %0,1, her ikisi de sektör medyanının (-%0,3 ve -%0,1) üzerinde olduğu için kârlılık göstergeleri satış artışına paralel bir iyileşme göstermiyor.
+Hasılat %11,4 azaldı ve bu düşüş brüt kârın %14,6, faaliyet kârının %28,8 ve FAVÖK'ün %23,5 gerilemesiyle paralel seyretmiştir; brüt kâr marjı %32,0'dan %30,9'a gerileyerek sektör medyanı %22,4'ün üzerinde kalmıştır. Özkaynak %37,2 artış gösterirken net borç %75,6 yükselmiş, ancak net borç/özkaynak oranı 0,15 seviyesinde kalmış ve sektör medyanı 0,20'nin altında seyretmiştir; cari oran 1,97'ye yükselerek sektör medyanı 1,37'nin üzerindedir. Net kâr marjı %0,3'e gerilemiş ve önceki döneme göre düşmüş olsa da sektör medyanı –%0,4'ün üzerinde kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %15,0 |
-| Brüt kâr | %13,6 |
-| Faaliyet kârı | -%0,1 |
-| FAVÖK | -%0,1 |
-| Net kâr | -%97,0 |
+| Hasılat | -%11,4 |
+| Brüt kâr | -%14,6 |
+| Faaliyet kârı | -%28,8 |
+| FAVÖK | -%23,5 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %37,2 |
 | Aktif toplamı | %35,2 |
 | Ticari alacaklar | %29,7 |
 | Stoklar | %103,1 |
 | Net borç | %75,6 |
-| Yatırım harcaması | -%88,2 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,9 +44,9 @@ Hasılat ve brüt kâr birlikte yükselirken, faaliyet kârı, FAVÖK ve net kâ
 | Kalem | Değer |
 | --- | ---: |
 | Hasılat | 0,46 milyar TL |
-| Brüt kâr | 0,15 milyar TL |
-| Faaliyet kârı | 0,07 milyar TL |
-| FAVÖK | 0,09 milyar TL |
+| Brüt kâr | 0,14 milyar TL |
+| Faaliyet kârı | 0,06 milyar TL |
+| FAVÖK | 0,08 milyar TL |
 | Net kâr | 0,00 milyar TL |
 | Özkaynak | 1,42 milyar TL |
 | Aktif toplamı | 2,17 milyar TL |
@@ -61,9 +62,9 @@ Hasılat ve brüt kâr birlikte yükselirken, faaliyet kârı, FAVÖK ve net kâ
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,46 | 0,42 | 0,39 | 0,42 |
-| Brüt kâr | 0,15 | 0,15 | 0,08 | 0,15 |
-| Faaliyet kârı | 0,07 | 0,05 | 0,01 | 0,09 |
-| FAVÖK | 0,09 | 0,07 | 0,03 | 0,11 |
+| Brüt kâr | 0,14 | 0,15 | 0,08 | 0,15 |
+| Faaliyet kârı | 0,06 | 0,05 | 0,01 | 0,09 |
+| FAVÖK | 0,08 | 0,06 | 0,03 | 0,09 |
 | Net kâr | 0,00 | 0,02 | -0,01 | 0,05 |
 | Özkaynak | 1,42 | 1,34 | 1,24 | 1,12 |
 | Aktif toplamı | 2,17 | 2,16 | 2,05 | 1,77 |
@@ -79,15 +80,15 @@ Hasılat ve brüt kâr birlikte yükselirken, faaliyet kârı, FAVÖK ve net kâ
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %31,6 | %22,7 |
-| Net kâr marjı | %0,3 | -%0,3 |
+| Brüt kâr marjı | %30,9 | %22,4 |
+| Net kâr marjı | %0,3 | -%0,4 |
 | Özkaynak kârlılığı | %0,1 | -%0,1 |
-| Cari oran | 1,97 | 1,40 |
-| Net borç / özkaynak | 0,15 | 0,12 |
+| Cari oran | 1,97 | 1,37 |
+| Net borç / özkaynak | 0,15 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,12 +96,12 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 35 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %15,0 arttı.
 - Cari oran 1,97; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%97,0 geriledi.
+- Hasılat reel olarak -%11,4 geriledi.
+- Net kâr reel olarak -%97,7 geriledi.
 - Faaliyet nakit akışı net kârın -%2286 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

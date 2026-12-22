@@ -1,13 +1,13 @@
 ---
 slug: klmsn-2026-3-ceyrek
 baslik: KLİMASAN KLİMA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine yol açmış; brüt kârdaki artış ise faaliyet kârının %540,1 ve FAVÖK'ün %90,1 yükselmesini desteklemiş.…
+ozet: Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine paralel olarak brüt kâr marjının %11,9'dan %13,5'e çıkmasını sağladı; aynı dönemde net zarar -%7,5'ten -%1,9'a daralınca net kâr marjı iyileşti ve özkaynak kârlılığı -%3,1'den -%0,8'e yükseldi.…
 sirket: KLİMASAN KLİMA SANAYİ VE TİCARET A.Ş.
 kod: KLMSN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-28
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine yol açmış; brüt kârdaki artış ise faaliyet kârının %540,1 ve FAVÖK'ün %90,1 yükselmesini desteklemiş. Net kârın -%1,9'dan -%1,1'e iyileşmesi, özkaynak kârlılığının -%0,8'e yükselmesiyle paralel seyretmiş ve aynı dönemde özkaynakların %2,1 artması, aktif toplamının %6,3 büyümesiyle birlikte net borcun %5,4 artışı, net borç/özkaynak oranının sektör medyanının çok üzerinde 0,76'ya çıkmasına neden olmuştur. Faaliyet nakit akışının %181,6 artması, yatırım harcamasının %35,5 düşmesiyle birlikte cari oranı 1,15 seviyesinde tutmuş, ancak brüt kâr marjı %13,5 ile sektör medyanının %22,7 altında kalmıştır.
+Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine paralel olarak brüt kâr marjının %11,9'dan %13,5'e çıkmasını sağladı; aynı dönemde net zarar -%7,5'ten -%1,9'a daralınca net kâr marjı iyileşti ve özkaynak kârlılığı -%3,1'den -%0,8'e yükseldi. Faaliyet nakit akışının %181,6 artması FAVÖK'ün %90,1 artmasıyla uyumlu iken yatırım harcamasının %35,5 düşmesi bu nakit artışına katkıda bulundu. Aktif toplamının %6,3 büyümesi özkaynak artışı %2,1 ile sınırlı kalırken net borç %5,4 artarak net borç/özkaynak oranını 0,73'ten 0,76'ya yükseltti ve cari oran 1,51'den 1,15'e gerileyerek likidite göstergesi sektör medyanı 1,37'nin altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine yol açmış; brüt
 | --- | ---: |
 | Hasılat | %10,8 |
 | Brüt kâr | %25,6 |
-| Faaliyet kârı | %540,1 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %90,1 |
 | Özkaynak | %2,1 |
 | Aktif toplamı | %6,3 |
@@ -82,15 +82,15 @@ Hasılatın %10,8 artması brüt kârın %25,6 yükselmesine yol açmış; brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 83 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %13,5 | %22,7 |
-| Net kâr marjı | -%1,9 | -%1,1 |
-| Özkaynak kârlılığı | -%0,8 | -%0,3 |
+| Brüt kâr marjı | %13,5 | %22,4 |
+| Net kâr marjı | -%1,9 | -%0,4 |
+| Özkaynak kârlılığı | -%0,8 | -%0,1 |
 | Cari oran | 1,15 | 1,37 |
-| Net borç / özkaynak | 0,76 | 0,16 |
+| Net borç / özkaynak | 0,76 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

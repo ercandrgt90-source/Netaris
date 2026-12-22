@@ -1,13 +1,13 @@
 ---
 slug: rnpol-2026-3-ceyrek
 baslik: RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %3,0 düşmesi ardından brüt kâr, faaliyet kârı ve FAVÖK'te %213,4, %2137,0 ve %545,7 gibi çok yüksek artışlar gerçekleşmiş; bu durum, satışların azalmasına rağmen maliyet ve gider kalemlerinde önemli bir iyileşme sağlandığını gösteriyor.…
+ozet: Hasılatın %3,0 düşmesiyle birlikte brüt kâr, FAVÖK ve özkaynak gibi kalemlerdeki büyük artışlar (%213,4, %545,7 ve %17,7) brüt kâr marjının %6,7'den %21,7'ye yükselmesine yol açtı; aynı dönemde faaliyet nakit akışının negatifleşmesi ve net borcun %89,1 artması net kâr marjının -%0,9'dan -%6,3'e ve…
 sirket: RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.
 kod: RNPOL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-25
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %3,0 düşmesi ardından brüt kâr, faaliyet kârı ve FAVÖK'te %213,4, %2137,0 ve %545,7 gibi çok yüksek artışlar gerçekleşmiş; bu durum, satışların azalmasına rağmen maliyet ve gider kalemlerinde önemli bir iyileşme sağlandığını gösteriyor. Brüt kâr marjının %21,7'ye yükselmesi, sektör medyanının %16,1'inden üstte olmasına rağmen net kârın -%6,3 ile negatif kalması, artan net borç ( %89,1) ve net borç/özkaynak oranının (0,87) sektör medyanının (0,16) çok üzerinde olması, kârlılığın artan borç yükünden olumsuz etkilendiğini ortaya koyar. Özkaynak kârlılığı %-2,2 iken cari oran 1,43, sektör medyanı 1,48 olduğu için likidite bir miktar zayıflamış, ancak özkaynakların %17,7 artması bilanço büyüklüğünün (%32,4) gerisinde kalmıştır.
+Hasılatın %3,0 düşmesiyle birlikte brüt kâr, FAVÖK ve özkaynak gibi kalemlerdeki büyük artışlar (%213,4, %545,7 ve %17,7) brüt kâr marjının %6,7'den %21,7'ye yükselmesine yol açtı; aynı dönemde faaliyet nakit akışının negatifleşmesi ve net borcun %89,1 artması net kâr marjının -%0,9'dan -%6,3'e ve özkaynak kârlılığının -%0,4'ten -%2,2'ye gerilemesine neden oldu. Cari oranın 1,51'den 1,43'e düşmesi ve net borç/özkaynak oranının 0,54'ten 0,87'ye yükselmesi, likidite ve finansal kaldıraçta zayıflamayı gösteriyor. Bu kalemlerin hareketleri, gelirdeki küçülmenin kâr kalemlerinde oransal artışa, ancak nakit ve kârlılık göstergelerinde gerilemeye yol açtığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,8 +26,9 @@ Hasılatın %3,0 düşmesi ardından brüt kâr, faaliyet kârı ve FAVÖK'te %2
 | --- | ---: |
 | Hasılat | -%3,0 |
 | Brüt kâr | %213,4 |
-| Faaliyet kârı | %2137,0 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %545,7 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %17,7 |
 | Aktif toplamı | %32,4 |
 | Ticari alacaklar | %52,0 |
@@ -74,15 +75,15 @@ Hasılatın %3,0 düşmesi ardından brüt kâr, faaliyet kârı ve FAVÖK'te %2
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %21,7 | %16,1 |
+| Brüt kâr marjı | %21,7 | %18,4 |
 | Net kâr marjı | -%6,3 | %1,3 |
 | Özkaynak kârlılığı | -%2,2 | %0,5 |
 | Cari oran | 1,43 | 1,48 |
-| Net borç / özkaynak | 0,87 | 0,16 |
+| Net borç / özkaynak | 0,87 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

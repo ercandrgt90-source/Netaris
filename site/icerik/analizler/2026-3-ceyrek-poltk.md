@@ -1,13 +1,13 @@
 ---
 slug: poltk-2026-3-ceyrek
 baslik: POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârın %33,2 artışı faaliyet kârının (%40,7 düşüş) ve FAVÖK'ün (%23,1 düşüş) gerilemesiyle net kâr marjının -%0,5 (sektör medyanı %7,5) ve özkaynak kârlılığının -%0,5 (sektör medyanı %1,9) negatif kalmasına yol açtı.…
+ozet: Hasılatın %21,6 artması aktif toplamının %47,1 yükselmesine paralel olarak özkaynakta %7,4 artışa yol açtı; aynı dönemde brüt kâr marjının %29,0'dan %24,5'e gerilemesi, faaliyet kârı ve FAVÖK'ün sırasıyla %41,9 ve %24,9 düşmesiyle birlikte kâr kalemlerinin azalmasına neden oldu.…
 sirket: POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş.
 kod: POLTK
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-03
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârın %33,2 artışı faaliyet kârının (%40,7 düşüş) ve FAVÖK'ün (%23,1 düşüş) gerilemesiyle net kâr marjının -%0,5 (sektör medyanı %7,5) ve özkaynak kârlılığının -%0,5 (sektör medyanı %1,9) negatif kalmasına yol açtı. Faaliyet nakit akışının %97,3 artması (0,04 milyar TL) yatırım harcamasının %52,7 düşmesi (0,00 milyar TL) ile birlikte, likiditeyi güçlendirerek borç/özkaynak oranını -%0,20 (sektör medyanı 0,09) seviyesine indirdi.
+Hasılatın %21,6 artması aktif toplamının %47,1 yükselmesine paralel olarak özkaynakta %7,4 artışa yol açtı; aynı dönemde brüt kâr marjının %29,0'dan %24,5'e gerilemesi, faaliyet kârı ve FAVÖK'ün sırasıyla %41,9 ve %24,9 düşmesiyle birlikte kâr kalemlerinin azalmasına neden oldu. Net kâr marjı ve özkaynak kârlılığı negatif seviyelere kaymışken, cari oran 2,87'den 2,40'a düşmesine rağmen sektör medyanının (1,48) üzerinde kalmaya devam etti; net borç/özkaynak ise negatiften pozitif 0,05'e yükselerek sektör medyanının (0,14) altında seyrediyor. Faaliyet nakit akışı %47,8 artarken, yatırım harcamasının karşılaştırılamaz olması net kârın da benzer şekilde ölçülememesine yol açıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,14 +28,15 @@ Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârı
 | Brüt kâr | %2,6 |
 | Faaliyet kârı | -%41,9 |
 | FAVÖK | -%24,9 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %7,4 |
 | Aktif toplamı | %47,1 |
 | Ticari alacaklar | %35,4 |
 | Stoklar | %106,5 |
 | Faaliyet nakit akışı | %47,8 |
-| Yatırım harcaması | -%62,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %96,7 |
-| Finansman gideri | -%31,0 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -81,15 +82,15 @@ Brüt kâr marjı %24,5 (sektör medyanı %21,3) olmasına rağmen, brüt kârı
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %24,5 | %16,1 |
+| Brüt kâr marjı | %24,5 | %18,4 |
 | Net kâr marjı | -%0,5 | %1,3 |
 | Özkaynak kârlılığı | -%0,5 | %0,5 |
 | Cari oran | 2,40 | 1,48 |
-| Net borç / özkaynak | 0,05 | 0,16 |
+| Net borç / özkaynak | 0,05 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

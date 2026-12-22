@@ -1,13 +1,13 @@
 ---
 slug: lxgyo-2026-3-ceyrek
 baslik: LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %18,8 düşmesi brüt kârın negatif %17,1'e kaymasına ve bunun sonucunda FAVÖK ile faaliyet kârının da sırasıyla -%8,0 ve -%9,0 seviyelerine gerilemesine yol açtığı görülüyor; bu kâr kaybı net kârın -%116,3'ten -%116,3'e derinleşmesiyle birlikte özkaynak kârlılığının -%3,1'e inmesine neden…
+ozet: Hasılat %18,8 azalarak 0,08 milyar TL'ye geriledi; aynı dönemde brüt kâr -0,01 milyar TL'ye düşerken brüt kâr marjı %17,1 negatif oldu, bu da gelirdeki düşüşün kârlılık üzerindeki olumsuz etkisini gösteriyor.…
 sirket: LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: LXGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-28
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,13 +18,14 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,8 düşmesi brüt kârın negatif %17,1'e kaymasına ve bunun sonucunda FAVÖK ile faaliyet kârının da sırasıyla -%8,0 ve -%9,0 seviyelerine gerilemesine yol açtığı görülüyor; bu kâr kaybı net kârın -%116,3'ten -%116,3'e derinleşmesiyle birlikte özkaynak kârlılığının -%3,1'e inmesine neden oldu. Net borcun negatif (nakit fazlası) olması ve cari oranın 1,21 seviyesinde kalması, aktif toplamının 11,26 milyar TL'ye göre özkaynak (2,86 milyar TL) oranının düşük kalmasına rağmen net borç/özkaynak oranının sektör medyanının (0,04) altında –0,11 olmasıyla birlikte likidite baskısının artmasına işaret ediyor. Faaliyet nakit akışının -0,64 milyar TL'ye (önceki -0,02 milyar TL) düşmesi, yatırım harcamasındaki %24,4 artışla birlikte nakit çıkışının artmasına ve kâr kaybının finansal akış üzerindeki olumsuz etkisini pekiştiriyor.
+Hasılat %18,8 azalarak 0,08 milyar TL'ye geriledi; aynı dönemde brüt kâr -0,01 milyar TL'ye düşerken brüt kâr marjı %17,1 negatif oldu, bu da gelirdeki düşüşün kârlılık üzerindeki olumsuz etkisini gösteriyor. Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı. Cari oran 1,21 (sektör medyanı 3,00) ve net borç/özkaynak -0,11 (sektör medyanı %0,4) şirketin likidite ve borç yapısının sektöre göre daha düşük olduğunu yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%18,8 |
+| FAVÖK | karşılaştırılamaz |
 | Yatırım harcaması | %24,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -69,15 +70,15 @@ Hasılatın %18,8 düşmesi brüt kârın negatif %17,1'e kaymasına ve bunun so
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 43 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | -%17,1 | %54,1 |
-| Net kâr marjı | -%116,3 | %18,0 |
+| Net kâr marjı | -%116,3 | %15,5 |
 | Özkaynak kârlılığı | -%3,1 | %0,4 |
 | Cari oran | 1,21 | 3,00 |
-| Net borç / özkaynak | -0,11 | 0,04 |
+| Net borç / özkaynak | -0,11 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

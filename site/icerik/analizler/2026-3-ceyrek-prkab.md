@@ -1,13 +1,13 @@
 ---
 slug: prkab-2026-3-ceyrek
 baslik: TÜRK PRYSMİAN KABLO VE SİSTEMLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu durum brüt kâr marjının %10,8'den %9,1'e düşmesiyle tutarlı ve artan satışların maliyet yapısına yansıdığını gösteriyor.…
+ozet: Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu, satışların artışının kâr marjının %10,8'den %9,1'e düşmesiyle birlikte brüt kârın sabit kalmasına yol açtı.…
 sirket: TÜRK PRYSMİAN KABLO VE SİSTEMLERİ A.Ş.
 kod: PRKAB
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-12-21
+tarih: 2026-12-22
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu durum brüt kâr marjının %10,8'den %9,1'e düşmesiyle tutarlı ve artan satışların maliyet yapısına yansıdığını gösteriyor. Faaliyet kârı %165,5 artışı, FAVÖK %78,4 yükselişi ve faaliyet nakit akışının %51,3 artması, net kârın -%3,6'dan -%2,4'e (daha derin) gerilemesiyle birlikte, kâr öncesi kalemlerin iyileşmesine rağmen zararın hâlâ özkaynak kârlılığını %37,8 negatif seviyede tutmasını destekliyor. Aktif toplamı %55,4 artarken net borç %74,8 yükselmiş, cari oran 1,57'den 0,96'ya düşmüş ve net borç/özkaynak oranı 2,05'ten 5,31'e çıkmış; bu da bilanço büyüklüğünün artışıyla finansal riskin artışını ve likidite baskısını yansıtıyor.
+Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu, satışların artışının kâr marjının %10,8'den %9,1'e düşmesiyle birlikte brüt kârın sabit kalmasına yol açtı. Aktif toplamı %55,4 artarken cari oran 1,57'den 0,96'ya gerilemiş, bu da varlıkların büyümesine rağmen likidite oranının düşmesine işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
