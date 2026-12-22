@@ -53,6 +53,19 @@ for dogru in (
 ):
     es(dogru, dogru, f"dokunulmuyor: {dogru}")
 
+# SAYIYA GELEN EK okunusa uyar (2026-12-22; VBTYZ "%1,24'den").
+for yanlis, dogru in (
+    ("cari oran %1,24'den %2,32'ye", "cari oran %1,24'ten %2,32'ye"),
+    ("0,74'ye", "0,74'e"), ("47,46'e", "47,46'ya"), ("0,5'ye", "0,5'e"),
+    ("1.000.000'e", "1.000.000'a"), ("2,32'teki", "2,32'deki"),
+    ("99,32'e", "99,32'ye"), ("0,05'den", "0,05'ten"),
+):
+    es(yanlis, dogru, f"sayi eki: {yanlis}")
+for dogru in ("2025'te", "1990'da", "10'dan", "6'ya", "40'a", "100'e",
+              "0,50'den", "Q3'te", "G20'de", "%0,05'ten",
+              "2,0'ye", "7,0'den"):     # sondaki sifir tartismali: dokunma
+    es(dogru, dogru, f"sayi eki dokunulmuyor: {dogru}")
+
 iddia_metni = "faizının ve İrağın"
 iddia = t.denetle(iddia_metni)
 print(("  gecti  " if len(iddia) == 2 else "  KALDI  ") + "denetle iki bulgu")

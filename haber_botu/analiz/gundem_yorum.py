@@ -804,6 +804,58 @@ def _veri_aciklamasi(baslik: str) -> bool:
     return _VERI_KALIBI.search(baslik) is not None
 
 
+#: PROGRAM SABLONLARI -- konu sablonu yerine gecen, ADI belli programlar.
+#:
+#: "Trump Accounts" (Trump Hesaplari) konu tablosunda "Vergi ve kamu
+#: maliyesi"ne dusuyor (`besleme.MECAZ`, 2026-12-21) ama o konunun iki
+#: sablonu da bu habere yanlis: yerli olan OTV/KDV ve ic borclanma
+#: anlatiyor, ticari kapi da "proposes", "pledge to donate", "will
+#: announce" gibi fiilleri olay saymadigi icin 12 haberin TAMAMI
+#: yayindan dustu. Program bir aktor ya da jeopolitik olay degil;
+#: okura anlatilacak sey programin ne oldugu ve hangi piyasaya dokundugu.
+#:
+#: Desen ORIJINAL baslikta (katlanmis) araniyor: siniflandirma Ingilizce
+#: kaynak basligiyla yapiliyor; ceviri yedek ("trump hesap").
+PROGRAM_BAGLAMI: tuple[tuple[re.Pattern, str, tuple[str, ...]], ...] = (
+    (re.compile(r"\btrump\s+(?:accounts?|hesap)"),
+     "Trump Hesapları, ABD'de 2025 vergi yasasıyla kurulan ve çocuklar "
+     "adına açılan vergi avantajlı uzun vadeli yatırım hesaplarıdır. Haber "
+     "jeopolitik bir gelişme değil; ABD'nin tasarruf ve kamu maliyesi "
+     "politikasına ilişkindir.",
+     (
+         "ABD hisse senedi talebi: hesaplardaki birikim ABD hisse endeksi "
+         "fonlarına yatırılır; katkılar yıllara yayılan düzenli bir alım "
+         "akımı oluşturur, tek seferlik bir talep şoku değildir.",
+         "Federal bütçe: devlet katkısı ve vergi avantajı bütçeye maliyet "
+         "getirir; büyüklüğü açılan hesap sayısına ve katkı tutarına "
+         "bağlıdır.",
+         "Hisse bağışlayan şirketler: bağış ortaklık tabanını genişletir ve "
+         "görünürlük sağlar; tek başına şirketin kârlılığını ya da "
+         "değerlemesini değiştirmez.",
+         "Türkiye'ye yansıma: doğrudan bir aktarım kanalı yoktur; etki "
+         "varsa ABD hisse piyasasının genel seyri üzerinden dolaylıdır.",
+     )),
+)
+
+
+#: Ayni programlarin DEPO deseni (SQL LIKE, kucuk harfli kaynak basligi).
+#: `insa.arsiv_haberleri` bu haberleri ARSIV SINIRINDAN BAGIMSIZ aliyor:
+#: sinir tarihe gore kesiyor (2026-12-22'de 2026-12-09) ve Agustos-Kasim
+#: tarihli program haberleri sablon olsa da pencereye giremiyordu.
+#: Sablonla desen AYNI yerde: biri eklenip digeri unutulmasin.
+PROGRAM_DEPO_DESENI: tuple[str, ...] = ("%trump account%",)
+
+
+def program_baglami(baslik: str) -> "Baglam | None":
+    """Baslik adi belli bir programa aitse onun sablonu, degilse None."""
+    k = _katla(baslik or "")
+    for desen, neden, kanallar in PROGRAM_BAGLAMI:
+        if desen.search(k):
+            return Baglam(yorumlanir=True, neden_onemli=neden,
+                          kanallar=kanallar, kanal_basligi=BASLIK_DUNYA)
+    return None
+
+
 def siniflandir(baslik: str, konu: str, kurum: str = "",
                 ticari: bool = False) -> Baglam:
     """Haberin yorumlanip yorumlanmayacagina karar verir.
@@ -822,6 +874,12 @@ def siniflandir(baslik: str, konu: str, kurum: str = "",
     """
     if _icerir(baslik, RUTIN_ISARETLER):
         return Baglam(yorumlanir=False)
+
+    # PROGRAM SABLONU konu ve olay kapisindan ONCE: konu sablonu bu
+    # haber icin yanlis, olay kapisi da onu yanlislikla eliyordu.
+    _p = program_baglami(baslik)
+    if _p is not None:
+        return _p
 
     if ticari:
         if konu not in MAKRO_KONULAR:

@@ -209,7 +209,17 @@ def girdi_kur(h: dict, d) -> str:
             p.append(f"Açılış: {d.acilis}")
         for b in (d.bulgular if kendi_olcumu else ()):
             p.append(f"Bulgu: {b}")
-        for g in (d.turkiye if kendi_olcumu else ()):
+        # TURKIYE GOSTERGESI ETIKETLI VE YALNIZCA YABANCI OLMAYAN HABERE.
+        #
+        # Satir "Gosterge: Enflasyon 30,08%" diye ULKESIZ gidiyordu ve
+        # konu dosyasi ulke ayirmiyor. Olculdu (2026-12-22): Cin,
+        # Portekiz, BOJ, RBI, ECB, Fed haberlerinde 16 yorum TUIK'in
+        # TUFE'sini o ulkenin verisi gibi yazmisti ("Cin'in yillik TUFE
+        # %30,08"). Yabanci haberde Turkiye paneli anlatilacak bir sayi
+        # degil; Turkiye haberinde de sayinin kime ait oldugu yaziliyor.
+        _yabanci = _baglam.yabanci_haber(
+            h.get("baslik_kaynak") or h.get("baslik", ""), h.get("kurum", ""))
+        for g in (d.turkiye if kendi_olcumu and not _yabanci else ()):
             # SAYI BICIMLENDIRILEREK GONDERILIYOR.
             #
             # `g.son` ham `float`; f-string onu tam hassasiyetle basiyor
@@ -218,7 +228,9 @@ def girdi_kur(h: dict, d) -> str:
             # onceki %32,10903603'ten...". Sayfanin kendisi ayni degeri
             # %31,8 diye basiyor -- yani model sayfada olmayan bir
             # hassasiyet uretiyordu.
-            p.append(f"Gösterge: {g.ad} {bicim.sayi(g.son, 2)}{g.birim} "
+            # ONEK "Gösterge:" KALIYOR: `yorumcu.olcum_var` satiri
+            # `startswith("Gösterge:")` ile taniyor. Etiket onekten SONRA.
+            p.append(f"Gösterge: Türkiye {g.ad} {bicim.sayi(g.son, 2)}{g.birim} "
                      f"(önceki {bicim.sayi(g.onceki, 2)}{g.birim}, "
                      f"değişim {g.degisim}, {g.tarih})")
         if d.duyarlilik:
@@ -380,12 +392,56 @@ def secilenler(haberler: list[dict], var: set[str], dosyalar: dict,
     return [h for _s, h in cikti]
 
 
+def atif_temizle(b, uygula: bool = True) -> list[str]:
+    """Turkiye verisini yabanci ulkeye mal eden KAYITLI yorumlari sil.
+
+    Uretim kapisi (`_baglam.uyusmazlik` -> `yanlis_atif`) yeni yorumu
+    durduruyor; ama 2026-12-22'de depoda bu sinifin 16 yorumu vardi,
+    4'u yayinda ("Cin'in yillik TUFE %30,08"). `yorum_denetimi` onlari
+    da buluyor ama `--temizle` olmadan KIRILIYOR -- bu, uretimden SONRA
+    kosan bir denetimi her kosuda kirmizi yapmak demekti.
+
+    Silme BURADA, uretimden ONCE: silinen yorum ayni kosuda duzeltilmis
+    girdiyle (Turkiye gostergesi yabanci habere gitmiyor) yeniden
+    yazilabilir. Sessiz degil: her silinen adres basiliyor.
+    """
+    silinecek = []
+    for adres, metin, bt, bk, kurum, yuk in b.execute(
+            "SELECT y.adres, y.metin, h.baslik_tr, h.baslik_kaynak,"
+            " h.kurum, h.sayfa_veri FROM ai_yorum y"
+            " LEFT JOIN haber h ON h.adres = y.adres"):
+        try:
+            oz = (json.loads(yuk or "{}") or {}).get("ozet", "")
+        except (TypeError, ValueError):
+            oz = ""
+        if _baglam.yanlis_atif(b, metin or "", f"{bt or ''} {bk or ''} {oz}",
+                               bk or bt or "", kurum or ""):
+            silinecek.append(adres)
+    for a in silinecek:
+        print(f"  ATIF  {a[-70:]}  (Turkiye verisi yabanci ulkeye mal edilmis)")
+    if silinecek and uygula:
+        b.executemany("DELETE FROM ai_yorum WHERE adres = ?",
+                      [(a,) for a in silinecek])
+        b.commit()
+    return silinecek
+
+
 def main() -> int:
     a = argparse.ArgumentParser()
     a.add_argument("--sinir", type=int, default=VARSAYILAN_SINIR)
     a.add_argument("--kuru", action="store_true",
                    help="model cagirma, yalnizca ne yapilacagini goster")
     args = a.parse_args()
+
+    # Saglayici kontrolunden ONCE: yanlis atifli yorum, yerine yenisi
+    # yazilamasa da yayinda kalmamali -- yorumsuz sayfa yanlis
+    # yorumlu sayfadan iyi.
+    with beyin.baglan() as _ab:
+        _ab.executescript(SEMA)
+        _sil = atif_temizle(_ab, uygula=not args.kuru)
+    if _sil:
+        print(f"yanlis atif: {len(_sil)} yorum "
+              + ("silindi" if not args.kuru else "silinecek (kuru)"))
 
     s = yorumcu.saglayici()
     if not s and not args.kuru:

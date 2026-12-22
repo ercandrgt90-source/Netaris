@@ -71,6 +71,9 @@ class Cevirmen:
         self.yeni_ceviri = 0
         self.onbellekten = 0
         self.basarisiz = 0
+        #: Korunan terimi kaybettigi icin REDDEDILEN ceviri (servis
+        #: basarisizligi degil -- ayri sayiliyor).
+        self.terim_reddi = 0
         self._yukle()
 
     def _yukle(self) -> None:
@@ -103,8 +106,17 @@ class Cevirmen:
 
         anahtar = self._anahtar(metin)
         if anahtar in self.onbellek:
-            self.onbellekten += 1
-            return self.onbellek[anahtar]
+            # ONBELLEKTEKI CEVIRI DE KORUNAN TERIM DENETIMINDEN GECIYOR:
+            # kural sonradan eklendi ve eski kayit RSS'te yeniden
+            # gorundukce depodaki duzeltmeyi geri yazardi.
+            onceki = self.onbellek[anahtar]
+            duzgun = terim_onar(metin, onceki)
+            if not terim_kusuru(metin, duzgun):
+                if duzgun != onceki:
+                    self.onbellek[anahtar] = duzgun
+                self.onbellekten += 1
+                return duzgun
+            del self.onbellek[anahtar]
 
         try:
             r = httpx.get(
@@ -128,7 +140,18 @@ class Cevirmen:
             self.basarisiz += 1
             return metin
 
-        ceviri = tire_duzelt(_duzelt(ceviri), metin)
+        ceviri = terim_onar(metin, tire_duzelt(_duzelt(ceviri), metin))
+        # KORUNAN TERIM KAYBOLDUYSA YAYIMLANMIYOR, ONBELLEGE YAZILMIYOR.
+        # "Paravan hedefe atış yapıldı" yanlis bir olay anlatiyor; kaynak
+        # dilinde kalan baslik ise dogru ve telafi onu yeniden deniyor.
+        # `basarisiz` SAYILMIYOR: o sayac "servis dusuk" demek ve telafi
+        # onu gorunce butun kosuyu durduruyor.
+        kusur = terim_kusuru(metin, ceviri)
+        if kusur:
+            self.terim_reddi += 1
+            print(f"  ceviri reddedildi ({kusur} kayboldu): {ceviri[:90]}")
+            time.sleep(BEKLEME_SN)
+            return metin
         self.onbellek[anahtar] = ceviri
         self.yeni_ceviri += 1
         time.sleep(BEKLEME_SN)
@@ -139,7 +162,7 @@ class Cevirmen:
 
     def ozet(self) -> str:
         return (f"{self.yeni_ceviri} yeni ceviri, {self.onbellekten} onbellekten, "
-                f"{self.basarisiz} basarisiz")
+                f"{self.basarisiz} basarisiz, {self.terim_reddi} terim reddi")
 
 
 #: Makine cevirisinin Turkce'de siklikla bozdugu bicim kurallari
@@ -310,6 +333,97 @@ def _duzelt(metin: str) -> str:
     for desen, yerine in _EK_DUZELTME:
         metin = re.sub(desen, yerine, metin)
     return metin.strip()
+
+
+#: KORUNAN TERIMLER -- kaynaga BAKAN denetim (2026-12-22).
+#:
+#: `_TERIMLER` ceviriye bakiyor; bu tablo KAYNAGA bakiyor: kaynakta
+#: terim varsa ceviride karsiligi OLMALI. Olculdu (FinancialJuice,
+#: depodaki 28.577 baslik):
+#:
+#:   "Israeli military: interceptor fired at decoy"
+#:       -> "İsrail ordusu: Paravan hedefe atış yapıldı"  (yayindaydi)
+#:   "An Anthropic founder will make a Trump Accounts gift"
+#:       -> "bir Anthropic kurucusu Trump'a bir hesap hediye edecek"
+#:   "THAAD and patriot interceptor programs"
+#:       -> "THAAD ve vatansever önleme programlarını"
+#:   "US 3-Month Bill High Yield"  -> "ABD 3 Aylık Fatura Yüksek Verimi"
+#:
+#: Her satir: (ad, kaynak deseni, ceviride aranan desen, onarimlar).
+#: Onarim YALNIZCA kaynak deseni eslestiginde uygulanir: "vatansever"
+#: baska bir baslikta dogru Turkcedir. Onarimdan sonra karsilik hala
+#: yoksa ceviri GUVENILMEZ sayilir ve yayimlanmaz (`cevir` orijinali
+#: dondurur, telafi yeniden dener).
+KORUNAN_TERIMLER = (
+    # Program adi -- ABD'de cocuklar icin yatirim hesabi. Ozel ad: buyuk
+    # harf, iyelik/ilgi eki ADA degil programa ait.
+    ("Trump Hesapları", re.compile(r"\btrump\s+accounts?\b", re.I),
+     re.compile(r"\bTrump Hesa[pb]"),
+     ((re.compile(r"\bTrump(?:['’](?:ın|in|un|ün))?\s+[Hh]esa([pb])"),
+       r"Trump Hesa\1"),)),
+    ("önleyici", re.compile(r"\binterceptors?\b", re.I),
+     re.compile(r"önle(?:yici|me)|savunma sistem", re.I),
+     ((re.compile(r"\bengelleyici"), "önleyici"),
+      (re.compile(r"\bEngelleyici"), "Önleyici"))),
+    ("sahte hedef", re.compile(r"\bdecoys?\b", re.I),
+     re.compile(r"sahte|tuzak|\byem\b|aldatıcı", re.I),
+     ((re.compile(r"\b[Pp]aravan\s+hedef"), "sahte hedef"),)),
+    # Fuze savunma sistemi -- yalnizca askeri baglamda.
+    ("Patriot", re.compile(
+        r"\bpatriots?\b(?=.{0,40}\b(?:missiles?|interceptors?|batter(?:y|ies)"
+        r"|systems?|air\s+defen[cs]e))|\b(?:missiles?|air\s+defen[cs]e)\s+"
+        r"(?:system\s+)?patriots?\b", re.I),
+     re.compile(r"\bPatriot"),
+     ((re.compile(r"\b[Vv]atansever"), "Patriot"),
+      (re.compile(r"\bpatriot"), "Patriot"))),
+    # Hazine bonosu: "bill" fatura/banknot degil BONO. Ek korunuyor
+    # ("faturaları" -> "bonoları"). "tahvil" ve "senet" anlamca kabul
+    # ediliyor (yanlis bir sey soylemiyor), fatura/banknot etmiyor.
+    ("hazine bonosu", re.compile(
+        r"\b\d+-(?:week|month)\s+bills?\b|\bt-bills?\b", re.I),
+     re.compile(r"bono|tahvil|senet|senedi", re.I),
+     ((re.compile(r"\bT\s*-\s*[Ff]atura"), "hazine bono"),
+      (re.compile(r"(?<=[Hh]aftalık )(?:[Ff]atura|[Bb]anknot)|"
+                  r"(?<=[Aa]ylık )(?:[Ff]atura|[Bb]anknot)"), "bono"),
+      (re.compile(r"(?<=Haftalık )bono|(?<=Aylık )bono"), "Bono"))),
+    # Tahvil getirisi -- yalnizca tahvil/vade BAGLAMINDA. "time to yield
+    # to the seven conditions" (boyun egmek) bu kurala girmiyor.
+    ("getiri", re.compile(
+        r"\b(?:bond|treasury|treasuries|sovereign|long-end|bund|gilt|jgb|"
+        r"high|real|global|\d+-?(?:year|yr|y))\s+yields?\b|"
+        r"\byields?\s+(?:curve|spread)|\bbonds?\s+yields?\b", re.I),
+     re.compile(r"getiri|faiz", re.I),
+     ((re.compile(r"\bYüksek Verimi\b"), "En Yüksek Getirisi"),
+      (re.compile(r"\bVerimi\b"), "Getirisi"),
+      (re.compile(r"\bverimi\b"), "getirisi"),
+      (re.compile(r"\bverimin\b"), "getirilerin"),
+      (re.compile(r"\bVerim\b"), "Getiri"),
+      (re.compile(r"\bverim\b"), "getiri"))),
+)
+
+
+def terim_onar(kaynak: str, ceviri: str) -> str:
+    """Kaynakta gecen korunan terimin bilinen yanlis karsiligini duzeltir."""
+    for _ad, k_desen, _t, onarimlar in KORUNAN_TERIMLER:
+        if not k_desen.search(kaynak):
+            continue
+        for desen, yerine in onarimlar:
+            ceviri = desen.sub(yerine, ceviri)
+    return ceviri
+
+
+def terim_kusuru(kaynak: str, ceviri: str) -> str:
+    """Kaynaktaki korunan terim ceviride yoksa adi; yoksa bos.
+
+    Terim CEVRILMEDEN kaldiysa ("US 4-Week Bill Bid-to-Cover: 2,77")
+    anlam kaybolmamistir: kusur sayilmiyor -- o baslik zaten cevrilmemis
+    sayiliyor ve telafi onu ayrica deniyor.
+    """
+    for ad, k_desen, t_desen, _o in KORUNAN_TERIMLER:
+        if (k_desen.search(kaynak) and not t_desen.search(ceviri)
+                and not k_desen.search(ceviri)):
+            return ad
+    return ""
 
 
 def onbellek_tazele(onbellek: dict[str, str]) -> int:

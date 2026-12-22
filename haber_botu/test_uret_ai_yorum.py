@@ -107,6 +107,71 @@ dogru("neden_onemli girdide yok",
           SahteDosya()))
 
 
+# ------------------------------------------------------------------
+# TURKIYE GOSTERGESI: ETIKETLI, YABANCI HABERE HIC GITMEZ.
+#
+# Ulkesiz "Gösterge: Enflasyon 30,08%" satiri Cin, Portekiz, BOJ, RBI,
+# ECB ve Fed haberlerinde 16 yorumda o ulkenin verisi gibi yazildi
+# (olculdu 2026-12-22: "Cin'in yillik TUFE %30,08").
+# ------------------------------------------------------------------
+print("\nTurkiye gostergesi -- etiket ve yabanci haber")
+
+
+class _G:
+    ad, birim, son, onceki, degisim, tarih = (
+        "Enflasyon", "%", 30.08, 29.77, "+31 bp", "2026-11-01")
+
+
+_tr = U.girdi_kur({"baslik": "Kasım enflasyonu açıklandı", "konu": "Enflasyon",
+                   "kurum": "TÜİK", "ozet": "Yıllık %30,08"},
+                  SahteDosya(turkiye=[_G()]))
+dogru("Turkiye haberinde gosterge VAR ve ulkesi yazili",
+      "Gösterge: Türkiye Enflasyon 30,08" in _tr)
+es("onek korunuyor: olcum_var satiri hala taniyor",
+   yorumcu.olcum_var("Gösterge: Türkiye Enflasyon 30,08%"), True)
+for _bas, _kur in (("Çin, kredi faiz oranlarını değiştirmedi", "Investing"),
+                   ("BOJ’dan Tamura faiz artışı sinyali", "Investing"),
+                   ("Herhangi bir başlık", "Fed")):
+    _y = U.girdi_kur({"baslik": _bas, "konu": "Enflasyon", "kurum": _kur,
+                      "ozet": "Faiz %3,0'te sabit"},
+                     SahteDosya(turkiye=[_G()]))
+    dogru(f"yabanci haberde Turkiye gostergesi YOK ({_bas[:20]}/{_kur})",
+          "30,08" not in _y)
+
+
+# Kayitli yanlis atifli yorumlar uretimden ONCE siliniyor; dogrusu kalir.
+import sqlite3 as _sq  # noqa: E402
+_db = _sq.connect(":memory:")
+_db.executescript("""
+CREATE TABLE gosterge (kod TEXT, deger REAL, tarih TEXT);
+CREATE TABLE fiyat (sembol TEXT, kapanis REAL, tarih TEXT);
+CREATE TABLE haber (adres TEXT, baslik_tr TEXT, baslik_kaynak TEXT,
+                    kurum TEXT, sayfa_veri TEXT);
+CREATE TABLE ai_yorum (adres TEXT PRIMARY KEY, metin TEXT);
+""")
+_db.execute("INSERT INTO gosterge VALUES ('TP.TUKFIY2025.GENEL', 30.08,"
+            " date('now','-5 days'))")
+for _a, _b, _m in (
+        ("k1", "Çin, kredi faiz oranlarını değiştirmedi",
+         "Kasım'da Çin'in yıllık TÜFE %30,08 oldu."),
+        ("k2", "BOJ’dan Tamura faiz sinyali",
+         "Kasım'da TÜFE yıllık %30,08 seviyesine yükseldi."),
+        ("d1", "Kasım enflasyonu açıklandı",
+         "Kasım'da TÜFE yıllık %30,08 seviyesine yükseldi."),
+        ("d2", "Fed faizi sabit tuttu",
+         "Fed sabit tuttu; Türkiye'de TÜFE %30,08.")):
+    _db.execute("INSERT INTO haber VALUES (?,?,?,?,NULL)", (_a, _b, _b, "X"))
+    _db.execute("INSERT INTO ai_yorum VALUES (?,?)", (_a, _m))
+es("kuru: silinecekler bulunur", sorted(U.atif_temizle(_db, uygula=False)),
+   ["k1", "k2"])
+es("kuru: hicbir sey silinmez",
+   _db.execute("SELECT COUNT(*) FROM ai_yorum").fetchone()[0], 4)
+U.atif_temizle(_db)
+es("yanlis atiflilar silindi, dogrular kaldi",
+   sorted(r[0] for r in _db.execute("SELECT adres FROM ai_yorum")),
+   ["d1", "d2"])
+
+
 # ---------------------------------------------------------------------
 # DEPODAKI KOKEN KAYDI TUTARLI OLMALI
 #

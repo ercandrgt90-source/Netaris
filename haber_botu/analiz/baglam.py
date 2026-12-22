@@ -320,6 +320,110 @@ def _kendi_degerleri(haber_metni: str) -> set[tuple[float, int]]:
     return kume
 
 
+#: Atif kontrolu icin EK ulke adlari. `ULKE_ADLARI`na KONMADI: o tablo
+#: haberin ulkesini belirliyor ve genisletmek siniflandirmayi degistirir.
+#: Burada yalnizca "bu cumle baska bir ulkeden soz ediyor mu" soruluyor.
+ATIF_EK_ULKELER: tuple[str, ...] = (
+    "portekiz", "yunanistan", "hollanda", "belcika", "avusturya",
+    "singapur", "tayvan", "hong kong", "iran", "asya", "avrupa",
+    "yeni zelanda", "kolombiya", "sili", "peru", "tayland", "malezya",
+    "filipinler", "vietnam", "nijerya", "misir'", "rbi", "pboc", "boj'", "boe'", "snb", "rba", "rbnz",
+)
+
+#: Cumle Turkiye'yi aciktan aniyorsa atif dogru olabilir: karsilastirma
+#: ("Turkiye'de %30,08 iken Cin'de...") serbest.
+_TURKIYE_ISARETI = re.compile(
+    r"turkiye|\bturk\b|\bturk'|yurt\s?ici|tcmb|tuik|\bbist\b|borsa istanbul")
+
+_CUMLE = re.compile(r"(?<=[.!?])\s+")
+
+
+def _yabanci_anma(cumle_katli: str) -> bool:
+    # TIPOGRAFIK KESME: "BOJ’dan", "ECB’li", "Fed’in". Desenler duz
+    # kesmeyle yazili; olculdu, dort baslik bu yuzden kaciyordu.
+    # NOKTALAMA BOSLUK: "Cin, kredi faizini..." basliginda virgul
+    # " cin " desenini kiriyordu (sinama yakaladi).
+    b = " " + re.sub(r"[,;:.!?()\"“”]", " ", cumle_katli.replace(
+        "\u2019", "'").replace("\u2018", "'")) + " "
+    for isaret, ulke in ULKE_ADLARI + BASLIK_ULKE:
+        if ulke != "TR" and isaret in b:
+            return True
+    return any(f" {x}" in b for x in ATIF_EK_ULKELER)
+
+
+def yabanci_haber(baslik: str, kurum: str = "") -> bool:
+    """Haber yabanci bir ulke/kurum hakkinda mi (Turkiye disi).
+
+    `haber_ulkesi`nden AYRI: o "merkez bankasi" isaretini TR sayiyor,
+    oysa "Asya borsalari ... merkez bankasi kararlari" yabanci. Burada
+    soru dar: basligin yabanci bir isareti var mi. Uretimin girdisi
+    (`uret_ai_yorum.girdi_kur`) ve atif denetimi AYNI olcutu kullaniyor.
+    """
+    kk = KURUM_ULKE.get((kurum or "").strip().upper(), "")
+    if kk:
+        return kk != "TR"
+    return _yabanci_anma(_katla(baslik or ""))
+
+
+def yanlis_atif(b: sqlite3.Connection, metin: str,
+                haber_metni: str = "", baslik: str = "",
+                kurum: str = "") -> dict | None:
+    """Turkiye serisinden gelen bir sayi YABANCI bir ulkeye mi atfediliyor.
+
+    `uyusmazlik` bunu GORMUYORDU, cunku kurali "ek ulke serbest":
+    metin haberin ulkesinden bir sayi da andiysa gecer. Olculdu
+    (2026-12-22): "Kasim 2026'da Cin'in yillik TUFE %30,08" -- %30,08
+    TUIK'in Kasim TUFE'si; ayni yorum Cin'in faiz oranini da andigi
+    icin `kendi > 0` oldu ve yorum yayimlandi. Portekiz, BOJ, RBI, ECB
+    haberlerinde de ayni sayi "neden" olarak yazilmisti. Kaynak:
+    girdiye Turkiye gostergesi ULKE ETIKETI OLMADAN konuyordu.
+
+    Olcut CUMLE: sayi yalnizca Turkiye serisine cozuluyor, cumle
+    Turkiye'yi HIC anmiyor ve ya kendisi yabanci bir ulke/kurum aniyor
+    ya da HABERIN BASLIGI yabanci. Ikincisi ortuk atif: BOJ haberinde
+    ulkesiz "Kasim'da TUFE yillik %30,08" yazan cumleyi okur Japonya'nin
+    TUFE'si sanar (olculdu: BOJ, RBI, ECB, Fed, Asya borsalari -- yedi
+    yorum). Turkiye aniliyorsa karsilastirma olabilir; karar verilmez.
+    """
+    kendi_deger = _kendi_degerleri(haber_metni)
+    _yabanci_baslik = yabanci_haber(baslik, kurum)
+    bulunan: dict[str, str] = {}
+    for cumle in _CUMLE.split(metin or ""):
+        kc = _katla(cumle)
+        if _TURKIYE_ISARETI.search(kc):
+            continue
+        if not (_yabanci_baslik or _yabanci_anma(kc)):
+            continue
+        for ham in SAYI.findall(cumle):
+            d = _sayi_degeri(ham)
+            if d is None:
+                continue
+            basamak = len(ham.split(",")[-1])
+            # IKI BASAMAK: GIRDININ IZI.
+            #
+            # `girdi_kur` gostergeyi `bicim.sayi(g.son, 2)` ile
+            # gonderiyor; model onu oldugu gibi kopyaliyor. Olculdu
+            # (6464 yorum): bes gercek atifin besi de iki basamakli
+            # (%30,08, %29,73, %31,75...), bes yanlis alarmin besi de
+            # tek basamakli ve bir TR serisine TESADUFEN denk geliyordu
+            # ("$48,6 milyon", "%7,7 artis", "38,9 bin").
+            if basamak < 2:
+                continue
+            if (round(d, basamak), basamak) in kendi_deger:
+                continue
+            ulkeler = {seri_ulkesi(k) for k in sayiyi_coz(b, d, basamak)}
+            if ulkeler == {"TR"}:
+                bulunan[ham] = "TR"
+    if not bulunan:
+        return None
+    return {
+        "haber_ulkesi": "",
+        "yabanci_sayilar": bulunan,
+        "aciklama": ("Turkiye verisi (" + ", ".join(sorted(bulunan))
+                     + ") yabanci ulke cumlesinde, Turkiye anilmadan"),
+    }
+
+
 def uyusmazlik(b: sqlite3.Connection, metin: str, baslik: str,
                kurum: str = "", bolge: str = "",
                haber_metni: str = "") -> dict | None:
@@ -362,6 +466,13 @@ def uyusmazlik(b: sqlite3.Connection, metin: str, baslik: str,
     %31,75 haberin kendi metninde DEGIL, bizim ekledigimiz Turkiye
     panelinde geciyordu.
     """
+    # YANLIS ATIF ULKEDEN BAGIMSIZ: haberin ulkesi bulunamasa da
+    # "Cin'in TUFE'si %30,08" yanlis. Uc cagiran (uretim, kapi,
+    # yayim denetimi) ayni yerden geciyor; kontrol bir kez yaziliyor.
+    atif = yanlis_atif(b, metin, haber_metni, baslik, kurum)
+    if atif:
+        return atif
+
     h_ulke = haber_ulkesi(baslik, kurum, bolge)
     if not h_ulke:
         return None

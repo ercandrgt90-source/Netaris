@@ -247,5 +247,45 @@ import olay_grubu as _og  # noqa: E402
 for _i, _u in list(_bg.ULKE_ADLARI) + list(_bg._MB_ULKE_EK):
     esit(_u in _og.ULKE_ADI, True, f"{_u} okunur ada sahip")
 
+# --------------------------------------------------------------------
+# PROGRAM SABLONU: "Trump Accounts" (olculdu 2026-12-22: 12 haberin
+# tamami "Vergi ve kamu maliyesi"ne gecince olay kapisinda elendi;
+# o konunun sablonu da OTV/KDV anlatiyordu).
+# --------------------------------------------------------------------
+for _b in ("Treasury proposes eligible investments for Trump accounts.",
+           "Musk's SpaceX pledge to donate a share each to active Trump Accounts $SPCX",
+           "Trump Speaking About Trump Accounts - WATCH LIVE"):
+    _g = gy.siniflandir(_b, "Vergi ve kamu maliyesi", "FinancialJuice", True)
+    esit(_g.yorumlanir, True, f"program yayimlanir: {_b[:40]}")
+    esit("Trump Hesapları" in _g.neden_onemli, True, "program sablonu")
+    esit(any("ÖTV" in k for k in _g.kanallar), False,
+         "yerli vergi sablonu degil")
+    esit(_g.kanal_basligi, gy.BASLIK_DUNYA, "dunya basligi")
+esit(gy.program_baglami("Trump threatens new sanctions on Iran"), None,
+     "Trump'in jeopolitik haberi program sayilmaz")
+esit(gy.siniflandir("Trump threatens new sanctions on Iran", "Jeopolitik",
+                    "FinancialJuice", True).neden_onemli
+     == gy.program_baglami("Trump Accounts").neden_onemli, False,
+     "jeopolitik haber kendi sablonunu aliyor")
+esit(gy.program_baglami("Trump Hesaplarına ilk hisseler geldi") is not None,
+     True, "ceviri de eslesiyor (yedek)")
+# Depo deseni sablonla ayni programi kapsamali: biri digerinden habersiz
+# genisletilirse insa haberi alir ama sablonsuz basar (ya da tersi).
+import re as _re  # noqa: E402
+for _d in gy.PROGRAM_DEPO_DESENI:
+    _orn = _d.strip("%")
+    esit(gy.program_baglami(_orn) is not None, True,
+         f"depo deseni '{_d}' bir sablona karsilik geliyor")
+
+# Akis: insa arsivi program desenini sinirdan bagimsiz okuyor (yoksa
+# Agustos-Kasim tarihli 8 program haberi sablonla bile geri gelmez).
+import ast as _ast  # noqa: E402
+_insa = (pathlib.Path(__file__).resolve().parents[2] / "site" / "insa.py"
+         ).read_text(encoding="utf-8")
+_fn = next(n for n in _ast.walk(_ast.parse(_insa))
+           if isinstance(n, _ast.FunctionDef) and n.name == "arsiv_haberleri")
+esit("PROGRAM_DEPO_DESENI" in _ast.unparse(_fn), True,
+     "insa.arsiv_haberleri program desenini okuyor")
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)

@@ -124,9 +124,95 @@ def _ozel_duzelt(m: re.Match) -> str:
     return f"{ad}'{ek}"
 
 
+#: SAYIYA GELEN EK, SAYININ OKUNUSUNA UYAR (2026-12-22).
+#:
+#: OLCULDU (yayinda, VBTYZ): "cari oran %1,24'den %2,32'ye". "1,24"
+#: "bir virgül yirmi DÖRT" okunur; dogrusu "1,24'ten". Yuzde isareti
+#: once okundugu icin ("yüzde ... dört") eki DEGISTIRMEZ.
+#:
+#: Yalnizca SON SOZCUGE bakan ekler: ayrilma (-den/-ten), bulunma
+#: (-de/-te) ve yonelme (-e/-ye). Ilgi eki (-in/-nin) dort unlu
+#: tasiyor; yanlis alarm riski olculmeden dokunulmuyor.
+_BIRLER = ("", "bir", "iki", "üç", "dört", "beş", "altı", "yedi",
+           "sekiz", "dokuz")
+_ONLAR = ("", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş",
+          "seksen", "doksan")
+_BUYUK = ("", "bin", "milyon", "milyar", "trilyon")
+_SERT = "fstkçşhp"
+_ARKA = "aıou"
+#: Harfle bitisik sayi ("Q3", "G20") baska bir sey okunur: alinmiyor.
+_SAYI_EKI = re.compile(
+    r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?['’]"
+    r"(d[ae]n|t[ae]n|d[ae]|t[ae]|y[ae]|[ae])(ki)?(?![\wçğıöşü])")
+
+
+def _grup_sozcugu(n: int) -> str:
+    if n % 10:
+        return _BIRLER[n % 10]
+    if n % 100:
+        return _ONLAR[(n % 100) // 10]
+    return "yüz" if n else ""
+
+
+def sayinin_son_sozcugu(tam: str, ondalik: str | None = None) -> str:
+    """Turkce okunusta son sozcuk: "1,24" -> "dört", "1.000" -> "bin"."""
+    if ondalik:
+        # "0,50" "sıfır virgül elli", "0,05" "sıfır virgül sıfır beş".
+        n = int(ondalik)
+        return _grup_sozcugu(n % 1000) or "sıfır"
+    gruplar = [int(g) for g in tam.split(".")] if "." in tam else None
+    if gruplar is None:
+        n = int(tam)
+        gruplar = []
+        while True:
+            gruplar.insert(0, n % 1000)
+            n //= 1000
+            if not n:
+                break
+    for derece, g in enumerate(reversed(gruplar)):
+        if g:
+            if derece == 0:
+                return _grup_sozcugu(g)
+            return _BUYUK[derece] if derece < len(_BUYUK) else ""
+    return "sıfır"
+
+
+def sayi_eki(sozcuk: str, ek: str) -> str:
+    """Okunusun son sozcugune gore ekin dogru bicimi."""
+    unlu = next((h for h in reversed(sozcuk) if h in "aeıioöuü"), "e")
+    a = "a" if unlu in _ARKA else "e"
+    if ek[0] in "dt":
+        sessiz = "t" if sozcuk[-1] in _SERT else "d"
+        return sessiz + a + ("n" if ek.endswith("n") else "")
+    return ("y" if sozcuk[-1] in "aeıioöuü" else "") + a
+
+
+def sayi_eki_duzelt(metin: str) -> tuple[str, list[str]]:
+    """"1,24'den" -> "1,24'ten", "2'e" -> "2'ye". (metin, degisenler)."""
+    degisen: list[str] = []
+
+    def _d(m: re.Match) -> str:
+        # "2,0'ye": "iki virgül sıfır" da "iki" de okunuyor; tartismali
+        # duzeltme yapilmaz (olculdu: yayinda 9 kez "2,0'ye").
+        if m.group(2) and not m.group(2).strip("0"):
+            return m.group(0)
+        sozcuk = sayinin_son_sozcugu(m.group(1), m.group(2))
+        if not sozcuk:
+            return m.group(0)
+        dogru = sayi_eki(sozcuk, m.group(3))
+        if dogru == m.group(3):
+            return m.group(0)
+        yeni = (m.group(0)[:m.start(3) - m.start()] + dogru
+                + (m.group(4) or ""))
+        degisen.append(f"{m.group(0)} -> {yeni}")
+        return yeni
+
+    return _SAYI_EKI.sub(_d, metin), degisen
+
+
 def duzelt(metin: str) -> tuple[str, list[str]]:
     """(duzeltilmis metin, ["eski -> yeni", ...])."""
-    degisen: list[str] = []
+    metin, degisen = sayi_eki_duzelt(metin)
 
     def ozel(m: re.Match) -> str:
         yeni = _ozel_duzelt(m)

@@ -324,7 +324,8 @@ for ad, girdi_m, beklenen in [
     ("Hormuz -> Hürmüz", "Hormuz Boğazı'nda gerilim.", "Hürmüz Boğazı'nda gerilim."),
     ("Hormoz -> Hürmüz", "Hormoz Boğazı kapandı.", "Hürmüz Boğazı kapandı."),
     ("Euro Bölgesi -> Avro", "Euro Bölgesi verisi.", "Avro Bölgesi verisi."),
-    ("kirilmaz tire", "2025‑de arttı.", "2025'de arttı."),
+    # "2025'te": ek okunusa uyar ("yirmi beş") -- `turkce_yazim.sayi_eki`.
+    ("kirilmaz tire", "2025‑de arttı.", "2025'te arttı."),
     ("egri kesme", "Çin’in ithalatı.", "Çin'in ithalatı."),
     ("FED -> Fed", "FED kararı.", "Fed kararı."),
 ]:

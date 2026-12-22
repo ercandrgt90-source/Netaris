@@ -327,8 +327,14 @@ esit("önceki değeri olmadan" in by.oran_yonu_kusuru(
 _g2 = by.girdi_kur("X", "X A.Ş.", "Sanayi", "2026 3. çeyrek", simdi=D(),
                    oranlar_kendi={"net_marj": -0.7},
                    oranlar_once={"net_marj": -2.1})
-esit("Net kâr marjı: -%0,7 (önceki dönem -%2,1)" in _g2, True,
+esit("Net kâr marjı (yüzde): -%0,7 (önceki dönem -%2,1)" in _g2, True,
      "girdide oranin onceki degeri var")
+# BIRIM GIRDIDE YAZILI (2026-12-22): kat oranlari "(kat)" etiketiyle.
+_g3 = by.girdi_kur("X", "X A.Ş.", "Sanayi", "2026 3. çeyrek", simdi=D(),
+                   oranlar_kendi={"cari_oran": 2.32, "borc_ozkaynak": -0.35})
+esit("Cari oran (kat): 2,32" in _g3
+     and "Net borç / özkaynak (kat): -0,35" in _g3, True,
+     "girdide kat oranlarinin birimi yazili")
 esit("önceki değeri verilmeyen oranın yönünü YAZMA" in by.SISTEM
      or "Önceki değeri\n  verilmeyen oranın yönünü YAZMA" in by.SISTEM
      or "verilmeyen oranın yönünü YAZMA" in by.SISTEM.replace("\n  ", " "),

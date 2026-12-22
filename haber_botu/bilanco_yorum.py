@@ -51,8 +51,17 @@ KURALLAR — hepsi zorunlu:
 - HESAP YAPMA. Değişim yüzdeleri sana HAZIR veriliyor ("reel değişim
   %34,6" gibi). Kendin bölme, çıkarma ya da yuvarlama yapma: senin
   hesabın bizimkinden 0,1 puan şaşarsa metnin TAMAMEN atılır.
-- Sayıyı VERİLDİĞİ ANLAMDA kullan. Marj yüzdedir, oran katsayıdır;
-  karıştırma.
+- Sayıyı VERİLDİĞİ ANLAMDA ve VERİLDİĞİ BİRİMLE kullan. Her satırda
+  birim yazılı:
+    * "(yüzde)" yazan oranlar (brüt kâr marjı, net kâr marjı, özkaynak
+      kârlılığı) yüzde işaretiyle yazılır: %23,8.
+    * "(kat)" yazan oranlar (cari oran, net borç / özkaynak) YÜZDE
+      DEĞİLDİR; yüzde işareti KOYMA: "cari oran 1,24'ten 2,32'ye".
+    * TL tutarlarının önüne yüzde işareti KOYMA: "0,54 milyar TL".
+- Oranı TAM ADIYLA an. "Net kâr marjı"nı "net kâr" diye yazma: net kâr
+  bir TL tutarıdır, marj bir yüzdedir. "Net borç / özkaynak"ı
+  "borç/özkaynak" diye kısaltma: hesap NET borçtur ve eksi olabilir.
+- Eksi değeri eksi işaretiyle yaz (-%1,9; -0,35). İşareti düşürme.
 - DEĞERLENDİRME YAPMA. "İyi", "güçlü", "zayıf", "cazip", "riskli",
   "başarılı" gibi sözcükler YASAK. Sektör medyanına göre konum bir
   SIRALAMADIR, yargı değil — hangi oranın yüksek olmasının iyi olduğu
@@ -166,9 +175,12 @@ def girdi_kur(kod: str, unvan: str, sektor_tr: str, donem_etiketi: str,
         d = (oranlar_kendi or {}).get(anahtar)
         if d is None:
             continue
-        katsayi = anahtar in ("cari_oran", "borc_ozkaynak")
+        katsayi = anahtar in KATSAYI_ORANLARI
         bicimle = (lambda x: bicim.sayi(x, 2)) if katsayi else _yuzde
-        satir = f"{ad}: {bicimle(d)}"
+        # BIRIM GIRDIDE YAZILI (2026-12-22). Yazilmadigi icin model kat
+        # oranlarini yuzdeyle yaziyordu -- yayindaki 831 ozetin 393'u
+        # ("cari oran %1,24'den %2,32'ye", VBTYZ).
+        satir = f"{ad} ({'kat' if katsayi else 'yüzde'}): {bicimle(d)}"
         # ONCEKI DONEMIN ORANI DA VERILIYOR. Verilmedigi icin model
         # oranlarin YONUNU uyduruyordu -- olculdu (2026-12-18, VBTYZ):
         # "net kâr marjı -%1,9'dan -%1,9'a geriledi" (gercek: -%23,2'den
@@ -222,7 +234,10 @@ def _yon(fiil: str) -> int:
 
 
 def _metin_sayisi(t: str) -> float | None:
-    t = t.replace("−", "-").replace("%", "").replace(" ", "")
+    # "–" (en dash) da eksi: model "–0,93'ten –0,91'e" yaziyor (ETYAT,
+    # yayinda) ve isaretsiz okunca dogru deger "uyusmuyor" gorunuyordu.
+    t = (t.replace("−", "-").replace("–", "-").replace("%", "")
+         .replace(" ", "").replace("\u202f", "").replace("\u00a0", ""))
     eksi = t.count("-") % 2 == 1
     t = t.replace("-", "")
     # Turkce bicim: binlik nokta, ondalik virgul.
@@ -452,6 +467,391 @@ def marj_etiketini_duzelt(metin: str, simdi: dict | None,
         return yeni + m.group(0)[m.end("ek") - m.start():]
 
     return _KALEM_GECISI.sub(_degistir, metin), degisen
+
+
+#: KAT CINSINDEN ORANLAR. Geri kalanlar (marjlar, ozkaynak kârlılığı)
+#: yuzdedir. Tek tanim: girdi de denetim de buradan okuyor.
+KATSAYI_ORANLARI = frozenset({"cari_oran", "borc_ozkaynak"})
+#: Oranin metindeki ANMASI -- "net borç/özkaynak" da "borç/özkaynak"
+#: da ayni oran (`uret_bilanco._oranlari`: net_borc / ozkaynak).
+_ORAN_ANMA = dict(ORAN_ADI, borc_ozkaynak=r"(?:net\s+)?borç\s*/\s*özkaynak")
+#: Oran penceresinde sayi. "%" ve eksi ikisi de yakalaniyor; ardindaki
+#: "puan", "şirket" gibi birimler o sayinin oran DEGERI olmadigini
+#: gosteriyor.
+_PENCERE_SAYISI = re.compile(
+    r"(?<![\w,.])(?P<eksi>[-−–]?)(?P<yuzde>%?)\s?(?P<eksi2>[-−–]?)"
+    # Ince bosluklu binlik ayraci: "%21 401,8" (ASTOR), "-%13 213,1".
+    r"(?P<sayi>\d[\d.]*(?:[ \u202f\u00a0]\d{3})*(?:,\d+)?)(?![\d,])"
+    r"(?P<arka>\s*(?:puan|şirket|milyar|milyon|kat\b|yıl|çeyrek|"
+    r"\.\s*çeyrek))?", re.I)
+#: TL TUTARININ ONUNDE YUZDE: "%0,54 milyar TL" (VBTYZ, yayinda).
+#: Bir tutar hicbir zaman yuzde degildir; duzeltme kosulsuz.
+_YUZDE_TUTAR = re.compile(
+    r"(?<![\w,.])([-−–]?)%\s?([-−–]?\d[\d.]*(?:,\d+)?)"
+    # "TL" her tutarda yazilmiyor: "%0,91 milyar, %1,48 milyar ve %1,43
+    # milyar TL'ye" (FENER, yayinda).
+    r"(\s+(?:milyar|milyon)(?:\s+TL)?)(?!\w)")
+_CUMLE_SONU = re.compile(r"[.;!?](?=\s|$)")
+
+
+def _anmalar(kucuk: str) -> list[tuple[int, int, str]]:
+    """Metindeki (bas, son, ad) -- oranlar ve kalemler, sirali.
+
+    Oran anmasinin icindeki kalem adi ("net borç/özkaynak"daki "net
+    borç" ve "özkaynak") kalem sayilmiyor: pencereyi orada kesmek
+    oranin kendi sayisini disarida birakirdi.
+    """
+    oran = [(m.start(), m.end(), "oran:" + a)
+            for a, d in _ORAN_ANMA.items() for m in re.finditer(d, kucuk)]
+    # Ic ice oran anmalari ("net borç/özkaynak" ve "borç/özkaynak"):
+    # en uzunu kaliyor.
+    oran.sort(key=lambda x: (x[0], -x[1]))
+    tek = []
+    for o in oran:
+        if tek and o[0] < tek[-1][1]:
+            continue
+        tek.append(o)
+    # "net borcun": unsuz yumusamasi (ç -> c). KALEM_ADI bunu tanimiyor
+    # ve pencere net borcun degisimini ("net borcun %44,4 azalması" --
+    # CCOLA) orana yaziyordu. Yalnizca SINIR olarak ekleniyor; KALEM_ADI
+    # yon denetiminde de kullaniliyor, orada kapsam degismiyor.
+    sinir = dict(KALEM_ADI, net_borc_ek=r"net\s+borc")
+    kalem = [(m.start(), m.end(), "kalem:" + a)
+             for a, d in sinir.items() for m in re.finditer(d, kucuk)
+             if not any(b <= m.start() < s for b, s, _ in tek)]
+    return sorted(tek + kalem)
+
+
+def _oran_pencereleri(metin: str):
+    """(oran anahtari, pencere bas, pencere son) -- oranin sayilari.
+
+    Pencere, oranin adindan SONRA baslar; bir sonraki oran ya da kalem
+    adinda, cumle sonunda ya da 90 karakterde biter.
+    """
+    kucuk = metin.lower()
+    anma = _anmalar(kucuk)
+    for i, (bas, son, ad) in enumerate(anma):
+        if not ad.startswith("oran:"):
+            continue
+        bitis = anma[i + 1][0] if i + 1 < len(anma) else len(metin)
+        c = _CUMLE_SONU.search(metin, son)
+        if c and c.start() < bitis:
+            bitis = c.start()
+        yield ad[5:], son, min(bitis, son + 90)
+
+
+#: Sayinin hemen oncesinde "medyan" -- deger o oranin SEKTOR MEDYANI.
+_MEDYAN_ONU = re.compile(r"medyan\w*\s*(?:olan\s+|değeri\s+)?\(?\s*$", re.I)
+#: Liste bicimi: "sektör medyanları (%9,0, %0,7, 1,07 ve 0,05)".
+_MEDYAN_LISTESI = re.compile(r"medyan\w*\s*\([^()]*$", re.I)
+
+
+#: "sektörel %16,5 medyanının" (BAGFS), "1,48 medyanın üzerindeki"
+#: (BOSSA): medyan sozcugu sayinin ARKASINDA.
+_MEDYAN_ARDI = re.compile(r"\s*(?:['’]\w+\s+)?medyan", re.I)
+#: Isaret SOZLE: "negatif %0,5'e", "%81,2 negatif kaldı", "negatif 0,27".
+_NEGATIF_ONU = re.compile(r"negatif\s*$", re.I)
+_NEGATIF_ARDI = re.compile(r"\s+negatif\b", re.I)
+
+
+def _medyan_sayisi(metin: str, bas: int, liste: bool = False,
+                   son: int | None = None) -> bool:
+    on = metin[max(0, bas - 40):bas]
+    if son is not None and _MEDYAN_ARDI.match(metin, son):
+        return True
+    return bool(_MEDYAN_ONU.search(on[-30:])
+                or (liste and _MEDYAN_LISTESI.search(on)))
+
+
+def _sozle_negatif(metin: str, m: re.Match) -> bool:
+    return bool(_NEGATIF_ONU.search(metin[max(0, m.start() - 12):m.start()])
+                or _NEGATIF_ARDI.match(metin, m.end()))
+
+
+def _isaretli(metin: str, m: re.Match) -> float | None:
+    """Pencere sayisinin degeri; isaret sozle yazildiysa o da."""
+    d = _metin_sayisi(m.group("eksi") + m.group("eksi2") + m.group("sayi"))
+    if d is not None and d > 0 and _sozle_negatif(metin, m):
+        return -d
+    return d
+
+
+def _oran_yazisi(anahtar: str, d: float) -> str:
+    """Sayfa tablosundaki bicim (`girdi_kur` ile ayni)."""
+    import bicim                                     # noqa: PLC0415
+    if anahtar in KATSAYI_ORANLARI:
+        return bicim.sayi(d, 2)
+    return _yuzde(d)
+
+
+#: "%69,7'lik net kâr marjının" (ISFIN): sayi ADINDAN ONCE gelen
+#: orana ait; bir onceki oranin penceresine dusse de onun degil.
+_LIK = re.compile(r"\s*['’]?l[ıiuü]k\s+", re.I)
+
+
+def _sonraki_orana_ait(metin: str, son: int) -> bool:
+    m = _LIK.match(metin, son)
+    if not m:
+        return False
+    kalan = metin[m.end():m.end() + 40].lower()
+    return any(re.match(d, kalan) for d in _ORAN_ANMA.values())
+
+
+def _cumledeki_oranlar(metin: str, konum: int) -> set[str]:
+    """`konum`u iceren cumlede adi gecen oranlar."""
+    bas = 0
+    for c in _CUMLE_SONU.finditer(metin):
+        if c.start() >= konum:
+            break
+        bas = c.end()
+    son_m = _CUMLE_SONU.search(metin, konum)
+    cumle = metin[bas:son_m.start() if son_m else len(metin)].lower()
+    return {a for a, d in _ORAN_ANMA.items() if re.search(d, cumle)}
+
+
+def _baska_oranin_degeri(metin: str, s: re.Match, anahtar: str,
+                         bilinen: dict) -> bool:
+    """Sayi, AYNI CUMLEDE adi gecen, birimi sayininkiyle ayni BASKA bir
+    oranin bilinen degeri mi. "Net kâr marjı ve özkaynak kârlılığı da
+    %53,4 ve %13,8 seviyelerine" (SMART): sira ile eslesen liste."""
+    d = _isaretli(metin, s)
+    if d is None:
+        return False
+    yuzde = bool(s.group("yuzde"))
+    for a in _cumledeki_oranlar(metin, s.start()) - {anahtar}:
+        if (a not in KATSAYI_ORANLARI) == yuzde and _deger_tutuyor(
+                d, s.group("sayi"), bilinen.get(a, ())):
+            return True
+    return False
+
+
+def _deger_tutuyor(d: float, yazi: str, bilinen) -> bool:
+    pay = _yuvarlama_payi(yazi) + 1e-6
+    return any(b is not None and abs(d - b) <= pay for b in bilinen)
+
+
+def _bilinen_degerler(*kaynak: dict | None) -> dict[str, list[float]]:
+    out: dict[str, list[float]] = {}
+    for k in kaynak:
+        for a, v in (k or {}).items():
+            if isinstance(v, (int, float)):
+                out.setdefault(a, []).append(float(v))
+    return out
+
+
+def birim_duzelt(metin: str, simdi: dict | None = None,
+                 once: dict | None = None, medyan: dict | None = None
+                 ) -> tuple[str, list[str]]:
+    """Oran BIRIMI ve ADI yanlis ama SAYI dogruysa duzeltir.
+
+    OLCULDU (2026-12-22, yayindaki 831 ozet): 393'unde kat cinsinden
+    oran yuzdeyle ("cari oran %1,24'ten"), 26'sinda TL tutari yuzdeyle
+    ("%0,54 milyar TL") yazilmis. Sayi denetimi GECIRIYOR: sayi girdide
+    var, yanlis olan birim.
+
+    En kucuk dogru mudahale: sayi o oranin bilinen bir degerine
+    (simdi, onceki donem, sektor medyani) gosterim yuvarlamasi icinde
+    esitse birimi duzelt. Esit degilse dokunma -- `birim_kusuru`
+    soyler, sayfa yeniden uretilir.
+
+    "borç/özkaynak" -> "net borç/özkaynak": hesap net borc (2026-12-21);
+    eski ad eksi degeri ("-0,35") okura anlamsiz gosteriyordu.
+    """
+    degisen: list[str] = []
+
+    def _tutar(m):
+        yeni = m.group(1) + m.group(2) + m.group(3)
+        degisen.append(f"{m.group(0)} -> {yeni}")
+        return yeni
+    metin = _YUZDE_TUTAR.sub(_tutar, metin)
+
+    bilinen = _bilinen_degerler(simdi, once, medyan)
+    # Sondan basa: duzeltme konumlari kaydirmasin.
+    duzeltme = []
+    for anahtar, bas, son in _oran_pencereleri(metin):
+        kat = anahtar in KATSAYI_ORANLARI
+        for m in _PENCERE_SAYISI.finditer(metin, bas, son):
+            if m.group("arka") or _sonraki_orana_ait(metin, m.end()):
+                continue
+            if bool(m.group("yuzde")) != kat:
+                continue                    # birim zaten dogru
+            if not kat:
+                continue                    # yuzdesiz marj: asagida kusur
+            d = _metin_sayisi(m.group("eksi") + m.group("eksi2")
+                              + m.group("sayi"))
+            if d is None:
+                continue
+            # IKI ONDALIK = ORAN DEGERI. Kat oranlari modele 2 ondalikla
+            # (`girdi_kur`), degisim yuzdeleri 1 ondalikla veriliyor;
+            # "cari oranın %15,2 artması" mesru ve dokunulmuyor. Sayfa
+            # oran tablosu tasimiyorsa (eski bicim) deger dogrulanamaz
+            # ama birim yine kesin yanlis.
+            iki_ondalik = len(m.group("sayi").split(",", 1)[-1]) == 2 \
+                and "," in m.group("sayi")
+            if not (iki_ondalik or _deger_tutuyor(
+                    d, m.group("sayi"), bilinen.get(anahtar, ()))):
+                continue
+            eksi = "-" if d < 0 else ""
+            duzeltme.append((m.start(), m.end(),
+                             eksi + m.group("sayi"), m.group(0)))
+    # Birim duzeltmeleri ONCE uygulaniyor: bayat medyan "%0,05" gibi
+    # yuzdeli yazilmis olabilir ve ancak birimi duzeldikten sonra
+    # medyan olarak taninir (AKENR).
+    for b, s, yeni, eski in sorted(duzeltme, reverse=True):
+        metin = metin[:b] + yeni + metin[s:]
+        degisen.append(f"{eski} -> {yeni}")
+    duzeltme = []
+
+    # BAYAT MEDYAN (2026-12-22). Sektor medyani, ayni donemi bildiren
+    # sirket sayisi arttikca yeniden hesaplaniyor; tablo tazeleniyor,
+    # AI metni ilk yazildigi medyani soyluyor (BASCM: metin "sektör
+    # medyanı 0,19", tablo 0,20). Tablodaki degerle degistiriliyor --
+    # YALNIZCA sirketin medyana gore KONUMU degismemisse ve fark
+    # kucukse. Konum degistiyse cumlenin iddiasi ("üzerinde") yanlis
+    # olur; o cumle `birim_kusuru`na kalir.
+    for anahtar, bas, son in _oran_pencereleri(metin):
+        yeni_m, simdi_d = (medyan or {}).get(anahtar), (simdi or {}).get(anahtar)
+        if yeni_m is None or simdi_d is None:
+            continue
+        kat = anahtar in KATSAYI_ORANLARI
+        for m in _PENCERE_SAYISI.finditer(metin, bas, son):
+            if m.group("arka") or _sozle_negatif(metin, m) \
+                    or not _medyan_sayisi(metin, m.start(), son=m.end()):
+                continue
+            if bool(m.group("yuzde")) == kat:
+                continue                    # birim kusuru: dokunma
+            if any(b <= m.start() < s for b, s, _, _ in duzeltme):
+                continue
+            d = _metin_sayisi(m.group("eksi") + m.group("eksi2")
+                              + m.group("sayi"))
+            if d is None or _deger_tutuyor(d, m.group("sayi"),
+                                           bilinen.get(anahtar, ())):
+                continue
+            # Baska bir oranin medyani olabilir ("borç/özkaynak ...
+            # likiditeyi sektör medyanı 5,25'in üzerine" -- AHSGY, cari
+            # oranin medyani): dokunulmuyor.
+            if any(_deger_tutuyor(d, m.group("sayi"), (v,))
+                   for a, v in (medyan or {}).items()
+                   if (a in KATSAYI_ORANLARI) == kat):
+                continue
+            if (simdi_d - d) * (simdi_d - yeni_m) <= 0:
+                continue                    # konum degisti
+            # Arali yarisindan fazla kapandiysa "çok üzerinde" gibi bir
+            # nitelik yanlis kalabilir: dokunulmuyor.
+            if abs(simdi_d - yeni_m) < 0.5 * abs(simdi_d - d):
+                continue
+            duzeltme.append((m.start(), m.end(),
+                             _oran_yazisi(anahtar, yeni_m), m.group(0)))
+    # BAYAT SIRKET DEGERI. Veri revize olunca tablo tazeleniyor, metin
+    # eski degeri soyluyor (TAVHL: metin 0,93, tablo 0,94). Yalnizca
+    # ONCEKI DONEM biliniyorsa (sayi onceki deger olabilirdi), fark
+    # kucukse ve onceki doneme gore YON ayniysa.
+    for anahtar, bas, son in _oran_pencereleri(metin):
+        s_d, o_d = (simdi or {}).get(anahtar), (once or {}).get(anahtar)
+        if s_d is None or o_d is None:
+            continue
+        kat = anahtar in KATSAYI_ORANLARI
+        for m in _PENCERE_SAYISI.finditer(metin, bas, son):
+            if m.group("arka") or bool(m.group("yuzde")) == kat \
+                    or _sozle_negatif(metin, m):
+                continue
+            if _medyan_sayisi(metin, m.start(), liste=True, son=m.end()):
+                continue
+            if any(b <= m.start() < s for b, s, _, _ in duzeltme):
+                continue
+            d = _metin_sayisi(m.group("eksi") + m.group("eksi2")
+                              + m.group("sayi"))
+            if d is None or _deger_tutuyor(d, m.group("sayi"),
+                                           bilinen.get(anahtar, ())):
+                continue
+            if abs(d - s_d) > (0.02 if kat else 0.5) + 1e-9:
+                continue
+            if (d - o_d) * (s_d - o_d) <= 0:
+                continue
+            duzeltme.append((m.start(), m.end(),
+                             _oran_yazisi(anahtar, s_d), m.group(0)))
+    for b, s, yeni, eski in sorted(duzeltme, reverse=True):
+        metin = metin[:b] + yeni + metin[s:]
+        degisen.append(f"{eski} -> {yeni}")
+    if duzeltme:
+        # Sayi degisince eki de ("0,19'un" -> "0,20'nin" degil; ilgi
+        # eki denetlenmiyor, ayrilma/yonelme/bulunma ekleri duzeliyor).
+        import turkce_yazim                          # noqa: PLC0415
+        metin = turkce_yazim.sayi_eki_duzelt(metin)[0]
+
+    def _ad(m):
+        yeni = ("Net b" if m.group(1) == "B" else "net b") + m.group(2)
+        degisen.append(f"{m.group(0)} -> {yeni}")
+        return yeni
+    metin = re.sub(r"(?<![\w])(?<!net )(?<!Net )([Bb])(orç\s*/\s*özkaynak)",
+                   _ad, metin)
+    return metin, degisen
+
+
+def birim_kusuru(metin: str, simdi: dict | None = None,
+                 once: dict | None = None, medyan: dict | None = None,
+                 dogrula_deger: bool | frozenset = True) -> str:
+    """Oranin metindeki DEGERI ya da BIRIMI tabloyla uyusmuyorsa sebebi.
+
+    Uc durum:
+      * TL tutarinin onunde "%";
+      * kat oranina "%", yuzde oranina "%"siz deger;
+      * oranin yanindaki deger onun bilinen hicbir degerine (simdi,
+        onceki donem, sektor medyani) esit degil -- model ya baska bir
+        sayiyi o orana yazdi ya da sayfa veriden geri kaldi.
+    `dogrula_deger=False`: onceki donem bilinmiyorsa (yayindaki sayfa,
+    defter uyumsuz) yalnizca birim denetlenir. Bir KUME verilirse deger
+    yalnizca o oranlarda denetlenir: yayindaki sayfada onceki degeri
+    defterde OLMAYAN oranin metindeki sayisi o onceki deger olabilir
+    (FENER: "borç/özkaynak 0,37 ... hafif yükseldi").
+    """
+    m = _YUZDE_TUTAR.search(metin)
+    if m:
+        return f"TL tutarı yüzdeyle yazılmış: {m.group(0)}"
+    bilinen = _bilinen_degerler(simdi, once, medyan)
+    for anahtar, bas, son in _oran_pencereleri(metin):
+        kat = anahtar in KATSAYI_ORANLARI
+        for s in _PENCERE_SAYISI.finditer(metin, bas, son):
+            if s.group("arka") or _sonraki_orana_ait(metin, s.end()):
+                continue
+            if _baska_oranin_degeri(metin, s, anahtar, bilinen):
+                continue
+            # Medyan listesinde BASKA birimden bir medyan ("cari oranın
+            # (1,22) sektör medyanlarının (-%1,3 ve 4,05)" -- LIDFA).
+            _d = _isaretli(metin, s)
+            if _d is not None and _medyan_sayisi(metin, s.start(), liste=True,
+                                                 son=s.end()) \
+                    and any(_deger_tutuyor(_d, s.group("sayi"), (v,))
+                            for a, v in (medyan or {}).items()
+                            if (a not in KATSAYI_ORANLARI) == bool(s.group("yuzde"))):
+                continue
+            yazi = s.group("sayi")
+            if "," not in yazi and not s.group("yuzde"):
+                continue                    # tam sayi: yil, adet
+            if kat and s.group("yuzde"):
+                return f"{anahtar}: kat oranı yüzdeyle yazılmış ({s.group(0).strip()})"
+            if not kat and not s.group("yuzde"):
+                return f"{anahtar}: yüzde oranı yüzde işaretsiz ({s.group(0).strip()})"
+            if not dogrula_deger or anahtar not in bilinen:
+                continue
+            if not isinstance(dogrula_deger, bool) and anahtar not in dogrula_deger:
+                continue
+            d = _isaretli(metin, s)
+            # "borç/özkaynak -0,09'a çekerek likiditeyi sektör medyanı
+            # 5,25'in üzerine" (AHSGY): medyan baska bir oranin; ayni
+            # birimden herhangi bir medyana esitse uydurma degil.
+            if d is not None and _medyan_sayisi(metin, s.start(), liste=True,
+                                                son=s.end()) and any(
+                    _deger_tutuyor(d, yazi, (v,))
+                    for a, v in (medyan or {}).items()
+                    if (a in KATSAYI_ORANLARI) == kat):
+                continue
+            if d is not None and not _deger_tutuyor(d, yazi, bilinen[anahtar]):
+                return (f"{anahtar}: değer tabloyla uyuşmuyor "
+                        f"({s.group(0).strip()}; bilinen "
+                        + ", ".join(f"{b:.2f}" for b in bilinen[anahtar])
+                        + ")")
+    return ""
 
 
 def celiskili_cumleler(metin: str, degisimler: dict | None = None,

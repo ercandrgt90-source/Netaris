@@ -4692,6 +4692,25 @@ def arsiv_haberleri(guncel_adresler: set[str], foto_kayit) -> list[dict]:
                 " WHERE sayfa_veri IS NOT NULL AND yorumlanir = 1"
                 " ORDER BY tarih DESC, ilk_gorulme DESC"
                 " LIMIT ?", (ARSIV_SINIRI,)).fetchall()
+            # ADI BELLI PROGRAMLAR SINIRDAN BAGIMSIZ.
+            #
+            # Sinir tarihe gore kesiyor; "Trump Hesaplari" haberlerinin
+            # 12'sinin 8'i (Agustos-Kasim) pencerenin disindaydi ve
+            # kendi sablonu yazilsa da geri gelemiyordu. Desen
+            # `gundem_yorum.PROGRAM_DEPO_DESENI`nden okunuyor; burada
+            # kopyasi yok. Yayim karari yine `tazele` -> `siniflandir`.
+            _desenler = tuple(getattr(_yorum, "PROGRAM_DEPO_DESENI", ())
+                              if _yorum is not None else ())
+            if _desenler:
+                _var = {a for a, _y in satirlar}
+                satirlar = list(satirlar) + [
+                    r for r in b.execute(
+                        "SELECT adres, sayfa_veri FROM haber"
+                        " WHERE sayfa_veri IS NOT NULL AND yorumlanir = 1"
+                        " AND (" + " OR ".join(
+                            "lower(baslik_kaynak) LIKE ?" for _ in _desenler)
+                        + ") ORDER BY tarih DESC", _desenler).fetchall()
+                    if r[0] not in _var]
     except Exception as e:
         print(f"  arsiv okunamadi: {e}")
         return []

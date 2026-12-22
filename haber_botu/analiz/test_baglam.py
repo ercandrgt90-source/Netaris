@@ -183,5 +183,67 @@ esit(baglam.haber_ulkesi("Merkez Bankası faiz kararı ne zaman"), "TR",
      "ulke adi YOKSA genel kurum adi TR kalir")
 esit(baglam.haber_ulkesi("TCMB faizi sabit tuttu"), "TR", "TCMB -> TR")
 
+# --------------------------------------------------------------------
+# YANLIS ATIF: Turkiye verisi yabanci ulkeye mal ediliyor
+#
+# `uyusmazlik` "ek ulke serbest" kuraliyla bunu GECIRIYORDU: yorum
+# haberin ulkesinden bir sayi da andiysa kendi > 0 oluyordu. Olculdu
+# (2026-12-22): "Kasim 2026'da Cin'in yillik TUFE %30,08" yayindaydi;
+# 6464 yorumda 16 ayni sinif (Cin, Portekiz, BOJ, RBI, ECB, Fed).
+# Kendi bellek DB'si: sinama canli depoya bagli olmamali.
+# --------------------------------------------------------------------
+_m = sqlite3.connect(":memory:")
+_m.execute("CREATE TABLE gosterge (kod TEXT, deger REAL, tarih TEXT)")
+_m.execute("CREATE TABLE fiyat (sembol TEXT, kapanis REAL, tarih TEXT)")
+_m.execute("INSERT INTO gosterge VALUES ('TP.TUKFIY2025.GENEL', 30.0812,"
+           " date('now','-10 days'))")
+_m.execute("INSERT INTO gosterge VALUES ('TP.ISSIZLIK', 7.4,"
+           " date('now','-10 days'))")
+_m.execute("INSERT INTO gosterge VALUES ('CPIAUCNS', 2.71,"
+           " date('now','-10 days'))")
+
+_CIN = "Kasım 2026'da Çin'in yıllık TÜFE %30,08 seviyesine yükseldi."
+esit(bool(baglam.yanlis_atif(_m, _CIN)), True,
+     "acik atif: Cin cumlesinde TR TUFE -> yakalanir")
+# Eski kural burada GECIRIYORDU: %2,71 haberin kendi ulkesinin (US)
+# serisi, yani kendi > 0. Yeni kural ayni cagri icinde yakaliyor.
+_ABD = ("ABD'de yıllık TÜFE %30,08 seviyesine yükseldi. "
+        "ABD TÜFE endeksi %2,71.")
+esit(bool(baglam.uyusmazlik(_m, _ABD, "ABD enflasyonu açıklandı")), True,
+     "uyusmazlik da yakalar (haberin kendi ulkesi de anilsa bile)")
+esit(bool(baglam.yanlis_atif(
+         _m, "Kasım'da TÜFE yıllık %30,08 seviyesine yükseldi.",
+         baslik="BOJ’dan Tamura faiz artışı sinyali verdi")), True,
+     "ortuk atif: yabanci baslik (tipografik kesme) + ulkesiz cumle")
+esit(bool(baglam.yanlis_atif(
+         _m, "Kasım'da TÜFE yıllık %30,08 seviyesine yükseldi.",
+         baslik="RBI beklentilerin üzerinde faiz artırdı")), True,
+     "RBI basligi yabanci sayilir")
+esit(baglam.yanlis_atif(
+         _m, "Kasım'da TÜFE yıllık %30,08 seviyesine yükseldi.",
+         baslik="TCMB faizi sabit tuttu"), None,
+     "Turkiye haberinde ulkesiz TR verisi serbest")
+esit(baglam.yanlis_atif(
+         _m, "Fed faizi sabit tuttu; Türkiye'de yıllık TÜFE %30,08.",
+         baslik="Fed faizi sabit tuttu"), None,
+     "cumle Turkiye'yi aniyorsa karsilastirma serbest")
+esit(baglam.yanlis_atif(
+         _m, "ABD'de işsizlik oranı %7,4 oldu.", baslik="ABD istihdam"), None,
+     "tek basamak: tesadufi eslesme sayilmaz (girdi iki basamak gonderir)")
+esit(baglam.yanlis_atif(
+         _m, "Çin'in TÜFE'si %30,08 oldu.", haber_metni="Çin TÜFE %30,08"),
+     None, "haberin KENDI sayisi atif degil")
+esit(baglam.yanlis_atif(
+         _m, "Portekiz'de yıllık TÜFE %30,08 seviyesine yükseldi."
+         ) is not None, True, "ek ulke listesi (Portekiz)")
+esit(baglam.yabanci_haber("Çip hisseleriyle Asya borsaları toparlandı; "
+                          "merkez bankası kararları bekleniyor"), True,
+     "yabanci_haber: 'merkez bankasi' TR isaretine ragmen Asya yabanci")
+esit(baglam.yabanci_haber("Merkez Bankası faiz kararı"), False,
+     "yabanci_haber: isaret yoksa yabanci degil")
+esit(baglam.yabanci_haber("Herhangi", "Fed"), True, "yabanci_haber: kurum")
+esit(baglam.yabanci_haber("Çin büyüdü", "TCMB"), False,
+     "yabanci_haber: kurum TR ise baslik ezilmez")
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)

@@ -1125,9 +1125,30 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
             metin, oran, oran_once)
         for _e in _etiket:
             print(f"  {kod}: etiket düzeltildi -- {_e}")
+        # ORAN BIRIMI (2026-12-22): "cari oran %1,24", "%0,54 milyar TL".
+        # Sayi dogruysa birim yerinde duzeliyor; degilse asagida cumle
+        # atiliyor.
+        metin, _birim = bilanco_yorum.birim_duzelt(
+            metin, oran, oran_once, medyan)
+        for _e in _birim:
+            print(f"  {kod}: birim düzeltildi -- {_e}")
         metin, _atilan = bilanco_yorum.celiskileri_ayikla(
             metin, degisim_haritasi(d, once),
             karsilastirilamaz_kalemler(d, once))
+        # DEGER TABLOYLA UYUSMUYOR ya da birim hala yanlis: o cumle
+        # yayimlanmiyor. Uretimde butun degerler biliniyor (sayfayi
+        # kuran ayni `oran`, `oran_once`, `medyan`); onceki degeri
+        # verilmeyen oran icin metindeki baska sayi uydurmadir.
+        if metin:
+            _tut = []
+            for _c in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9%])",
+                               metin.strip()):
+                _k = bilanco_yorum.birim_kusuru(_c, oran, oran_once, medyan)
+                if _k:
+                    _atilan.append(f"{_k}: {_c}")
+                else:
+                    _tut.append(_c)
+            metin = " ".join(_tut).strip()
         for _a in _atilan:
             # TAM CUMLE: 140 karakterde kesilen gunluk 2026-12-21'de
             # uc atmanin (TERA, GRNYO, OZATD) sebebini okunamaz kildi.
@@ -1253,7 +1274,14 @@ def ozet_kusuru(metin: str) -> bool:
             continue
     if re.search(r"sıfıra\s+(yüksel|çık)", ozet, re.I):
         return True
-    return bool(bilanco_yorum.celiskili_cumleler(" ".join(ozet.split())))
+    if bilanco_yorum.celiskili_cumleler(" ".join(ozet.split())):
+        return True
+    # ORAN BIRIMI/DEGERI (2026-12-22). Ucretsiz onarici (`bilanco_tazele
+    # --birim`) cogunu yerinde duzeltiyor ya da tek cumleyi atiyor;
+    # KAPATAMADIGINI (her cumle kusurlu) ancak yeni bir model cagrisi
+    # duzeltir. Olcut duzelticinin kendisi -- ikinci kopya yok.
+    import bilanco_tazele                                # noqa: PLC0415
+    return bool(bilanco_tazele.birim_kalan_kusur(metin))
 
 
 def karsilastirilamaz_izi(metin: str) -> bool:

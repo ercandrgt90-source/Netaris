@@ -93,6 +93,91 @@ def baslik_kur(baslik: str, dil: str, cevir) -> tuple[str, bool]:
     return bicim.baslik_sadelestir(tr), cevrildi
 
 
+#: Korunan terim telafisinde kosu basina en cok bu kadar yeniden ceviri.
+TERIM_SINIR = 20
+
+
+def terim_telafi(b, cevirmen, dil_haritasi: dict[str, str],
+                 gun: int | None = None, sinir: int = TERIM_SINIR) -> dict:
+    """Depodaki ceviride KORUNAN TERIM kaybolmussa onarir ya da yeniden cevirir.
+
+    OLCULDU (2026-12-22): "Israeli military: interceptor fired at decoy"
+    -> "İsrail ordusu: Paravan hedefe atış yapıldı" YAYINDAYDI; "Trump
+    Accounts" (program adi) 12 basligin 7'sinde "Trump'ın hesapları",
+    "Trump'a bir hesap"; hazine bonosu "fatura", tahvil getirisi "verim".
+    Kural `ceviri.KORUNAN_TERIMLER`de; burada DEPODAKI eski kayitlara
+    uygulaniyor -- suzgec uretimde degil yayinda calismali.
+
+    Uc yol, ucretsizden pahaliya:
+      1. `ceviri.terim_onar` bilinen yanlis karsiligi duzeltiyorsa yaz
+         (ag istegi yok; butun depo).
+      2. Hala kusurluysa ve kayit yayinda ya da telafi penceresindeyse
+         YENIDEN cevir (`cevir` kusurlu onbellegi atip yeniden istiyor).
+      3. Yeni ceviri de kusurluysa basligi KAYNAK DILINE dondur: yanlis
+         bir olay anlatan baslik, cevrilmemis basliktan kotudur ve
+         `cevrilmemisleri_telafi` onu pencere boyunca yeniden dener.
+    """
+    gun = TELAFI_GUN if gun is None else gun
+    esik = (datetime.now(timezone.utc) - timedelta(days=gun)).isoformat()
+    say = {"onarilan": 0, "yeniden": 0, "kaynak_diline": 0}
+    satirlar = b.execute(
+        "SELECT adres, baslik_kaynak, baslik_tr, kurum, sayfa_veri,"
+        " yayimlandi, ilk_gorulme FROM haber"
+        " WHERE baslik_tr IS NOT NULL AND baslik_tr != baslik_kaynak"
+    ).fetchall()
+    ag = 0
+
+    def _yaz(adres, kayitli, yeni, yuk, cevrildi):
+        b.execute("UPDATE haber SET baslik_tr=? WHERE adres=?", (yeni, adres))
+        if yuk:
+            try:
+                j = json.loads(yuk)
+            except ValueError:
+                j = None
+            if isinstance(j, dict) and j.get("baslik") == kayitli:
+                j["baslik"], j["cevrildi"] = yeni, cevrildi
+                b.execute("UPDATE haber SET sayfa_veri=? WHERE adres=?",
+                          (json.dumps(j, ensure_ascii=False), adres))
+
+    for adres, kaynak, kayitli, kurum, yuk, yayinda, ilk in satirlar:
+        if not kaynak or dil_haritasi.get(kurum, "tr") == "tr":
+            continue
+        if not any(k.search(kaynak) for _a, k, _t, _o in
+                   ceviri.KORUNAN_TERIMLER):
+            continue
+        onarilmis = bicim.baslik_sadelestir(ceviri.terim_onar(kaynak, kayitli))
+        if not ceviri.terim_kusuru(kaynak, onarilmis):
+            if onarilmis != kayitli:
+                _yaz(adres, kayitli, onarilmis, yuk, True)
+                say["onarilan"] += 1
+            continue
+        # PROGRAM HABERI YAYINA DONECEK: `insa` onu arsiv sinirindan
+        # bagimsiz yayimliyor (`gundem_yorum.PROGRAM_DEPO_DESENI`). Kapi
+        # yalnizca "yayinda ya da pencerede" olsaydi kusurlu basligi
+        # kaynak diline dondurur, sayfa Ingilizce baslikla geri gelirdi.
+        _program = any(d.strip("%") in kaynak.lower()
+                       for d in gundem_yorum.PROGRAM_DEPO_DESENI)
+        if not (yayinda or _program or (ilk or "") >= esik) \
+                or ag >= sinir or cevirmen.basarisiz:
+            continue
+        ag += 1
+        yeni, cevrildi = baslik_kur(kaynak, "en", cevirmen.cevir)
+        if cevrildi and not ceviri.terim_kusuru(kaynak, yeni):
+            _yaz(adres, kayitli, yeni, yuk, True)
+            say["yeniden"] += 1
+            print(f"  terim telafisi: {kayitli[:60]} -> {yeni[:60]}")
+        else:
+            basarisiz_hali, _ = baslik_kur(kaynak, "en", lambda m: m)
+            _yaz(adres, kayitli, basarisiz_hali, yuk, False)
+            say["kaynak_diline"] += 1
+            print(f"  terim telafisi: çeviri güvenilmez, kaynak dilinde"
+                  f" bırakıldı: {kaynak[:70]}")
+    if any(say.values()):
+        print("  terim telafisi: " + ", ".join(f"{k} {v}" for k, v in
+                                              say.items()))
+    return say
+
+
 #: Telafi penceresi. Akis kaynagi (FinancialJuice) saatte onlarca baslik
 #: uretiyor ve RSS penceresi kisa: ceviri bir kosuda dusen baslik
 #: sonraki kosuda cogu zaman ARTIK YOK. Uc gun, yayimlanan akisin
@@ -416,6 +501,7 @@ def main() -> int:
         with beyin.calisma_kaydi(b, "gundem") as ozet:
             yeni, tekrar = beyin.haber_yaz(b, kayitlar)
             telafi = cevrilmemisleri_telafi(b, cevirmen, dil_haritasi())
+            terim_telafi(b, cevirmen, dil_haritasi())
             cevirmen.kaydet()
             n_ceviri = beyin.ceviri_yaz(b, cevirmen.onbellek, "MyMemory")
             ozet.update({"yeni": yeni, "tekrar": tekrar, "telafi": telafi,

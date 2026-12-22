@@ -498,6 +498,22 @@ jobs:
         continue-on-error: true
         run: python site/test_bilanco_sayfa_saglam.py --budar
 
+      # ORAN BIRIMI / ADI / BAYAT MEDYAN -- AG ISTEGI VE MODEL CAGRISI YOK.
+      #
+      # OLCULDU (2026-12-22): yayindaki 831 ozetin 393'u kat oranini
+      # yuzdeyle ("cari oran %1,24'den"), 26'si TL tutarini yuzdeyle
+      # yaziyordu. Sayi dogruysa birim yerinde duzeliyor; tabloyla
+      # uyusmayan cumle atiliyor (her cumle kusurluysa sayfa yeniden
+      # uretim kuyruguna giriyor -- `ozet_kusuru`).
+      #
+      # SIRA: tazeleme ve goc adimlarindan SONRA. Onlar tabloyu (ve
+      # sektor medyanini) yeniden kuruyor, AI metnini aynen sakliyor;
+      # metin her tazelemede yeniden bayatlayabilir.
+      - name: Bilanço özetlerinde oran birimini düzelt (model çağrısı YOK)
+        if: always()
+        continue-on-error: true
+        run: python haber_botu/bilanco_tazele.py --birim
+
       - name: Depo özeti
         if: always()
         run: python haber_botu/beyin.py

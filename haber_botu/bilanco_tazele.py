@@ -988,6 +988,18 @@ def sayfa_oranlari(metin: str) -> dict[str, float]:
     return cikti
 
 
+def sayfa_medyanlari(metin: str) -> dict[str, float]:
+    """'Sektör içindeki konum' tablosundaki SEKTOR MEDYANI sutunu."""
+    cikti: dict[str, float] = {}
+    for satir in metin.splitlines():
+        h = [x.strip() for x in satir.strip().strip("|").split("|")]
+        if len(h) >= 3 and h[0] in _ORAN_SATIRI:
+            d = bilanco_yorum._metin_sayisi(h[2])
+            if d is not None:
+                cikti[_ORAN_SATIRI[h[0]]] = d
+    return cikti
+
+
 def defter_sayfayla_uyumlu(sayfa: dict, defter: dict) -> bool:
     """Defterden hesaplanan oranlar sayfadakilerle AYNI donemi mi anlatiyor.
 
@@ -1069,6 +1081,142 @@ def oran_yonu_onar(metin: str, simdi: dict, once: dict
     yeni_on = (on[:eski_ozet.start(1)] + yeni_ozet
                + on[eski_ozet.end(1):])
     return m.group(1) + yeni_on + m.group(3) + yeni_govde, sebep
+
+
+def birim_onar(metin: str, simdi: dict, once: dict, medyan: dict,
+               dogrula_deger) -> tuple[str, list[str], list[str]]:
+    """Ozette oran BIRIMI/ADI/bayat medyan duzeltir, kalan kusuru atar.
+
+    (yeni metin, duzeltmeler, atilan cumle sebepleri). Iki adim:
+
+      1. `bilanco_yorum.birim_duzelt` -- sayi dogru, birim ya da ad
+         yanlis: yerinde duzelt (model cagrisi yok).
+      2. `bilanco_yorum.birim_kusuru` hala kusur goruyorsa O CUMLE
+         atilir (`oran_yonu_onar` ile ayni kural: yanlis bir iddia
+         eksik bir cumleden kotudur).
+
+    Butun cumleler gidecekse DOKUNULMUYOR (yorumsuz bilanco sayfasi
+    yayimlanmaz); sebep "HEPSI " onekiyle doner ve sayfa
+    `uret_bilanco_sayfa.ozet_kusuru` uzerinden yeniden uretime girer.
+    On bilgideki `ozet:` ayni islevle (`yayin._kisalt`) yeniden kurulur.
+    """
+    import turkce_yazim                              # noqa: PLC0415
+    m = _ON_DESEN.match(metin)
+    if not m:
+        return metin, [], []
+    govde = m.group(4)
+    bas = govde.find(U.OZET_BASLIGI + "\n")
+    if bas < 0:
+        return metin, [], []
+    ic_bas = bas + len(U.OZET_BASLIGI) + 1
+    son = govde.find("\n## ", ic_bas)
+    son = len(govde) if son < 0 else son
+    paragraf = govde[ic_bas:son].strip()
+    yeni, duzelen = bilanco_yorum.birim_duzelt(paragraf, simdi, once, medyan)
+    # KAR KALEMINE ORAN DEGERI ("Net kâr ise -%23,2'den -%1,9'a" --
+    # VBTYZ, yayinda): uretimdeki ayni onarici. Iki deger de marjin
+    # onceki ve simdiki degerine esit degilse dokunmuyor.
+    yeni, etiket = bilanco_yorum.marj_etiketini_duzelt(yeni, simdi, once)
+    duzelen += etiket
+    yeni, ekler = turkce_yazim.sayi_eki_duzelt(yeni)
+    duzelen += ekler
+    tutulan, atilan = [], []
+    for c in _CUMLE.split(yeni):
+        k = bilanco_yorum.birim_kusuru(c, simdi, once, medyan,
+                                       dogrula_deger=dogrula_deger)
+        (atilan if k else tutulan).append(k or c)
+    if atilan and not tutulan:
+        return metin, duzelen, ["HEPSI " + x for x in atilan]
+    if not duzelen and not atilan:
+        return metin, [], []
+    on = m.group(2)
+    eski_ozet = re.search(r"^ozet: (.*)$", on, re.M)
+    yeni_govde = (govde[:ic_bas] + "\n" + " ".join(tutulan) + "\n"
+                  + govde[son:])
+    if not eski_ozet:
+        return metin, duzelen, ["ÖZET ALANI " + x for x in atilan or duzelen]
+    if eski_ozet.group(1) != yayin._kisalt(yayin._ozet_ayikla(govde)):
+        # On bilgi bu islevle uretilmemis (3 sayfa, 2026-12-22). Cumle
+        # atilacaksa ozet alanindan da atilmasi gerekir ve hangi
+        # parcasi oldugu bilinemez: dokunulmuyor. Yalnizca yerinde
+        # DUZELTME varsa ayni duzeltici ozet alanina da uygulanir.
+        if atilan:
+            return metin, duzelen, ["ÖZET ALANI " + x for x in atilan]
+        o = eski_ozet.group(1)
+        o, _ = bilanco_yorum.birim_duzelt(o, simdi, once, medyan)
+        o, _ = bilanco_yorum.marj_etiketini_duzelt(o, simdi, once)
+        yeni_ozet = turkce_yazim.sayi_eki_duzelt(o)[0]
+    else:
+        yeni_ozet = yayin._kisalt(yayin._ozet_ayikla(yeni_govde))
+    yeni_on = (on[:eski_ozet.start(1)] + yeni_ozet
+               + on[eski_ozet.end(1):])
+    return m.group(1) + yeni_on + m.group(3) + yeni_govde, duzelen, atilan
+
+
+def _birim_baglami(metin: str):
+    """(simdi, once, medyan, dogrula) -- sayfanin tablosu + defter."""
+    simdi = sayfa_oranlari(metin)
+    medyan = sayfa_medyanlari(metin)
+    once_o, dogrula = {}, False
+    k = _KOD_DESEN.search(metin)
+    kayit = bilanco_defteri.kayit_oku(k.group(1).upper()) if k else None
+    d, once = _defter_donemleri(kayit)
+    if d is not None and defter_sayfayla_uyumlu(simdi, UB._oranlari(d)):
+        once_o = UB._oranlari(once) if once is not None else {}
+        # Yalnizca onceki degeri BILINEN oranlarin degeri denetlenir.
+        dogrula = frozenset(once_o)
+    return simdi, once_o, medyan, dogrula
+
+
+def birim_kalan_kusur(metin: str) -> str:
+    """`birim_onar`in KAPATAMADIGI kusur (her cumle kusurlu / ozet alani
+    farkli) -- yeniden uretim kuyrugu bunu okuyor. Bos: temiz."""
+    if not bd.bilanco_sayfasi(metin) or U.OZET_BASLIGI not in metin:
+        return ""
+    simdi, once_o, medyan, dogrula = _birim_baglami(metin)
+    _y, _d, atilan = birim_onar(metin, simdi, once_o, medyan, dogrula)
+    if atilan and atilan[0].startswith(("HEPSI ", "ÖZET ALANI ")):
+        return atilan[0]
+    return ""
+
+
+def birim_gecisi(yaz: bool) -> dict:
+    """Butun bilanco sayfalarinda `birim_onar`. Ag YOK, model YOK.
+
+    Degerler SAYFANIN KENDI TABLOSUNDAN (sirket ve medyan sutunu);
+    onceki donem orani defterden, YALNIZCA defter sayfayla ayni donemi
+    anlatiyorsa. Anlatmiyorsa deger dogrulanamaz, yalnizca birim
+    denetlenir -- olculmemis bir uyumsuzlugu olculmus gibi islememek
+    icin.
+    """
+    say = {"sayfa": 0, "duzeltilen": 0, "duzeltme": 0, "atilan_cumle": 0,
+           "hepsi_yanlis": 0, "ozet_alani": 0}
+    for p in sorted(U.SITE.glob("*.md")):
+        metin = p.read_text(encoding="utf-8")
+        if not bd.bilanco_sayfasi(metin):
+            continue
+        say["sayfa"] += 1
+        simdi, once_o, medyan, dogrula = _birim_baglami(metin)
+        yeni, duzelen, atilan = birim_onar(metin, simdi, once_o, medyan,
+                                           dogrula)
+        if atilan and atilan[0].startswith("HEPSI "):
+            say["hepsi_yanlis"] += 1
+            print(f"  {p.stem:<28} DOKUNULMADI (her cümle): {atilan[0][6:90]}")
+            continue
+        if atilan and atilan[0].startswith("ÖZET ALANI "):
+            say["ozet_alani"] += 1
+            print(f"  {p.stem:<28} DOKUNULMADI (özet alanı): {atilan[0][11:90]}")
+            continue
+        if yeni == metin:
+            continue
+        say["duzeltilen"] += 1
+        say["duzeltme"] += len(duzelen)
+        say["atilan_cumle"] += len(atilan)
+        for a in atilan:
+            print(f"  {p.stem:<28} cümle atıldı: {a[:100]}")
+        if yaz:
+            p.write_text(yeni, encoding="utf-8", newline="\n")
+    return say
 
 
 def _defter_donemleri(kayit: dict | None):
@@ -1171,7 +1319,18 @@ def main() -> int:
                    help="ozetten oran yonu VERIYLE CELISEN cumleleri "
                         "siler (defterden; ag istegi ve model cagrisi "
                         "YOK; --kuru-calis ile yalnizca sayar)")
+    a.add_argument("--birim", action="store_true",
+                   help="ozette oran birimi/adi/bayat medyani duzeltir, "
+                        "tabloyla uyusmayan cumleyi atar (ag istegi ve "
+                        "model cagrisi YOK; --kuru-calis ile yalnizca "
+                        "sayar)")
     n = a.parse_args()
+
+    if n.birim:
+        say = birim_gecisi(yaz=not n.kuru_calis)
+        print(f"oran birimi ({'KURU' if n.kuru_calis else 'yazıldı'}): "
+              + ", ".join(f"{k} {v}" for k, v in say.items()))
+        return 0
 
     if n.oran_yonu:
         say = oran_yonu_gecisi(yaz=not n.kuru_calis)
