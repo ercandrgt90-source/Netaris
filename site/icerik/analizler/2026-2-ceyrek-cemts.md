@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kâr marjının sektör medyanıyla aynı kalması bu düşüşün maliyet yapısındaki oranlı değişimle sınırlı olduğunu gösteriyor; net kârın negatifleşmesi ise faaliyet kârındaki büyük gerileme ve artan yatırım harcamasının (0,54 milyar TL) nakit akışını (0,08 milyar TL) desteklemesiyle ilişkilidir. Özkaynakların 7,35 milyar TL'ye yükselmesi aktif toplamının artışı (9,83 milyar TL) ve net borcun 0,06 milyar TL'ye dönüşmesiyle birlikte borç/özkaynak oranının %0,01'ye düşmesi, cari oranın 4,74'e yükselmesiyle likidite pozisyonunun güçlendiğini gösterir. Bu likidite iyileşmesi, negatif net kâr ve artan yatırım harcamasının finansal risk üzerindeki etkisini dengelemeye yöneliktir.
+Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kâr marjının sektör medyanıyla aynı kalması bu düşüşün maliyet yapısındaki oranlı değişimle sınırlı olduğunu gösteriyor; net kârın negatifleşmesi ise faaliyet kârındaki büyük gerileme ve artan yatırım harcamasının (0,54 milyar TL) nakit akışını (0,08 milyar TL) desteklemesiyle ilişkilidir. Özkaynakların 7,35 milyar TL'ye yükselmesi aktif toplamının artışı (9,83 milyar TL) ve net borcun 0,06 milyar TL'ye dönüşmesiyle birlikte net borç/özkaynak oranının 0,01'e düşmesi, cari oranın 4,74'e yükselmesiyle likidite pozisyonunun güçlendiğini gösterir. Bu likidite iyileşmesi, negatif net kâr ve artan yatırım harcamasının finansal risk üzerindeki etkisini dengelemeye yöneliktir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: medtr-2026-2-ceyrek
 baslik: MEDİTERA TIBBİ MALZEME SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın düşmesiyle brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının sektör medyanıyla eşit %34,3 olarak sabit kalmasına yol açtı; aynı zamanda faaliyet ve FAVÖK kârları da hasılat düşüşüne paralel olarak azalarak sırasıyla %0,03 milyar ve %0,13 milyar seviyelerine geriledi.…
+ozet: Hasılatın düşmesiyle brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının sektör medyanıyla eşit %34,3 olarak sabit kalmasına yol açtı; aynı zamanda faaliyet ve FAVÖK kârları da hasılat düşüşüne paralel olarak azalarak sırasıyla 0,03 milyar ve 0,13 milyar seviyelerine geriledi.…
 sirket: MEDİTERA TIBBİ MALZEME SANAYİ VE TİCARET A.Ş.
 kod: MEDTR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesiyle brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının sektör medyanıyla eşit %34,3 olarak sabit kalmasına yol açtı; aynı zamanda faaliyet ve FAVÖK kârları da hasılat düşüşüne paralel olarak azalarak sırasıyla %0,03 milyar ve %0,13 milyar seviyelerine geriledi. Net kârın iyileşmesi (-%2,9'dan -%2,9'a) ve özkaynak kârlılığının aynı oranda sabit kalması, özkaynakların %3,39 milyar'a yükselmesi ve aktif toplamının %4,02 milyar'a artmasıyla desteklenirken, negatif net borç (-%0,46 milyar) ve artan cari oran (3,76) likiditeyi güçlendirdi. Yatırım harcamasının iki katına çıkması (0,06 milyar) ise faaliyet nakit akışındaki artış (0,28 milyar) ile birlikte, nakit üretim kapasitesinin genişlediğini gösteriyor.
+Hasılatın düşmesiyle brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının sektör medyanıyla eşit %34,3 olarak sabit kalmasına yol açtı; aynı zamanda faaliyet ve FAVÖK kârları da hasılat düşüşüne paralel olarak azalarak sırasıyla 0,03 milyar ve 0,13 milyar seviyelerine geriledi. Net kârın iyileşmesi (-%2,9'dan -%2,9'a) ve özkaynak kârlılığının aynı oranda sabit kalması, özkaynakların 3,39 milyar'a yükselmesi ve aktif toplamının 4,02 milyar'a artmasıyla desteklenirken, negatif net borç (-0,46 milyar) ve artan cari oran (3,76) likiditeyi güçlendirdi. Yatırım harcamasının iki katına çıkması (0,06 milyar) ise faaliyet nakit akışındaki artış (0,28 milyar) ile birlikte, nakit üretim kapasitesinin genişlediğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

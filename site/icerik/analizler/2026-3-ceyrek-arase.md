@@ -1,7 +1,7 @@
 ---
 slug: arase-2026-3-ceyrek
 baslik: DOĞU ARAS ENERJİ YATIRIMLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %7,6 artarken net kâr %66,3 düşmüş; bu düşüş net kâr marjının %6,8'den %2,1'e gerilemesiyle tutarlı ve aynı dönemde özkaynak %40,3 artıp borç/özkaynak oranı %0,10'dan %0,04'e düşmesi, finansal kaldıraçta azalma ve özkaynak bazlı büyümenin artışı arasında bir ilişki gösteriyor.…
+ozet: Hasılat %7,6 artarken net kâr %66,3 düşmüş; bu düşüş net kâr marjının %6,8'den %2,1'e gerilemesiyle tutarlı ve aynı dönemde özkaynak %40,3 artıp net borç/özkaynak oranı 0,10'dan 0,04'e düşmesi, finansal kaldıraçta azalma ve özkaynak bazlı büyümenin artışı arasında bir ilişki gösteriyor.…
 sirket: DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.
 kod: ARASE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %7,6 artarken net kâr %66,3 düşmüş; bu düşüş net kâr marjının %6,8'den %2,1'e gerilemesiyle tutarlı ve aynı dönemde özkaynak %40,3 artıp borç/özkaynak oranı %0,10'dan %0,04'e düşmesi, finansal kaldıraçta azalma ve özkaynak bazlı büyümenin artışı arasında bir ilişki gösteriyor. Aktif toplamı %29,9 artmış ve cari oran %1,58'den %1,63'e yükselmiş; bu, likidite durumunun iyileştiğini ve varlık büyümesinin kısa vadeli borç ödeme kapasitesine olumlu yansıdığını gösteriyor. Faaliyet nakit akışı %19,7 artmış, net borç ise %45,1 azalarak net borç seviyesinin düşmesiyle nakit üretiminin güçlenmesi arasında bir bağlantı bulunuyor.
+Hasılat %7,6 artarken net kâr %66,3 düşmüş; bu düşüş net kâr marjının %6,8'den %2,1'e gerilemesiyle tutarlı ve aynı dönemde özkaynak %40,3 artıp net borç/özkaynak oranı 0,10'dan 0,04'e düşmesi, finansal kaldıraçta azalma ve özkaynak bazlı büyümenin artışı arasında bir ilişki gösteriyor. Aktif toplamı %29,9 artmış ve cari oran 1,58'den 1,63'e yükselmiş; bu, likidite durumunun iyileştiğini ve varlık büyümesinin kısa vadeli borç ödeme kapasitesine olumlu yansıdığını gösteriyor. Faaliyet nakit akışı %19,7 artmış, net borç ise %45,1 azalarak net borç seviyesinin düşmesiyle nakit üretiminin güçlenmesi arasında bir bağlantı bulunuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

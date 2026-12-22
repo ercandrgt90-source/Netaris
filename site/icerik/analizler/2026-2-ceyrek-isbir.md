@@ -1,7 +1,7 @@
 ---
 slug: isbir-2026-2-ceyrek
 baslik: İŞBİR HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak %0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak %0,51 milyar TL'ye çıkmasına…
+ozet: Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak 0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak 0,51 milyar TL'ye çıkmasına…
 sirket: İŞBİR HOLDİNG A.Ş.
 kod: ISBIR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak %0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak %0,51 milyar TL'ye çıkmasına yansımıştır. Net kârın önceki dönemdeki -1,22 milyar TL'den pozitif %0,11 milyar TL'ye dönmesi, özkaynakların %50,2 artarak %10,47 milyar TL'ye yükselmesi ve özkaynak kârlılığının %1,1'e (sektör medyanı %0,4) çıkmasıyla paralel bir gelişmedir. Aktif toplamının %34,9 artması net borcun %46,9 yükselmesiyle birlikte cari oranı 1,42 (sektör medyanı 1,28) ve borç/özkaynak oranını 0,39 (sektör medyanı 0,44) seviyelerinde tutmuş, likidite ve finansal kaldıraçta sektöre göre daha sıkı bir yapı oluşturmuştur.
+Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak 0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak 0,51 milyar TL'ye çıkmasına yansımıştır. Net kârın önceki dönemdeki -1,22 milyar TL'den pozitif 0,11 milyar TL'ye dönmesi, özkaynakların %50,2 artarak 10,47 milyar TL'ye yükselmesi ve özkaynak kârlılığının %1,1'e (sektör medyanı %0,4) çıkmasıyla paralel bir gelişmedir. Aktif toplamının %34,9 artması net borcun %46,9 yükselmesiyle birlikte cari oranı 1,42 (sektör medyanı 1,28) ve net borç/özkaynak oranını 0,39 (sektör medyanı 0,44) seviyelerinde tutmuş, likidite ve finansal kaldıraçta sektöre göre daha sıkı bir yapı oluşturmuştur.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

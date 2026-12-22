@@ -1,7 +1,7 @@
 ---
 slug: magen-2026-3-ceyrek
 baslik: MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (%14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu.…
+ozet: Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu.…
 sirket: MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.
 kod: MAGEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (%14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu. Aktif toplamı %41,4 artışla 31,64 milyar TL'ye ulaşırken, özkaynak kârlılığı -%3,9'a geriledi; artan varlıkların büyük bir kısmı borç finansmanı (borç/özkaynak 0,72) ile desteklendiği için özkaynak getirisi düşüşle birlikte negatif kaldı. Faaliyet nakit akışı pozitif 0,65 milyar TL'ye geçse de, bu artış net kârın iyileşmesinden ziyade önceki dönemdeki negatif akışın tersine dönmesinden kaynaklanıyor.
+Hasılat aynı kalırken net kâr -%104,0 seviyesine gerileyerek -0,54 milyar TL'ye düştü; bu kâr düşüşü, özkaynakların %3,6 azalması (14,14 milyar) ve net borcun %151,5 artarak 10,23 milyar TL'ye yükselmesiyle paralel bir likidite sıkışması (cari oran 0,22) oluşturdu. Aktif toplamı %41,4 artışla 31,64 milyar TL'ye ulaşırken, özkaynak kârlılığı -%3,9'a geriledi; artan varlıkların büyük bir kısmı borç finansmanı (net borç/özkaynak 0,72) ile desteklendiği için özkaynak getirisi düşüşle birlikte negatif kaldı. Faaliyet nakit akışı pozitif 0,65 milyar TL'ye geçse de, bu artış net kârın iyileşmesinden ziyade önceki dönemdeki negatif akışın tersine dönmesinden kaynaklanıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

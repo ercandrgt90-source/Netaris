@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat bir önceki döneme göre yaklaşık iki katına çıkarken faaliyet kârı geriledi ve net kâr zarara döndü; bu nedenle net kâr marjı ve özkaynak kârlılığı, özkaynak büyümüş olmasına rağmen sektör medyanlarının altında, negatif bölgede kaldı. Aktif toplamının iki katına yakın büyümesine eşlik eden finansman tarafında net borç, önceki dönemin net nakit pozisyonundan pozitife geçti ve borç/özkaynak oranı medyanın üzerinde konumlandı. Faaliyet nakit akışının pozitiften negatife dönmesi bu borç hareketiyle aynı yöne işaret ederken, yatırım harcaması hem kendi önceki seviyesine hem de diğer kalemlerin ölçeğine kıyasla sınırlı bir tutarda kaldı.
+Hasılat bir önceki döneme göre yaklaşık iki katına çıkarken faaliyet kârı geriledi ve net kâr zarara döndü; bu nedenle net kâr marjı ve özkaynak kârlılığı, özkaynak büyümüş olmasına rağmen sektör medyanlarının altında, negatif bölgede kaldı. Aktif toplamının iki katına yakın büyümesine eşlik eden finansman tarafında net borç, önceki dönemin net nakit pozisyonundan pozitife geçti ve net borç/özkaynak oranı medyanın üzerinde konumlandı. Faaliyet nakit akışının pozitiften negatife dönmesi bu borç hareketiyle aynı yöne işaret ederken, yatırım harcaması hem kendi önceki seviyesine hem de diğer kalemlerin ölçeğine kıyasla sınırlı bir tutarda kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: bigch-2026-2-ceyrek
 baslik: BÜYÜK ŞEFLER GIDA TURİZM TEKSTİL DANIŞMANLIK ORGANİZASYON EĞİTİM SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat sabit kalırken brüt kâr, faaliyet kârı, FAVÖK ve net kâr artışları, brüt kâr marjının %23,7'ye yükselmesiyle birlikte karlılık göstergelerinin yükseldiğini gösteriyor; bu artış özkaynakların %1,41 milyar'a, aktif toplamının ise %3,49 milyar'a yükselmesiyle desteklenmiş.…
+ozet: Hasılat sabit kalırken brüt kâr, faaliyet kârı, FAVÖK ve net kâr artışları, brüt kâr marjının %23,7'ye yükselmesiyle birlikte karlılık göstergelerinin yükseldiğini gösteriyor; bu artış özkaynakların 1,41 milyar'a, aktif toplamının ise 3,49 milyar'a yükselmesiyle desteklenmiş.…
 sirket: BÜYÜK ŞEFLER GIDA TURİZM TEKSTİL DANIŞMANLIK ORGANİZASYON EĞİTİM SANAYİ VE TİCARET A.Ş.
 kod: BIGCH
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat sabit kalırken brüt kâr, faaliyet kârı, FAVÖK ve net kâr artışları, brüt kâr marjının %23,7'ye yükselmesiyle birlikte karlılık göstergelerinin yükseldiğini gösteriyor; bu artış özkaynakların %1,41 milyar'a, aktif toplamının ise %3,49 milyar'a yükselmesiyle desteklenmiş. Özsermaye kârlılığı %3,5 ve net kâr marjı %3,6 gibi oranların sektör medyanlarının üzerindeki seviyelere çıkması, faaliyet nakit akışının %0,54 milyar'a yükselmesiyle birlikte likiditeyi artırırken, cari oran 0,61'in medyan 1,29'un altında kalması ve borç/özkaynak oranının %0,51'e (medyan 0,13) yükselmesi, borçlanmanın artışını gösteriyor. Yatırım harcaması %0,34 milyar'a düşmüş olması, aktif büyümesi ve özkaynak artışıyla birlikte şirketin sermaye harcamalarını kâr artışına göre yeniden dengelediğini işaret ediyor.
+Hasılat sabit kalırken brüt kâr, faaliyet kârı, FAVÖK ve net kâr artışları, brüt kâr marjının %23,7'ye yükselmesiyle birlikte karlılık göstergelerinin yükseldiğini gösteriyor; bu artış özkaynakların 1,41 milyar'a, aktif toplamının ise 3,49 milyar'a yükselmesiyle desteklenmiş. Özsermaye kârlılığı %3,5 ve net kâr marjı %3,6 gibi oranların sektör medyanlarının üzerindeki seviyelere çıkması, faaliyet nakit akışının 0,54 milyar'a yükselmesiyle birlikte likiditeyi artırırken, cari oran 0,61'in medyan 1,28'un altında kalması ve net borç/özkaynak oranının 0,51'e (medyan 0,23) yükselmesi, borçlanmanın artışını gösteriyor. Yatırım harcaması 0,34 milyar'a düşmüş olması, aktif büyümesi ve özkaynak artışıyla birlikte şirketin sermaye harcamalarını kâr artışına göre yeniden dengelediğini işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

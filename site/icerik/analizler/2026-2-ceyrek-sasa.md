@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,3 artması brüt kârın %150,8 yükselmesine, dolayısıyla brüt kâr marjının %18,6'ya (sektör medyanı %15,6) çıkmasına yol açtı; bu kâr artışı faaliyet kârını %1401,6 artırarak FAVÖK'ün %89,9 yükselmesine ve net zararın -13,66 milyar TL'den -1,36 milyar TL'ye daralmasına neden oldu. Özkaynakların %47,3 artması aktif toplamının %33,9 büyümesiyle birlikte özkaynak kârlılığının -%0,7 (sektör medyanı %0,1) seviyesinde kalmasına ve borç/özkaynak oranının %0,75 (sektör medyanı %0,23) yükselmesine sebep oldu. Net borcun %15,7 artması ve cari oranın 0,58 (sektör medyanı 1,28) seviyesine gerilemesi, faaliyet nakit akışının -%188,1 değişerek -8,04 milyar TL'ye düşmesi ve yatırım harcamasının %80,3 azalması (1,25 milyar TL) ile birlikte likidite baskısını artırdı.
+Hasılatın %27,3 artması brüt kârın %150,8 yükselmesine, dolayısıyla brüt kâr marjının %18,6'ya (sektör medyanı %15,6) çıkmasına yol açtı; bu kâr artışı faaliyet kârını %1401,6 artırarak FAVÖK'ün %89,9 yükselmesine ve net zararın -13,66 milyar TL'den -1,36 milyar TL'ye daralmasına neden oldu. Özkaynakların %47,3 artması aktif toplamının %33,9 büyümesiyle birlikte özkaynak kârlılığının -%0,7 (sektör medyanı %0,1) seviyesinde kalmasına ve net borç/özkaynak oranının 0,75 (sektör medyanı 0,23) yükselmesine sebep oldu. Net borcun %15,7 artması ve cari oranın 0,58 (sektör medyanı 1,28) seviyesine gerilemesi, faaliyet nakit akışının -%188,1 değişerek -8,04 milyar TL'ye düşmesi ve yatırım harcamasının %80,3 azalması (1,25 milyar TL) ile birlikte likidite baskısını artırdı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

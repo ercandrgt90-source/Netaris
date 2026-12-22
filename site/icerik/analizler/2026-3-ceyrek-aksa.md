@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %339,4 artması, brüt kârın %525,9 yükselmesiyle birlikte brüt kâr marjının %13,5 seviyesinde kalmasına yol açmış; bu da artan satışların kârlı bir maliyet yapısına dönüştüğünü gösteriyor. Net kâr marjı %7,1'e yükselirken, faaliyet kârı ve FAVÖK sadece tek haneli yüzde artışlar göstermiş, bu durum kârın büyük kısmının brüt kârdan kaynaklandığını ve operasyonel giderlerin daha sınırlı bir artışla kaldığını ortaya koyar. Aktif toplamının %29,5 artışı net borcun %9,5 yükselmesiyle birlikte cari oranı %0,95'e düşürmüş; bu da varlık büyümesinin borç artışına göre daha hızlı gerçekleştiğini ve likidite oranının sektör medyanının (%1,32) altında kaldığını gösterir.
+Hasılatın %339,4 artması, brüt kârın %525,9 yükselmesiyle birlikte brüt kâr marjının %13,5 seviyesinde kalmasına yol açmış; bu da artan satışların kârlı bir maliyet yapısına dönüştüğünü gösteriyor. Net kâr marjı %7,1'e yükselirken, faaliyet kârı ve FAVÖK sadece tek haneli yüzde artışlar göstermiş, bu durum kârın büyük kısmının brüt kârdan kaynaklandığını ve operasyonel giderlerin daha sınırlı bir artışla kaldığını ortaya koyar. Aktif toplamının %29,5 artışı net borcun %9,5 yükselmesiyle birlikte cari oranı 0,95'e düşürmüş; bu da varlık büyümesinin borç artışına göre daha hızlı gerçekleştiğini ve likidite oranının sektör medyanının (%1,32) altında kaldığını gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki çeyreğe göre artış gösterirken, bu gelir artışının ardından özkaynak, aktif toplamı ve net borç da benzer oranlarda yükselmiş; dolayısıyla kâr kalemlerindeki yükseliş, bilanço büyüklüklerinin genişlemesiyle paralel seyretmiştir. Brüt kâr marjı %39,6 ve net kâr marjı %27,8 sektör medyanının çok üzerinde iken, özkaynak kârlılığı %9,3 de medyanın üzerindedir; bu yüksek kârlılık oranları, artan kâr kalemlerinin marjlarda da yansıdığını gösterir. Cari oran 1,26 ve borç/özkaynak oranı 0,94, önceki döneme göre sırasıyla 0,93 ve 0,81'den yükselmiş; likidite iyileşirken borç/özkaynak oranındaki artış, net borçtaki %39,5'lik yükselişle uyumludur.
+Hasılat, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki çeyreğe göre artış gösterirken, bu gelir artışının ardından özkaynak, aktif toplamı ve net borç da benzer oranlarda yükselmiş; dolayısıyla kâr kalemlerindeki yükseliş, bilanço büyüklüklerinin genişlemesiyle paralel seyretmiştir. Brüt kâr marjı %39,6 ve net kâr marjı %27,8 sektör medyanının çok üzerinde iken, özkaynak kârlılığı %9,3 de medyanın üzerindedir; bu yüksek kârlılık oranları, artan kâr kalemlerinin marjlarda da yansıdığını gösterir. Cari oran 1,26 ve net borç/özkaynak oranı 0,94, önceki döneme göre sırasıyla 0,94 ve 0,81'den yükselmiş; likidite iyileşirken net borç/özkaynak oranındaki artış, net borçtaki %39,5'lik yükselişle uyumludur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat gerilerken brüt kâr artmış, bu ayrışma brüt kâr marjını sektör medyanının üzerindeki bir konuma taşımış; buna karşın faaliyet kârı ve FAVÖK ters yönde hareket ederek brüt kâr ile faaliyet sonucu arasındaki farkın operasyonel gider tarafında genişlediğine işaret etmiş. Net zarardaki büyüme özkaynaktaki azalışla aynı yönde seyretmiş ve özkaynak kârlılığı ile net kâr marjını sektör medyanının altındaki bir sıraya yerleştirmiş. Faaliyet nakit akışı artarken yatırım harcaması da yükselmiş, net nakit pozisyonu (negatif net borç) daralmış; cari oran ve borç/özkaynak ise medyandan farklı bir konumda kalmış.
+Hasılat gerilerken brüt kâr artmış, bu ayrışma brüt kâr marjını sektör medyanının üzerindeki bir konuma taşımış; buna karşın faaliyet kârı ve FAVÖK ters yönde hareket ederek brüt kâr ile faaliyet sonucu arasındaki farkın operasyonel gider tarafında genişlediğine işaret etmiş. Net zarardaki büyüme özkaynaktaki azalışla aynı yönde seyretmiş ve özkaynak kârlılığı ile net kâr marjını sektör medyanının altındaki bir sıraya yerleştirmiş. Faaliyet nakit akışı artarken yatırım harcaması da yükselmiş, net nakit pozisyonu (negatif net borç) daralmış; cari oran ve net borç/özkaynak ise medyandan farklı bir konumda kalmış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

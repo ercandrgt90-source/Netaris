@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %53,1 artmasıyla birlikte aktif toplamı %107,4 yükselmiş, bu büyüme net borcun %471,0 artışına paralel olarak gerçekleşmiştir; faaliyet nakit akışı ise negatiften pozitife dönmüş, yatırım harcaması da %433,4 artmıştır. Gelirdeki yükselişe rağmen faaliyet kârı ve net kâr negatif kalmış, net kâr marjı %-0,2 seviyesinde seyretmiş ve özkaynak kârlılığı %-7,7'ye gerilemiştir. Borç/özkaynak oranı 1,41'e çıkmış, sektör medyanı –%0,02 iken şirketin finansal yapısında borç ağırlığının arttığını göstermektedir.
+Hasılatın %53,1 artmasıyla birlikte aktif toplamı %107,4 yükselmiş, bu büyüme net borcun %471,0 artışına paralel olarak gerçekleşmiştir; faaliyet nakit akışı ise negatiften pozitife dönmüş, yatırım harcaması da %433,4 artmıştır. Gelirdeki yükselişe rağmen faaliyet kârı ve net kâr negatif kalmış, net kâr marjı %-0,2 seviyesinde seyretmiş ve özkaynak kârlılığı %-7,7'ye gerilemiştir. Net borç/özkaynak oranı 1,41'e çıkmış, sektör medyanı -0,01 iken şirketin finansal yapısında borç ağırlığının arttığını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

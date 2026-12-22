@@ -1,7 +1,7 @@
 ---
 slug: egpro-2026-2-ceyrek
 baslik: EGE PROFİL TİCARET VE SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %31,2 oranındaki artışı brüt kârın 2,86 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının %21,2'sinin üzerinde kalmasına yol açtı; brüt kârdaki bu yükseliş, faaliyet kârının 1,44 milyar TL'ye ve net kârın %12,8'lik marjla 0,82 milyar TL'ye çıkmasını, özkaynak…
+ozet: Hasılatın %31,2 oranındaki artışı brüt kârın 2,86 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının %20,9'sinin üzerinde kalmasına yol açtı; brüt kârdaki bu yükseliş, faaliyet kârının 1,44 milyar TL'ye ve net kârın %12,8'lik marjla 0,82 milyar TL'ye çıkmasını, özkaynak…
 sirket: EGE PROFİL TİCARET VE SANAYİ A.Ş.
 kod: EGPRO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,2 oranındaki artışı brüt kârın 2,86 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının %21,2'sinin üzerinde kalmasına yol açtı; brüt kârdaki bu yükseliş, faaliyet kârının 1,44 milyar TL'ye ve net kârın %12,8'lik marjla 0,82 milyar TL'ye çıkmasını, özkaynak kârlılığının %4,7'ye (sektör medyanı %0,2) yükselmesini destekledi. Öz kaynakların 10,56 milyar TL'ye, aktif toplamının 18,56 milyar TL'ye artması, borç/özkaynak oranının -%0,04 (sektör medyanı %0,17) ve cari oranın 1,38 (sektör medyanı 1,34) seviyelerinde kalmasına, net borcun ise -0,43 milyar TL'de sabit kalmasına neden oldu. Faaliyet nakit akışı 0,52 milyar TL'ye düşerken yatırım harcaması 0,08 milyar TL'ye geriledi, bu da nakit akışının önceki dönemdeki 0,87 milyar TL'den azalarak sermaye harcamalarına daha az kaynak ayrılmasını gösterdi.
+Hasılatın %31,2 oranındaki artışı brüt kârın 2,86 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının %20,9'sinin üzerinde kalmasına yol açtı; brüt kârdaki bu yükseliş, faaliyet kârının 1,44 milyar TL'ye ve net kârın %12,8'lik marjla 0,82 milyar TL'ye çıkmasını, özkaynak kârlılığının %4,7'ye (sektör medyanı %0,3) yükselmesini destekledi. Öz kaynakların 10,56 milyar TL'ye, aktif toplamının 18,56 milyar TL'ye artması, net borç/özkaynak oranının -0,04 (sektör medyanı 0,17) ve cari oranın 1,38 (sektör medyanı 1,32) seviyelerinde kalmasına, net borcun ise -0,43 milyar TL'de sabit kalmasına neden oldu. Faaliyet nakit akışı 0,52 milyar TL'ye düşerken yatırım harcaması 0,08 milyar TL'ye geriledi, bu da nakit akışının önceki dönemdeki 0,87 milyar TL'den azalarak sermaye harcamalarına daha az kaynak ayrılmasını gösterdi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

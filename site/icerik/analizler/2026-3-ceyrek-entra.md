@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %34,2'ye (sektör medyanı %9,0) çıkmasını sağladı; bu kâr artışı özkaynakların %53,6 artmasıyla birlikte özkaynak kârlılığının %1,0 (sektör medyanı %0,7) seviyesine yükselmesine yol açtı. Aktif toplamının %39,8 artması net borcun sadece %6,3 artmasıyla birleşerek borç/özkaynak oranının %0,25 (sektör medyanı %0,05) seviyesine yükselmesine ve cari oranın %0,30 (sektör medyanı 1,07) seviyesinde kalmasına neden oldu. Faaliyet nakit akışı 0,46 milyar TL iken yatırım harcaması 0,05 milyar TL olduğundan, artan kâr ve özkaynaklar nakit akışının yatırım harcamasını rahatça karşılamasını mümkün kıldı.
+Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %34,2'ye (sektör medyanı %9,0) çıkmasını sağladı; bu kâr artışı özkaynakların %53,6 artmasıyla birlikte özkaynak kârlılığının %1,0 (sektör medyanı %0,7) seviyesine yükselmesine yol açtı. Aktif toplamının %39,8 artması net borcun sadece %6,3 artmasıyla birleşerek net borç/özkaynak oranının 0,25 (sektör medyanı 0,05) seviyesine yükselmesine ve cari oranın 0,30 (sektör medyanı 1,07) seviyesinde kalmasına neden oldu. Faaliyet nakit akışı 0,46 milyar TL iken yatırım harcaması 0,05 milyar TL olduğundan, artan kâr ve özkaynaklar nakit akışının yatırım harcamasını rahatça karşılamasını mümkün kıldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

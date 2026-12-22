@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gelir artışının maliyet ve gider kalemlerinde orantısız bir artışa yol açtığını gösteriyor. Net kâr %6,1 yükselmiş ve net kâr marjı %13,7'ye yaklaşmış; artan aktif toplamı %40,6 ve özkaynak %30,7 artışı, sermaye yapısının güçlenmesine ve negatif net borcun (-11,27 milyar TL) daha da derinleşmesine (borç/özkaynak –1,20) katkı sağlamış. Faaliyet nakit akışı %80,9 artmışken yatırım harcaması sabit kalmış; bu, artan kârlılığın nakit üretimini desteklediği ve sermaye harcamalarının kontrol altında tutulduğu bir ilişkiyi ortaya koyuyor.
+Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gelir artışının maliyet ve gider kalemlerinde orantısız bir artışa yol açtığını gösteriyor. Net kâr %6,1 yükselmiş ve net kâr marjı %13,7'ye yaklaşmış; artan aktif toplamı %40,6 ve özkaynak %30,7 artışı, sermaye yapısının güçlenmesine ve negatif net borcun (-11,27 milyar TL) daha da derinleşmesine (net borç/özkaynak –1,20) katkı sağlamış. Faaliyet nakit akışı %80,9 artmışken yatırım harcaması sabit kalmış; bu, artan kârlılığın nakit üretimini desteklediği ve sermaye harcamalarının kontrol altında tutulduğu bir ilişkiyi ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

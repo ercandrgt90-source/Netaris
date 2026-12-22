@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,1 artması brüt kârın %78,9 yükselmesine paralel olarak yansıdı; brüt kâr marjının %7,9 seviyesinde sabit kalması ise artan satışların kârı oransal olarak artırmadığını gösteriyor. Faaliyet kârı %201,4 artarken net kâr negatif kalmaya devam etti; bu durum, artan faaliyet kârına rağmen net kâr marjının -%7,6 olarak sektör medyanının %1,6'sının altında kalmasının, vergi, faiz ve diğer kalemlerin kârı erittiğini işaret ediyor.
+Hasılatın %73,1 artması brüt kârın %78,9 yükselmesine paralel olarak yansıdı; brüt kâr marjının %7,9 seviyesinde sabit kalması ise artan satışların kârı oransal olarak artırmadığını gösteriyor. Faaliyet kârı %201,4 artarken net kâr negatif kalmaya devam etti; bu durum, artan faaliyet kârına rağmen net kâr marjının -%7,6 olarak sektör medyanının -%1,9'sının altında kalmasının, vergi, faiz ve diğer kalemlerin kârı erittiğini işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

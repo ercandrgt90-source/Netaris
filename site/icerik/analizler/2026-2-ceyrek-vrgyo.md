@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 0,12 milyar TL'den 0,03 milyar TL'ye düşmesi, net kârın -0,08 milyar TL'den -0,36 milyar TL'ye gerilemesiyle paralel bir düşüş gösterirken, aynı dönemde faaliyet nakit akışının 0,10 milyar TL'den 3,55 milyar TL'ye yükselmesi özkaynak artışını (4,67 milyar TL'den 5,39 milyar TL'ye) ve aktif toplamının (6,44 milyar TL'den 8,85 milyar TL'ye) destekledi; artan nakit akışı net borcun (0,14 milyar TL'den 1,17 milyar TL'ye) yükselmesine rağmen borç/özkaynak oranının (0,02'den 0,22'ye) hâlâ sektör medyanının altında kalmasını sağladı; net kâr marjının %14,3 sektör medyanının çok üzerindeki %760,5'e çıkması, özkaynak kârlılığının %0,4 medyanın üzerinde %2,3 olmasına yol açtı.
+Hasılatın 0,12 milyar TL'den 0,03 milyar TL'ye düşmesi, net kârın -0,08 milyar TL'den -0,36 milyar TL'ye gerilemesiyle paralel bir düşüş gösterirken, aynı dönemde faaliyet nakit akışının 0,10 milyar TL'den 3,55 milyar TL'ye yükselmesi özkaynak artışını (4,67 milyar TL'den 5,39 milyar TL'ye) ve aktif toplamının (6,44 milyar TL'den 8,85 milyar TL'ye) destekledi; artan nakit akışı net borcun (0,14 milyar TL'den 1,17 milyar TL'ye) yükselmesine rağmen net borç/özkaynak oranının (0,02'den 0,22'ye) hâlâ sektör medyanının altında kalmasını sağladı; net kâr marjının %14,3 sektör medyanının çok üzerindeki %760,5'e çıkması, özkaynak kârlılığının %0,5 medyanın üzerinde %2,3 olmasına yol açtı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

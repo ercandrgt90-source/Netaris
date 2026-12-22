@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net kâr marjı ve özkaynak kârlılığı hâlâ negatif seviyelerde kalmış; bu durum, artan satışların kâra tam yansımadığını gösteriyor. Özkaynakların %28,2 düşmesi ve borç/özkaynak oranının %2,11'e (sektör medyanı %0,09) yükselmesi, net borcun %32,4 artışıyla birlikte finansal kaldıraçta belirgin bir artışa işaret ediyor. Cari oranın 0,27 (sektör medyanı 0,86) olması, kısa vadeli likidite durumunun, faaliyet nakit akışının %63,7 azalmasıyla birlikte zayıfladığını ortaya koyuyor.
+Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net kâr marjı ve özkaynak kârlılığı hâlâ negatif seviyelerde kalmış; bu durum, artan satışların kâra tam yansımadığını gösteriyor. Özkaynakların %28,2 düşmesi ve net borç/özkaynak oranının 2,11'e (sektör medyanı 0,09) yükselmesi, net borcun %32,4 artışıyla birlikte finansal kaldıraçta belirgin bir artışa işaret ediyor. Cari oranın 0,27 (sektör medyanı 0,86) olması, kısa vadeli likidite durumunun, faaliyet nakit akışının %63,7 azalmasıyla birlikte zayıfladığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

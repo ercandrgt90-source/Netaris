@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,3 düşmesi, faaliyet kârının %76,8 gerilemesi ve FAVÖK'ün %56,5 azalmasıyla birlikte net kâr sıfıra geriledi; brüt kâr ise %13,9 artarak %2,8'lik düşük brüt kâr marjını korudu. Özkaynak %18,4 artarak 1,34 milyar TL'ye yükselmiş, aktif toplamı %36,8 artışla 4,37 milyar TL'ye ulaşmış; bu büyüme net borcun aynı seviyede kalması ve cari oranın %1,02'ye düşmesiyle likidite baskısını artırdı. Borç/özkaynak oranının negatif (-0,37) olması, sektörel medyanın %0,17 pozitif seviyesinden farklı olarak şirketin net borçlu olmadığını, ancak özkaynak artışının kârlılıkta (-%0,2 özkaynak kârlılığı) yansımadığını gösteriyor.
+Hasılatın %7,3 düşmesi, faaliyet kârının %76,8 gerilemesi ve FAVÖK'ün %56,5 azalmasıyla birlikte net kâr sıfıra geriledi; brüt kâr ise %13,9 artarak %2,8'lik düşük brüt kâr marjını korudu. Özkaynak %18,4 artarak 1,34 milyar TL'ye yükselmiş, aktif toplamı %36,8 artışla 4,37 milyar TL'ye ulaşmış; bu büyüme net borcun aynı seviyede kalması ve cari oranın 1,02'ye düşmesiyle likidite baskısını artırdı. Net borç/özkaynak oranının negatif (-0,37) olması, sektörel medyanın 0,17 pozitif seviyesinden farklı olarak şirketin net borçlu olmadığını, ancak özkaynak artışının kârlılıkta (-%0,2 özkaynak kârlılığı) yansımadığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

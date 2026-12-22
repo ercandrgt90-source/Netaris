@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %35,6 düşmesi brüt kârın %68,7 gerilemesine yol açmış; brüt kârdaki büyük azalma ise faaliyet kârının -0,06 milyar TL'ye derinleşmesinde etkili olmuş. Net kârın -%49,4 düşüşü özkaynak kârlılığının -%5,2'ye gerilemesiyle paralel seyretmiş, ancak özkaynakların %12 827 artışı ve aktif toplamının %505 yükselmesi bilanço büyüklüğünü artırarak borç/özkaynak oranını sektör ortalamasının çok altında %0,01 seviyesine indirmiş. Faaliyet nakit akışının pozitif 0,18 milyar TL'ye çıkması, önceki dönemdeki -0,02 milyar TL'lik negatif akıştan farklı olarak yatırım harcamasındaki %2 183,9 artışla birlikte nakit çıkışını dengelemeye çalışmış.
+Hasılatın %35,6 düşmesi brüt kârın %68,7 gerilemesine yol açmış; brüt kârdaki büyük azalma ise faaliyet kârının -0,06 milyar TL'ye derinleşmesinde etkili olmuş. Net kârın -%49,4 düşüşü özkaynak kârlılığının -%5,2'ye gerilemesiyle paralel seyretmiş, ancak özkaynakların %12 827 artışı ve aktif toplamının %505 yükselmesi bilanço büyüklüğünü artırarak net borç/özkaynak oranını sektör ortalamasının çok altında 0,01 seviyesine indirmiş. Faaliyet nakit akışının pozitif 0,18 milyar TL'ye çıkması, önceki dönemdeki -0,02 milyar TL'lik negatif akıştan farklı olarak yatırım harcamasındaki %2 183,9 artışla birlikte nakit çıkışını dengelemeye çalışmış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

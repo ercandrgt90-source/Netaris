@@ -1,7 +1,7 @@
 ---
 slug: barma-2026-2-ceyrek
 baslik: BAREM AMBALAJ SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %57,5 artmasıyla aktif toplamı %53,1 yükselirken, net borç da %47,6 artarak cari oranı %0,41'e, sektör medyanı 1,28'in çok altında geriletti; özkaynak ise %29,8 artışla 5,00 milyar TL'ye ulaşsa da borç/özkaynak oranı %1,49'a (sektör medyanı 0,19) yükseldi.…
+ozet: Hasılatın %57,5 artmasıyla aktif toplamı %53,1 yükselirken, net borç da %47,6 artarak cari oranı 0,41'e, sektör medyanı 1,28'in çok altında geriletti; özkaynak ise %29,8 artışla 5,00 milyar TL'ye ulaşsa da net borç/özkaynak oranı 1,49'a (sektör medyanı 0,19) yükseldi.…
 sirket: BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.
 kod: BARMA
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,5 artmasıyla aktif toplamı %53,1 yükselirken, net borç da %47,6 artarak cari oranı %0,41'e, sektör medyanı 1,28'in çok altında geriletti; özkaynak ise %29,8 artışla 5,00 milyar TL'ye ulaşsa da borç/özkaynak oranı %1,49'a (sektör medyanı 0,19) yükseldi. Brüt kâr marjı %6,9'a (sektör medyanı %16,3) gerilediği için brüt kâr %58,8 azaldı; bu düşüş faaliyet kârının -%221,7 değişimle negatifleşmesine ve net kârın -%10,2'lik marjla -0,14 milyar TL'ye (sektör medyanı %0,6) düşmesine yol açtı. Faaliyet nakit akışı %98,6 artarak 0,47 milyar TL'ye yükselse de, yatırım harcamasının %36,4 düşmesi (0,58 milyar TL) kârların gerilemesiyle uyumlu bir likidite artışı sağladı.
+Hasılatın %57,5 artmasıyla aktif toplamı %53,1 yükselirken, net borç da %47,6 artarak cari oranı 0,41'e, sektör medyanı 1,28'in çok altında geriletti; özkaynak ise %29,8 artışla 5,00 milyar TL'ye ulaşsa da net borç/özkaynak oranı 1,49'a (sektör medyanı 0,19) yükseldi. Brüt kâr marjı %6,9'a (sektör medyanı %16,3) gerilediği için brüt kâr %58,8 azaldı; bu düşüş faaliyet kârının -%221,7 değişimle negatifleşmesine ve net kârın -%10,2'lik marjla -0,14 milyar TL'ye (sektör medyanı %0,6) düşmesine yol açtı. Faaliyet nakit akışı %98,6 artarak 0,47 milyar TL'ye yükselse de, yatırım harcamasının %36,4 düşmesi (0,58 milyar TL) kârların gerilemesiyle uyumlu bir likidite artışı sağladı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

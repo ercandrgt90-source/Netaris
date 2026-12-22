@@ -1,7 +1,7 @@
 ---
 slug: iskpl-2026-2-ceyrek
 baslik: IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın 1,34 milyar TL'den 1,79 milyar TL'ye yükselmesi brüt kârın 0,38 milyar TL'den 0,54 milyar TL'ye artmasına paralel olarak gerçekleşti; brüt kâr marjı %35,4 ile sektör medyanının %21,2'sinin çok üzerindeydi.…
+ozet: Hasılatın 1,34 milyar TL'den 1,79 milyar TL'ye yükselmesi brüt kârın 0,38 milyar TL'den 0,54 milyar TL'ye artmasına paralel olarak gerçekleşti; brüt kâr marjı %35,4 ile sektör medyanının %20,9'sinin çok üzerindeydi.…
 sirket: IŞIK PLASTİK SANAYİ VE DIŞ TİCARET PAZARLAMA A.Ş.
 kod: ISKPL
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 1,34 milyar TL'den 1,79 milyar TL'ye yükselmesi brüt kârın 0,38 milyar TL'den 0,54 milyar TL'ye artmasına paralel olarak gerçekleşti; brüt kâr marjı %35,4 ile sektör medyanının %21,2'sinin çok üzerindeydi. Brüt kârdaki artış, faaliyet kârı, FAVÖK ve net kârda da sırasıyla 0,23 → 0,28 milyar TL, 0,35 → 0,40 milyar TL ve 0,19 → 0,25 milyar TL olarak yükselirken, net kâr marjı %10,9'a, özkaynak kârlılığı %3,0'a ve özkaynak seviyesine 3,42 milyar TL'ye (2,31 milyar TL'den) çıkmasına yol açtı; aynı zamanda aktif toplamı 3,98 → 6,32 milyar TL'ye artarken net borç da 1,39 → 2,03 milyar TL'ye yükseldi, bu da cari oranı 1,11 (sektör medyanı 1,37) ve borç/özkaynak oranını 0,59 (sektör medyanı 0,11) olarak etkiledi. Faaliyet nakit akışı negatiften 0,00 milyar TL'ye gerilemesi ve yatırım harcamasının 0,65 → 0,11 milyar TL'ye düşmesi, artan kârlılık ve bilanço büyükl
+Hasılatın 1,34 milyar TL'den 1,79 milyar TL'ye yükselmesi brüt kârın 0,38 milyar TL'den 0,54 milyar TL'ye artmasına paralel olarak gerçekleşti; brüt kâr marjı %35,4 ile sektör medyanının %20,9'sinin çok üzerindeydi. Brüt kârdaki artış, faaliyet kârı, FAVÖK ve net kârda da sırasıyla 0,23 → 0,28 milyar TL, 0,35 → 0,40 milyar TL ve 0,19 → 0,25 milyar TL olarak yükselirken, net kâr marjı %10,9'a, özkaynak kârlılığı %3,0'a ve özkaynak seviyesine 3,42 milyar TL'ye (2,31 milyar TL'den) çıkmasına yol açtı; aynı zamanda aktif toplamı 3,98 → 6,32 milyar TL'ye artarken net borç da 1,39 → 2,03 milyar TL'ye yükseldi, bu da cari oranı 1,11 (sektör medyanı 1,32) ve net borç/özkaynak oranını 0,59 (sektör medyanı 0,17) olarak etkiledi. Faaliyet nakit akışı negatiften 0,00 milyar TL'ye gerilemesi ve yatırım harcamasının 0,65 → 0,11 milyar TL'ye düşmesi, artan kârlılık ve bilanço büyükl
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

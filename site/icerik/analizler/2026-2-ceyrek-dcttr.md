@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 2,62 milyar TL'den 0,87 milyar TL'ye gerilerken brüt kâr 0,36 milyar TL'den 0,05 milyar TL'ye indi; faaliyet kârı 0,27 milyar TL'den -0,02 milyar TL'ye, net kâr ise 0,02 milyar TL'den -0,16 milyar TL'ye geçti ve FAVÖK 0,00 milyar TL'ye yaklaştı. Net kârdaki bu dönüşe karşın özkaynak 0,99 milyar TL'den 1,10 milyar TL'ye çıktı, aktif toplamı 1,86 milyar TL'den 1,78 milyar TL'ye, net borç da 0,26 milyar TL'den 0,22 milyar TL'ye geriledi; borç/özkaynak 0,20 kat ile sektör medyanı olan -0,05 katın üzerinde, cari oran 3,36 ile 12,09'luk medyanın altında konumlandı. Faaliyet nakit akışı -0,47 milyar TL'den 0,07 milyar TL'ye dönerken yatırım harcaması 0,01 milyar TL'de sabit kaldı; brüt kâr marjı -%5,6, net kâr marjı -%58,2 ve özkaynak kârlılığı -%10,6 ile sırasıyla %45,1, %14,7 ve %4,5'lik sektör medyanlarının altında yer aldı.
+Hasılat 2,62 milyar TL'den 0,87 milyar TL'ye gerilerken brüt kâr 0,36 milyar TL'den 0,05 milyar TL'ye indi; faaliyet kârı 0,27 milyar TL'den -0,02 milyar TL'ye, net kâr ise 0,02 milyar TL'den -0,16 milyar TL'ye geçti ve FAVÖK 0,00 milyar TL'ye yaklaştı. Net kârdaki bu dönüşe karşın özkaynak 0,99 milyar TL'den 1,10 milyar TL'ye çıktı, aktif toplamı 1,86 milyar TL'den 1,78 milyar TL'ye, net borç da 0,26 milyar TL'den 0,22 milyar TL'ye geriledi; net borç/özkaynak 0,20 kat ile sektör medyanı olan -0,02 katın üzerinde, cari oran 3,36 ile 12,09'luk medyanın altında konumlandı. Faaliyet nakit akışı -0,47 milyar TL'den 0,07 milyar TL'ye dönerken yatırım harcaması 0,01 milyar TL'de sabit kaldı; brüt kâr marjı -%5,6, net kâr marjı -%58,2 ve özkaynak kârlılığı -%10,6 ile sırasıyla %45,1, %14,7 ve %4,5'lik sektör medyanlarının altında yer aldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

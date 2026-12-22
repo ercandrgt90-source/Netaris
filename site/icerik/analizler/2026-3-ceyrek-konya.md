@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %6,5 artması, brüt kâr marjının %25,8 seviyesinde sektör medyanının üzerinde kalması sayesinde brüt kârda %7,4 düşüş görülürken, aynı marjın daralması faaliyet ve net kârda sırasıyla %6,4 ve %22,5 azalmaya yol açtı; bu kâr kayıpları özkaynakların %39,6 artışı ve aktif toplamının %24,9 yükselmesiyle denge sağlandı. Net borcun %38,5 azalması ve cari oranın %1,76'ya (sektör medyanı 1,52) yükselmesi, borç/özkaynak oranının %0,06 (sektör medyanı 0,15) seviyesinde kalmasıyla likiditeyi güçlendirirken, faaliyet nakit akışının %22,9 artması yatırım harcamasındaki %95,5 düşüşle birlikte sermaye harcamalarının kısıtlandığını gösteriyor. Bu dinamikler, kârlılık marjlarının sektör ortalamalarının üzerinde olmasına rağmen, artan özkaynak ve azalan borç yapısının şirketin finansal dayanıklılığını desteklediğini ortaya koyar.
+Hasılatın %6,5 artması, brüt kâr marjının %25,8 seviyesinde sektör medyanının üzerinde kalması sayesinde brüt kârda %7,4 düşüş görülürken, aynı marjın daralması faaliyet ve net kârda sırasıyla %6,4 ve %22,5 azalmaya yol açtı; bu kâr kayıpları özkaynakların %39,6 artışı ve aktif toplamının %24,9 yükselmesiyle denge sağlandı. Net borcun %38,5 azalması ve cari oranın 1,76'ya (sektör medyanı 1,52) yükselmesi, net borç/özkaynak oranının 0,06 (sektör medyanı 0,15) seviyesinde kalmasıyla likiditeyi güçlendirirken, faaliyet nakit akışının %22,9 artması yatırım harcamasındaki %95,5 düşüşle birlikte sermaye harcamalarının kısıtlandığını gösteriyor. Bu dinamikler, kârlılık marjlarının sektör ortalamalarının üzerinde olmasına rağmen, artan özkaynak ve azalan borç yapısının şirketin finansal dayanıklılığını desteklediğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

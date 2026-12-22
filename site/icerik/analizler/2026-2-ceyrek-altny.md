@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kâr marjının sektör medyanının üzerindeki %25,0 seviyesinde kalması brüt kârın toplam gelire oranının hâlâ güçlü olduğunu gösteriyor; net kârın negatifleşmesi ise faaliyet kârı ve FAVÖK'teki düşüşle birlikte maliyet ve vergi etkilerinin artmasına işaret ediyor. Özkaynakların 5,89 milyar TL'ye yükselmesi aktif toplamının artışıyla paralel ilerlerken, net borcun 2,27 milyar TL'ye çıkması borç/özkaynak oranını %0,38'e (sektör medyanı %0,16) yükselterek likiditeyi (cari oran 1,20, medyan 1,32) bir miktar zorlamış durumda. Faaliyet nakit akışının pozitif 0,41 milyar TL'ye dönmesi, yatırım harcamasının 0,02 milyar TL'ye gerilemesiyle birlikte nakit üretim kapasitesinin iyileştiğini, ancak kârlılıkta yaşanan gerilemenin hâlâ dengeyi zorladığını ortaya koyuyor.
+Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kâr marjının sektör medyanının üzerindeki %25,0 seviyesinde kalması brüt kârın toplam gelire oranının hâlâ güçlü olduğunu gösteriyor; net kârın negatifleşmesi ise faaliyet kârı ve FAVÖK'teki düşüşle birlikte maliyet ve vergi etkilerinin artmasına işaret ediyor. Özkaynakların 5,89 milyar TL'ye yükselmesi aktif toplamının artışıyla paralel ilerlerken, net borcun 2,27 milyar TL'ye çıkması net borç/özkaynak oranını 0,38'e (sektör medyanı 0,17) yükselterek likiditeyi (cari oran 1,20, medyan 1,38) bir miktar zorlamış durumda. Faaliyet nakit akışının pozitif 0,41 milyar TL'ye dönmesi, yatırım harcamasının 0,02 milyar TL'ye gerilemesiyle birlikte nakit üretim kapasitesinin iyileştiğini, ancak kârlılıkta yaşanan gerilemenin hâlâ dengeyi zorladığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

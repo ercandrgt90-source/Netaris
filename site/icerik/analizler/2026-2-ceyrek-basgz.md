@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %10,9 artması net kârın %63,1 yükselmesine yol açmış; artan kâr ise özkaynakların %42,5 ve aktif toplamının %36,5 büyümesiyle birlikte özkaynak kârlılığının %3,3'e (sektör medyanının %0,8 üzeri) çıkmasını sağlamış. Net borçun negatif değerlerde derinleşmesi (-2,24 milyar TL) ve cari oranın %0,28'e düşmesi, faaliyet nakit akışının –1,32 milyar TL'ye gerilemesiyle birlikte likidite baskısını artırırken, borç/özkaynak oranının –%0,06 olması borçlanma riskinin düşük olduğunu gösteriyor. Net kâr marjının %10,0 seviyesinde kalması sektör medyanının %11,3 altında kalmasına rağmen, özkaynak kârlılığı ve borç/özkaynak oranındaki iyileşmeler, kâr artışının özkaynak yapısına olumlu yansıdığını ortaya koyuyor.
+Hasılatın %10,9 artması net kârın %63,1 yükselmesine yol açmış; artan kâr ise özkaynakların %42,5 ve aktif toplamının %36,5 büyümesiyle birlikte özkaynak kârlılığının %3,3'e (sektör medyanının %0,8 üzeri) çıkmasını sağlamış. Net borçun negatif değerlerde derinleşmesi (-2,24 milyar TL) ve cari oranın 0,28'e düşmesi, faaliyet nakit akışının –1,32 milyar TL'ye gerilemesiyle birlikte likidite baskısını artırırken, net borç/özkaynak oranının -0,06 olması borçlanma riskinin düşük olduğunu gösteriyor. Net kâr marjının %10,0 seviyesinde kalması sektör medyanının %11,3 altında kalmasına rağmen, özkaynak kârlılığı ve net borç/özkaynak oranındaki iyileşmeler, kâr artışının özkaynak yapısına olumlu yansıdığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

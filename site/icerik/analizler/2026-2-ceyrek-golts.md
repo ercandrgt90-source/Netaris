@@ -1,7 +1,7 @@
 ---
 slug: golts-2026-2-ceyrek
 baslik: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %22,1 artması aktif toplamının %35,3 yükselmesine paralel olarak özkaynakta %29,3 artışa yol açtı; aynı zamanda net borç da %49,8 artarak cari oranı %1,01 seviyesine, sektör medyanı 1,40'ın altında tutmaya neden oldu.…
+ozet: Hasılatın %22,1 artması aktif toplamının %35,3 yükselmesine paralel olarak özkaynakta %29,3 artışa yol açtı; aynı zamanda net borç da %49,8 artarak cari oranı 1,01 seviyesine, sektör medyanı 1,40'ın altında tutmaya neden oldu.…
 sirket: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: GOLTS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,1 artması aktif toplamının %35,3 yükselmesine paralel olarak özkaynakta %29,3 artışa yol açtı; aynı zamanda net borç da %49,8 artarak cari oranı %1,01 seviyesine, sektör medyanı 1,40'ın altında tutmaya neden oldu. Brüt kâr marjı sabit kalırken brüt kâr %3,5 düşmüş, bu durum faaliyet kârının -%388,6 ve FAVÖK'ün gerilemesiyle birlikte net kârın %1250,5 artmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı %2,0) sadece sektör medyanının biraz üzerindeki seviyede kalmasını sağladı. Faaliyet nakit akışının %42,1 artması yatırım harcamasının %50,6 düşmesiyle dengelenerek, borç/özkaynak oranının %0,20 (sektör medyanı %0,19) hafif yükselmesine rağmen özkaynak bazlı finansal yapıdaki değişimlerin sınırlı kalmasını gösterdi.
+Hasılatın %22,1 artması aktif toplamının %35,3 yükselmesine paralel olarak özkaynakta %29,3 artışa yol açtı; aynı zamanda net borç da %49,8 artarak cari oranı 1,01 seviyesine, sektör medyanı 1,40'ın altında tutmaya neden oldu. Brüt kâr marjı sabit kalırken brüt kâr %3,5 düşmüş, bu durum faaliyet kârının -%388,6 ve FAVÖK'ün gerilemesiyle birlikte net kârın %1250,5 artmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı %2,0) sadece sektör medyanının biraz üzerindeki seviyede kalmasını sağladı. Faaliyet nakit akışının %42,1 artması yatırım harcamasının %50,6 düşmesiyle dengelenerek, net borç/özkaynak oranının 0,20 (sektör medyanı 0,19) hafif yükselmesine rağmen özkaynak bazlı finansal yapıdaki değişimlerin sınırlı kalmasını gösterdi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

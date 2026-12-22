@@ -1,7 +1,7 @@
 ---
 slug: dagi-2026-3-ceyrek
 baslik: DAGİ GİYİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %56,3 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu.…
+ozet: Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %55,9 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu.…
 sirket: DAGİ GİYİM SANAYİ VE TİCARET A.Ş.
 kod: DAGI
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %56,3 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu. Brüt kârdaki artışa rağmen faaliyet kârı sadece %5,7 artarak 0,12 milyar TL'de sabit kaldı ve bu durum net kârın -%10779,9 değişimle -0,21 milyar TL'ye düşmesine, net kâr marjının -%18,2 ve özkaynak kârlılığının -%13,6 olmasına yol açtı. Net kârın negatif seyri özkaynakların %4,3 azalması ve özkaynak kârlılığının düşmesiyle birlikte, cari oranın 0,95'e gerilemesi ve borç/özkaynak oranının 1,24'e yükselmesiyle likidite ve finansal kaldıraçta sektör medyanının üzerinde bir gerilim oluştu.
+Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %55,9 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu. Brüt kârdaki artışa rağmen faaliyet kârı sadece %5,7 artarak 0,12 milyar TL'de sabit kaldı ve bu durum net kârın -%10779,9 değişimle -0,21 milyar TL'ye düşmesine, net kâr marjının -%18,2 ve özkaynak kârlılığının -%13,6 olmasına yol açtı. Net kârın negatif seyri özkaynakların %4,3 azalması ve özkaynak kârlılığının düşmesiyle birlikte, cari oranın 0,95'e gerilemesi ve net borç/özkaynak oranının 1,24'e yükselmesiyle likidite ve finansal kaldıraçta sektör medyanının üzerinde bir gerilim oluştu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

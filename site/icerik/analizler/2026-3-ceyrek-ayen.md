@@ -1,7 +1,7 @@
 ---
 slug: ayen-2026-3-ceyrek
 baslik: AYEN ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net kâr marjı %6,4 ile sektör medyanı %6,8'in altında kalması, düşük kârlılık seviyesinin yüksek borç/özkaynak oranı ve azalan faaliyet nakit akışıyla birlikte şirketin kâr dağıtım kapasitesinin sınırlı olduğunu ortaya koyuyor.
+ozet: Net kâr marjı %6,4 ile sektör medyanı %6,8'in altında kalması, düşük kârlılık seviyesinin yüksek net borç/özkaynak oranı ve azalan faaliyet nakit akışıyla birlikte şirketin kâr dağıtım kapasitesinin sınırlı olduğunu ortaya koyuyor.
 sirket: AYEN ENERJİ A.Ş.
 kod: AYEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net kâr marjı %6,4 ile sektör medyanı %6,8'in altında kalması, düşük kârlılık seviyesinin yüksek borç/özkaynak oranı ve azalan faaliyet nakit akışıyla birlikte şirketin kâr dağıtım kapasitesinin sınırlı olduğunu ortaya koyuyor.
+Net kâr marjı %6,4 ile sektör medyanı %6,8'in altında kalması, düşük kârlılık seviyesinin yüksek net borç/özkaynak oranı ve azalan faaliyet nakit akışıyla birlikte şirketin kâr dağıtım kapasitesinin sınırlı olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

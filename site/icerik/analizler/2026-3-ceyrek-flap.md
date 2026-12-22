@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %52,2 artması aktif toplamının %31,5 yükselmesiyle paralel seyretmiş; bu büyüme özkaynakların %10,4 artmasına ve net borcun %3450,3 artarak 0,07 milyar TL'ye ulaşmasına yol açmış. Faaliyet ve FAVÖK kârlarının sabit negatif seviyelerde kalması, net kârın -%354,4 gibi aşırı negatif bir marja sürüklenmesine ve özkaynak kârlılığının -%10,3'e gerilemesine neden olmuş. Cari oran 1,04 seviyesinde, borç/özkaynak oranı ise %6 (0,06) olarak sektör medyanlarının (1,48 ve %5) altında kalmış, bu da likidite ve finansal kaldıraçta sınırlı bir esnekliğin sürdüğünü gösteriyor.
+Hasılatın %52,2 artması aktif toplamının %31,5 yükselmesiyle paralel seyretmiş; bu büyüme özkaynakların %10,4 artmasına ve net borcun %3450,3 artarak 0,07 milyar TL'ye ulaşmasına yol açmış. Faaliyet ve FAVÖK kârlarının sabit negatif seviyelerde kalması, net kârın -%354,4 gibi aşırı negatif bir marja sürüklenmesine ve özkaynak kârlılığının -%10,3'e gerilemesine neden olmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

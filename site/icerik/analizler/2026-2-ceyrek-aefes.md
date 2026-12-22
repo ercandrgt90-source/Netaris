@@ -1,7 +1,7 @@
 ---
 slug: aefes-2026-2-ceyrek
 baslik: ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın yükselmesi brüt kârı artırarak brüt kâr marjının %39,4 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârı ve FAVÖK'teki yükseliğe (sırasıyla %17,74 ve %26,16 milyar TL) yol açtı.…
+ozet: Hasılatın yükselmesi brüt kârı artırarak brüt kâr marjının %39,4 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârı ve FAVÖK'teki yükseliğe (sırasıyla %17,74 ve 26,16 milyar TL) yol açtı.…
 sirket: ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.
 kod: AEFES
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın yükselmesi brüt kârı artırarak brüt kâr marjının %39,4 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârı ve FAVÖK'teki yükseliğe (sırasıyla %17,74 ve %26,16 milyar TL) yol açtı. Net kârın bir önceki döneme göre hafif düşmesi, net kâr marjının %5,9 olmasına rağmen özkaynak kârlılığının %2,0 seviyesinde sabit kalmasını ve özkaynakların %252,42 milyar TL'ye yükselmesini beraberinde getirdi. Aktif toplamındaki artış (%495,80 milyar) net borcun hafif yükselmesi (65,99 milyar TL) ve cari oranın 1,03'e gerilemesi, borç/özkaynak oranının sektör medyanı %0,26 ile aynı kalmasına rağmen likidite baskısının artmasına işaret ediyor.
+Hasılatın yükselmesi brüt kârı artırarak brüt kâr marjının %39,4 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârı ve FAVÖK'teki yükseliğe (sırasıyla %17,74 ve 26,16 milyar TL) yol açtı. Net kârın bir önceki döneme göre hafif düşmesi, net kâr marjının %5,9 olmasına rağmen özkaynak kârlılığının %2,0 seviyesinde sabit kalmasını ve özkaynakların 252,42 milyar TL'ye yükselmesini beraberinde getirdi. Aktif toplamındaki artış (495,80 milyar) net borcun hafif yükselmesi (65,99 milyar TL) ve cari oranın 1,03'e gerilemesi, net borç/özkaynak oranının sektör medyanı 0,26 ile aynı kalmasına rağmen likidite baskısının artmasına işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: bizim-2026-2-ceyrek
 baslik: BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %8,0 düşmesi brüt kârın da %8,5 azalmasına yol açarken, brüt kâr marjı %0,8 puan gerilemiş ve sektör medyanının altında kalmıştır; bu düşüş faaliyet kârının -%1.26 milyar olarak derinleşmesine ve FAVÖK'ün pozitiften -%0,32 milyona kaymasına neden olmuştur.…
+ozet: Hasılatın %8,0 düşmesi brüt kârın da %8,5 azalmasına yol açarken, brüt kâr marjı %0,8 puan gerilemiş ve sektör medyanının altında kalmıştır; bu düşüş faaliyet kârının -1.26 milyar olarak derinleşmesine ve FAVÖK'ün pozitiften -%0,32 milyona kaymasına neden olmuştur.…
 sirket: BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş.
 kod: BIZIM
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,0 düşmesi brüt kârın da %8,5 azalmasına yol açarken, brüt kâr marjı %0,8 puan gerilemiş ve sektör medyanının altında kalmıştır; bu düşüş faaliyet kârının -%1.26 milyar olarak derinleşmesine ve FAVÖK'ün pozitiften -%0,32 milyona kaymasına neden olmuştur. Net kârın -%2,9 negatif marjda kalması özkaynakların -%0,22 milyar negatifleşmesine ve özkaynak kârlılığının %128,5 gibi sektör medyanının çok üzerindeki bir seviyeye çıkmasına, aynı zamanda cari oranın 0,56'dan 1,29 medyanın altına düşmesine ve borç/özkaynak oranının -6,08'e yükselmesine yol açmıştır. Aktif toplamının %15,8 artması net borcun hafif yükselmesi (1,34 milyar) ve faaliyet nakit akışının 1,54 milyara çıkmasıyla, yatırım harcamasının sabit kalması (0,05 milyar) arasında bir denge oluşmuştur.
+Hasılatın %8,0 düşmesi brüt kârın da %8,5 azalmasına yol açarken, brüt kâr marjı %0,8 puan gerilemiş ve sektör medyanının altında kalmıştır; bu düşüş faaliyet kârının -1.26 milyar olarak derinleşmesine ve FAVÖK'ün pozitiften -%0,32 milyona kaymasına neden olmuştur. Net kârın -%2,9 negatif marjda kalması özkaynakların -0,22 milyar negatifleşmesine ve özkaynak kârlılığının %128,5 gibi sektör medyanının çok üzerindeki bir seviyeye çıkmasına, aynı zamanda cari oranın 0,56'dan 1,28 medyanın altına düşmesine ve net borç/özkaynak oranının -6,08'e yükselmesine yol açmıştır. Aktif toplamının %15,8 artması net borcun hafif yükselmesi (1,34 milyar) ve faaliyet nakit akışının 1,54 milyara çıkmasıyla, yatırım harcamasının sabit kalması (0,05 milyar) arasında bir denge oluşmuştur.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

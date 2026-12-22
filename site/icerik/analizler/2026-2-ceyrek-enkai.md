@@ -1,7 +1,7 @@
 ---
 slug: enkai-2026-2-ceyrek
 baslik: ENKA İNŞAAT VE SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın yükselmesiyle birlikte brüt kâr da azaldı; bu, brüt kâr marjının %17,5'e gerilemesiyle tutarlı ve sektör medyanının %21,2'sinin altında kalmasına yol açtı.…
+ozet: Hasılatın yükselmesiyle birlikte brüt kâr da azaldı; bu, brüt kâr marjının %17,5'e gerilemesiyle tutarlı ve sektör medyanının %20,9'sinin altında kalmasına yol açtı.…
 sirket: ENKA İNŞAAT VE SANAYİ A.Ş.
 kod: ENKAI
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın yükselmesiyle birlikte brüt kâr da azaldı; bu, brüt kâr marjının %17,5'e gerilemesiyle tutarlı ve sektör medyanının %21,2'sinin altında kalmasına yol açtı. Faaliyet ve net kârların düşüşüne rağmen net kâr marjı %31,1 olarak sektör medyanının %0,3'ünden çok daha yüksek kaldı; bu durum, net kârın sabit kalmasıyla birlikte gelir artışının kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor. Özkaynak ve aktif toplamının artması, özkaynak kârlılığını %3,8'e yükseltirken, negatif net borç ve borç/özkaynak oranının –0,41 olması, cari oranının 2,93 ile sektör medyanının 1,37'sinin çok üzerinde olmasına paralel olarak likidite ve finansal yapıdaki iyileşmeyi yansıtıyor.
+Hasılatın yükselmesiyle birlikte brüt kâr da azaldı; bu, brüt kâr marjının %17,5'e gerilemesiyle tutarlı ve sektör medyanının %20,9'sinin altında kalmasına yol açtı. Faaliyet ve net kârların düşüşüne rağmen net kâr marjı %31,1 olarak sektör medyanının %0,3'ünden çok daha yüksek kaldı; bu durum, net kârın sabit kalmasıyla birlikte gelir artışının kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor. Özkaynak ve aktif toplamının artması, özkaynak kârlılığını %3,8'e yükseltirken, negatif net borç ve net borç/özkaynak oranının –0,41 olması, cari oranının 2,93 ile sektör medyanının 1,32'sinin çok üzerinde olmasına paralel olarak likidite ve finansal yapıdaki iyileşmeyi yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

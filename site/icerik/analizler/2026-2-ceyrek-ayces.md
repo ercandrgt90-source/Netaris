@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesiyle birlikte brüt kâr daha olumsuz bir seviyeye kaydı; bu da brüt kâr marjının %-36,1'e gerilemesine yol açtı ve net kâr marjının %-61,1'e yükselmesine (daha kötüye) neden oldu. Özkaynak ve aktif toplamının artması, özkaynak kârlılığının negatif kalmasına rağmen borç/özkaynak oranının %0,02 ile sektör medyanının %0,15'in çok altında kalmasını sağladı. Cari oran 0,33 ile sektör medyanının 1,30'unun çok altında olduğu halde, faaliyet nakit akışı aynı seviyede kalırken yatırım harcaması azaldı, bu da net borcun hafif artışına (0,11 milyar TL) yansıdı.
+Hasılatın düşmesiyle birlikte brüt kâr daha olumsuz bir seviyeye kaydı; bu da brüt kâr marjının %-36,1'e gerilemesine yol açtı ve net kâr marjının %-61,1'e yükselmesine (daha kötüye) neden oldu. Özkaynak ve aktif toplamının artması, özkaynak kârlılığının negatif kalmasına rağmen net borç/özkaynak oranının 0,02 ile sektör medyanının 0,23'in çok altında kalmasını sağladı. Cari oran 0,33 ile sektör medyanının 1,28'unun çok altında olduğu halde, faaliyet nakit akışı aynı seviyede kalırken yatırım harcaması azaldı, bu da net borcun hafif artışına (0,11 milyar TL) yansıdı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

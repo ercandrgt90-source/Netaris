@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesine rağmen brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü artmış; bu durum maliyet ve giderlerdeki azalma ya da verimlilik artışıyla brüt kâr marjının %20,9 seviyesinde sabit kalmasını açıklıyor. Özsermaye ve aktif toplamının yükselmesi, net borcun daha da negatif (nakit fazlası) hâle gelmesiyle birlikte cari oranı %1,59'a, borç/özsermaye oranını ise –%0,40'a çekerek likidite ve finansal yapıdaki iyileşmeyi destekliyor. Faaliyet nakit akışının artışı, yatırım harcamasının düşmesiyle birleşerek artan kârlılık ve özkaynak kârlılığı (%2,9) üzerinde olumlu bir etki yaratmış.
+Hasılatın düşmesine rağmen brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü artmış; bu durum maliyet ve giderlerdeki azalma ya da verimlilik artışıyla brüt kâr marjının %20,9 seviyesinde sabit kalmasını açıklıyor. Özsermaye ve aktif toplamının yükselmesi, net borcun daha da negatif (nakit fazlası) hâle gelmesiyle birlikte cari oranı 1,59'a, borç/özsermaye oranını ise -0,40'a çekerek likidite ve finansal yapıdaki iyileşmeyi destekliyor. Faaliyet nakit akışının artışı, yatırım harcamasının düşmesiyle birleşerek artan kârlılık ve özkaynak kârlılığı (%2,9) üzerinde olumlu bir etki yaratmış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

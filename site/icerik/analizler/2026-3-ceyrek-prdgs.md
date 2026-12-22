@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve net kâr aynı negatif değere geriledi; bu düşüş, faaliyet nakit akışının da aynı dönemde pozitiften negatife dönüşmesiyle tutarlı bir likidite erozyonunu yansıtıyor. Özkaynak ve aktif toplamı ise %23,9-%24,0 artışla yükselmiş; bu büyüme, net borcun (negatif) hafifçe artması ve borç/özkaynak oranının sektör medyanına yakın kalmasıyla özkaynakların finansal yapıya daha fazla katkısını gösteriyor. Cari oranın %22,38 gibi çok yüksek bir seviyeye çıkması, aktif büyümesinin ve azalan net borcun birlikte likidite tamponunu genişlettiğini, ancak aynı zamanda kârlılık göstergelerinin (özkaynak kârlılığı %-20,7) sektörel medyanın çok altında kalmasına yol açtığını ortaya koyuyor.
+Hasılat, brüt kâr, faaliyet kârı ve net kâr aynı negatif değere geriledi; bu düşüş, faaliyet nakit akışının da aynı dönemde pozitiften negatife dönüşmesiyle tutarlı bir likidite erozyonunu yansıtıyor. Özkaynak ve aktif toplamı ise %23,9-%24,0 artışla yükselmiş; bu büyüme, net borcun (negatif) hafifçe artması ve net borç/özkaynak oranının sektör medyanına yakın kalmasıyla özkaynakların finansal yapıya daha fazla katkısını gösteriyor. Cari oranın 22,38 gibi çok yüksek bir seviyeye çıkması, aktif büyümesinin ve azalan net borcun birlikte likidite tamponunu genişlettiğini, ancak aynı zamanda kârlılık göstergelerinin (özkaynak kârlılığı %-20,7) sektörel medyanın çok altında kalmasına yol açtığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

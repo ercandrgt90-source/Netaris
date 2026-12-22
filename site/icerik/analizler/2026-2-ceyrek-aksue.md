@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,1 düşmesi net kârın gerilemesine paralel olarak yansımış; gelir azalırken zarar büyüdüğü için net kâr marjı –%85,5 seviyesine gerilemiş ve özkaynak kârlılığı da –%1,6'ya düşmüş. Aynı dönemde özkaynak %44,9 artarken aktif toplamı %25,5 yükselmiş; bu büyüme özkaynakların aktiflere oranını artırarak cari oranı 2,66'ya, sektörel medyanın 0,90'ının çok üzerindeki seviyeye çıkarmış. Net borçun –0,01 milyar TL'ye (nakit fazlası) dönüşmesi, borç/özkaynak oranının –0,01 (sektör medyanı 0,12) olmasını sağlamış; borçluluk azalırken likidite ve özkaynak temelli finansal yapı güçlenmiş.
+Hasılatın %25,1 düşmesi net kârın gerilemesine paralel olarak yansımış; gelir azalırken zarar büyüdüğü için net kâr marjı –%85,5 seviyesine gerilemiş ve özkaynak kârlılığı da –%1,6'ya düşmüş. Aynı dönemde özkaynak %44,9 artarken aktif toplamı %25,5 yükselmiş; bu büyüme özkaynakların aktiflere oranını artırarak cari oranı 2,66'ya, sektörel medyanın 0,90'ının çok üzerindeki seviyeye çıkarmış. Net borçun –0,01 milyar TL'ye (nakit fazlası) dönüşmesi, net borç/özkaynak oranının –0,01 (sektör medyanı 0,12) olmasını sağlamış; borçluluk azalırken likidite ve özkaynak temelli finansal yapı güçlenmiş.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

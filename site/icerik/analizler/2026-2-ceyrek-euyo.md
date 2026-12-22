@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr artışı (0,01 milyar TL) net kârın aynı seviyede kalmasıyla birlikte net kâr marjının %-63,0'da sabit kalmasına yol açtı; bu durum, artan brüt kârın faaliyet giderleri ve diğer kalemlerdeki artışla tamamen karşılanmadığını gösterir. Özkaynakların 0,08 milyar TL'ye yükselmesi, özkaynak kârlılığının negatif (%-12,3) kalmasına rağmen cari oranın 31,11'e çıkmasıyla likidite durumunun iyileştiğini, fakat borç/özkaynak oranının –0,92 (sektör medyanı –0,05) olması net borcun azaldığını ve özkaynakların daha fazla finanse edildiğini ortaya koyar. Aktif toplamının 0,09 milyar TL'ye yükselmesi, net borcun –0,08 milyar TL (negatif borç) olmasıyla birlikte şirketin varlıklarını özkaynak üzerinden finanse ettiğini ve faaliyet nakit akışının –0,01 milyar TL'de sabit kalmasının likidite artışını sınırladığını gösterir.
+Brüt kâr artışı (0,01 milyar TL) net kârın aynı seviyede kalmasıyla birlikte net kâr marjının %-63,0'da sabit kalmasına yol açtı; bu durum, artan brüt kârın faaliyet giderleri ve diğer kalemlerdeki artışla tamamen karşılanmadığını gösterir. Özkaynakların 0,08 milyar TL'ye yükselmesi, özkaynak kârlılığının negatif (%-12,3) kalmasına rağmen cari oranın 31,11'e çıkmasıyla likidite durumunun iyileştiğini, fakat net borç/özkaynak oranının –0,92 (sektör medyanı -0,02) olması net borcun azaldığını ve özkaynakların daha fazla finanse edildiğini ortaya koyar. Aktif toplamının 0,09 milyar TL'ye yükselmesi, net borcun –0,08 milyar TL (negatif borç) olmasıyla birlikte şirketin varlıklarını özkaynak üzerinden finanse ettiğini ve faaliyet nakit akışının –0,01 milyar TL'de sabit kalmasının likidite artışını sınırladığını gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

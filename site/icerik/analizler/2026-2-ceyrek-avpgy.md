@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat gerilerken brüt kârın daha sert düşmesi brüt kâr marjını sektör medyanının altına taşıdı; buna karşın faaliyet kârının brüt kârın üzerinde kalması ve net kâr marjının brüt marjı aşması, sonucun esas olarak esas faaliyet dışı kalemlerle şekillendiğine işaret ediyor. Özkaynak ve aktif toplamı dönem net kârının çok üzerinde bir tutarda büyüdü; bu nedenle kâr azalmasına rağmen genişleyen sermaye tabanı, özkaynak kârlılığını sektör medyanının üzerinde bıraktı. Net borç eksi bakiyesini derinleştirdi ve borç/özkaynak negatif kalırken, faaliyet nakit akışı net kârın üzerinde seyretti ve yatırım harcaması bu nakit akışının yanında sınırlı bir tutarda gerçekleşti; cari oran da sektör medyanının üzerinde konumlandı.
+Hasılat gerilerken brüt kârın daha sert düşmesi brüt kâr marjını sektör medyanının altına taşıdı; buna karşın faaliyet kârının brüt kârın üzerinde kalması ve net kâr marjının brüt marjı aşması, sonucun esas olarak esas faaliyet dışı kalemlerle şekillendiğine işaret ediyor. Özkaynak ve aktif toplamı dönem net kârının çok üzerinde bir tutarda büyüdü; bu nedenle kâr azalmasına rağmen genişleyen sermaye tabanı, özkaynak kârlılığını sektör medyanının üzerinde bıraktı. Net borç eksi bakiyesini derinleştirdi ve net borç/özkaynak negatif kalırken, faaliyet nakit akışı net kârın üzerinde seyretti ve yatırım harcaması bu nakit akışının yanında sınırlı bir tutarda gerçekleşti; cari oran da sektör medyanının üzerinde konumlandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

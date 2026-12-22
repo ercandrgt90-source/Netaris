@@ -1,7 +1,7 @@
 ---
 slug: arena-2026-3-ceyrek
 baslik: ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %30,7 düşmesi aktif toplamının %19,4 azalmasına paralel olarak özkaynakların %52,4 gerilemesine yol açtı; bu düşüşle birlikte net borç %45,7 artarak borç/özkaynak oranı 4,54'e yükseldi.…
+ozet: Hasılatın %30,7 düşmesi aktif toplamının %19,4 azalmasına paralel olarak özkaynakların %52,4 gerilemesine yol açtı; bu düşüşle birlikte net borç %45,7 artarak net borç/özkaynak oranı 4,54'e yükseldi.…
 sirket: ARENA BİLGİSAYAR SANAYİ VE TİCARET A.Ş.
 kod: ARENA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %30,7 düşmesi aktif toplamının %19,4 azalmasına paralel olarak özkaynakların %52,4 gerilemesine yol açtı; bu düşüşle birlikte net borç %45,7 artarak borç/özkaynak oranı 4,54'e yükseldi. Brüt kâr marjı %8,7 seviyesinde kalırken, faaliyet ve net kârların negatifleşmesi net kâr marjını -%12,0 ve özkaynak kârlılığını -%64,7'ye sürükledi. Cari oran 1,04 ile sektörel medyanın 1,36'sının altında kalması, likidite sıkışıklığının artan borç yükü ve azalan özkaynakla birlikte gerçekleşti.
+Hasılatın %30,7 düşmesi aktif toplamının %19,4 azalmasına paralel olarak özkaynakların %52,4 gerilemesine yol açtı; bu düşüşle birlikte net borç %45,7 artarak net borç/özkaynak oranı 4,54'e yükseldi. Brüt kâr marjı %8,7 seviyesinde kalırken, faaliyet ve net kârların negatifleşmesi net kâr marjını -%12,0 ve özkaynak kârlılığını -%64,7'ye sürükledi. Cari oran 1,04 ile sektörel medyanın 1,36'sının altında kalması, likidite sıkışıklığının artan borç yükü ve azalan özkaynakla birlikte gerçekleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

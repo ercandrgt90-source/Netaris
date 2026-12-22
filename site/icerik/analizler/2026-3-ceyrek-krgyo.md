@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yansımış; artan satış gelirleri özkaynakların %24,3 artması ve aktif toplamının %38,1 genişlemesiyle birlikte şirketin sermaye tabanını güçlendirmiş. Net borcun -0,07 milyar TL'ye gerilemesi, borç/özkaynak oranının -%0,02'ye düşmesiyle özkaynakların daha fazla kullanılmasını ve faaliyet nakit akışının %27,3 artmasını desteklemiş. Net kâr marjı (%18,0) ve özkaynak kârlılığı (%0,4) sektör medyanlarıyla aynı seviyede kalırken, artan aktif büyüklüğü ve azalan net borç, kârlılık oranlarının sabit kalmasına rağmen bilanço yapısının iyileştiğini göstermektedir.
+Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yansımış; artan satış gelirleri özkaynakların %24,3 artması ve aktif toplamının %38,1 genişlemesiyle birlikte şirketin sermaye tabanını güçlendirmiş. Net borcun -0,07 milyar TL'ye gerilemesi, net borç/özkaynak oranının -0,02'ye düşmesiyle özkaynakların daha fazla kullanılmasını ve faaliyet nakit akışının %27,3 artmasını desteklemiş. Net kâr marjı (%18,0) ve özkaynak kârlılığı (%0,4) sektör medyanlarıyla aynı seviyede kalırken, artan aktif büyüklüğü ve azalan net borç, kârlılık oranlarının sabit kalmasına rağmen bilanço yapısının iyileştiğini göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

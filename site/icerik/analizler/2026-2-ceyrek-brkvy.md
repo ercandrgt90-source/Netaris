@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ile brüt ve faaliyet kârı birlikte yükselirken net kâr yatay kaldı; faaliyet kârı ile net kâr arasındaki açıklık, aynı dönemde net borcun yaklaşık iki katına çıkması ve aktif toplamının özkaynaktan daha hızlı büyümesiyle birlikte oluştu. Brüt kâr marjı sektör medyanının üzerinde konumlanırken net kâr marjı ve özkaynak kârlılığı medyanın altında yer aldı; yani üst satırdaki marj avantajı alt satıra aynı sırayla taşınmadı. Kâr kalemleri artmış olsa da faaliyet nakit akışı negatif tarafta derinleşti, borç/özkaynak sektör medyanının üzerinde, cari oran ise medyanın belirgin altında kaldı.
+Hasılat ile brüt ve faaliyet kârı birlikte yükselirken net kâr yatay kaldı; faaliyet kârı ile net kâr arasındaki açıklık, aynı dönemde net borcun yaklaşık iki katına çıkması ve aktif toplamının özkaynaktan daha hızlı büyümesiyle birlikte oluştu. Brüt kâr marjı sektör medyanının üzerinde konumlanırken net kâr marjı ve özkaynak kârlılığı medyanın altında yer aldı; yani üst satırdaki marj avantajı alt satıra aynı sırayla taşınmadı. Kâr kalemleri artmış olsa da faaliyet nakit akışı negatif tarafta derinleşti, net borç/özkaynak sektör medyanının üzerinde, cari oran ise medyanın belirgin altında kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

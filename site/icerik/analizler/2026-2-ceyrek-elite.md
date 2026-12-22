@@ -1,7 +1,7 @@
 ---
 slug: elite-2026-2-ceyrek
 baslik: ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %39,7 brüt kâr marjı ile birlikte yükselmesi brüt kârda da artışa yol açarken, net kâr marjının %4,0 seviyesine gerilemesi net kârın önceki dönemdeki %0,21 milyar'dan %0,05 milyar'a düşmesine neden oldu; bu durum faaliyet kârı ve FAVÖK'ün ise hasılat artışına paralel olarak hafif artış…
+ozet: Hasılatın %39,7 brüt kâr marjı ile birlikte yükselmesi brüt kârda da artışa yol açarken, net kâr marjının %4,0 seviyesine gerilemesi net kârın önceki dönemdeki 0,21 milyar'dan 0,05 milyar'a düşmesine neden oldu; bu durum faaliyet kârı ve FAVÖK'ün ise hasılat artışına paralel olarak hafif artış…
 sirket: ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.
 kod: ELITE
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %39,7 brüt kâr marjı ile birlikte yükselmesi brüt kârda da artışa yol açarken, net kâr marjının %4,0 seviyesine gerilemesi net kârın önceki dönemdeki %0,21 milyar'dan %0,05 milyar'a düşmesine neden oldu; bu durum faaliyet kârı ve FAVÖK'ün ise hasılat artışına paralel olarak hafif artış göstermesine (faaliyet kârı %0,21 milyar, FAVÖK %0,27 milyar) yansıyor. Özkaynakların %2,70 milyar'a çıkması ve net borcun –%0,07 milyardan +%0,02 milyara geçmesi özkaynak/karlılık oranını %1,1'e yükseltirken, cari oran 2,94 ve borç/özkaynak oranı 0,01 gibi sektör medyanının üzerinde değerler bilanço likiditesinin güçlenmesini gösteriyor. Faaliyet nakit akışının sıfıra gerilemesi ve yatırım harcamasının %0,03 milyara düşmesi, artan aktif toplamı (%3,55 milyar) ve özkaynak artışıyla birlikte şirketin nakit üretiminden ziyade sermaye genişlemesine odaklandığını ortaya koyuyor.
+Hasılatın %39,7 brüt kâr marjı ile birlikte yükselmesi brüt kârda da artışa yol açarken, net kâr marjının %4,0 seviyesine gerilemesi net kârın önceki dönemdeki 0,21 milyar'dan 0,05 milyar'a düşmesine neden oldu; bu durum faaliyet kârı ve FAVÖK'ün ise hasılat artışına paralel olarak hafif artış göstermesine (faaliyet kârı 0,21 milyar, FAVÖK 0,27 milyar) yansıyor. Özkaynakların 2,70 milyar'a çıkması ve net borcun –%0,07 milyardan +%0,02 milyara geçmesi özkaynak/karlılık oranını %1,1'e yükseltirken, cari oran 2,94 ve net borç/özkaynak oranı 0,01 gibi sektör medyanının üzerinde değerler bilanço likiditesinin güçlenmesini gösteriyor. Faaliyet nakit akışının sıfıra gerilemesi ve yatırım harcamasının %0,03 milyara düşmesi, artan aktif toplamı (3,55 milyar) ve özkaynak artışıyla birlikte şirketin nakit üretiminden ziyade sermaye genişlemesine odaklandığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

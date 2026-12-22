@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %55,1 düşmesi net kârın -0,08 milyar TL'ye gerilemesine ve faaliyet nakit akışının %98,0 azalmasına yol açarken, aktif toplamının %12,2 artması özkaynakların %25,6 azalmasıyla birlikte özkaynak kârlılığının -%11,8 seviyesine gerilemesine neden oldu. Özkaynakların azalması ve aktif büyümesi net borcun -0,01 milyar TL (nakit fazlası) oluşmasını sağlarken, cari oran 1,35 ile sektör medyanının 0,90 üzerindedir; bu durum likiditeyi korurken borç/özkaynak oranının -0,01 (sektör medyanı 0,12) olması özkaynakların azaldığı bir yapı içinde borçlanmanın düşük seviyede kaldığını gösterir. Net kâr marjının -%397,1 olması, hem hasılatın hem de faaliyet nakit akışının ciddi düşüşüyle birlikte özkaynak kârlılığının negatif seyretmesinin bir yansımasıdır.
+Hasılatın %55,1 düşmesi net kârın -0,08 milyar TL'ye gerilemesine ve faaliyet nakit akışının %98,0 azalmasına yol açarken, aktif toplamının %12,2 artması özkaynakların %25,6 azalmasıyla birlikte özkaynak kârlılığının -%11,8 seviyesine gerilemesine neden oldu. Özkaynakların azalması ve aktif büyümesi net borcun -0,01 milyar TL (nakit fazlası) oluşmasını sağlarken, cari oran 1,35 ile sektör medyanının 0,90 üzerindedir; bu durum likiditeyi korurken net borç/özkaynak oranının -0,01 (sektör medyanı 0,12) olması özkaynakların azaldığı bir yapı içinde borçlanmanın düşük seviyede kaldığını gösterir. Net kâr marjının -%397,1 olması, hem hasılatın hem de faaliyet nakit akışının ciddi düşüşüyle birlikte özkaynak kârlılığının negatif seyretmesinin bir yansımasıdır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

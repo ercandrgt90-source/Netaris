@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %70,2 artarken brüt kâr %22,7 yükselmiş, fakat brüt kâr marjı %23,8'den %17,2'ye gerilemiş; bu, satışların daha düşük kârlı kalemlerden oluştuğunu gösteriyor. Net kâr marjı %1,4'ten %13,7'ye yükselmiş ve özkaynak kârlılığı %18,9'dan %33,4'e çıkmış; bu artışlar, özkaynak artışı ve borç/özkaynak oranındaki iyileşmenin kârlılığı desteklediğini gösteriyor.
+Hasılat %70,2 artarken brüt kâr %22,7 yükselmiş, fakat brüt kâr marjı %23,8'den %17,2'ye gerilemiş; bu, satışların daha düşük kârlı kalemlerden oluştuğunu gösteriyor. Net kâr marjı %1,4'ten %13,7'ye yükselmiş ve özkaynak kârlılığı %18,9'dan %33,4'e çıkmış; bu artışlar, özkaynak artışı ve net borç/özkaynak oranındaki iyileşmenin kârlılığı desteklediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

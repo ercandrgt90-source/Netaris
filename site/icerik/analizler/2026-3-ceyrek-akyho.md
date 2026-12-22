@@ -1,7 +1,7 @@
 ---
 slug: akyho-2026-3-ceyrek
 baslik: AKDENİZ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar.…
+ozet: Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve net borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar.…
 sirket: AKDENİZ YATIRIM HOLDİNG A.Ş.
 kod: AKYHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar. Faaliyet nakit akışının önceki dönemde pozitif iken negatifleşmesi, yatırım harcamasının %50,9 düşmesiyle birlikte nakit çıkışının artmasına rağmen, kârlılık göstergelerinin iyileşmesi arasında bir uyumsuzluk bulunuyor.
+Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve net borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar. Faaliyet nakit akışının önceki dönemde pozitif iken negatifleşmesi, yatırım harcamasının %50,9 düşmesiyle birlikte nakit çıkışının artmasına rağmen, kârlılık göstergelerinin iyileşmesi arasında bir uyumsuzluk bulunuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

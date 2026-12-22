@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kârın daha fazla gerilemesi brüt kâr marjının %7,4 seviyesine gerilemesine yol açtı; bu düşüş net kârda da pozitif bir dönüşüm sağladı ve net kâr marjı %3,4'e yükseldi. Özkaynak artışı ve aktif toplamındaki büyüme net borcun azalmasına (0,67 milyar TL'ye) neden olurken, borç/özkaynak oranının %0,43'e yükselmesi cari oranın (0,83) altında kalmasına ve likidite sıkıntısının sürmesine sebep oldu. Faaliyet nakit akışının pozitifleşmesi ise faaliyet kârının negatiften (+0,03 milyar TL) pozitif bir net kâra dönüşmesinde destek sağladı.
+Hasılatın düşmesi brüt kârı ve FAVÖK'ü de azaltırken, brüt kârın daha fazla gerilemesi brüt kâr marjının %7,4 seviyesine gerilemesine yol açtı; bu düşüş net kârda da pozitif bir dönüşüm sağladı ve net kâr marjı %3,4'e yükseldi. Özkaynak artışı ve aktif toplamındaki büyüme net borcun azalmasına (0,67 milyar TL'ye) neden olurken, net borç/özkaynak oranının 0,43'e yükselmesi cari oranın (0,83) altında kalmasına ve likidite sıkıntısının sürmesine sebep oldu. Faaliyet nakit akışının pozitifleşmesi ise faaliyet kârının negatiften (+0,03 milyar TL) pozitif bir net kâra dönüşmesinde destek sağladı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

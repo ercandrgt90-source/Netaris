@@ -1,7 +1,7 @@
 ---
 slug: anele-2026-3-ceyrek
 baslik: ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'den -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır.…
+ozet: Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'ten -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır.…
 sirket: ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.
 kod: ANELE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'den -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır. Özkaynakların %97,9 azalması aktif toplamının %23,4 düşüşüne paralel olarak özkaynak kârlılığının %442,0 negatif olmasına yol açmış; aynı zamanda borçların %81,3 azalması net borcun %0,39'a gerilemesiyle borç/özkaynak oranının 6,32'ye yükselmesine ve cari oranın 0,98'e düşmesine neden olmuştur. Faaliyet nakit akışının -%0,08'den -%0,66'ya genişlemesi, negatif kârlılık ve özkaynak erozyonunun nakit çıkışını artırdığını göstermektedir.
+Hasılatın %95,6 düşmesiyle birlikte brüt kâr negatif %55,2'ye gerileyerek brüt kâr marjı sektör medyanının %23,2'sinin çok altında kalmış; bu düşüş faaliyet kârını da %0,03'ten -%0,30'a ve net kârı %0,07'den -%0,27'ye sürüklemiş, dolayısıyla FAVÖK ve net kâr marjları da negatif değerler almıştır. Özkaynakların %97,9 azalması aktif toplamının %23,4 düşüşüne paralel olarak özkaynak kârlılığının %442,0 negatif olmasına yol açmış; aynı zamanda borçların %81,3 azalması net borcun %0,39'a gerilemesiyle net borç/özkaynak oranının 6,32'ye yükselmesine ve cari oranın 0,98'e düşmesine neden olmuştur. Faaliyet nakit akışının -%0,08'den -%0,66'ya genişlemesi, negatif kârlılık ve özkaynak erozyonunun nakit çıkışını artırdığını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

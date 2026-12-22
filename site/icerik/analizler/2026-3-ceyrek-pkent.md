@@ -1,7 +1,7 @@
 ---
 slug: pkent-2026-3-ceyrek
 baslik: PETROKENT TURİZM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %40,7 artışı aktif toplamının %35,0 yükselmesiyle birlikte cari oranı 3,16'ya, borç/özkaynak oranını ise negatif %0,27'ye çekerek likiditeyi güçlendirmiştir.…
+ozet: Özkaynakların %40,7 artışı aktif toplamının %35,0 yükselmesiyle birlikte cari oranı 3,16'ya, net borç/özkaynak oranını ise negatif 0,27'ye çekerek likiditeyi güçlendirmiştir.…
 sirket: PETROKENT TURİZM A.Ş.
 kod: PKENT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %40,7 artışı aktif toplamının %35,0 yükselmesiyle birlikte cari oranı 3,16'ya, borç/özkaynak oranını ise negatif %0,27'ye çekerek likiditeyi güçlendirmiştir. Faaliyet nakit akışı ise %56,7 düşmüşken yatırım harcaması %867,8 artmış, bu da nakit çıkışının artan sermaye harcamalarına yöneldiğini gösterir.
+Özkaynakların %40,7 artışı aktif toplamının %35,0 yükselmesiyle birlikte cari oranı 3,16'ya, net borç/özkaynak oranını ise negatif 0,27'ye çekerek likiditeyi güçlendirmiştir. Faaliyet nakit akışı ise %56,7 düşmüşken yatırım harcaması %867,8 artmış, bu da nakit çıkışının artan sermaye harcamalarına yöneldiğini gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

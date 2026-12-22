@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %71,6 artmasıyla birlikte aktif toplamı da %67,1 yükselerek özkaynak artışını (%42,0) desteklemiş, bu da şirketin sermaye tabanının genişlediğini gösteriyor. Net kâr %8,1 artarken net kâr marjı %7,2 seviyesinde sabit kalmış; bu durum, artan gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu ve faaliyet nakit akışının -7,33 milyar TL'ye gerilemesinin kâr dağılımını zorlaştırdığını işaret ediyor. Net borçun -%185,5 değişmesi (borç yerine nakit pozisyonu) borç/özkaynak oranını -0,34'a çekmiş, bu da cari oran 1,00 ile birlikte likidite durumunun sektör medyanının üzerinde olduğunu ortaya koyuyor.
+Hasılatın %71,6 artmasıyla birlikte aktif toplamı da %67,1 yükselerek özkaynak artışını (%42,0) desteklemiş, bu da şirketin sermaye tabanının genişlediğini gösteriyor. Net kâr %8,1 artarken net kâr marjı %7,2 seviyesinde sabit kalmış; bu durum, artan gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu ve faaliyet nakit akışının -7,33 milyar TL'ye gerilemesinin kâr dağılımını zorlaştırdığını işaret ediyor. Net borçun -%185,5 değişmesi (borç yerine nakit pozisyonu) net borç/özkaynak oranını -0,34'e çekmiş, bu da cari oran 1,00 ile birlikte likidite durumunun sektör medyanının üzerinde olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

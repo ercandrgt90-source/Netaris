@@ -1,7 +1,7 @@
 ---
 slug: ralyh-2026-3-ceyrek
 baslik: RAL YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %68,3 düşmesi brüt kârın %97,5 azalmasına ve net kârın -%51,0'a gerilemesine eşlik ederken, özkaynakların %50,9 artması aktif toplamındaki %39,9 yükselişi desteklemiş, bu da borç/özkaynak oranının %0,37'ye (önceki %0,53) gerilemesine yol açmıştır.…
+ozet: Hasılatın %68,3 düşmesi brüt kârın %97,5 azalmasına ve net kârın -%51,0'a gerilemesine eşlik ederken, özkaynakların %50,9 artması aktif toplamındaki %39,9 yükselişi desteklemiş, bu da net borç/özkaynak oranının 0,37'ye (önceki 0,53) gerilemesine yol açmıştır.…
 sirket: RAL YATIRIM HOLDİNG A.Ş.
 kod: RALYH
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %68,3 düşmesi brüt kârın %97,5 azalmasına ve net kârın -%51,0'a gerilemesine eşlik ederken, özkaynakların %50,9 artması aktif toplamındaki %39,9 yükselişi desteklemiş, bu da borç/özkaynak oranının %0,37'ye (önceki %0,53) gerilemesine yol açmıştır. Cari oran %0,68'e (önceki %0,86) düşmüş, brüt kâr marjı %2,2'ye (önceki %28,1) gerilemiş ve özkaynak kârlılığı -%5,6'ya (önceki %6,5) dönüşmüş; bu düşüşler faaliyet kârı ve FAVÖK'ün negatifleşmesiyle paralel seyretmiştir.
+Hasılatın %68,3 düşmesi brüt kârın %97,5 azalmasına ve net kârın -%51,0'a gerilemesine eşlik ederken, özkaynakların %50,9 artması aktif toplamındaki %39,9 yükselişi desteklemiş, bu da net borç/özkaynak oranının 0,37'ye (önceki 0,53) gerilemesine yol açmıştır. Cari oran 0,68'e (önceki 0,86) düşmüş, brüt kâr marjı %2,2'ye (önceki %28,1) gerilemiş ve özkaynak kârlılığı -%5,6'ya (önceki %6,5) dönüşmüş; bu düşüşler faaliyet kârı ve FAVÖK'ün negatifleşmesiyle paralel seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

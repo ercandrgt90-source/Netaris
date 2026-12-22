@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %3,9 artmasıyla birlikte brüt kâr, faaliyet kârı ve FAVÖK negatif değerlerde daha da derinleşmiş; brüt kâr –%1,2 iken önceki dönemde –%0,4, faaliyet kârı –%9,0 (önceki –%6,3) ve FAVÖK aynı oranda düşmüş. Özkaynak 6,66 milyar TL'ye yükselirken net borç –0,15 milyar TL'ye (önceki –0,87 milyar TL) iyileşmiş, bu durum cari oranı 4,49'a (sektör medyanı 1,36) ve borç/özkaynak oranını –0,02'ye (sektör medyanı 0,26) çekmiş; ancak net kâr –%3,0 (sektör medyanı %0,2) ve özkaynak kârlılığı –%0,2 (sektör medyanı %0,8) negatif kalmıştır. Faaliyet nakit akışı –0,24 milyar TL'ye (önceki –0,54 milyar TL) daralması, artan özkaynak ve azalan net borçla birlikte likidite pozisyonunun iyileştiğini, fakat kârlılıkta gerilemenin sürdüğünü göstermektedir.
+Hasılatın %3,9 artmasıyla birlikte brüt kâr, faaliyet kârı ve FAVÖK negatif değerlerde daha da derinleşmiş; brüt kâr –%1,2 iken önceki dönemde –%0,4, faaliyet kârı –%9,0 (önceki –%6,3) ve FAVÖK aynı oranda düşmüş. Özkaynak 6,66 milyar TL'ye yükselirken net borç –0,15 milyar TL'ye (önceki –0,87 milyar TL) iyileşmiş, bu durum cari oranı 4,49'a (sektör medyanı 1,56) ve net borç/özkaynak oranını –0,02'ye (sektör medyanı 0,26) çekmiş; ancak net kâr –%3,0 (sektör medyanı %0,2) ve özkaynak kârlılığı –%0,2 (sektör medyanı %0,8) negatif kalmıştır. Faaliyet nakit akışı –0,24 milyar TL'ye (önceki –0,54 milyar TL) daralması, artan özkaynak ve azalan net borçla birlikte likidite pozisyonunun iyileştiğini, fakat kârlılıkta gerilemenin sürdüğünü göstermektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

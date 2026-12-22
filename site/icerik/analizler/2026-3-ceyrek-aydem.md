@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %4,0 azalarak 4,16 milyar TL'ye gerilerken net kâr %63,1 düşerek 0,08 milyar TL'ye indi; aynı dönemde özkaynak %46,7 artışla 52,39 milyar TL, aktif toplamı ise %1,9 azalarak 84,67 milyar TL oldu. Net kâr marjı %5,1'den %1,9'a gerileyerek sektör medyanı %2,1'in altında kalırken, özkaynak kârlılığı %0,6'dan %0,2'ye düşmüş ve sektör medyanı %0,3'e yaklaşmıştır; cari oran 1,01'den 1,74'e yükselerek sektör medyanı 0,86'nın çok üzerindeyken borç/özkaynak oranı 0,59'dan 0,43'e düşmüş, ancak hâlâ sektör medyanı 0,13'ten yüksektir. Faaliyet nakit akışı %75,2 azalarak 2,38 milyar TL'ye gerilemiş, net borç %7,3 artarak 22,77 milyar TL olmuş; yatırım harcaması ise %45,7 artışla 0,16 milyar TL'ye yükselmiştir.
+Hasılat %4,0 azalarak 4,16 milyar TL'ye gerilerken net kâr %63,1 düşerek 0,08 milyar TL'ye indi; aynı dönemde özkaynak %46,7 artışla 52,39 milyar TL, aktif toplamı ise %1,9 azalarak 84,67 milyar TL oldu. Net kâr marjı %5,1'den %1,9'a gerileyerek sektör medyanı %2,1'in altında kalırken, özkaynak kârlılığı %0,6'dan %0,2'ye düşmüş ve sektör medyanı %0,3'e yaklaşmıştır; cari oran 1,01'den 1,74'e yükselerek sektör medyanı 0,86'nın çok üzerindeyken net borç/özkaynak oranı 0,59'dan 0,43'e düşmüş, ancak hâlâ sektör medyanı 0,13'ten yüksektir. Faaliyet nakit akışı %75,2 azalarak 2,38 milyar TL'ye gerilemiş, net borç %7,3 artarak 22,77 milyar TL olmuş; yatırım harcaması ise %45,7 artışla 0,16 milyar TL'ye yükselmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

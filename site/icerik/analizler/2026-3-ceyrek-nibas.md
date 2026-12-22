@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın aynı seviyede kalması ve brüt kârın %52,5 düşmesi, brüt kâr marjının %27,1 ile sektör medyanının %23,0 üzerindeki seviyesini korumasına rağmen faaliyet ve FAVÖK kârının negatifleşmesiyle net kârın %94,1 düşmesine yol açtı; özkaynak ve aktif toplamının %63,2-%65,2 azalışı, özkaynak kârlılığının %12 negatif olmasına ve borç/özkaynak oranının negatif (-0,05) olmasına neden olurken, cari oranın 9,44'e yükselmesi, net borcun (-0,01 milyar TL) özkaynak düşüşüne rağmen likiditeyi artırdı.
+Hasılatın aynı seviyede kalması ve brüt kârın %52,5 düşmesi, brüt kâr marjının %27,1 ile sektör medyanının %23,0 üzerindeki seviyesini korumasına rağmen faaliyet ve FAVÖK kârının negatifleşmesiyle net kârın %94,1 düşmesine yol açtı; özkaynak ve aktif toplamının %63,2-%65,2 azalışı, özkaynak kârlılığının %12 negatif olmasına ve net borç/özkaynak oranının negatif (-0,05) olmasına neden olurken, cari oranın 9,44'e yükselmesi, net borcun (-0,01 milyar TL) özkaynak düşüşüne rağmen likiditeyi artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

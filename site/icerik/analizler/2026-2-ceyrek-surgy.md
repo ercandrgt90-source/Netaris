@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşük olması (%6,3 net kâr marjı sektör medyanının %15,8'inden çok altında) net kârın sıfır kalmasına yol açmış; bu durum özkaynak kârlılığının %0,0 olarak sektör ortalamasının %0,5'ini yakalamasına neden olmuştur. Aktif toplamının 15,31 milyar TL olması ve özkaynakların 10,68 milyar TL'ye oranla yüksek olması, borç/özkaynak oranının 0,00 (sektör medyanı 0,02) olarak negatif net borçla (-0,03 milyar TL) birlikte kalmasına ve faaliyet nakit akışının 0,12 milyar TL'ye çıkmasına katkı sağlamıştır. Böylece, düşük gelir ve kâr marjı özkaynak verimliliğini sınırlarken, düşük borç seviyesi nakit akışını olumlu etkileyen bir yapı oluşturmuştur.
+Hasılatın düşük olması (%6,3 net kâr marjı sektör medyanının %15,8'inden çok altında) net kârın sıfır kalmasına yol açmış; bu durum özkaynak kârlılığının %0,0 olarak sektör ortalamasının %0,5'ini yakalamasına neden olmuştur. Aktif toplamının 15,31 milyar TL olması ve özkaynakların 10,68 milyar TL'ye oranla yüksek olması, net borç/özkaynak oranının 0,00 (sektör medyanı 0,02) olarak negatif net borçla (-0,03 milyar TL) birlikte kalmasına ve faaliyet nakit akışının 0,12 milyar TL'ye çıkmasına katkı sağlamıştır. Böylece, düşük gelir ve kâr marjı özkaynak verimliliğini sınırlarken, düşük borç seviyesi nakit akışını olumlu etkileyen bir yapı oluşturmuştur.
 
 ## 2026 2. çeyrek dönemi ölçümleri
 

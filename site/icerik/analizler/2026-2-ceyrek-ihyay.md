@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %3,8 düşmesi, brüt kârın %60,4 artmasıyla birlikte brüt kâr marjının %11,5 seviyesine yükselmesi, satış hacmindeki azalma yerine maliyetlerdeki iyileşmenin etkili olduğunu gösteriyor. Faaliyet kârı, FAVÖK ve net kârda görülen negatif değerlerin azalması, özkaynakların %25,0 artışı ve aktif toplamının %20,4 büyümesiyle desteklenerek özkaynak kârlılığının sektör medyanı ile aynı seviyede kalmasını sağladı. Net borcun 0,31 milyar TL'ye çıkması, cari oranın 2,00 ve borç/özkaynak oranının 0,08 olmasıyla birlikte likidite pozisyonunun sektör ortalamasının üzerinde olduğunu, ancak borçlanmanın artmasının nakit akışı üzerindeki negatif etkisini (faaliyet nakit akışı -0,61 milyar TL) pekiştirdiğini ortaya koyuyor.
+Hasılatın %3,8 düşmesi, brüt kârın %60,4 artmasıyla birlikte brüt kâr marjının %11,5 seviyesine yükselmesi, satış hacmindeki azalma yerine maliyetlerdeki iyileşmenin etkili olduğunu gösteriyor. Faaliyet kârı, FAVÖK ve net kârda görülen negatif değerlerin azalması, özkaynakların %25,0 artışı ve aktif toplamının %20,4 büyümesiyle desteklenerek özkaynak kârlılığının sektör medyanı ile aynı seviyede kalmasını sağladı. Net borcun 0,31 milyar TL'ye çıkması, cari oranın 2,00 ve net borç/özkaynak oranının 0,08 olmasıyla birlikte likidite pozisyonunun sektör ortalamasının üzerinde olduğunu, ancak borçlanmanın artmasının nakit akışı üzerindeki negatif etkisini (faaliyet nakit akışı -0,61 milyar TL) pekiştirdiğini ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

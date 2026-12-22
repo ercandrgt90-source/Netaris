@@ -1,7 +1,7 @@
 ---
 slug: ateks-2026-3-ceyrek
 baslik: AKIN TEKSTİL A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %35,5 düşmesi brüt kârın negatifleşmesine ve brüt kâr marjının %37,5'e kadar gerilemesine yol açtı; bu gelir kaybı aynı zamanda faaliyet ve net kârların da negatif seyretmesine, FAVÖK ve net kârın sıfırdan -0,20 milyar TL ve -0,24 milyar TL'ye gerilemesine neden oldu.…
+ozet: Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95,8) ve negatif kârlarla birlikte şirketin nakit üretimindeki gerilemenin finansal yapı üzerindeki etkisini gösteriyor.
 sirket: AKIN TEKSTİL A.Ş.
 kod: ATEKS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %35,5 düşmesi brüt kârın negatifleşmesine ve brüt kâr marjının %37,5'e kadar gerilemesine yol açtı; bu gelir kaybı aynı zamanda faaliyet ve net kârların da negatif seyretmesine, FAVÖK ve net kârın sıfırdan -0,20 milyar TL ve -0,24 milyar TL'ye gerilemesine neden oldu. Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95,8) ve negatif kârlarla birlikte şirketin nakit üretimindeki gerilemenin finansal yapı üzerindeki etkisini gösteriyor.
+Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95,8) ve negatif kârlarla birlikte şirketin nakit üretimindeki gerilemenin finansal yapı üzerindeki etkisini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

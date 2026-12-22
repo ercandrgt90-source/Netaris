@@ -1,7 +1,7 @@
 ---
 slug: bucim-2026-2-ceyrek
 baslik: BURSA ÇİMENTO FABRİKASI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat %9,5 artarken brüt kâr %26,5 yükselmiş, bu da brüt kâr marjının %22,7'ye (sektör medyanı %14,1) çıkmasını sağlamıştır; faaliyet kârı %42,2 artışla %0,35 milyar TL'ye, FAVÖK ise %19,2 artışla %0,64 milyar TL'ye ulaşmıştır.…
+ozet: Hasılat %9,5 artarken brüt kâr %26,5 yükselmiş, bu da brüt kâr marjının %22,7'ye (sektör medyanı %14,1) çıkmasını sağlamıştır; faaliyet kârı %42,2 artışla 0,35 milyar TL'ye, FAVÖK ise %19,2 artışla 0,64 milyar TL'ye ulaşmıştır.…
 sirket: BURSA ÇİMENTO FABRİKASI A.Ş.
 kod: BUCIM
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %9,5 artarken brüt kâr %26,5 yükselmiş, bu da brüt kâr marjının %22,7'ye (sektör medyanı %14,1) çıkmasını sağlamıştır; faaliyet kârı %42,2 artışla %0,35 milyar TL'ye, FAVÖK ise %19,2 artışla %0,64 milyar TL'ye ulaşmıştır. Özkaynak %28,3 artarak %21,88 milyar TL, aktif toplamı %34,8 artışla %31,57 milyar TL olmuş, ancak net borç %84,7 artışla %4,91 milyar TL'ye çıkmış ve borç/özkaynak oranı %0,22 (sektör medyanı %0,19) seviyesine yükselmiştir. Net kâr %8,9 marjla %0,36 milyar TL'ye dönüşürken, faaliyet nakit akışı -%121,3 değişerek -%0,17 milyar TL'ye gerilemiş, yatırım harcaması ise %75,7 düşüşle %0,37 milyar TL olmuştur.
+Hasılat %9,5 artarken brüt kâr %26,5 yükselmiş, bu da brüt kâr marjının %22,7'ye (sektör medyanı %14,1) çıkmasını sağlamıştır; faaliyet kârı %42,2 artışla 0,35 milyar TL'ye, FAVÖK ise %19,2 artışla 0,64 milyar TL'ye ulaşmıştır. Özkaynak %28,3 artarak 21,88 milyar TL, aktif toplamı %34,8 artışla 31,57 milyar TL olmuş, ancak net borç %84,7 artışla 4,91 milyar TL'ye çıkmış ve net borç/özkaynak oranı 0,22 (sektör medyanı 0,19) seviyesine yükselmiştir. Net kâr %8,9 marjla 0,36 milyar TL'ye dönüşürken, faaliyet nakit akışı -%121,3 değişerek -0,17 milyar TL'ye gerilemiş, yatırım harcaması ise %75,7 düşüşle 0,37 milyar TL olmuştur.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

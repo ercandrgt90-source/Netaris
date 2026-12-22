@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 6,28 milyar TL'den 7,04 milyar TL'ye yükselmesi brüt kârın 2,26 milyar TL'den 2,36 milyar TL'ye, faaliyet kârının 1,97 milyar TL'den 2,09 milyar TL'ye ve net kârın 0,28 milyar TL'den 0,49 milyar TL'ye artmasına paralel olarak gerçekleşti; bu artış brüt kâr marjının %36,9'a (sektör medyanı %20,9) ve net kâr marjının %1,9'a (sektör medyanı %1,3) yükselmesini sağladı. Özkaynak 25,53 milyar TL'den 39,90 milyar TL'ye, aktif toplamı 33,67 milyar TL'den 59,09 milyar TL'ye artarken, net borç da 3,27 milyar TL'den 4,22 milyar TL'ye yükseldi; bu durum borç/özkaynak oranının %0,11 (sektör medyanı %0,16) ve cari oranın 1,20 (sektör medyanı 1,32) seviyelerinde kalmasını sağladı. Ancak faaliyet nakit akışı 3,13 milyar TL pozitiften –1,85 milyar TL negatife dönerken, yatırım harcaması 0,69 milyar TL'den 0,46 milyar TL'ye azaldı.
+Hasılatın 6,28 milyar TL'den 7,04 milyar TL'ye yükselmesi brüt kârın 2,26 milyar TL'den 2,36 milyar TL'ye, faaliyet kârının 1,97 milyar TL'den 2,09 milyar TL'ye ve net kârın 0,28 milyar TL'den 0,49 milyar TL'ye artmasına paralel olarak gerçekleşti; bu artış brüt kâr marjının %36,9'a (sektör medyanı %21,6) ve net kâr marjının %1,9'a (sektör medyanı %1,2) yükselmesini sağladı. Özkaynak 25,53 milyar TL'den 39,90 milyar TL'ye, aktif toplamı 33,67 milyar TL'den 59,09 milyar TL'ye artarken, net borç da 3,27 milyar TL'den 4,22 milyar TL'ye yükseldi; bu durum net borç/özkaynak oranının 0,11 (sektör medyanı 0,17) ve cari oranın 1,20 (sektör medyanı 1,31) seviyelerinde kalmasını sağladı. Ancak faaliyet nakit akışı 3,13 milyar TL pozitiften –1,85 milyar TL negatife dönerken, yatırım harcaması 0,69 milyar TL'den 0,46 milyar TL'ye azaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

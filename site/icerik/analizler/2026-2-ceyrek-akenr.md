@@ -1,7 +1,7 @@
 ---
 slug: akenr-2026-2-ceyrek
 baslik: AKENERJİ ELEKTRİK ÜRETİM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %60,7 düşmesi net kârın önceki dönemdeki zararından %0,25 milyar pozitif kâra geçmesine eşlik ederken, özkaynakların %3,4 artışı aktif toplamındaki %18,7 büyümeyle birlikte şirketin varlık bazını genişlettiğini gösterir; aynı zamanda net borcun %27,7 yükselmesi borç/özkaynak oranını…
+ozet: Hasılatın %60,7 düşmesi net kârın önceki dönemdeki zararından 0,25 milyar pozitif kâra geçmesine eşlik ederken, özkaynakların %3,4 artışı aktif toplamındaki %18,7 büyümeyle birlikte şirketin varlık bazını genişlettiğini gösterir; aynı zamanda net borcun %27,7 yükselmesi net borç/özkaynak oranını…
 sirket: AKENERJİ ELEKTRİK ÜRETİM A.Ş.
 kod: AKENR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %60,7 düşmesi net kârın önceki dönemdeki zararından %0,25 milyar pozitif kâra geçmesine eşlik ederken, özkaynakların %3,4 artışı aktif toplamındaki %18,7 büyümeyle birlikte şirketin varlık bazını genişlettiğini gösterir; aynı zamanda net borcun %27,7 yükselmesi borç/özkaynak oranını %1,59'a çıkararak cari oranı %0,10'dan düşük seviyede tutmuştur. Faaliyet nakit akışının negatif kalması yatırım harcamasındaki %875,9 artışla (0,13 milyar TL) karşılanmış, bu da net kâr marjının %11,5 (sektör medyanı %11,4) ve özkaynak kârlılığının %1,6 (sektör medyanı %1,0) oranlarının iyileşmesine yansımıştır.
+Hasılatın %60,7 düşmesi net kârın önceki dönemdeki zararından 0,25 milyar pozitif kâra geçmesine eşlik ederken, özkaynakların %3,4 artışı aktif toplamındaki %18,7 büyümeyle birlikte şirketin varlık bazını genişlettiğini gösterir; aynı zamanda net borcun %27,7 yükselmesi net borç/özkaynak oranını 1,59'a çıkararak cari oranı 0,10'dan düşük seviyede tutmuştur. Faaliyet nakit akışının negatif kalması yatırım harcamasındaki %875,9 artışla (0,13 milyar TL) karşılanmış, bu da net kâr marjının %11,5 (sektör medyanı %11,4) ve özkaynak kârlılığının %1,6 (sektör medyanı %1,0) oranlarının iyileşmesine yansımıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

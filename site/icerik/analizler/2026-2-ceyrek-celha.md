@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1'i artmasıyla brüt kârın negatif değeri %7,0'den %5,5'e (-0,08 bn'dan -0,05 bn'a) iyileşmiş, bu da faaliyet kârının -0,25 bn'dan -0,23 bn'ya ve FAVÖK'ün -0,11 bn'dan -0,10 bn'ya hafif düşüşünü takip etmiştir; net kâr da -0,55 bn'dan -0,52 bn'ya daralırken özkaynaklar 3,09 bn'dan 4,53 bn'ya yükselerek özkaynak kârlılığının -%4,2'ye gerilemesine rağmen özkaynak/borç oranı 0,17'den 0,09'a düşmüş, net borç ise 1,06 bn'dan 0,40 bn'ya azalmıştır. Aktif toplamı 5,59 bn'dan 6,23 bn'ya çıkarken cari oran 1,34'den 0,93'e gerilemiş, bu da likidite sıkışmasının artmasına rağmen faaliyet nakit akışının -0,17 bn'dan -0,25 bn'ya ve yatırım harcamasının 0,23 bn'dan 0,02 bn'ya düşüşle sermaye harcamalarının kısıtlandığını göstermektedir.
+Hasılatın %1'i artmasıyla brüt kârın negatif değeri %7,0'den %5,5'e (-0,08 bn'dan -0,05 bn'a) iyileşmiş, bu da faaliyet kârının -0,25 bn'dan -0,23 bn'ya ve FAVÖK'ün -0,11 bn'dan -0,10 bn'ya hafif düşüşünü takip etmiştir; net kâr da -0,55 bn'dan -0,52 bn'ya daralırken özkaynaklar 3,09 bn'dan 4,53 bn'ya yükselerek özkaynak kârlılığının -%4,2'ye gerilemesine rağmen özkaynak/borç oranı 0,17'den 0,09'a düşmüş, net borç ise 1,06 bn'dan 0,40 bn'ya azalmıştır. Aktif toplamı 5,59 bn'dan 6,23 bn'ya çıkarken cari oran 1,34'ten 0,93'e gerilemiş, bu da likidite sıkışmasının artmasına rağmen faaliyet nakit akışının -0,17 bn'dan -0,25 bn'ya ve yatırım harcamasının 0,23 bn'dan 0,02 bn'ya düşüşle sermaye harcamalarının kısıtlandığını göstermektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

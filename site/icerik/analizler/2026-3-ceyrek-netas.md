@@ -1,7 +1,7 @@
 ---
 slug: netas-2026-3-ceyrek
 baslik: NETAŞ TELEKOMÜNİKASYON A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %69,3 artması brüt kârı %106,6 yükselterek brüt kâr marjının %7,8 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârının negatiften %0,15 milyar pozitif seviyeye geçmesine ve FAVÖK'ün %353,6 artarak %0,22 milyar olmasına yol açtı.…
+ozet: Hasılatın %69,3 artması brüt kârı %106,6 yükselterek brüt kâr marjının %7,8 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârının negatiften 0,15 milyar pozitif seviyeye geçmesine ve FAVÖK'ün %353,6 artarak 0,22 milyar olmasına yol açtı.…
 sirket: NETAŞ TELEKOMÜNİKASYON A.Ş.
 kod: NETAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %69,3 artması brüt kârı %106,6 yükselterek brüt kâr marjının %7,8 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârının negatiften %0,15 milyar pozitif seviyeye geçmesine ve FAVÖK'ün %353,6 artarak %0,22 milyar olmasına yol açtı. FAVÖK ve faaliyet kârındaki iyileşme net kârın -0,15 milyar TL'den %0,2 lik %0,01 milyar pozitif değere dönmesine, özkaynakların -0,21 milyar TL'den -0,12 milyar TL'ye daralmasına katkıda bulundu. Aktif toplamının %65,8 artması net borcun %22,6 yükselmesine neden olurken, cari oran 0,82 seviyesinde kalarak sektör medyanı 1,27'nin altında kaldı.
+Hasılatın %69,3 artması brüt kârı %106,6 yükselterek brüt kâr marjının %7,8 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârının negatiften 0,15 milyar pozitif seviyeye geçmesine ve FAVÖK'ün %353,6 artarak 0,22 milyar olmasına yol açtı. FAVÖK ve faaliyet kârındaki iyileşme net kârın -0,15 milyar TL'den %0,2 lik 0,01 milyar pozitif değere dönmesine, özkaynakların -0,21 milyar TL'den -0,12 milyar TL'ye daralmasına katkıda bulundu. Aktif toplamının %65,8 artması net borcun %22,6 yükselmesine neden olurken, cari oran 0,82 seviyesinde kalarak sektör medyanı 1,27'nin altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

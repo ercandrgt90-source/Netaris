@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,7 artmasıyla birlikte aktif toplamı %36,2 yükselirken, brüt kâr, FAVÖK ve net kâr sıfıra gerileyip negatifleşti; bu durum gelir artışının maliyet ve giderlerdeki artışa yeterince yansımadığını gösteriyor. Özkaynak %31,0 artarak 5,44 milyar TL'ye ulaşmış, bu da cari oranı 2,70'ye (sektör medyanı 1,58) ve borç/özkaynak oranını -0,06'ya (sektör medyanı 0,11) çekmiş; likidite iyileşirken özkaynak kârlılığı %-1,8 (sektör medyanı %0,6) negatif kalmıştır. Faaliyet nakit akışı %144,7 artarak 0,33 milyar TL'ye yükselmiş, ancak brüt kâr marjı %0,3 (sektör medyanı %18,7) ve net kâr marjı -%17,0 (sektör medyanı %3,1) sektör ortalamalarının çok altında kalmıştır.
+Hasılatın %8,7 artmasıyla birlikte aktif toplamı %36,2 yükselirken, brüt kâr, FAVÖK ve net kâr sıfıra gerileyip negatifleşti; bu durum gelir artışının maliyet ve giderlerdeki artışa yeterince yansımadığını gösteriyor. Özkaynak %31,0 artarak 5,44 milyar TL'ye ulaşmış, bu da cari oranı 2,70'e (sektör medyanı 1,48) ve net borç/özkaynak oranını -0,06'ya (sektör medyanı 0,16) çekmiş; likidite iyileşirken özkaynak kârlılığı %-1,8 (sektör medyanı %0,5) negatif kalmıştır. Faaliyet nakit akışı %144,7 artarak 0,33 milyar TL'ye yükselmiş, ancak brüt kâr marjı %0,1 (sektör medyanı %16,1) ve net kâr marjı -%17,0 (sektör medyanı %1,3) sektör ortalamalarının çok altında kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

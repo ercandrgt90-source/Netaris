@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %64,4 gerilemesinde ve FAVÖK'ün %56,1 azalmasında temel etken olmuştur. Net kârın %104,3 artması, özkaynakların %88,5 yükselmesi ve aktif toplamının %49,4 artmasıyla paralel seyretmiş; aynı zamanda net borcun %100,3 sıfıra inmesi, cari oranı %2,20'ye (sektör medyanı 1,63) ve borç/özkaynak oranını 0,00'a (sektör medyanı 0,09) çekerek likiditeyi güçlendirmiş. Yatırım harcamasının %114,7 artması, faaliyet nakit akışının %84,0 düşmesiyle birlikte, büyüme odaklı harcamaların nakit üretim üzerindeki baskısını göstermektedir.
+Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %64,4 gerilemesinde ve FAVÖK'ün %56,1 azalmasında temel etken olmuştur. Net kârın %104,3 artması, özkaynakların %88,5 yükselmesi ve aktif toplamının %49,4 artmasıyla paralel seyretmiş; aynı zamanda net borcun %100,3 sıfıra inmesi, cari oranı 2,20'ye (sektör medyanı 1,24) ve net borç/özkaynak oranını 0,00'a (sektör medyanı 0,11) çekerek likiditeyi güçlendirmiş. Yatırım harcamasının %114,7 artması, faaliyet nakit akışının %84,0 düşmesiyle birlikte, büyüme odaklı harcamaların nakit üretim üzerindeki baskısını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: garan-2026-3-ceyrek
 baslik: TÜRKİYE GARANTİ BANKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %19,4 artarken net kâr %8,9 yükselmiş, bu da aktif toplamının %32,7 artışı ve özkaynakların %26,7 artışıyla paralel bir büyüme göstermektedir; artan aktif ve özkaynaklar, borç/özkaynak oranının negatif kalmasına (-0,89) katkı sağlamıştır.…
+ozet: Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akışının (-186,67 milyar TL) önceki döneme göre iyileşmesiyle birlikte, yatırım harcamasının %61,5 artarak 5,17 milyar TL'ye yükselmesinin finansman ihtiyacını azaltmıştır.…
 sirket: TÜRKİYE GARANTİ BANKASI A.Ş.
 kod: GARAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %19,4 artarken net kâr %8,9 yükselmiş, bu da aktif toplamının %32,7 artışı ve özkaynakların %26,7 artışıyla paralel bir büyüme göstermektedir; artan aktif ve özkaynaklar, borç/özkaynak oranının negatif kalmasına (-0,89) katkı sağlamıştır. Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akışının (-186,67 milyar TL) önceki döneme göre iyileşmesiyle birlikte, yatırım harcamasının %61,5 artarak 5,17 milyar TL'ye yükselmesinin finansman ihtiyacını azaltmıştır. Net kâr marjı %31,5 seviyesinde yükselirken özkaynak kârlılığı %6,3'e gerilemiş, bu da kârın daha çok özkaynak bazlı değil, toplam gelir ve varlık büyümesinden kaynaklandığını göstermektedir.
+Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akışının (-186,67 milyar TL) önceki döneme göre iyileşmesiyle birlikte, yatırım harcamasının %61,5 artarak 5,17 milyar TL'ye yükselmesinin finansman ihtiyacını azaltmıştır. Net kâr marjı %31,5 seviyesinde yükselirken özkaynak kârlılığı %6,3'e gerilemiş, bu da kârın daha çok özkaynak bazlı değil, toplam gelir ve varlık büyümesinden kaynaklandığını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

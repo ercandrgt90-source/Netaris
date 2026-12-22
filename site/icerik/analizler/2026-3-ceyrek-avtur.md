@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak %31 artarak 1,41 milyar TL'ye, aktif toplamı %25,7 yükselerek 1,60 milyar TL'ye ulaşmış; bu artışlar, faaliyet nakit akışının %100,1 artışla 0,03 milyar TL'ye çıkmasıyla paralel bir likidite güçlenmesini yansıtmaktadır. Brüt kâr marjı %42,2'ye (sektör medyanı %41,5) ve net kâr marjı %99,8'e (sektör medyanı %7,1) yükselmiş olması, özkaynak kârlılığının %0,6 (sektör medyanı %0,1) seviyesine gelmesiyle özkaynak artışının kârlılıkta belirgin bir iyileşmeye eşlik ettiğini göstermektedir. Cari oran 125,24 (sektör medyanı 2,56) ve borç/özkaynak -%0,04 (sektör medyanı -%0,01) değerleri, negatif net borç (-0,05 milyar TL) ile birlikte şirketin kısa vadeli likidite ve finansal yapı açısından sektöre göre daha güçlü bir konumda olduğunu ortaya koymaktadır.
+Özkaynak %31 artarak 1,41 milyar TL'ye, aktif toplamı %25,7 yükselerek 1,60 milyar TL'ye ulaşmış; bu artışlar, faaliyet nakit akışının %100,1 artışla 0,03 milyar TL'ye çıkmasıyla paralel bir likidite güçlenmesini yansıtmaktadır. Brüt kâr marjı %42,2'ye (sektör medyanı %41,5) ve net kâr marjı %99,8'e (sektör medyanı %7,1) yükselmiş olması, özkaynak kârlılığının %0,6 (sektör medyanı %0,1) seviyesine gelmesiyle özkaynak artışının kârlılıkta belirgin bir iyileşmeye eşlik ettiğini göstermektedir. Cari oran 125,24 (sektör medyanı 2,56) ve net borç/özkaynak -0,04 (sektör medyanı -0,01) değerleri, negatif net borç (-0,05 milyar TL) ile birlikte şirketin kısa vadeli likidite ve finansal yapı açısından sektöre göre daha güçlü bir konumda olduğunu ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

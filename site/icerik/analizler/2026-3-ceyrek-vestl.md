@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, brüt kâr marjının %21,8 seviyesinde kalması sektörel medyanın %14,4'ünden daha yüksek bir kârlılık oranı sağladı; ancak satışların gerilemesi net kâr marjını –%26,3'e sürükleyerek sektör ortalamasının %1,6'sının çok altında bir zarar oluşturdu. Faaliyet kârının –4,74 milyar TL'ye derinleşmesi ve FAVÖK'ün –%203,1 değişimle negatifleşmesi, faaliyet nakit akışının –19,30 milyar TL'ye düşmesiyle paralel bir likidite sıkışması yarattı; bu durum özkaynakların %42,4 azalması ve özkaynak kârlılığının –%24,7'ye gerilemesiyle birleşti. Net borcun %56,7 artması ve borç/özkaynak oranının 4,81'e yükselmesi, cari oranın 0,39'a gerilemesiyle birlikte şirketin kısa vadeli ödeme gücünün sektörel medyanın 1,38'inden çok daha düşük bir seviyeye indi.
+Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, brüt kâr marjının %21,8 seviyesinde kalması sektörel medyanın %14,4'ünden daha yüksek bir kârlılık oranı sağladı; ancak satışların gerilemesi net kâr marjını –%26,3'e sürükleyerek sektör ortalamasının %1,6'sının çok altında bir zarar oluşturdu. Faaliyet kârının –4,74 milyar TL'ye derinleşmesi ve FAVÖK'ün –%203,1 değişimle negatifleşmesi, faaliyet nakit akışının –19,30 milyar TL'ye düşmesiyle paralel bir likidite sıkışması yarattı; bu durum özkaynakların %42,4 azalması ve özkaynak kârlılığının –%24,7'ye gerilemesiyle birleşti. Net borcun %56,7 artması ve net borç/özkaynak oranının 4,81'e yükselmesi, cari oranın 0,39'a gerilemesiyle birlikte şirketin kısa vadeli ödeme gücünün sektörel medyanın 1,38'inden çok daha düşük bir seviyeye indi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

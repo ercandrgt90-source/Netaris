@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,9 artması brüt kârın %13,6 yükselmesine paralel olarak yansıdı; brüt kâr marjının %11,0 seviyesinde sabit kalması net kârın %552,7 artarak 0,05 milyar TL'ye çıkmasını mümkün kıldı. Net kârdaki büyük artış özkaynak kârlılığını %5,2'ye taşıdı ve özkaynakların %59,2 artışıyla birlikte cari oran 1,59'a yükselerek sektör medyanının (1,48) üzerinde konumlandı. Net borcun -0,18 milyar TL'ye gerilemesi borç/özkaynak oranını -0,21'e düşürdü; bu negatif oran, sektör medyanı 0,05'in altında kalırken, faaliyet nakit akışındaki -0,37 milyar TL'lik artış likiditeyi olumsuz etkiledi.
+Hasılatın %16,9 artması brüt kârın %13,6 yükselmesine paralel olarak yansıdı; brüt kâr marjının %11,0 seviyesinde sabit kalması net kârın %552,7 artarak 0,05 milyar TL'ye çıkmasını mümkün kıldı. Net kârdaki büyük artış özkaynak kârlılığını %5,2'ye taşıdı ve özkaynakların %59,2 artışıyla birlikte cari oran 1,59'a yükselerek sektör medyanının (1,48) üzerinde konumlandı. Net borcun -0,18 milyar TL'ye gerilemesi net borç/özkaynak oranını -0,21'e düşürdü; bu negatif oran, sektör medyanı 0,05'in altında kalırken, faaliyet nakit akışındaki -0,37 milyar TL'lik artış likiditeyi olumsuz etkiledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

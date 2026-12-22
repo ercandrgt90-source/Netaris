@@ -1,7 +1,7 @@
 ---
 slug: hrket-2026-2-ceyrek
 baslik: HAREKET PROJE TAŞIMACILIĞI VE YÜK MÜHENDİSLİĞİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın hafif düşmesi (%0,7) ardından brüt kârın %74,7 artması, brüt kâr marjının %21,6 seviyesinde kalması ve faaliyet kârının zararını azaltması (%0,01'den –%0,05'e) net kârın da zararını daraltmasına (%-0,05'den –%0,07'e) yol açtı; bu iyileşme, FAVÖK'ün %14,1 artmasıyla desteklenirken, aktif…
+ozet: Hasılatın hafif düşmesi (%0,7) ardından brüt kârın %74,7 artması, brüt kâr marjının %21,6 seviyesinde kalması ve faaliyet kârının zararını azaltması (%0,01'den –%0,05'e) net kârın da zararını daraltmasına (%-0,05'ten –%0,07'ye) yol açtı; bu iyileşme, FAVÖK'ün %14,1 artmasıyla desteklenirken, aktif…
 sirket: HAREKET PROJE TAŞIMACILIĞI VE YÜK MÜHENDİSLİĞİ A.Ş.
 kod: HRKET
 donem: 2026 2. çeyrek
@@ -18,11 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşmesi (%0,7) ardından brüt kârın %74,7 artması, brüt kâr marjının %21,6 seviyesinde kalması ve faaliyet kârının zararını azaltması (%0,01'den –%0,05'e) net kârın da zararını daraltmasına (%-0,05'den –%0,07'e) yol açtı; bu iyileşme, FAVÖK'ün %14,1 artmasıyla desteklenirken, aktif toplamının %34,7 yükselmesi net borcun %78,5 artmasına ve borç/özkaynak oranının sektör medyanının çok üzerindeki 0,78 seviyesine sürüklenmesine neden oldu.  
-
-Artan özkaynak (%7,0) ve pozitif faaliyet nakit akışı (0,36 milyar TL) yatırım harcamasındaki %70,4 düşüşle birlikte özkaynak kârlılığının sektör medyanının üstüne (%-0,6 vs %-1,5) çıkmasını sağladı; ancak cari oranının %1,21 sektör medyanının altında (1,08) kalması likidite baskısını sürdürdü.  
-
-Dolayısıyla, gelirdeki küçülme ve brüt kâr artışı arasındaki ters ilişki, zararların daralması ve borç/özkaynak oranındaki yükselişle birlikte bilanço büyüklüğünün ve özkaynakların artışıyla dengelenmiştir.
+Hasılatın hafif düşmesi (%0,7) ardından brüt kârın %74,7 artması, brüt kâr marjının %21,6 seviyesinde kalması ve faaliyet kârının zararını azaltması (%0,01'den –%0,05'e) net kârın da zararını daraltmasına (%-0,05'ten –%0,07'ye) yol açtı; bu iyileşme, FAVÖK'ün %14,1 artmasıyla desteklenirken, aktif toplamının %34,7 yükselmesi net borcun %78,5 artmasına ve net borç/özkaynak oranının sektör medyanının çok üzerindeki 0,78 seviyesine sürüklenmesine neden oldu. Artan özkaynak (%7,0) ve pozitif faaliyet nakit akışı (0,36 milyar TL) yatırım harcamasındaki %70,4 düşüşle birlikte özkaynak kârlılığının sektör medyanının üstüne (%-0,6 vs %-1,5) çıkmasını sağladı; ancak cari oranının 1,21 sektör medyanının altında (1,08) kalması likidite baskısını sürdürdü. Dolayısıyla, gelirdeki küçülme ve brüt kâr artışı arasındaki ters ilişki, zararların daralması ve net borç/özkaynak oranındaki yükselişle birlikte bilanço büyüklüğünün ve özkaynakların artışıyla dengelenmiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

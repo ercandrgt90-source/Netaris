@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,1 düşmesi net kârın negatif 0,02 milyar TL'ye kaymasına eşlik ederken, özkaynak ve toplam aktifin sırasıyla %23,1 ve %16,1 artması bilanço büyüklüğünün genişlediğini gösterir; bu büyüme faaliyet nakit akışının 0,08 milyar TL'ye yükselmesiyle desteklenmiştir. Net borçun sabit kalması ve borç/özkaynak oranının sektörel medyanın altında kalması, özkaynak artışının büyük ölçüde sermaye artırımıyla gerçekleştiğini, borçlanma yoluyla değil, gösterir. Net kâr marjı ve özkaynak kârlılığı negatif değerlerde kalırken, sektör medyanları pozitif olduğundan, kârlılık ölçütleri gelir düşüşü ve artan özkaynak arasındaki uyumsuzluktan etkilenmiştir.
+Hasılatın %25,1 düşmesi net kârın negatif 0,02 milyar TL'ye kaymasına eşlik ederken, özkaynak ve toplam aktifin sırasıyla %23,1 ve %16,1 artması bilanço büyüklüğünün genişlediğini gösterir; bu büyüme faaliyet nakit akışının 0,08 milyar TL'ye yükselmesiyle desteklenmiştir. Net borçun sabit kalması ve net borç/özkaynak oranının sektörel medyanın altında kalması, özkaynak artışının büyük ölçüde sermaye artırımıyla gerçekleştiğini, borçlanma yoluyla değil, gösterir. Net kâr marjı ve özkaynak kârlılığı negatif değerlerde kalırken, sektör medyanları pozitif olduğundan, kârlılık ölçütleri gelir düşüşü ve artan özkaynak arasındaki uyumsuzluktan etkilenmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

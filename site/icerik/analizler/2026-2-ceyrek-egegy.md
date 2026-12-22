@@ -1,7 +1,7 @@
 ---
 slug: egegy-2026-2-ceyrek
 baslik: EGEYAPI AVRUPA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %40,4 oranındaki brüt kâr marjı sektör medyanının (%51,4) altında kalmasına rağmen, brüt kârın %1,12 milyar TL'ye yükselmesi net kâr marjının %16,1'e (sektör medyanı %14,3) çıkmasını ve özkaynak kârlılığının %5,6'ya (sektör medyanı %0,4) yükselmesini destekledi; bu artışlar özkaynakların…
+ozet: Hasılatın %40,4 oranındaki brüt kâr marjı sektör medyanının (%62,2) altında kalmasına rağmen, brüt kârın 1,12 milyar TL'ye yükselmesi net kâr marjının %16,1'e (sektör medyanı %14,3) çıkmasını ve özkaynak kârlılığının %5,6'ya (sektör medyanı %0,6) yükselmesini destekledi; bu artışlar özkaynakların…
 sirket: EGEYAPI AVRUPA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: EGEGY
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %40,4 oranındaki brüt kâr marjı sektör medyanının (%51,4) altında kalmasına rağmen, brüt kârın %1,12 milyar TL'ye yükselmesi net kâr marjının %16,1'e (sektör medyanı %14,3) çıkmasını ve özkaynak kârlılığının %5,6'ya (sektör medyanı %0,4) yükselmesini destekledi; bu artışlar özkaynakların 2,67 milyar TL'ye (önceki dönem 1,11 milyar TL) ve net borcun 0,40 milyar TL'ye (önceki dönem -0,23 milyar TL) yükselmesiyle birlikte, borç/özkaynak oranının %0,15'e (sektör medyanı %0,02) çıkmasına yol açtı. Aktif toplamının 7,42 milyar TL'ye (önceki dönem 7,72 milyar TL) hafif düşmesi, cari oranın 1,33 (sektör medyanı 5,25) seviyesinde kalması ve faaliyet nakit akışının -0,20 milyar TL'ye (önceki dönem -0,56 milyar TL) iyileşmesi, artan kârlılık ve özkaynak büyüklüğüyle birlikte likidite baskısının hafiflediğini gösteriyor. Bu veriler, gelir artışı ve kârlılık yükselişiyle özkaynakların genişlemesinin, borçlanma seviyesindeki artış ve cari orandaki düşük seviyeye rağmen, şirketin faaliyet performansını olumlu yönde etkilediğini ortaya koymaktadır.
+Hasılatın %40,4 oranındaki brüt kâr marjı sektör medyanının (%62,2) altında kalmasına rağmen, brüt kârın 1,12 milyar TL'ye yükselmesi net kâr marjının %16,1'e (sektör medyanı %14,3) çıkmasını ve özkaynak kârlılığının %5,6'ya (sektör medyanı %0,6) yükselmesini destekledi; bu artışlar özkaynakların 2,67 milyar TL'ye (önceki dönem 1,11 milyar TL) ve net borcun 0,40 milyar TL'ye (önceki dönem -0,23 milyar TL) yükselmesiyle birlikte, net borç/özkaynak oranının 0,15'e (sektör medyanı 0,00) çıkmasına yol açtı. Aktif toplamının 7,42 milyar TL'ye (önceki dönem 7,72 milyar TL) hafif düşmesi, cari oranın 1,33 (sektör medyanı 7,31) seviyesinde kalması ve faaliyet nakit akışının -0,20 milyar TL'ye (önceki dönem -0,56 milyar TL) iyileşmesi, artan kârlılık ve özkaynak büyüklüğüyle birlikte likidite baskısının hafiflediğini gösteriyor. Bu veriler, gelir artışı ve kârlılık yükselişiyle özkaynakların genişlemesinin, borçlanma seviyesindeki artış ve cari orandaki düşük seviyeye rağmen, şirketin faaliyet performansını olumlu yönde etkilediğini ortaya koymaktadır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

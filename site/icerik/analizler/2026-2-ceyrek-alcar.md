@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 4,37 milyar TL'den 3,79 milyar TL'ye düşmesi brüt kârın 0,87 milyar TL'den 0,73 milyar TL'ye gerilemesine ve brüt kâr marjının %22,5 seviyesinde kalmasına yol açtı; bu marj sektör medyanı %21,2'nin üzerindedir. Faaliyet kârı ve FAVÖK negatiften sırasıyla –0,22 milyar TL ve –0,09 milyar TL'ye gerilemişken, net kâr –0,21 milyar TL'ye iyileşmiş, dolayısıyla net kâr marjı –%6,9'da azalmış ancak hâlâ sektör medyanı %1,2'nin altında kalmaktadır. Aktif toplamı 5,56 milyar TL'den 6,11 milyar TL'ye artarken net borç 1,69 milyar TL'den 1,37 milyar TL'ye düşmüş, borç/özkaynak oranı %0,67'ye gerilemiş; bu oran sektör medyanı %0,17'nin üzerindedir ancak cari oran 1,38 ile medyan 1,34'ün biraz üzerindedir.
+Hasılatın 4,37 milyar TL'den 3,79 milyar TL'ye düşmesi brüt kârın 0,87 milyar TL'den 0,73 milyar TL'ye gerilemesine ve brüt kâr marjının %22,5 seviyesinde kalmasına yol açtı; bu marj sektör medyanı %21,2'nin üzerindedir. Faaliyet kârı ve FAVÖK negatiften sırasıyla –0,22 milyar TL ve –0,09 milyar TL'ye gerilemişken, net kâr –0,21 milyar TL'ye iyileşmiş, dolayısıyla net kâr marjı –%6,9'da azalmış ancak hâlâ sektör medyanı %1,2'nin altında kalmaktadır. Aktif toplamı 5,56 milyar TL'den 6,11 milyar TL'ye artarken net borç 1,69 milyar TL'den 1,37 milyar TL'ye düşmüş, net borç/özkaynak oranı 0,67'ye gerilemiş; bu oran sektör medyanı %0,17'nin üzerindedir ancak cari oran 1,38 ile medyan 1,34'ün biraz üzerindedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

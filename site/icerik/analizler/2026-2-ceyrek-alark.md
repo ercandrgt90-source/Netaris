@@ -1,7 +1,7 @@
 ---
 slug: alark-2026-2-ceyrek
 baslik: ALARKO HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat 3,77 milyar TL'ye yükselirken brüt kâr –0,39 milyar TL'ye iyileşmiş, bu da brüt kâr marjının %0,1'den %0,1'e (sektör medyanının %21,2'si altında) hafif artışını gösteriyor; aynı dönemde faaliyet kârı –1,17 milyar TL'ye, FAVÖK ise –0,41 milyar TL'ye gerileyerek net kâr –0,74 milyar TL'ye…
+ozet: Hasılat 3,77 milyar TL'ye yükselirken brüt kâr –0,39 milyar TL'ye iyileşmiş, bu da brüt kâr marjının %0,1'den %0,1'e (sektör medyanının %21,6'si altında) hafif artışını gösteriyor; aynı dönemde faaliyet kârı –1,17 milyar TL'ye, FAVÖK ise –0,41 milyar TL'ye gerileyerek net kâr –0,74 milyar TL'ye…
 sirket: ALARKO HOLDİNG A.Ş.
 kod: ALARK
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 3,77 milyar TL'ye yükselirken brüt kâr –0,39 milyar TL'ye iyileşmiş, bu da brüt kâr marjının %0,1'den %0,1'e (sektör medyanının %21,2'si altında) hafif artışını gösteriyor; aynı dönemde faaliyet kârı –1,17 milyar TL'ye, FAVÖK ise –0,41 milyar TL'ye gerileyerek net kâr –0,74 milyar TL'ye yükselmiş, bu da net kâr marjının %7,4'e (sektör medyanı %0,3) çıkmasını sağlamış. Özkaynak 88,63 milyar TL'ye, aktif toplamı 137,87 milyar TL'ye artarken net borç 12,38 milyar TL'ye yükselmiş; bu durum borç/özkaynak oranının %0,14 (sektör medyanı %0,11) ve cari oranın 0,89 (sektör medyanı 1,37) seviyelerinde kalmasına yol açmış. Faaliyet nakit akışı –2,72 milyar TL'ye derinleşirken yatırım harcaması 6,47 milyar TL'ye (önceki dönem 5,45 milyar TL) artmış, bu da nakit çıkışının yatırım harcamalarıyla birlikte yükselmesine işaret ediyor.
+Hasılat 3,77 milyar TL'ye yükselirken brüt kâr –0,39 milyar TL'ye iyileşmiş, bu da brüt kâr marjının %0,1'den %0,1'e (sektör medyanının %21,6'si altında) hafif artışını gösteriyor; aynı dönemde faaliyet kârı –1,17 milyar TL'ye, FAVÖK ise –0,41 milyar TL'ye gerileyerek net kâr –0,74 milyar TL'ye yükselmiş, bu da net kâr marjının %7,4'e (sektör medyanı %0,3) çıkmasını sağlamış. Özkaynak 88,63 milyar TL'ye, aktif toplamı 137,87 milyar TL'ye artarken net borç 12,38 milyar TL'ye yükselmiş; bu durum net borç/özkaynak oranının 0,14 (sektör medyanı 0,11) ve cari oranın 0,89 (sektör medyanı 1,38) seviyelerinde kalmasına yol açmış. Faaliyet nakit akışı –2,72 milyar TL'ye derinleşirken yatırım harcaması 6,47 milyar TL'ye (önceki dönem 5,45 milyar TL) artmış, bu da nakit çıkışının yatırım harcamalarıyla birlikte yükselmesine işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

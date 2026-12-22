@@ -1,7 +1,7 @@
 ---
 slug: aygaz-2026-2-ceyrek
 baslik: AYGAZ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın hafif düşmesi (%1,9) ardından brüt kârın artması, brüt kâr marjının %10,7 seviyesinde kalması ve net kârın %14,7'ye yükselmesi, kârlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) sektör medyanlarının üzerinde hareket ettiğini gösteriyor; bu artış özkaynakların %84,08 milyar…
+ozet: Hasılatın hafif düşmesi (%1,9) ardından brüt kârın artması, brüt kâr marjının %10,7 seviyesinde kalması ve net kârın %14,7'ye yükselmesi, kârlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) sektör medyanlarının üzerinde hareket ettiğini gösteriyor; bu artış özkaynakların 84,08 milyar…
 sirket: AYGAZ A.Ş.
 kod: AYGAZ
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşmesi (%1,9) ardından brüt kârın artması, brüt kâr marjının %10,7 seviyesinde kalması ve net kârın %14,7'ye yükselmesi, kârlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) sektör medyanlarının üzerinde hareket ettiğini gösteriyor; bu artış özkaynakların %84,08 milyar TL'ye, aktif toplamının ise %96,72 milyar TL'ye yükselmesiyle desteklenirken, net borcun -%3,94 milyar TL'ye (negatif borç) gerilemesi cari oranı 1,55'e (sektör medyanı 0,90) ve borç/özkaynak oranını -%0,05'e (sektör medyanı 0,12) çekmiştir; aynı zamanda faaliyet nakit akışı negatif (-1,28 milyar TL) ve yatırım harcaması azalarak 0,70 milyar TL'ye düşmüş, bu da nakit çıkışının artan kârlılık ve sermaye yapısındaki iyileşme ile birlikte gerçekleşti.
+Hasılatın hafif düşmesi (%1,9) ardından brüt kârın artması, brüt kâr marjının %10,7 seviyesinde kalması ve net kârın %14,7'ye yükselmesi, kârlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) sektör medyanlarının üzerinde hareket ettiğini gösteriyor; bu artış özkaynakların 84,08 milyar TL'ye, aktif toplamının ise 96,72 milyar TL'ye yükselmesiyle desteklenirken, net borcun -3,94 milyar TL'ye (negatif borç) gerilemesi cari oranı 1,55'e (sektör medyanı 0,92) ve net borç/özkaynak oranını -0,05'e (sektör medyanı 0,07) çekmiştir; aynı zamanda faaliyet nakit akışı negatif (-1,28 milyar TL) ve yatırım harcaması azalarak 0,70 milyar TL'ye düşmüş, bu da nakit çıkışının artan kârlılık ve sermaye yapısındaki iyileşme ile birlikte gerçekleşti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

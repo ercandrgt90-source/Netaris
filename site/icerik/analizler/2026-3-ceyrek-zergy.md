@@ -1,7 +1,7 @@
 ---
 slug: zergy-2026-3-ceyrek
 baslik: ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %753,5 artarken net kâr %13,1 geriledi; bu durum, faaliyet nakit akışının önceki dönemde pozitif %0,16 milyar TL iken bu dönemde –%0,28 milyar TL'ye düşmesiyle paralel bir likidite sıkışması izlenebileceğini gösteriyor.…
+ozet: Hasılat %753,5 artarken net kâr %13,1 geriledi; bu durum, faaliyet nakit akışının önceki dönemde pozitif 0,16 milyar TL iken bu dönemde –0,28 milyar TL'ye düşmesiyle paralel bir likidite sıkışması izlenebileceğini gösteriyor.…
 sirket: ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: ZERGY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %753,5 artarken net kâr %13,1 geriledi; bu durum, faaliyet nakit akışının önceki dönemde pozitif %0,16 milyar TL iken bu dönemde –%0,28 milyar TL'ye düşmesiyle paralel bir likidite sıkışması izlenebileceğini gösteriyor. Özkaynak %255,6 artışla 3,30 milyar TL'ye yükselmiş, aynı zamanda borç/özkaynak oranı 0,85'den 0,43'e gerileyerek özkaynak bazlı finansman ağırlığının arttığını, ancak net kâr marjı %5,5 ve özkaynak kârlılığı %4,2 seviyeleri sektör medyanları (%13,0 ve %0,4) altında kalmaya devam etti. Aktif toplamı %49,5 artarak 10,72 milyar TL'ye ulaşmış, bu büyüme net borcun %79,9 artışıyla birlikte varlıkların finansman yapısında daha yüksek borç payının oluştuğunu yansıtıyor.
+Hasılat %753,5 artarken net kâr %13,1 geriledi; bu durum, faaliyet nakit akışının önceki dönemde pozitif 0,16 milyar TL iken bu dönemde –0,28 milyar TL'ye düşmesiyle paralel bir likidite sıkışması izlenebileceğini gösteriyor. Özkaynak %255,6 artışla 3,30 milyar TL'ye yükselmiş, aynı zamanda net borç/özkaynak oranı 0,85'ten 0,43'e gerileyerek özkaynak bazlı finansman ağırlığının arttığını, ancak net kâr marjı %5,5 ve özkaynak kârlılığı %4,2 seviyeleri sektör medyanları (%13,0 ve %0,4) altında kalmaya devam etti. Aktif toplamı %49,5 artarak 10,72 milyar TL'ye ulaşmış, bu büyüme net borcun %79,9 artışıyla birlikte varlıkların finansman yapısında daha yüksek borç payının oluştuğunu yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

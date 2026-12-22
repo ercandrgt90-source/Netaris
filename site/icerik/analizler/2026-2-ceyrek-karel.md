@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki artışa brüt kârın daha hızlı yükselmesi eşlik etti; faaliyet kârı önceki dönemdeki negatif seviyeden pozitife geçerken net sonuç zararda kaldı ve bu zarar özkaynağın gerilemesiyle birlikte hareket etti. Aktif toplamı büyürken bu büyümenin finansmanı net borcun artışında görünüyor; buna karşılık faaliyet nakit akışı önceki döneme göre düşerken yatırım harcaması sınırlı ölçüde azaldı. Oran tarafında brüt kâr marjı ve cari oran sektör medyanının altında, özkaynak kârlılığı ile borç/özkaynak ise medyanın üzerinde konumlandı.
+Hasılattaki artışa brüt kârın daha hızlı yükselmesi eşlik etti; faaliyet kârı önceki dönemdeki negatif seviyeden pozitife geçerken net sonuç zararda kaldı ve bu zarar özkaynağın gerilemesiyle birlikte hareket etti. Aktif toplamı büyürken bu büyümenin finansmanı net borcun artışında görünüyor; buna karşılık faaliyet nakit akışı önceki döneme göre düşerken yatırım harcaması sınırlı ölçüde azaldı. Oran tarafında brüt kâr marjı ve cari oran sektör medyanının altında, özkaynak kârlılığı ile net borç/özkaynak ise medyanın üzerinde konumlandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

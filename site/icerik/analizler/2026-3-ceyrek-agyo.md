@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %19,6 artarken net kâr hâlâ negatif kalmış; bu durum, artan gelirlerin maliyet ve gider artışlarıyla dengelenmediğini gösteriyor. Özkaynak ve aktif toplamı sırasıyla %25,6 ve %32,3 yükselmiş, bu da sermaye artırımı ve varlık alımlarıyla bilanço büyüklüğünün genişlediğini, ancak aynı anda faaliyet nakit akışının %26,0 düşmesiyle likidite akışının gerilediğini işaret ediyor. Net borç aynı seviyede kalırken borç/özkaynak oranı sektör medyanıyla eşleşiyor, bu da özkaynak artışının borç yapısını orantılı olarak koruduğunu, fakat negatif net kâr marjı ve özkaynak kârlılığı sektör ortalamalarının çok altında kaldığını ortaya koyuyor.
+Hasılat %19,6 artarken net kâr hâlâ negatif kalmış; bu durum, artan gelirlerin maliyet ve gider artışlarıyla dengelenmediğini gösteriyor. Özkaynak ve aktif toplamı sırasıyla %25,6 ve %32,3 yükselmiş, bu da sermaye artırımı ve varlık alımlarıyla bilanço büyüklüğünün genişlediğini, ancak aynı anda faaliyet nakit akışının %26,0 düşmesiyle likidite akışının gerilediğini işaret ediyor. Net borç aynı seviyede kalırken net borç/özkaynak oranı sektör medyanıyla eşleşiyor, bu da özkaynak artışının borç yapısını orantılı olarak koruduğunu, fakat negatif net kâr marjı ve özkaynak kârlılığı sektör ortalamalarının çok altında kaldığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

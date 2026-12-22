@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre artış gösterirken, net kâr önceki döneme göre azaldı; bu durum, gelir artışının maliyet ve vergi kalemlerinde daha yüksek artışa yol açmasıyla ilişkilendirilebilir. Özkaynak ve aktif toplamı artış gösterdiği için cari oran yükselmiş, borç/özkaynak oranı ise hafif düşmüş; bu da özkaynak artışının bilanço yapısını güçlendirdiğini gösterir. Brüt kâr marjı sektör medyanının üzerinde kalırken net kâr marjı da negatif medyanın üstünde, ancak önceki döneme göre düşmüş; bu, kârlılık oranlarının gelir artışına paralel olarak iyileşmediğini yansıtıyor.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre artış gösterirken, net kâr önceki döneme göre azaldı; bu durum, gelir artışının maliyet ve vergi kalemlerinde daha yüksek artışa yol açmasıyla ilişkilendirilebilir. Özkaynak ve aktif toplamı artış gösterdiği için cari oran yükselmiş, net borç/özkaynak oranı ise hafif düşmüş; bu da özkaynak artışının bilanço yapısını güçlendirdiğini gösterir. Brüt kâr marjı sektör medyanının üzerinde kalırken net kâr marjı da negatif medyanın üstünde, ancak önceki döneme göre düşmüş; bu, kârlılık oranlarının gelir artışına paralel olarak iyileşmediğini yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

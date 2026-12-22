@@ -1,7 +1,7 @@
 ---
 slug: euren-2026-2-ceyrek
 baslik: EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat artarken brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü azalarak brüt kâr marjının %9,5 seviyesine düşmesi, satışların maliyet artışıyla birlikte kârlılığı erittiğini gösteriyor; aynı zamanda faaliyet nakit akışının pozitif (+%0,19 milyar) olması, önceki dönemdeki negatif akıştan dönüşü ve…
+ozet: Hasılat artarken brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü azalarak brüt kâr marjının %9,5 seviyesine düşmesi, satışların maliyet artışıyla birlikte kârlılığı erittiğini gösteriyor; aynı zamanda faaliyet nakit akışının pozitif (+0,19 milyar) olması, önceki dönemdeki negatif akıştan dönüşü ve…
 sirket: EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş.
 kod: EUREN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü azalarak brüt kâr marjının %9,5 seviyesine düşmesi, satışların maliyet artışıyla birlikte kârlılığı erittiğini gösteriyor; aynı zamanda faaliyet nakit akışının pozitif (+%0,19 milyar) olması, önceki dönemdeki negatif akıştan dönüşü ve yatırım harcamasının (%0,04 milyar) büyük ölçüde azalması, sermaye harcamalarındaki kısıtlamanın nakit akışını desteklediğini işaret ediyor. Özkaynakların %12,20 milyar'a yükselmesi ve aktif toplamının %16,64 milyar'a çıkması, net borcun sadece %1,14 milyar kalmasıyla birlikte borç/özkaynak oranının %0,09'a düşmesi, likiditeyi güçlendirerek cari oranının %1,64 (sektör medyanı %1,32) üzerinde kalmasını sağladı. Net kâr marjı (%1,7) ve özkaynak kârlılığı (%0,3) sektör medyanlarıyla eşdeğer seviyelerde kalırken, kârlılık düşüşünün likidite ve sermaye yapısındaki iyileşmelerle dengelendiği görülüyor.
+Hasılat artarken brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü azalarak brüt kâr marjının %9,5 seviyesine düşmesi, satışların maliyet artışıyla birlikte kârlılığı erittiğini gösteriyor; aynı zamanda faaliyet nakit akışının pozitif (+0,19 milyar) olması, önceki dönemdeki negatif akıştan dönüşü ve yatırım harcamasının (0,04 milyar) büyük ölçüde azalması, sermaye harcamalarındaki kısıtlamanın nakit akışını desteklediğini işaret ediyor. Özkaynakların 12,20 milyar'a yükselmesi ve aktif toplamının 16,64 milyar'a çıkması, net borcun sadece 1,14 milyar kalmasıyla birlikte net borç/özkaynak oranının 0,09'a düşmesi, likiditeyi güçlendirerek cari oranının 1,64 (sektör medyanı 1,32) üzerinde kalmasını sağladı. Net kâr marjı (%1,7) ve özkaynak kârlılığı (%0,3) sektör medyanlarıyla eşdeğer seviyelerde kalırken, kârlılık düşüşünün likidite ve sermaye yapısındaki iyileşmelerle dengelendiği görülüyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

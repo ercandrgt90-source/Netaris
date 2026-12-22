@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,02 milyar TL'ye gerilediği halde net kâr –0,00 milyar TL olduğu için net kâr marjı %79,7'ye yükselmiş; bu, kâr marjının hasılatın çok düşük seviyesinden etkilenmesinden kaynaklanıyor. Özkaynak 0,50 milyar TL'ye (önceki dönem 0,40 milyar TL) ve aktif toplamı 0,76 milyar TL'ye (önceki dönem 0,50 milyar TL) artarken net borç –0,12 milyar TL (önceki dönem –0,10 milyar TL) daha da azalmış, bu da cari oranı 5,69'a (sektör medyanı 1,36) ve borç/özkaynak oranını –0,24'e (sektör medyanı 0,25) yükseltmiştir. Brüt kâr –0,01 milyar TL (brüt kâr marjı –%44,3) sabit kalırken faaliyet kârı –0,01 milyar TL'ye (önceki dönem –0,03 milyar TL) iyileşmiş, bu da FAVÖK'ün 0,00 milyar TL'ye (önceki dönem –0,01 milyar TL) çıkmasını sağlamıştır.
+Hasılat 0,02 milyar TL'ye gerilediği halde net kâr –0,00 milyar TL olduğu için net kâr marjı %79,7'ye yükselmiş; bu, kâr marjının hasılatın çok düşük seviyesinden etkilenmesinden kaynaklanıyor. Özkaynak 0,50 milyar TL'ye (önceki dönem 0,40 milyar TL) ve aktif toplamı 0,76 milyar TL'ye (önceki dönem 0,50 milyar TL) artarken net borç –0,12 milyar TL (önceki dönem –0,10 milyar TL) daha da azalmış, bu da cari oranı 5,69'a (sektör medyanı 1,56) ve net borç/özkaynak oranını –0,24'e (sektör medyanı 0,26) yükseltmiştir. Brüt kâr –0,01 milyar TL (brüt kâr marjı –%44,3) sabit kalırken faaliyet kârı –0,01 milyar TL'ye (önceki dönem –0,03 milyar TL) iyileşmiş, bu da FAVÖK'ün 0,00 milyar TL'ye (önceki dönem –0,01 milyar TL) çıkmasını sağlamıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: astor-2026-3-ceyrek
 baslik: ASTOR ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %76,8 artması brüt kârın %94,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %42,0 olması sektör medyanının %14,2'sinden çok daha yüksek olduğu için brüt kâr artışı, satış gelirindeki artıştan daha hızlı gerçekleşti.…
+ozet: Hasılatın %76,8 artması brüt kârın %94,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %42,0 olması sektör medyanının %23,0'sinden çok daha yüksek olduğu için brüt kâr artışı, satış gelirindeki artıştan daha hızlı gerçekleşti.…
 sirket: ASTOR ENERJİ A.Ş.
 kod: ASTOR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %76,8 artması brüt kârın %94,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %42,0 olması sektör medyanının %14,2'sinden çok daha yüksek olduğu için brüt kâr artışı, satış gelirindeki artıştan daha hızlı gerçekleşti. Brüt kâr ve faaliyet kârındaki artışlar (sırasıyla %94,7 ve %85,7) net kârda –%215,7'lik bir düşüşle sonuçlandı; bu, yatırım harcamasının %21 401,8 artması ve faaliyet nakit akışının negatif kalmasıyla birlikte, kâr dağılımının büyük ölçüde sermaye harcamalarına yönelmesinden kaynaklandı. Özkaynakların %39,5 artması ve aktif toplamının %71,8 yükselmesi, net borcun 0,10 milyar TL'ye gerilemesiyle birlikte cari oranı %1,51'e (sektör medyanı 1,39) ve borç/özkaynak oranını 0,00'a (sektör medyanı 0,09) çekerek likidite ve finansal yapıdaki iyileşmeyi gösterdi.
+Hasılatın %76,8 artması brüt kârın %94,7 yükselmesine paralel olarak yansıdı; brüt kâr marjının %42,0 olması sektör medyanının %23,0'sinden çok daha yüksek olduğu için brüt kâr artışı, satış gelirindeki artıştan daha hızlı gerçekleşti. Brüt kâr ve faaliyet kârındaki artışlar (sırasıyla %94,7 ve %85,7) net kârda –%215,7'lik bir düşüşle sonuçlandı; bu, yatırım harcamasının %21 401,8 artması ve faaliyet nakit akışının negatif kalmasıyla birlikte, kâr dağılımının büyük ölçüde sermaye harcamalarına yönelmesinden kaynaklandı. Özkaynakların %39,5 artması ve aktif toplamının %71,8 yükselmesi, net borcun 0,10 milyar TL'ye gerilemesiyle birlikte cari oranı 1,51'e (sektör medyanı 1,39) ve net borç/özkaynak oranını 0,00'a (sektör medyanı 0,16) çekerek likidite ve finansal yapıdaki iyileşmeyi gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

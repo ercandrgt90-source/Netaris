@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %51,0 artmasıyla birlikte faaliyet kârı %52,0, FAVÖK %52,6 ve net kâr %54,3 yükselerek kârlılık kalemlerinin de gelire paralel bir seyir izlediği görülüyor; net kâr marjı %63,6 seviyesinde sektör medyanı %20,5'in çok üzerinde seyrediyor. Aktif toplamı %110,4 artarak 60,18 milyar TL'ye ulaşırken net borç da %118,4 artarak 49,71 milyar TL'ye yükselmiş, bu da varlık büyümesinin borçlanma artışıyla birlikte gerçekleştiğini gösteriyor. Özkaynak %62,3 artışla 7,72 milyar TL'ye çıkmış, özkaynak kârlılığı %12,4 olarak sektör medyanı %8,0'in üzerinde kalırken borç/özkaynak oranı 6,44 ile sektör medyanı -0,44'ten farklı bir finansman yapısını yansıtıyor.
+Hasılatın %51,0 artmasıyla birlikte faaliyet kârı %52,0, FAVÖK %52,6 ve net kâr %54,3 yükselerek kârlılık kalemlerinin de gelire paralel bir seyir izlediği görülüyor; net kâr marjı %63,6 seviyesinde sektör medyanı %20,5'in çok üzerinde seyrediyor. Aktif toplamı %110,4 artarak 60,18 milyar TL'ye ulaşırken net borç da %118,4 artarak 49,71 milyar TL'ye yükselmiş, bu da varlık büyümesinin borçlanma artışıyla birlikte gerçekleştiğini gösteriyor. Özkaynak %62,3 artışla 7,72 milyar TL'ye çıkmış, özkaynak kârlılığı %12,4 olarak sektör medyanı %8,0'in üzerinde kalırken net borç/özkaynak oranı 6,44 ile sektör medyanı -0,44'ten farklı bir finansman yapısını yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

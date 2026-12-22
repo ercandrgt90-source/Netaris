@@ -1,7 +1,7 @@
 ---
 slug: aztek-2026-3-ceyrek
 baslik: AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %40,0 artarken brüt kâr %0,3 düşmüş, bu durum brüt kâr marjının %9,4 seviyesinde sektör medyanı %12,8'in altında kalmasına yol açtı; faaliyet kârı ve FAVÖK ise sırasıyla %11,1 ve %8,0 artarak net kârın –%7,0 olmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı –%10,7) iyileşmesinin…
+ozet: Hasılat %40,0 artarken brüt kâr %0,3 düşmüş, bu durum brüt kâr marjının %9,4 seviyesinde sektör medyanı %13,4'in altında kalmasına yol açtı; faaliyet kârı ve FAVÖK ise sırasıyla %11,1 ve %8,0 artarak net kârın –%7,0 olmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı –%10,7) iyileşmesinin…
 sirket: AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş.
 kod: AZTEK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %40,0 artarken brüt kâr %0,3 düşmüş, bu durum brüt kâr marjının %9,4 seviyesinde sektör medyanı %12,8'in altında kalmasına yol açtı; faaliyet kârı ve FAVÖK ise sırasıyla %11,1 ve %8,0 artarak net kârın –%7,0 olmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı –%10,7) iyileşmesinin sınırlı kalmasına neden oldu. Özkaynak %16,0 azalıp 1,80 milyar TL'ye gerilemiş, aynı dönemde net borç %6,6 düşerek 1,56 milyar TL olmuş; bu azalma borç/özkaynak oranını sektör medyanı 0,01'e kıyasla yüksek 0,87 seviyesinde tutarken cari oran 1,47 ile sektör medyanı 1,27'nin üzerinde seyrediyor. Aktif toplamı %1,7 artışla 5,12 milyar TL'ye ulaşırken faaliyet nakit akışı %15,8 düşmüş, yatırım harcaması ise %99,0 azalarak sıfıra inmiş; bu durum likidite akışının kısıtlı kalmasına ve özkaynak erozyonunun devam etmesine işaret ediyor.
+Hasılat %40,0 artarken brüt kâr %0,3 düşmüş, bu durum brüt kâr marjının %9,4 seviyesinde sektör medyanı %13,4'in altında kalmasına yol açtı; faaliyet kârı ve FAVÖK ise sırasıyla %11,1 ve %8,0 artarak net kârın –%7,0 olmasına rağmen kârlılık göstergelerinin (özkaynak kârlılığı –%10,7) iyileşmesinin sınırlı kalmasına neden oldu. Özkaynak %16,0 azalıp 1,80 milyar TL'ye gerilemiş, aynı dönemde net borç %6,6 düşerek 1,56 milyar TL olmuş; bu azalma net borç/özkaynak oranını sektör medyanı 0,02'ye kıyasla yüksek 0,87 seviyesinde tutarken cari oran 1,47 ile sektör medyanı 1,31'nin üzerinde seyrediyor. Aktif toplamı %1,7 artışla 5,12 milyar TL'ye ulaşırken faaliyet nakit akışı %15,8 düşmüş, yatırım harcaması ise %99,0 azalarak sıfıra inmiş; bu durum likidite akışının kısıtlı kalmasına ve özkaynak erozyonunun devam etmesine işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

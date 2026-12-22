@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,22 milyar TL'ye geçmesine eşlik ederken, faaliyet nakit akışının %222,5 artması bu kâr dönüşümünün likiditeye yansıdığını gösterir; aynı zamanda net borcun –2,58 milyar TL olması özkaynakla (17,73 milyar TL) karşılaştırıldığında borç/özkaynak oranının –0,15 olması, sektördeki %0,02 medyanının çok altında kalmasına yol açar. Net kâr marjının %76,8 seviyesinde olması, sektördeki %32,8 medyanının iki katından fazla olup, özkaynak kârlılığının %1,2 ile medyan %1,0'ı hafifçe aşması, kârlılık artışının özkaynak verimliliğine de yansıdığını gösterir. Aktif toplamının 21,77 milyar TL olması, özkaynakla (17,73 milyar TL) ve negatif net borçla (–2,58 milyar TL) birlikte şirketin varlık yapısının yüksek özkaynak oranlı ve düşük borçlu bir profil sergilediğini ortaya koyar.
+Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,22 milyar TL'ye geçmesine eşlik ederken, faaliyet nakit akışının %222,5 artması bu kâr dönüşümünün likiditeye yansıdığını gösterir; aynı zamanda net borcun –2,58 milyar TL olması özkaynakla (17,73 milyar TL) karşılaştırıldığında net borç/özkaynak oranının –0,15 olması, sektördeki 0,02 medyanının çok altında kalmasına yol açar. Net kâr marjının %76,8 seviyesinde olması, sektördeki %32,8 medyanının iki katından fazla olup, özkaynak kârlılığının %1,2 ile medyan %1,0'ı hafifçe aşması, kârlılık artışının özkaynak verimliliğine de yansıdığını gösterir. Aktif toplamının 21,77 milyar TL olması, özkaynakla (17,73 milyar TL) ve negatif net borçla (–2,58 milyar TL) birlikte şirketin varlık yapısının yüksek özkaynak oranlı ve düşük borçlu bir profil sergilediğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

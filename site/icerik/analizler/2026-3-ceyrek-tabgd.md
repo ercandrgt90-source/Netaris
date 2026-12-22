@@ -1,7 +1,7 @@
 ---
 slug: tabgd-2026-3-ceyrek
 baslik: TAB GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,9 artması brüt kârda %2,0 yükselişi tetiklerken, brüt kâr marjının %16,5 seviyesinde sektör medyanının %29,0 altında kalması faaliyet kârının %5,1 düşmesine ve net kârın %48,6 gerilemesine zemin hazırlamış; aynı anda özkaynak ve aktif toplamının %34,9-%34,5 artışı bilanço büyüklüğünü…
+ozet: Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye dönmesi, faaliyet nakit akışındaki %17,6 artış ve yatırım harcamasındaki %27,4 düşüşle birlikte likiditeyi desteklemiş.…
 sirket: TAB GIDA SANAYİ VE TİCARET A.Ş.
 kod: TABGD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,9 artması brüt kârda %2,0 yükselişi tetiklerken, brüt kâr marjının %16,5 seviyesinde sektör medyanının %29,0 altında kalması faaliyet kârının %5,1 düşmesine ve net kârın %48,6 gerilemesine zemin hazırlamış; aynı anda özkaynak ve aktif toplamının %34,9-%34,5 artışı bilanço büyüklüğünü artırarak cari oranı %1,57'ye (sektör medyanı 1,13) yükseltmiş. Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye dönmesi, faaliyet nakit akışındaki %17,6 artış ve yatırım harcamasındaki %27,4 düşüşle birlikte likiditeyi desteklemiş. Borç/özkaynak oranının %0,09'da sabit kalması, özkaynak kârlılığı ve net kâr marjının sektör medyanlarıyla aynı seviyede olmasıyla birlikte kârlılık ve finansal risk arasında denge sağlandığını gösteriyor.
+Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye dönmesi, faaliyet nakit akışındaki %17,6 artış ve yatırım harcamasındaki %27,4 düşüşle birlikte likiditeyi desteklemiş. Net borç/özkaynak oranının 0,09'da sabit kalması, özkaynak kârlılığı ve net kâr marjının sektör medyanlarıyla aynı seviyede olmasıyla birlikte kârlılık ve finansal risk arasında denge sağlandığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

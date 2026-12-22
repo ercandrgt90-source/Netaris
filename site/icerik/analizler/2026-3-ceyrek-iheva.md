@@ -1,7 +1,7 @@
 ---
 slug: iheva-2026-3-ceyrek
 baslik: İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak borç/özkaynak oranını sektör medyanının %0,19'undan %0,28'e çıkardı.…
+ozet: Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e…
 sirket: İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş.
 kod: IHEVA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak borç/özkaynak oranını sektör medyanının %0,19'undan %0,28'e çıkardı. Faaliyet nakit akışı %1453,8 artış gösterse de faaliyet kârı negatif kalmış ve net kâr -%14,8 seviyesinde gerçekleşti.
+Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e çıkardı. Faaliyet nakit akışı %1453,8 artış gösterse de faaliyet kârı negatif kalmış ve net kâr -%14,8 seviyesinde gerçekleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

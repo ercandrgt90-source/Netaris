@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %64,3 düşmesi brüt kârın hâlâ %43,6 gibi sektör ortalamasının çok üzerinde bir marjda kalmasına yol açtı; bu yüksek marj, faaliyet ve net kârların negatif seyretmesine rağmen kâr marjının düşmemesini sağladı. Özkaynak ve aktif toplamının %143,1 ve %109,2 artması, özkaynak/kârlılık oranının negatif kalmasına rağmen cari oranın %3,33'e (sektör medyanı 1,28) yükselmesine ve borç/özkaynak oranının %0,05 (sektör medyanı 0,19) düşük seviyede kalmasına imkan verdi. Faaliyet nakit akışının iyileşmesi (-%0,04'den -%0,14'e) ve net borcun %43,1 artması, artan likiditeyi (cari oran) desteklerken aynı zamanda özkaynak artışının borçlanma ihtiyacını sınırladığını gösteriyor.
+Hasılatın %64,3 düşmesi brüt kârın hâlâ %43,6 gibi sektör ortalamasının çok üzerinde bir marjda kalmasına yol açtı; bu yüksek marj, faaliyet ve net kârların negatif seyretmesine rağmen kâr marjının düşmemesini sağladı. Özkaynak ve aktif toplamının %143,1 ve %109,2 artması, özkaynak/kârlılık oranının negatif kalmasına rağmen cari oranın 3,33'e (sektör medyanı 1,28) yükselmesine ve net borç/özkaynak oranının 0,05 (sektör medyanı 0,19) düşük seviyede kalmasına imkan verdi. Faaliyet nakit akışının iyileşmesi (-%0,04'ten -%0,14'e) ve net borcun %43,1 artması, artan likiditeyi (cari oran) desteklerken aynı zamanda özkaynak artışının borçlanma ihtiyacını sınırladığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

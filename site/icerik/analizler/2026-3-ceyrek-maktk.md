@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak faaliyet kârı %36,5 düşerek net kârın negatif %2,2'ye kaymasına neden olmuştur; bu düşüş özkaynakların %29,4 artmasına rağmen özkaynak kârlılığının -%0,3 kalmasına yansımıştır. Aktif toplamının %25,5 büyümesi ve cari oranın 4,14'ye yükselmesi, net borcun %112,8 artışıyla birlikte borç/özkaynak oranının sektör medyanının altında %0,09 seviyesinde kalmasını sağlamıştır. Yatırım harcamasındaki %700,8 artış, faaliyet nakit akışının -%0,15 milyar TL'ye derinleşmesiyle birlikte şirketin likidite yapısının genişlemesine rağmen kârlılık baskısını artırmıştır.
+Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak faaliyet kârı %36,5 düşerek net kârın negatif %2,2'ye kaymasına neden olmuştur; bu düşüş özkaynakların %29,4 artmasına rağmen özkaynak kârlılığının -%0,3 kalmasına yansımıştır. Aktif toplamının %25,5 büyümesi ve cari oranın 4,14'e yükselmesi, net borcun %112,8 artışıyla birlikte net borç/özkaynak oranının sektör medyanının altında 0,09 seviyesinde kalmasını sağlamıştır. Yatırım harcamasındaki %700,8 artış, faaliyet nakit akışının -0,15 milyar TL'ye derinleşmesiyle birlikte şirketin likidite yapısının genişlemesine rağmen kârlılık baskısını artırmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

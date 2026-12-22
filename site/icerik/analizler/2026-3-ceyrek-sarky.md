@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %63,6 artarken brüt kâr %70,0 düşmüş, bu durum brüt kâr marjının %0,8'e gerilemesine yol açmış; aynı zamanda faaliyet kârı ve FAVÖK de sırasıyla %99,9 ve %82,2 azalarak kârlılıkta büyük gerileme yaratmış. Özkaynak %26,0 yükselmiş ve özkaynak kârlılığı %2,1'e (sektör medyanı %0,6) çıkmışken, aktif toplamı %58,6 artarak net borç %52,8 yükselmiş, bu da borç/özkaynak oranının %0,78'e (sektör medyanı 0,12) çıkmasına neden olmuş. Cari oran 1,35 (sektör medyanı 1,39) seviyesinde kalırken, net kâr %4,4 artarak net kâr marjını %1,0 (sektör medyanı %1,9) tutmuştur.
+Hasılat %63,6 artarken brüt kâr %70,0 düşmüş, bu durum brüt kâr marjının %0,8'e gerilemesine yol açmış; aynı zamanda faaliyet kârı ve FAVÖK de sırasıyla %99,9 ve %82,2 azalarak kârlılıkta büyük gerileme yaratmış. Özkaynak %26,0 yükselmiş ve özkaynak kârlılığı %2,1'e (sektör medyanı %0,6) çıkmışken, aktif toplamı %58,6 artarak net borç %52,8 yükselmiş, bu da net borç/özkaynak oranının 0,78'e (sektör medyanı 0,12) çıkmasına neden olmuş. Cari oran 1,35 (sektör medyanı 1,39) seviyesinde kalırken, net kâr %4,4 artarak net kâr marjını %1,0 (sektör medyanı %1,9) tutmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: idgyo-2026-3-ceyrek
 baslik: İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve borç/özkaynak oranı 2,18'e (önceki…
+ozet: Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve net borç/özkaynak oranı 2,18'e…
 sirket: İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: IDGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve borç/özkaynak oranı 2,18'e (önceki 0,60) yükselmiştir. Brüt kâr marjı %100,0 ve net kâr marjı %269,0 seviyelerine (önceki dönemlerde negatif) ulaşmış, bu yüksek kârlılık oranları özkaynak kârlılığının %1,4'e (önceki -%6,4) çıkmasıyla paralel bir artış göstermektedir; sektör medyanı sırasıyla %54,1 ve %15,5 iken bu değerler çok üzerindedir. Faaliyet nakit akışı -0,02 milyar TL (önceki -0,05 milyar TL) olarak iyileşmiş, ancak yatırım harcaması sıfır olduğu için nakit çıkışı artıran yeni borçlanma net borç artışını tetiklemiştir.
+Özkaynak 0,22 milyar TL'ye düşerken aktif toplamı 0,86 milyar TL'ye yükselmiş, bu durum net borcun 0,48 milyar TL'ye (önceki 0,18 milyar TL) artmasıyla birlikte özkaynak/aktif oranının gerilemesine yol açmıştır; sonuçta cari oran 0,16'ya (önceki 0,64) düşmüş ve net borç/özkaynak oranı 2,18'e (önceki 0,60) yükselmiştir. Brüt kâr marjı %100,0 ve net kâr marjı %269,0 seviyelerine (önceki dönemlerde negatif) ulaşmış, bu yüksek kârlılık oranları özkaynak kârlılığının %1,4'e (önceki -%6,4) çıkmasıyla paralel bir artış göstermektedir; sektör medyanı sırasıyla %54,1 ve %15,5 iken bu değerler çok üzerindedir. Faaliyet nakit akışı -0,02 milyar TL (önceki -0,05 milyar TL) olarak iyileşmiş, ancak yatırım harcaması sıfır olduğu için nakit çıkışı artıran yeni borçlanma net borç artışını tetiklemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

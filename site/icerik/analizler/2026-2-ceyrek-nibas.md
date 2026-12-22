@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kârda önceki döneme göre büyük düşüşler görülmüş; bu, artan satışların maliyet ve gider artışlarıyla birlikte kârlılığı olumsuz etkilemesinden kaynaklanıyor. Özkaynak ve aktif toplamı ciddi şekilde azalmış, ancak net borç negatif (nakit fazlası) hâline gelmiş; bu durum, özkaynak erozyonunun nakit pozisyonunu geçici olarak dengelediğini gösteriyor. Cari oranın %9,09'a yükselmesi, düşük borç/özkaynak oranı (-%0,12) ile birlikte, likidite sıkıntısının kârlılık kayıplarına rağmen hâlâ güçlü olduğunu ortaya koyuyor.
+Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kârda önceki döneme göre büyük düşüşler görülmüş; bu, artan satışların maliyet ve gider artışlarıyla birlikte kârlılığı olumsuz etkilemesinden kaynaklanıyor. Özkaynak ve aktif toplamı ciddi şekilde azalmış, ancak net borç negatif (nakit fazlası) hâline gelmiş; bu durum, özkaynak erozyonunun nakit pozisyonunu geçici olarak dengelediğini gösteriyor. Cari oranın 9,09'a yükselmesi, düşük net borç/özkaynak oranı (-0,12) ile birlikte, likidite sıkıntısının kârlılık kayıplarına rağmen hâlâ güçlü olduğunu ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

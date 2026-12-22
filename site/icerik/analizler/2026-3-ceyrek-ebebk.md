@@ -1,7 +1,7 @@
 ---
 slug: ebebk-2026-3-ceyrek
 baslik: EBEBEK MAĞAZACILIK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %29,0) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı.…
+ozet: Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %14,4) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı.…
 sirket: EBEBEK MAĞAZACILIK A.Ş.
 kod: EBEBK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %29,0) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı. Özkaynakların %40,8 artması aktif toplamının %52,1 yükselmesiyle birlikte, net borcun -%176,5 değişerek negatif (nakit pozisyonu) hâle gelmesi, cari oranı sektör medyanı 1,13 ile aynı seviyede tutarken borç/özkaynak oranını -%0,08 (sektör medyanı 0,09) altında bırakmasını mümkün kıldı. Faaliyet nakit akışı neredeyse sabit kalırken (%1,7 artış) yatırım harcamasının %41,2 artması, büyüme odaklı sermaye harcamalarının kârlılık üzerindeki olumlu etkisini destekledi.
+Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %14,4) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı. Özkaynakların %40,8 artması aktif toplamının %52,1 yükselmesiyle birlikte, net borcun -%176,5 değişerek negatif (nakit pozisyonu) hâle gelmesi, cari oranı sektör medyanı 1,13 ile aynı seviyede tutarken net borç/özkaynak oranını -0,08 (sektör medyanı 0,12) altında bırakmasını mümkün kıldı. Faaliyet nakit akışı neredeyse sabit kalırken (%1,7 artış) yatırım harcamasının %41,2 artması, büyüme odaklı sermaye harcamalarının kârlılık üzerindeki olumlu etkisini destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

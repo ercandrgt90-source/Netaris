@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat gerilerken net kâr daha sert düştü; buna karşılık özkaynak ve aktif toplamı büyüdüğünden, özkaynaktaki artışın kaynağı dönem kârının dışında kalıyor ve aktifteki büyümenin özkaynak artışını aşan kısmı yükümlülük tarafına işaret ediyor. Faaliyet nakit akışındaki azalma, net borcun eksi bölgede kalmakla birlikte sıfıra yaklaşmasıyla aynı yönde hareket etti; yani net nakit tamponu daraldı. Net kâr marjı sektör medyanının üzerinde, özkaynak kârlılığı medyana yakın, borç/özkaynak ise medyanın altında ve negatif konumda.
+Hasılat gerilerken net kâr daha sert düştü; buna karşılık özkaynak ve aktif toplamı büyüdüğünden, özkaynaktaki artışın kaynağı dönem kârının dışında kalıyor ve aktifteki büyümenin özkaynak artışını aşan kısmı yükümlülük tarafına işaret ediyor. Faaliyet nakit akışındaki azalma, net borcun eksi bölgede kalmakla birlikte sıfıra yaklaşmasıyla aynı yönde hareket etti; yani net nakit tamponu daraldı. Net kâr marjı sektör medyanının üzerinde, özkaynak kârlılığı medyana yakın, net borç/özkaynak ise medyanın altında ve negatif konumda.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

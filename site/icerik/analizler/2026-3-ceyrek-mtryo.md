@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın negatifleşmesiyle birlikte brüt kâr, faaliyet kârı ve FAVÖK de aynı dönemde negatif değerlere kaymış; bu düşüş net kârın da -0,14 milyar TL'ye gerilemesine yol açmış. Özkaynak ve aktif toplamı %8,8 ve %9,7 azalarak küçülürken, faaliyet nakit akışının %921,6 artması şirketin likiditesini artırmış ve bu durum cari oranın 395,88 gibi sektör medyanının çok üzerindeki seviyeye çıkmasını sağlamış. Borç/özkaynak oranının -1,00 olması, net borcun özkaynaklara göre negatif (yani net nakit pozisyonunun) olmasıyla özkaynak kârlılığının -%32,7 gibi negatif bir seviyeye düşmesine paralel bir ilişki göstermektedir.
+Hasılatın negatifleşmesiyle birlikte brüt kâr, faaliyet kârı ve FAVÖK de aynı dönemde negatif değerlere kaymış; bu düşüş net kârın da -0,14 milyar TL'ye gerilemesine yol açmış. Özkaynak ve aktif toplamı %8,8 ve %9,7 azalarak küçülürken, faaliyet nakit akışının %921,6 artması şirketin likiditesini artırmış ve bu durum cari oranın 395,88 gibi sektör medyanının çok üzerindeki seviyeye çıkmasını sağlamış. Net borç/özkaynak oranının -1,00 olması, net borcun özkaynaklara göre negatif (yani net nakit pozisyonunun) olmasıyla özkaynak kârlılığının -%32,7 gibi negatif bir seviyeye düşmesine paralel bir ilişki göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

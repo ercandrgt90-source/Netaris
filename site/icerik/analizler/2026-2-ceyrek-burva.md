@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %273,8 artması, aktif toplamının %110,1 yükselmesiyle paralel bir büyüme sağlarken, brüt kâr marjının %5,8 seviyesinde kalması ve net kâr marjının –%2,2'ye düşmesi, artan satışların kârlılıkta yeterli dönüşüm sağlamadığını gösteriyor; bu durum, faaliyet kârı ve FAVÖK'teki –0,01 milyar TL'ye yükselme ve net kârın sıfıra çıkmasıyla da tutarlıdır. Özkaynakların %1,8 azalarak 0,09 milyar TL'ye gerilemesi, aynı dönemde net borcun 0,03 milyar TL'ye çıkmasıyla birlikte borç/özkaynak oranının %0,30'a yükselmesine ve cari oranın sektör medyanı 1,32'ye kıyasla 1,31'e gerilemesine yol açtı. Özkaynak kârlılığı –%2,0 olarak sektör medyanının %0,3'ünden düşük kalması, artan aktif büyüklüğünün ve düşük kâr marjlarının birleşiminden kaynaklanan bir ilişkiyi yansıtıyor.
+Hasılatın %273,8 artması, aktif toplamının %110,1 yükselmesiyle paralel bir büyüme sağlarken, brüt kâr marjının %5,8 seviyesinde kalması ve net kâr marjının –%2,2'ye düşmesi, artan satışların kârlılıkta yeterli dönüşüm sağlamadığını gösteriyor; bu durum, faaliyet kârı ve FAVÖK'teki –0,01 milyar TL'ye yükselme ve net kârın sıfıra çıkmasıyla da tutarlıdır. Özkaynakların %1,8 azalarak 0,09 milyar TL'ye gerilemesi, aynı dönemde net borcun 0,03 milyar TL'ye çıkmasıyla birlikte net borç/özkaynak oranının 0,30'a yükselmesine ve cari oranın sektör medyanı 1,32'ye kıyasla 1,31'e gerilemesine yol açtı. Özkaynak kârlılığı –%2,0 olarak sektör medyanının %0,3'ünden düşük kalması, artan aktif büyüklüğünün ve düşük kâr marjlarının birleşiminden kaynaklanan bir ilişkiyi yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın yükselmesi brüt kârı ve faaliyet kârını artırdı; brüt kâr marjının %95,3 seviyesinde kalması brüt kârın hasılatla paralel artmasını sağladı. Net kârın %220,4'e çıkması özkaynak kârlılığını %30,1'e taşıdı; bu artış özkaynakların %2,64'e yükselmesi ve net borcun %0,23'e düşmesiyle desteklendi. Cari oran 2,10 iken borç/özkaynak oranı 0,09'a geriledi; net borcun azalması likiditeyi artırırken özkaynak artışı bilanço yapısını güçlendirdi.
+Hasılatın yükselmesi brüt kârı ve faaliyet kârını artırdı; brüt kâr marjının %95,3 seviyesinde kalması brüt kârın hasılatla paralel artmasını sağladı. Net kârın %220,4'e çıkması özkaynak kârlılığını %30,1'e taşıdı; bu artış özkaynakların %2,64'e yükselmesi ve net borcun %0,23'e düşmesiyle desteklendi. Cari oran 2,10 iken net borç/özkaynak oranı 0,09'a geriledi; net borcun azalması likiditeyi artırırken özkaynak artışı bilanço yapısını güçlendirdi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: a1yen-2026-3-ceyrek
 baslik: A1 YENİLENEBİLİR ENERJİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'ye yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor.…
+ozet: Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor.…
 sirket: A1 YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.
 kod: A1YEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'ye yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor. Özkaynak ve aktif toplamının sırasıyla %25,7 ve %19,9 artması, net borcun %60,3 azalmasıyla birlikte özkaynak/kârlılık oranlarını yükseltirken, cari oranı %1,29'a (sektör medyanı 0,86) ve borç/özkaynak oranını 0,05'e (sektör medyanı 0,05) sabit tutarak likidite ve finansal yapıdaki iyileşmeyi destekliyor. Faaliyet nakit akışının %553 artması, artan özkaynak ve azalan net borçla paralel bir şekilde şirketin nakit üretim kapasitesinin güçlendiğini ve yatırım harcamasının sıfır kalmasını mümkün kıldığını ortaya koyuyor.
+Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor. Özkaynak ve aktif toplamının sırasıyla %25,7 ve %19,9 artması, net borcun %60,3 azalmasıyla birlikte özkaynak/kârlılık oranlarını yükseltirken, cari oranı 1,29'a (sektör medyanı 0,86) ve net borç/özkaynak oranını 0,05'e (sektör medyanı 0,05) sabit tutarak likidite ve finansal yapıdaki iyileşmeyi destekliyor. Faaliyet nakit akışının %553 artması, artan özkaynak ve azalan net borçla paralel bir şekilde şirketin nakit üretim kapasitesinin güçlendiğini ve yatırım harcamasının sıfır kalmasını mümkün kıldığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

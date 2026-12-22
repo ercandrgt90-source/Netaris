@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr marjının %10,8 seviyesine gerilemesi, satış hacmindeki artışın kârlı satışa dönüşmediğini gösteriyor; bu durum FAVÖK'ün %66,4 azalması ve faaliyet kârının -0,35 milyar TL'ye derinleşmesiyle de tutarlı. Özkaynakların %36,7 artması net borcun %18,4 azalmasıyla birlikte cari oranı 1,00'e yükseltirken, özkaynak/karlılık oranının -%3,7'ye düşmesi, sermaye artışının kârlılıkta iyileşme yaratmadığını ortaya koyuyor. Borç/özkaynak oranının %0,09 sektör medyanının çok üzerindeki 0,85 seviyesinde kalması, finansal riskin sektörel ortalamanın üzerinde olduğunu, ancak net borcun azalması sayesinde likidite baskısının hafiflediğini işaret ediyor.
+Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr marjının %10,8 seviyesine gerilemesi, satış hacmindeki artışın kârlı satışa dönüşmediğini gösteriyor; bu durum FAVÖK'ün %66,4 azalması ve faaliyet kârının -0,35 milyar TL'ye derinleşmesiyle de tutarlı. Özkaynakların %36,7 artması net borcun %18,4 azalmasıyla birlikte cari oranı 1,00'e yükseltirken, özkaynak/karlılık oranının -%3,7'ye düşmesi, sermaye artışının kârlılıkta iyileşme yaratmadığını ortaya koyuyor. Net borç/özkaynak oranının 0,09 sektör medyanının çok üzerindeki 0,85 seviyesinde kalması, finansal riskin sektörel ortalamanın üzerinde olduğunu, ancak net borcun azalması sayesinde likidite baskısının hafiflediğini işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %14,1 azaldı ve net kâr -2,71 milyar TL'ye yükselerek zarar seviyesini daralttı; aynı dönemde özkaynak %35,3 artarak 107,58 milyar TL'ye, aktif toplamı %29,1 artarak 179,82 milyar TL'ye yükseldi, bu büyüme bilanço kalemlerinin genişlemesiyle birlikte net borç %3,4 artış gösterdi. Net kâr marjı -%80,8'e (sektör medyanı %2,1) ve özkaynak kârlılığı -%2,5'e (sektör medyanı %0,3) iyileşirken, cari oran 0,54'e (sektör medyanı 0,86) ve borç/özkaynak oranı 0,31'e (sektör medyanı 0,13) yükselerek likidite ve finansal kaldıraçta değişim oldu. Faaliyet nakit akışı -0,42 milyar TL'ye gerileyerek önceki dönemdeki 3,92 milyar TL pozitif akıştan farklı bir seyir izledi.
+Hasılat %14,1 azaldı ve net kâr -2,71 milyar TL'ye yükselerek zarar seviyesini daralttı; aynı dönemde özkaynak %35,3 artarak 107,58 milyar TL'ye, aktif toplamı %29,1 artarak 179,82 milyar TL'ye yükseldi, bu büyüme bilanço kalemlerinin genişlemesiyle birlikte net borç %3,4 artış gösterdi. Net kâr marjı -%80,8'e (sektör medyanı %2,1) ve özkaynak kârlılığı -%2,5'e (sektör medyanı %0,3) iyileşirken, cari oran 0,54'e (sektör medyanı 0,86) ve net borç/özkaynak oranı 0,31'e (sektör medyanı 0,13) yükselerek likidite ve finansal kaldıraçta değişim oldu. Faaliyet nakit akışı -0,42 milyar TL'ye gerileyerek önceki dönemdeki 3,92 milyar TL pozitif akıştan farklı bir seyir izledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

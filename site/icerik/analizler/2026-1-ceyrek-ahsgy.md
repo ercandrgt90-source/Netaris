@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr ve faaliyet kârı birlikte düşmüş; bu düşüş brüt kâr marjının %92,8 gibi yüksek kalmasına rağmen net kârın -%37,5'e gerilemesiyle sonuçlanmış, çünkü faaliyet nakit akışı -0,27 milyar TL'ye ve net kâr -0,01 milyar TL'ye kaymış. Özkaynak 10,70 milyar TL'ye yükselirken aktif toplamı 13,83 milyar TL'ye çıkmış, bu da cari oranı 39,23'e ve borç/özkaynak oranını -%0,09'a çekerek likiditeyi sektör medyanı 5,25'in çok üzerine taşımış. Özkaynak kârlılığı %0,1 seviyesinde kalmış; bu, yüksek brüt kâr marjına rağmen net kârın negatif olmasından kaynaklanan düşük kârlılıkla uyumlu.
+Hasılat, brüt kâr ve faaliyet kârı birlikte düşmüş; bu düşüş brüt kâr marjının %92,8 gibi yüksek kalmasına rağmen net kârın -%37,5'e gerilemesiyle sonuçlanmış, çünkü faaliyet nakit akışı -0,27 milyar TL'ye ve net kâr -0,01 milyar TL'ye kaymış. Özkaynak 10,70 milyar TL'ye yükselirken aktif toplamı 13,83 milyar TL'ye çıkmış, bu da cari oranı 39,23'e ve net borç/özkaynak oranını -0,09'a çekerek likiditeyi sektör medyanı 5,25'in çok üzerine taşımış. Özkaynak kârlılığı %0,1 seviyesinde kalmış; bu, yüksek brüt kâr marjına rağmen net kârın negatif olmasından kaynaklanan düşük kârlılıkla uyumlu.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 

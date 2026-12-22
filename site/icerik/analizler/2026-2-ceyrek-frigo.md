@@ -1,7 +1,7 @@
 ---
 slug: frigo-2026-2-ceyrek
 baslik: FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Brüt kâr artışı (%5,8) net kârın (-%8,8) hâlâ negatif kalmasına rağmen faaliyet kârının (-%8) ve FAVÖK'ün (-%2) iyileşmesine paralel olarak gerçekleşti; bu, satışların (%0,75 milyar TL) hafif düşmesi (önceki dönem %0,77 milyar TL) yanında maliyetlerin daha çok kontrol altına alındığını gösteriyor.…
+ozet: Brüt kâr artışı (%5,8) net kârın (-%8,8) hâlâ negatif kalmasına rağmen faaliyet kârının (-%8) ve FAVÖK'ün (-%2) iyileşmesine paralel olarak gerçekleşti; bu, satışların (0,75 milyar TL) hafif düşmesi (önceki dönem 0,77 milyar TL) yanında maliyetlerin daha çok kontrol altına alındığını gösteriyor.…
 sirket: FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİCARET A.Ş.
 kod: FRIGO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr artışı (%5,8) net kârın (-%8,8) hâlâ negatif kalmasına rağmen faaliyet kârının (-%8) ve FAVÖK'ün (-%2) iyileşmesine paralel olarak gerçekleşti; bu, satışların (%0,75 milyar TL) hafif düşmesi (önceki dönem %0,77 milyar TL) yanında maliyetlerin daha çok kontrol altına alındığını gösteriyor. Özkaynakların 1,42 milyar TL'ye (önceki 1,07 milyar TL) yükselmesi, aktif toplamının 2,53 milyar TL'ye (önceki 2,04 milyar TL) artması ve net borcun 0,41 milyar TL'ye (önceki 0,23 milyar TL) çıkması, borç/özkaynak oranının %0,29 (sektör medyanı %0,26) yükselmesine rağmen cari oranın 1,41 (sektör medyanı 1,36) üzerinden likiditeyi korumasına yol açtı; bu da faaliyet nakit akışının 0,01 milyar TL'ye (önceki -0,10 milyar TL) dönüşmesinde etkili oldu.
+Brüt kâr artışı (%5,8) net kârın (-%8,8) hâlâ negatif kalmasına rağmen faaliyet kârının (-%8) ve FAVÖK'ün (-%2) iyileşmesine paralel olarak gerçekleşti; bu, satışların (0,75 milyar TL) hafif düşmesi (önceki dönem 0,77 milyar TL) yanında maliyetlerin daha çok kontrol altına alındığını gösteriyor. Özkaynakların 1,42 milyar TL'ye (önceki 1,07 milyar TL) yükselmesi, aktif toplamının 2,53 milyar TL'ye (önceki 2,04 milyar TL) artması ve net borcun 0,41 milyar TL'ye (önceki 0,23 milyar TL) çıkması, net borç/özkaynak oranının 0,29 (sektör medyanı 0,26) yükselmesine rağmen cari oranın 1,41 (sektör medyanı 1,36) üzerinden likiditeyi korumasına yol açtı; bu da faaliyet nakit akışının 0,01 milyar TL'ye (önceki -0,10 milyar TL) dönüşmesinde etkili oldu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

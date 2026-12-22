@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kâr birlikte düşerken, özkaynak, aktif toplamı ve net borç önemli ölçüde artmış; bu, gelir azalmasına rağmen bilanço büyüklüğünün genişlediğini gösteriyor. Net kâr marjı ve özkaynak kârlılığı sektör medyanlarının çok üzerinde kalırken, borç/özkaynak oranı sektör ortalamasının çok üzerindedir; yüksek kârlılık artan borçla finanse edilmiş. Faaliyet nakit akışı pozitif bir dönüşüm gösterirken, yatırım harcaması ise yarıdan fazla azalarak sermaye harcamalarının kısıtlandığını yansıtıyor.
+Hasılat ve net kâr birlikte düşerken, özkaynak, aktif toplamı ve net borç önemli ölçüde artmış; bu, gelir azalmasına rağmen bilanço büyüklüğünün genişlediğini gösteriyor. Net kâr marjı ve özkaynak kârlılığı sektör medyanlarının çok üzerinde kalırken, net borç/özkaynak oranı sektör ortalamasının çok üzerindedir; yüksek kârlılık artan borçla finanse edilmiş. Faaliyet nakit akışı pozitif bir dönüşüm gösterirken, yatırım harcaması ise yarıdan fazla azalarak sermaye harcamalarının kısıtlandığını yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

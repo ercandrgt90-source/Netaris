@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki büyümeye faaliyet kârı, FAVÖK ve net kâr aynı yönde eşlik etti; net kâr marjı sektör medyanının üzerinde bir sıralamaya karşılık geldi. Özkaynak ile aktif toplamı birlikte genişledi, ancak özkaynaktaki artışın net kâr artışından hızlı olması özkaynak kârlılığını medyanın üzerinde bir konumda tutarken kârın büyüyen sermaye tabanına oranını sınırladı. Faaliyet nakit akışının pozitiften negatife dönmesiyle eş zamanlı olarak net borç da negatif konumdan pozitife geçti ve borç/özkaynak oranı medyanın üstünde yer aldı; yatırım harcaması bu dönüşün yanında düşük tutarda kaldı.
+Hasılattaki büyümeye faaliyet kârı, FAVÖK ve net kâr aynı yönde eşlik etti; net kâr marjı sektör medyanının üzerinde bir sıralamaya karşılık geldi. Özkaynak ile aktif toplamı birlikte genişledi, ancak özkaynaktaki artışın net kâr artışından hızlı olması özkaynak kârlılığını medyanın üzerinde bir konumda tutarken kârın büyüyen sermaye tabanına oranını sınırladı. Faaliyet nakit akışının pozitiften negatife dönmesiyle eş zamanlı olarak net borç da negatif konumdan pozitife geçti ve net borç/özkaynak oranı medyanın üstünde yer aldı; yatırım harcaması bu dönüşün yanında düşük tutarda kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

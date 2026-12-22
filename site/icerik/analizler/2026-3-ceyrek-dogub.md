@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,2 düşmesi, brüt kârın negatif kalmasına ve brüt kâr marjının %-36,6'ya gerilemesine yol açtı; bu kâr kaybı, faaliyet ve FAVÖK kârlarının da aynı seviyede (-0,01 milyar TL) kalmasıyla net kârın %-99,5 negatif marja dönmesini sağladı. Özkaynakların %18,1 azalması, aktif toplamının %31,4 artmasıyla birlikte cari oranın 0,53'e düşmesine ve borç/özkaynak oranının –0,18'e gerilemesine neden oldu; aktif artışı, özkaynak erozyonunun etkisini kısmen dengeledi. Faaliyet nakit akışının %100 düşmesi, yatırım harcamasının da sıfır kalmasıyla birlikte likidite sıkışması, negatif kâr marjları ve düşük cari oranla birlikte şirketin finansal kırılganlığını artırdı.
+Hasılatın %73,2 düşmesi, brüt kârın negatif kalmasına ve brüt kâr marjının %-36,6'ya gerilemesine yol açtı; bu kâr kaybı, faaliyet ve FAVÖK kârlarının da aynı seviyede (-0,01 milyar TL) kalmasıyla net kârın %-99,5 negatif marja dönmesini sağladı. Özkaynakların %18,1 azalması, aktif toplamının %31,4 artmasıyla birlikte cari oranın 0,53'e düşmesine ve net borç/özkaynak oranının –0,18'e gerilemesine neden oldu; aktif artışı, özkaynak erozyonunun etkisini kısmen dengeledi. Faaliyet nakit akışının %100 düşmesi, yatırım harcamasının da sıfır kalmasıyla birlikte likidite sıkışması, negatif kâr marjları ve düşük cari oranla birlikte şirketin finansal kırılganlığını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

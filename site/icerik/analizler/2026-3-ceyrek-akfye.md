@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir. Cari oranın %0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
+Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir. Cari oranın 0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

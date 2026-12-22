@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %26,5 seviyesinde sektör medyanının %16,1'inden hâlâ yüksek kalmasına rağmen net kârın -%9,6'ya gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) negatif yönde kaydığı anlamına geliyor. Faaliyet nakit akışı %85,9 düşerek 0,11 milyar TL'ye gerilediği için yatırım harcaması da %53,0 azalarak 0,08 milyar TL oldu; nakit akışındaki bu daralma, faaliyet kârındaki düşüşle paralel bir azalmayı yansıtıyor. Cari oran 1,70 ile sektör medyanının 1,53'ünden yüksek, ancak borç/özkaynak oranı 0,33 olarak medyan 0,15'in üzerinde; bu da likiditenin yeterli olduğunu gösterirken finansal kaldıraç seviyesinin sektöre göre daha yüksek olduğunu ortaya koyuyor.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %26,5 seviyesinde sektör medyanının %16,1'inden hâlâ yüksek kalmasına rağmen net kârın -%9,6'ya gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) negatif yönde kaydığı anlamına geliyor. Faaliyet nakit akışı %85,9 düşerek 0,11 milyar TL'ye gerilediği için yatırım harcaması da %53,0 azalarak 0,08 milyar TL oldu; nakit akışındaki bu daralma, faaliyet kârındaki düşüşle paralel bir azalmayı yansıtıyor. Cari oran 1,70 ile sektör medyanının 1,53'ünden yüksek, ancak net borç/özkaynak oranı 0,33 olarak medyan 0,15'in üzerinde; bu da likiditenin yeterli olduğunu gösterirken finansal kaldıraç seviyesinin sektöre göre daha yüksek olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

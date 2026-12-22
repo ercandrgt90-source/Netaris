@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki artışa brüt kârın daha hızlı yükselmesi eşlik etti; brüt kâr marjı sektör medyanının üzerinde konumlanırken net kâr da aynı yönde büyüdü ve net kâr marjı, medyanı eksi olan sektörün üstünde kaldı. Buna karşılık faaliyet nakit akışı net kârın tersine geriledi; aktif toplamı ile özkaynak birlikte büyürken net borç da arttı ve borç/özkaynak oranı, medyanı eksi olan sektörden ayrıştı. Özkaynaktaki genişleme net kâr artışını kısmen dengelediğinden özkaynak kârlılığı medyana yakın bir seviyede oluştu, cari oran ise medyanın altında kaldı ve yatırım harcaması önceki döneme kıyasla düştü.
+Hasılattaki artışa brüt kârın daha hızlı yükselmesi eşlik etti; brüt kâr marjı sektör medyanının üzerinde konumlanırken net kâr da aynı yönde büyüdü ve net kâr marjı, medyanı eksi olan sektörün üstünde kaldı. Buna karşılık faaliyet nakit akışı net kârın tersine geriledi; aktif toplamı ile özkaynak birlikte büyürken net borç da arttı ve net borç/özkaynak oranı, medyanı eksi olan sektörden ayrıştı. Özkaynaktaki genişleme net kâr artışını kısmen dengelediğinden özkaynak kârlılığı medyana yakın bir seviyede oluştu, cari oran ise medyanın altında kaldı ve yatırım harcaması önceki döneme kıyasla düştü.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

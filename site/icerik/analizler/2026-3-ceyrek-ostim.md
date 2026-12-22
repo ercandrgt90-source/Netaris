@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %15,5 azalsa da brüt kâr %37,6 artmış ve brüt kâr marjı %16,0'dan %26,0'a yükselmiş; bu, satışların azalmasına rağmen maliyetlerin daha fazla düşürülerek kârlılığın iyileştiğini gösteriyor. Özkaynak %29,8 ve aktif toplamı %31,3 artarken net borç %85,2 yükselmiş, bu da bilanço büyüklüğünün genişlediği ancak borçlanmanın da aynı oranda arttığı anlamına geliyor. Cari oran %2,59'dan %2,60'a hafifçe yükselmiş ve sektör medyanı %2,56'nın üzerinde kalırken, özkaynak kârlılığı ve net kâr marjı negatif seyrederek sektör medyanlarından geride kalıyor.
+Hasılat %15,5 azalsa da brüt kâr %37,6 artmış ve brüt kâr marjı %16,0'dan %26,0'a yükselmiş; bu, satışların azalmasına rağmen maliyetlerin daha fazla düşürülerek kârlılığın iyileştiğini gösteriyor. Özkaynak %29,8 ve aktif toplamı %31,3 artarken net borç %85,2 yükselmiş, bu da bilanço büyüklüğünün genişlediği ancak borçlanmanın da aynı oranda arttığı anlamına geliyor. Cari oran 2,59'dan 2,60'a hafifçe yükselmiş ve sektör medyanı 2,56'nın üzerinde kalırken, özkaynak kârlılığı ve net kâr marjı negatif seyrederek sektör medyanlarından geride kalıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

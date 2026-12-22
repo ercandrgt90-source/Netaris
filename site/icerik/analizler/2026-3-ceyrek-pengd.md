@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,7 düşmesi brüt kârın %49,0 gerilemesine yol açmış; brüt kârdaki bu keskin düşüş faaliyet kârının %68,9 azalmasına ve net kârın %87,5 gerilemesine zincirleme etki yapmıştır. Özkaynak ve aktif toplamının sırasıyla %24,8 ve %19,7 artması net borcun %24,3 yükselmesine rağmen borç/özkaynak oranının %0,24 (sektör medyanı %0,13) seviyesinde kalmasını sağlamıştır. Net kâr marjı %1,1 sektör medyanı %0,2'nin üzerinde iken brüt kâr marjı %9,4 (sektör medyanı %19,6) daha düşük kalmış, bu da kârlılıkta satış gelirindeki düşüşün ağırlığını yansıtmaktadır.
+Hasılatın %27,7 düşmesi brüt kârın %49,0 gerilemesine yol açmış; brüt kârdaki bu keskin düşüş faaliyet kârının %68,9 azalmasına ve net kârın %87,5 gerilemesine zincirleme etki yapmıştır. Özkaynak ve aktif toplamının sırasıyla %24,8 ve %19,7 artması net borcun %24,3 yükselmesine rağmen net borç/özkaynak oranının 0,24 (sektör medyanı 0,13) seviyesinde kalmasını sağlamıştır. Net kâr marjı %1,1 sektör medyanı %0,2'nin üzerinde iken brüt kâr marjı %9,4 (sektör medyanı %19,6) daha düşük kalmış, bu da kârlılıkta satış gelirindeki düşüşün ağırlığını yansıtmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

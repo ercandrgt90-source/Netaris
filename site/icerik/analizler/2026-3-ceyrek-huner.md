@@ -1,7 +1,7 @@
 ---
 slug: huner-2026-3-ceyrek
 baslik: HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften %0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e…
+ozet: Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften 0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e…
 sirket: HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.
 kod: HUNER
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften %0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e (sektör medyanı %0,6) yükselmesine katkı sağladı. Net borçtaki azalma, cari oranı %0,26 (sektör medyanı 0,85) ve borç/özkaynak oranını %0,46 (sektör medyanı 0,13) yükseltirken, net kâr marjının %25,5 (sektör medyanı %5,7) seviyesine ulaşması, kârlılık göstergelerinin diğer likidite ve finansal kaldıraç ölçütlerinden daha güçlü bir performans sergiledi.
+Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften 0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e (sektör medyanı %0,6) yükselmesine katkı sağladı. Net borçtaki azalma, cari oranı 0,26 (sektör medyanı 0,85) ve net borç/özkaynak oranını 0,46 (sektör medyanı 0,13) yükseltirken, net kâr marjının %25,5 (sektör medyanı %5,7) seviyesine ulaşması, kârlılık göstergelerinin diğer likidite ve finansal kaldıraç ölçütlerinden daha güçlü bir performans sergiledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

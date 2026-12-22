@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,0 artmasıyla birlikte brüt kâr negatiften %-6,5'e geriledi; bu düşüş, faaliyet kârının da %-0,54'e (önceki %-0,22) ve net kârın %-0,52'ye (önceki %-0,78) kaymasını sağladı. FAVÖK, brüt kâr kaybına rağmen %0,34'e (önceki %0,67) düşerken, faaliyet nakit akışı negatiften %0,36'ya (önceki -%1,45) dönüşmüş, ancak yatırım harcaması %2,07'ye (önceki %1,10) yükselmiş. Özkaynak 7,18 milyar TL'ye (önceki 6,45 milyar TL) çıkarken, net borç 0,83 milyar TL'ye (önceki 0,52 milyar TL) artmış; bu durum cari oranı 1,05 (sektör medyanı 1,36) ve borç/özkaynak oranını 0,12 (sektör medyanı 0,21) tutmuş.
+Hasılatın %2,0 artmasıyla birlikte brüt kâr negatiften %-6,5'e geriledi; bu düşüş, faaliyet kârının da %-0,54'e (önceki %-0,22) ve net kârın %-0,52'ye (önceki %-0,78) kaymasını sağladı. FAVÖK, brüt kâr kaybına rağmen %0,34'e (önceki %0,67) düşerken, faaliyet nakit akışı negatiften %0,36'ya (önceki -%1,45) dönüşmüş, ancak yatırım harcaması %2,07'ye (önceki %1,10) yükselmiş. Özkaynak 7,18 milyar TL'ye (önceki 6,45 milyar TL) çıkarken, net borç 0,83 milyar TL'ye (önceki 0,52 milyar TL) artmış; bu durum cari oranı 1,05 (sektör medyanı 1,36) ve net borç/özkaynak oranını 0,12 (sektör medyanı 0,20) tutmuş.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

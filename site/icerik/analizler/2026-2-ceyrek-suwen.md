@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârın da azalmasına yol açarken, brüt kâr marjının %55,3 seviyesinde sektör medyanının çok üzerindeki yüksekliği, satış azalmasına rağmen kârın nispeten korunmasını gösteriyor; bu durum faaliyet kârı ve FAVÖK'teki düşüşlerin, sabit maliyetlerin ve amortismanların daha büyük oranda etkilenmesinden kaynaklanıyor. Net kârın negatifleşmesi özkaynakların %1,71 milyar artmasıyla birlikte özkaynak kârlılığının %7,1'e yükselmesine rağmen, artan net borç (2,15 milyar) ve borç/özkaynak oranının %1,26'ya çıkması, likiditeyi zorlayan bir finansal yapı oluşturuyor. Cari oranının 1,14 ile sektör medyanının 1,29'un altında kalması, kısa vadeli borçların ödenebilirliğinin azaldığını, ancak faaliyet nakit akışının 0,41 milyar TL ile önceki döneme göre hafif düşmesi, operasyonel nakit üretiminin hâlâ mevcut olduğunu gösteriyor.
+Hasılatın düşmesi brüt kârın da azalmasına yol açarken, brüt kâr marjının %55,3 seviyesinde sektör medyanının çok üzerindeki yüksekliği, satış azalmasına rağmen kârın nispeten korunmasını gösteriyor; bu durum faaliyet kârı ve FAVÖK'teki düşüşlerin, sabit maliyetlerin ve amortismanların daha büyük oranda etkilenmesinden kaynaklanıyor. Net kârın negatifleşmesi özkaynakların 1,71 milyar artmasıyla birlikte özkaynak kârlılığının %7,1'e yükselmesine rağmen, artan net borç (2,15 milyar) ve net borç/özkaynak oranının 1,26'ya çıkması, likiditeyi zorlayan bir finansal yapı oluşturuyor. Cari oranının 1,14 ile sektör medyanının 1,29'un altında kalması, kısa vadeli borçların ödenebilirliğinin azaldığını, ancak faaliyet nakit akışının 0,41 milyar TL ile önceki döneme göre hafif düşmesi, operasyonel nakit üretiminin hâlâ mevcut olduğunu gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

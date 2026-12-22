@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kâr birlikte arttı; net kâr marjının %70,3 ile sektör medyanının üzerinde konumlanması, kârın hasılat büyüklüğünden bağımsız kalemlerle de beslendiğine işaret ediyor. Özkaynak, net kârdan çok daha geniş bir aralıkta büyüdüğü için özkaynak kârlılığı %1,8'de kaldı; yani payda tarafındaki genişleme, kâr artışının orana yansımasını sınırladı. Faaliyet nakit akışının yükselmesiyle eş zamanlı olarak net borç negatife döndü ve borç/özkaynak oranı sektör medyanının altında, eksi bölgede oluştu.
+Hasılat ve net kâr birlikte arttı; net kâr marjının %70,3 ile sektör medyanının üzerinde konumlanması, kârın hasılat büyüklüğünden bağımsız kalemlerle de beslendiğine işaret ediyor. Özkaynak, net kârdan çok daha geniş bir aralıkta büyüdüğü için özkaynak kârlılığı %1,8'de kaldı; yani payda tarafındaki genişleme, kâr artışının orana yansımasını sınırladı. Faaliyet nakit akışının yükselmesiyle eş zamanlı olarak net borç negatife döndü ve net borç/özkaynak oranı sektör medyanının altında, eksi bölgede oluştu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

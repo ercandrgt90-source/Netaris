@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %52,5 artması özkaynak ve aktif toplamının da sırasıyla %67,8 ve %43,5 yükselmesine paralel olarak gerçekleşti; bu büyüme özkaynak artışının şirketin sermaye yapısını güçlendirmesine ve cari oranının 4,77'ye çıkararak sektör medyanının 3,40'ının üzerinde seyretmesine yol açtı. Net borcun -0,47 milyar TL'ye (negatif) dönüşmesi, borç/özkaynak oranının -0,22'ye inmesi ve cari oranın yükselmesi, borçların azaldığını ve likiditenin iyileştiğini, ancak kârlılık ve nakit akışının hâlâ olumsuz olduğunu ortaya koyuyor.
+Hasılatın %52,5 artması özkaynak ve aktif toplamının da sırasıyla %67,8 ve %43,5 yükselmesine paralel olarak gerçekleşti; bu büyüme özkaynak artışının şirketin sermaye yapısını güçlendirmesine ve cari oranının 4,77'ye çıkararak sektör medyanının 3,40'ının üzerinde seyretmesine yol açtı. Net borcun -0,47 milyar TL'ye (negatif) dönüşmesi, net borç/özkaynak oranının -0,22'ye inmesi ve cari oranın yükselmesi, borçların azaldığını ve likiditenin iyileştiğini, ancak kârlılık ve nakit akışının hâlâ olumsuz olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: polho-2026-3-ceyrek
 baslik: POLİSAN HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %24,9 düşmesi brüt kârın %48,4 gerilemesine ve FAVÖK'ün %39,9 azalmasına yol açarken, net kârın negatif seyri %21,8'lik net kâr marjı ile birlikte özkaynak kârlılığının %2,3'ten negatif olmasına yansımıştır; aynı zamanda faaliyet nakit akışının negatifleşmesi bu kârlılık kayıplarını…
+ozet: Özkaynakların %7,6 artması ve aktif toplamının %13,3 büyümesi, net borcun %91,5 azalması ve net borç/özkaynak oranının 0,01'e düşmesiyle birlikte likiditeyi zayıflatan cari oranın 0,53'e gerilemesine rağmen finansal yapıdaki borç azalışı özkaynak bazlı finansman ağırlığını artırmıştır.…
 sirket: POLİSAN HOLDİNG A.Ş.
 kod: POLHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %24,9 düşmesi brüt kârın %48,4 gerilemesine ve FAVÖK'ün %39,9 azalmasına yol açarken, net kârın negatif seyri %21,8'lik net kâr marjı ile birlikte özkaynak kârlılığının %2,3'ten negatif olmasına yansımıştır; aynı zamanda faaliyet nakit akışının negatifleşmesi bu kârlılık kayıplarını pekiştirmiştir. Özkaynakların %7,6 artması ve aktif toplamının %13,3 büyümesi, net borcun %91,5 azalması ve borç/özkaynak oranının %0,01'e düşmesiyle birlikte likiditeyi zayıflatan cari oranın %0,53'e gerilemesine rağmen finansal yapıdaki borç azalışı özkaynak bazlı finansman ağırlığını artırmıştır. Brüt kâr marjının %13,9 olması sektör medyanı %16,1'in altında kalırken, negatif net kâr marjı ve özkaynak kârlılığı sektörel ortalamaların çok altında seyretmiştir.
+Özkaynakların %7,6 artması ve aktif toplamının %13,3 büyümesi, net borcun %91,5 azalması ve net borç/özkaynak oranının 0,01'e düşmesiyle birlikte likiditeyi zayıflatan cari oranın 0,53'e gerilemesine rağmen finansal yapıdaki borç azalışı özkaynak bazlı finansman ağırlığını artırmıştır. Brüt kâr marjının %13,9 olması sektör medyanı %16,1'in altında kalırken, negatif net kâr marjı ve özkaynak kârlılığı sektörel ortalamaların çok altında seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,2 düşmesi net kârın iyileşmesine yol açarak zarar -0,12 milyar TL'dan -0,04 milyar TL'ye gerilemesi, aynı dönemde özkaynakların %28,9 artmasıyla aktif toplamının %32,4 yükselmesi ve net borcun %47,0 azalması arasında bir denge oluştu. Özkaynak artışı ve aktif büyümesi, borç/özkaynak oranının sektör medyanı %0,02 ile aynı seviyede kalmasını sağlarken, faaliyet nakit akışının negatiften pozitif (+0,31 milyar TL) geçişi kâr marjı ve özkaynak kârlılığındaki negatif değerlerin (-%13,8 ve -%0,2) hafiflemesine paralel gerçekleşti. Bu dinamikler, gelir düşüşüne rağmen bilanço büyüklüğünün ve likiditenin iyileştiğini, kâr ölçütlerinin ise hâlâ sektör ortalamalarının altında kaldığını gösteriyor.
+Hasılatın %11,2 düşmesi net kârın iyileşmesine yol açarak zarar -0,12 milyar TL'dan -0,04 milyar TL'ye gerilemesi, aynı dönemde özkaynakların %28,9 artmasıyla aktif toplamının %32,4 yükselmesi ve net borcun %47,0 azalması arasında bir denge oluştu. Özkaynak artışı ve aktif büyümesi, net borç/özkaynak oranının sektör medyanı 0,02 ile aynı seviyede kalmasını sağlarken, faaliyet nakit akışının negatiften pozitif (+0,31 milyar TL) geçişi kâr marjı ve özkaynak kârlılığındaki negatif değerlerin (-%13,8 ve -%0,2) hafiflemesine paralel gerçekleşti. Bu dinamikler, gelir düşüşüne rağmen bilanço büyüklüğünün ve likiditenin iyileştiğini, kâr ölçütlerinin ise hâlâ sektör ortalamalarının altında kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

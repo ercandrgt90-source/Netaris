@@ -1,7 +1,7 @@
 ---
 slug: glrmk-2026-3-ceyrek
 baslik: GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %59,9 artmasıyla aktif toplamı %54,5 yükselirken, özkaynak %81,5 artmış ve borç/özkaynak oranı %0,06'ya gerileyerek likiditeyi güçlendirmiş; bu artışlar brüt kâr marjının %14,4 (sektör medyanı %23,0) altında kalmasına rağmen net kâr marjının %3,8 (sektör medyanı -%0,1) pozitif…
+ozet: Hasılatın %59,9 artmasıyla aktif toplamı %54,5 yükselirken, özkaynak %81,5 artmış ve net borç/özkaynak oranı 0,06'ya gerileyerek likiditeyi güçlendirmiş; bu artışlar brüt kâr marjının %14,4 (sektör medyanı %23,0) altında kalmasına rağmen net kâr marjının %3,8 (sektör medyanı -%0,1) pozitif…
 sirket: GÜLERMAK AĞIR SANAYİ İNŞAAT VE TAAHHÜT A.Ş.
 kod: GLRMK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %59,9 artmasıyla aktif toplamı %54,5 yükselirken, özkaynak %81,5 artmış ve borç/özkaynak oranı %0,06'ya gerileyerek likiditeyi güçlendirmiş; bu artışlar brüt kâr marjının %14,4 (sektör medyanı %23,0) altında kalmasına rağmen net kâr marjının %3,8 (sektör medyanı -%0,1) pozitif seyretmesini desteklemiştir. Brüt kâr %10,3 artarken faaliyet kârı %5,0 düşmüş, bu fark FAVÖK'ün %4,3 azalması ve net kârın %58,4 düşmesiyle netleşmiş; aynı dönemde faaliyet nakit akışı negatif (-0,54 milyar TL) olmuş, yatırım harcamasının %247,1 artışı nakit çıkışını artırmıştır. Cari oran 2,63 (sektör medyanı 1,43) ve düşük borç/özkaynak oranı %0,06 (sektör medyanı 0,16) birlikte şirketin kısa vadeli ödeme gücünün yükseldiğini gösterir.
+Hasılatın %59,9 artmasıyla aktif toplamı %54,5 yükselirken, özkaynak %81,5 artmış ve net borç/özkaynak oranı 0,06'ya gerileyerek likiditeyi güçlendirmiş; bu artışlar brüt kâr marjının %14,4 (sektör medyanı %23,0) altında kalmasına rağmen net kâr marjının %3,8 (sektör medyanı -%0,1) pozitif seyretmesini desteklemiştir. Brüt kâr %10,3 artarken faaliyet kârı %5,0 düşmüş, bu fark FAVÖK'ün %4,3 azalması ve net kârın %58,4 düşmesiyle netleşmiş; aynı dönemde faaliyet nakit akışı negatif (-0,54 milyar TL) olmuş, yatırım harcamasının %247,1 artışı nakit çıkışını artırmıştır. Cari oran 2,63 (sektör medyanı 1,43) ve düşük net borç/özkaynak oranı 0,06 (sektör medyanı 0,16) birlikte şirketin kısa vadeli ödeme gücünün yükseldiğini gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

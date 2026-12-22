@@ -1,7 +1,7 @@
 ---
 slug: isfin-2026-3-ceyrek
 baslik: İŞ FİNANSAL KİRALAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %77,1 artması, faaliyet kârı ve FAVÖK'ün sırasıyla %53,8 ve %56,3 yükselmesine paralel olarak yansımış; bu kâr artışları net kârı %12,9 artırarak net kâr marjının %57,9'a (sektör medyanı %26,0) çıkmasını sağlamış.…
+ozet: Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatırım harcaması (0,11 milyar TL) arasında, artan kâr akışının borç finansmanına yönlendirildiğini göstermektedir.
 sirket: İŞ FİNANSAL KİRALAMA A.Ş.
 kod: ISFIN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %77,1 artması, faaliyet kârı ve FAVÖK'ün sırasıyla %53,8 ve %56,3 yükselmesine paralel olarak yansımış; bu kâr artışları net kârı %12,9 artırarak net kâr marjının %57,9'a (sektör medyanı %26,0) çıkmasını sağlamış. Özkaynakların %30,2 artması aktif toplamının %38,5 yükselmesiyle birlikte özkaynak kârlılığının %6,4 (sektör medyanı %9,4) seviyesine gerilemesine, borç/özkaynak oranının 6,70'e (sektör medyanı 0,75) yükselmesine yol açmış. Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatırım harcaması (0,11 milyar TL) arasında, artan kâr akışının borç finansmanına yönlendirildiğini göstermektedir.
+Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatırım harcaması (0,11 milyar TL) arasında, artan kâr akışının borç finansmanına yönlendirildiğini göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

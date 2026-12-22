@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr artarken (0,02 milyar TL, %47,1) brüt kâr marjı da sektör medyanının üzerinde yükselmiş, bu durum hasılatın aynı kalmasına rağmen maliyetlerin azaldığını gösteriyor; aynı süreçte net kârın (-0,01 milyar TL) ve net kâr marjının (-%37,1) iyileşmesi, zararların azaldığını ancak hâlâ negatif kalmasını yansıtıyor. Özkaynakların (0,08 milyar TL) ve aktif toplamının (0,09 milyar TL) artışı, net borcun (-0,07 milyar TL) daha da negatifleşmesiyle birlikte cari oranın (22,78) ve borç/özkaynak oranının (-0,90) sektör medyanının çok üzerindeki seviyelere çıkmasını sağlamış, bu da likidite durumunun güçlendiğini ancak özkaynak kârlılığının (-%6,3) hâlâ negatif kalmasını açıklıyor.
+Brüt kâr artarken (0,02 milyar TL, %47,1) brüt kâr marjı da sektör medyanının üzerinde yükselmiş, bu durum hasılatın aynı kalmasına rağmen maliyetlerin azaldığını gösteriyor; aynı süreçte net kârın (-0,01 milyar TL) ve net kâr marjının (-%37,1) iyileşmesi, zararların azaldığını ancak hâlâ negatif kalmasını yansıtıyor. Özkaynakların (0,08 milyar TL) ve aktif toplamının (0,09 milyar TL) artışı, net borcun (-0,07 milyar TL) daha da negatifleşmesiyle birlikte cari oranın (22,78) ve net borç/özkaynak oranının (-0,90) sektör medyanının çok üzerindeki seviyelere çıkmasını sağlamış, bu da likidite durumunun güçlendiğini ancak özkaynak kârlılığının (-%6,3) hâlâ negatif kalmasını açıklıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

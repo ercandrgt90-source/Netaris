@@ -1,7 +1,7 @@
 ---
 slug: kopol-2026-2-ceyrek
 baslik: KOZA POLYESTER SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %16,1 artışı brüt kâr marjını sektör medyanının %14,1'ini aşacak seviyeye taşıdı; brüt kârdaki bu yükseliş net kâr marjının %21,2'ye çıkmasını ve net kârın önceki dönemdeki %0,13'den %0,44'e sıçramasını destekledi.…
+ozet: Hasılatın %16,1 artışı brüt kâr marjını sektör medyanının %14,1'ini aşacak seviyeye taşıdı; brüt kârdaki bu yükseliş net kâr marjının %21,2'ye çıkmasını ve net kârın önceki dönemdeki %0,13'ten %0,44'e sıçramasını destekledi.…
 sirket: KOZA POLYESTER SANAYİ VE TİCARET A.Ş.
 kod: KOPOL
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,1 artışı brüt kâr marjını sektör medyanının %14,1'ini aşacak seviyeye taşıdı; brüt kârdaki bu yükseliş net kâr marjının %21,2'ye çıkmasını ve net kârın önceki dönemdeki %0,13'den %0,44'e sıçramasını destekledi. Özkaynakların %5,46 milyar TL'ye yükselmesi özkaynak kârlılığını %7,7'ye getirirken, aktif toplamının %10,03 milyar TL'ye artması cari oranı 1,67'ye, borç/özkaynak oranını ise 0,48'e yükseltti; bu da likidite iyileşmesinin borç yapısının hafifçe artmasına rağmen özkaynak büyümesiyle dengelendiğini gösteriyor. Faaliyet nakit akışının negatiften +0,15 milyar TL'ye dönmesi, yatırım harcamasının sabit kalmasıyla birlikte işletme faaliyetlerinin nakit üretimindeki dönüşümün brüt ve net kâr artışlarıyla paralel olduğunu ortaya koyuyor.
+Hasılatın %16,1 artışı brüt kâr marjını sektör medyanının %14,1'ini aşacak seviyeye taşıdı; brüt kârdaki bu yükseliş net kâr marjının %21,2'ye çıkmasını ve net kârın önceki dönemdeki %0,13'ten %0,44'e sıçramasını destekledi. Özkaynakların 5,46 milyar TL'ye yükselmesi özkaynak kârlılığını %7,7'ye getirirken, aktif toplamının 10,03 milyar TL'ye artması cari oranı 1,67'ye, net borç/özkaynak oranını ise 0,48'e yükseltti; bu da likidite iyileşmesinin borç yapısının hafifçe artmasına rağmen özkaynak büyümesiyle dengelendiğini gösteriyor. Faaliyet nakit akışının negatiften +0,15 milyar TL'ye dönmesi, yatırım harcamasının sabit kalmasıyla birlikte işletme faaliyetlerinin nakit üretimindeki dönüşümün brüt ve net kâr artışlarıyla paralel olduğunu ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

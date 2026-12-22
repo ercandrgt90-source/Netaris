@@ -1,7 +1,7 @@
 ---
 slug: icbct-2026-3-ceyrek
 baslik: ICBC TURKEY BANK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %225,7 artması net kârın negatiften %0,81 milyar TL'ye geçmesine eşlik ederken, özkaynak da %88,2 artarak 7,35 milyar TL'ye yükselmiş; bu büyüme aktif toplamındaki %23,9 artışla paralel bir genişleme gösterir.…
+ozet: Hasılatın %225,7 artması net kârın negatiften 0,81 milyar TL'ye geçmesine eşlik ederken, özkaynak da %88,2 artarak 7,35 milyar TL'ye yükselmiş; bu büyüme aktif toplamındaki %23,9 artışla paralel bir genişleme gösterir.…
 sirket: ICBC TURKEY BANK A.Ş.
 kod: ICBCT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %225,7 artması net kârın negatiften %0,81 milyar TL'ye geçmesine eşlik ederken, özkaynak da %88,2 artarak 7,35 milyar TL'ye yükselmiş; bu büyüme aktif toplamındaki %23,9 artışla paralel bir genişleme gösterir. Net borçun %33,8 azalması (34,71 milyar TL'ye gerilemesi) aynı dönemde faaliyet nakit akışının -4,18 milyar TL'den -0,97 milyar TL'ye iyileşmesiyle, likidite baskısının hafiflediğini gösterir. Net kâr marjı %39,2 ve özkaynak kârlılığı %11,1 gibi sektör medyanının çok üzerinde değerler, borç/özkaynak oranının 4,72 olmasıyla birlikte, kârlılık artışının finansal kaldıraçtan bağımsız olarak gerçekleştiğini ortaya koyar.
+Hasılatın %225,7 artması net kârın negatiften 0,81 milyar TL'ye geçmesine eşlik ederken, özkaynak da %88,2 artarak 7,35 milyar TL'ye yükselmiş; bu büyüme aktif toplamındaki %23,9 artışla paralel bir genişleme gösterir. Net borçun %33,8 azalması (34,71 milyar TL'ye gerilemesi) aynı dönemde faaliyet nakit akışının -4,18 milyar TL'den -0,97 milyar TL'ye iyileşmesiyle, likidite baskısının hafiflediğini gösterir. Net kâr marjı %39,2 ve özkaynak kârlılığı %11,1 gibi sektör medyanının çok üzerinde değerler, net borç/özkaynak oranının 4,72 olmasıyla birlikte, kârlılık artışının finansal kaldıraçtan bağımsız olarak gerçekleştiğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

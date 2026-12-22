@@ -1,7 +1,7 @@
 ---
 slug: psdtc-2026-3-ceyrek
 baslik: PERGAMON STATUS DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın %1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut…
+ozet: Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın 1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut…
 sirket: PERGAMON STATUS DIŞ TİCARET A.Ş.
 kod: PSDTC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın %1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut olduğunu gösterir.
+Faaliyet nakit akışının 0,07 milyar TL'ye çıkması, önceki dönemdeki sıfır seviyesinden bir artış olup, yatırım harcamasındaki %98,3 düşüşle birlikte likidite pozisyonunun iyileştiğini, ancak cari oranın 1,31 sektör medyanının altında kalması nedeniyle kısa vadeli likidite riskinin hâlâ mevcut olduğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: atsyh-2026-1-ceyrek
 baslik: ATLANTİS YATIRIM HOLDİNG A.Ş. 2026 1. çeyrek bilanço analizi
-ozet: Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,6'sının altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki dönemde sıfır iken artarak %0,01 milyar TL'ye yükselmiş, ancak net kâr hâlâ negatif…
+ozet: Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,6'sının altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki dönemde sıfır iken artarak 0,01 milyar TL'ye yükselmiş, ancak net kâr hâlâ negatif…
 sirket: ATLANTİS YATIRIM HOLDİNG A.Ş.
 kod: ATSYH
 donem: 2026 1. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,6'sının altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki dönemde sıfır iken artarak %0,01 milyar TL'ye yükselmiş, ancak net kâr hâlâ negatif kalmıştır. Özkaynak 0,15 milyar TL'ye yükselmiş ve özkaynak kârlılığı %-0,4 olarak sektör medyanının %0,7'sinin altında seyretmiş, bu da artan aktif toplamı (0,38 milyar TL) ve sıfır net borçla birlikte cari oranı %1,16'ya (sektör medyanı 1,29) çekmiştir. Borç/özkaynak oranının %0,00 olması, şirketin finansal risk profilini sektördeki ortalamanın (%0,13) çok altında tutmaktadır.
+Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,6'sının altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki dönemde sıfır iken artarak 0,01 milyar TL'ye yükselmiş, ancak net kâr hâlâ negatif kalmıştır. Özkaynak 0,15 milyar TL'ye yükselmiş ve özkaynak kârlılığı %-0,4 olarak sektör medyanının %0,7'sinin altında seyretmiş, bu da artan aktif toplamı (0,38 milyar TL) ve sıfır net borçla birlikte cari oranı 1,16'ya (sektör medyanı 1,29) çekmiştir. Net borç/özkaynak oranının 0,00 olması, şirketin finansal risk profilini sektördeki ortalamanın (0,13) çok altında tutmaktadır.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 

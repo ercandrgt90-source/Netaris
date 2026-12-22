@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre azalmış; aynı zamanda faaliyet nakit akışı da negatiften daha büyük bir negatif değere kaymış, bu düşüşler kâr kalemlerinin birlikte hareket ettiğini gösteriyor. Özkaynak ve aktif toplamı ise önceki döneme göre artmış; özkaynak artışı net borcun hafifçe azalmasıyla birlikte özkaynak/kaynak oranının negatif (-0,09) kalmasına ve cari oranın 39,23 gibi çok yüksek bir seviyeye yükselmesine yol açmış. Brüt kâr marjı %92,8 ve net kâr marjı %37,5 sektör medyanlarının çok üzerinde seyredirken, özkaynak kârlılığı %0,1 ve borç/özkaynak oranı negatif kalması, kârlılık ve finansal yapıdaki bu yüksek marjların özkaynak verimliliği ve borç yapısına tam olarak yansımadığını gösteriyor.
+Hasılat ve brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre azalmış; aynı zamanda faaliyet nakit akışı da negatiften daha büyük bir negatif değere kaymış, bu düşüşler kâr kalemlerinin birlikte hareket ettiğini gösteriyor. Özkaynak ve aktif toplamı ise önceki döneme göre artmış; özkaynak artışı net borcun hafifçe azalmasıyla birlikte özkaynak/kaynak oranının negatif (-0,09) kalmasına ve cari oranın 39,23 gibi çok yüksek bir seviyeye yükselmesine yol açmış. Brüt kâr marjı %92,8 ve net kâr marjı %37,5 sektör medyanlarının çok üzerinde seyredirken, özkaynak kârlılığı %0,1 ve net borç/özkaynak oranı negatif kalması, kârlılık ve finansal yapıdaki bu yüksek marjların özkaynak verimliliği ve borç yapısına tam olarak yansımadığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

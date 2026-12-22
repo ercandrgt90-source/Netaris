@@ -1,7 +1,7 @@
 ---
 slug: ansgr-2026-3-ceyrek
 baslik: ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %20,4 artarken, faaliyet kârı %14,7 azaldı; bu durum artan satışların kâr marjını %1,2 puan düşürmesiyle ilişkilendirilebilir. Özkaynak %41,9 yükselmiş ve borç/özkaynak oranı -1,06'dan -0,82'ye iyileşmiş, bu da özkaynak artışının net borcun daha da negatifleşmesiyle (-32,55 milyar TL'dan…
+ozet: Hasılat %20,4 artarken, faaliyet kârı %14,7 azaldı; bu durum artan satışların kâr marjını %1,2 puan düşürmesiyle ilişkilendirilebilir. Özkaynak %41,9 yükselmiş ve net borç/özkaynak oranı -1,06'dan -0,82'ye iyileşmiş, bu da özkaynak artışının net borcun daha da negatifleşmesiyle (-32,55 milyar…
 sirket: ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ
 kod: ANSGR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %20,4 artarken, faaliyet kârı %14,7 azaldı; bu durum artan satışların kâr marjını %1,2 puan düşürmesiyle ilişkilendirilebilir. Özkaynak %41,9 yükselmiş ve borç/özkaynak oranı -1,06'dan -0,82'ye iyileşmiş, bu da özkaynak artışının net borcun daha da negatifleşmesiyle (-32,55 milyar TL'dan -36,03 milyar TL'ye) paralel bir denge oluşturdu. Net kâr %11,2 artışı, net kâr marjının %15,4'ten %14,2'ye gerilemesiyle birlikte, faaliyet nakit akışının negatiften pozitif (+1,68 milyar TL) dönüşmesi ve yatırım harcamasının %482,4 artması (0,07 milyar TL'dan 0,40 milyar TL'ye) arasında bir bağlantı bulunabilir.
+Hasılat %20,4 artarken, faaliyet kârı %14,7 azaldı; bu durum artan satışların kâr marjını %1,2 puan düşürmesiyle ilişkilendirilebilir. Özkaynak %41,9 yükselmiş ve net borç/özkaynak oranı -1,06'dan -0,82'ye iyileşmiş, bu da özkaynak artışının net borcun daha da negatifleşmesiyle (-32,55 milyar TL'dan -36,03 milyar TL'ye) paralel bir denge oluşturdu. Net kâr %11,2 artışı, net kâr marjının %15,4'ten %14,2'ye gerilemesiyle birlikte, faaliyet nakit akışının negatiften pozitif (+1,68 milyar TL) dönüşmesi ve yatırım harcamasının %482,4 artması (0,07 milyar TL'dan 0,40 milyar TL'ye) arasında bir bağlantı bulunabilir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

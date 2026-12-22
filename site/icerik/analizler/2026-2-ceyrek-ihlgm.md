@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken brüt kâr eksiye döndü; satış maliyetleri gelirden hızlı büyüdüğü için brüt marj sektör medyanının altında kaldı ve zarar faaliyet kârı ile FAVÖK'e de taşındı. Buna karşın net kâr yükseldi, yani sonucu faaliyet dışı kalemler belirledi; net kâr marjı sektör medyanına yakın, özkaynak kârlılığı ise medyanın üzerinde konumlandı. Aktif toplamı ve özkaynak birlikte iki katın üzerine çıkarken net borç eksiden artıya geçti, borç/özkaynak sektör medyanının üzerinde, cari oran ise altında kaldı; faaliyet nakit akışı da net kârın tersine negatife döndü.
+Hasılat artarken brüt kâr eksiye döndü; satış maliyetleri gelirden hızlı büyüdüğü için brüt marj sektör medyanının altında kaldı ve zarar faaliyet kârı ile FAVÖK'e de taşındı. Buna karşın net kâr yükseldi, yani sonucu faaliyet dışı kalemler belirledi; net kâr marjı sektör medyanına yakın, özkaynak kârlılığı ise medyanın üzerinde konumlandı. Aktif toplamı ve özkaynak birlikte iki katın üzerine çıkarken net borç eksiden artıya geçti, net borç/özkaynak sektör medyanının üzerinde, cari oran ise altında kaldı; faaliyet nakit akışı da net kârın tersine negatife döndü.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

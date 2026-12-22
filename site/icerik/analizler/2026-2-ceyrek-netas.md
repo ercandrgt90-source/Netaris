@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %51,4 artması brüt kârı %174,0 yükselterek brüt kâr marjının %11,1 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârını %659,5 artırıp FAVÖK'ü %316,4 yükselterek net kârın negatiften %3,5'e dönmesine yol açtı. Aktif toplamının %43,7 büyümesi net borcun %11,6 artmasıyla birlikte cari oranı %0,82'ye düşürürken, faaliyet nakit akışının %412,0 artması kârlılık yükselişini finanse eden likidite kaynağı oldu. Özkaynakların negatiften daha da derinleşmesi (%% değişim verilmemiş) net kârın pozitif olmasına rağmen bilanço yapısının zayıflığını gösteriyor.
+Hasılatın %51,4 artması brüt kârı %174,0 yükselterek brüt kâr marjının %11,1 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârını %659,5 artırıp FAVÖK'ü %316,4 yükselterek net kârın negatiften %3,5'e dönmesine yol açtı. Aktif toplamının %43,7 büyümesi net borcun %11,6 artmasıyla birlikte cari oranı 0,82'ye düşürürken, faaliyet nakit akışının %412,0 artması kârlılık yükselişini finanse eden likidite kaynağı oldu. Özkaynakların negatiften daha da derinleşmesi (%% değişim verilmemiş) net kârın pozitif olmasına rağmen bilanço yapısının zayıflığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

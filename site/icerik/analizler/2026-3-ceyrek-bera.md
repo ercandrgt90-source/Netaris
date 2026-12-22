@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %50,5 artmasıyla birlikte brüt kâr %69,3 yükselmiş, bu da brüt kâr marjının %28,4 seviyesine ulaşmasını sağlamış; faaliyet kârı ve FAVÖK de sırasıyla %62,5 ve %48,7 artarak kârlılıkta genel bir iyileşme göstermiş. Net kâr, önceki dönemde –0,05 milyar TL iken pozitif 0,31 milyar TL'ye dönmüş ve net kâr marjı %4,3'e yükselmiş; aynı zamanda faaliyet nakit akışı 0,58 milyar TL'ye çıkmış ve net borç –1,53 milyar TL'ye derinleşmiş. Özkaynak %33,5 artarak 42,19 milyar TL'ye ulaşmış, bu da cari oranı 2,65 ve borç/özkaynak oranını –0,04 seviyelerine getirerek sektör medyanlarının (1,43 ve 0,16) üzerinde bir likidite ve finansal yapı göstergesi oluşturmuş.
+Hasılatın %50,5 artmasıyla birlikte brüt kâr %69,3 yükselmiş, bu da brüt kâr marjının %28,4 seviyesine ulaşmasını sağlamış; faaliyet kârı ve FAVÖK de sırasıyla %62,5 ve %48,7 artarak kârlılıkta genel bir iyileşme göstermiş. Net kâr, önceki dönemde –0,05 milyar TL iken pozitif 0,31 milyar TL'ye dönmüş ve net kâr marjı %4,3'e yükselmiş; aynı zamanda faaliyet nakit akışı 0,58 milyar TL'ye çıkmış ve net borç –1,53 milyar TL'ye derinleşmiş. Özkaynak %33,5 artarak 42,19 milyar TL'ye ulaşmış, bu da cari oranı 2,65 ve net borç/özkaynak oranını –0,04 seviyelerine getirerek sektör medyanlarının (1,43 ve 0,16) üzerinde bir likidite ve finansal yapı göstergesi oluşturmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

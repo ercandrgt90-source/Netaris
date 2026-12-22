@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %21,3 oranındaki artışı brüt kârın 3,57 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının altında kalmasına yol açtı; brüt kârdaki bu artış net kârın %7,0'e yükselmesini ve özkaynak kârlılığının %3,8'e çıkmasını sağladı. Net kâr ve özkaynak artışı özkaynak toplamının 13,05 milyar TL'ye, aktif toplamının ise 23,58 milyar TL'ye yükselmesiyle birlikte borç/özkaynak oranının %0,39'a (sektör medyanının -%0,02'sinden) ve cari oranın 1,29'a (sektör medyanı 2,10'dan) yükselmesine neden oldu. Net borçtaki artış (5,09 milyar TL) faaliyet nakit akışının negatif (-0,13 milyar TL) olmasına rağmen yatırım harcamasının (0,24 milyar TL) hafif düşmesiyle denge sağlandı.
+Hasılatın %21,3 oranındaki artışı brüt kârın 3,57 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının sektör medyanının altında kalmasına yol açtı; brüt kârdaki bu artış net kârın %7,0'e yükselmesini ve özkaynak kârlılığının %3,8'e çıkmasını sağladı. Net kâr ve özkaynak artışı özkaynak toplamının 13,05 milyar TL'ye, aktif toplamının ise 23,58 milyar TL'ye yükselmesiyle birlikte net borç/özkaynak oranının 0,39'a (sektör medyanının -0,02'sinden) ve cari oranın 1,29'a (sektör medyanı 2,10'dan) yükselmesine neden oldu. Net borçtaki artış (5,09 milyar TL) faaliyet nakit akışının negatif (-0,13 milyar TL) olmasına rağmen yatırım harcamasının (0,24 milyar TL) hafif düşmesiyle denge sağlandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

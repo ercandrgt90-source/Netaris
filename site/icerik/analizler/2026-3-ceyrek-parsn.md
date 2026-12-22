@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %32,3 artarken brüt kâr %94,6 düşmüş, bu durum brüt kâr marjının %0,2'ye gerilemesine yol açtı; aynı zamanda faaliyet nakit akışı %232,3 artmış olması, artan satışların nakit dönüşümünün iyileştiğini gösteriyor. Özkaynak %27,3 yükselmiş ve aktif toplamı %28,7 artmış olsa da net kâr %10,6 negatif kalmış; bu, kârlılıkta yaşanan gerilemenin özkaynak büyümesinden bağımsız bir maliyet baskısı olduğunu ortaya koyuyor. Net borç %7,4 artarken cari oran %0,35 ve borç/özkaynak oranı %0,35 sektör medyanlarının (1,32 ve 0,12) altında kalmış, bu da likidite ve finansal kaldıraçta sektörel ortalamanın gerisinde bir profil sergilendi.
+Hasılat %32,3 artarken brüt kâr %94,6 düşmüş, bu durum brüt kâr marjının %0,2'ye gerilemesine yol açtı; aynı zamanda faaliyet nakit akışı %232,3 artmış olması, artan satışların nakit dönüşümünün iyileştiğini gösteriyor. Özkaynak %27,3 yükselmiş ve aktif toplamı %28,7 artmış olsa da net kâr %10,6 negatif kalmış; bu, kârlılıkta yaşanan gerilemenin özkaynak büyümesinden bağımsız bir maliyet baskısı olduğunu ortaya koyuyor. Net borç %7,4 artarken cari oran 0,35 ve net borç/özkaynak oranı 0,35 sektör medyanlarının (1,32 ve 0,12) altında kalmış, bu da likidite ve finansal kaldıraçta sektörel ortalamanın gerisinde bir profil sergilendi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

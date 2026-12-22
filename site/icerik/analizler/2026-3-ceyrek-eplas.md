@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %62,3 artması brüt kârın %149,3 yükselmesine paralel olarak gerçekleşmiş; brüt kâr marjının %24,2'ye (sektör medyanı %22,7) çıkması, satış artışının kârlılığı artırdığını gösteriyor. Brüt kâr ve FAVÖKteki artış (FAVÖK %302,8) net kârın hâlâ sıfır olmasına rağmen faaliyet kârının negatiften pozitif (+%0,06 milyar) dönüşmesine yol açmış. Özkaynak ve aktif toplamındaki %25,2 ve %27,5 artış, borç/özkaynak oranının %0,06 (sektör medyanı %0,12) seviyesinde kalmasıyla birlikte cari oranın %0,54'ye (sektör medyanı 1,40) düşmesine rağmen likidite yapısının özkaynak ağırlıklı olduğunu ortaya koyuyor.
+Hasılatın %62,3 artması brüt kârın %149,3 yükselmesine paralel olarak gerçekleşmiş; brüt kâr marjının %24,2'ye (sektör medyanı %22,7) çıkması, satış artışının kârlılığı artırdığını gösteriyor. Brüt kâr ve FAVÖKteki artış (FAVÖK %302,8) net kârın hâlâ sıfır olmasına rağmen faaliyet kârının negatiften pozitif (+0,06 milyar) dönüşmesine yol açmış. Özkaynak ve aktif toplamındaki %25,2 ve %27,5 artış, net borç/özkaynak oranının 0,06 (sektör medyanı 0,12) seviyesinde kalmasıyla birlikte cari oranın 0,54'e (sektör medyanı 1,40) düşmesine rağmen likidite yapısının özkaynak ağırlıklı olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

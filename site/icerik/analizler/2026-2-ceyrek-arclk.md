@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjı %29,0 seviyesinde kalmış; bu artış, faaliyet kârının -0,68 milyar TL'ye düşmesi ve FAVÖK'ün 5,68 milyar TL'ye gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı -%4,5, özkaynak kârlılığı -%8,2) sektöre göre daha düşük seviyelere kaydığı anlamına geliyor. Aktif toplamı 617,23 milyar TL'ye çıkarken net borç 218,14 milyar TL'ye yükselmiş, bu da borç/özkaynak oranının 2,87'ye çıkmasına ve cari oranın 0,94 ile sektör medyanının (1,29) altında kalmasına yol açtı. Faaliyet nakit akışı -16,38 milyar TL'ye gerilerken yatırım harcaması hafif artarak 3,79 milyar TL olmuş, bu da nakit çıkışının artmasıyla birlikte sermaye harcamalarının sürdürülebilirliğine dair bir baskı oluşturdu.
+Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjı %29,0 seviyesinde kalmış; bu artış, faaliyet kârının -0,68 milyar TL'ye düşmesi ve FAVÖK'ün 5,68 milyar TL'ye gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı -%4,5, özkaynak kârlılığı -%8,2) sektöre göre daha düşük seviyelere kaydığı anlamına geliyor. Aktif toplamı 617,23 milyar TL'ye çıkarken net borç 218,14 milyar TL'ye yükselmiş, bu da net borç/özkaynak oranının 2,87'ye çıkmasına ve cari oranın 0,94 ile sektör medyanının (1,29) altında kalmasına yol açtı. Faaliyet nakit akışı -16,38 milyar TL'ye gerilerken yatırım harcaması hafif artarak 3,79 milyar TL olmuş, bu da nakit çıkışının artmasıyla birlikte sermaye harcamalarının sürdürülebilirliğine dair bir baskı oluşturdu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

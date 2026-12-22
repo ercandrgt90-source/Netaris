@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat aynı kalırken net kâr -%16,7'lik marjda iyileşme, önceki -%36,2'den yükselmesi, özkaynak ve aktif toplamındaki %31,6 ve %34,1 artışların, sermaye tabanının genişlemesiyle kârın daha az negatif seyretmesine paralel bir etki oluşturduğunu gösteriyor. Net borç %29,0 artarak 0,14 milyar TL'ye yükselmiş, ancak borç/özkaynak oranı aynı kalmış; bu, özkaynak artışının borç artışını dengelediğini ve finansal kaldıraç seviyesinin sektör medyanı 0,02 ile eşit kaldığını ortaya koyuyor. Faaliyet nakit akışı %7,3 artışla 0,04 milyar TL'ye ulaşmış, bu da artan özkaynak ve aktif toplamına rağmen kârın hâlâ negatif olmasının nakit üretimindeki sınırlı iyileşmeyle ilişkili olduğunu işaret ediyor.
+Hasılat aynı kalırken net kâr -%16,7'lik marjda iyileşme, önceki -%36,2'den yükselmesi, özkaynak ve aktif toplamındaki %31,6 ve %34,1 artışların, sermaye tabanının genişlemesiyle kârın daha az negatif seyretmesine paralel bir etki oluşturduğunu gösteriyor. Net borç %29,0 artarak 0,14 milyar TL'ye yükselmiş, ancak net borç/özkaynak oranı aynı kalmış; bu, özkaynak artışının borç artışını dengelediğini ve finansal kaldıraç seviyesinin sektör medyanı 0,02 ile eşit kaldığını ortaya koyuyor. Faaliyet nakit akışı %7,3 artışla 0,04 milyar TL'ye ulaşmış, bu da artan özkaynak ve aktif toplamına rağmen kârın hâlâ negatif olmasının nakit üretimindeki sınırlı iyileşmeyle ilişkili olduğunu işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

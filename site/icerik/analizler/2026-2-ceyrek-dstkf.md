@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr neredeyse aynı seviyede seyrederek brüt kâr marjının %94,1'e yükselmesine yol açtı; bu yüksek marj, net kâr marjının %78,7'ye ve net kârın 2,62 milyar TL'ye (önceki 1,51 milyar TL) artmasına paralel olarak gerçekleşti. Özkaynakların 14,82 milyar TL'ye (önceki 9,93 milyar TL) yükselmesi, aktif toplamının 60,90 milyar TL'ye (önceki 36,83 milyar TL) artmasıyla birlikte özkaynak kârlılığının %9,8'e (sektör medyanı %4,5) çıkmasını sağladı. Net borçtaki 26,81 milyar TL'ye (önceki 18,80 milyar TL) yükseliş, borç/özkaynak oranının 1,81'e (sektör medyanı -0,05) çıkmasına neden olurken, faaliyet nakit akışının -2,99 milyar TL'ye (önceki -5,75 milyar TL) iyileşmesi cari oranı 1,47'ye (sektör medyanı 12,09) çekti.
+Hasılat ve brüt kâr neredeyse aynı seviyede seyrederek brüt kâr marjının %94,1'e yükselmesine yol açtı; bu yüksek marj, net kâr marjının %78,7'ye ve net kârın 2,62 milyar TL'ye (önceki 1,51 milyar TL) artmasına paralel olarak gerçekleşti. Özkaynakların 14,82 milyar TL'ye (önceki 9,93 milyar TL) yükselmesi, aktif toplamının 60,90 milyar TL'ye (önceki 36,83 milyar TL) artmasıyla birlikte özkaynak kârlılığının %9,8'e (sektör medyanı %3,9) çıkmasını sağladı. Net borçtaki 26,81 milyar TL'ye (önceki 18,80 milyar TL) yükseliş, net borç/özkaynak oranının 1,81'e (sektör medyanı -0,02) çıkmasına neden olurken, faaliyet nakit akışının -2,99 milyar TL'ye (önceki -5,75 milyar TL) iyileşmesi cari oranı 1,47'ye (sektör medyanı 12,09) çekti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

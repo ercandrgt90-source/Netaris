@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,7 artması, brüt kârın %7,2 düşmesiyle birlikte brüt kâr marjının %37,3 seviyesinde kalması, satış hacmindeki artışın maliyet artışına ya da fiyat indirimlerine yol açtığını gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârda sırasıyla %22,7, %18,3 ve %16,9 düşüşe neden olmuş. Özkaynakların %35,0 artması ve aktif toplamının %31,8 yükselmesi, özkaynak kârlılığının %3,1'e (sektör medyanı %0,5) çıkmasını sağlarken, net borcun hafifçe azalması (-%1,73 milyar) cari oranı 2,26'ya (sektör medyanı 1,48) ve borç/özkaynak oranını –%0,20'ye (sektör medyanı 0,16) yükseltmiştir. Faaliyet nakit akışının %60,6 düşmesi ve yatırım harcamasının %43,8 azalması, likidite akışının daralmasına rağmen özkaynak bazlı finansman gücünün artarak bilanço büyüklüğünü desteklediğini ortaya koyar.
+Hasılatın %1,7 artması, brüt kârın %7,2 düşmesiyle birlikte brüt kâr marjının %37,3 seviyesinde kalması, satış hacmindeki artışın maliyet artışına ya da fiyat indirimlerine yol açtığını gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârda sırasıyla %22,7, %18,3 ve %16,9 düşüşe neden olmuş. Özkaynakların %35,0 artması ve aktif toplamının %31,8 yükselmesi, özkaynak kârlılığının %3,1'e (sektör medyanı %0,5) çıkmasını sağlarken, net borcun hafifçe azalması (-1,73 milyar) cari oranı 2,26'ya (sektör medyanı 1,48) ve net borç/özkaynak oranını -0,20'ye (sektör medyanı 0,16) yükseltmiştir. Faaliyet nakit akışının %60,6 düşmesi ve yatırım harcamasının %43,8 azalması, likidite akışının daralmasına rağmen özkaynak bazlı finansman gücünün artarak bilanço büyüklüğünü desteklediğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

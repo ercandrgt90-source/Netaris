@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,6 artmasıyla birlikte aktif toplamı %36,6 yükselmiş, bu da özkaynakların %24,5 artışını desteklemiş; ancak net kârın negatif seyretmesi (%-72,7 net kâr marjı) özkaynak kârlılığının (%-1,1) sektör medyanının altında kalmasına yol açmış. Net borçun -0,01 milyar TL'ye yükselmesi (düşük borç/özkaynak oranı -0,02) faaliyet nakit akışındaki %-75,6 düşüşle birlikte özkaynakların artışını sınırlamış. Dolayısıyla gelir artışı ve varlık büyümesi özkaynak artışını tetiklerken, zarar ve nakit akışı gerilemesi kârlılık ve borç yapılarını olumsuz etkilemiştir.
+Hasılatın %32,6 artmasıyla birlikte aktif toplamı %36,6 yükselmiş, bu da özkaynakların %24,5 artışını desteklemiş; ancak net kârın negatif seyretmesi (%-72,7 net kâr marjı) özkaynak kârlılığının (%-1,1) sektör medyanının altında kalmasına yol açmış. Net borçun -0,01 milyar TL'ye yükselmesi (düşük net borç/özkaynak oranı -0,02) faaliyet nakit akışındaki %-75,6 düşüşle birlikte özkaynakların artışını sınırlamış. Dolayısıyla gelir artışı ve varlık büyümesi özkaynak artışını tetiklerken, zarar ve nakit akışı gerilemesi kârlılık ve borç yapılarını olumsuz etkilemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

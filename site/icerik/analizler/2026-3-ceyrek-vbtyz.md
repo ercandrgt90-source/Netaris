@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr her ikisi de önceki döneme göre artmış; hasılat %90,3 artarken brüt kâr %70,3 yükselmiş, bu da brüt kâr marjının %26,6'dan %23,8'e gerilemesine yol açmış. FAVÖK %49,5 düşmüş olmasına rağmen net borç %11,5 azalarak %0,54 milyar TL'ye inmiş ve cari oran %1,24'den %2,32'ye yükselmiş; bu durum likiditenin iyileştiğini gösteriyor. Net kâr ise -%23,2'den -%1,9'a iyileşmiş, özkaynak kârlılığı da -%9,2'den -%1,1'e yükselmiş, bu da özkaynak artışı %23,2 ile desteklenmiş.
+Hasılat ve brüt kâr her ikisi de önceki döneme göre artmış; hasılat %90,3 artarken brüt kâr %70,3 yükselmiş, bu da brüt kâr marjının %26,6'dan %23,8'e gerilemesine yol açmış. FAVÖK %49,5 düşmüş olmasına rağmen net borç %11,5 azalarak 0,54 milyar TL'ye inmiş ve cari oran 1,24'ten 2,32'ye yükselmiş; bu durum likiditenin iyileştiğini gösteriyor. Net kâr marjı ise -%23,2'den -%1,9'a iyileşmiş, özkaynak kârlılığı da -%9,2'den -%1,1'e yükselmiş, bu da özkaynak artışı %23,2 ile desteklenmiş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: surgy-2026-3-ceyrek
 baslik: SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %213,2 oranında net kâra dönüşmesi, net kâr marjının sektör medyanının %32,8'ini aşmasıyla birlikte, özkaynak kârlılığının %1,2 seviyesinde hafif bir artış göstermesi, şirketin yüksek kârlılık oranını özkaynak büyüklüğüne bağlamaktadır; aktif toplamının 16,43 milyar TL olması ve net…
+ozet: Hasılatın %213,2 oranında net kâra dönüşmesi, net kâr marjının sektör medyanının %15,5'ini aşmasıyla birlikte, özkaynak kârlılığının %1,2 seviyesinde hafif bir artış göstermesi, şirketin yüksek kârlılık oranını özkaynak büyüklüğüne bağlamaktadır; aktif toplamının 16,43 milyar TL olması ve net…
 sirket: SUR TATİL EVLERİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SURGY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %213,2 oranında net kâra dönüşmesi, net kâr marjının sektör medyanının %32,8'ini aşmasıyla birlikte, özkaynak kârlılığının %1,2 seviyesinde hafif bir artış göstermesi, şirketin yüksek kârlılık oranını özkaynak büyüklüğüne bağlamaktadır; aktif toplamının 16,43 milyar TL olması ve net borçsuz bir yapı (borç/özkaynak = 0,00) sayesinde, faaliyet nakit akışı 0,36 milyar TL olarak gerçekleşmiş ve bu da özkaynakların kârlılıkla paralel bir şekilde desteklendiğini göstermektedir.
+Hasılatın %213,2 oranında net kâra dönüşmesi, net kâr marjının sektör medyanının %15,5'ini aşmasıyla birlikte, özkaynak kârlılığının %1,2 seviyesinde hafif bir artış göstermesi, şirketin yüksek kârlılık oranını özkaynak büyüklüğüne bağlamaktadır; aktif toplamının 16,43 milyar TL olması ve net borçsuz bir yapı (net borç/özkaynak = 0,00) sayesinde, faaliyet nakit akışı 0,36 milyar TL olarak gerçekleşmiş ve bu da özkaynakların kârlılıkla paralel bir şekilde desteklendiğini göstermektedir.
 
 ## 2026 3. çeyrek dönemi ölçümleri
 

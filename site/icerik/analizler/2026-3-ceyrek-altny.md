@@ -1,7 +1,7 @@
 ---
 slug: altny-2026-3-ceyrek
 baslik: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften %0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör…
+ozet: Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften 0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör…
 sirket: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.
 kod: ALTNY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften %0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör medyanı –%0,1 iken, yükseltti. Özkaynakların %31,0 artması aktif toplamının %48,5 yükselmesiyle birlikte özkaynak kârlılığını %3,3'e, sektör medyanı %0,0 iken, yükseltti; aynı zamanda net borç %169,8 artarak borç/özkaynak oranını %0,47'ye, sektör medyanı %0,16 iken, yükseltti. Faaliyet nakit akışı negatiften -%0,14 milyar'a iyileşirken yatırım harcaması %33,0 azalarak sermaye harcamasının daralması, cari oranı %1,17'ye, sektör medyanı %1,43 iken, gerilemesine yol açtı.
+Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften 0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör medyanı –%0,1 iken, yükseltti. Özkaynakların %31,0 artması aktif toplamının %48,5 yükselmesiyle birlikte özkaynak kârlılığını %3,3'e, sektör medyanı %0,0 iken, yükseltti; aynı zamanda net borç %169,8 artarak net borç/özkaynak oranını 0,47'ye, sektör medyanı 0,16 iken, yükseltti. Faaliyet nakit akışı negatiften -0,14 milyar'a iyileşirken yatırım harcaması %33,0 azalarak sermaye harcamasının daralması, cari oranı 1,17'ye, sektör medyanı 1,43 iken, gerilemesine yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

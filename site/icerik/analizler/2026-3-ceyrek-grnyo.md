@@ -1,7 +1,7 @@
 ---
 slug: grnyo-2026-3-ceyrek
 baslik: GARANTİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %87,5 düşmesi brüt kârın da %42,8 azalmasına yol açarken, brüt kâr marjının %59,2 seviyesinde kalması sektör medyanının %42,2'sinin üzerinde kalmasını sağladı; aynı zamanda faaliyet nakit akışının %5450,0 artması özkaynak ve aktif toplamındaki %16,7 ve %13,8 düşüşe rağmen likiditeyi…
+ozet: Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
 sirket: GARANTİ YATIRIM ORTAKLIĞI A.Ş.
 kod: GRNYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %87,5 düşmesi brüt kârın da %42,8 azalmasına yol açarken, brüt kâr marjının %59,2 seviyesinde kalması sektör medyanının %42,2'sinin üzerinde kalmasını sağladı; aynı zamanda faaliyet nakit akışının %5450,0 artması özkaynak ve aktif toplamındaki %16,7 ve %13,8 düşüşe rağmen likiditeyi destekledi ve cari oranı %15,46 ile sektör medyanı %13,38'in üzerine çıkardı. Net kârın -%93,3 negatif marjda gerçekleşmesi ve özkaynak kârlılığının -%16,6 olması, faaliyet kârı ve FAVÖK'ün negatif değerlerine paralel olarak gerçekleşti. Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
+Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

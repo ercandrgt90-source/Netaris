@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %109,7 artması, brüt kârın sadece %4,4 yükselmesiyle birlikte brüt kâr marjının %15,4 seviyesinde sektör medyanına çok yakın kalması, satışların artışının maliyet artışlarıyla dengelendiğini gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârın da sırasıyla %1,2, %1,1 ve %8,3 artmasına yansımış. Özkaynakların %47,0 artması ve aktif toplamının %78,8 yükselmesi, net borcun -%1310,0 değişerek negatif (nakit fazlası) hâle gelmesiyle birlikte cari oranın %1,71'e, borç/özkaynak oranının ise -%0,13'e yükselmesi, likidite ve sermaye yapısının güçlendiğini ortaya koyuyor. Faaliyet nakit akışının %20,0 düşmesi ve yatırım harcamasının %64,0 azalması, artan kârlılık ve özkaynak temelli büyümenin nakit çıkışı olmadan gerçekleştiğini, yani şirketin iç kaynaklarla genişlediğini işaret ediyor.
+Hasılatın %109,7 artması, brüt kârın sadece %4,4 yükselmesiyle birlikte brüt kâr marjının %15,4 seviyesinde sektör medyanına çok yakın kalması, satışların artışının maliyet artışlarıyla dengelendiğini gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârın da sırasıyla %1,2, %1,1 ve %8,3 artmasına yansımış. Özkaynakların %47,0 artması ve aktif toplamının %78,8 yükselmesi, net borcun -%1310,0 değişerek negatif (nakit fazlası) hâle gelmesiyle birlikte cari oranın 1,71'e, net borç/özkaynak oranının ise -0,13'e yükselmesi, likidite ve sermaye yapısının güçlendiğini ortaya koyuyor. Faaliyet nakit akışının %20,0 düşmesi ve yatırım harcamasının %64,0 azalması, artan kârlılık ve özkaynak temelli büyümenin nakit çıkışı olmadan gerçekleştiğini, yani şirketin iç kaynaklarla genişlediğini işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

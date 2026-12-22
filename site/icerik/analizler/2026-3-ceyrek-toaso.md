@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,2 düşmesi ardından brüt kârın %83,4 artması, brüt kâr marjının %8,9 seviyesinde kalması ve net kâr marjının %5,0'a yükselmesi, kâr kalemlerinin (faaliyet kârı, FAVÖK, net kâr) artışının brüt kâr artışından kaynaklandığını gösteriyor; aynı zamanda özkaynakların %37,9 artması, aktif toplamının %45,3 büyümesi ve net borcun %162,7 yükselmesi, finansal yapıdaki genişlemenin faaliyet nakit akışı (%137,8 artış) ve yatırım harcamasındaki (%696,6 artış) artışla desteklendiğini ortaya koyuyor; cari oranının %1,46 (sektör medyanı 1,32) ve borç/özkaynak oranının 0,71 (sektör medyanı 0,12) olması, likidite ve borçlanma düzeyinin sektörel ortalamalara göre daha yüksek bir likiditeye rağmen borç kullanımının da belirgin bir artış gösterdiğini ilişkilendiriyor.
+Hasılatın %4,2 düşmesi ardından brüt kârın %83,4 artması, brüt kâr marjının %8,9 seviyesinde kalması ve net kâr marjının %5,0'a yükselmesi, kâr kalemlerinin (faaliyet kârı, FAVÖK, net kâr) artışının brüt kâr artışından kaynaklandığını gösteriyor; aynı zamanda özkaynakların %37,9 artması, aktif toplamının %45,3 büyümesi ve net borcun %162,7 yükselmesi, finansal yapıdaki genişlemenin faaliyet nakit akışı (%137,8 artış) ve yatırım harcamasındaki (%696,6 artış) artışla desteklendiğini ortaya koyuyor; cari oranının 1,46 (sektör medyanı 1,32) ve net borç/özkaynak oranının 0,71 (sektör medyanı 0,12) olması, likidite ve borçlanma düzeyinin sektörel ortalamalara göre daha yüksek bir likiditeye rağmen borç kullanımının da belirgin bir artış gösterdiğini ilişkilendiriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

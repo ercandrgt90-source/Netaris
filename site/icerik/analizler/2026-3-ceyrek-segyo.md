@@ -1,7 +1,7 @@
 ---
 slug: segyo-2026-3-ceyrek
 baslik: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borcun %65,4 artması, borç/özkaynak oranının %0,04'a yükselmesine neden olurken, faaliyet nakit akışının %19,6 azalması bu borç artışının nakit akışı üzerindeki baskısını gösterdi.…
+ozet: Net borcun %65,4 artması, net borç/özkaynak oranının 0,04'e yükselmesine neden olurken, faaliyet nakit akışının %19,6 azalması bu borç artışının nakit akışı üzerindeki baskısını gösterdi.…
 sirket: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SEGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borcun %65,4 artması, borç/özkaynak oranının %0,04'a yükselmesine neden olurken, faaliyet nakit akışının %19,6 azalması bu borç artışının nakit akışı üzerindeki baskısını gösterdi. Borç/özkaynak oranının sektör medyanı 0,00'dan farklı olması, şirketin finansal kaldıraç kullanımının sektörel ortalamanın üzerinde olduğunu, fakat özkaynak büyüklüğünün artışı sayesinde toplam varlıkların %2,3 artışını dengelediğini ortaya koyar.
+Net borcun %65,4 artması, net borç/özkaynak oranının 0,04'e yükselmesine neden olurken, faaliyet nakit akışının %19,6 azalması bu borç artışının nakit akışı üzerindeki baskısını gösterdi. Net borç/özkaynak oranının sektör medyanı 0,00'dan farklı olması, şirketin finansal kaldıraç kullanımının sektörel ortalamanın üzerinde olduğunu, fakat özkaynak büyüklüğünün artışı sayesinde toplam varlıkların %2,3 artışını dengelediğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

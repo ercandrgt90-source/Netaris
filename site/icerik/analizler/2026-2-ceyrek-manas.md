@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesiyle birlikte brüt kâr sıfıra geriledi ve brüt kâr marjı –%8,3'e indi; bu durum faaliyet kârının –0,12 milyar TL'ye ve FAVÖK'ün –0,06 milyar TL'ye kaymasıyla net kârın –0,34 milyar TL'ye (net kâr marjı –%219,2) yükselmesine yol açtı. Özkaynakların 0,57 milyar TL'ye (özkaynak kârlılığı –%37,6) gerilemesi, aktif toplamının 2,15 milyar TL'ye (cari oran 0,96) artması ve net borcun 0,78 milyar TL'ye (borç/özkaynak 1,36) yükselmesi, likiditeyi zorlayarak cari oranı sektör medyanının (1,32) altında tuttu. Faaliyet nakit akışının 0,01 milyar TL'ye (önceki dönem 0,13 milyar TL) düşmesi, azalan kârlılık ve artan borç yükünün nakit üretimini sınırladığını gösteriyor.
+Hasılatın düşmesiyle birlikte brüt kâr sıfıra geriledi ve brüt kâr marjı –%8,3'e indi; bu durum faaliyet kârının –0,12 milyar TL'ye ve FAVÖK'ün –0,06 milyar TL'ye kaymasıyla net kârın –0,34 milyar TL'ye (net kâr marjı –%219,2) yükselmesine yol açtı. Özkaynakların 0,57 milyar TL'ye (özkaynak kârlılığı –%37,6) gerilemesi, aktif toplamının 2,15 milyar TL'ye (cari oran 0,96) artması ve net borcun 0,78 milyar TL'ye (net borç/özkaynak 1,36) yükselmesi, likiditeyi zorlayarak cari oranı sektör medyanının (1,31) altında tuttu. Faaliyet nakit akışının 0,01 milyar TL'ye (önceki dönem 0,13 milyar TL) düşmesi, azalan kârlılık ve artan borç yükünün nakit üretimini sınırladığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

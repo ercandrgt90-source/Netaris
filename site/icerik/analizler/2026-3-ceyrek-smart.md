@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, FAVÖK ve aktif toplamı önceki döneme göre büyük artışlar gösterirken, özkaynak da %36,7 artarak bu büyümeyi desteklemiş; brüt kâr marjının %97,8'e yükselmesi, yüksek kârlı satışların artan aktif varlıklarla paralel olduğunu gösteriyor. Net kâr marjı ve özkaynak kârlılığı da %53,4 ve %13,8 seviyelerine çıkarak, kârlılık oranlarının sektör medyanının çok üzerinde olduğunu, ancak cari oranın %0,68'e düşmesi ve borç/özkaynak oranının %0,18'e gerilemesiyle likidite ve finansal kaldıraçta bir gerileme olduğunu ortaya koyuyor. Bu durum, kârlı büyümenin artan kısa vadeli likidite ihtiyacına ve borç yapısındaki hafif artışa rağmen özkaynakların güçlenmesiyle dengelendiğini gösteriyor.
+Hasılat, brüt kâr, FAVÖK ve aktif toplamı önceki döneme göre büyük artışlar gösterirken, özkaynak da %36,7 artarak bu büyümeyi desteklemiş; brüt kâr marjının %97,8'e yükselmesi, yüksek kârlı satışların artan aktif varlıklarla paralel olduğunu gösteriyor. Net kâr marjı ve özkaynak kârlılığı da %53,4 ve %13,8 seviyelerine çıkarak, kârlılık oranlarının sektör medyanının çok üzerinde olduğunu, ancak cari oranın 0,68'e düşmesi ve net borç/özkaynak oranının 0,18'e gerilemesiyle likidite ve finansal kaldıraçta bir gerileme olduğunu ortaya koyuyor. Bu durum, kârlı büyümenin artan kısa vadeli likidite ihtiyacına ve borç yapısındaki hafif artışa rağmen özkaynakların güçlenmesiyle dengelendiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

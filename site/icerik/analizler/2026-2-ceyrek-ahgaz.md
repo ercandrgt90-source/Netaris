@@ -1,7 +1,7 @@
 ---
 slug: ahgaz-2026-2-ceyrek
 baslik: AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat ile net kâr birlikte arttı; kârdaki artışın hasılattakini aşmasına rağmen net kâr marjı %10,5 ile sektör medyanı %11,4'ün altında kaldı, buna karşılık %1,9'luk özkaynak kârlılığı medyan %1,0'ın üzerinde konumlandı.…
+ozet: Hasılat ile net kâr birlikte arttı; kârdaki artışın hasılattakini aşmasına rağmen net kâr marjı %10,5 ile sektör medyanı %11,3'ün altında kaldı, buna karşılık %1,9'luk özkaynak kârlılığı medyan %0,8'ın üzerinde konumlandı.…
 sirket: AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.
 kod: AHGAZ
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ile net kâr birlikte arttı; kârdaki artışın hasılattakini aşmasına rağmen net kâr marjı %10,5 ile sektör medyanı %11,4'ün altında kaldı, buna karşılık %1,9'luk özkaynak kârlılığı medyan %1,0'ın üzerinde konumlandı. Özkaynak büyürken aktif toplamı daha geniş bir aralıkta arttı, yani bilançonun büyümesi yalnızca özkaynak tarafından karşılanmadı. Faaliyet nakit akışı yükselirken yatırım harcaması geriledi ve net borç kalemi artı değerden eksi değere geçti; bu, borç/özkaynağın -0,30 ile sektör medyanı 0,12'nin diğer tarafında, cari oranın ise 1,02 ile medyan 0,90'ın üzerinde yer almasıyla aynı yönde okunuyor.
+Hasılat ile net kâr birlikte arttı; kârdaki artışın hasılattakini aşmasına rağmen net kâr marjı %10,5 ile sektör medyanı %11,3'ün altında kaldı, buna karşılık %1,9'luk özkaynak kârlılığı medyan %0,8'ın üzerinde konumlandı. Özkaynak büyürken aktif toplamı daha geniş bir aralıkta arttı, yani bilançonun büyümesi yalnızca özkaynak tarafından karşılanmadı. Faaliyet nakit akışı yükselirken yatırım harcaması geriledi ve net borç kalemi artı değerden eksi değere geçti; bu, borç/özkaynağın -0,30 ile sektör medyanı 0,12'nin diğer tarafında, cari oranın ise 1,02 ile medyan 0,92'ın üzerinde yer almasıyla aynı yönde okunuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

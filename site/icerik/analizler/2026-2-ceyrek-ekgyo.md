@@ -1,7 +1,7 @@
 ---
 slug: ekgyo-2026-2-ceyrek
 baslik: EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılattaki gerilemeye kârdaki çok daha sert düşüş eşlik etti; net kâr marjı %3,3'e inerek sektör medyanı %14,3'ün altında, buna karşılık özkaynak kârlılığı %0,7 ile medyan %0,4'ün üzerinde konumlandı.…
+ozet: Hasılattaki gerilemeye kârdaki çok daha sert düşüş eşlik etti; net kâr marjı %3,3'e inerek sektör medyanı %18,3'ün altında, buna karşılık özkaynak kârlılığı %0,7 ile medyan %0,4'ün üzerinde konumlandı.…
 sirket: EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: EKGYO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki gerilemeye kârdaki çok daha sert düşüş eşlik etti; net kâr marjı %3,3'e inerek sektör medyanı %14,3'ün altında, buna karşılık özkaynak kârlılığı %0,7 ile medyan %0,4'ün üzerinde konumlandı. Aktif toplamı 240,07 milyar TL'den 440,01 milyar TL'ye çıkarken özkaynak 152,84 milyar TL'de kaldı; aradaki büyümenin karşılığı net borcun 13,12 milyar TL'den 63,41 milyar TL'ye yükselmesinde ve borç/özkaynak oranının 0,41'e, yani medyan 0,02'nin belirgin üzerine geçmesinde görülüyor. Faaliyet nakit akışının -10,44 milyar TL'den -13,95 milyar TL'ye derinleşmesi, aynı dönemde artan borç kalemiyle birlikte okunabilecek bir tabloyu tamamlıyor.
+Hasılattaki gerilemeye kârdaki çok daha sert düşüş eşlik etti; net kâr marjı %3,3'e inerek sektör medyanı %18,3'ün altında, buna karşılık özkaynak kârlılığı %0,7 ile medyan %0,4'ün üzerinde konumlandı. Aktif toplamı 240,07 milyar TL'den 440,01 milyar TL'ye çıkarken özkaynak 152,84 milyar TL'de kaldı; aradaki büyümenin karşılığı net borcun 13,12 milyar TL'den 63,41 milyar TL'ye yükselmesinde ve net borç/özkaynak oranının 0,41'e, yani medyan 0,00'nin belirgin üzerine geçmesinde görülüyor. Faaliyet nakit akışının -10,44 milyar TL'den -13,95 milyar TL'ye derinleşmesi, aynı dönemde artan borç kalemiyle birlikte okunabilecek bir tabloyu tamamlıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

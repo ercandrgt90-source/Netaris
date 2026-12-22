@@ -1,7 +1,7 @@
 ---
 slug: cimsa-2026-2-ceyrek
 baslik: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın düşmesi brüt kârı ve faaliyet kârını de-genleştirmiş, bu da brüt kâr marjının %20,6 seviyesinde kalmasına rağmen net kâr marjının %10,2'ye yükselmesine yol açmıştır; net kâr artışı özkaynakların %47,46'e yükselmesiyle özkaynak kârlılığının %2,8'e çıkmasını desteklemiştir.…
+ozet: Hasılatın düşmesi brüt kârı ve faaliyet kârını de-genleştirmiş, bu da brüt kâr marjının %20,6 seviyesinde kalmasına rağmen net kâr marjının %10,2'ye yükselmesine yol açmıştır; net kâr artışı özkaynakların %47,46'ya yükselmesiyle özkaynak kârlılığının %2,8'e çıkmasını desteklemiştir.…
 sirket: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: CIMSA
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârı ve faaliyet kârını de-genleştirmiş, bu da brüt kâr marjının %20,6 seviyesinde kalmasına rağmen net kâr marjının %10,2'ye yükselmesine yol açmıştır; net kâr artışı özkaynakların %47,46'e yükselmesiyle özkaynak kârlılığının %2,8'e çıkmasını desteklemiştir. Aktif toplamının %99,32'e ulaşması özkaynak artışıyla paralel bir büyüme sağlarken, net borçtaki artış (%26,20) borç/özkaynak oranını %0,55'e yükseltmiş ve cari oranı %0,88 ile sektör medyanının altında bırakmıştır. Faaliyet nakit akışının negatifleşmesi yatırım harcamasının %2,26'ya gerilemesiyle birlikte, likidite sıkışıklığının artmasına rağmen kârlılık göstergeleri sektör ortalamalarının üzerindedir.
+Hasılatın düşmesi brüt kârı ve faaliyet kârını de-genleştirmiş, bu da brüt kâr marjının %20,6 seviyesinde kalmasına rağmen net kâr marjının %10,2'ye yükselmesine yol açmıştır; net kâr artışı özkaynakların %47,46'ya yükselmesiyle özkaynak kârlılığının %2,8'e çıkmasını desteklemiştir. Aktif toplamının %99,32'ye ulaşması özkaynak artışıyla paralel bir büyüme sağlarken, net borçtaki artış (%26,20) net borç/özkaynak oranını 0,55'e yükseltmiş ve cari oranı 0,88 ile sektör medyanının altında bırakmıştır. Faaliyet nakit akışının negatifleşmesi yatırım harcamasının %2,26'ya gerilemesiyle birlikte, likidite sıkışıklığının artmasına rağmen kârlılık göstergeleri sektör ortalamalarının üzerindedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

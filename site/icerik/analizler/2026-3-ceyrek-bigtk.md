@@ -1,7 +1,7 @@
 ---
 slug: bigtk-2026-3-ceyrek
 baslik: BİG MEDYA TEKNOLOJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %18,5 düşmesi brüt kârın negatifleşmesine ve brüt kâr marjının %10,9'a kaymasına yol açtı; bu kâr erozyonu faaliyete ilişkin zararların artmasıyla birlikte FAVÖK'ün önceki dönemdeki –%0,05'ten +%0,02'ye yükselmesine ve net kârın –%0,04'ten –%0,08'e derinleşmesine neden oldu.…
+ozet: Aktif toplamının %528 artışı, net borcun %52,5 azalmasıyla birlikte cari oranı 0,87'ye düşürürken, özkaynak seviyesindeki hafif azalma (%2) özkaynak kârlılığının –%5,1'e gerilemesine katkı sağladı.…
 sirket: BİG MEDYA TEKNOLOJİ A.Ş.
 kod: BIGTK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,5 düşmesi brüt kârın negatifleşmesine ve brüt kâr marjının %10,9'a kaymasına yol açtı; bu kâr erozyonu faaliyete ilişkin zararların artmasıyla birlikte FAVÖK'ün önceki dönemdeki –%0,05'ten +%0,02'ye yükselmesine ve net kârın –%0,04'ten –%0,08'e derinleşmesine neden oldu. Aktif toplamının %528 artışı, net borcun %52,5 azalmasıyla birlikte cari oranı %0,87'ye düşürürken, özkaynak seviyesindeki hafif azalma (%2) özkaynak kârlılığının –%5,1'e gerilemesine katkı sağladı. Faaliyet nakit akışı ve yatırım harcamasının sırasıyla %10.745,9 ve %941,4 artması, artan aktif büyüklüğüne paralel olarak likidite akışının genişlediğini gösteriyor.
+Aktif toplamının %528 artışı, net borcun %52,5 azalmasıyla birlikte cari oranı 0,87'ye düşürürken, özkaynak seviyesindeki hafif azalma (%2) özkaynak kârlılığının –%5,1'e gerilemesine katkı sağladı. Faaliyet nakit akışı ve yatırım harcamasının sırasıyla %10.745,9 ve %941,4 artması, artan aktif büyüklüğüne paralel olarak likidite akışının genişlediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

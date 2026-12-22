@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 4,36 milyar TL'den 3,28 milyar TL'ye düşmesi brüt kârın 0,85 milyar TL'den 0,37 milyar TL'ye gerilemesine, bunun sonucunda brüt kâr marjının %16,0'dan %8,4'e inmesine yol açtı; brüt kârdaki azalma faaliyet kârını da 0,46 milyar TL'den 0,01 milyar TL'ye, ardından net kârı 0,24 milyar TL'den –0,06 milyar TL'ye (net kâr marjı –%4,2) sürükledi. Özkaynak 9,17 milyar TL'den 12,49 milyar TL'ye yükselirken aktif toplamı 13,43 milyar TL'den 16,75 milyar TL'ye artmış, bu artış net borcun 2,35 milyar TL'den 1,82 milyar TL'ye düşmesiyle birlikte borç/özkaynak oranının %0,13'dan %0,15'e hafif yükselmesine neden oldu. Cari oran 1,29'dan 2,21'e yükselmiş, faaliyet nakit akışı 0,67 milyar TL'den 0,73 milyar TL'ye artmış; yatırım harcaması ise 0,12 milyar TL'den 0,11 milyar TL'ye azalmıştır.
+Hasılatın 4,36 milyar TL'den 3,28 milyar TL'ye düşmesi brüt kârın 0,85 milyar TL'den 0,37 milyar TL'ye gerilemesine, bunun sonucunda brüt kâr marjının %16,0'dan %8,4'e inmesine yol açtı; brüt kârdaki azalma faaliyet kârını da 0,46 milyar TL'den 0,01 milyar TL'ye, ardından net kârı 0,24 milyar TL'den –0,06 milyar TL'ye (net kâr marjı –%4,2) sürükledi. Özkaynak 9,17 milyar TL'den 12,49 milyar TL'ye yükselirken aktif toplamı 13,43 milyar TL'den 16,75 milyar TL'ye artmış, bu artış net borcun 2,35 milyar TL'den 1,82 milyar TL'ye düşmesiyle birlikte net borç/özkaynak oranının 0,13'ten 0,15'e hafif yükselmesine neden oldu. Cari oran 1,29'dan 2,21'e yükselmiş, faaliyet nakit akışı 0,67 milyar TL'den 0,73 milyar TL'ye artmış; yatırım harcaması ise 0,12 milyar TL'den 0,11 milyar TL'ye azalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

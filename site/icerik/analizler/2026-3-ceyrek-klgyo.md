@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4 seviyelerinin altında kalmasına rağmen, borç/özkaynak oranı 0,05 (önceki 0,00) ile sektör medyanı 0,02'nin üzerine çıkmıştır.
+Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4 seviyelerinin altında kalmasına rağmen, net borç/özkaynak oranı 0,05 (önceki 0,00) ile sektör medyanı 0,02'nin üzerine çıkmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

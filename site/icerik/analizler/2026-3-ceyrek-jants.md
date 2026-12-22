@@ -1,7 +1,7 @@
 ---
 slug: jants-2026-3-ceyrek
 baslik: JANTSA JANT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %36,7 artmasıyla birlikte brüt kâr da %27,2 yükselmiş, fakat brüt kâr marjı %12,0 seviyesinde sektör medyanı %16,9'un altında kalmıştır; bu durum, satışların artışının kârlılık oranını yeterince yükseltemediğini gösterir.…
+ozet: Hasılatın %36,7 artmasıyla birlikte brüt kâr da %27,2 yükselmiş, fakat brüt kâr marjı %12,0 seviyesinde sektör medyanı %16,7'un altında kalmıştır; bu durum, satışların artışının kârlılık oranını yeterince yükseltemediğini gösterir.…
 sirket: JANTSA JANT SANAYİ VE TİCARET A.Ş.
 kod: JANTS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %36,7 artmasıyla birlikte brüt kâr da %27,2 yükselmiş, fakat brüt kâr marjı %12,0 seviyesinde sektör medyanı %16,9'un altında kalmıştır; bu durum, satışların artışının kârlılık oranını yeterince yükseltemediğini gösterir. Faaliyet kârı negatif %137,9 değişimle –0,02 milyar TL'ye gerilemiş, FAVÖK ise %45,0 düşüşle 0,09 milyar TL'ye inmiş; bu düşüş, faaliyet giderlerinin gelir artışını aşmasıyla ilişkilidir. Özkaynak %41,5 artarak 8,99 milyar TL'ye yükselmiş, aktif toplamı %58,8 artarak 14,13 milyar TL olmuş, net borç ise %85,3 artışla 0,49 milyar TL'ye çıkmış; bu büyüme bilanço kalemlerinin aynı dönemde yükselmesiyle paralel bir şekilde gerçekleşmiştir.
+Hasılatın %36,7 artmasıyla birlikte brüt kâr da %27,2 yükselmiş, fakat brüt kâr marjı %12,0 seviyesinde sektör medyanı %16,7'un altında kalmıştır; bu durum, satışların artışının kârlılık oranını yeterince yükseltemediğini gösterir. Faaliyet kârı negatif %137,9 değişimle –0,02 milyar TL'ye gerilemiş, FAVÖK ise %45,0 düşüşle 0,09 milyar TL'ye inmiş; bu düşüş, faaliyet giderlerinin gelir artışını aşmasıyla ilişkilidir. Özkaynak %41,5 artarak 8,99 milyar TL'ye yükselmiş, aktif toplamı %58,8 artarak 14,13 milyar TL olmuş, net borç ise %85,3 artışla 0,49 milyar TL'ye çıkmış; bu büyüme bilanço kalemlerinin aynı dönemde yükselmesiyle paralel bir şekilde gerçekleşmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

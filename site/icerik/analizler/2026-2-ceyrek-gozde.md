@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor. Özkaynak %5,7 artarak 27,50 milyar TL'ye ulaşmış, aktif toplamı %7,6 artışla 28,95 milyar TL olmuş; aynı dönemde net borç %59,0 artışla 1,42 milyar TL'ye çıkmış ve cari oran 0,05 (sektör medyanı 1,47) ile borç/özkaynak oranı 0,05 (sektör medyanı 0,07) düşük seviyelerde seyrediyor. Faaliyet nakit akışı ise –%98,2 değişimle 0,07 milyar TL'ye düşmüş, bu da negatif kâr ve artan borçla birlikte likidite sıkışıklığını yansıtıyor.
+Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor. Özkaynak %5,7 artarak 27,50 milyar TL'ye ulaşmış, aktif toplamı %7,6 artışla 28,95 milyar TL olmuş; aynı dönemde net borç %59,0 artışla 1,42 milyar TL'ye çıkmış ve cari oran 0,05 (sektör medyanı 1,47) ile net borç/özkaynak oranı 0,05 (sektör medyanı 0,07) düşük seviyelerde seyrediyor. Faaliyet nakit akışı ise –%98,2 değişimle 0,07 milyar TL'ye düşmüş, bu da negatif kâr ve artan borçla birlikte likidite sıkışıklığını yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr artışı (%27,9) net kâr marjının (%14,2) yükselmesine paralel olarak gerçekleşirken, faaliyet kârı düşüşü (%0,08) FAVÖK (%0,62) azalışıyla birlikte şirketin operasyonel kârlılığının gerilediğini gösteriyor; aynı dönemde özkaynak (%8,94) ve aktif toplamı (%16,47) artarken net borç (%6,34) da yükselmiş, bu da borç/özkaynak oranının (%0,71) sektör medyanının (%0,21) üzerinde kalmasına yol açtı. Cari oran (%0,51) ise likiditeyi sınırlayan bir seviyede kalmış, bu durum artan özkaynak ve aktif büyüklüğüne rağmen kısa vadeli yükümlülüklerin daha fazla olduğu anlamına geliyor. Faaliyet nakit akışı (%1,27) yatırım harcamasının (%0,11) üzerine çıkması, operasyonlardan sağlanan nakdin yatırım ihtiyaçlarını karşılamada yeterli olduğunu, ancak düşük cari oran ve yüksek borç/özkaynak oranının finansal risk profilini artırdığını ortaya koyuyor.
+Brüt kâr artışı (%27,9) net kâr marjının (%14,2) yükselmesine paralel olarak gerçekleşirken, faaliyet kârı düşüşü (%0,08) FAVÖK (%0,62) azalışıyla birlikte şirketin operasyonel kârlılığının gerilediğini gösteriyor; aynı dönemde özkaynak (%8,94) ve aktif toplamı (%16,47) artarken net borç (%6,34) da yükselmiş, bu da net borç/özkaynak oranının (0,71) sektör medyanının (0,20) üzerinde kalmasına yol açtı. Cari oran (0,51) ise likiditeyi sınırlayan bir seviyede kalmış, bu durum artan özkaynak ve aktif büyüklüğüne rağmen kısa vadeli yükümlülüklerin daha fazla olduğu anlamına geliyor. Faaliyet nakit akışı (%1,27) yatırım harcamasının (%0,11) üzerine çıkması, operasyonlardan sağlanan nakdin yatırım ihtiyaçlarını karşılamada yeterli olduğunu, ancak düşük cari oran ve yüksek net borç/özkaynak oranının finansal risk profilini artırdığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

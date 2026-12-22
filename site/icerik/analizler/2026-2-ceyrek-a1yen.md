@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat iki dönemde de aynı düzeyde kalırken net kâr eksiden artıya geçti; kârın kaynağı ciro büyümesi değil, satış dışı kalemler tarafında oluştu ve bu durum net kâr marjını sektör medyanının üzerine taşıdı. Buna karşın özkaynak ve aktif toplamı birlikte genişlediği için aynı kâr daha büyük bir sermaye tabanına bölündü ve özkaynak kârlılığı sektör medyanının altında kaldı. Net borç gerilerken borç/özkaynak sektör medyanının altında, cari oran ise üstünde konumlandı; faaliyet nakit akışı ise negatif bölgede kalmayı sürdürerek kârdaki dönüşten ayrıştı.
+Hasılat iki dönemde de aynı düzeyde kalırken net kâr eksiden artıya geçti; kârın kaynağı ciro büyümesi değil, satış dışı kalemler tarafında oluştu ve bu durum net kâr marjını sektör medyanının üzerine taşıdı. Buna karşın özkaynak ve aktif toplamı birlikte genişlediği için aynı kâr daha büyük bir sermaye tabanına bölündü ve özkaynak kârlılığı sektör medyanının altında kaldı. Net borç gerilerken net borç/özkaynak sektör medyanının altında, cari oran ise üstünde konumlandı; faaliyet nakit akışı ise negatif bölgede kalmayı sürdürerek kârdaki dönüşten ayrıştı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

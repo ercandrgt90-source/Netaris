@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %44,9 artması brüt kârın %15,4 yükselmesine, ardından faaliyet kârı ve FAVÖK'ün %19,2 artışına yol açtı; bu kâr artışları net kârın %14,1 yükselmesiyle sonuçlandı ve özkaynakların %56,6 artışıyla aktif toplamının %67,6 büyümesi desteklendi. Brüt kâr marjı %64,8'den %51,6'ya gerilerken net kâr marjı %17,4'ten %13,7'ye düştü; her iki marj da sektör medyanının çok üzerindeydi. Cari oran %5,57'den 4,68'e düşerken borç/özkaynak oranı -%0,06'ya gerileyerek sektör medyanının %0,20'sinin altında kaldı.
+Hasılatın %44,9 artması brüt kârın %15,4 yükselmesine, ardından faaliyet kârı ve FAVÖK'ün %19,2 artışına yol açtı; bu kâr artışları net kârın %14,1 yükselmesiyle sonuçlandı ve özkaynakların %56,6 artışıyla aktif toplamının %67,6 büyümesi desteklendi. Brüt kâr marjı %64,8'den %51,6'ya gerilerken net kâr marjı %17,4'ten %13,7'ye düştü; her iki marj da sektör medyanının çok üzerindeydi. Cari oran 5,57'den 4,68'e düşerken net borç/özkaynak oranı -0,06'ya gerileyerek sektör medyanının 0,20'sinin altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

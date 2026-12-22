@@ -1,7 +1,7 @@
 ---
 slug: atatp-2026-2-ceyrek
 baslik: ATP YAZILIM VE TEKNOLOJİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %89,7 brüt kâr marjı ile birlikte yükselmesi brüt kârı %3,20 milyar olarak artırırken, bu artış faaliyet kârı ve FAVÖK'te de sırasıyla %2,58 milyar ve %2,73 milyar artışa yol açtı; net kâr ise %1,34 milyar olarak yükseldi.…
+ozet: Hasılatın %89,7 brüt kâr marjı ile birlikte yükselmesi brüt kârı 3,20 milyar olarak artırırken, bu artış faaliyet kârı ve FAVÖK'te de sırasıyla 2,58 milyar ve 2,73 milyar artışa yol açtı; net kâr ise 1,34 milyar olarak yükseldi.…
 sirket: ATP YAZILIM VE TEKNOLOJİ A.Ş.
 kod: ATATP
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %89,7 brüt kâr marjı ile birlikte yükselmesi brüt kârı %3,20 milyar olarak artırırken, bu artış faaliyet kârı ve FAVÖK'te de sırasıyla %2,58 milyar ve %2,73 milyar artışa yol açtı; net kâr ise %1,34 milyar olarak yükseldi. Özkaynakların %10,29 milyar'a çıkması aktif toplamının %11,05 milyar'a yükselmesiyle paralel seyredirken, negatif net borç seviyesinin hafifçe (-%0,39 milyar) artması cari oranı 2,13'e, borç/özkaynak oranını ise –%0,04'e taşıdı. Faaliyet nakit akışı düşerken (0,56 milyar) yatırım harcaması hafif artış gösterdi (0,48 milyar), bu da nakit akışı-yatırım dengesinin daraldığını gösteriyor.
+Hasılatın %89,7 brüt kâr marjı ile birlikte yükselmesi brüt kârı 3,20 milyar olarak artırırken, bu artış faaliyet kârı ve FAVÖK'te de sırasıyla 2,58 milyar ve 2,73 milyar artışa yol açtı; net kâr ise 1,34 milyar olarak yükseldi. Özkaynakların 10,29 milyar'a çıkması aktif toplamının 11,05 milyar'a yükselmesiyle paralel seyredirken, negatif net borç seviyesinin hafifçe (-0,39 milyar) artması cari oranı 2,13'e, net borç/özkaynak oranını ise -0,04'e taşıdı. Faaliyet nakit akışı düşerken (0,56 milyar) yatırım harcaması hafif artış gösterdi (0,48 milyar), bu da nakit akışı-yatırım dengesinin daraldığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

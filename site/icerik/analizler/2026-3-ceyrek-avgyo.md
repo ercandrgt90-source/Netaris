@@ -1,7 +1,7 @@
 ---
 slug: avgyo-2026-3-ceyrek
 baslik: AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %0,5 artmasıyla birlikte aktif toplamı %46,0 yükselirken net kâr -0,05 milyar TL'ye gerilemiş ve net kâr marjı -%262,5 olarak sektör medyanının %22,3'ünden çok daha düşük kalmıştır; özkaynak ise %21,9 artarak 2,35 milyar TL'ye ulaşmış, bu da özkaynak kârlılığının -%2,1 olmasına rağmen…
+ozet: Hasılatın %0,5 artmasıyla birlikte aktif toplamı %46,0 yükselirken net kâr -0,05 milyar TL'ye gerilemiş ve net kâr marjı -%262,5 olarak sektör medyanının %22,3'ünden çok daha düşük kalmıştır; özkaynak ise %21,9 artarak 2,35 milyar TL'ye ulaşmış, bu da özkaynak kârlılığının -%2,1 olmasına rağmen net…
 sirket: AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AVGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %0,5 artmasıyla birlikte aktif toplamı %46,0 yükselirken net kâr -0,05 milyar TL'ye gerilemiş ve net kâr marjı -%262,5 olarak sektör medyanının %22,3'ünden çok daha düşük kalmıştır; özkaynak ise %21,9 artarak 2,35 milyar TL'ye ulaşmış, bu da özkaynak kârlılığının -%2,1 olmasına rağmen borç/özkaynak oranının 0,00 (sektör medyanı 0,01) olarak sabit kalmasını sağlamıştır. Faaliyet nakit akışı önceki dönemde 0,03 milyar TL iken -0,02 milyar TL'ye düşmüş, bu da net borcun -0,01 milyar TL (önceki -0,16 milyar TL) seviyesine iyileşmesinde etkili olmuştur.
+Hasılatın %0,5 artmasıyla birlikte aktif toplamı %46,0 yükselirken net kâr -0,05 milyar TL'ye gerilemiş ve net kâr marjı -%262,5 olarak sektör medyanının %22,3'ünden çok daha düşük kalmıştır; özkaynak ise %21,9 artarak 2,35 milyar TL'ye ulaşmış, bu da özkaynak kârlılığının -%2,1 olmasına rağmen net borç/özkaynak oranının 0,00 (sektör medyanı 0,04) olarak sabit kalmasını sağlamıştır. Faaliyet nakit akışı önceki dönemde 0,03 milyar TL iken -0,02 milyar TL'ye düşmüş, bu da net borcun -0,01 milyar TL (önceki -0,16 milyar TL) seviyesine iyileşmesinde etkili olmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,0 artmasıyla birlikte aktif toplamı %30,1 yükselirken, brüt kâr marjının -%69,0 seviyesine gerilemesi brüt kârın -1,11 milyar TL'ye düşmesine yol açtı; bu negatif kâr marjı net kârın %54,3'e yükselerek 0,87 milyar TL pozitifleşmesiyle ters bir ilişki gösterdi. Özkaynakların %21,6 artması özkaynak kârlılığını %6,4'e taşıdı ve borç/özkaynak oranının 0,00 olması cari oranı 0,68'ye (sektör medyanı 0,67) yaklaştırdı. Faaliyet nakit akışı -2,08 milyar TL'ye iyileşirken yatırım harcaması %40,3 artarak 2,80 milyar TL oldu; nakit çıkışının azalması ve yatırım artışı özkaynak artışıyla paralel seyretti.
+Hasılatın %32,0 artmasıyla birlikte aktif toplamı %30,1 yükselirken, brüt kâr marjının -%69,0 seviyesine gerilemesi brüt kârın -1,11 milyar TL'ye düşmesine yol açtı; bu negatif kâr marjı net kârın %54,3'e yükselerek 0,87 milyar TL pozitifleşmesiyle ters bir ilişki gösterdi. Özkaynakların %21,6 artması özkaynak kârlılığını %6,4'e taşıdı ve net borç/özkaynak oranının 0,00 olması cari oranı 0,68'e (sektör medyanı 0,67) yaklaştırdı. Faaliyet nakit akışı -2,08 milyar TL'ye iyileşirken yatırım harcaması %40,3 artarak 2,80 milyar TL oldu; nakit çıkışının azalması ve yatırım artışı özkaynak artışıyla paralel seyretti.
 
 ## 2026 haziran–ağustos — bir yıl öncesine göre
 

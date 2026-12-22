@@ -1,7 +1,7 @@
 ---
 slug: bagfs-2026-3-ceyrek
 baslik: BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,5 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi.…
+ozet: Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,1 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi.…
 sirket: BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.
 kod: BAGFS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,5 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi. Faaliyet nakit akışı %318,9 artış gösterse de faaliyet kârı -0,23 milyar TL ve FAVÖK -%70,2 düşüşle 0,09 milyar TL'ye geriledi.
+Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,1 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi. Faaliyet nakit akışı %318,9 artış gösterse de faaliyet kârı -0,23 milyar TL ve FAVÖK -%70,2 düşüşle 0,09 milyar TL'ye geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

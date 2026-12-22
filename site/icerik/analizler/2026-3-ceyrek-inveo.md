@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat -4,84 milyar TL'ye gerileyerek önceki -4,26 milyar TL'den düşmüş, bu düşüşle birlikte faaliyet kârı -4,87 milyar TL'ye ve net kâr -4,53 milyar TL'ye yükselmiş; özkaynak 8,87 milyar TL'ye gerileyip %29,6 azalmışken aktif toplamı 15,78 milyar TL'ye %10,4 artmış; net borç 6,75 milyar TL'ye %343,9 yükselmiş ve faaliyet nakit akışı 1,18 milyar TL'ye %608,6 artarak özkaynak/kârlılık ve borç/özkaynak oranlarının sektörel medyanların çok altında kalmasına yol açmıştır.
+Hasılat -4,84 milyar TL'ye gerileyerek önceki -4,26 milyar TL'den düşmüş, bu düşüşle birlikte faaliyet kârı -4,87 milyar TL'ye ve net kâr -4,53 milyar TL'ye yükselmiş; özkaynak 8,87 milyar TL'ye gerileyip %29,6 azalmışken aktif toplamı 15,78 milyar TL'ye %10,4 artmış; net borç 6,75 milyar TL'ye %343,9 yükselmiş ve faaliyet nakit akışı 1,18 milyar TL'ye %608,6 artarak özkaynak/kârlılık ve net borç/özkaynak oranlarının sektörel medyanların çok altında kalmasına yol açmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

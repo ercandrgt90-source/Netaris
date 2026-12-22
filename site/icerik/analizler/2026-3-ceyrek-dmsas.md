@@ -1,7 +1,7 @@
 ---
 slug: dmsas-2026-3-ceyrek
 baslik: DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %8,1 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor.…
+ozet: Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %7,9 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor.…
 sirket: DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.
 kod: DMSAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %8,1 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor. Faaliyet kârı ve net kârın negatif kalması, FAVÖK'ün %1,6 düşmesi ve faaliyet nakit akışının -0,09 milyar TL'ye gerilemesi, artan gelir ve özkaynakların kârlılık ve nakit üretiminde yeterli destek sağlayamadığını ortaya koyuyor.
+Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %7,9 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor. Faaliyet kârı ve net kârın negatif kalması, FAVÖK'ün %1,6 düşmesi ve faaliyet nakit akışının -0,09 milyar TL'ye gerilemesi, artan gelir ve özkaynakların kârlılık ve nakit üretiminde yeterli destek sağlayamadığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

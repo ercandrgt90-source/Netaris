@@ -1,7 +1,7 @@
 ---
 slug: esen-2026-3-ceyrek
 baslik: ESENBOĞA ELEKTRİK ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %38,6 artarken net kâr %91,1 düşmüş, bu durum net kâr marjının %2,0 seviyesine gerilemesine yol açmıştır; aynı dönemde özkaynak %23,9 ve aktif toplamı %49,5 yükselmiş, bu da özkaynak kârlılığının %0,1 olarak düşük kalmasına ve cari oranın %0,63 ile sektör medyanı %0,84'ün altında kalmasına…
+ozet: Hasılat %38,6 artarken net kâr %91,1 düşmüş, bu durum net kâr marjının %2,0 seviyesine gerilemesine yol açmıştır; aynı dönemde özkaynak %23,9 ve aktif toplamı %49,5 yükselmiş, bu da özkaynak kârlılığının %0,1 olarak düşük kalmasına ve cari oranın 0,63 ile sektör medyanı 0,84'ün altında kalmasına…
 sirket: ESENBOĞA ELEKTRİK ÜRETİM A.Ş.
 kod: ESEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %38,6 artarken net kâr %91,1 düşmüş, bu durum net kâr marjının %2,0 seviyesine gerilemesine yol açmıştır; aynı dönemde özkaynak %23,9 ve aktif toplamı %49,5 yükselmiş, bu da özkaynak kârlılığının %0,1 olarak düşük kalmasına ve cari oranın %0,63 ile sektör medyanı %0,84'ün altında kalmasına neden olmuştur. Faaliyet nakit akışı %18,9 azalmışken yatırım harcaması %37,9 artmış, bu da artan varlık tabanına rağmen nakit akışının gerilemesine işaret eder. Artan özkaynak ve aktif toplamı, düşük net kâr ve nakit akışıyla birlikte, özkaynak kârlılığı ve cari oran gibi karlılık ve likidite göstergelerinin sektör medyanının gerisinde kalmasına yansımıştır.
+Hasılat %38,6 artarken net kâr %91,1 düşmüş, bu durum net kâr marjının %2,0 seviyesine gerilemesine yol açmıştır; aynı dönemde özkaynak %23,9 ve aktif toplamı %49,5 yükselmiş, bu da özkaynak kârlılığının %0,1 olarak düşük kalmasına ve cari oranın 0,63 ile sektör medyanı 0,84'ün altında kalmasına neden olmuştur. Faaliyet nakit akışı %18,9 azalmışken yatırım harcaması %37,9 artmış, bu da artan varlık tabanına rağmen nakit akışının gerilemesine işaret eder. Artan özkaynak ve aktif toplamı, düşük net kâr ve nakit akışıyla birlikte, özkaynak kârlılığı ve cari oran gibi karlılık ve likidite göstergelerinin sektör medyanının gerisinde kalmasına yansımıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

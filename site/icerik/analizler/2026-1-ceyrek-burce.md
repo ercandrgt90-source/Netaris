@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,0 artması brüt kârın %2781,7 yükselmesine yol açtı; brüt kâr marjının %8,9 olması ise faaliyet ve net kârların hâlâ negatif kalmasına rağmen zararların daralmasına katkı sağladı. Faaliyet ve net kârlardaki iyileşme (faaliyet kârı -%0,03, net kâr -%0,03) özkaynakların %17,2 artması ve aktif toplamının %41,6 yükselmesiyle birlikte özkaynak kârlılığının -%2,2'ye gerilemesine yansıdı. Net borçtaki %13807,3 artış (0,21 milyar TL) cari oranı 0,99 ve borç/özkaynak oranını %0,17 tutarak likiditeyi sınırlasa da, yatırım harcamasındaki %62,5 azalma bilanço büyüklüğünün artışına karşılık gelmedi.
+Hasılatın %23,0 artması brüt kârın %2781,7 yükselmesine yol açtı; brüt kâr marjının %8,9 olması ise faaliyet ve net kârların hâlâ negatif kalmasına rağmen zararların daralmasına katkı sağladı. Faaliyet ve net kârlardaki iyileşme (faaliyet kârı -%0,03, net kâr -%0,03) özkaynakların %17,2 artması ve aktif toplamının %41,6 yükselmesiyle birlikte özkaynak kârlılığının -%2,2'ye gerilemesine yansıdı. Net borçtaki %13807,3 artış (0,21 milyar TL) cari oranı 0,99 ve net borç/özkaynak oranını 0,17 tutarak likiditeyi sınırlasa da, yatırım harcamasındaki %62,5 azalma bilanço büyüklüğünün artışına karşılık gelmedi.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 

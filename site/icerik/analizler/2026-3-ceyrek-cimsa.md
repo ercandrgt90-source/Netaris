@@ -1,7 +1,7 @@
 ---
 slug: cimsa-2026-3-ceyrek
 baslik: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Aktif toplamının %25,4 artması özkaynakların %24,0 yükselmesiyle dengelenirken, net borçtaki %21,4 artış borç/özkaynak oranını %0,50'ye (sektör medyanı %0,09) yükselterek likiditeyi zorlayan bir yapı oluşturmuş; bu durum cari oranın %0,89 (sektör medyanı 1,63) altında kalmasıyla da destekleniyor.…
+ozet: Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 azalması, artan kârlılığa rağmen nakit üretimindeki gerilemenin ve sermaye harcamalarındaki kısıtlamanın bir arada gerçekleştiğini ortaya koyuyor.
 sirket: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: CIMSA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Aktif toplamının %25,4 artması özkaynakların %24,0 yükselmesiyle dengelenirken, net borçtaki %21,4 artış borç/özkaynak oranını %0,50'ye (sektör medyanı %0,09) yükselterek likiditeyi zorlayan bir yapı oluşturmuş; bu durum cari oranın %0,89 (sektör medyanı 1,63) altında kalmasıyla da destekleniyor. Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 azalması, artan kârlılığa rağmen nakit üretimindeki gerilemenin ve sermaye harcamalarındaki kısıtlamanın bir arada gerçekleştiğini ortaya koyuyor.
+Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 azalması, artan kârlılığa rağmen nakit üretimindeki gerilemenin ve sermaye harcamalarındaki kısıtlamanın bir arada gerçekleştiğini ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

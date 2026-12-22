@@ -1,7 +1,7 @@
 ---
 slug: dofrb-2026-2-ceyrek
 baslik: DOF ROBOTİK SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %57,1 brüt kâr marjı ile %25,7 net kâr marjına dönüşmesi, brüt kârın %57,1 oranında kalırken faaliyet ve FAVÖK kârları düşüş gösterdiği için net kârın artışına yol açtı; aynı zamanda özkaynakların %2,8 kârlılığı, artan net kâr ve düşük %0,09 borç/özkaynak oranı sayesinde cari oranının…
+ozet: Hasılatın %57,1 brüt kâr marjı ile %25,7 net kâr marjına dönüşmesi, brüt kârın %57,1 oranında kalırken faaliyet ve FAVÖK kârları düşüş gösterdiği için net kârın artışına yol açtı; aynı zamanda özkaynakların %2,8 kârlılığı, artan net kâr ve düşük %0,09 net borç/özkaynak oranı sayesinde cari oranının…
 sirket: DOF ROBOTİK SANAYİ A.Ş.
 kod: DOFRB
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,1 brüt kâr marjı ile %25,7 net kâr marjına dönüşmesi, brüt kârın %57,1 oranında kalırken faaliyet ve FAVÖK kârları düşüş gösterdiği için net kârın artışına yol açtı; aynı zamanda özkaynakların %2,8 kârlılığı, artan net kâr ve düşük %0,09 borç/özkaynak oranı sayesinde cari oranının %2,16'ya yükselmesine katkıda bulundu. Özkaynakların 0,40 milyar TL'den 2,34 milyar TL'ye büyük artışı, net borcun 0,96 milyar TL'den 0,22 milyar TL'ye düşmesiyle özkaynak-borç dengesini iyileştirirken, aktif toplamının 1,68 milyar TL'den 4,01 milyar TL'ye yükselmesi varlık bazlı büyümeyi gösterdi. Faaliyet nakit akışının –0,19 milyar TL'den –0,37 milyar TL'ye derinleşmesi, yatırım harcamasının 0,00 milyar TL'den 0,29 milyar TL'ye çıkmasıyla birlikte, artan faaliyet ve yatırım harcamalarının nakit çıkışını artırdığı, ancak kârlılık oranlarının sektör medyanının çok üzerinde kalmasını sağladı.
+Hasılatın %57,1 brüt kâr marjı ile %25,7 net kâr marjına dönüşmesi, brüt kârın %57,1 oranında kalırken faaliyet ve FAVÖK kârları düşüş gösterdiği için net kârın artışına yol açtı; aynı zamanda özkaynakların %2,8 kârlılığı, artan net kâr ve düşük %0,09 net borç/özkaynak oranı sayesinde cari oranının 2,16'ya yükselmesine katkıda bulundu. Özkaynakların 0,40 milyar TL'den 2,34 milyar TL'ye büyük artışı, net borcun 0,96 milyar TL'den 0,22 milyar TL'ye düşmesiyle özkaynak-borç dengesini iyileştirirken, aktif toplamının 1,68 milyar TL'den 4,01 milyar TL'ye yükselmesi varlık bazlı büyümeyi gösterdi. Faaliyet nakit akışının –0,19 milyar TL'den –0,37 milyar TL'ye derinleşmesi, yatırım harcamasının 0,00 milyar TL'den 0,29 milyar TL'ye çıkmasıyla birlikte, artan faaliyet ve yatırım harcamalarının nakit çıkışını artırdığı, ancak kârlılık oranlarının sektör medyanının çok üzerinde kalmasını sağladı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

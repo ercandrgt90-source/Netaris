@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 37,64 milyar TL'den 54,17 milyar TL'ye çıkarken faaliyet kârı ve FAVÖK bir miktar geriledi; yani ciro büyümesi faaliyet düzeyine yansımadı ve net kâr marjı %14,1 ile sektör medyanı olan %14,7'nin altında kaldı. Buna karşın net kâr 5,22 milyar TL'den 7,40 milyar TL'ye yükseldi — artış faaliyet kârının dışından geldi ve net borcun eksi 28,70 milyar TL'den eksi 36,70 milyar TL'ye inmesiyle, yani net nakit pozisyonunun büyümesiyle aynı yönde hareket etti. Özkaynak 26,72 milyar TL'den 40,05 milyar TL'ye, aktif toplamı 107,09 milyar TL'den 145,27 milyar TL'ye genişlemiş olmasına rağmen özkaynak kârlılığı %9,8 ile sektör medyanı %4,5'in üzerinde konumlandı; faaliyet nakit akışı 1,47 milyar TL'ye çıkarken yatırım harcaması da 0,18 milyar TL'den 0,55 milyar TL'ye yükseldi.
+Hasılat 37,64 milyar TL'den 54,17 milyar TL'ye çıkarken faaliyet kârı ve FAVÖK bir miktar geriledi; yani ciro büyümesi faaliyet düzeyine yansımadı ve net kâr marjı %14,1 ile sektör medyanı olan %14,7'nin altında kaldı. Buna karşın net kâr 5,22 milyar TL'den 7,40 milyar TL'ye yükseldi — artış faaliyet kârının dışından geldi ve net borcun eksi 28,70 milyar TL'den eksi 36,70 milyar TL'ye inmesiyle, yani net nakit pozisyonunun büyümesiyle aynı yönde hareket etti. Özkaynak 26,72 milyar TL'den 40,05 milyar TL'ye, aktif toplamı 107,09 milyar TL'den 145,27 milyar TL'ye genişlemiş olmasına rağmen özkaynak kârlılığı %9,8 ile sektör medyanı %5,4'in üzerinde konumlandı; faaliyet nakit akışı 1,47 milyar TL'ye çıkarken yatırım harcaması da 0,18 milyar TL'den 0,55 milyar TL'ye yükseldi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

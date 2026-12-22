@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesi brüt kârı ve brüt kâr marjını %23,8 seviyesinde tutmasına rağmen hafif gerilemesine yol açtı; brüt kârdaki azalma faaliyet kârı ve FAVÖK'teki düşüşle paralel ilerleyerek bu kalemlerin birbirini izlediği görülüyor. Cari oranının 4,09'a çıkması ve borç/özkaynak oranının -0,01'e gerilemesi, artan aktif toplamı (5,51 milyar TL) ve pozitif faaliyet nakit akışı (0,74 milyar TL) ile likidite ve sermaye yapısının güçlendiğini, yatırım harcamasının ise 0,05 milyar TL'ye düşmesiyle sermaye harcamalarının kısıtlandığını ortaya koyar.
+Hasılatın düşmesi brüt kârı ve brüt kâr marjını %23,8 seviyesinde tutmasına rağmen hafif gerilemesine yol açtı; brüt kârdaki azalma faaliyet kârı ve FAVÖK'teki düşüşle paralel ilerleyerek bu kalemlerin birbirini izlediği görülüyor. Cari oranının 4,09'a çıkması ve net borç/özkaynak oranının -0,01'e gerilemesi, artan aktif toplamı (5,51 milyar TL) ve pozitif faaliyet nakit akışı (0,74 milyar TL) ile likidite ve sermaye yapısının güçlendiğini, yatırım harcamasının ise 0,05 milyar TL'ye düşmesiyle sermaye harcamalarının kısıtlandığını ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

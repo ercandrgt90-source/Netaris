@@ -1,7 +1,7 @@
 ---
 slug: knfrt-2026-3-ceyrek
 baslik: KONFRUT TARIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %92,5 artması brüt kârın %132,6 yükselmesine yol açarak brüt kâr marjının %8,3 seviyesine sabit kalmasını sağladı; bu artış aynı zamanda faaliyet kârının %1531,7 artmasına ve net kârın negatiften pozitif %0,9'e dönmesine neden oldu.…
+ozet: Hasılatın %92,5 artması brüt kârın %132,6 yükselmesine yol açarak brüt kâr marjının %8,3 seviyesine sabit kalmasını sağladı; bu artış aynı zamanda faaliyet kârının %1531,7 artmasına ve net kârın negatiften pozitif %0,9'a dönmesine neden oldu.…
 sirket: KONFRUT TARIM A.Ş.
 kod: KNFRT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %92,5 artması brüt kârın %132,6 yükselmesine yol açarak brüt kâr marjının %8,3 seviyesine sabit kalmasını sağladı; bu artış aynı zamanda faaliyet kârının %1531,7 artmasına ve net kârın negatiften pozitif %0,9'e dönmesine neden oldu. Özkaynakların %27,4 artması toplam aktiflerde %6,5 artışa yansırken, düşük borç/özkaynak oranı (%0,08) cari oran (%1,49) ile birlikte likidite durumunun sektör medyanının altında kalmasına rağmen istikrarlı kalmasını destekledi. Yatırım harcamasındaki %831,5 artış ise faaliyet nakit akışının %5,2 düşmesine rağmen, gelecekteki büyüme kapasitesine işaret eden bir harcama yoğunluğunu gösterdi.
+Hasılatın %92,5 artması brüt kârın %132,6 yükselmesine yol açarak brüt kâr marjının %8,3 seviyesine sabit kalmasını sağladı; bu artış aynı zamanda faaliyet kârının %1531,7 artmasına ve net kârın negatiften pozitif %0,9'a dönmesine neden oldu. Özkaynakların %27,4 artması toplam aktiflerde %6,5 artışa yansırken, düşük net borç/özkaynak oranı (0,08) cari oran (1,49) ile birlikte likidite durumunun sektör medyanının altında kalmasına rağmen istikrarlı kalmasını destekledi. Yatırım harcamasındaki %831,5 artış ise faaliyet nakit akışının %5,2 düşmesine rağmen, gelecekteki büyüme kapasitesine işaret eden bir harcama yoğunluğunu gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

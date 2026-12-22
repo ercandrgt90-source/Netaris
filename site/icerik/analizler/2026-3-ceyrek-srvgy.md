@@ -1,7 +1,7 @@
 ---
 slug: srvgy-2026-3-ceyrek
 baslik: SERVET GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %60,5 düşmesi net kârın -%22,1'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde özkaynak ve aktif toplamı %33,3 ve %37,5 artarken, artan özkaynak büyüklüğü net borcun %102,2 yükselmesiyle birlikte borç/özkaynak oranının sektör medyanı ile aynı kalmasını…
+ozet: Hasılatın %60,5 düşmesi net kârın -%22,1'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde özkaynak ve aktif toplamı %33,3 ve %37,5 artarken, artan özkaynak büyüklüğü net borcun %102,2 yükselmesiyle birlikte net borç/özkaynak oranının sektör medyanı ile aynı kalmasını…
 sirket: SERVET GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SRVGY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %60,5 düşmesi net kârın -%22,1'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde özkaynak ve aktif toplamı %33,3 ve %37,5 artarken, artan özkaynak büyüklüğü net borcun %102,2 yükselmesiyle birlikte borç/özkaynak oranının sektör medyanı ile aynı kalmasını sağladı. Faaliyet nakit akışının %138,8 artması, azalan net kâr ve artan özkaynak arasındaki dengeyi destekleyerek likiditeyi güçlendirdi. Bu dinamikler, gelir kaybının bilanço büyüklüğüne ve nakit akışına yansımalarını gösteriyor.
+Hasılatın %60,5 düşmesi net kârın -%22,1'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde özkaynak ve aktif toplamı %33,3 ve %37,5 artarken, artan özkaynak büyüklüğü net borcun %102,2 yükselmesiyle birlikte net borç/özkaynak oranının sektör medyanı ile aynı kalmasını sağladı. Faaliyet nakit akışının %138,8 artması, azalan net kâr ve artan özkaynak arasındaki dengeyi destekleyerek likiditeyi güçlendirdi. Bu dinamikler, gelir kaybının bilanço büyüklüğüne ve nakit akışına yansımalarını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

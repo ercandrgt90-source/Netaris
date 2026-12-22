@@ -1,7 +1,7 @@
 ---
 slug: dggyo-2026-3-ceyrek
 baslik: DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,8 artması, aktif toplamının %33,2 yükselmesiyle paralel bir büyüme gösterirken, net kârın %50,4 düşmesi, faaliyet nakit akışındaki sadece %5,9 artışa rağmen özkaynak kârlılığının %0,9 medyanın altında kalmasına yansımıştır; özkaynakların %28,8 artması ise borç/özkaynak oranının %0,23…
+ozet: Hasılatın %34,8 artması, aktif toplamının %33,2 yükselmesiyle paralel bir büyüme gösterirken, net kârın %50,4 düşmesi, faaliyet nakit akışındaki sadece %5,9 artışa rağmen özkaynak kârlılığının %0,9 medyanın altında kalmasına yansımıştır; özkaynakların %28,8 artması ise net borç/özkaynak oranının…
 sirket: DOĞUŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: DGGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,8 artması, aktif toplamının %33,2 yükselmesiyle paralel bir büyüme gösterirken, net kârın %50,4 düşmesi, faaliyet nakit akışındaki sadece %5,9 artışa rağmen özkaynak kârlılığının %0,9 medyanın altında kalmasına yansımıştır; özkaynakların %28,8 artması ise borç/özkaynak oranının %0,23 seviyesinde, sektör medyanı %0,00 iken hafif yükselmesine rağmen net borcun sadece %3,3 artmasıyla denge sağlanmıştır.
+Hasılatın %34,8 artması, aktif toplamının %33,2 yükselmesiyle paralel bir büyüme gösterirken, net kârın %50,4 düşmesi, faaliyet nakit akışındaki sadece %5,9 artışa rağmen özkaynak kârlılığının %0,9 medyanın altında kalmasına yansımıştır; özkaynakların %28,8 artması ise net borç/özkaynak oranının 0,23 seviyesinde, sektör medyanı 0,00 iken hafif yükselmesine rağmen net borcun sadece %3,3 artmasıyla denge sağlanmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

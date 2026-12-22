@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesiyle birlikte brüt kâr da azaldı; brüt kâr marjının %40,1 seviyesinde kalması ise azalan satıştan kaynaklanan kâr kaybını kısmen dengeledi. Faaliyet ve net kârların gerilemesi, net kâr marjının -%17,4'e ve özkaynak kârlılığının -%2,0'ya düşmesine yol açtı; bu da kâr kaybının özkaynak üzerindeki etkisini gösteriyor. Özkaynak ve aktif toplamının artması, cari oranı 2,11'e yükseltirken, net borcun iki katına çıkması borç/özkaynak oranını %0,51'e (sektör medyanının %0,26'sından yüksek) taşıdı; bu durum likidite iyileşmesinin borç yükünün artışıyla dengelendiğini ortaya koyuyor.
+Hasılatın düşmesiyle birlikte brüt kâr da azaldı; brüt kâr marjının %40,1 seviyesinde kalması ise azalan satıştan kaynaklanan kâr kaybını kısmen dengeledi. Faaliyet ve net kârların gerilemesi, net kâr marjının -%17,4'e ve özkaynak kârlılığının -%2,0'ya düşmesine yol açtı; bu da kâr kaybının özkaynak üzerindeki etkisini gösteriyor. Özkaynak ve aktif toplamının artması, cari oranı 2,11'e yükseltirken, net borcun iki katına çıkması net borç/özkaynak oranını 0,51'e (sektör medyanının 0,28'sından yüksek) taşıdı; bu durum likidite iyileşmesinin borç yükünün artışıyla dengelendiğini ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

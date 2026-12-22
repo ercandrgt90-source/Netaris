@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat iki katından fazlasına çıkarken brüt kâr negatiften pozitife döndü ve bu iyileşme faaliyet ile FAVÖK tarafındaki zararın daralmasına da taşındı; ancak net kâr hâlâ negatif kaldığı için özkaynak bir önceki döneme göre geriledi. Aktif toplamı büyürken net borç azaldı, buna karşılık faaliyet nakit akışı sıfıra indi; yani borç azalışı dönem içinde üretilen nakitle değil bilançonun diğer kalemleriyle birlikte gerçekleşti. Sektör medyanlarına göre konumlanmada brüt kâr marjı ve cari oran medyanın altında, borç/özkaynak ise medyanın üzerinde yer alıyor; özkaynak kârlılığı da negatif olduğu için medyanın gerisinde kalıyor.
+Hasılat iki katından fazlasına çıkarken brüt kâr negatiften pozitife döndü ve bu iyileşme faaliyet ile FAVÖK tarafındaki zararın daralmasına da taşındı; ancak net kâr hâlâ negatif kaldığı için özkaynak bir önceki döneme göre geriledi. Aktif toplamı büyürken net borç azaldı, buna karşılık faaliyet nakit akışı sıfıra indi; yani borç azalışı dönem içinde üretilen nakitle değil bilançonun diğer kalemleriyle birlikte gerçekleşti. Sektör medyanlarına göre konumlanmada brüt kâr marjı ve cari oran medyanın altında, net borç/özkaynak ise medyanın üzerinde yer alıyor; özkaynak kârlılığı da negatif olduğu için medyanın gerisinde kalıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

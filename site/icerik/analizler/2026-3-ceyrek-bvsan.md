@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,5 düşmesi, brüt kârın %57,9 artmasıyla birlikte brüt kâr marjının %44,5'e yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %63,1 artması ve FAVÖK'ün %50,5 yükselmesiyle de destekleniyor. Net kârın %163,4 artması, özkaynak kârlılığının %2,5'ye (sektör medyanının -%0,1'i) çıkması ve net kâr marjının %10,7 (sektör medyanının -%0,3'ü) olması, kârlılık göstergelerinin birlikte yükseldiğini ortaya koyuyor. Aktif toplamının %37,6 artması net borcun %56,1 yükselmesine yol açarken, cari oran %1,26 (sektör medyanı 1,40) ve borç/özkaynak oranı 0,39 (sektör medyanı 0,12) şirketin likidite ve finansal kaldıraç profilinin aynı dönemde genişlediğini gösteriyor.
+Hasılatın %4,5 düşmesi, brüt kârın %57,9 artmasıyla birlikte brüt kâr marjının %44,5'e yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %63,1 artması ve FAVÖK'ün %50,5 yükselmesiyle de destekleniyor. Net kârın %163,4 artması, özkaynak kârlılığının %2,5'e (sektör medyanının -%0,1'i) çıkması ve net kâr marjının %10,7 (sektör medyanının -%0,3'ü) olması, kârlılık göstergelerinin birlikte yükseldiğini ortaya koyuyor. Aktif toplamının %37,6 artması net borcun %56,1 yükselmesine yol açarken, cari oran 1,26 (sektör medyanı 1,40) ve net borç/özkaynak oranı 0,39 (sektör medyanı 0,12) şirketin likidite ve finansal kaldıraç profilinin aynı dönemde genişlediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

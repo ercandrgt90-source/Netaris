@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 144,10 milyar TL'den 196,44 milyar TL'ye çıkarken net kâr 52,94 milyar TL'den 63,44 milyar TL'ye yükseldi; gelirin kârdan daha hızlı artması nedeniyle net kâr marjı %32,1 düzeyinde oluştu ve 30 şirketlik sektör medyanı %14,7'nin üzerinde sıralandı. Aktif toplamı 3.821,71 milyar TL'den 5.216,48 milyar TL'ye, özkaynak ise 379,13 milyar TL'den 489,43 milyar TL'ye genişledi; bu iki kalemin birlikte büyümesi karşısında özkaynak kârlılığı %6,2 ile medyan %4,5'in üstünde konumlandı. Net borç -174,02 milyar TL'den -146,21 milyar TL'ye gelerek nakit fazlası daraldı ve borç/özkaynak -0,30 ile medyan -0,05'ten uzakta kalırken, faaliyet nakit akışındaki -458,44 milyar TL'lik açık -142,39 milyar TL'ye, yatırım harcaması da 7,63 milyar TL'den 4,08 milyar TL'ye indi.
+Hasılat 144,10 milyar TL'den 196,44 milyar TL'ye çıkarken net kâr 52,94 milyar TL'den 63,44 milyar TL'ye yükseldi; gelirin kârdan daha hızlı artması nedeniyle net kâr marjı %32,1 düzeyinde oluştu ve 30 şirketlik sektör medyanı %14,7'nin üzerinde sıralandı. Aktif toplamı 3.821,71 milyar TL'den 5.216,48 milyar TL'ye, özkaynak ise 379,13 milyar TL'den 489,43 milyar TL'ye genişledi; bu iki kalemin birlikte büyümesi karşısında özkaynak kârlılığı %6,2 ile medyan %4,5'in üstünde konumlandı. Net borç -174,02 milyar TL'den -146,21 milyar TL'ye gelerek nakit fazlası daraldı ve net borç/özkaynak -0,30 ile medyan -0,05'ten uzakta kalırken, faaliyet nakit akışındaki -458,44 milyar TL'lik açık -142,39 milyar TL'ye, yatırım harcaması da 7,63 milyar TL'den 4,08 milyar TL'ye indi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

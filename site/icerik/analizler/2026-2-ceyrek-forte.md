@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki üç katın üzerindeki büyümeye brüt kâr aynı yönde eşlik ederken, faaliyet kârı ve FAVÖK daha keskin biçimde yükseldi; sabit gider tabanının ciroya oranla seyrelmesi, önceki dönemin net zararının net kâra dönmesiyle birlikte okunuyor ve net kâr marjı sektör medyanının negatif seviyesinin üzerinde konumlandı. Aktif toplamı ve özkaynak eş anlı olarak genişlerken net borç da büyüdü; borç/özkaynak 0,63 ile net nakit pozisyonunu işaret eden sektör medyanının aksi yönde yer aldı, cari oran ise medyanın üzerinde kaldı. Faaliyet nakit akışı önceki dönemdeki negatif seviyeden pozitife geçti ve bu dönemde FAVÖK'e yakın bir düzeyde oluştu; yatırım harcaması ise iki dönem arasında benzer ölçekte kaldı.
+Hasılattaki üç katın üzerindeki büyümeye brüt kâr aynı yönde eşlik ederken, faaliyet kârı ve FAVÖK daha keskin biçimde yükseldi; sabit gider tabanının ciroya oranla seyrelmesi, önceki dönemin net zararının net kâra dönmesiyle birlikte okunuyor ve net kâr marjı sektör medyanının negatif seviyesinin üzerinde konumlandı. Aktif toplamı ve özkaynak eş anlı olarak genişlerken net borç da büyüdü; net borç/özkaynak 0,63 ile net nakit pozisyonunu işaret eden sektör medyanının aksi yönde yer aldı, cari oran ise medyanın üzerinde kaldı. Faaliyet nakit akışı önceki dönemdeki negatif seviyeden pozitife geçti ve bu dönemde FAVÖK'e yakın bir düzeyde oluştu; yatırım harcaması ise iki dönem arasında benzer ölçekte kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

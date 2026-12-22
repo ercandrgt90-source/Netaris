@@ -1,7 +1,7 @@
 ---
 slug: cante-2026-3-ceyrek
 baslik: ÇAN2 TERMİK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borcun -1,90 milyar TL'ye (negatif) düşmesi, borç/özkaynak oranının -%0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar.…
+ozet: Net borcun -1,90 milyar TL'ye (negatif) düşmesi, net borç/özkaynak oranının -0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar.…
 sirket: ÇAN2 TERMİK A.Ş.
 kod: CANTE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borcun -1,90 milyar TL'ye (negatif) düşmesi, borç/özkaynak oranının -%0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar. Yatırım harcamasının 0,04 milyar TL seviyesinde sabit kalması, artan özkaynak ve aktif toplamına rağmen nakit çıkışının hâlâ negatif kalmasına katkıda bulunmuştur.
+Net borcun -1,90 milyar TL'ye (negatif) düşmesi, net borç/özkaynak oranının -0,06'ya gerilemesiyle birlikte özkaynakların artışı ve cari orandaki yükselişin bir arada gerçekleştiğini ortaya koyar. Yatırım harcamasının 0,04 milyar TL seviyesinde sabit kalması, artan özkaynak ve aktif toplamına rağmen nakit çıkışının hâlâ negatif kalmasına katkıda bulunmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

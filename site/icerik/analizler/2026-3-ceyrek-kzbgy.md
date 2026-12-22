@@ -1,7 +1,7 @@
 ---
 slug: kzbgy-2026-3-ceyrek
 baslik: KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %894,1 artması net kârın negatiften %0,64 milyar TL'ye yükselmesine eşlik ederken, özkaynak ve aktif toplamı da sırasıyla %36,4 ve %47,5 artarak bilanço büyüklüğünü desteklemiştir; bu büyüme net borcun %86,9 artmasıyla birlikte borç/özkaynak oranının 0,14'den 0,20'ye yükselmesine yol…
+ozet: Hasılatın %894,1 artması net kârın negatiften 0,64 milyar TL'ye yükselmesine eşlik ederken, özkaynak ve aktif toplamı da sırasıyla %36,4 ve %47,5 artarak bilanço büyüklüğünü desteklemiştir; bu büyüme net borcun %86,9 artmasıyla birlikte net borç/özkaynak oranının 0,14'ten 0,20'ye yükselmesine yol…
 sirket: KIZILBÜK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: KZBGY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %894,1 artması net kârın negatiften %0,64 milyar TL'ye yükselmesine eşlik ederken, özkaynak ve aktif toplamı da sırasıyla %36,4 ve %47,5 artarak bilanço büyüklüğünü desteklemiştir; bu büyüme net borcun %86,9 artmasıyla birlikte borç/özkaynak oranının 0,14'den 0,20'ye yükselmesine yol açmıştır. Faaliyet nakit akışının önceki dönemde pozitif +0,76 milyar TL iken -0,17 milyar TL'ye düşmesi, artan kâr marjı %25,5 (sektör medyanı %15,5) ve özkaynak kârlılığı %2,3 (sektör medyanı %0,4) ile birlikte kârın nakde dönüşümünde bir gerileme olduğunu göstermektedir.
+Hasılatın %894,1 artması net kârın negatiften 0,64 milyar TL'ye yükselmesine eşlik ederken, özkaynak ve aktif toplamı da sırasıyla %36,4 ve %47,5 artarak bilanço büyüklüğünü desteklemiştir; bu büyüme net borcun %86,9 artmasıyla birlikte net borç/özkaynak oranının 0,14'ten 0,20'ye yükselmesine yol açmıştır. Faaliyet nakit akışının önceki dönemde pozitif +0,76 milyar TL iken -0,17 milyar TL'ye düşmesi, artan kâr marjı %25,5 (sektör medyanı %15,5) ve özkaynak kârlılığı %2,3 (sektör medyanı %0,4) ile birlikte kârın nakde dönüşümünde bir gerileme olduğunu göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

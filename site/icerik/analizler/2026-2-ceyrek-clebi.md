@@ -1,7 +1,7 @@
 ---
 slug: clebi-2026-2-ceyrek
 baslik: ÇELEBİ HAVA SERVİSİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %32,3 oranındaki brüt kâr marjı artışı, brüt kârın %1,89 milyar TL'ye yükselmesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %1,62 milyar TL ve %1,32 milyar TL'ye çıkmasına paralel olarak yansımıştır; net kâr da %0,63 milyar TL'ye çıkarak net kâr marjını %10,8'e…
+ozet: Hasılatın %32,3 oranındaki brüt kâr marjı artışı, brüt kârın 1,89 milyar TL'ye yükselmesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla 1,62 milyar TL ve 1,32 milyar TL'ye çıkmasına paralel olarak yansımıştır; net kâr da 0,63 milyar TL'ye çıkarak net kâr marjını %10,8'e yükseltmiştir.…
 sirket: ÇELEBİ HAVA SERVİSİ A.Ş.
 kod: CLEBI
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,3 oranındaki brüt kâr marjı artışı, brüt kârın %1,89 milyar TL'ye yükselmesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla %1,62 milyar TL ve %1,32 milyar TL'ye çıkmasına paralel olarak yansımıştır; net kâr da %0,63 milyar TL'ye çıkarak net kâr marjını %10,8'e yükseltmiştir. Özkaynakların %8,03 milyar TL'ye yükselmesi, özkaynak kârlılığını %7,9'a taşıyarak net kâr artışıyla birlikte özkaynak verimliliğini desteklemiş, aynı zamanda net borçta sadece %0,13 milyar TL artış (6,41 milyar TL) ve yatırım harcamasının %0,21 milyar TL'ye gerilemesi, borç/özkaynak oranının %0,80 seviyesinde kalmasına ve cari oranın 1,27'ye düşmesine yol açmıştır. Faaliyet nakit akışının %3,13 milyar TL'ye çıkması, artan kârlılık ve azalan yatırım harcamasıyla birlikte likidite akışının güçlenmesine, ancak cari orandaki hafif gerilemeye neden olmuştur.
+Hasılatın %32,3 oranındaki brüt kâr marjı artışı, brüt kârın 1,89 milyar TL'ye yükselmesine ve bunun sonucunda FAVÖK ile faaliyet kârının sırasıyla 1,62 milyar TL ve 1,32 milyar TL'ye çıkmasına paralel olarak yansımıştır; net kâr da 0,63 milyar TL'ye çıkarak net kâr marjını %10,8'e yükseltmiştir. Özkaynakların 8,03 milyar TL'ye yükselmesi, özkaynak kârlılığını %7,9'a taşıyarak net kâr artışıyla birlikte özkaynak verimliliğini desteklemiş, aynı zamanda net borçta sadece 0,13 milyar TL artış (6,41 milyar TL) ve yatırım harcamasının 0,21 milyar TL'ye gerilemesi, net borç/özkaynak oranının 0,80 seviyesinde kalmasına ve cari oranın 1,27'ye düşmesine yol açmıştır. Faaliyet nakit akışının 3,13 milyar TL'ye çıkması, artan kârlılık ve azalan yatırım harcamasıyla birlikte likidite akışının güçlenmesine, ancak cari orandaki hafif gerilemeye neden olmuştur.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

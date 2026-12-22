@@ -1,7 +1,7 @@
 ---
 slug: kontr-2026-2-ceyrek
 baslik: KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur.…
+ozet: Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte net borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur.…
 sirket: KONTROLMATİK TEKNOLOJİ ENERJİ VE MÜHENDİSLİK A.Ş.
 kod: KONTR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur. Faaliyet nakit akışının %71,0 artması, yatırım harcamasının %89,7 düşmesiyle birlikte gerçekleşmiş, bu da likidite akışının artmasına rağmen kârlılık göstergelerinin kötüleştiğini göstermektedir.
+Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynakların %7,6 azalmasıyla birlikte net borç/özkaynak oranının 2,10'a çıkmasına ve cari oranın 0,69'a gerilemesine neden olmuştur. Faaliyet nakit akışının %71,0 artması, yatırım harcamasının %89,7 düşmesiyle birlikte gerçekleşmiş, bu da likidite akışının artmasına rağmen kârlılık göstergelerinin kötüleştiğini göstermektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki büyümeye brüt kâr ve faaliyet kârı aynı yönde eşlik etti, ancak brüt kâr marjı sektör medyanının altında kaldı; bu, kârın marj genişlemesinden değil hacimden geldiği bir yapıya işaret eder ve net kâr marjını medyanın üzerine taşıyan tutar, önceki dönemin zararından pozitife dönüşle oluştu. Aktif toplamı hasılatla birlikte büyürken yatırım harcaması sıfırda kaldı, dolayısıyla büyüyen bilanço işletme sermayesi kalemlerinde toplandı ve bunun finansmanı net borcu özkaynaktan daha hızlı artırarak borç/özkaynak oranını sektör medyanının belirgin şekilde üzerinde bıraktı. Faaliyet nakit akışı negatif tarafta kalmakla birlikte açığı daraldı; cari oran ise medyanın üzerinde konumlandı.
+Hasılattaki büyümeye brüt kâr ve faaliyet kârı aynı yönde eşlik etti, ancak brüt kâr marjı sektör medyanının altında kaldı; bu, kârın marj genişlemesinden değil hacimden geldiği bir yapıya işaret eder ve net kâr marjını medyanın üzerine taşıyan tutar, önceki dönemin zararından pozitife dönüşle oluştu. Aktif toplamı hasılatla birlikte büyürken yatırım harcaması sıfırda kaldı, dolayısıyla büyüyen bilanço işletme sermayesi kalemlerinde toplandı ve bunun finansmanı net borcu özkaynaktan daha hızlı artırarak net borç/özkaynak oranını sektör medyanının belirgin şekilde üzerinde bıraktı. Faaliyet nakit akışı negatif tarafta kalmakla birlikte açığı daraldı; cari oran ise medyanın üzerinde konumlandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

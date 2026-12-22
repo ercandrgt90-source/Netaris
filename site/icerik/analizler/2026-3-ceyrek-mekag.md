@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %16,1'in üzerinde kalmasını mümkün kıldı. Faaliyet kârı ve net kâr negatif kalmaya devam ederken, FAVÖK'ün sıfırın üzerine çıkması, faaliyet giderlerinin (özellikle faaliyet nakit akışı –%0,04) önceki dönemdeki pozitif akıştan (%0,22) gerilemesiyle birlikte kâr öncesi likiditenin iyileştiğini gösteriyor. Özkaynak ve aktif toplamındaki %22,6-%22,2 artış, özkaynak kârlılığının negatif (%-1,7) olmasına rağmen cari oranın 1,77 (sektör medyanı 1,48) ve borç/özkaynakın –%0,11 (sektör medyanı 0,16) olmasıyla bilanço likiditesinin güçlendiğini ortaya koyuyor.
+Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %16,1'in üzerinde kalmasını mümkün kıldı. Faaliyet kârı ve net kâr negatif kalmaya devam ederken, FAVÖK'ün sıfırın üzerine çıkması, faaliyet giderlerinin (özellikle faaliyet nakit akışı –%0,04) önceki dönemdeki pozitif akıştan (%0,22) gerilemesiyle birlikte kâr öncesi likiditenin iyileştiğini gösteriyor. Özkaynak ve aktif toplamındaki %22,6-%22,2 artış, özkaynak kârlılığının negatif (%-1,7) olmasına rağmen cari oranın 1,77 (sektör medyanı 1,48) ve net borç/özkaynakın -0,11 (sektör medyanı 0,16) olmasıyla bilanço likiditesinin güçlendiğini ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

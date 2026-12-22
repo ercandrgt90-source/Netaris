@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın -0,06 milyar TL'ye gerilemesi brüt kârın -0,10 milyar TL'ye, faaliyet kârının -0,11 milyar TL'ye ve net kârın -0,14 milyar TL'ye düşmesine paralel olarak eşlik etmiştir; özkaynak (0,43 milyar TL) ve aktif toplamı (0,43 milyar TL) da önceki döneme göre sırasıyla -%9,5 ve -%10,4 azalarak aynı yönlü bir gerileme göstermiştir. Net borçun -0,43 milyar TL olması, özkaynak/kaynak oranının -1,01 olmasıyla birlikte borç/özkaynak dengesinin negatif bir seviyede kalmasına yol açmıştır; aynı zamanda cari oran 269,09 iken sektör medyanı 5,14 olduğu için likidite ölçütü çok daha yüksek seyretmiştir. Faaliyet nakit akışı -0,09 milyar TL'ye düşmüş, yatırım harcaması ise 0,00 milyar TL olarak kalmış, bu da nakit çıkışının artmasıyla yatırım harcamasının tamamen durması arasında bir ilişki ortaya koymaktadır.
+Hasılatın -0,06 milyar TL'ye gerilemesi brüt kârın -0,10 milyar TL'ye, faaliyet kârının -0,11 milyar TL'ye ve net kârın -0,14 milyar TL'ye düşmesine paralel olarak eşlik etmiştir; özkaynak (0,43 milyar TL) ve aktif toplamı (0,43 milyar TL) da önceki döneme göre sırasıyla -%9,5 ve -%10,4 azalarak aynı yönlü bir gerileme göstermiştir. Net borçun -0,43 milyar TL olması, özkaynak/kaynak oranının -1,01 olmasıyla birlikte net borç/özkaynak dengesinin negatif bir seviyede kalmasına yol açmıştır; aynı zamanda cari oran 269,09 iken sektör medyanı 5,14 olduğu için likidite ölçütü çok daha yüksek seyretmiştir. Faaliyet nakit akışı -0,09 milyar TL'ye düşmüş, yatırım harcaması ise 0,00 milyar TL olarak kalmış, bu da nakit çıkışının artmasıyla yatırım harcamasının tamamen durması arasında bir ilişki ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

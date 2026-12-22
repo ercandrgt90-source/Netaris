@@ -1,7 +1,7 @@
 ---
 slug: marti-2026-3-ceyrek
 baslik: MARTI OTEL İŞLETMELERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %31,9 artması brüt kârın %32,5 yükselmesiyle paralel seyrederek brüt kâr marjının %50,7 seviyesinde kalmasını sağladı; bu artışa rağmen faaliyet kârı ve FAVÖK sadece %5,1 ve %3,4 artarken net kâr negatif %14,9'a gerileyerek özkaynak kârlılığının %1,0 düşmesine yol açtı.…
+ozet: Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu.…
 sirket: MARTI OTEL İŞLETMELERİ A.Ş.
 kod: MARTI
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,9 artması brüt kârın %32,5 yükselmesiyle paralel seyrederek brüt kâr marjının %50,7 seviyesinde kalmasını sağladı; bu artışa rağmen faaliyet kârı ve FAVÖK sadece %5,1 ve %3,4 artarken net kâr negatif %14,9'a gerileyerek özkaynak kârlılığının %1,0 düşmesine yol açtı. Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak borç/özkaynak oranının %0,28'e (sektör medyanı %0,19) çıkmasına neden oldu. Cari oran 0,14 seviyesinde düşük kalırken faaliyet nakit akışı pozitif 0,35 milyar TL'ye yükselmiş, yatırım harcaması ise %11,7 azalarak 0,03 milyar TL'de sabit kalmıştır.
+Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu. Cari oran 0,14 seviyesinde düşük kalırken faaliyet nakit akışı pozitif 0,35 milyar TL'ye yükselmiş, yatırım harcaması ise %11,7 azalarak 0,03 milyar TL'de sabit kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

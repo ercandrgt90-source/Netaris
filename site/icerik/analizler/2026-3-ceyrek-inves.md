@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın -10,89 milyar TL'ye gerilemesi, brüt kârın da aynı tutara düşmesiyle doğrudan ilişkilidir; brüt kârdaki bu düşüş, faaliyet kârı ve FAVÖK'ün de -10,91 milyar TL'ye inmesine, dolayısıyla net kârın -9,62 milyar TL'ye gerilemesine yol açmıştır. Özkaynak ve aktif toplamının sırasıyla %28,6 ve %31,2 artması, net borcun -4,67 milyar TL (negatif) seviyesinde kalması ve borç/özkaynak oranının -0,16 olmasıyla birlikte, özkaynak kârlılığının -%32,1 gibi negatif bir seviyeye sürüklenmesine zemin hazırlamıştır. Cari oranının 35,25 seviyesinde, sektör medyanı 5,14'ün çok üzerinde olması, likidite açısından yüksek bir tampon oluştururken, aynı anda özkaynak kârlılığı ve net kârda yaşanan düşüşle birlikte karlılık performansının gerilediğini göstermektedir.
+Hasılatın -10,89 milyar TL'ye gerilemesi, brüt kârın da aynı tutara düşmesiyle doğrudan ilişkilidir; brüt kârdaki bu düşüş, faaliyet kârı ve FAVÖK'ün de -10,91 milyar TL'ye inmesine, dolayısıyla net kârın -9,62 milyar TL'ye gerilemesine yol açmıştır. Özkaynak ve aktif toplamının sırasıyla %28,6 ve %31,2 artması, net borcun -4,67 milyar TL (negatif) seviyesinde kalması ve net borç/özkaynak oranının -0,16 olmasıyla birlikte, özkaynak kârlılığının -%32,1 gibi negatif bir seviyeye sürüklenmesine zemin hazırlamıştır. Cari oranının 35,25 seviyesinde, sektör medyanı 5,14'ün çok üzerinde olması, likidite açısından yüksek bir tampon oluştururken, aynı anda özkaynak kârlılığı ve net kârda yaşanan düşüşle birlikte karlılık performansının gerilediğini göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

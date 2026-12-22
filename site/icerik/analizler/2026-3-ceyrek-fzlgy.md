@@ -1,7 +1,7 @@
 ---
 slug: fzlgy-2026-3-ceyrek
 baslik: FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (%4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı…
+ozet: Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı…
 sirket: FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: FZLGY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (%4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı zamanda net borç %28,1 azalarak 0,85 milyar TL oldu ve borç/özkaynak oranı 0,26'dan 0,18'e gerileyerek sektör medyanı 0,02'nin üzerine çıktı. Faaliyet nakit akışı -0,20 milyar TL'den -0,62 milyar TL'ye kötüleşti, bu da kârın negatifleşmesi ve özkaynakların artmasına rağmen likidite sıkıntısının derinleştiğini gösteriyor.
+Net kâr -0,05 milyar TL'ye geriledi ve bu düşüş net kâr marjının -%3,2'ye (önceki %238,3) ve özkaynak kârlılığının -%1,0'a (önceki %1,4) dönüşmesiyle birlikte özkaynakların %4,4 artışı (4,77 milyar) ve aktif toplamının %12,5 azalarak 11,79 milyar TL'ye düşmesi arasında bir ilişki görülüyor; aynı zamanda net borç %28,1 azalarak 0,85 milyar TL oldu ve net borç/özkaynak oranı 0,26'dan 0,18'e gerileyerek sektör medyanı 0,02'nin üzerine çıktı. Faaliyet nakit akışı -0,20 milyar TL'den -0,62 milyar TL'ye kötüleşti, bu da kârın negatifleşmesi ve özkaynakların artmasına rağmen likidite sıkıntısının derinleştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

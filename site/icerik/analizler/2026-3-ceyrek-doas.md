@@ -1,7 +1,7 @@
 ---
 slug: doas-2026-3-ceyrek
 baslik: DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,5 düşmesi brüt kârın %39,2 gerilemesine eşlik ederken, brüt kâr marjının %9,5 seviyesinde kalması sektör medyanının %14,4'ünden daha düşük bir kârlılık yapısını yansıtır; bu durum faaliyet kârının -%115,1 değişerek negatifleşmesi ve FAVÖK'ün -%87,6 gerilemesiyle tutarlı bir tablo…
+ozet: Hasılatın %15,5 düşmesi brüt kârın %39,2 gerilemesine eşlik ederken, brüt kâr marjının %9,1 seviyesinde kalması sektör medyanının %16,2'ünden daha düşük bir kârlılık yapısını yansıtır; bu durum faaliyet kârının -%115,1 değişerek negatifleşmesi ve FAVÖK'ün -%87,6 gerilemesiyle tutarlı bir tablo…
 sirket: DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.
 kod: DOAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,5 düşmesi brüt kârın %39,2 gerilemesine eşlik ederken, brüt kâr marjının %9,5 seviyesinde kalması sektör medyanının %14,4'ünden daha düşük bir kârlılık yapısını yansıtır; bu durum faaliyet kârının -%115,1 değişerek negatifleşmesi ve FAVÖK'ün -%87,6 gerilemesiyle tutarlı bir tablo oluşturur. Özkaynakların %16,3 artması aktif toplamının %20,9 yükselmesiyle paralel seyretmiş, ancak net borcun %29,5 artışı borç/özkaynak oranını sektör medyanının %0,12'sinden çok daha yüksek %0,39 seviyesine çıkarmıştır. Faaliyet nakit akışının önceki dönemde -2,80 milyar TL iken 7,07 milyar TL'ye yükselmesi, yatırım harcamasının %45,2 azalmasıyla birlikte likidite akışının iyileştiğini, ancak net kâr marjının -%0,9 ve özkaynak kârlılığının -%0,5 gibi negatif oranlarda kalmasının kârlılık performansının hâlâ geride olduğunu gösterir.
+Hasılatın %15,5 düşmesi brüt kârın %39,2 gerilemesine eşlik ederken, brüt kâr marjının %9,1 seviyesinde kalması sektör medyanının %16,2'ünden daha düşük bir kârlılık yapısını yansıtır; bu durum faaliyet kârının -%115,1 değişerek negatifleşmesi ve FAVÖK'ün -%87,6 gerilemesiyle tutarlı bir tablo oluşturur. Özkaynakların %16,3 artması aktif toplamının %20,9 yükselmesiyle paralel seyretmiş, ancak net borcun %29,5 artışı net borç/özkaynak oranını sektör medyanının 0,19'sinden çok daha yüksek 0,39 seviyesine çıkarmıştır. Faaliyet nakit akışının önceki dönemde -2,80 milyar TL iken 7,07 milyar TL'ye yükselmesi, yatırım harcamasının %45,2 azalmasıyla birlikte likidite akışının iyileştiğini, ancak net kâr marjının -%0,9 ve özkaynak kârlılığının -%0,5 gibi negatif oranlarda kalmasının kârlılık performansının hâlâ geride olduğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

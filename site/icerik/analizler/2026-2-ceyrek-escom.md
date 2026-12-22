@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %100 brüt kâr marjı ile eşleşmesi, brüt kârın aynı tutarda artması ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de önceki dönemdeki negatif değerlerden pozitif 0,94 milyar TL'ye yükselmesine yol açtığını gösterir; bu kâr artışı net kârı %46,9'luk marjla 0,35 milyar TL'ye çıkarırken özkaynaklar 4,26 milyar TL'ye, aktif toplamı ise 4,34 milyar TL'ye yükselmiştir. Net borçın sıfır kalması, borç/özkaynak oranının da 0,00 olmasıyla birlikte cari oranın 0,43'e düşmesi, likiditeyi sınırlı tutarken özkaynak kârlılığının %4,9'a yükselmesiyle özkaynakların kârlılık katkısının artışını yansıtır. Bu ilişkiler, gelir artışı ve brüt kârın tam yansıması sayesinde faaliyet kârı, net kâr ve özkaynak büyüklüğünün aynı dönemde paralel olarak yükselmesine, ancak likidite göstergelerinin (cari oran) sektör medyanının altında kalmasına neden olmuştur.
+Hasılatın %100 brüt kâr marjı ile eşleşmesi, brüt kârın aynı tutarda artması ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de önceki dönemdeki negatif değerlerden pozitif 0,94 milyar TL'ye yükselmesine yol açtığını gösterir; bu kâr artışı net kârı %46,9'luk marjla 0,35 milyar TL'ye çıkarırken özkaynaklar 4,26 milyar TL'ye, aktif toplamı ise 4,34 milyar TL'ye yükselmiştir. Net borçın sıfır kalması, net borç/özkaynak oranının da 0,00 olmasıyla birlikte cari oranın 0,43'e düşmesi, likiditeyi sınırlı tutarken özkaynak kârlılığının %4,9'a yükselmesiyle özkaynakların kârlılık katkısının artışını yansıtır. Bu ilişkiler, gelir artışı ve brüt kârın tam yansıması sayesinde faaliyet kârı, net kâr ve özkaynak büyüklüğünün aynı dönemde paralel olarak yükselmesine, ancak likidite göstergelerinin (cari oran) sektör medyanının altında kalmasına neden olmuştur.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: pgsus-2026-2-ceyrek
 baslik: PEGASUS HAVA TAŞIMACILIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat artarken brüt kâr yüzde olarak %2,0'ye gerileyip brüt kâr marjı sektör medyanının %20,9'unun çok altında kaldı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kârın 0,91 milyar TL'ye düşmesiyle net kârın -%10,5'lik marja ve -%4,3'lük özkaynak kârlılığına yol açtı.…
+ozet: Hasılat artarken brüt kâr yüzde olarak %2,0'ye gerileyip brüt kâr marjı sektör medyanının %21,6'unun çok altında kaldı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kârın 0,91 milyar TL'ye düşmesiyle net kârın -%10,5'lik marja ve -%4,3'lük özkaynak kârlılığına yol açtı.…
 sirket: PEGASUS HAVA TAŞIMACILIĞI A.Ş.
 kod: PGSUS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken brüt kâr yüzde olarak %2,0'ye gerileyip brüt kâr marjı sektör medyanının %20,9'unun çok altında kaldı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kârın 0,91 milyar TL'ye düşmesiyle net kârın -%10,5'lik marja ve -%4,3'lük özkaynak kârlılığına yol açtı. Net kârın negatif olması ve faaliyet kârının -2,08 milyar TL'ye kayması, nakit akışının 5,91 milyar TL'ye düşmesiyle birlikte özkaynakların 112,66 milyar TL'ye yükselmesine rağmen borç/özkaynak oranının 1,64'ye (sektör medyanı 0,16) çıkması, likiditeyi zayıflatarak cari oranı 0,84 (sektör medyanı 1,32) seviyesine indirdi. Yatırım harcamasının 0,43 milyar TL'ye (önceki dönem 1,23 milyar TL) gerilemesi, FAVÖK'ün 3,77 milyar TL'ye (önceki dönem 12,03 milyar TL) düşmesiyle birlikte aktif toplamının 440,47 milyar TL'ye (önceki dönem 349,75 milyar TL) artması, varlık büyümesinin borç artışı (185,09 milyar TL) ile paralel seyrettiğini gösteriyor.
+Hasılat artarken brüt kâr yüzde olarak %2,0'ye gerileyip brüt kâr marjı sektör medyanının %21,6'unun çok altında kaldı; bu durum, artan satışların maliyet artışıyla eşleşmesi ve brüt kârın 0,91 milyar TL'ye düşmesiyle net kârın -%10,5'lik marja ve -%4,3'lük özkaynak kârlılığına yol açtı. Net kârın negatif olması ve faaliyet kârının -2,08 milyar TL'ye kayması, nakit akışının 5,91 milyar TL'ye düşmesiyle birlikte özkaynakların 112,66 milyar TL'ye yükselmesine rağmen net borç/özkaynak oranının 1,64'e (sektör medyanı 0,17) çıkması, likiditeyi zayıflatarak cari oranı 0,84 (sektör medyanı 1,31) seviyesine indirdi. Yatırım harcamasının 0,43 milyar TL'ye (önceki dönem 1,23 milyar TL) gerilemesi, FAVÖK'ün 3,77 milyar TL'ye (önceki dönem 12,03 milyar TL) düşmesiyle birlikte aktif toplamının 440,47 milyar TL'ye (önceki dönem 349,75 milyar TL) artması, varlık büyümesinin borç artışı (185,09 milyar TL) ile paralel seyrettiğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

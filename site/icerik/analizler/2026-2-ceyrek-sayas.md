@@ -1,7 +1,7 @@
 ---
 slug: sayas-2026-2-ceyrek
 baslik: SAY YENİLENEBİLİR ENERJİ EKİPMANLARI SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %31,1 brüt kâr marjıyla birlikte yükselmesi brüt kârın %0,26 milyar TL'den %0,43 milyar TL'ye artmasına, dolayısıyla FAVÖK ve faaliyet kârının da sırasıyla %0,28 milyar TL'den %0,37 milyar TL'ye ve %0,25 milyar TL'den %0,34 milyar TL'ye artmasına yol açtı; bu kâr artışları net kâr…
+ozet: Hasılatın %31,1 brüt kâr marjıyla birlikte yükselmesi brüt kârın 0,26 milyar TL'den 0,43 milyar TL'ye artmasına, dolayısıyla FAVÖK ve faaliyet kârının da sırasıyla 0,28 milyar TL'den 0,37 milyar TL'ye ve 0,25 milyar TL'den 0,34 milyar TL'ye artmasına yol açtı; bu kâr artışları net kâr marjının…
 sirket: SAY YENİLENEBİLİR ENERJİ EKİPMANLARI SANAYİ VE TİCARET A.Ş.
 kod: SAYAS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,1 brüt kâr marjıyla birlikte yükselmesi brüt kârın %0,26 milyar TL'den %0,43 milyar TL'ye artmasına, dolayısıyla FAVÖK ve faaliyet kârının da sırasıyla %0,28 milyar TL'den %0,37 milyar TL'ye ve %0,25 milyar TL'den %0,34 milyar TL'ye artmasına yol açtı; bu kâr artışları net kâr marjının %1,3'ten %12,8'e çıkmasını ve özkaynak kârlılığının %0,3'ten %6,6'ya yükselmesini sağladı. Net borcun –%0,11 milyar TL'ye (nakit pozitif) dönüşmesi özkaynakların %1,57 milyar TL'ye (önceki %1,03 milyar TL) ve aktif toplamının %2,41 milyar TL'ye (önceki %1,69 milyar TL) artmasıyla birlikte cari oranı 2,45'e (sektör medyanı 1,32) ve borç/özkaynak oranını –%0,07'ye (sektör medyanı 0,16) çekti. Faaliyet nakit akışının %0,20 milyar TL'ye (önceki %0,00) yükselmesi, yatırım harcamasının %0,00 milyar TL'ye (önceki %0,18 milyar TL) gerilemesiyle birlikte kârların ve likiditenin aynı dönemde artış gösterdiğini gösteriyor.
+Hasılatın %31,1 brüt kâr marjıyla birlikte yükselmesi brüt kârın 0,26 milyar TL'den 0,43 milyar TL'ye artmasına, dolayısıyla FAVÖK ve faaliyet kârının da sırasıyla 0,28 milyar TL'den 0,37 milyar TL'ye ve 0,25 milyar TL'den 0,34 milyar TL'ye artmasına yol açtı; bu kâr artışları net kâr marjının %1,3'ten %12,8'e çıkmasını ve özkaynak kârlılığının %0,3'ten %6,6'ya yükselmesini sağladı. Net borcun –0,11 milyar TL'ye (nakit pozitif) dönüşmesi özkaynakların 1,57 milyar TL'ye (önceki 1,03 milyar TL) ve aktif toplamının 2,41 milyar TL'ye (önceki 1,69 milyar TL) artmasıyla birlikte cari oranı 2,45'e (sektör medyanı 1,31) ve net borç/özkaynak oranını -0,07'ye (sektör medyanı 0,17) çekti. Faaliyet nakit akışının 0,20 milyar TL'ye (önceki %0,00) yükselmesi, yatırım harcamasının 0,00 milyar TL'ye (önceki 0,18 milyar TL) gerilemesiyle birlikte kârların ve likiditenin aynı dönemde artış gösterdiğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

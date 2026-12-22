@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,8'i brüt kâr olarak gerçekleşmiş; brüt kârın bir kısmı faaliyet giderleri ve amortisman gibi kalemlere gittiği için faaliyet kârı 0,61 milyar TL'ye, ardından vergi ve finansman giderleri net kârın –0,39 milyar TL olmasına yol açmıştır. Özkaynak kârlılığı –%3,1 olması, özkaynakların %1,13 lik cari oranla desteklenmesine rağmen net borç 5,13 milyar TL olduğundan borç/özkaynak oranının %0,37 (sektör medyanının %0,17 üstünde) olmasıyla ilişkilidir. Faaliyet nakit akışı 1,65 milyar TL iken yatırım harcaması 0,79 milyar TL olduğundan, nakit akışı yatırım harcamasını karşılamış ve aktif toplamının %27,5'i özkaynak (13,84 milyar TL) olarak kalmıştır.
+Hasılatın %19,8'i brüt kâr olarak gerçekleşmiş; brüt kârın bir kısmı faaliyet giderleri ve amortisman gibi kalemlere gittiği için faaliyet kârı 0,61 milyar TL'ye, ardından vergi ve finansman giderleri net kârın –0,39 milyar TL olmasına yol açmıştır. Özkaynak kârlılığı –%3,1 olması, özkaynakların %1,13 lik cari oranla desteklenmesine rağmen net borç 5,13 milyar TL olduğundan net borç/özkaynak oranının 0,37 (sektör medyanının 0,17 üstünde) olmasıyla ilişkilidir. Faaliyet nakit akışı 1,65 milyar TL iken yatırım harcaması 0,79 milyar TL olduğundan, nakit akışı yatırım harcamasını karşılamış ve aktif toplamının %27,5'i özkaynak (13,84 milyar TL) olarak kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

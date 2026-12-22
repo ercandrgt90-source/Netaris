@@ -1,7 +1,7 @@
 ---
 slug: segyo-2026-2-ceyrek
 baslik: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat 0,17 milyar TL'den 0,16 milyar TL'ye gerilerken net zarar 0,37 milyar TL'den 0,63 milyar TL'ye derinleşti; bu ikisinin birlikte hareketi net kâr marjını -%263,4 seviyesine taşıdı ve şirketi sektör medyanı olan %14,3'ün aşağısında konumlandırdı.…
+ozet: Hasılat 0,17 milyar TL'den 0,16 milyar TL'ye gerilerken net zarar 0,37 milyar TL'den 0,63 milyar TL'ye derinleşti; bu ikisinin birlikte hareketi net kâr marjını -%263,4 seviyesine taşıdı ve şirketi sektör medyanı olan %16,8'ün aşağısında konumlandırdı.…
 sirket: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SEGYO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,17 milyar TL'den 0,16 milyar TL'ye gerilerken net zarar 0,37 milyar TL'den 0,63 milyar TL'ye derinleşti; bu ikisinin birlikte hareketi net kâr marjını -%263,4 seviyesine taşıdı ve şirketi sektör medyanı olan %14,3'ün aşağısında konumlandırdı. Zarara rağmen özkaynak 6,63 milyar TL'den 7,03 milyar TL'ye, aktif toplamı da 7,71 milyar TL'den 7,92 milyar TL'ye çıktı; yani bilançodaki büyüme dönem sonucundan değil, özkaynağın diğer kalemlerinden geldi ve genişleyen özkaynak tabanı -%2,9'luk özkaynak kârlılığının paydasını oluşturdu. Net borç 0,27 milyar TL'den 0,28 milyar TL'ye sınırlı biçimde değişti, borç/özkaynak 0,04 ile sektör medyanı 0,02'nin üzerinde kaldı; faaliyet nakit akışı ise 0,03 milyar TL'den 0,00 milyar TL'ye inerek hasılattaki daralmayla aynı yönde hareket etti.
+Hasılat 0,17 milyar TL'den 0,16 milyar TL'ye gerilerken net zarar 0,37 milyar TL'den 0,63 milyar TL'ye derinleşti; bu ikisinin birlikte hareketi net kâr marjını -%263,4 seviyesine taşıdı ve şirketi sektör medyanı olan %16,8'ün aşağısında konumlandırdı. Zarara rağmen özkaynak 6,63 milyar TL'den 7,03 milyar TL'ye, aktif toplamı da 7,71 milyar TL'den 7,92 milyar TL'ye çıktı; yani bilançodaki büyüme dönem sonucundan değil, özkaynağın diğer kalemlerinden geldi ve genişleyen özkaynak tabanı -%2,9'luk özkaynak kârlılığının paydasını oluşturdu. Net borç 0,27 milyar TL'den 0,28 milyar TL'ye sınırlı biçimde değişti, net borç/özkaynak 0,04 ile sektör medyanı 0,03'nin üzerinde kaldı; faaliyet nakit akışı ise 0,03 milyar TL'den 0,00 milyar TL'ye inerek hasılattaki daralmayla aynı yönde hareket etti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

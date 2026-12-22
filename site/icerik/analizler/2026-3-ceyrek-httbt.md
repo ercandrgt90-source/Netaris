@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %47,1 seviyesinde kalmasını sağlarken faaliyet kârı ve net kâr da sırasıyla %9,7 ve %10,8 artarak kârlılık oranlarını desteklemiştir; özkaynakların %34,5 artışı aktif toplamının %32,1 artışıyla uyumlu olup, cari oranı 2,08'e yükseltirken borç/özkaynak oranı -0,05 ile negatif kalmıştır; faaliyet nakit akışının %123,8 artışı ise artan kâr kalemleri ve azalan net borç (-0,20 milyar TL) ile birlikte likidite pozisyonunun güçlenmesine işaret etmektedir.
+Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %47,1 seviyesinde kalmasını sağlarken faaliyet kârı ve net kâr da sırasıyla %9,7 ve %10,8 artarak kârlılık oranlarını desteklemiştir; özkaynakların %34,5 artışı aktif toplamının %32,1 artışıyla uyumlu olup, cari oranı 2,08'e yükseltirken net borç/özkaynak oranı -0,05 ile negatif kalmıştır; faaliyet nakit akışının %123,8 artışı ise artan kâr kalemleri ve azalan net borç (-0,20 milyar TL) ile birlikte likidite pozisyonunun güçlenmesine işaret etmektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

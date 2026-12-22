@@ -1,7 +1,7 @@
 ---
 slug: nugyo-2026-3-ceyrek
 baslik: NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,7 düşmesi net kârın negatif –%34,6 marjla gerçekleşmesine yol açarken, aynı dönemde özkaynak ve aktif toplamının %12,4 ve %9,2 artması özkaynak kârlılığının –%0,5 seviyesine gerilemesine ve borç/özkaynak oranının –%0,01 (sektör medyanı 0,02) olarak negatif seyretmesine neden oldu.…
+ozet: Hasılatın %34,7 düşmesi net kârın negatif –%34,6 marjla gerçekleşmesine yol açarken, aynı dönemde özkaynak ve aktif toplamının %12,4 ve %9,2 artması özkaynak kârlılığının –%0,5 seviyesine gerilemesine ve net borç/özkaynak oranının -0,01 (sektör medyanı 0,02) olarak negatif seyretmesine neden oldu.…
 sirket: NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: NUGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,7 düşmesi net kârın negatif –%34,6 marjla gerçekleşmesine yol açarken, aynı dönemde özkaynak ve aktif toplamının %12,4 ve %9,2 artması özkaynak kârlılığının –%0,5 seviyesine gerilemesine ve borç/özkaynak oranının –%0,01 (sektör medyanı 0,02) olarak negatif seyretmesine neden oldu. Net borcun –0,09 milyar TL'ye (önceki dönem +0,07 milyar TL) dönüşmesi, faaliyet nakit akışının –0,10 milyar TL'ye (önceki dönem +0,13 milyar TL) kaymasıyla paralel bir likidite sıkışması oluşturdu. Bu finansal hareketler, gelir kaybının özkaynak artışıyla dengelenemediğini ve negatif nakit akışıyla birlikte özkaynak kârlılığının sektör ortalamasının altında kaldığını gösteriyor.
+Hasılatın %34,7 düşmesi net kârın negatif –%34,6 marjla gerçekleşmesine yol açarken, aynı dönemde özkaynak ve aktif toplamının %12,4 ve %9,2 artması özkaynak kârlılığının –%0,5 seviyesine gerilemesine ve net borç/özkaynak oranının -0,01 (sektör medyanı 0,02) olarak negatif seyretmesine neden oldu. Net borcun –0,09 milyar TL'ye (önceki dönem +0,07 milyar TL) dönüşmesi, faaliyet nakit akışının –0,10 milyar TL'ye (önceki dönem +0,13 milyar TL) kaymasıyla paralel bir likidite sıkışması oluşturdu. Bu finansal hareketler, gelir kaybının özkaynak artışıyla dengelenemediğini ve negatif nakit akışıyla birlikte özkaynak kârlılığının sektör ortalamasının altında kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: acsel-2026-2-ceyrek
 baslik: ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %14,6 artması, brüt kârın %224,9 yükselmesine paralel olarak özkaynakların %33,3 artması ve aktif toplamının %25,0 büyümesiyle birlikte şirketin sermaye tabanının genişlediğini gösteriyor; net borcun %38,7 azalması ise likiditeyi artırarak cari oranı 1,21'e, borç/özkaynak oranını %0,20'ye…
+ozet: Hasılatın %14,6 artması, brüt kârın %224,9 yükselmesine paralel olarak özkaynakların %33,3 artması ve aktif toplamının %25,0 büyümesiyle birlikte şirketin sermaye tabanının genişlediğini gösteriyor; net borcun %38,7 azalması ise likiditeyi artırarak cari oranı 1,21'e, net borç/özkaynak oranını…
 sirket: ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.
 kod: ACSEL
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,6 artması, brüt kârın %224,9 yükselmesine paralel olarak özkaynakların %33,3 artması ve aktif toplamının %25,0 büyümesiyle birlikte şirketin sermaye tabanının genişlediğini gösteriyor; net borcun %38,7 azalması ise likiditeyi artırarak cari oranı 1,21'e, borç/özkaynak oranını %0,20'ye yükseltmiş. Brüt kâr marjı %12,4 seviyesinde sektör medyanının %14,1 altında kalırken, net kâr marjı –%3,7 ve özkaynak kârlılığı –%1,2 negatif seyrediyor; bu, artan satış ve varlıkların kâra dönüşümünde hâlâ verimlilik sıkıntısı olduğunu ortaya koyuyor. Net kârın –%0,01'e (önceki –%0,04) iyileşmesi, faaliyet kârının pozitifleşmesiyle birlikte kârlılıkta bir toparlanma sinyali verirken, kâr marjları ve özkaynak kârlılığı gibi oranların sektör medyanının gerisinde kalması, kâra dönüşümün hâlâ sınırlı olduğunu işaret ediyor.
+Hasılatın %14,6 artması, brüt kârın %224,9 yükselmesine paralel olarak özkaynakların %33,3 artması ve aktif toplamının %25,0 büyümesiyle birlikte şirketin sermaye tabanının genişlediğini gösteriyor; net borcun %38,7 azalması ise likiditeyi artırarak cari oranı 1,21'e, net borç/özkaynak oranını 0,20'ye yükseltmiş. Brüt kâr marjı %12,4 seviyesinde sektör medyanının %14,1 altında kalırken, net kâr marjı –%3,7 ve özkaynak kârlılığı –%1,2 negatif seyrediyor; bu, artan satış ve varlıkların kâra dönüşümünde hâlâ verimlilik sıkıntısı olduğunu ortaya koyuyor. Net kârın –%0,01'e (önceki –%0,04) iyileşmesi, faaliyet kârının pozitifleşmesiyle birlikte kârlılıkta bir toparlanma sinyali verirken, kâr marjları ve özkaynak kârlılığı gibi oranların sektör medyanının gerisinde kalması, kâra dönüşümün hâlâ sınırlı olduğunu işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

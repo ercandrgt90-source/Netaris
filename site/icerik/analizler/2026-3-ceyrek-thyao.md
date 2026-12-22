@@ -1,7 +1,7 @@
 ---
 slug: thyao-2026-3-ceyrek
 baslik: TÜRK HAVA YOLLARI A.O. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,3 artmasıyla birlikte aktif toplamı %22,1 yükselirken, net borç %53,6 artmış ve borç/özkaynak oranı %0,45'den %0,61'e çıkmıştır; bu durum, artan gelir ve varlıkların finansmanında daha fazla borç kullanımına işaret eder.…
+ozet: Hasılatın %19,3 artmasıyla birlikte aktif toplamı %22,1 yükselirken, net borç %53,6 artmış ve net borç/özkaynak oranı 0,45'ten 0,61'e çıkmıştır; bu durum, artan gelir ve varlıkların finansmanında daha fazla borç kullanımına işaret eder.…
 sirket: TÜRK HAVA YOLLARI A.O.
 kod: THYAO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,3 artmasıyla birlikte aktif toplamı %22,1 yükselirken, net borç %53,6 artmış ve borç/özkaynak oranı %0,45'den %0,61'e çıkmıştır; bu durum, artan gelir ve varlıkların finansmanında daha fazla borç kullanımına işaret eder. Brüt kâr marjı %22,2'den %17,2'ye gerilemiş, aynı dönemde net kâr marjı %19,8'den %15,6'ya düşmüş; bu kâr marjlarındaki düşüş, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tutarlarının sırasıyla %7,4, %15,5, %3,6 ve %6,3 azalmış olmasından kaynaklanmaktadır. Özkaynak %14,1 artarak 23,25 milyar TL'ye ulaşmış, özkaynak kârlılığı ise %6,8'den %5,6'ya gerilemiş; özkaynak artışı, net borç artışı ve kâr marjlarındaki düşüş arasında bir denge oluştuğunu gösterir.
+Hasılatın %19,3 artmasıyla birlikte aktif toplamı %22,1 yükselirken, net borç %53,6 artmış ve net borç/özkaynak oranı 0,45'ten 0,61'e çıkmıştır; bu durum, artan gelir ve varlıkların finansmanında daha fazla borç kullanımına işaret eder. Brüt kâr marjı %22,2'den %17,2'ye gerilemiş, aynı dönemde net kâr marjı %19,8'den %15,6'ya düşmüş; bu kâr marjlarındaki düşüş, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tutarlarının sırasıyla %7,4, %15,5, %3,6 ve %6,3 azalmış olmasından kaynaklanmaktadır. Özkaynak %14,1 artarak 23,25 milyar TL'ye ulaşmış, özkaynak kârlılığı ise %6,8'den %5,6'ya gerilemiş; özkaynak artışı, net borç artışı ve kâr marjlarındaki düşüş arasında bir denge oluştuğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

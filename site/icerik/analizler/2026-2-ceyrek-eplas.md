@@ -1,7 +1,7 @@
 ---
 slug: eplas-2026-2-ceyrek
 baslik: EGEPLAST EGE PLASTİK TİCARET VE SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %9,8 artması brüt kârın %46,9 yükselmesine yol açmış; brüt kâr marjının %24,9 (sektör medyanı %20,8) seviyesinde kalması, kârların daha yüksek oranda artmasını desteklemiş.…
+ozet: Hasılatın %9,8 artması brüt kârın %46,9 yükselmesine yol açmış; brüt kâr marjının %24,9 (sektör medyanı %20,9) seviyesinde kalması, kârların daha yüksek oranda artmasını desteklemiş.…
 sirket: EGEPLAST EGE PLASTİK TİCARET VE SANAYİ A.Ş.
 kod: EPLAS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,8 artması brüt kârın %46,9 yükselmesine yol açmış; brüt kâr marjının %24,9 (sektör medyanı %20,8) seviyesinde kalması, kârların daha yüksek oranda artmasını desteklemiş. Brüt kârdaki artış, faaliyet kârının negatiften pozitif 0,03 milyar TL'ye geçmesini ve FAVÖK ile net kârın sırasıyla %296,1 ve %398,0 artarak 0,07 milyar TL ve 0,06 milyar TL'ye ulaşmasını tetiklemiş. Aktif toplamının %33,4 artması özkaynakların %26,2 yükselmesiyle birlikte net borcun %79,2 artmasına rağmen, borç/özkaynak oranı %0,05 (sektör medyanı %0,17) ve cari oran 0,55 (sektör medyanı 1,32) seviyelerinde kalmıştır.
+Hasılatın %9,8 artması brüt kârın %46,9 yükselmesine yol açmış; brüt kâr marjının %24,9 (sektör medyanı %20,9) seviyesinde kalması, kârların daha yüksek oranda artmasını desteklemiş. Brüt kârdaki artış, faaliyet kârının negatiften pozitif 0,03 milyar TL'ye geçmesini ve FAVÖK ile net kârın sırasıyla %296,1 ve %398,0 artarak 0,07 milyar TL ve 0,06 milyar TL'ye ulaşmasını tetiklemiş. Aktif toplamının %33,4 artması özkaynakların %26,2 yükselmesiyle birlikte net borcun %79,2 artmasına rağmen, net borç/özkaynak oranı 0,05 (sektör medyanı 0,17) ve cari oran 0,55 (sektör medyanı 1,32) seviyelerinde kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: hurgz-2026-3-ceyrek
 baslik: HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %251,9 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü negatif değerlerde daha da derinleşti; bu, brüt kâr marjının –%39,5 (sektör medyanı %0,8) ve net kâr marjının –%137,8 (sektör medyanı –%49,1) olarak düşmesine yansıyor.…
+ozet: Hasılatın %251,9 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü negatif değerlerde daha da derinleşti; bu, brüt kâr marjının –%39,5 (sektör medyanı %9,6) ve net kâr marjının –%137,8 (sektör medyanı -%10,5) olarak düşmesine yansıyor.…
 sirket: HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.
 kod: HURGZ
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %251,9 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü negatif değerlerde daha da derinleşti; bu, brüt kâr marjının –%39,5 (sektör medyanı %0,8) ve net kâr marjının –%137,8 (sektör medyanı –%49,1) olarak düşmesine yansıyor. Aktif toplamı %22,1 artarken özkaynak %24,3 azaldı ve özkaynak kârlılığı –%78,2 (sektör medyanı –%4,3) seviyesine geriledi; buna karşılık net borç –%112,4 değişerek –0,02 milyar TL'ye düştü ve borç/özkaynak oranı –0,01 (sektör medyanı 0,04) oldu. Cari oran 1,32 (sektör medyanı 1,09) artarken faaliyet nakit akışı –0,40 milyar TL'ye iyileşti ve yatırım harcaması 0,01 milyar TL'ye geriledi.
+Hasılatın %251,9 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü negatif değerlerde daha da derinleşti; bu, brüt kâr marjının –%39,5 (sektör medyanı %9,6) ve net kâr marjının –%137,8 (sektör medyanı -%10,5) olarak düşmesine yansıyor. Aktif toplamı %22,1 artarken özkaynak %24,3 azaldı ve özkaynak kârlılığı –%78,2 (sektör medyanı -%3,5) seviyesine geriledi; buna karşılık net borç –%112,4 değişerek –0,02 milyar TL'ye düştü ve net borç/özkaynak oranı –0,01 (sektör medyanı 0,07) oldu. Cari oran 1,32 (sektör medyanı 1,09) artarken faaliyet nakit akışı –0,40 milyar TL'ye iyileşti ve yatırım harcaması 0,01 milyar TL'ye geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

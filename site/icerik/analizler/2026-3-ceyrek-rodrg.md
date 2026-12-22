@@ -1,7 +1,7 @@
 ---
 slug: rodrg-2026-3-ceyrek
 baslik: RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %73,1'e yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının…
+ozet: Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %72,9'a yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının…
 sirket: RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş.
 kod: RODRG
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %73,1'e yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının %3,8'i üzerinde) ve özkaynak kârlılığının %3,3'e (sektör medyanının %2,2'si üzerinde) yükselmesine de yansımış. Özkaynakların %8,2 artması ve aktif toplamının %22,3 büyümesi, cari oranın 1,38 (sektör medyanı 1,13) ve borç/özkaynak oranının 0,02 (sektör medyanı 0,09) seviyelerinde kalmasıyla likidite ve finansal riskin düşük kalmasına katkı sağladı. Faaliyet nakit akışının %3,9 artması ve yatırım harcamasının %1100,0 artması, nakit üretiminin sürdürülebilir olduğunu ve büyüme için yeni harcamaların henüz kâra yansımadığını gösteriyor.
+Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %72,9'a yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının %1,6'i üzerinde) ve özkaynak kârlılığının %3,3'e (sektör medyanının %0,3'si üzerinde) yükselmesine de yansımış. Faaliyet nakit akışının %3,9 artması ve yatırım harcamasının %1100,0 artması, nakit üretiminin sürdürülebilir olduğunu ve büyüme için yeni harcamaların henüz kâra yansımadığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

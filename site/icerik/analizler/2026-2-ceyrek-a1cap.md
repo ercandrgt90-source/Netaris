@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat büyürken faaliyet kârı negatife döndü ve net sonuç zarara geçti; buna karşılık faaliyet nakit akışı arttı, yani dönemin zararı nakit üretimiyle aynı yönde hareket etmedi. Aktif toplamı ile özkaynak birlikte büyüdü ve net borç daha da negatif tarafa geçti; net nakit pozisyonunun özkaynağa oranını gösteren borç/özkaynak değeri de bu nedenle sektör medyanının altında konumlandı. Net kâr marjı ve özkaynak kârlılığı ise zararın etkisiyle negatif bölgede kaldı ve her ikisinde de şirket sektör medyanının aşağısında sıralandı.
+Hasılat büyürken faaliyet kârı negatife döndü ve net sonuç zarara geçti; buna karşılık faaliyet nakit akışı arttı, yani dönemin zararı nakit üretimiyle aynı yönde hareket etmedi. Aktif toplamı ile özkaynak birlikte büyüdü ve net borç daha da negatif tarafa geçti; net nakit pozisyonunun özkaynağa oranını gösteren net borç/özkaynak değeri de bu nedenle sektör medyanının altında konumlandı. Net kâr marjı ve özkaynak kârlılığı ise zararın etkisiyle negatif bölgede kaldı ve her ikisinde de şirket sektör medyanının aşağısında sıralandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

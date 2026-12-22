@@ -1,7 +1,7 @@
 ---
 slug: cates-2026-3-ceyrek
 baslik: ÇATES ELEKTRİK ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın %3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu.…
+ozet: Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın 3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu.…
 sirket: ÇATES ELEKTRİK ÜRETİM A.Ş.
 kod: CATES
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın %3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu. Net kârın -0,41 milyar TL'ye (önceki dönem 0,24 milyar TL) düşmesi, net kâr marjının -%13,1 (sektör medyanı %5,0) ve özkaynak kârlılığının -%2,7 (sektör medyanı %0,4) olumsuz seyretmesine neden olurken, faaliyet nakit akışının %75,4 azalarak 0,25 milyar TL'ye gerilemesi bu kârlılık kaybını pekiştirdi. Yatırım harcamasının %44,3 artarak 0,03 milyar TL'ye çıkması, aktif büyümesinin bir kısmını finanse ederken, borç/özkaynak oranının -0,07 (sektör medyanı 0,13) kalması özkaynak artışının borçlanma ihtiyacını azaltmasıyla ilişkilidir.
+Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın 3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu. Net kârın -0,41 milyar TL'ye (önceki dönem 0,24 milyar TL) düşmesi, net kâr marjının -%13,1 (sektör medyanı %5,0) ve özkaynak kârlılığının -%2,7 (sektör medyanı %0,4) olumsuz seyretmesine neden olurken, faaliyet nakit akışının %75,4 azalarak 0,25 milyar TL'ye gerilemesi bu kârlılık kaybını pekiştirdi. Yatırım harcamasının %44,3 artarak 0,03 milyar TL'ye çıkması, aktif büyümesinin bir kısmını finanse ederken, net borç/özkaynak oranının -0,07 (sektör medyanı 0,13) kalması özkaynak artışının borçlanma ihtiyacını azaltmasıyla ilişkilidir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

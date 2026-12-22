@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı %93,1 seviyesinde kalmış; bu, gelir artışının maliyet yapısının büyük ölçüde sabit kaldığını gösteriyor. Ancak faaliyet kârı, FAVÖK ve net kâr tümüyle negatif olmuş; gelir artışı ve brüt kâr marjının yüksek olmasına rağmen, net kâr marjı -%488,8 ve özkaynak kârlılığı -%211,4 gibi aşırı düşüşler, artan net borç ( %17,2) ve cari oranın sektörel medyanın çok altında (1,35 vs 5,14) olmasıyla birlikte finansman maliyetlerinin ve likidite baskısının kârı erittiğini ortaya koyuyor. Aktif toplamındaki %18,9 artış ve özkaynakta %3,2 artış, varlıkların büyümesinin özkaynak artışına göre daha hızlı gerçekleştiğini, bu da borç/özkaynak oranının %1,70'ye yükselerek sektörel medyanın çok üzerindeki seviyeye çıktığını gösteriyor.
+Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı %93,1 seviyesinde kalmış; bu, gelir artışının maliyet yapısının büyük ölçüde sabit kaldığını gösteriyor. Ancak faaliyet kârı, FAVÖK ve net kâr tümüyle negatif olmuş; gelir artışı ve brüt kâr marjının yüksek olmasına rağmen, net kâr marjı -%488,8 ve özkaynak kârlılığı -%211,4 gibi aşırı düşüşler, artan net borç ( %17,2) ve cari oranın sektörel medyanın çok altında (1,35 vs 5,14) olmasıyla birlikte finansman maliyetlerinin ve likidite baskısının kârı erittiğini ortaya koyuyor. Aktif toplamındaki %18,9 artış ve özkaynakta %3,2 artış, varlıkların büyümesinin özkaynak artışına göre daha hızlı gerçekleştiğini, bu da net borç/özkaynak oranının 1,70'e yükselerek sektörel medyanın çok üzerindeki seviyeye çıktığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

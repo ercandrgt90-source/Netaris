@@ -1,7 +1,7 @@
 ---
 slug: ccola-2026-3-ceyrek
 baslik: COCA-COLA İÇECEK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %44,4 artması aktif toplamındaki %29,4 büyümeyle birlikte borç/özkaynak oranını %0,11'e düşürürken net borcun %44,4 azalması cari oranı 1,22'ye yükseltti.…
+ozet: Özkaynakların %44,4 artması aktif toplamındaki %29,4 büyümeyle birlikte net borç/özkaynak oranını 0,11'e düşürürken net borcun %44,4 azalması cari oranı 1,22'ye yükseltti.…
 sirket: COCA-COLA İÇECEK A.Ş.
 kod: CCOLA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %44,4 artması aktif toplamındaki %29,4 büyümeyle birlikte borç/özkaynak oranını %0,11'e düşürürken net borcun %44,4 azalması cari oranı 1,22'ye yükseltti. Faaliyet nakit akışının %39,6 artması, yatırım harcamasındaki %15,6 artışla desteklenerek faaliyet kârı ve FAVÖK'ün sırasıyla %5,6 ve %4,3 artmasına katkı sağladı.
+Özkaynakların %44,4 artması aktif toplamındaki %29,4 büyümeyle birlikte net borç/özkaynak oranını 0,11'e düşürürken net borcun %44,4 azalması cari oranı 1,22'ye yükseltti. Faaliyet nakit akışının %39,6 artması, yatırım harcamasındaki %15,6 artışla desteklenerek faaliyet kârı ve FAVÖK'ün sırasıyla %5,6 ve %4,3 artmasına katkı sağladı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

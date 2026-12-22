@@ -1,7 +1,7 @@
 ---
 slug: eupwr-2026-2-ceyrek
 baslik: EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %25,8 brüt kâr marjıyla birlikte %2,6 milyar artması, brüt kârın yükselmesiyle faaliyet kârının %1,86 milyara, ardından FAVÖK'ün %2,12 milyara ve net kârın %0,59 milyara çıkmasını tetiklemiştir; bu kâr artışları özkaynakların %14,23 milyara yükselmesi ve aktif toplamının %26,25 milyara…
+ozet: Hasılatın %25,8 brüt kâr marjıyla birlikte 2,6 milyar artması, brüt kârın yükselmesiyle faaliyet kârının %1,86 milyara, ardından FAVÖK'ün %2,12 milyara ve net kârın %0,59 milyara çıkmasını tetiklemiştir; bu kâr artışları özkaynakların %14,23 milyara yükselmesi ve aktif toplamının %26,25 milyara…
 sirket: EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş.
 kod: EUPWR
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,8 brüt kâr marjıyla birlikte %2,6 milyar artması, brüt kârın yükselmesiyle faaliyet kârının %1,86 milyara, ardından FAVÖK'ün %2,12 milyara ve net kârın %0,59 milyara çıkmasını tetiklemiştir; bu kâr artışları özkaynakların %14,23 milyara yükselmesi ve aktif toplamının %26,25 milyara çıkmasıyla paralel bir büyüme göstermiştir. Net borçta önceki dönem %0,65 milyardan %2,94 milyara artış, borç/özkaynak oranının %0,21'e yükselmesiyle birlikte, aynı dönemde faaliyet nakit akışının negatiften pozitif %0,55 milyara dönmesi, yatırım harcamasının %0,69 milyara çıkmasıyla likidite ihtiyacının artmasına rağmen cari oranın %2,17'ye yükselerek sektörel medyanın %1,37'sinin üzerindeki seviyede kalmasını sağlamıştır. Bu bütünleşik hareketler, brüt ve net kâr marjlarının sektör medyanlarının (%21,2 ve %0,3) üzerinde bulunmasıyla, kârlılık ve likidite göstergelerinin aynı anda iyileştiğini ortaya koyar.
+Hasılatın %25,8 brüt kâr marjıyla birlikte 2,6 milyar artması, brüt kârın yükselmesiyle faaliyet kârının %1,86 milyara, ardından FAVÖK'ün %2,12 milyara ve net kârın %0,59 milyara çıkmasını tetiklemiştir; bu kâr artışları özkaynakların %14,23 milyara yükselmesi ve aktif toplamının %26,25 milyara çıkmasıyla paralel bir büyüme göstermiştir. Net borçta önceki dönem %0,65 milyardan %2,94 milyara artış, net borç/özkaynak oranının 0,21'e yükselmesiyle birlikte, aynı dönemde faaliyet nakit akışının negatiften pozitif %0,55 milyara dönmesi, yatırım harcamasının %0,69 milyara çıkmasıyla likidite ihtiyacının artmasına rağmen cari oranın 2,17'ye yükselerek sektörel medyanın 1,32'sinin üzerindeki seviyede kalmasını sağlamıştır. Bu bütünleşik hareketler, brüt ve net kâr marjlarının sektör medyanlarının (%21,2 ve %0,3) üzerinde bulunmasıyla, kârlılık ve likidite göstergelerinin aynı anda iyileştiğini ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %12,0 artarken brüt kâr %0,3 düşmüş, bu da brüt kâr marjının %19,7'den %16,5 sektör medyanının üzerinde kalmasına rağmen kârın sabit kalmasına yol açtı; aynı dönemde faaliyet kârı 0,35 milyar TL'ye yükselmiş ve bu artış FAVÖK'ün %180,3 artmasıyla paralel bir şekilde nakit akışının %1977,3 artmasına yansımış. Özkaynak %44,5 artarak 20,96 milyar TL'ye ulaşmış, bu büyüme aktif toplamının %39,9 artışı ve net borcun %40,2 yükselmesiyle dengelenmiş; sonuçta özkaynak kârlılığı %2,0, sektör medyanı %0,2'nin çok üzerinde seyredirken borç/özkaynak oranı %0,42 ile medyan %0,28'in üstünde kalmıştır. Cari oran 1,33, sektör medyanı 1,36'ya yakın seyrederek likidite durumunun istikrarlı olduğunu gösteriyor.
+Hasılat %12,0 artarken brüt kâr %0,3 düşmüş, bu da brüt kâr marjının %19,7'den %16,5 sektör medyanının üzerinde kalmasına rağmen kârın sabit kalmasına yol açtı; aynı dönemde faaliyet kârı 0,35 milyar TL'ye yükselmiş ve bu artış FAVÖK'ün %180,3 artmasıyla paralel bir şekilde nakit akışının %1977,3 artmasına yansımış. Özkaynak %44,5 artarak 20,96 milyar TL'ye ulaşmış, bu büyüme aktif toplamının %39,9 artışı ve net borcun %40,2 yükselmesiyle dengelenmiş; sonuçta özkaynak kârlılığı %2,0, sektör medyanı %0,2'nin çok üzerinde seyredirken net borç/özkaynak oranı 0,42 ile medyan 0,28'in üstünde kalmıştır. Cari oran 1,33, sektör medyanı 1,36'ya yakın seyrederek likidite durumunun istikrarlı olduğunu gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

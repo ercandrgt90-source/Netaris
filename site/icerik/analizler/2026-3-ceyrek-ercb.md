@@ -1,7 +1,7 @@
 ---
 slug: ercb-2026-3-ceyrek
 baslik: ERCİYAS ÇELİK BORU SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %46,6 düşmesi brüt kârın negatif %5,0'a kaymasına ve net kârın %25,1 negatif marja sürüklenmesine yol açtı; aynı anda özkaynakların %206,5 artması aktif toplamındaki %54,7 yükselişle birlikte borçların %69,9 artması ve borç/özkaynak oranının %0,16 medyanının çok üzerindeki 1,75 seviyesine…
+ozet: Hasılatın %46,6 düşmesi brüt kârın negatif %5,0'a kaymasına ve net kârın %25,1 negatif marja sürüklenmesine yol açtı; aynı anda özkaynakların %206,5 artması aktif toplamındaki %54,7 yükselişle birlikte borçların %69,9 artması ve net borç/özkaynak oranının 0,16 medyanının çok üzerindeki 1,75…
 sirket: ERCİYAS ÇELİK BORU SANAYİ A.Ş.
 kod: ERCB
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %46,6 düşmesi brüt kârın negatif %5,0'a kaymasına ve net kârın %25,1 negatif marja sürüklenmesine yol açtı; aynı anda özkaynakların %206,5 artması aktif toplamındaki %54,7 yükselişle birlikte borçların %69,9 artması ve borç/özkaynak oranının %0,16 medyanının çok üzerindeki 1,75 seviyesine çıkmasına neden oldu. Cari oran 1,86 ile sektör medyanının (1,48) üzerinde kalırken, faaliyet nakit akışının negatif olması ve yatırım harcamasının %46,2 düşmesi likiditeyi zorlayarak özkaynak kârlılığının %5,0 negatif olmasına katkı sağladı. Bu göstergeler, gelir kaybının kâr ve nakit akışı üzerindeki zincirleme etkisini, özkaynak artışıyla birlikte borçlanma seviyesinin yükselmesinin bilanço yapısını nasıl değiştirdiğini ortaya koyar.
+Hasılatın %46,6 düşmesi brüt kârın negatif %5,0'a kaymasına ve net kârın %25,1 negatif marja sürüklenmesine yol açtı; aynı anda özkaynakların %206,5 artması aktif toplamındaki %54,7 yükselişle birlikte borçların %69,9 artması ve net borç/özkaynak oranının 0,16 medyanının çok üzerindeki 1,75 seviyesine çıkmasına neden oldu. Cari oran 1,86 ile sektör medyanının (1,48) üzerinde kalırken, faaliyet nakit akışının negatif olması ve yatırım harcamasının %46,2 düşmesi likiditeyi zorlayarak özkaynak kârlılığının %5,0 negatif olmasına katkı sağladı. Bu göstergeler, gelir kaybının kâr ve nakit akışı üzerindeki zincirleme etkisini, özkaynak artışıyla birlikte borçlanma seviyesinin yükselmesinin bilanço yapısını nasıl değiştirdiğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

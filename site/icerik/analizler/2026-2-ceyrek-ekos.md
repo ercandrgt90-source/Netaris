@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,2'ye yükselen brüt kâr marjıyla birlikte brüt kâr da 0,13 milyar TL'den 0,18 milyar TL'ye artmış, fakat faaliyet kârı 0,08 milyar TL'den 0,07 milyar TL'ye düşmüş; bu durum faaliyet giderlerinin brüt kârdan daha hızlı yükselmesinden kaynaklanıyor. Net kâr, brüt kâr ve faaliyet kârındaki gerilemeye paralel olarak 0,09 milyar TL'den 0,01 milyar TL'ye gerilemiş, ancak özkaynak kârlılığı %0,3'den %0,4'e yükselmiş; özkaynakların 3,15 milyar TL'den 3,56 milyar TL'ye artması kârlılık oranını desteklemiş. Aktif toplamı ve net borçta sırasıyla 5,11 milyar TL'den 6,09 milyar TL'ye ve 0,08 milyar TL'den 0,59 milyar TL'ye artış, cari oranı 1,32'den 2,00'e yükseltirken borç/özkaynak oranı sektörel medyanla aynı kalmış.
+Hasılatın %15,2'ye yükselen brüt kâr marjıyla birlikte brüt kâr da 0,13 milyar TL'den 0,18 milyar TL'ye artmış, fakat faaliyet kârı 0,08 milyar TL'den 0,07 milyar TL'ye düşmüş; bu durum faaliyet giderlerinin brüt kârdan daha hızlı yükselmesinden kaynaklanıyor. Net kâr, brüt kâr ve faaliyet kârındaki gerilemeye paralel olarak 0,09 milyar TL'den 0,01 milyar TL'ye gerilemiş, ancak özkaynak kârlılığı %0,3'ten %0,4'e yükselmiş; özkaynakların 3,15 milyar TL'den 3,56 milyar TL'ye artması kârlılık oranını desteklemiş. Aktif toplamı ve net borçta sırasıyla 5,11 milyar TL'den 6,09 milyar TL'ye ve 0,08 milyar TL'den 0,59 milyar TL'ye artış, cari oranı 1,32'den 2,00'e yükseltirken net borç/özkaynak oranı sektörel medyanla aynı kalmış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

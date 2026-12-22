@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,8 artması, net kârın %41,2 düşmesiyle birlikte faaliyet nakit akışının %54,0 azalması, kâr marjının %23,5 seviyesinde yüksek kalmasına rağmen net kârın azalmasının büyük ölçüde yatırım harcamasının %99,3 düşmesi ve net borcun %18,5 artmasıyla ilişkilendirilebilir; artan borç özkaynak oranı (%0,80) ve düşük cari oran (0,52) da likidite baskısını gösterir. Özkaynakların %9,7 yükselmesi, aktif toplamının %7,3 artmasıyla paralel seyretmiş, bu da özkaynak kârlılığının (%2,5) sektör medyanının (%0,3) üzerinde kalmasını desteklemiştir. Borç/özkaynak oranının sektör medyanının (%0,13) çok üzerindeki seviyede olması, artan net borç ve sabit kalan özkaynak büyüklüğü arasındaki dengesizliği yansıtır.
+Hasılatın %2,8 artması, net kârın %41,2 düşmesiyle birlikte faaliyet nakit akışının %54,0 azalması, kâr marjının %23,5 seviyesinde yüksek kalmasına rağmen net kârın azalmasının büyük ölçüde yatırım harcamasının %99,3 düşmesi ve net borcun %18,5 artmasıyla ilişkilendirilebilir; artan borç özkaynak oranı (%0,80) ve düşük cari oran (0,52) da likidite baskısını gösterir. Özkaynakların %9,7 yükselmesi, aktif toplamının %7,3 artmasıyla paralel seyretmiş, bu da özkaynak kârlılığının (%2,5) sektör medyanının (%0,3) üzerinde kalmasını desteklemiştir. Net borç/özkaynak oranının sektör medyanının (0,13) çok üzerindeki seviyede olması, artan net borç ve sabit kalan özkaynak büyüklüğü arasındaki dengesizliği yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

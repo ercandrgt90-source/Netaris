@@ -1,7 +1,7 @@
 ---
 slug: avgyo-2026-2-ceyrek
 baslik: AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat dört katına çıkarken net zarar da derinleşti; bu ikili hareket, net kâr marjını -%51,5 ile sektör medyanının (%14,3) altındaki sıraya, özkaynak kârlılığını da -%3,9 ile medyanın (%0,4) altına yerleştirdi.…
+ozet: Hasılat dört katına çıkarken net zarar da derinleşti; bu ikili hareket, net kâr marjını -%51,5 ile sektör medyanının (%18,3) altındaki sıraya, özkaynak kârlılığını da -%3,9 ile medyanın (%0,6) altına yerleştirdi.…
 sirket: AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AVGYO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat dört katına çıkarken net zarar da derinleşti; bu ikili hareket, net kâr marjını -%51,5 ile sektör medyanının (%14,3) altındaki sıraya, özkaynak kârlılığını da -%3,9 ile medyanın (%0,4) altına yerleştirdi. Aktif toplamındaki büyüme özkaynaktaki artışı aştı, yani bilançonun genişleyen kısmı özkaynak dışı kaynaklarla birlikte ilerledi; buna karşın net borç iki dönemde de eksi kaldı ve borç/özkaynak -0,04 ile medyanın (0,02) diğer tarafında konumlandı. Ciro artışına rağmen faaliyet nakit akışı önceki dönemdeki artıdan eksiye geçti; dolayısıyla gelir kalemindeki büyüme ile nakit üretimi aynı yönde hareket etmedi ve eldeki net nakit tamponu bir miktar geriledi.
+Hasılat dört katına çıkarken net zarar da derinleşti; bu ikili hareket, net kâr marjını -%51,5 ile sektör medyanının (%18,3) altındaki sıraya, özkaynak kârlılığını da -%3,9 ile medyanın (%0,6) altına yerleştirdi. Aktif toplamındaki büyüme özkaynaktaki artışı aştı, yani bilançonun genişleyen kısmı özkaynak dışı kaynaklarla birlikte ilerledi; buna karşın net borç iki dönemde de eksi kaldı ve net borç/özkaynak -0,04 ile medyanın (0,00) diğer tarafında konumlandı. Ciro artışına rağmen faaliyet nakit akışı önceki dönemdeki artıdan eksiye geçti; dolayısıyla gelir kalemindeki büyüme ile nakit üretimi aynı yönde hareket etmedi ve eldeki net nakit tamponu bir miktar geriledi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

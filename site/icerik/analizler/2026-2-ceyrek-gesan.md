@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesine rağmen brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre artmış; bu, maliyet ve giderlerdeki azalma ya da daha yüksek kâr marjlı satışların etkisiyle gerçekleşmiş. Özkaynak ve aktif toplamının önemli ölçüde yükselmesi, net borcun ise artmasına rağmen borç/özkaynak oranının sektör medyanının üzerindeki hafif artışı (0,20) korumasına yol açmış; bu durum likiditeyi gösteren cari oranı (2,15) da sektör ortalamasının üzerinde tutmuş. Faaliyet nakit akışı negatif kalmış ve yatırım harcaması önceki döneme göre ciddi şekilde azalmış; bu, artan kârlılık ve özkaynak artışının nakit akışı üzerindeki baskıyı dengeleyemediğini gösteriyor.
+Hasılatın düşmesine rağmen brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre artmış; bu, maliyet ve giderlerdeki azalma ya da daha yüksek kâr marjlı satışların etkisiyle gerçekleşmiş. Özkaynak ve aktif toplamının önemli ölçüde yükselmesi, net borcun ise artmasına rağmen net borç/özkaynak oranının sektör medyanının üzerindeki hafif artışı (0,20) korumasına yol açmış; bu durum likiditeyi gösteren cari oranı (2,15) da sektör ortalamasının üzerinde tutmuş. Faaliyet nakit akışı negatif kalmış ve yatırım harcaması önceki döneme göre ciddi şekilde azalmış; bu, artan kârlılık ve özkaynak artışının nakit akışı üzerindeki baskıyı dengeleyemediğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat bir önceki döneme göre artarken faaliyet kârı ve FAVÖK geriledi; net kâr da hasılatın tersi yönde hareket ederek düştü ve net kâr marjı %13,3 ile sektör medyanının altında kaldı. Buna karşılık özkaynak büyümesi net kârdaki düşüşten daha sınırlı bir baskı yarattığından özkaynak kârlılığı %8,7 ile 30 şirketlik medyanın üzerinde konumlandı. Aktif toplamı ve faaliyet nakit akışı birlikte genişledi, net borç kaleminin negatif seviyesi derinleşti ve borç/özkaynak oranı -1,36 ile sektör medyanından uzak bir noktada yer aldı; yatırım harcaması ise nakit akışının yanında sınırlı bir kalem olarak kaldı.
+Hasılat bir önceki döneme göre artarken faaliyet kârı ve FAVÖK geriledi; net kâr da hasılatın tersi yönde hareket ederek düştü ve net kâr marjı %13,3 ile sektör medyanının altında kaldı. Buna karşılık özkaynak büyümesi net kârdaki düşüşten daha sınırlı bir baskı yarattığından özkaynak kârlılığı %8,7 ile 30 şirketlik medyanın üzerinde konumlandı. Aktif toplamı ve faaliyet nakit akışı birlikte genişledi, net borç kaleminin negatif seviyesi derinleşti ve net borç/özkaynak oranı -1,36 ile sektör medyanından uzak bir noktada yer aldı; yatırım harcaması ise nakit akışının yanında sınırlı bir kalem olarak kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: sumas-2026-2-ceyrek
 baslik: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjı %15,0 seviyesinde sektör medyanının (%14,1) üzerindedir; bu artışın ardından faaliyet kârı negatif (-%1,0) ve net kâr da -%18,1'e gerileyerek kârlılık göstergeleri (net kâr marjı, özkaynak kârlılığı) sektör ortalamalarının çok altında…
+ozet: Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,46) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini…
 sirket: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş.
 kod: SUMAS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjı %15,0 seviyesinde sektör medyanının (%14,1) üzerindedir; bu artışın ardından faaliyet kârı negatif (-%1,0) ve net kâr da -%18,1'e gerileyerek kârlılık göstergeleri (net kâr marjı, özkaynak kârlılığı) sektör ortalamalarının çok altında kalmıştır. Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,36) çok üzerindeyken borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini gösterir. Faaliyet nakit akışı düşmüş (0,01 bn TL) ve yatırım harcaması artmış (0,03 bn TL) olması, artan varlık ve özkaynak büyümesinin nakit akışıyla tam olarak desteklenmediğini ortaya koyar.
+Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,46) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini gösterir. Faaliyet nakit akışı düşmüş (0,01 bn TL) ve yatırım harcaması artmış (0,03 bn TL) olması, artan varlık ve özkaynak büyümesinin nakit akışıyla tam olarak desteklenmediğini ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

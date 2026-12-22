@@ -1,7 +1,7 @@
 ---
 slug: ingrm-2026-3-ceyrek
 baslik: INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak borç/özkaynak oranının %2,53'ye çıkmasına yol açmıştır.…
+ozet: Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır.…
 sirket: INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.
 kod: INGRM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak borç/özkaynak oranının %2,53'ye çıkmasına yol açmıştır. Brüt kâr ve faaliyet kârı sırasıyla %58,4 ve %324,2 artmış olsa da net kâr %95,8 düşmüş, bu durum brüt kâr marjının %4,6 (sektör medyanı %11,2) ve net kâr marjının %0,0 (sektör medyanı %1,5) seviyelerinde kalmasının, kârın vergi ve diğer kalemlerde eriyerek net sonuca yansımadığını gösterir. Cari oran 1,22 (sektör medyanı 1,42) seviyesinde, artan kısa vadeli borçların likiditeyi sınırlı tutmasıyla özkaynak kârlılığı %0,1 (sektör medyanı %1,6) arasındaki fark ortaya çıkmaktadır.
+Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır. Brüt kâr ve faaliyet kârı sırasıyla %58,4 ve %324,2 artmış olsa da net kâr %95,8 düşmüş, bu durum brüt kâr marjının %4,6 (sektör medyanı %11,2) ve net kâr marjının %0,0 (sektör medyanı %1,5) seviyelerinde kalmasının, kârın vergi ve diğer kalemlerde eriyerek net sonuca yansımadığını gösterir. Cari oran 1,22 (sektör medyanı 1,42) seviyesinde, artan kısa vadeli borçların likiditeyi sınırlı tutmasıyla özkaynak kârlılığı %0,1 (sektör medyanı %1,6) arasındaki fark ortaya çıkmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

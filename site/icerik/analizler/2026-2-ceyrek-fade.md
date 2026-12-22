@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın düşmesine rağmen brüt kâr ve brüt kâr marjı artmış; bu, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor ve brüt kâr artışı faaliyet kârı, FAVÖK ve net kârda da aynı yönde yükselmeye yol açmış. Özkaynak ve aktif toplamının artışı, net borcun hafiflemesiyle birlikte cari oranı yükseltirken, düşük borç/özkaynak oranı özkaynak kârlılığının sektör medyanının altında kalmasına rağmen finansal riskin düşük olduğunu ortaya koyuyor. Faaliyet nakit akışının büyük bir artışı, yatırım harcamasının azalmasıyla birlikte şirketin likidite pozisyonunu güçlendirmiş ve bu da cari oranın sektör ortalamasının üzerindeki seviyede kalmasını desteklemiş.
+Hasılatın düşmesine rağmen brüt kâr ve brüt kâr marjı artmış; bu, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor ve brüt kâr artışı faaliyet kârı, FAVÖK ve net kârda da aynı yönde yükselmeye yol açmış. Özkaynak ve aktif toplamının artışı, net borcun hafiflemesiyle birlikte cari oranı yükseltirken, düşük net borç/özkaynak oranı özkaynak kârlılığının sektör medyanının altında kalmasına rağmen finansal riskin düşük olduğunu ortaya koyuyor. Faaliyet nakit akışının büyük bir artışı, yatırım harcamasının azalmasıyla birlikte şirketin likidite pozisyonunu güçlendirmiş ve bu da cari oranın sektör ortalamasının üzerindeki seviyede kalmasını desteklemiş.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

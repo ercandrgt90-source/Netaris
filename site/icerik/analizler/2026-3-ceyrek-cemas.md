@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 milyar TL'ye düştü; bu düşüş, faaliyet kârı ve net kârın da sırasıyla -0,14 milyar TL ve -0,14 milyar TL olarak önceki döneme göre iyileşmesine rağmen hâlâ negatif kalmasına paralel bir seyir izledi. Özkaynak %6,6 azalarak 4,03 milyar TL'ye geriledi ve aktif toplamı %1,5 düşerek 5,12 milyar TL oldu; aynı anda net borç %86,1 artarak 0,67 milyar TL'ye yükseldi, bu da borç/özkaynak oranının %0,17'den %0,17'ye sabit kalmasına rağmen cari oranın 1,96 ile sektör medyanının 1,40 üzerindeki seviyesini korumasını sağladı. Faaliyet nakit akışı -0,03 milyar TL'ye iyileşirken yatırım harcaması aynı seviyede kalmış, bu da FAVÖK'in -0,05 milyar TL'ye gerilemesiyle birlikte brüt kâr marjının -%27,0 ve net kâr marjının -%31,5 gibi negatif değerlerde kalmasına yol açtı.
+Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 milyar TL'ye düştü; bu düşüş, faaliyet kârı ve net kârın da sırasıyla -0,14 milyar TL ve -0,14 milyar TL olarak önceki döneme göre iyileşmesine rağmen hâlâ negatif kalmasına paralel bir seyir izledi. Özkaynak %6,6 azalarak 4,03 milyar TL'ye geriledi ve aktif toplamı %1,5 düşerek 5,12 milyar TL oldu; aynı anda net borç %86,1 artarak 0,67 milyar TL'ye yükseldi, bu da net borç/özkaynak oranının 0,17'den 0,17'ye sabit kalmasına rağmen cari oranın 1,96 ile sektör medyanının 1,40 üzerindeki seviyesini korumasını sağladı. Faaliyet nakit akışı -0,03 milyar TL'ye iyileşirken yatırım harcaması aynı seviyede kalmış, bu da FAVÖK'in -0,05 milyar TL'ye gerilemesiyle birlikte brüt kâr marjının -%27,0 ve net kâr marjının -%31,5 gibi negatif değerlerde kalmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

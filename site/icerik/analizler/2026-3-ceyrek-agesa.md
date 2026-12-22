@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %38,9 artması, faaliyet kârı, FAVÖK ve net kârda sırasıyla %77,2, %83,3 ve %72,6 gibi daha yüksek reel artışlarla birlikte görülmüş; bu, gelirdeki yükselişin kârlılık kalemlerini orantısız derecede artırdığını gösteriyor. Özkaynak %74,9 artarken aktif toplamı %38,7 yükselmiş, ancak net borç negatif kalmaya devam ederek borç/özkaynak oranının sektör medyanının (0,75) altında –0,89 seviyesinde kalmasını sağlamış. Faaliyet nakit akışı %4,6 düşmüş olsa da, net kâr marjı %15,6 ile sektör medyanının (%26,0) altında kalırken, özkaynak kârlılığı %17,1 sektörel medyan (%9,4) üzerinde seyretmiş; bu, kârlılık verimliliğinin artan özkaynakla desteklendiğini, fakat satış gelirine oranla nakit dönüşümünün zayıfladığını ortaya koyuyor.
+Hasılatın %38,9 artması, faaliyet kârı, FAVÖK ve net kârda sırasıyla %77,2, %83,3 ve %72,6 gibi daha yüksek reel artışlarla birlikte görülmüş; bu, gelirdeki yükselişin kârlılık kalemlerini orantısız derecede artırdığını gösteriyor. Özkaynak %74,9 artarken aktif toplamı %38,7 yükselmiş, ancak net borç negatif kalmaya devam ederek net borç/özkaynak oranının sektör medyanının (0,75) altında –0,89 seviyesinde kalmasını sağlamış. Faaliyet nakit akışı %4,6 düşmüş olsa da, net kâr marjı %15,6 ile sektör medyanının (%26,0) altında kalırken, özkaynak kârlılığı %17,1 sektörel medyan (%1,9) üzerinde seyretmiş; bu, kârlılık verimliliğinin artan özkaynakla desteklendiğini, fakat satış gelirine oranla nakit dönüşümünün zayıfladığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

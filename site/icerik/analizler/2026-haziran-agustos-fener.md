@@ -1,7 +1,7 @@
 ---
 slug: fener-2026-haziran-agustos
 baslik: FENERBAHÇE FUTBOL A.Ş. 2026 haziran–ağustos bilanço analizi
-ozet: Hasılatın %38,6'lık brüt kâr marjı ile birlikte artması, brüt kârın 1,75 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla %0,91 milyar, %1,48 milyar ve %1,43 milyar TL'ye çıkmasına yol açtı; bu kâr artışları özkaynakların -0,04 milyar TL'den 8,79 milyar…
+ozet: Hasılatın %38,6'lık brüt kâr marjı ile birlikte artması, brüt kârın 1,75 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla 0,91 milyar, 1,48 milyar ve 1,43 milyar TL'ye çıkmasına yol açtı; bu kâr artışları özkaynakların -0,04 milyar TL'den 8,79 milyar…
 sirket: FENERBAHÇE FUTBOL A.Ş.
 kod: FENER
 donem: 2026 haziran–ağustos
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %38,6'lık brüt kâr marjı ile birlikte artması, brüt kârın 1,75 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla %0,91 milyar, %1,48 milyar ve %1,43 milyar TL'ye çıkmasına yol açtı; bu kâr artışları özkaynakların -0,04 milyar TL'den 8,79 milyar TL'ye yükselmesini ve özkaynak kârlılığının %16,2'ye (sektör medyanı %3,5) çıkmasını sağladı. Aynı dönemde aktif toplamı 39,88 milyar TL'ye (önceki 18,82 milyar TL) ve net borç 3,28 milyar TL'ye (önceki 1,96 milyar TL) artarken, cari oran 0,74 (sektör medyanı 0,67) ve borç/özkaynak oranı 0,37 (sektör medyanı 0,33) hafif yükseldi; bu durum likidite ve finansal kaldıraçta sınırlı bir artışa işaret eder. Faaliyet nakit akışı 7,41 milyar TL'ye (önceki 1,06 milyar TL) yükselirken yatırım harcaması 0,03 milyar TL'ye (önceki 0,06 milyar TL) geriledi, böylece nakit üretimi artarken sermaye harcaması azalmıştır.
+Hasılatın %38,6'lık brüt kâr marjı ile birlikte artması, brüt kârın 1,75 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla 0,91 milyar, 1,48 milyar ve 1,43 milyar TL'ye çıkmasına yol açtı; bu kâr artışları özkaynakların -0,04 milyar TL'den 8,79 milyar TL'ye yükselmesini ve özkaynak kârlılığının %16,2'ye (sektör medyanı %3,5) çıkmasını sağladı. Aynı dönemde aktif toplamı 39,88 milyar TL'ye (önceki 18,82 milyar TL) ve net borç 3,28 milyar TL'ye (önceki 1,96 milyar TL) artarken, cari oran 0,74 (sektör medyanı 0,67) ve net borç/özkaynak oranı 0,37 (sektör medyanı 0,33) hafif yükseldi; bu durum likidite ve finansal kaldıraçta sınırlı bir artışa işaret eder. Faaliyet nakit akışı 7,41 milyar TL'ye (önceki 1,06 milyar TL) yükselirken yatırım harcaması 0,03 milyar TL'ye (önceki 0,06 milyar TL) geriledi, böylece nakit üretimi artarken sermaye harcaması azalmıştır.
 
 ## 2026 haziran–ağustos — bir yıl öncesine göre
 

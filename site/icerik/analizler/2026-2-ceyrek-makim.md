@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 0,64 milyar TL'den 0,77 milyar TL'ye yükselmesi, brüt kârın 0,11 milyar TL'den 0,23 milyar TL'ye ve brüt kâr marjının %21,2'den %36,9'a çıkmasına paralel olarak gerçekleşti; bu artış, faaliyet kârının negatif –0,03 milyar TL'den pozitif 0,06 milyar TL'ye ve net kârın –0,07 milyar TL'den 0,00 milyar TL'ye dönmesinde etkili oldu. Özkaynakların 0,92 milyar TL'den 1,34 milyar TL'ye, aktif toplamının 1,39 milyar TL'den 2,16 milyar TL'ye ve net borcun 0,10 milyar TL'den 0,22 milyar TL'ye yükselmesi, cari oranı 1,37'den 1,77'ye artırırken borç/özkaynak oranını %0,11'den %0,17'ye yükseltti. Faaliyet nakit akışı –0,05 milyar TL'den –0,24 milyar TL'ye derinleşirken yatırım harcaması aynı seviyede kalmış, bu da likidite akışının faaliyet kârı ve özkaynak kârlılığı (%-0,0'dan %1,1'e) üzerindeki etkisini gösteriyor.
+Hasılatın 0,64 milyar TL'den 0,77 milyar TL'ye yükselmesi, brüt kârın 0,11 milyar TL'den 0,23 milyar TL'ye ve brüt kâr marjının %21,2'den %36,9'a çıkmasına paralel olarak gerçekleşti; bu artış, faaliyet kârının negatif –0,03 milyar TL'den pozitif 0,06 milyar TL'ye ve net kârın –0,07 milyar TL'den 0,00 milyar TL'ye dönmesinde etkili oldu. Özkaynakların 0,92 milyar TL'den 1,34 milyar TL'ye, aktif toplamının 1,39 milyar TL'den 2,16 milyar TL'ye ve net borcun 0,10 milyar TL'den 0,22 milyar TL'ye yükselmesi, cari oranı 1,37'den 1,77'ye artırırken net borç/özkaynak oranını 0,11'den 0,17'ye yükseltti. Faaliyet nakit akışı –0,05 milyar TL'den –0,24 milyar TL'ye derinleşirken yatırım harcaması aynı seviyede kalmış, bu da likidite akışının faaliyet kârı ve özkaynak kârlılığı (%-0,0'dan %1,1'e) üzerindeki etkisini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

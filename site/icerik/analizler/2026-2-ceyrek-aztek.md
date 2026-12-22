@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken brüt kâr, faaliyet kârı ve FAVÖK düşmüş; bu, satışların maliyet ve operasyonel giderlerdeki artışa paralel olarak kâr marjlarının daralmasıyla ilişkilidir ve net kârın negatifleşmesine yol açmıştır. Özkaynak azalması ve net borcun iki katına çıkması, cari oranı sektör medyanının üzerinde tutsa da borç/özkaynak oranının %1,25'e yükselmesiyle finansal kaldıraçta belirgin bir artışa işaret eder. Faaliyet nakit akışı iyileşmiş olsa da hâlâ negatif kalması, yatırım harcamasının sabit kalması ve azalan kârlılık arasında bir tutarsızlık yaratmaktadır.
+Hasılat artarken brüt kâr, faaliyet kârı ve FAVÖK düşmüş; bu, satışların maliyet ve operasyonel giderlerdeki artışa paralel olarak kâr marjlarının daralmasıyla ilişkilidir ve net kârın negatifleşmesine yol açmıştır. Özkaynak azalması ve net borcun iki katına çıkması, cari oranı sektör medyanının üzerinde tutsa da net borç/özkaynak oranının 1,25'e yükselmesiyle finansal kaldıraçta belirgin bir artışa işaret eder. Faaliyet nakit akışı iyileşmiş olsa da hâlâ negatif kalması, yatırım harcamasının sabit kalması ve azalan kârlılık arasında bir tutarsızlık yaratmaktadır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

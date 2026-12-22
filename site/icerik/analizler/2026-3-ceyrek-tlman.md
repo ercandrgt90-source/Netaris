@@ -1,7 +1,7 @@
 ---
 slug: tlman-2026-3-ceyrek
 baslik: TRABZON LİMAN İŞLETMECİLİĞİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %22,0 düşmesi, brüt kâr marjının %18,3'ten %0,1'e gerilemesiyle birlikte FAVÖK'de %43,2 azalmaya ve faaliyet kârının negatif %0,02 milyar TL'ye dönüşmesine paralel olarak gerçekleşti; özkaynak ve aktif toplamının sırasıyla %26,5 ve %35,0 artması, cari oranı sektör medyanının çok…
+ozet: Hasılatın %22,0 düşmesi, brüt kâr marjının %18,3'ten %0,1'e gerilemesiyle birlikte FAVÖK'de %43,2 azalmaya ve faaliyet kârının negatif 0,02 milyar TL'ye dönüşmesine paralel olarak gerçekleşti; özkaynak ve aktif toplamının sırasıyla %26,5 ve %35,0 artması, cari oranı sektör medyanının çok üzerindeki…
 sirket: TRABZON LİMAN İŞLETMECİLİĞİ A.Ş.
 kod: TLMAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,0 düşmesi, brüt kâr marjının %18,3'ten %0,1'e gerilemesiyle birlikte FAVÖK'de %43,2 azalmaya ve faaliyet kârının negatif %0,02 milyar TL'ye dönüşmesine paralel olarak gerçekleşti; özkaynak ve aktif toplamının sırasıyla %26,5 ve %35,0 artması, cari oranı sektör medyanının çok üzerindeki 6,45 seviyesinde tutmasına rağmen borç/özkaynak oranının -%0,20'den -%0,17'ye hafif iyileşmesiyle desteklendi. Yatırım harcamasındaki %73,8 artış, faaliyet nakit akışının -%0,04 milyar TL'ye kaymasıyla birlikte şirketin nakit çıkışını artırdı. Net kâr marjı ve özkaynak kârlılığı negatif seviyelerde kalırken, sektör medyanına göre cari oran yüksek, borç/özkaynak ise negatif bir denge sergiliyor.
+Hasılatın %22,0 düşmesi, brüt kâr marjının %18,3'ten %0,1'e gerilemesiyle birlikte FAVÖK'de %43,2 azalmaya ve faaliyet kârının negatif 0,02 milyar TL'ye dönüşmesine paralel olarak gerçekleşti; özkaynak ve aktif toplamının sırasıyla %26,5 ve %35,0 artması, cari oranı sektör medyanının çok üzerindeki 6,45 seviyesinde tutmasına rağmen net borç/özkaynak oranının -0,20'den -0,17'ye hafif iyileşmesiyle desteklendi. Yatırım harcamasındaki %73,8 artış, faaliyet nakit akışının -0,04 milyar TL'ye kaymasıyla birlikte şirketin nakit çıkışını artırdı. Net kâr marjı ve özkaynak kârlılığı negatif seviyelerde kalırken, sektör medyanına göre cari oran yüksek, net borç/özkaynak ise negatif bir denge sergiliyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

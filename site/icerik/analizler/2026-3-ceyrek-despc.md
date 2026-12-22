@@ -1,7 +1,7 @@
 ---
 slug: despc-2026-3-ceyrek
 baslik: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu.…
+ozet: Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve net borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu.…
 sirket: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.
 kod: DESPC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu. Faaliyet nakit akışının -%116,0 değişmesi ise faaliyet kârı ve FAVÖK'teki %76,4-%75,6 düşüşlerle uyumlu bir likidite sıkıntısını gösteriyor.
+Aktif toplamının %58,6 azalması ve net borcun 0,00 milyar TL'ye gerilemesi, cari oranın 1,27'ye (sektör medyanı 1,71) ve net borç/özkaynak oranının -0,01'e (sektör medyanı 0,00) kaymasına sebep oldu. Faaliyet nakit akışının -%116,0 değişmesi ise faaliyet kârı ve FAVÖK'teki %76,4-%75,6 düşüşlerle uyumlu bir likidite sıkıntısını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

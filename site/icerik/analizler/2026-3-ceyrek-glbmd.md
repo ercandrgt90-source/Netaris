@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,2 düşmesiyle birlikte faaliyet kârı negatiften daha da gerileyerek –0,03 milyar TL'ye, net kâr marjı ise –%0,3 seviyesinde sabit kalarak sektör medyanının %3,5'inden uzakta kaldı; bu kâr düşüşüne paralel olarak özkaynak %12,2 artarak 0,64 milyar TL'ye yükselmiş, ancak aktif toplamındaki %50,9 artış (4,13 milyar TL) ve net borçtaki pozitifleşme (0,11 milyar TL) özkaynak/karlılık oranını –%3,0'ye (sektör medyanı %0,1) sürükledi ve borç/özkaynak oranı %0,16'ya (sektör medyanı –0,02) yükseldi.
+Hasılatın %1,2 düşmesiyle birlikte faaliyet kârı negatiften daha da gerileyerek –0,03 milyar TL'ye, net kâr marjı ise –%0,3 seviyesinde sabit kalarak sektör medyanının %3,5'inden uzakta kaldı; bu kâr düşüşüne paralel olarak özkaynak %12,2 artarak 0,64 milyar TL'ye yükselmiş, ancak aktif toplamındaki %50,9 artış (4,13 milyar TL) ve net borçtaki pozitifleşme (0,11 milyar TL) özkaynak/karlılık oranını –%3,0'ye (sektör medyanı %0,1) sürükledi ve net borç/özkaynak oranı 0,16'ya (sektör medyanı –0,02) yükseldi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

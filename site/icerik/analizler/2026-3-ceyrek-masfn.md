@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş. Net borcun negatif (-7,62 milyar TL) ve cari oranın 3,67 olması, borç/özkaynak oranının –%0,54 (sektör medyanı %0,09) ile birlikte likiditeyi artırarak faaliyet nakit akışındaki iyileşmeye (-0,31 milyar TL'ye) katkı sağlamış.
+Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş. Net borcun negatif (-7,62 milyar TL) ve cari oranın 3,67 olması, net borç/özkaynak oranının -0,54 (sektör medyanı 0,09) ile birlikte likiditeyi artırarak faaliyet nakit akışındaki iyileşmeye (-0,31 milyar TL'ye) katkı sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

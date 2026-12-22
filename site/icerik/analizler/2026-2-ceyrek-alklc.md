@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,0 artması, brüt kârın %29,0 düşmesiyle birlikte brüt kâr marjının %23,1 seviyesinde kalması, satış hacmindeki büyümenin maliyet artışlarıyla dengelendiğini gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârda sırasıyla %65,1, %57,1 ve %209,4 düşüşe yol açarak karlılık göstergelerinin aynı dönemde gerilemesine neden oldu. Özkaynakların %38,9 artması ve aktif toplamının %57,9 yükselmesi, net borcun %117,2 artışıyla birlikte borç/özkaynak oranının %1,09'a (sektör medyanı %0,28) çıkmasını ve cari oranın %0,99 (sektör medyanı 1,36) seviyesine gerilemesini tetikledi. Yatırım harcamasındaki %269,7 artış, faaliyet nakit akışının -0,16 milyar TL'ye (önceki -0,01 milyar TL) düşmesiyle birlikte likidite baskısını artırarak karlılık ve likidite oranlarının aynı anda düşmesine yol açtı.
+Hasılatın %14,0 artması, brüt kârın %29,0 düşmesiyle birlikte brüt kâr marjının %23,1 seviyesinde kalması, satış hacmindeki büyümenin maliyet artışlarıyla dengelendiğini gösteriyor; bu durum faaliyet kârı, FAVÖK ve net kârda sırasıyla %65,1, %57,1 ve %209,4 düşüşe yol açarak karlılık göstergelerinin aynı dönemde gerilemesine neden oldu. Özkaynakların %38,9 artması ve aktif toplamının %57,9 yükselmesi, net borcun %117,2 artışıyla birlikte net borç/özkaynak oranının 1,09'a (sektör medyanı 0,28) çıkmasını ve cari oranın 0,99 (sektör medyanı 1,36) seviyesine gerilemesini tetikledi. Yatırım harcamasındaki %269,7 artış, faaliyet nakit akışının -0,16 milyar TL'ye (önceki -0,01 milyar TL) düşmesiyle birlikte likidite baskısını artırarak karlılık ve likidite oranlarının aynı anda düşmesine yol açtı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

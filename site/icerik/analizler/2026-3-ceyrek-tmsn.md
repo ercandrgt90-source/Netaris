@@ -1,7 +1,7 @@
 ---
 slug: tmsn-2026-3-ceyrek
 baslik: TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %110,1 artmasıyla birlikte brüt kâr da %30,9 yükselmiş, ancak brüt kâr marjı %16,4'ten %10,2'ye gerileyerek kârlılık verimliliğinin azaldığı görülüyor; bu durum, faaliyet kârının negatiften %0,07 milyar pozitif seviyeye çıkmasına rağmen net kârın -%38,7'lik marjda derinleşmesinde etkili…
+ozet: Hasılatın %110,1 artmasıyla birlikte brüt kâr da %30,9 yükselmiş, ancak brüt kâr marjı %16,4'ten %10,2'ye gerileyerek kârlılık verimliliğinin azaldığı görülüyor; bu durum, faaliyet kârının negatiften 0,07 milyar pozitif seviyeye çıkmasına rağmen net kârın -%38,7'lik marjda derinleşmesinde etkili…
 sirket: TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş.
 kod: TMSN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %110,1 artmasıyla birlikte brüt kâr da %30,9 yükselmiş, ancak brüt kâr marjı %16,4'ten %10,2'ye gerileyerek kârlılık verimliliğinin azaldığı görülüyor; bu durum, faaliyet kârının negatiften %0,07 milyar pozitif seviyeye çıkmasına rağmen net kârın -%38,7'lik marjda derinleşmesinde etkili olmuş. Aktif toplamının %12,1 artması ve net borcun %58,4 yükselmesi, özkaynakların %10,8 azalmasıyla birlikte borç/özkaynak oranının %0,23'den %0,42'ye çıkmasına ve cari oranın %1,18'den %1,30'a yükselmesine yol açtı. Faaliyet nakit akışının negatiften %2,97 milyar pozitif seviyeye dönmesi, yatırım harcamasının hafifçe (%3,9) düşmesine rağmen aktif büyüme ve borçlanma artışını destekledi.
+Hasılatın %110,1 artmasıyla birlikte brüt kâr da %30,9 yükselmiş, ancak brüt kâr marjı %16,4'ten %10,2'ye gerileyerek kârlılık verimliliğinin azaldığı görülüyor; bu durum, faaliyet kârının negatiften 0,07 milyar pozitif seviyeye çıkmasına rağmen net kârın -%38,7'lik marjda derinleşmesinde etkili olmuş. Aktif toplamının %12,1 artması ve net borcun %58,4 yükselmesi, özkaynakların %10,8 azalmasıyla birlikte net borç/özkaynak oranının 0,23'ten 0,42'ye çıkmasına ve cari oranın 1,18'den 1,30'a yükselmesine yol açtı. Faaliyet nakit akışının negatiften 2,97 milyar pozitif seviyeye dönmesi, yatırım harcamasının hafifçe (%3,9) düşmesine rağmen aktif büyüme ve borçlanma artışını destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

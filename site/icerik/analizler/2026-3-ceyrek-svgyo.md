@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda brüt kâr marjının %100,0 kalmasını sağladı; faaliyet kârı ve FAVÖK ise önceki dönemde neredeyse sıfır iken %84,7 ve %81,2 artarak pozitif seviyelere yükseldi, bu da net kârın negatiften sıfıra geçmesine yol açtı. Özkaynak ve aktif toplamı %56,6 ve %52,3 artış gösterirken net borç negatiften daha da negatif (-%0,55 milyar) oldu; bu durum cari oranın %16,06'a yükselmesine ve borç/özkaynak oranının negatif %0,12'ye gerilemesine yansıdı. Net kâr marjı ve özkaynak kârlılığı negatif kalmış olsa da, brüt kâr marjı sektör medyanının %64,3'ünden çok daha yüksek seyrediyor.
+Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda brüt kâr marjının %100,0 kalmasını sağladı; faaliyet kârı ve FAVÖK ise önceki dönemde neredeyse sıfır iken %84,7 ve %81,2 artarak pozitif seviyelere yükseldi, bu da net kârın negatiften sıfıra geçmesine yol açtı. Özkaynak ve aktif toplamı %56,6 ve %52,3 artış gösterirken net borç negatiften daha da negatif (-0,55 milyar) oldu; bu durum cari oranın 16,06'ya yükselmesine ve net borç/özkaynak oranının negatif 0,12'ye gerilemesine yansıdı. Net kâr marjı ve özkaynak kârlılığı negatif kalmış olsa da, brüt kâr marjı sektör medyanının %64,3'ünden çok daha yüksek seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %123,5 artması, aktif toplamının %49,9 yükselmesi ve özkaynakların %44,2 artmasıyla paralel bir büyüme gösterirken, net borç %11,6 azalarak finansal kaldıraçta hafif bir iyileşme sağladı; brüt kâr ve FAVÖKteki %133,3 ve %552,6 artışlar, brüt kâr marjının %10,5 seviyesinde kalması ve net kâr marjının -%7,5 (sektör medyanı -%5,8) olmasıyla birlikte kârlılıkta hâlâ sektör ortalamasının altında bir yapı oluşturdu; faaliyet nakit akışı ve yatırım harcamasındaki %60,5 ve %63,7 düşüşler, artan özkaynak ve azalan net borçla birlikte cari oranı 1,13 (sektör medyanı 1,17) ve borç/özkaynak oranını %0,26 (sektör medyanı 0,26) sabit tutarak likidite ve finansal yapı üzerindeki etkileri dengeledi.
+Hasılatın %123,5 artması, aktif toplamının %49,9 yükselmesi ve özkaynakların %44,2 artmasıyla paralel bir büyüme gösterirken, net borç %11,6 azalarak finansal kaldıraçta hafif bir iyileşme sağladı; brüt kâr ve FAVÖKteki %133,3 ve %552,6 artışlar, brüt kâr marjının %10,5 seviyesinde kalması ve net kâr marjının -%7,5 (sektör medyanı -%5,8) olmasıyla birlikte kârlılıkta hâlâ sektör ortalamasının altında bir yapı oluşturdu; faaliyet nakit akışı ve yatırım harcamasındaki %60,5 ve %63,7 düşüşler, artan özkaynak ve azalan net borçla birlikte cari oranı 1,13 (sektör medyanı 1,17) ve net borç/özkaynak oranını 0,26 (sektör medyanı 0,26) sabit tutarak likidite ve finansal yapı üzerindeki etkileri dengeledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

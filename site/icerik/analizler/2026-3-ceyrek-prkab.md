@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu durum brüt kâr marjının %10,8'den %9,1'e düşmesiyle tutarlı ve artan satışların maliyet yapısına yansıdığını gösteriyor. Faaliyet kârı %165,5 artışı, FAVÖK %78,4 yükselişi ve faaliyet nakit akışının %51,3 artması, net kârın -%3,6'dan -%2,4'e (daha derin) gerilemesiyle birlikte, kâr öncesi kalemlerin iyileşmesine rağmen zararın hâlâ özkaynak kârlılığını %37,8 negatif seviyede tutmasını destekliyor. Aktif toplamı %55,4 artarken net borç %74,8 yükselmiş, cari oran 1,57'den 0,96'ya düşmüş ve borç/özkaynak oranı 2,05'den 5,31'e çıkmış; bu da bilanço büyüklüğünün artışıyla finansal riskin artışını ve likidite baskısını yansıtıyor.
+Hasılat %16,7 artarken brüt kâr %1,6 azaldı; bu durum brüt kâr marjının %10,8'den %9,1'e düşmesiyle tutarlı ve artan satışların maliyet yapısına yansıdığını gösteriyor. Faaliyet kârı %165,5 artışı, FAVÖK %78,4 yükselişi ve faaliyet nakit akışının %51,3 artması, net kârın -%3,6'dan -%2,4'e (daha derin) gerilemesiyle birlikte, kâr öncesi kalemlerin iyileşmesine rağmen zararın hâlâ özkaynak kârlılığını %37,8 negatif seviyede tutmasını destekliyor. Aktif toplamı %55,4 artarken net borç %74,8 yükselmiş, cari oran 1,57'den 0,96'ya düşmüş ve net borç/özkaynak oranı 2,05'ten 5,31'e çıkmış; bu da bilanço büyüklüğünün artışıyla finansal riskin artışını ve likidite baskısını yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

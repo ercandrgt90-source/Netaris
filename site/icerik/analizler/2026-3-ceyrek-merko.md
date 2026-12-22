@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir. Faaliyet kârının %689,6 artması FAVÖK'te pozitif dönüşüm (-0,02 milyar TL'dan 0,05 milyar TL'ye) sağlamış, ancak net kâr hâlâ negatif kalmış; bu, faaliyet kârındaki yükselişin vergi ve finansman kalemleriyle tam olarak yansımadığını işaret eder. Aktif toplamının %39,3 artması özkaynakların %58,6 yükselmesiyle birlikte cari oranı %1,43'e, borç/özkaynak oranını ise sektör medyanıyla aynı %0,13 seviyesinde tutmuş, bu da bilanço büyümesinin likiditeyi korurken özkaynak yoğunluğunu artırdığını ortaya koyar.
+Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir. Faaliyet kârının %689,6 artması FAVÖK'te pozitif dönüşüm (-0,02 milyar TL'dan 0,05 milyar TL'ye) sağlamış, ancak net kâr hâlâ negatif kalmış; bu, faaliyet kârındaki yükselişin vergi ve finansman kalemleriyle tam olarak yansımadığını işaret eder. Aktif toplamının %39,3 artması özkaynakların %58,6 yükselmesiyle birlikte cari oranı 1,43'e, net borç/özkaynak oranını ise sektör medyanıyla aynı 0,13 seviyesinde tutmuş, bu da bilanço büyümesinin likiditeyi korurken özkaynak yoğunluğunu artırdığını ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

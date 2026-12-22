@@ -1,7 +1,7 @@
 ---
 slug: begyo-2026-2-ceyrek
 baslik: BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Brüt kârın %62,2'ye yükselmesi, hasılatın aynı seviyede kalmasına rağmen brüt kâr marjının sektör medyanının (%51,4) üzerinde olmasını sağladı; bu artış, faaliyet kârı ve FAVÖK'ün aynı tutarlarda kalmasına rağmen net kârın -0,34 milyar TL'ye (önceki -0,02 milyar TL) derinleşmesinde, muhtemelen…
+ozet: Brüt kârın %62,2'ye yükselmesi, hasılatın aynı seviyede kalmasına rağmen brüt kâr marjının sektör medyanının (%51,3) üzerinde olmasını sağladı; bu artış, faaliyet kârı ve FAVÖK'ün aynı tutarlarda kalmasına rağmen net kârın -0,34 milyar TL'ye (önceki -0,02 milyar TL) derinleşmesinde, muhtemelen…
 sirket: BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: BEGYO
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kârın %62,2'ye yükselmesi, hasılatın aynı seviyede kalmasına rağmen brüt kâr marjının sektör medyanının (%51,4) üzerinde olmasını sağladı; bu artış, faaliyet kârı ve FAVÖK'ün aynı tutarlarda kalmasına rağmen net kârın -0,34 milyar TL'ye (önceki -0,02 milyar TL) derinleşmesinde, muhtemelen yüksek amortisman ve vergi dışı giderlerin etkisi olduğunu gösterir. Özkaynakların 5,78 milyar TL'ye (önceki 4,77 milyar TL) ve aktif toplamının 5,99 milyar TL'ye (önceki 4,78 milyar TL) yükselmesi, net borcun -0,02 milyar TL'ye (önceki -0,03 milyar TL) hafifçe artmasıyla birlikte cari oranın 76,64'e (sektör medyanı 5,25) ve borç/özkaynak oranının 0,00'a (sektör medyanı 0,02) yükselmesine yol açtı; bu durum likiditenin artmasına rağmen özkaynak kârlılığının sadece %0,6 (sektör medyanı %0,4) kalmasını gösterir. Faaliyet nakit akışı -0,03 milyar TL'den 0,00 milyar TL'ye gerilemesi, yatırım harcamasının sabit kalmasıyla birlikte, nakit akışı ile kâr arasındaki uyumsuzluğun net kârda büyük bir düşüşe neden olduğunu ortaya koyar.
+Brüt kârın %62,2'ye yükselmesi, hasılatın aynı seviyede kalmasına rağmen brüt kâr marjının sektör medyanının (%51,3) üzerinde olmasını sağladı; bu artış, faaliyet kârı ve FAVÖK'ün aynı tutarlarda kalmasına rağmen net kârın -0,34 milyar TL'ye (önceki -0,02 milyar TL) derinleşmesinde, muhtemelen yüksek amortisman ve vergi dışı giderlerin etkisi olduğunu gösterir. Özkaynakların 5,78 milyar TL'ye (önceki 4,77 milyar TL) ve aktif toplamının 5,99 milyar TL'ye (önceki 4,78 milyar TL) yükselmesi, net borcun -0,02 milyar TL'ye (önceki -0,03 milyar TL) hafifçe artmasıyla birlikte cari oranın 76,64'e (sektör medyanı 5,25) ve net borç/özkaynak oranının 0,00'a (sektör medyanı 0,02) yükselmesine yol açtı; bu durum likiditenin artmasına rağmen özkaynak kârlılığının sadece %0,6 (sektör medyanı %0,5) kalmasını gösterir. Faaliyet nakit akışı -0,03 milyar TL'den 0,00 milyar TL'ye gerilemesi, yatırım harcamasının sabit kalmasıyla birlikte, nakit akışı ile kâr arasındaki uyumsuzluğun net kârda büyük bir düşüşe neden olduğunu ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

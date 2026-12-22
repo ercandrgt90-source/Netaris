@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %28,6 oranındaki yüksek net kâr marjı, net kârın 2,00 milyar TL'ye ulaşmasını sağlarken, özkaynak kârlılığı sadece %0,6 olduğu için özkaynak başına getirinin sınırlı kaldığını gösterir; bu durum, büyük özkaynak (42,59 milyar TL) ve aktif toplamı (89,56 milyar TL) ile yüksek varlık seviyesine rağmen kârın özkaynak üzerinden düşük oranda dağıtıldığını yansıtır. Net borç (16,76 milyar TL) ve borç/özkaynak oranı (0,39) sektör medyanı 0,02'nin çok üzerindedir, bu da şirketin finansal kaldıraç kullanımının sektöre göre daha yüksek olduğunu ve faaliyet nakit akışının negatif (-4,25 milyar TL) olmasının borç servisi üzerindeki baskıyı artırdığını gösterir. Dolayısıyla, yüksek kâr marjı ve büyük varlık tabanı, artan borç ve negatif nakit akışıyla birlikte özkaynak verimliliğinin sınırlı kalmasına yol açmıştır.
+Hasılatın %28,6 oranındaki yüksek net kâr marjı, net kârın 2,00 milyar TL'ye ulaşmasını sağlarken, özkaynak kârlılığı sadece %0,6 olduğu için özkaynak başına getirinin sınırlı kaldığını gösterir; bu durum, büyük özkaynak (42,59 milyar TL) ve aktif toplamı (89,56 milyar TL) ile yüksek varlık seviyesine rağmen kârın özkaynak üzerinden düşük oranda dağıtıldığını yansıtır. Net borç (16,76 milyar TL) ve net borç/özkaynak oranı (0,39) sektör medyanı 0,03'nin çok üzerindedir, bu da şirketin finansal kaldıraç kullanımının sektöre göre daha yüksek olduğunu ve faaliyet nakit akışının negatif (-4,25 milyar TL) olmasının borç servisi üzerindeki baskıyı artırdığını gösterir. Dolayısıyla, yüksek kâr marjı ve büyük varlık tabanı, artan borç ve negatif nakit akışıyla birlikte özkaynak verimliliğinin sınırlı kalmasına yol açmıştır.
 
 ## 2026 2. çeyrek dönemi ölçümleri
 

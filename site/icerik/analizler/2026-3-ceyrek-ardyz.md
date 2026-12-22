@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre artış gösterirken, bu kâr kalemlerindeki yükseliş brüt kâr marjının %52,9'dan %74,5'e, net kâr marjının %5,4'ten %21,0'e ve özkaynak kârlılığının %1,6'dan %4,4'e yükselmesiyle paralel bir şekilde gerçekleşti; aktif toplamının %96,3 artması özkaynak artışı (%100,8) ile uyumlu bir büyüme sağladı. Net borç %36,6 artarken, cari oran %1,12'den %1,25'e yükselmiş ve borç/özkaynak oranı %0,37'den %0,25'e gerilemiş, bu da likidite göstergesinin iyileştiğini ancak borç/özkaynak oranının sektör medyanı %0,04'ün hâlâ üzerinde kaldığını gösteriyor. Faaliyet nakit akışı %166,6 artarak kârlılık artışını desteklemiş, yatırım harcaması ise karşılaştırılamaz olarak belirtilmiş.
+Hasılat, brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü önceki döneme göre artış gösterirken, bu kâr kalemlerindeki yükseliş brüt kâr marjının %52,9'dan %74,5'e, net kâr marjının %5,4'ten %21,0'e ve özkaynak kârlılığının %1,6'dan %4,4'e yükselmesiyle paralel bir şekilde gerçekleşti; aktif toplamının %96,3 artması özkaynak artışı (%100,8) ile uyumlu bir büyüme sağladı. Net borç %36,6 artarken, cari oran 1,12'den 1,25'e yükselmiş ve net borç/özkaynak oranı 0,37'den 0,25'e gerilemiş, bu da likidite göstergesinin iyileştiğini ancak net borç/özkaynak oranının sektör medyanı 0,04'ün hâlâ üzerinde kaldığını gösteriyor. Faaliyet nakit akışı %166,6 artarak kârlılık artışını desteklemiş, yatırım harcaması ise karşılaştırılamaz olarak belirtilmiş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

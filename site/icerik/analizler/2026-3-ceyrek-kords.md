@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,7 artması brüt kârın %57,2 yükselmesine yol açmış; brüt kârdaki bu güçlü artış, brüt kâr marjının sektör medyanına çok yakın kalmasına rağmen net kâr marjının %1,8 seviyesinde düşük seyretmesinin temel nedeni, faaliyet ve net kârların önceki dönemde negatif iken sadece sınırlı ölçüde pozitifleşmesidir. Özkaynakların %34,0 artması aktif toplamındaki %13,7 büyümeyi desteklemiş ve net borcun %5,5 azalması cari oranı 1,42'ye (sektör medyanı 1,48) yaklaştırırken, borç/özkaynak oranının %0,61 (sektör medyanı 0,05) olması özkaynak artışının borç artışını dengelediğini gösterir. Faaliyet nakit akışının %37,3 düşmesi, yatırım harcamasının %34,1 artmasıyla birlikte, artan özkaynak ve aktif büyüklüğüne rağmen nakit üretimindeki gerilemenin şirketin likidite profilini sınırlı tutmasına yol açmıştır.
+Hasılatın %22,7 artması brüt kârın %57,2 yükselmesine yol açmış; brüt kârdaki bu güçlü artış, brüt kâr marjının sektör medyanına çok yakın kalmasına rağmen net kâr marjının %1,8 seviyesinde düşük seyretmesinin temel nedeni, faaliyet ve net kârların önceki dönemde negatif iken sadece sınırlı ölçüde pozitifleşmesidir. Özkaynakların %34,0 artması aktif toplamındaki %13,7 büyümeyi desteklemiş ve net borcun %5,5 azalması cari oranı 1,42'ye (sektör medyanı 1,48) yaklaştırırken, net borç/özkaynak oranının 0,61 (sektör medyanı 0,05) olması özkaynak artışının borç artışını dengelediğini gösterir. Faaliyet nakit akışının %37,3 düşmesi, yatırım harcamasının %34,1 artmasıyla birlikte, artan özkaynak ve aktif büyüklüğüne rağmen nakit üretimindeki gerilemenin şirketin likidite profilini sınırlı tutmasına yol açmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

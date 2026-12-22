@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %37,9 düşmesi brüt kârın %69,9 gerilemesine ve faaliyet kârının %137,1 negatifleşmesine yol açarken, net kâr hâlâ %10,5'lik bir marjla sektör ortalamasının çok üzerinde kalmıştır; bu durum, özkaynak kârlılığının %2,0'ye yükselmesine ve özkaynakların %14,9 artışla 2,72 milyar TL'ye ulaşmasına yansımıştır. Aktif toplamının %37,8 artması net borcun %18,2 yükselmesiyle birlikte cari oranı 1,28'e, borç/özkaynak oranını ise sektör medyanı 0,17 ile aynı seviyede tutmuştur; artan varlıklar, faaliyet nakit akışının önceki dönemdeki –0,22 milyar TL'den 0,02 milyar TL'ye geçişi ve yatırım harcamasının %73,1 azalmasıyla finanse edilmiştir. Bu bağlamda, gelir kaybına rağmen kârlılık göstergeleri sektör ortalamalarının üzerinde seyretmiş, likidite ve finansal yapı ise sektörel dengeye yakın bir profil sergilemiştir.
+Hasılatın %37,9 düşmesi brüt kârın %69,9 gerilemesine ve faaliyet kârının %137,1 negatifleşmesine yol açarken, net kâr hâlâ %10,5'lik bir marjla sektör ortalamasının çok üzerinde kalmıştır; bu durum, özkaynak kârlılığının %2,0'ye yükselmesine ve özkaynakların %14,9 artışla 2,72 milyar TL'ye ulaşmasına yansımıştır. Aktif toplamının %37,8 artması net borcun %18,2 yükselmesiyle birlikte cari oranı 1,28'e, net borç/özkaynak oranını ise sektör medyanı 0,17 ile aynı seviyede tutmuştur; artan varlıklar, faaliyet nakit akışının önceki dönemdeki –0,22 milyar TL'den 0,02 milyar TL'ye geçişi ve yatırım harcamasının %73,1 azalmasıyla finanse edilmiştir. Bu bağlamda, gelir kaybına rağmen kârlılık göstergeleri sektör ortalamalarının üzerinde seyretmiş, likidite ve finansal yapı ise sektörel dengeye yakın bir profil sergilemiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

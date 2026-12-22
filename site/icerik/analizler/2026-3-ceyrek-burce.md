@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %41,5 düşmesi brüt kârın sıfıra inmesine ve faaliyet, FAVÖK ve net kârların negatif değerlerde artmasına yol açtı; gelir kaybı kâr marjlarını da sektörel medyanların çok altında tutarak brüt kâr marjını –%0,9, net kâr marjını –%97,2 seviyelerine sürükledi. Özkaynakların %41,5 artması aktif toplamındaki %21,9'luk büyümeyle birlikte özkaynak/kârlılık oranının –%5,4'e gerilemesine ve özkaynak kârlılığı medyanın altında kalmasına neden oldu. Cari oran 2,13 ve borç/özkaynak 0,07 gibi likidite ve finansal yapı göstergeleri, net borçtaki %5,5'lik hafif artışa rağmen, varlık büyümesi ve özkaynak artışıyla desteklenerek sektörel ortalamanın üzerinde kalmaya devam etti.
+Hasılatın %41,5 düşmesi brüt kârın sıfıra inmesine ve faaliyet, FAVÖK ve net kârların negatif değerlerde artmasına yol açtı; gelir kaybı kâr marjlarını da sektörel medyanların çok altında tutarak brüt kâr marjını –%0,9, net kâr marjını –%97,2 seviyelerine sürükledi. Özkaynakların %41,5 artması aktif toplamındaki %21,9'luk büyümeyle birlikte özkaynak/kârlılık oranının –%5,4'e gerilemesine ve özkaynak kârlılığı medyanın altında kalmasına neden oldu. Cari oran 2,13 ve net borç/özkaynak 0,07 gibi likidite ve finansal yapı göstergeleri, net borçtaki %5,5'lik hafif artışa rağmen, varlık büyümesi ve özkaynak artışıyla desteklenerek sektörel ortalamanın üzerinde kalmaya devam etti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

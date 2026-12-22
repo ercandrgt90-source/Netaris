@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,6 artması brüt kârı %11,1 yükseltirken, brüt kâr marjının %24,0 seviyesinde kalması faaliyet kârının %39,1 artmasına ve FAVÖK'ün %33,5 yükselmesine zemin hazırladı; net kâr marjının %7,2'ye (sektör medyanı %2,6) çıkması ise özkaynak kârlılığının %1,6'ya (sektör medyanı %0,8) yükselmesine katkı sağladı. Özkaynakların %32,1 artması aktif toplamının %27,5 büyümesiyle paralel seyredirken, negatif net borcun -%0,29'a (önceki -%0,20) düşmesi cari oranı 3,96'ya (sektör medyanı 1,59) ve borç/özkaynak oranını -%0,19'a (sektör medyanı 0,10) çekti. Faaliyet nakit akışının %84,2 azalması yatırım harcamasının %125,1 artmasıyla birlikte gerçekleşti; nakit çıkışı artarken sermaye harcaması yükseldi.
+Hasılatın %32,6 artması brüt kârı %11,1 yükseltirken, brüt kâr marjının %24,0 seviyesinde kalması faaliyet kârının %39,1 artmasına ve FAVÖK'ün %33,5 yükselmesine zemin hazırladı; net kâr marjının %7,2'ye (sektör medyanı %2,6) çıkması ise özkaynak kârlılığının %1,6'ya (sektör medyanı %0,8) yükselmesine katkı sağladı. Özkaynakların %32,1 artması aktif toplamının %27,5 büyümesiyle paralel seyredirken, negatif net borcun -%0,29'a (önceki -%0,20) düşmesi cari oranı 3,96'ya (sektör medyanı 1,59) ve net borç/özkaynak oranını -0,19'a (sektör medyanı 0,10) çekti. Faaliyet nakit akışının %84,2 azalması yatırım harcamasının %125,1 artmasıyla birlikte gerçekleşti; nakit çıkışı artarken sermaye harcaması yükseldi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın 0,30 milyar TL'ye düşmesi, brüt kârın –%18,5'e gerilemesi ve faaliyet kârının –0,20 milyar TL'ye inmesi, gelir azalmasının kâr marjlarını negatif yönde kaydırdığını gösterirken, aktif toplamının 4,90 milyar TL'ye yükselmesi net borcun 4,06 milyar TL'ye artmasıyla birlikte özkaynakların –0,16 milyar TL'ye gerilemesine ve borç/özkaynak oranının –25,88'e çıkmasına yol açtı; bu da likiditeyi yansıtan cari oranın 0,07'ye düşmesiyle birlikte şirketin finansal yapısının zorlandığını ortaya koyar.
+Hasılatın 0,30 milyar TL'ye düşmesi, brüt kârın –%18,5'e gerilemesi ve faaliyet kârının –0,20 milyar TL'ye inmesi, gelir azalmasının kâr marjlarını negatif yönde kaydırdığını gösterirken, aktif toplamının 4,90 milyar TL'ye yükselmesi net borcun 4,06 milyar TL'ye artmasıyla birlikte özkaynakların –0,16 milyar TL'ye gerilemesine ve net borç/özkaynak oranının –25,88'e çıkmasına yol açtı; bu da likiditeyi yansıtan cari oranın 0,07'ye düşmesiyle birlikte şirketin finansal yapısının zorlandığını ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,9 düşmesi brüt kârın %14,2 azalmasına paralel olarak yansıdı; brüt kâr marjının %29,0 seviyesinde kalması ise satışların azalmasına rağmen maliyet yapısının nispeten sabit kaldığını gösteriyor. Brüt kârdaki düşüş faaliyet kârını %59,9, FAVÖK'ü %43,5 ve net kârı negatiften daha da aşağıya sürükledi; bu, sabit giderlerin ve finansman maliyetlerinin satışların gerilemesiyle orantısız artmasıyla ilişkilidir. Aktif toplamının %19,1 artması net borcun %43,2 yükselmesiyle birlikte cari oranı 0,94'e, borç/özkaynak oranını 2,86'ya çekerek likidite ve finansal kaldıraçta belirgin bir bozulmaya yol açtı.
+Hasılatın %13,9 düşmesi brüt kârın %14,2 azalmasına paralel olarak yansıdı; brüt kâr marjının %29,0 seviyesinde kalması ise satışların azalmasına rağmen maliyet yapısının nispeten sabit kaldığını gösteriyor. Brüt kârdaki düşüş faaliyet kârını %59,9, FAVÖK'ü %43,5 ve net kârı negatiften daha da aşağıya sürükledi; bu, sabit giderlerin ve finansman maliyetlerinin satışların gerilemesiyle orantısız artmasıyla ilişkilidir. Aktif toplamının %19,1 artması net borcun %43,2 yükselmesiyle birlikte cari oranı 0,94'e, net borç/özkaynak oranını 2,86'ya çekerek likidite ve finansal kaldıraçta belirgin bir bozulmaya yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

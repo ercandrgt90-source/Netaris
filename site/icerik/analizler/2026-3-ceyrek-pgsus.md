@@ -1,7 +1,7 @@
 ---
 slug: pgsus-2026-3-ceyrek
 baslik: PEGASUS HAVA TAŞIMACILIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %37,7 artması brüt kârın %21,6 yükselmesine yol açarak brüt kâr marjının %25,9 seviyesinde sektör medyanının %23,0 üzerisine çıkmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %19,1 ve %12,9 artmasına, dolayısıyla net kârın da %4,1 yükselerek %15,6 net kâr…
+ozet: Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte özkaynak kârlılığının %8,6 (sektör medyanının %0,0 üzeri) olmasını sağlarken, net borçtaki %20,9 artış net borç/özkaynak oranını 1,38'e (sektör medyanı 0,16) yükseltti ve cari oranı 1,02'ye (sektör medyanı 1,43) geriletirken…
 sirket: PEGASUS HAVA TAŞIMACILIĞI A.Ş.
 kod: PGSUS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %37,7 artması brüt kârın %21,6 yükselmesine yol açarak brüt kâr marjının %25,9 seviyesinde sektör medyanının %23,0 üzerisine çıkmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %19,1 ve %12,9 artmasına, dolayısıyla net kârın da %4,1 yükselerek %15,6 net kâr marjını (sektör ortalamasının %0,1 üzeri) korumasına destek oldu. Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte özkaynak kârlılığının %8,6 (sektör medyanının %0,0 üzeri) olmasını sağlarken, net borçtaki %20,9 artış borç/özkaynak oranını 1,38'e (sektör medyanı 0,16) yükseltti ve cari oranı 1,02'ye (sektör medyanı 1,43) geriletirken, faaliyet nakit akışının %96,1 artması bu likidite baskısını bir nebze dengeledi. Yatırım harcamasının %71,0 düşmesi ise faaliyet nakit akışındaki büyük artışla birlikte şirketin sermaye harcamalarını kısıtlayarak nakit akışını güçlendirdi.
+Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte özkaynak kârlılığının %8,6 (sektör medyanının %0,0 üzeri) olmasını sağlarken, net borçtaki %20,9 artış net borç/özkaynak oranını 1,38'e (sektör medyanı 0,16) yükseltti ve cari oranı 1,02'ye (sektör medyanı 1,43) geriletirken, faaliyet nakit akışının %96,1 artması bu likidite baskısını bir nebze dengeledi. Yatırım harcamasının %71,0 düşmesi ise faaliyet nakit akışındaki büyük artışla birlikte şirketin sermaye harcamalarını kısıtlayarak nakit akışını güçlendirdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

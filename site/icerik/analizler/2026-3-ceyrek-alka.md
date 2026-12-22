@@ -1,7 +1,7 @@
 ---
 slug: alka-2026-3-ceyrek
 baslik: ALKİM KAĞIT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın %0,91'e düşmesine neden olurken, borç/özkaynak oranı %0,30'a yükselmiştir.…
+ozet: Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın 0,91'e düşmesine neden olurken, net borç/özkaynak oranı 0,30'a yükselmiştir.…
 sirket: ALKİM KAĞIT SANAYİ VE TİCARET A.Ş.
 kod: ALKA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın %0,91'e düşmesine neden olurken, borç/özkaynak oranı %0,30'a yükselmiştir. Faaliyet nakit akışının -%162,3 değişmesi ve yatırım harcamasının %16,8 azalması, faaliyet kârı ve FAVÖK'ün sırasıyla %29,7 ve %16,1 artmasına rağmen likidite baskısını artırmıştır.
+Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın 0,91'e düşmesine neden olurken, net borç/özkaynak oranı 0,30'a yükselmiştir. Faaliyet nakit akışının -%162,3 değişmesi ve yatırım harcamasının %16,8 azalması, faaliyet kârı ve FAVÖK'ün sırasıyla %29,7 ve %16,1 artmasına rağmen likidite baskısını artırmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,8 düşmesiyle birlikte net kârın zarar seviyesi -2,75 milyar TL'ye yükselmesi, faaliyet nakit akışının %42,8 azalması ve yatırım harcamasının %71,4 düşmesiyle paralel bir azalmaya işaret ediyor; bu gelir kaybı özkaynakların %0,9 artmasına rağmen net borcun %13,9 yükselerek cari oranı 0,87'ye (sektör medyanı 0,90) ve borç/özkaynak oranını 0,92'ye (sektör medyanı 0,12) sürükledi. Net kâr marjının -%41,3 (sektör medyanı %11,4) ve özkaynak kârlılığının -%4,3 (sektör medyanı %1,0) olması, zarar eden kârın ve düşük özkaynak getirisinin, azalan faaliyet nakit akışı ve artan borçla birlikte şirketin likidite ve kârlılık profilini zayıflattığını gösteriyor.
+Hasılatın %23,8 düşmesiyle birlikte net kârın zarar seviyesi -2,75 milyar TL'ye yükselmesi, faaliyet nakit akışının %42,8 azalması ve yatırım harcamasının %71,4 düşmesiyle paralel bir azalmaya işaret ediyor; bu gelir kaybı özkaynakların %0,9 artmasına rağmen net borcun %13,9 yükselerek cari oranı 0,87'ye (sektör medyanı 0,90) ve net borç/özkaynak oranını 0,92'ye (sektör medyanı 0,12) sürükledi. Net kâr marjının -%41,3 (sektör medyanı %11,4) ve özkaynak kârlılığının -%4,3 (sektör medyanı %1,0) olması, zarar eden kârın ve düşük özkaynak getirisinin, azalan faaliyet nakit akışı ve artan borçla birlikte şirketin likidite ve kârlılık profilini zayıflattığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

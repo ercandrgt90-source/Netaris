@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,3 artması özkaynak ve aktif toplamının da sırasıyla %23,4 ve %32,1 yükselmesine paralel olarak, şirketin büyüklüğünün genişlediğini gösterirken, brüt kâr marjının %6,8 seviyesinde sabit kalması brüt kârın sadece %1,0 artmasına yol açtı; bu da satış artışının kârlılığı yeterince artırmadığını işaret ediyor. Faaliyet kârı, FAVÖK ve net kârın sırasıyla %3,8, %2,2 ve %0,6 düşmesi, faaliyet nakit akışının %56,5 artmasına rağmen yatırım harcamasının %19,5 gerilemesiyle birlikte, işletme harcamalarının kâr üzerindeki baskısını ortaya koyuyor. Net borcun %57,1 artması, borç/özkaynak oranının sektör medyanı %0,12'ye kıyasla %0,80'e yükselmesi ve cari oranın %1,32 medyanının altında kalması, likidite ve finansal kaldıraçta şirketin sektöre göre daha riskli bir konumda olduğunu gösteriyor.
+Hasılatın %23,3 artması özkaynak ve aktif toplamının da sırasıyla %23,4 ve %32,1 yükselmesine paralel olarak, şirketin büyüklüğünün genişlediğini gösterirken, brüt kâr marjının %6,8 seviyesinde sabit kalması brüt kârın sadece %1,0 artmasına yol açtı; bu da satış artışının kârlılığı yeterince artırmadığını işaret ediyor. Faaliyet kârı, FAVÖK ve net kârın sırasıyla %3,8, %2,2 ve %0,6 düşmesi, faaliyet nakit akışının %56,5 artmasına rağmen yatırım harcamasının %19,5 gerilemesiyle birlikte, işletme harcamalarının kâr üzerindeki baskısını ortaya koyuyor. Net borcun %57,1 artması, net borç/özkaynak oranının sektör medyanı 0,12'ye kıyasla 0,80'e yükselmesi ve cari oranın 1,32 medyanının altında kalması, likidite ve finansal kaldıraçta şirketin sektöre göre daha riskli bir konumda olduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

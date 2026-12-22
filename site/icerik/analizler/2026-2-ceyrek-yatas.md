@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjının %37,1 seviyesinde kalması, satış artışının kârlılığı da artırdığını gösteriyor; bu artış özkaynakların %39,6 artışıyla desteklenerek özkaynak kârlılığının %4,2'ye çıkmasına yol açtı. Faaliyet kârı, FAVÖK ve faaliyet nakit akışı ise sırasıyla %42,8, %20,3 ve %42,1 düşüş gösterdi; bu düşüşler net kârın %8,4'e yükselmesi ve net borcun %63,2 artmasıyla birlikte likiditeyi zorlayan bir maliyet baskısına işaret ediyor. Cari oran %1,41 ve borç/özkaynak oranı 0,62, sektör medyanlarının üzerindeki seviyeleri, artan borçla birlikte likiditeyi koruma çabasını yansıtıyor.
+Hasılat ve brüt kâr birlikte yükselirken, brüt kâr marjının %37,1 seviyesinde kalması, satış artışının kârlılığı da artırdığını gösteriyor; bu artış özkaynakların %39,6 artışıyla desteklenerek özkaynak kârlılığının %4,2'ye çıkmasına yol açtı. Faaliyet kârı, FAVÖK ve faaliyet nakit akışı ise sırasıyla %42,8, %20,3 ve %42,1 düşüş gösterdi; bu düşüşler net kârın %8,4'e yükselmesi ve net borcun %63,2 artmasıyla birlikte likiditeyi zorlayan bir maliyet baskısına işaret ediyor. Cari oran 1,41 ve net borç/özkaynak oranı 0,62, sektör medyanlarının üzerindeki seviyeleri, artan borçla birlikte likiditeyi koruma çabasını yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

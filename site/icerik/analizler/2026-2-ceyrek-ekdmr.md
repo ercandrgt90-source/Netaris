@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr marjının %6,0 olması, hasılatın %6,0'ı kadar brüt kâr (0,69 milyar TL) üretildiği ve bu düşük marjın net kâr marjını %3,0'a (0,32 milyar TL) yükseltirken faaliyet kârı ve FAVÖK'ün de sırasıyla %2,5 (0,29 milyar TL) ve %3,2 (0,40 milyar TL) seviyelerinde kalmasına yol açtığını gösterir; net borçın 1,06 milyar TL olması, aktif toplamının %4,1'i (1,06/26,04) olduğu için cari oran 1,31 ve borç/özkaynak oranı 0,06 gibi düşük finansal risk göstergeleriyle birlikte özkaynak kârlılığının %1,3'e (özkaynak 17,03 milyar TL) eşitlenmesini sağlar; faaliyet nakit akışının –1,22 milyar TL olması, yatırım harcaması 0,81 milyar TL ile karşılanamadığından özkaynakların artışına katkı sağlamaz ve net kârın nakit akışından bağımsız olarak gerçekleştiğini gösterir.
+Brüt kâr marjının %6,0 olması, hasılatın %6,0'ı kadar brüt kâr (0,69 milyar TL) üretildiği ve bu düşük marjın net kâr marjını %3,0'a (0,32 milyar TL) yükseltirken faaliyet kârı ve FAVÖK'ün de sırasıyla %2,5 (0,29 milyar TL) ve %3,2 (0,40 milyar TL) seviyelerinde kalmasına yol açtığını gösterir; net borçın 1,06 milyar TL olması, aktif toplamının %4,1'i (1,06/26,04) olduğu için cari oran 1,31 ve net borç/özkaynak oranı 0,06 gibi düşük finansal risk göstergeleriyle birlikte özkaynak kârlılığının %1,3'e (özkaynak 17,03 milyar TL) eşitlenmesini sağlar; faaliyet nakit akışının –1,22 milyar TL olması, yatırım harcaması 0,81 milyar TL ile karşılanamadığından özkaynakların artışına katkı sağlamaz ve net kârın nakit akışından bağımsız olarak gerçekleştiğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

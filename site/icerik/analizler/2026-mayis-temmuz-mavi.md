@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşmesi (%-0,4) ardından brüt kârın %4,5 artması, brüt kâr marjının %52,8 seviyesinde sabit kalmasıyla birlikte faaliyet ve FAVÖK kârlarının sırasıyla %13,1 ve %5,7 yükselmesine yol açtı; bu kâr artışları net kârda %13,6 düşüşe neden olurken, özkaynakların %27,6 artması ve aktif toplamının %41,6 büyümesi özkaynak kârlılığını %1,7'ye sabitleyip cari oranı 1,45 ve borç/özkaynak oranını –0,21 tutarak likiditeyi destekledi. Faaliyet nakit akışının %25,1 artması, net borcun –3,19 milyar TL'ye (negatif) gerilemesi ve yatırım harcamasının %45,8 azalması, şirketin sermaye harcamalarını kısıtlarken operasyonel nakit üretimini güçlendirdi. Bu dinamikler, gelirdeki küçülmeye rağmen kâr ve likidite göstergelerinin iyileşmesiyle, özkaynak ve varlık büyümesinin kâr dağılımı ve nakit akışı üzerindeki etkisini ortaya koymaktadır.
+Hasılatın hafif düşmesi (%-0,4) ardından brüt kârın %4,5 artması, brüt kâr marjının %52,8 seviyesinde sabit kalmasıyla birlikte faaliyet ve FAVÖK kârlarının sırasıyla %13,1 ve %5,7 yükselmesine yol açtı; bu kâr artışları net kârda %13,6 düşüşe neden olurken, özkaynakların %27,6 artması ve aktif toplamının %41,6 büyümesi özkaynak kârlılığını %1,7'ye sabitleyip cari oranı 1,45 ve net borç/özkaynak oranını –0,21 tutarak likiditeyi destekledi. Faaliyet nakit akışının %25,1 artması, net borcun –3,19 milyar TL'ye (negatif) gerilemesi ve yatırım harcamasının %45,8 azalması, şirketin sermaye harcamalarını kısıtlarken operasyonel nakit üretimini güçlendirdi. Bu dinamikler, gelirdeki küçülmeye rağmen kâr ve likidite göstergelerinin iyileşmesiyle, özkaynak ve varlık büyümesinin kâr dağılımı ve nakit akışı üzerindeki etkisini ortaya koymaktadır.
 
 ## 2026 mayıs–temmuz — bir yıl öncesine göre
 

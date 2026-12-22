@@ -1,7 +1,7 @@
 ---
 slug: bahkm-2026-2-ceyrek
 baslik: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Özkaynakların 1,41 milyar TL'ye yükselmesi ve negatif net borcun (-0,18 milyar TL) azalması, cari oranın 6,93'e çıkması ve borç/özkaynak oranının -0,13'e inmesiyle birlikte likidite ve finansal yapıdaki iyileşmeyi gösterirken, bu gelişmeler satış düşüşünün getirdiği kâr baskısını dengelemekte…
+ozet: Özkaynakların 1,41 milyar TL'ye yükselmesi ve negatif net borcun (-0,18 milyar TL) azalması, cari oranın 6,93'e çıkması ve net borç/özkaynak oranının -0,13'e inmesiyle birlikte likidite ve finansal yapıdaki iyileşmeyi gösterirken, bu gelişmeler satış düşüşünün getirdiği kâr baskısını dengelemekte…
 sirket: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.
 kod: BAHKM
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların 1,41 milyar TL'ye yükselmesi ve negatif net borcun (-0,18 milyar TL) azalması, cari oranın 6,93'e çıkması ve borç/özkaynak oranının -0,13'e inmesiyle birlikte likidite ve finansal yapıdaki iyileşmeyi gösterirken, bu gelişmeler satış düşüşünün getirdiği kâr baskısını dengelemekte yetersiz kalmıştır.
+Özkaynakların 1,41 milyar TL'ye yükselmesi ve negatif net borcun (-0,18 milyar TL) azalması, cari oranın 6,93'e çıkması ve net borç/özkaynak oranının -0,13'e inmesiyle birlikte likidite ve finansal yapıdaki iyileşmeyi gösterirken, bu gelişmeler satış düşüşünün getirdiği kâr baskısını dengelemekte yetersiz kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

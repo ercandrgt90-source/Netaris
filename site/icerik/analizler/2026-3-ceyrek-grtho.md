@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,4'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL, %32,6) ve aktif toplamı (13,08 milyar TL, %43,4) ile uyumlu bir likidite artışı sağlamıştır. Net kârın -0,81 milyar TL'ye gerilemesi ve net kâr marjının -%56,3 olması, aynı zamanda özkaynak kârlılığının -%7,6 olmasıyla birlikte, kâr üretimindeki gerilemenin özkaynak büyümesinden bağımsız bir düşüş olduğunu gösterir. Cari oran 2,03 ve borç/özkaynak -0,03 değerleri, sektör medyanı 1,60 ve 0,14 ile karşılaştırıldığında, şirketin likidite pozisyonunun güçlü olduğunu ancak borç yapısının negatif (net borç -0,29 milyar TL) olduğunu ortaya koyar.
+Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,4'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL, %32,6) ve aktif toplamı (13,08 milyar TL, %43,4) ile uyumlu bir likidite artışı sağlamıştır. Net kârın -0,81 milyar TL'ye gerilemesi ve net kâr marjının -%56,3 olması, aynı zamanda özkaynak kârlılığının -%7,6 olmasıyla birlikte, kâr üretimindeki gerilemenin özkaynak büyümesinden bağımsız bir düşüş olduğunu gösterir. Cari oran 2,03 ve net borç/özkaynak -0,03 değerleri, sektör medyanı 1,60 ve 0,14 ile karşılaştırıldığında, şirketin likidite pozisyonunun güçlü olduğunu ancak borç yapısının negatif (net borç -0,29 milyar TL) olduğunu ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

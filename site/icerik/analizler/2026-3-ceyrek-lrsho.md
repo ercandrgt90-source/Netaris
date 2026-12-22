@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt kârdaki düşüş ise faaliyet kârının %65,9 ve FAVÖK'ün %24,0 gerilemesinde zincirleme etki yaratmış. Net kârın negatifleşmesi, özkaynakların %22,6 artmasına rağmen özkaynak kârlılığının %0,9 düşmesine ve net kâr marjının –%16,1 seviyesine gerilemesine yansımış. Aktif toplamının %28,7 artışı ve net borcun %92,1 yükselmesi, cari oranın 2,04 ve borç/özkaynak oranının 0,07 olmasıyla birlikte likidite pozisyonunun sektör medyanının (1,37) üzerinde kalmasını sağlamış.
+Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt kârdaki düşüş ise faaliyet kârının %65,9 ve FAVÖK'ün %24,0 gerilemesinde zincirleme etki yaratmış. Aktif toplamının %28,7 artışı ve net borcun %92,1 yükselmesi, cari oranın 2,04 ve net borç/özkaynak oranının 0,07 olmasıyla birlikte likidite pozisyonunun sektör medyanının (1,37) üzerinde kalmasını sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

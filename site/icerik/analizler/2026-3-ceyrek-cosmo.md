@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %77,3 düşmesi, brüt kârın da %30,8 azalmasına rağmen brüt kâr marjının %13,4'ten %40,8'e yükselmesi, kalan gelir kalemlerinin (faaliyet kârı, FAVÖK) negatifleşmesiyle birlikte net kâr marjının -%3,6'dan -%158,5'e ve özkaynak kârlılığının -%4,7'den -%44,0'a gerilemesine zemin hazırlamıştır; aynı dönemde özkaynakların %7,1 artması, aktif toplamının %51,4 azalmasıyla birlikte cari oranı 1,21'den 1,70'e yükseltirken borç/özkaynak oranı -%0,25'ten -%0,01'e yaklaşarak sektör medyanı 2,56 ve -%0,01 ile kıyaslandığında likidite ve finansal yapıdaki değişimlerin birbirini izlediğini göstermektedir.
+Hasılatın %77,3 düşmesi, brüt kârın da %30,8 azalmasına rağmen brüt kâr marjının %13,4'ten %40,8'e yükselmesi, kalan gelir kalemlerinin (faaliyet kârı, FAVÖK) negatifleşmesiyle birlikte net kâr marjının -%3,6'dan -%158,5'e ve özkaynak kârlılığının -%4,7'den -%44,0'a gerilemesine zemin hazırlamıştır; aynı dönemde özkaynakların %7,1 artması, aktif toplamının %51,4 azalmasıyla birlikte cari oranı 1,21'den 1,70'e yükseltirken net borç/özkaynak oranı -0,25'ten -0,01'e yaklaşarak sektör medyanı 2,56 ve -0,01 ile kıyaslandığında likidite ve finansal yapıdaki değişimlerin birbirini izlediğini göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

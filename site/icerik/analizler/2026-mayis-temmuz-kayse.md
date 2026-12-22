@@ -1,7 +1,7 @@
 ---
 slug: kayse-2026-mayis-temmuz
 baslik: KAYSERİ ŞEKER FABRİKASI A.Ş. 2026 mayıs–temmuz bilanço analizi
-ozet: Hasılatın %16,7 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %16,7 ve %34,5 yükselmiş; bu büyüme net borcun %117,8 artmasına ve borç/özkaynak oranının %0,39 seviyesine yükselmesine paralel olarak gerçekleşmiş.…
+ozet: Hasılatın %16,7 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %16,7 ve %34,5 yükselmiş; bu büyüme net borcun %117,8 artmasına ve net borç/özkaynak oranının 0,39 seviyesine yükselmesine paralel olarak gerçekleşmiş.…
 sirket: KAYSERİ ŞEKER FABRİKASI A.Ş.
 kod: KAYSE
 donem: 2026 mayıs–temmuz
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,7 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %16,7 ve %34,5 yükselmiş; bu büyüme net borcun %117,8 artmasına ve borç/özkaynak oranının %0,39 seviyesine yükselmesine paralel olarak gerçekleşmiş. Brüt kâr marjının -%2,0 olması, brüt kârın -0,03 milyar TL'ye gerilemesiyle birlikte faaliyet kârının -0,44 milyar TL'ye ve FAVÖK'ün -0,30 milyar TL'ye düşmesine, dolayısıyla net kâr marjının -%171,2'ye ve özkaynak kârlılığının -%5,2'ye gerilemesine yol açmıştır. Faaliyet nakit akışı negatif (-0,02 milyar TL) ve yatırım harcaması da %63,5 azalarak 0,19 milyar TL'ye düşmüşken, cari oran 1,20 seviyesinde kalmıştır.
+Hasılatın %16,7 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %16,7 ve %34,5 yükselmiş; bu büyüme net borcun %117,8 artmasına ve net borç/özkaynak oranının 0,39 seviyesine yükselmesine paralel olarak gerçekleşmiş. Brüt kâr marjının -%2,0 olması, brüt kârın -0,03 milyar TL'ye gerilemesiyle birlikte faaliyet kârının -0,44 milyar TL'ye ve FAVÖK'ün -0,30 milyar TL'ye düşmesine, dolayısıyla net kâr marjının -%171,2'ye ve özkaynak kârlılığının -%5,2'ye gerilemesine yol açmıştır. Faaliyet nakit akışı negatif (-0,02 milyar TL) ve yatırım harcaması da %63,5 azalarak 0,19 milyar TL'ye düşmüşken, cari oran 1,20 seviyesinde kalmıştır.
 
 ## 2026 mayıs–temmuz — bir yıl öncesine göre
 

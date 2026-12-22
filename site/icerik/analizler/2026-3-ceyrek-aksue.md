@@ -1,7 +1,7 @@
 ---
 slug: aksue-2026-3-ceyrek
 baslik: AKSU ENERJİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin…
+ozet: Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve net borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin…
 sirket: AKSU ENERJİ VE TİCARET A.Ş.
 kod: AKSUE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin likiditesini artırdı, cari oran ise 3,81 ile sektör medyanının 0,86'sının çok üzerinde seyrediyor.
+Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve net borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin likiditesini artırdı, cari oran ise 3,81 ile sektör medyanının 0,86'sının çok üzerinde seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

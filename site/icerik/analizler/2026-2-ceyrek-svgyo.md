@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr marjının %100,0 olması, hasılatın tamamının brüt kâra dönüşmesi ve bu durumun sektörel %51,4 ortalamasının çok üzerinde olması, net kâr marjının -%63,2'ye gerilemesiyle birlikte şirketin faaliyetlerinden elde ettiği kârın net kâra yansımadığını gösterir; bu da faaliyet nakit akışının -0,21 milyar TL olmasıyla tutarlıdır. Özkaynak kârlılığı -%0,3 ve borç/özkaynak oranı -0,13, negatif net borç ve yüksek cari oran 9,75 (sektör medyanı 5,25) ile birlikte, şirketin likidite pozisyonunun güçlü olduğunu ancak özkaynak üzerinden kârlılık üretmede zorluk yaşadığını ortaya koyar. Aktif toplamı 6,00 milyar TL iken özkaynak 4,51 milyar TL olduğu için varlıkların büyük bir kısmı özkaynakla finanse edilmiş ve bu yapı, negatif net borçun (-0,60 milyar TL) oluşmasına katkı sağlamıştır.
+Brüt kâr marjının %100,0 olması, hasılatın tamamının brüt kâra dönüşmesi ve bu durumun sektörel %51,4 ortalamasının çok üzerinde olması, net kâr marjının -%63,2'ye gerilemesiyle birlikte şirketin faaliyetlerinden elde ettiği kârın net kâra yansımadığını gösterir; bu da faaliyet nakit akışının -0,21 milyar TL olmasıyla tutarlıdır. Özkaynak kârlılığı -%0,3 ve net borç/özkaynak oranı -0,13, negatif net borç ve yüksek cari oran 9,75 (sektör medyanı 5,25) ile birlikte, şirketin likidite pozisyonunun güçlü olduğunu ancak özkaynak üzerinden kârlılık üretmede zorluk yaşadığını ortaya koyar. Aktif toplamı 6,00 milyar TL iken özkaynak 4,51 milyar TL olduğu için varlıkların büyük bir kısmı özkaynakla finanse edilmiş ve bu yapı, negatif net borçun (-0,60 milyar TL) oluşmasına katkı sağlamıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

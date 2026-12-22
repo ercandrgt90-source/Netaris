@@ -1,7 +1,7 @@
 ---
 slug: onryt-2026-3-ceyrek
 baslik: ONUR YÜKSEK TEKNOLOJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %20,8 azaldı; brüt kâr, faaliyet kârı, FAVÖK ve net kâr da önceki döneme göre sırasıyla 0,04 milyar TL, 0,11 milyar TL, 0,09 milyar TL ve 0,06 milyar TL artış gösterdi ve bu artışlar brüt kâr marjının %67,3'e (%11,7 artış) ve net kâr marjının %7,8'e (%16,1 artış) yükselmesinde etkili oldu.…
+ozet: Özkaynak %25,4 artarak 3,25 milyar TL'ye, aktif toplamı %30,9 artarak 4,32 milyar TL'ye yükseldi; bu büyümeler cari oranı 5,76'ya (sektör medyanı 1,37) ve net borç/özkaynak oranını 0,02'ye (sektör medyanı 0,20) çekerek likiditeyi güçlendirdi.…
 sirket: ONUR YÜKSEK TEKNOLOJİ A.Ş.
 kod: ONRYT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %20,8 azaldı; brüt kâr, faaliyet kârı, FAVÖK ve net kâr da önceki döneme göre sırasıyla 0,04 milyar TL, 0,11 milyar TL, 0,09 milyar TL ve 0,06 milyar TL artış gösterdi ve bu artışlar brüt kâr marjının %67,3'e (%11,7 artış) ve net kâr marjının %7,8'e (%16,1 artış) yükselmesinde etkili oldu. Özkaynak %25,4 artarak 3,25 milyar TL'ye, aktif toplamı %30,9 artarak 4,32 milyar TL'ye yükseldi; bu büyümeler cari oranı 5,76'ya (sektör medyanı 1,37) ve net borç/özkaynak oranını 0,02'ye (sektör medyanı 0,20) çekerek likiditeyi güçlendirdi. Faaliyet nakit akışı önceki dönemde +0,11 milyar TL iken -0,09 milyar TL'ye dönmüş, bu da artan kâr kalemlerinin nakit dönüşümünde gerilemeye işaret ediyor.
+Özkaynak %25,4 artarak 3,25 milyar TL'ye, aktif toplamı %30,9 artarak 4,32 milyar TL'ye yükseldi; bu büyümeler cari oranı 5,76'ya (sektör medyanı 1,37) ve net borç/özkaynak oranını 0,02'ye (sektör medyanı 0,20) çekerek likiditeyi güçlendirdi. Faaliyet nakit akışı önceki dönemde +0,11 milyar TL iken -0,09 milyar TL'ye dönmüş, bu da artan kâr kalemlerinin nakit dönüşümünde gerilemeye işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

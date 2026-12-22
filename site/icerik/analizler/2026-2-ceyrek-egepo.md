@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,49 milyar TL'ye yükselmesi brüt kârın 0,08 milyar TL'ye, FAVÖK'ün 0,11 milyar TL'ye ve faaliyet kârının 0,06 milyar TL'ye artmasına yol açtı; aynı zamanda aktif toplamı ve özkaynak da sırasıyla 2,74 milyar TL ve 2,16 milyar TL'ye çıkarak bilanço büyüklüğünü artırdı. Net kâr –0,10 milyar TL olarak negatif kalırken, net borç –0,21 milyar TL ve cari oran 1,85 gibi negatif borç ve likidite göstergeleri, faaliyet nakit akışının 0,04 milyar TL'ye (önceki –0,12 milyar TL) yükselmesiyle birlikte nakit akışı iyileşmesinin bir yansımasıdır. Brüt kâr marjı %16,4 (sektör medyanı %32,4) ve özkaynak kârlılığı –%4,7 (sektör medyanı –%0,6) gibi kârlılık oranları, gelir artışının kârlılıkta tam yansımadığını, ancak likidite ve borç yapısının (borç/özkaynak –0,10, sektör medyanı –0,02) iyileştiğini gösterir.
+Hasılat 0,49 milyar TL'ye yükselmesi brüt kârın 0,08 milyar TL'ye, FAVÖK'ün 0,11 milyar TL'ye ve faaliyet kârının 0,06 milyar TL'ye artmasına yol açtı; aynı zamanda aktif toplamı ve özkaynak da sırasıyla 2,74 milyar TL ve 2,16 milyar TL'ye çıkarak bilanço büyüklüğünü artırdı. Net kâr –0,10 milyar TL olarak negatif kalırken, net borç –0,21 milyar TL ve cari oran 1,85 gibi negatif borç ve likidite göstergeleri, faaliyet nakit akışının 0,04 milyar TL'ye (önceki –0,12 milyar TL) yükselmesiyle birlikte nakit akışı iyileşmesinin bir yansımasıdır. Brüt kâr marjı %16,4 (sektör medyanı %34,9) ve özkaynak kârlılığı –%4,7 (sektör medyanı -%0,8) gibi kârlılık oranları, gelir artışının kârlılıkta tam yansımadığını, ancak likidite ve borç yapısının (net borç/özkaynak –0,10, sektör medyanı -0,03) iyileştiğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: beste-2026-2-ceyrek
 baslik: BEST BRANDS GRUP ENERJİ YATIRIM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Net kârın %285,4'e çıkan marjı, aynı dönemde hasılatın sabit kalması ve faaliyet nakit akışının %0,02 milyar azalmasıyla birlikte, özkaynak kârlılığının %6,6'ya yükselmesine ve net borcun negatif (nakit fazlası) –%0,28'e gerilemesine paralel olarak gerçekleşti; bu durum özkaynakların %5,02 milyar…
+ozet: Net kârın %285,4'e çıkan marjı, aynı dönemde hasılatın sabit kalması ve faaliyet nakit akışının 0,02 milyar azalmasıyla birlikte, özkaynak kârlılığının %6,6'ya yükselmesine ve net borcun negatif (nakit fazlası) –%0,28'e gerilemesine paralel olarak gerçekleşti; bu durum özkaynakların 5,02 milyar…
 sirket: BEST BRANDS GRUP ENERJİ YATIRIM A.Ş.
 kod: BESTE
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net kârın %285,4'e çıkan marjı, aynı dönemde hasılatın sabit kalması ve faaliyet nakit akışının %0,02 milyar azalmasıyla birlikte, özkaynak kârlılığının %6,6'ya yükselmesine ve net borcun negatif (nakit fazlası) –%0,28'e gerilemesine paralel olarak gerçekleşti; bu durum özkaynakların %5,02 milyar üzerinden daha yüksek getiri sağlamasını ve cari oranın 2,90'a (sektör medyanı 0,90) çıkmasını destekledi. Borç/özkaynak oranının –%0,06 (sektör medyanı %0,12) olması, negatif net borçla birlikte likiditeyi artırarak cari oranı yükseltirken, aynı zamanda özkaynak kârlılığının artmasına zemin hazırladı. Yatırım harcamasının aynı seviyede (0,01 milyar TL) kalması, net kâr ve özkaynak kârlılığındaki artışın büyük ölçüde operasyonel verimlilik ve nakit fazlasından kaynaklandığını gösteriyor.
+Net kârın %285,4'e çıkan marjı, aynı dönemde hasılatın sabit kalması ve faaliyet nakit akışının 0,02 milyar azalmasıyla birlikte, özkaynak kârlılığının %6,6'ya yükselmesine ve net borcun negatif (nakit fazlası) –%0,28'e gerilemesine paralel olarak gerçekleşti; bu durum özkaynakların 5,02 milyar üzerinden daha yüksek getiri sağlamasını ve cari oranın 2,90'a (sektör medyanı 0,92) çıkmasını destekledi. Net borç/özkaynak oranının -0,06 (sektör medyanı 0,07) olması, negatif net borçla birlikte likiditeyi artırarak cari oranı yükseltirken, aynı zamanda özkaynak kârlılığının artmasına zemin hazırladı. Yatırım harcamasının aynı seviyede (0,01 milyar TL) kalması, net kâr ve özkaynak kârlılığındaki artışın büyük ölçüde operasyonel verimlilik ve nakit fazlasından kaynaklandığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,8 düşmesi brüt kârın %31,4, faaliyet kârının %30,9 ve net kârın %56,6 azalmasına paralel olarak yansıdı; gelir kaybı kâr marjlarını daraltırken özkaynakların %6,7 artması bilanço büyüklüğünün %62,5 yükselmesiyle birlikte özkaynak/kârlılık oranının sektör medyanının çok üzerindeki %6,9 seviyesine ulaşmasını sağladı. Aktif toplamındaki %62,5 artış net borcun %38,9 yükselmesiyle birleşerek borç/özkaynak oranının %2,33'ye, sektör medyanı %0,28'in çok üzerine çıkmasına neden oldu; bu durum likiditeyi ise cari oran 1,07 ile sektör ortalaması 1,36'nın altında tutarak yansıttı. Faaliyet nakit akışının önceki dönemde –3,71 milyar TL'den 0,82 milyar TL'ye geçmesi, yatırım harcamasının %61,3 azalmasıyla birlikte nakit akışının iyileştiğini, ancak artan borç ve düşük cari oranla sınırlı kaldığını gösteriyor.
+Hasılatın %18,8 düşmesi brüt kârın %31,4, faaliyet kârının %30,9 ve net kârın %56,6 azalmasına paralel olarak yansıdı; gelir kaybı kâr marjlarını daraltırken özkaynakların %6,7 artması bilanço büyüklüğünün %62,5 yükselmesiyle birlikte özkaynak/kârlılık oranının sektör medyanının çok üzerindeki %6,9 seviyesine ulaşmasını sağladı. Aktif toplamındaki %62,5 artış net borcun %38,9 yükselmesiyle birleşerek net borç/özkaynak oranının 2,33'e, sektör medyanı 0,28'in çok üzerine çıkmasına neden oldu; bu durum likiditeyi ise cari oran 1,07 ile sektör ortalaması 1,36'nın altında tutarak yansıttı. Faaliyet nakit akışının önceki dönemde –3,71 milyar TL'den 0,82 milyar TL'ye geçmesi, yatırım harcamasının %61,3 azalmasıyla birlikte nakit akışının iyileştiğini, ancak artan borç ve düşük cari oranla sınırlı kaldığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

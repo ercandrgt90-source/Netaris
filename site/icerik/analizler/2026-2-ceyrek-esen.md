@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,0 düşmesi net kârın -0,66 milyar TL'ye derinleşmesine eşlik ederken, özkaynak ve aktif toplamı sırasıyla %47,3 ve %58,8 artarak bilanço büyüklüğünün yükselmesine yol açtı; bu büyüme net borçtaki %10,0 artışla birlikte, finansal kaldıraç oranının sektörel medyanın çok üzerindeki %0,23 seviyesine çıkmasını sağladı. Faaliyet nakit akışının %18,9 azalması, azalan satış gelirleriyle paralel bir likidite sıkışması yaratırken, cari oranın sektörel medyanla aynı %0,92 seviyesinde kalması, kısa vadeli yükümlülüklerin karşılanmasında dengeyi koruduğunu gösteriyor. Yatırım harcamasındaki %37,9 artış, artan varlık tabanına ve özkaynak büyümesine paralel bir sermaye genişlemesi olarak ortaya çıkıyor.
+Hasılatın %13,0 düşmesi net kârın -0,66 milyar TL'ye derinleşmesine eşlik ederken, özkaynak ve aktif toplamı sırasıyla %47,3 ve %58,8 artarak bilanço büyüklüğünün yükselmesine yol açtı; bu büyüme net borçtaki %10,0 artışla birlikte, finansal kaldıraç oranının sektörel medyanın çok üzerindeki %0,23 seviyesine çıkmasını sağladı. Faaliyet nakit akışının %18,9 azalması, azalan satış gelirleriyle paralel bir likidite sıkışması yaratırken, cari oranın sektörel medyanla aynı 0,92 seviyesinde kalması, kısa vadeli yükümlülüklerin karşılanmasında dengeyi koruduğunu gösteriyor. Yatırım harcamasındaki %37,9 artış, artan varlık tabanına ve özkaynak büyümesine paralel bir sermaye genişlemesi olarak ortaya çıkıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

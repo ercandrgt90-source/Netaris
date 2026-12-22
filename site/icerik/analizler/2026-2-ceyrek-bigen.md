@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %24,5 düşmesiyle birlikte faaliyet nakit akışı da %78,2 azalarak 0,05 milyar TL'ye geriledi; gelir kaybı likiditeyi zorlamış, bu da cari oranı 0,29'a düşürürken net borçtaki %12 artış (3,29 milyar TL) bilanço toplamını %5,2 artırdı. Özkaynakların %13,7 artması (3,58 milyar TL) özkaynak kârlılığını %1,8'e yükseltti ve net kâr marjı %23,4 ile sektör medyanının %11,3'ünün çok üzerinde seyretti. Borç/özkaynak oranının %0,07 sektör ortalamasının çok üzerindeki 0,92 seviyesine ulaşması, artan borçla birlikte özkaynak büyümesinin dengeyi sağlamaya çalıştığını gösteriyor.
+Hasılatın %24,5 düşmesiyle birlikte faaliyet nakit akışı da %78,2 azalarak 0,05 milyar TL'ye geriledi; gelir kaybı likiditeyi zorlamış, bu da cari oranı 0,29'a düşürürken net borçtaki %12 artış (3,29 milyar TL) bilanço toplamını %5,2 artırdı. Özkaynakların %13,7 artması (3,58 milyar TL) özkaynak kârlılığını %1,8'e yükseltti ve net kâr marjı %23,4 ile sektör medyanının %11,3'ünün çok üzerinde seyretti. Net borç/özkaynak oranının 0,07 sektör ortalamasının çok üzerindeki 0,92 seviyesine ulaşması, artan borçla birlikte özkaynak büyümesinin dengeyi sağlamaya çalıştığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

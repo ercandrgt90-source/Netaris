@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,5 artması özkaynakların %19,1 yükselmesiyle paralel seyredirken, net kârın %17,5 düşmesi net kâr marjının %20,5 seviyesine gerilemesine yol açtı; bu kâr düşüşü, faaliyet nakit akışının -58,40 milyar TL'ye iyileşmesi ve yatırım harcamasının %21,8 artmasıyla birlikte likiditeye yöneltilen bir önceliği gösteriyor. Aktif toplamının %29,9 artışı, net borcun %995 yükselmesiyle birlikte borç/özkaynak oranının 2,04'a çıkmasına neden oldu; bu durum, varlık büyümesinin borçlanma artışıyla desteklendiğini ortaya koyuyor. Özkaynak kârlılığı %3,5 ve net kâr marjı %20,5, sektör medyanlarının gerisinde kalırken, artan özkaynak ve aktif büyüklüğü, kârlılıkta gerilemeye rağmen bilanço genişlemesinin sürdüğünü işaret ediyor.
+Hasılatın %19,5 artması özkaynakların %19,1 yükselmesiyle paralel seyredirken, net kârın %17,5 düşmesi net kâr marjının %20,5 seviyesine gerilemesine yol açtı; bu kâr düşüşü, faaliyet nakit akışının -58,40 milyar TL'ye iyileşmesi ve yatırım harcamasının %21,8 artmasıyla birlikte likiditeye yöneltilen bir önceliği gösteriyor. Aktif toplamının %29,9 artışı, net borcun %995 yükselmesiyle birlikte net borç/özkaynak oranının 2,04'e çıkmasına neden oldu; bu durum, varlık büyümesinin borçlanma artışıyla desteklendiğini ortaya koyuyor. Özkaynak kârlılığı %3,5 ve net kâr marjı %20,5, sektör medyanlarının gerisinde kalırken, artan özkaynak ve aktif büyüklüğü, kârlılıkta gerilemeye rağmen bilanço genişlemesinin sürdüğünü işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

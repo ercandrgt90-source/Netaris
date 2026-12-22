@@ -1,7 +1,7 @@
 ---
 slug: atsyh-2026-2-ceyrek
 baslik: ATLANTİS YATIRIM HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,0 altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki döneme göre artmış ancak net kâr hâlâ negatif kalmıştır.…
+ozet: Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %15,5 altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki döneme göre artmış ancak net kâr hâlâ negatif kalmıştır.…
 sirket: ATLANTİS YATIRIM HOLDİNG A.Ş.
 kod: ATSYH
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %16,0 altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki döneme göre artmış ancak net kâr hâlâ negatif kalmıştır. Özkaynakların %0,15'e yükselmesi aktif toplamının %0,38'e çıkmasıyla birlikte cari oran 1,16'ya, borç/özkaynak oranı ise 0,00'a gerilemiş; bu likidite iyileşmesi net kâr marjının –%1,5 ve özkaynak kârlılığının –%0,4 gibi negatif oranlarla birlikte sürmektedir. Dolayısıyla gelir artışı bilanço büyüklüğünü artırırken kârlılık göstergeleri sektör medyanının altında kalmaya devam etmektedir.
+Hasılat iki katına çıkarken brüt kâr aynı seviyede kalmış, bu durum brüt kâr marjının %13,5 ile sektör medyanının %15,5 altında kalmasına yol açmıştır; aynı zamanda faaliyet ve FAVÖK kârları da önceki döneme göre artmış ancak net kâr hâlâ negatif kalmıştır. Özkaynakların %0,15'e yükselmesi aktif toplamının %0,38'e çıkmasıyla birlikte cari oran 1,16'ya, net borç/özkaynak oranı ise 0,00'a gerilemiş; bu likidite iyileşmesi net kâr marjının –%1,5 ve özkaynak kârlılığının –%0,4 gibi negatif oranlarla birlikte sürmektedir. Dolayısıyla gelir artışı bilanço büyüklüğünü artırırken kârlılık göstergeleri sektör medyanının altında kalmaya devam etmektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

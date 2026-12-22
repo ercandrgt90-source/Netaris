@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5 katına yakın artışı brüt kârın %77,6'lık yüksek marjıyla birlikte gerçekleşti; bu artış brüt kârın yükselmesini ve dolayısıyla faaliyet kârı ile FAVÖK'ün negatiften pozitif seviyelere geçmesini sağladı. Net kârın %194,6'lık marjı, özkaynak kârlılığının %2,7'ye yükselmesiyle desteklenirken, özkaynakların 14,04 milyar TL'ye çıkması aktif toplamının 17,41 milyar TL'ye ulaşmasını ve net borcun -1,76 milyar TL'ye (daha az borç) gerilemesini beraberinde getirdi. Artan faaliyet nakit akışı (0,70 milyar TL) ve yatırım harcamasındaki yükseliş (0,12 milyar TL) cari oranı 3,24'e çıkararak borç/özkaynak oranının -0,13'ten daha olumlu bir konuma gelmesine katkı sağladı.
+Hasılatın %5 katına yakın artışı brüt kârın %77,6'lık yüksek marjıyla birlikte gerçekleşti; bu artış brüt kârın yükselmesini ve dolayısıyla faaliyet kârı ile FAVÖK'ün negatiften pozitif seviyelere geçmesini sağladı. Net kârın %194,6'lık marjı, özkaynak kârlılığının %2,7'ye yükselmesiyle desteklenirken, özkaynakların 14,04 milyar TL'ye çıkması aktif toplamının 17,41 milyar TL'ye ulaşmasını ve net borcun -1,76 milyar TL'ye (daha az borç) gerilemesini beraberinde getirdi. Artan faaliyet nakit akışı (0,70 milyar TL) ve yatırım harcamasındaki yükseliş (0,12 milyar TL) cari oranı 3,24'e çıkararak net borç/özkaynak oranının -0,13'ten daha olumlu bir konuma gelmesine katkı sağladı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

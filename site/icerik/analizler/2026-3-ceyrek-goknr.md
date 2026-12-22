@@ -1,7 +1,7 @@
 ---
 slug: goknr-2026-3-ceyrek
 baslik: GÖKNUR GIDA MADDELERİ ENERJİ İMALAT İTHALAT İHRACAT TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,2 artması, faaliyet kârı ve FAVÖKte sırasıyla %28,7 ve %19,2 artışa yol açarken, brüt kârın %4,4 düşmesi net kârda %78,8 gerilemeye neden oldu; aynı dönemde özkaynak %22,5 yükselerek borç/özkaynak oranını %0,14 seviyesine, cari oranı ise 2,04'e çekti.…
+ozet: Hasılatın %17,2 artması, faaliyet kârı ve FAVÖKte sırasıyla %28,7 ve %19,2 artışa yol açarken, brüt kârın %4,4 düşmesi net kârda %78,8 gerilemeye neden oldu; aynı dönemde özkaynak %22,5 yükselerek net borç/özkaynak oranını 0,14 seviyesine, cari oranı ise 2,04'e çekti.…
 sirket: GÖKNUR GIDA MADDELERİ ENERJİ İMALAT İTHALAT İHRACAT TİCARET VE SANAYİ A.Ş.
 kod: GOKNR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,2 artması, faaliyet kârı ve FAVÖKte sırasıyla %28,7 ve %19,2 artışa yol açarken, brüt kârın %4,4 düşmesi net kârda %78,8 gerilemeye neden oldu; aynı dönemde özkaynak %22,5 yükselerek borç/özkaynak oranını %0,14 seviyesine, cari oranı ise 2,04'e çekti. Net borçtaki %11,4 azalma ve faaliyet nakit akışındaki %6,4 düşüş, yatırım harcamasındaki %21,8 azalma ile birlikte özkaynak büyümesinin finansal yapı üzerindeki olumlu etkisini pekiştirdi. Brüt kâr marjı %18,1 (sektör medyanı %19,5) ve net kâr marjı %0,4 (sektör medyanı -%0,4) arasındaki fark, kârlılıkta artışın marjları sektör ortalamasına yaklaştırdığını gösteriyor.
+Hasılatın %17,2 artması, faaliyet kârı ve FAVÖKte sırasıyla %28,7 ve %19,2 artışa yol açarken, brüt kârın %4,4 düşmesi net kârda %78,8 gerilemeye neden oldu; aynı dönemde özkaynak %22,5 yükselerek net borç/özkaynak oranını 0,14 seviyesine, cari oranı ise 2,04'e çekti. Net borçtaki %11,4 azalma ve faaliyet nakit akışındaki %6,4 düşüş, yatırım harcamasındaki %21,8 azalma ile birlikte özkaynak büyümesinin finansal yapı üzerindeki olumlu etkisini pekiştirdi. Brüt kâr marjı %18,1 (sektör medyanı %19,5) ve net kâr marjı %0,4 (sektör medyanı -%0,4) arasındaki fark, kârlılıkta artışın marjları sektör ortalamasına yaklaştırdığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

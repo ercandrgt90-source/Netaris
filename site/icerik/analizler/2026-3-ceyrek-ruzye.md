@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif toplamı %15,4 artarak 1,88 milyar TL'ye yükselirken cari oran 6,62 ve borç/özkaynak -0,07 gibi likidite göstergeleri iyileşti.
+Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif toplamı %15,4 artarak 1,88 milyar TL'ye yükselirken cari oran 6,62 ve net borç/özkaynak -0,07 gibi likidite göstergeleri iyileşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

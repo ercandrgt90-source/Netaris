@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat gerilerken brüt kâr sıfır seviyesinden negatife geçti; maliyetlerin satış gelirinin üzerine çıkması brüt marjı -%18,0'e taşıdı ve zarar faaliyet ile net kâr satırlarında büyüyerek net marjı -%31,5'e getirdi. Net dönem zararına rağmen özkaynak ve aktif toplamı birlikte arttı, yani bilançodaki büyüme kâr birikiminden değil dışarıdan gelen kaynaktan geldi; net borcun negatif kalması da bu kaynağın nakit tarafında durduğunu gösteriyor. Gelir tablosu zarar yönünde hareket ederken faaliyet nakit akışı eksiden artıya döndü, aynı dönemde yatırım harcaması yapıldı ve net nakit fazlası bir miktar azaldı; cari oran 2,49, borç/özkaynak ise net nakit pozisyonu nedeniyle -0,29 olarak ölçüldü.
+Hasılat gerilerken brüt kâr sıfır seviyesinden negatife geçti; maliyetlerin satış gelirinin üzerine çıkması brüt marjı -%18,0'e taşıdı ve zarar faaliyet ile net kâr satırlarında büyüyerek net marjı -%31,5'e getirdi. Net dönem zararına rağmen özkaynak ve aktif toplamı birlikte arttı, yani bilançodaki büyüme kâr birikiminden değil dışarıdan gelen kaynaktan geldi; net borcun negatif kalması da bu kaynağın nakit tarafında durduğunu gösteriyor. Gelir tablosu zarar yönünde hareket ederken faaliyet nakit akışı eksiden artıya döndü, aynı dönemde yatırım harcaması yapıldı ve net nakit fazlası bir miktar azaldı; cari oran 2,49, net borç/özkaynak ise net nakit pozisyonu nedeniyle -0,29 olarak ölçüldü.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

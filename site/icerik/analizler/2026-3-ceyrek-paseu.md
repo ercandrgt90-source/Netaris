@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt kâr marjının %25,0 seviyesinde sektör medyanının (%23,2) üzerinde kalmasını sağladı; bu artış faaliyet kârı ve FAVÖKte sırasıyla %18,7 ve %18,5 artışa yansırken net kâr %47,7 düşerek net kâr marjını %2,6'ya (sektör medyanı %0,0) yükseltti. Özkaynakların %84,2 artması aktif toplamının %94,5 yükselmesiyle birlikte cari oranı 1,95 (sektör medyanı 1,40) seviyesine, borç/özkaynak oranını ise %0,42 (sektör medyanı 0,16) olarak artırdı. Net borçtaki %451,5 artış, faaliyet nakit akışının negatif kalmasıyla birlikte likidite baskısının artmasına rağmen, özkaynak artışı ve yüksek cari oran sayesinde bilanço likiditesi hâlâ sektör ortalamasının üzerindedir.
+Hasılatın %19,4 artması brüt kârın %6,6 yükselmesine paralel olarak brüt kâr marjının %25,0 seviyesinde sektör medyanının (%23,2) üzerinde kalmasını sağladı; bu artış faaliyet kârı ve FAVÖKte sırasıyla %18,7 ve %18,5 artışa yansırken net kâr %47,7 düşerek net kâr marjını %2,6'ya (sektör medyanı %0,0) yükseltti. Özkaynakların %84,2 artması aktif toplamının %94,5 yükselmesiyle birlikte cari oranı 1,95 (sektör medyanı 1,40) seviyesine, net borç/özkaynak oranını ise 0,42 (sektör medyanı 0,16) olarak artırdı. Net borçtaki %451,5 artış, faaliyet nakit akışının negatif kalmasıyla birlikte likidite baskısının artmasına rağmen, özkaynak artışı ve yüksek cari oran sayesinde bilanço likiditesi hâlâ sektör ortalamasının üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

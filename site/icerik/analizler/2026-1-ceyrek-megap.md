@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur. Aktif toplamının %43,5 azalması özkaynakta %16,1 düşüşle birlikte özkaynak/aktif oranını yükseltirken, net borçta %0,1 azalma ve cari oranın 1,21 seviyesinde kalması borç/özkaynak oranının %0,38'e sabit kalmasını sağlamıştır. Faaliyet nakit akışının negatiften -0,01 milyar TL'ye iyileşmesi, aynı dönemde FAVÖK'ün %56,3 düşmesiyle birlikte nakit üretimindeki gerilemenin kısmen sınırlı kaldığını göstermektedir.
+Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur. Aktif toplamının %43,5 azalması özkaynakta %16,1 düşüşle birlikte özkaynak/aktif oranını yükseltirken, net borçta %0,1 azalma ve cari oranın 1,21 seviyesinde kalması net borç/özkaynak oranının 0,38'e sabit kalmasını sağlamıştır. Faaliyet nakit akışının negatiften -0,01 milyar TL'ye iyileşmesi, aynı dönemde FAVÖK'ün %56,3 düşmesiyle birlikte nakit üretimindeki gerilemenin kısmen sınırlı kaldığını göstermektedir.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 

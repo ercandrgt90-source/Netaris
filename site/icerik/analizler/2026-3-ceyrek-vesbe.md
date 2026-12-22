@@ -1,7 +1,7 @@
 ---
 slug: vesbe-2026-3-ceyrek
 baslik: VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %117,5 artması brüt kârın %29,9 yükselmesine yol açarken, brüt kâr marjının %4,7 seviyesinde kalması sektörel medyanın %24,3'ünden çok altında kaldı; bu durum, satışların artışına rağmen maliyetlerin orantısız yükselmesinin kâr üzerindeki baskısını gösteriyor.…
+ozet: Hasılatın %117,5 artması brüt kârın %29,9 yükselmesine yol açarken, brüt kâr marjının %4,7 seviyesinde kalması sektörel medyanın %16,2'ünden çok altında kaldı; bu durum, satışların artışına rağmen maliyetlerin orantısız yükselmesinin kâr üzerindeki baskısını gösteriyor.…
 sirket: VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.
 kod: VESBE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %117,5 artması brüt kârın %29,9 yükselmesine yol açarken, brüt kâr marjının %4,7 seviyesinde kalması sektörel medyanın %24,3'ünden çok altında kaldı; bu durum, satışların artışına rağmen maliyetlerin orantısız yükselmesinin kâr üzerindeki baskısını gösteriyor. Faaliyet kârının -5,06 milyar TL'ye düşmesi ve FAVÖK'ün -3,65 milyar TL'ye gerilemesi, negatif faaliyet nakit akışı (-6,53 milyar TL) ve artan net borç (112,8 % artış) ile birlikte özkaynak kârlılığının -%8,0'a gerilemesine neden oldu. Aktif toplamındaki %22,4 artış ve özkaynakta %11,3 büyüme, borç/özkaynak oranının %0,93'a (sektör medyanı %0,06) yükselmesiyle birlikte cari oranın 0,96'ya (sektör medyanı 1,26) gerilemesi, likidite ve finansal kaldıraç riskinin arttığını ortaya koyuyor.
+Hasılatın %117,5 artması brüt kârın %29,9 yükselmesine yol açarken, brüt kâr marjının %4,7 seviyesinde kalması sektörel medyanın %16,2'ünden çok altında kaldı; bu durum, satışların artışına rağmen maliyetlerin orantısız yükselmesinin kâr üzerindeki baskısını gösteriyor. Faaliyet kârının -5,06 milyar TL'ye düşmesi ve FAVÖK'ün -3,65 milyar TL'ye gerilemesi, negatif faaliyet nakit akışı (-6,53 milyar TL) ve artan net borç (112,8 % artış) ile birlikte özkaynak kârlılığının -%8,0'a gerilemesine neden oldu. Aktif toplamındaki %22,4 artış ve özkaynakta %11,3 büyüme, net borç/özkaynak oranının 0,93'e (sektör medyanı 0,19) yükselmesiyle birlikte cari oranın 0,96'ya (sektör medyanı 1,35) gerilemesi, likidite ve finansal kaldıraç riskinin arttığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

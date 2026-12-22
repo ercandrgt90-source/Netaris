@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış. Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş; bu büyüme net borcun -4,66 milyar TL'ye (daha fazla negatif) ve faaliyet nakit akışının 1,39 milyar TL'ye (önceki -0,22 milyar TL) geçmesiyle paralel seyretmiş. Brüt kâr marjı %13,8 (sektör medyanı %13,8) ve cari oran 1,23 (sektör medyanı 1,23) aynı seviyede kalırken, net kâr marjı %9,8 (sektör medyanı -%434,2) ve özkaynak kârlılığı %3,3 (sektör medyanı -%3,2) önceki döneme göre düşmüş; borç/özkaynak oranı -0,39 (sektör medyanı 0,02) ise önceki -0,23'ten daha negatif bir değere kaymış.
+Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış. Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş; bu büyüme net borcun -4,66 milyar TL'ye (daha fazla negatif) ve faaliyet nakit akışının 1,39 milyar TL'ye (önceki -0,22 milyar TL) geçmesiyle paralel seyretmiş. Brüt kâr marjı %13,8 (sektör medyanı %13,8) ve cari oran 1,23 (sektör medyanı 1,23) aynı seviyede kalırken, net kâr marjı %9,8 (sektör medyanı -%434,2) ve özkaynak kârlılığı %3,3 (sektör medyanı -%3,2) önceki döneme göre düşmüş; net borç/özkaynak oranı -0,39 (sektör medyanı 0,02) ise önceki -0,23'ten daha negatif bir değere kaymış.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

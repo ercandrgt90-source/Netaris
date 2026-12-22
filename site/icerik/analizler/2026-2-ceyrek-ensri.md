@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,8 artması brüt kârı %137,5 yükselterek brüt kâr marjının %23,0 seviyesine, sektör medyanının %16,3'ünün üzerinde çıkmasını sağladı; bu kâr artışı faaliyet kârını negatiften pozitif 0,02 milyar TL'ye taşıdı ve FAVÖK'ün %1899,4 artarak 0,04 milyar TL'ye ulaşmasına yol açtı. Net kâr marjı %5,8 (sektör medyanı %0,6) olmasına rağmen net kâr %25,3 geriledi; bu durum artan özkaynak ( %25,6) ve aktif toplamı (%30,3) ile finanse edilen daha yüksek cari oran (1,70) ve borç/özkaynak (0,25) oranlarının, kâr dağılımı ve vergi gibi kalemlerdeki olası artışlarla ilişkilendirilebilir. Faaliyet nakit akışının negatiften pozitif 0,02 milyar TL'ye dönmesi, artan kârlılık ve likidite göstergelerinin (cari oran ve özkaynak kârlılığı %0,7) birlikte iyileştiğini yansıtır.
+Hasılatın %27,8 artması brüt kârı %137,5 yükselterek brüt kâr marjının %23,0 seviyesine, sektör medyanının %16,3'ünün üzerinde çıkmasını sağladı; bu kâr artışı faaliyet kârını negatiften pozitif 0,02 milyar TL'ye taşıdı ve FAVÖK'ün %1899,4 artarak 0,04 milyar TL'ye ulaşmasına yol açtı. Net kâr marjı %5,8 (sektör medyanı %0,6) olmasına rağmen net kâr %25,3 geriledi; bu durum artan özkaynak ( %25,6) ve aktif toplamı (%30,3) ile finanse edilen daha yüksek cari oran (1,70) ve net borç/özkaynak (0,25) oranlarının, kâr dağılımı ve vergi gibi kalemlerdeki olası artışlarla ilişkilendirilebilir. Faaliyet nakit akışının negatiften pozitif 0,02 milyar TL'ye dönmesi, artan kârlılık ve likidite göstergelerinin (cari oran ve özkaynak kârlılığı %0,7) birlikte iyileştiğini yansıtır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat düşerken brüt kâr artmış, bu durum brüt kâr marjının %37,5 ile sektör medyanının %31,8'ini aşmasıyla ilişkilidir; aynı zamanda yatırım harcamasının 1,19 milyar TL'ye yükselmesi brüt kâr artışına katkı sağlamış olabilir. Faaliyet ve FAVÖK kârlarının negatif kalması, net kârın -1,85 milyar TL'ye gerilemesi ve net kâr marjının -%34,0'a düşmesiyle birlikte faaliyet nakit akışının 0,06 milyar TL'ye düşmesi, artan özkaynak (68,82 milyar TL) ve aktif toplamı (84,87 milyar TL) karşısında net borcun 1,47 milyar TL'ye çıkmasıyla net borç/özkaynak oranının 0,02'ye yükselmesine bağlanabilir. Cari oran 1,47'nin sektör medyanı 2,10'un altında kalması, artan kısa vadeli yükümlülüklerin özkaynak artışıyla tam olarak dengelenemediğini gösterir.
+Hasılat düşerken brüt kâr artmış, bu durum brüt kâr marjının %37,5 ile sektör medyanının %31,8'ini aşmasıyla ilişkilidir; aynı zamanda yatırım harcamasının 1,19 milyar TL'ye yükselmesi brüt kâr artışına katkı sağlamış olabilir. Faaliyet ve FAVÖK kârlarının negatif kalması, net kârın -1,85 milyar TL'ye gerilemesi ve net kâr marjının -%34,0'a düşmesiyle birlikte faaliyet nakit akışının 0,06 milyar TL'ye düşmesi, artan özkaynak (68,82 milyar TL) ve aktif toplamı (84,87 milyar TL) karşısında net borcun 1,47 milyar TL'ye çıkmasıyla net borç/özkaynak oranının 0,02'ye yükselmesine bağlanabilir. Cari oran 1,47'nin sektör medyanı 2,28'un altında kalması, artan kısa vadeli yükümlülüklerin özkaynak artışıyla tam olarak dengelenemediğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

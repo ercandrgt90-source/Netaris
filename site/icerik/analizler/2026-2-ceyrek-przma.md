@@ -1,7 +1,7 @@
 ---
 slug: przma-2026-2-ceyrek
 baslik: PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın üç katına çıkmasıyla birlikte aktif toplamı da 0,10 milyar TL artarak 0,64 milyar TL'ye yükselmiş, bu büyüme özkaynakta 0,11 milyar TL artışa (0,39->0,50 milyar TL) yol açmış; aynı dönemde net borç aynı kalmış, bu da borç/özkaynak oranının %0,05'den değişmemesine sebep olmuş.…
+ozet: Hasılatın üç katına çıkmasıyla birlikte aktif toplamı da 0,10 milyar TL artarak 0,64 milyar TL'ye yükselmiş, bu büyüme özkaynakta 0,11 milyar TL artışa (0,39->0,50 milyar TL) yol açmış; aynı dönemde net borç aynı kalmış, bu da net borç/özkaynak oranının 0,05'ten değişmemesine sebep olmuş.…
 sirket: PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.
 kod: PRZMA
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın üç katına çıkmasıyla birlikte aktif toplamı da 0,10 milyar TL artarak 0,64 milyar TL'ye yükselmiş, bu büyüme özkaynakta 0,11 milyar TL artışa (0,39->0,50 milyar TL) yol açmış; aynı dönemde net borç aynı kalmış, bu da borç/özkaynak oranının %0,05'den değişmemesine sebep olmuş. Faaliyet kârı ve FAVÖKteki artan negatif değerler (-0,01->-0,03 milyar TL ve -0,01->-0,02 milyar TL) net kârın -0,02->-0,13 milyar TL'ye derinleşmesine ve net kâr marjının -%138,4'e düşmesine yol açarken, brüt kâr marjı %4,5 seviyesinde sabit kalmıştır. Cari oran 1,78 ile sektör medyanının (1,34) üzerindedir, bu da artan aktif ve özkaynakların likiditeyi desteklediğini gösterir.
+Hasılatın üç katına çıkmasıyla birlikte aktif toplamı da 0,10 milyar TL artarak 0,64 milyar TL'ye yükselmiş, bu büyüme özkaynakta 0,11 milyar TL artışa (0,39->0,50 milyar TL) yol açmış; aynı dönemde net borç aynı kalmış, bu da net borç/özkaynak oranının 0,05'ten değişmemesine sebep olmuş. Faaliyet kârı ve FAVÖKteki artan negatif değerler (-0,01->-0,03 milyar TL ve -0,01->-0,02 milyar TL) net kârın -0,02->-0,13 milyar TL'ye derinleşmesine ve net kâr marjının -%138,4'e düşmesine yol açarken, brüt kâr marjı %4,5 seviyesinde sabit kalmıştır. Cari oran 1,78 ile sektör medyanının (1,32) üzerindedir, bu da artan aktif ve özkaynakların likiditeyi desteklediğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

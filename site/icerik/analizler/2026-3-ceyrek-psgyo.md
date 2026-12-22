@@ -1,7 +1,7 @@
 ---
 slug: psgyo-2026-3-ceyrek
 baslik: PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %594,2 artması, aktif toplamının %50,7 yükselmesiyle paralel bir büyüme sağlarken, net kârın sıfıra gerilemesi faaliyet nakit akışının -4,49 milyar TL'ye düşmesiyle birlikte özkaynak kârlılığının -%0,0'a inmesine yol açtı; bu kâr kaybı, net borcun %93,0 artması ve borç/özkaynak oranının…
+ozet: Hasılatın %594,2 artması, aktif toplamının %50,7 yükselmesiyle paralel bir büyüme sağlarken, net kârın sıfıra gerilemesi faaliyet nakit akışının -4,49 milyar TL'ye düşmesiyle birlikte özkaynak kârlılığının -%0,0'a inmesine yol açtı; bu kâr kaybı, net borcun %93,0 artması ve net borç/özkaynak…
 sirket: PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: PSGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %594,2 artması, aktif toplamının %50,7 yükselmesiyle paralel bir büyüme sağlarken, net kârın sıfıra gerilemesi faaliyet nakit akışının -4,49 milyar TL'ye düşmesiyle birlikte özkaynak kârlılığının -%0,0'a inmesine yol açtı; bu kâr kaybı, net borcun %93,0 artması ve borç/özkaynak oranının sektörel medyanın çok üzerindeki 0,49 seviyesine yükselmesiyle finansal riskin arttığını gösteriyor.
+Hasılatın %594,2 artması, aktif toplamının %50,7 yükselmesiyle paralel bir büyüme sağlarken, net kârın sıfıra gerilemesi faaliyet nakit akışının -4,49 milyar TL'ye düşmesiyle birlikte özkaynak kârlılığının -%0,0'a inmesine yol açtı; bu kâr kaybı, net borcun %93,0 artması ve net borç/özkaynak oranının sektörel medyanın çok üzerindeki 0,49 seviyesine yükselmesiyle finansal riskin arttığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: genkm-2026-3-ceyrek
 baslik: GENTAŞ KİMYA SANAYİ VE TİCARET PAZARLAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %9,1 artması brüt kârın %1,5 düşmesine rağmen brüt kâr marjının %18,6 ile sektör medyanının %16,1'ini aşması, satış hacmindeki büyümenin maliyet yapısını iyileştirdiğini gösteriyor; bu durum faaliyet kârının %7,5 artarak %0,17 milyar TL'ye yükselmesine yansımış.…
+ozet: Hasılatın %9,1 artması brüt kârın %1,5 düşmesine rağmen brüt kâr marjının %18,6 ile sektör medyanının %16,1'ini aşması, satış hacmindeki büyümenin maliyet yapısını iyileştirdiğini gösteriyor; bu durum faaliyet kârının %7,5 artarak 0,17 milyar TL'ye yükselmesine yansımış.…
 sirket: GENTAŞ KİMYA SANAYİ VE TİCARET PAZARLAMA A.Ş.
 kod: GENKM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,1 artması brüt kârın %1,5 düşmesine rağmen brüt kâr marjının %18,6 ile sektör medyanının %16,1'ini aşması, satış hacmindeki büyümenin maliyet yapısını iyileştirdiğini gösteriyor; bu durum faaliyet kârının %7,5 artarak %0,17 milyar TL'ye yükselmesine yansımış. Cari oranın 3,76 (sektör medyanı 1,48) ve borç/özkaynakın –%0,07 (sektör medyanı %0,16) olması, likidite ve negatif net borç durumunun özkaynak artışıyla birlikte şirketin finansal risk profilini iyileştirdiğini ortaya koyuyor.
+Hasılatın %9,1 artması brüt kârın %1,5 düşmesine rağmen brüt kâr marjının %18,6 ile sektör medyanının %16,1'ini aşması, satış hacmindeki büyümenin maliyet yapısını iyileştirdiğini gösteriyor; bu durum faaliyet kârının %7,5 artarak 0,17 milyar TL'ye yükselmesine yansımış. Cari oranın 3,76 (sektör medyanı 1,48) ve net borç/özkaynakın -0,07 (sektör medyanı 0,16) olması, likidite ve negatif net borç durumunun özkaynak artışıyla birlikte şirketin finansal risk profilini iyileştirdiğini ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

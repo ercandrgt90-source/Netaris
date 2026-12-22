@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,7 artması brüt kârın %46,8 yükselmesine paralel olarak, brüt kâr marjının %17,4 seviyesinde sektör medyanının %16,3'ünü aşması, satış hacmindeki artışın kârlılığı artırdığını gösteriyor; bu artış net kârın %1839,5 yükselmesi ve net kâr marjının %42,0'a (sektör medyanı %0,6) çıkmasıyla da destekleniyor. Özkaynakların %44,8 artması (8,54 milyar TL) aktif toplamının %61,3 artışı (13,35 milyar TL) ile birlikte, borç/özkaynak oranının %0,11 (sektör medyanı %0,19) seviyesine gerilemesi, sermaye yapısının güçlenmesine işaret ediyor. Faaliyet nakit akışının negatiften pozitif (+0,01 milyar TL) dönüşmesi, yatırım harcamasındaki %44,0 azalma (0,12 milyar TL) ile birlikte, işletme faaliyetlerinden elde edilen nakdin iyileştiğini ve sermaye harcamalarının kısıtlandığını ortaya koyuyor.
+Hasılatın %13,7 artması brüt kârın %46,8 yükselmesine paralel olarak, brüt kâr marjının %17,4 seviyesinde sektör medyanının %16,3'ünü aşması, satış hacmindeki artışın kârlılığı artırdığını gösteriyor; bu artış net kârın %1839,5 yükselmesi ve net kâr marjının %42,0'a (sektör medyanı %0,6) çıkmasıyla da destekleniyor. Özkaynakların %44,8 artması (8,54 milyar TL) aktif toplamının %61,3 artışı (13,35 milyar TL) ile birlikte, net borç/özkaynak oranının 0,11 (sektör medyanı 0,19) seviyesine gerilemesi, sermaye yapısının güçlenmesine işaret ediyor. Faaliyet nakit akışının negatiften pozitif (+0,01 milyar TL) dönüşmesi, yatırım harcamasındaki %44,0 azalma (0,12 milyar TL) ile birlikte, işletme faaliyetlerinden elde edilen nakdin iyileştiğini ve sermaye harcamalarının kısıtlandığını ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

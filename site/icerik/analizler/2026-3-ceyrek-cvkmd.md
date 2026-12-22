@@ -1,7 +1,7 @@
 ---
 slug: cvkmd-2026-3-ceyrek
 baslik: CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,8'e (sektör medyanı %21,3) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %11,9) ile pozitif 1,11 milyar TL'ye dönmesine…
+ozet: Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,7'ye (sektör medyanı %18,4) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %2,3) ile pozitif 1,11 milyar TL'ye dönmesine…
 sirket: CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.
 kod: CVKMD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,8'e (sektör medyanı %21,3) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %11,9) ile pozitif 1,11 milyar TL'ye dönmesine yol açtı. Özkaynakların %68,3 artması aktif toplamının %53,8 yükselmesiyle birlikte borç/özkaynak oranını %0,09 (sektör medyanı aynı) seviyesinde tutarken, cari oran %0,67 (sektör medyanı 1,63) düşük kalmaya devam etti. Faaliyet nakit akışının %1080,6 artması yatırım harcamasının %158,8 yükselmesiyle uyumlu olup, artan kârlılık ve likidite akışının özkaynak kârlılığı %7,2 (sektör medyanı %2,5) üzerinde kalmasını destekledi.
+Hasılatın %273,3 artması brüt kârı %589,3 yükselterek brüt kâr marjının %47,7'ye (sektör medyanı %18,4) çıkmasını sağladı; bu yüksek marj ise faaliyet kârının %765,5 artmasına ve net kârın önceki dönemde negatiften %39,8 net kâr marjı (sektör medyanı %2,3) ile pozitif 1,11 milyar TL'ye dönmesine yol açtı. Özkaynakların %68,3 artması aktif toplamının %53,8 yükselmesiyle birlikte net borç/özkaynak oranını 0,09 (sektör medyanı aynı) seviyesinde tutarken, cari oran 0,67 (sektör medyanı 1,24) düşük kalmaya devam etti. Faaliyet nakit akışının %1080,6 artması yatırım harcamasının %158,8 yükselmesiyle uyumlu olup, artan kârlılık ve likidite akışının özkaynak kârlılığı %7,2 (sektör medyanı %0,6) üzerinde kalmasını destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

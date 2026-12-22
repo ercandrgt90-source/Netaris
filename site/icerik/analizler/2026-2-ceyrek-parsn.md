@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,5 artması, aktif toplamının %31,6 yükselmesiyle birlikte özkaynakta %30,7 artış sağlanmış; bu büyüme, faaliyet nakit akışının %564,2 artmasıyla desteklenirken, brüt kâr marjının %5,8 seviyesinde kalması ve FAVÖK'te %48,1 düşüş yaşanması, kârlılık kalemlerinin (brüt kâr, FAVÖK, net kâr) hasılat artışına paralel olarak gerilemesine yol açmıştır. Net kârın -%2,8'den -%0,3'e (sektör medyanına göre) iyileşmesi, özkaynak kârlılığının -%0,3'e gerilemesi ve cari oranın 0,37'ye düşmesi, artan özkaynak ve aktif toplamına rağmen likidite ve özkaynak verimliliğinin sınırlı kaldığını göstermektedir. Borç/özkaynak oranının %0,41 (sektör medyanı %0,23) olması, net borcun %24,8 artışıyla birlikte finansal riskin yükseldiğini, fakat özkaynak artışı sayesinde borç/özkaynak dengesinin aşırı kötüleşmediğini ortaya koyar.
+Hasılatın %13,5 artması, aktif toplamının %31,6 yükselmesiyle birlikte özkaynakta %30,7 artış sağlanmış; bu büyüme, faaliyet nakit akışının %564,2 artmasıyla desteklenirken, brüt kâr marjının %5,8 seviyesinde kalması ve FAVÖK'te %48,1 düşüş yaşanması, kârlılık kalemlerinin (brüt kâr, FAVÖK, net kâr) hasılat artışına paralel olarak gerilemesine yol açmıştır. Net kârın -%2,8'den -%0,3'e (sektör medyanına göre) iyileşmesi, özkaynak kârlılığının -%0,3'e gerilemesi ve cari oranın 0,37'ye düşmesi, artan özkaynak ve aktif toplamına rağmen likidite ve özkaynak verimliliğinin sınırlı kaldığını göstermektedir. Net borç/özkaynak oranının 0,41 (sektör medyanı 0,23) olması, net borcun %24,8 artışıyla birlikte finansal riskin yükseldiğini, fakat özkaynak artışı sayesinde net borç/özkaynak dengesinin aşırı kötüleşmediğini ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

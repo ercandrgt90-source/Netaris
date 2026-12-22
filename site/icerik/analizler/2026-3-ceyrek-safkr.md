@@ -1,7 +1,7 @@
 ---
 slug: safkr-2026-3-ceyrek
 baslik: SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %137,2 artması, brüt kârın %59,4 yükselmesine paralel olarak brüt kâr marjının %20,0 seviyesinde sektör medyanının %15,0 üzerisine çıkmasını sağladı; aynı zamanda aktif toplamındaki %86,9 artış ve özkaynakta %41,1 yükseliş, cari oranı 1,59'a (sektör medyanı 1,38) ve borç/özkaynak oranını…
+ozet: Hasılatın %137,2 artması, brüt kârın %59,4 yükselmesine paralel olarak brüt kâr marjının %20,0 seviyesinde sektör medyanının %15,0 üzerisine çıkmasını sağladı; aynı zamanda aktif toplamındaki %86,9 artış ve özkaynakta %41,1 yükseliş, cari oranı 1,59'a (sektör medyanı 1,38) ve net borç/özkaynak…
 sirket: SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş.
 kod: SAFKR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %137,2 artması, brüt kârın %59,4 yükselmesine paralel olarak brüt kâr marjının %20,0 seviyesinde sektör medyanının %15,0 üzerisine çıkmasını sağladı; aynı zamanda aktif toplamındaki %86,9 artış ve özkaynakta %41,1 yükseliş, cari oranı 1,59'a (sektör medyanı 1,38) ve borç/özkaynak oranını –0,17'ye (sektör medyanı 0,17) çekerek likiditeyi güçlendirdi. Faaliyet kârı ve FAVÖKteki küçük artışlar (%7,6 ve %6,5) net kârın %28,7 düşmesine rağmen net kâr marjının %3,6 (sektör medyanı %1,6) ve özkaynak kârlılığının %2,3 (sektör medyanı %0,3) seviyelerinde kalmasını destekledi. Artan faaliyet nakit akışı (%231,5) ve yatırım harcamasındaki %149,4 artış, büyüyen varlık tabanının ve özkaynakların finansmanını negatif net borç (–0,25 milyar TL) ile sürdürülebilir kıldı.
+Hasılatın %137,2 artması, brüt kârın %59,4 yükselmesine paralel olarak brüt kâr marjının %20,0 seviyesinde sektör medyanının %15,0 üzerisine çıkmasını sağladı; aynı zamanda aktif toplamındaki %86,9 artış ve özkaynakta %41,1 yükseliş, cari oranı 1,59'a (sektör medyanı 1,38) ve net borç/özkaynak oranını –0,17'ye (sektör medyanı 0,17) çekerek likiditeyi güçlendirdi. Faaliyet kârı ve FAVÖKteki küçük artışlar (%7,6 ve %6,5) net kârın %28,7 düşmesine rağmen net kâr marjının %3,6 (sektör medyanı %1,6) ve özkaynak kârlılığının %2,3 (sektör medyanı %0,3) seviyelerinde kalmasını destekledi. Artan faaliyet nakit akışı (%231,5) ve yatırım harcamasındaki %149,4 artış, büyüyen varlık tabanının ve özkaynakların finansmanını negatif net borç (–0,25 milyar TL) ile sürdürülebilir kıldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

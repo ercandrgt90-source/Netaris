@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ile net kâr aynı yönde arttı ve net kâr marjının sektör medyanının üzerinde konumlanması, kârın büyük bölümünün faaliyet dışı değerleme kaynaklı olabileceğine işaret eden bir yapıyla birlikte okunuyor; buna karşın özkaynak, net kârdan çok daha büyük bir tutarda büyüdüğü için özkaynak kârlılığı %1,3 seviyesinde kaldı. Aktif toplamındaki artışın özkaynak artışıyla neredeyse birebir eşleşmesi, büyümenin borçlanma yerine özkaynak tarafından karşılandığını gösteriyor; net borcun negatif bakiyesi derinleşti ve borç/özkaynak sektör medyanının aksi işarette bulunuyor. Faaliyet nakit akışı net kârın altında kalarak yatay seyretti, yani kârdaki artışın nakde dönüşen kısmı sınırlı kaldı.
+Hasılat ile net kâr aynı yönde arttı ve net kâr marjının sektör medyanının üzerinde konumlanması, kârın büyük bölümünün faaliyet dışı değerleme kaynaklı olabileceğine işaret eden bir yapıyla birlikte okunuyor; buna karşın özkaynak, net kârdan çok daha büyük bir tutarda büyüdüğü için özkaynak kârlılığı %1,3 seviyesinde kaldı. Aktif toplamındaki artışın özkaynak artışıyla neredeyse birebir eşleşmesi, büyümenin borçlanma yerine özkaynak tarafından karşılandığını gösteriyor; net borcun negatif bakiyesi derinleşti ve net borç/özkaynak sektör medyanının aksi işarette bulunuyor. Faaliyet nakit akışı net kârın altında kalarak yatay seyretti, yani kârdaki artışın nakde dönüşen kısmı sınırlı kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

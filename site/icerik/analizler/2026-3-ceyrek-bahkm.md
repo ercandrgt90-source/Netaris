@@ -1,7 +1,7 @@
 ---
 slug: bahkm-2026-3-ceyrek
 baslik: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve borç/özkaynak oranının –%0,03 (sektör medyanı 0,16) olmasını desteklemiş.…
+ozet: Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,16) olmasını desteklemiş.…
 sirket: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.
 kod: BAHKM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve borç/özkaynak oranının –%0,03 (sektör medyanı 0,16) olmasını desteklemiş. Faaliyet nakit akışı pozitif 0,10 milyar TL'ye (önceki –0,11 milyar TL) dönmüş, ancak yatırım harcamasının %809,3 artması (0,21 milyar TL) bu nakit akışının sınırlı kalmasına yol açmış.
+Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,16) olmasını desteklemiş. Faaliyet nakit akışı pozitif 0,10 milyar TL'ye (önceki –0,11 milyar TL) dönmüş, ancak yatırım harcamasının %809,3 artması (0,21 milyar TL) bu nakit akışının sınırlı kalmasına yol açmış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

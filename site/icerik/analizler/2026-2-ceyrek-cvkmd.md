@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %39,6'lık brüt kâr marjıyla birlikte artması, brüt kârın 1,01 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârda da sırasıyla 0,56 milyar TL, 0,83 milyar TL ve 0,74 milyar TL'ye yükselmesi görülüyor; bu kâr artışları özkaynakların 13,00 milyar TL'ye çıkmasıyla özkaynak kârlılığının %4,9'a ulaşmasını sağladı. Net borçtaki artış (3,72 milyar TL) faaliyet nakit akışının 0,99 milyar TL'ye gerilemesiyle birlikte cari oranı 0,25'e düşürürken, borç/özkaynak oranının %0,29'a (sektör medyanı %0,21) yükselmesi bilanço yapısında daha fazla finansal kaldıraç kullanımını gösteriyor. Yatırım harcamasının 1,03 milyar TL'ye gerilemesi, aktif toplamının 26,89 milyar TL'ye yükselmesiyle paralel bir şekilde varlık büyümesinin finansmanını net borç artışı ve özkaynak artışı üzerinden gerçekleştirdiğini ortaya koyar.
+Hasılatın %39,6'lık brüt kâr marjıyla birlikte artması, brüt kârın 1,01 milyar TL'ye yükselmesine ve bu artışın ardından faaliyet kârı, FAVÖK ve net kârda da sırasıyla 0,56 milyar TL, 0,83 milyar TL ve 0,74 milyar TL'ye yükselmesi görülüyor; bu kâr artışları özkaynakların 13,00 milyar TL'ye çıkmasıyla özkaynak kârlılığının %4,9'a ulaşmasını sağladı. Net borçtaki artış (3,72 milyar TL) faaliyet nakit akışının 0,99 milyar TL'ye gerilemesiyle birlikte cari oranı 0,25'e düşürürken, net borç/özkaynak oranının 0,29'a (sektör medyanı 0,20) yükselmesi bilanço yapısında daha fazla finansal kaldıraç kullanımını gösteriyor. Yatırım harcamasının 1,03 milyar TL'ye gerilemesi, aktif toplamının 26,89 milyar TL'ye yükselmesiyle paralel bir şekilde varlık büyümesinin finansmanını net borç artışı ve özkaynak artışı üzerinden gerçekleştirdiğini ortaya koyar.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

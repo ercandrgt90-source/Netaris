@@ -1,7 +1,7 @@
 ---
 slug: vkgyo-2026-3-ceyrek
 baslik: VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol…
+ozet: Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da net borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol…
 sirket: VAKIF GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: VKGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol açmış. Faaliyet nakit akışı %53,7 azalsa da net kâr marjı %3,9'dan %13,0'a çıkarak sektör medyanıyla eşitlenmiş ve özkaynak kârlılığı %0,1'den %1,0'a yükselerek sektör ortalamasının üzerindedir. Bu artışların bir kısmı, hasılat ve aktif büyümesinin özkaynak ve borç yapısındaki değişimlerle birlikte kârlılık göstergelerinde iyileşmeye yansımasıyla ilişkilendirilebilir.
+Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da net borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol açmış. Faaliyet nakit akışı %53,7 azalsa da net kâr marjı %3,9'dan %13,0'a çıkarak sektör medyanıyla eşitlenmiş ve özkaynak kârlılığı %0,1'den %1,0'a yükselerek sektör ortalamasının üzerindedir. Bu artışların bir kısmı, hasılat ve aktif büyümesinin özkaynak ve borç yapısındaki değişimlerle birlikte kârlılık göstergelerinde iyileşmeye yansımasıyla ilişkilendirilebilir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

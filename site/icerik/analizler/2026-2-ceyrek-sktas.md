@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %46,5 artması brüt kârı %68,7 yükselterek brüt kâr marjını %30,7'ye, sektör medyanının %15,6'sının çok üzerine çıkarmış; aynı zamanda FAVÖK %578,5 artmış ve faaliyet nakit akışı negatiften pozitife dönmüş. Özkaynak %48,9 artarken net borç %21,3 yükselmiş, bu da borç/özkaynak oranının %0,32'ye (sektör medyanı %0,23) çıkmasına ve cari oranın 0,85 (sektör medyanı 1,28) seviyesinde gerilemesine yol açmış. Net kâr hâlâ negatif (%-10,4) ve özkaynak kârlılığı %-2,4 (sektör medyanı %0,1) olduğu için kârlılık göstergeleri, gelir ve kâr artışına rağmen iyileşmemiştir.
+Hasılatın %46,5 artması brüt kârı %68,7 yükselterek brüt kâr marjını %30,7'ye, sektör medyanının %15,6'sının çok üzerine çıkarmış; aynı zamanda FAVÖK %578,5 artmış ve faaliyet nakit akışı negatiften pozitife dönmüş. Özkaynak %48,9 artarken net borç %21,3 yükselmiş, bu da net borç/özkaynak oranının 0,32'ye (sektör medyanı 0,23) çıkmasına ve cari oranın 0,85 (sektör medyanı 1,28) seviyesinde gerilemesine yol açmış. Net kâr hâlâ negatif (%-10,4) ve özkaynak kârlılığı %-2,4 (sektör medyanı %0,1) olduğu için kârlılık göstergeleri, gelir ve kâr artışına rağmen iyileşmemiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

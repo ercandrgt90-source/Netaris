@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki artışın üzerinde bir hızla büyüyen faaliyet kârı ve ona neredeyse eşit seyreden FAVÖK, amortisman benzeri nakit dışı kalemlerin sonuç üzerindeki ağırlığının sınırlı kaldığına işaret ederken, net kârdaki artış faaliyet kârındaki artışın gerisinde kaldı. Bilanço tarafında 124,49 milyar TL'lik aktif toplamı 15,44 milyar TL'lik özkaynak ve 101,62 milyar TL'lik net borçla taşınıyor; buna bağlı olarak borç/özkaynak katsayısı sektör medyanının üzerinde konumlandı, aynı kaldıraç yapısı %69,7'lik net kâr marjının %8,1'lik özkaynak kârlılığına dönüşme biçimini de belirliyor ve her iki oran da medyanın üstünde yer aldı. Faaliyet nakit akışı önceki döneme göre daha küçük bir negatif bakiye verdi, yatırım harcaması ise bu dönemde daha düşük kaldı.
+Hasılattaki artışın üzerinde bir hızla büyüyen faaliyet kârı ve ona neredeyse eşit seyreden FAVÖK, amortisman benzeri nakit dışı kalemlerin sonuç üzerindeki ağırlığının sınırlı kaldığına işaret ederken, net kârdaki artış faaliyet kârındaki artışın gerisinde kaldı. Bilanço tarafında 124,49 milyar TL'lik aktif toplamı 15,44 milyar TL'lik özkaynak ve 101,62 milyar TL'lik net borçla taşınıyor; buna bağlı olarak net borç/özkaynak katsayısı sektör medyanının üzerinde konumlandı, aynı kaldıraç yapısı %69,7'lik net kâr marjının %8,1'lik özkaynak kârlılığına dönüşme biçimini de belirliyor ve her iki oran da medyanın üstünde yer aldı. Faaliyet nakit akışı önceki döneme göre daha küçük bir negatif bakiye verdi, yatırım harcaması ise bu dönemde daha düşük kaldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş. Net borçun -45,43 milyar TL'ye (önceki dönem -10,11 milyar TL) genişlemesi, borç/özkaynak oranının -1,32'ye (önceki dönem -1,54) iyileşmesiyle birlikte, özkaynak artışıyla paralel bir finansal kaldıraç artışını gösteriyor. Faaliyet nakit akışı %21,0 düşmüş olsa da yatırım harcamasındaki %0,5 artış, artan aktif ve özkaynak büyüklüğüne paralel bir sermaye harcamasını yansıtıyor.
+Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş. Net borçun -45,43 milyar TL'ye (önceki dönem -10,11 milyar TL) genişlemesi, net borç/özkaynak oranının -1,32'ye (önceki dönem -1,54) iyileşmesiyle birlikte, özkaynak artışıyla paralel bir finansal kaldıraç artışını gösteriyor. Faaliyet nakit akışı %21,0 düşmüş olsa da yatırım harcamasındaki %0,5 artış, artan aktif ve özkaynak büyüklüğüne paralel bir sermaye harcamasını yansıtıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

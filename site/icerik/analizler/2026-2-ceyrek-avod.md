@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,2 düşmesi brüt kârın %90,7 gerilemesine ve sonuçta faaliyet kârının azalarak negatifleşmesine yol açtı; bu kâr erozyonu FAVÖK'ün düşerek negatif olmasına da yansıdı. Özkaynak ve aktif toplamının sırasıyla %20,4 ve %22,8 artması, net borcun sadece %4,9 yükselmesiyle birlikte cari oranı 1,11'e, borç/özkaynak oranını ise %0,53'e (sektör medyanlarının üzerinde) taşıdı. Faaliyet nakit akışının %1212,2 artması, düşük yatırım harcaması (%43,5 düşüş) ve artan özkaynakların birleşimi, negatif net kâr marjı (%39,0) ve özkaynak kârlılığı (%7,9 negatif) gibi kârlılık göstergelerinin sektörel medyanların çok altında kalmasına rağmen likiditeyi bir nebze destekledi.
+Hasılatın %31,2 düşmesi brüt kârın %90,7 gerilemesine ve sonuçta faaliyet kârının azalarak negatifleşmesine yol açtı; bu kâr erozyonu FAVÖK'ün düşerek negatif olmasına da yansıdı. Özkaynak ve aktif toplamının sırasıyla %20,4 ve %22,8 artması, net borcun sadece %4,9 yükselmesiyle birlikte cari oranı 1,11'e, net borç/özkaynak oranını ise 0,53'e (sektör medyanlarının üzerinde) taşıdı. Faaliyet nakit akışının %1212,2 artması, düşük yatırım harcaması (%43,5 düşüş) ve artan özkaynakların birleşimi, negatif net kâr marjı (%39,0) ve özkaynak kârlılığı (%7,9 negatif) gibi kârlılık göstergelerinin sektörel medyanların çok altında kalmasına rağmen likiditeyi bir nebze destekledi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

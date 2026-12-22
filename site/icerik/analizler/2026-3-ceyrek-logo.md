@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşüşüne rağmen brüt kâr neredeyse sabit kaldığı için brüt kâr marjı %97,1 seviyesinde yüksek seyrediyor; bu durum faaliyet kârı ve FAVÖK'teki %6,1 ve %4,3 artışların temelini oluşturuyor. Net borçun -1,05 milyar TL'ye derinleşmesi cari oranı 0,80'e, borç/özkaynak oranını -%0,21'e çekmiş; bu likidite sıkışması, faaliyet nakit akışının %13,0 azalması ve yatırım harcamasının %21,2 artmasıyla birlikte gerçekleşmiştir.
+Hasılatın hafif düşüşüne rağmen brüt kâr neredeyse sabit kaldığı için brüt kâr marjı %97,1 seviyesinde yüksek seyrediyor; bu durum faaliyet kârı ve FAVÖK'teki %6,1 ve %4,3 artışların temelini oluşturuyor. Net borçun -1,05 milyar TL'ye derinleşmesi cari oranı 0,80'e, net borç/özkaynak oranını -0,21'e çekmiş; bu likidite sıkışması, faaliyet nakit akışının %13,0 azalması ve yatırım harcamasının %21,2 artmasıyla birlikte gerçekleşmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

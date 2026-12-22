@@ -1,7 +1,7 @@
 ---
 slug: netcd-2026-3-ceyrek
 baslik: NETCAD YAZILIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %26,0 artması brüt kârın %29,9 yükselmesine paralel olarak brüt kâr marjının %93,2 seviyesinde sabit kalmasını sağladı; bu yüksek marj, faaliyet kârının %41,9 artarak %0,25 milyar TL'ye, ardından FAVÖK ve net kârın sırasıyla %34,5 ve %105,6 artışlarla %0,27 milyar TL'ye ulaşmasına zemin…
+ozet: Hasılatın %26,0 artması brüt kârın %29,9 yükselmesine paralel olarak brüt kâr marjının %93,2 seviyesinde sabit kalmasını sağladı; bu yüksek marj, faaliyet kârının %41,9 artarak 0,25 milyar TL'ye, ardından FAVÖK ve net kârın sırasıyla %34,5 ve %105,6 artışlarla 0,27 milyar TL'ye ulaşmasına zemin…
 sirket: NETCAD YAZILIM A.Ş.
 kod: NETCD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %26,0 artması brüt kârın %29,9 yükselmesine paralel olarak brüt kâr marjının %93,2 seviyesinde sabit kalmasını sağladı; bu yüksek marj, faaliyet kârının %41,9 artarak %0,25 milyar TL'ye, ardından FAVÖK ve net kârın sırasıyla %34,5 ve %105,6 artışlarla %0,27 milyar TL'ye ulaşmasına zemin oluşturdu. Özkaynakların %76,4 artması aktif toplamının %71,5 yükselmesiyle birlikte cari oranı 9,83'e, borç/özkaynak oranını ise negatif –0,21'e çekerek likiditeyi güçlendirdi ve net borcun –0,84 milyar TL'ye derinleşmesini sağladı. Faaliyet nakit akışının %9,5 artması, yatırım harcamasındaki %1,9 düşüşle birlikte şirketin büyüme harcamalarını finanse ederken nakit akışını destekledi.
+Hasılatın %26,0 artması brüt kârın %29,9 yükselmesine paralel olarak brüt kâr marjının %93,2 seviyesinde sabit kalmasını sağladı; bu yüksek marj, faaliyet kârının %41,9 artarak 0,25 milyar TL'ye, ardından FAVÖK ve net kârın sırasıyla %34,5 ve %105,6 artışlarla 0,27 milyar TL'ye ulaşmasına zemin oluşturdu. Özkaynakların %76,4 artması aktif toplamının %71,5 yükselmesiyle birlikte cari oranı 9,83'e, net borç/özkaynak oranını ise negatif –0,21'e çekerek likiditeyi güçlendirdi ve net borcun –0,84 milyar TL'ye derinleşmesini sağladı. Faaliyet nakit akışının %9,5 artması, yatırım harcamasındaki %1,9 düşüşle birlikte şirketin büyüme harcamalarını finanse ederken nakit akışını destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak %12,3 artarak 0,07 milyar TL'den 0,07 milyar TL'ye yükselirken aktif toplamı %15,1 artışla 0,07 milyar TL'den 0,08 milyar TL'ye çıktı; bu büyüme net borcun –0,06 milyar TL'den –0,07 milyar TL'ye derinleşmesiyle birlikte özkaynak-aktif oranının hafifçe iyileşmesine yol açtı. Cari oran 24,06'dan 18,45'e gerilerken borç/özkaynak oranı –0,93'ten –0,91'e daraldı; likidite sıkışması cari oranda düşüşe, borç-özkaynak dengesinde ise negatif bir borç pozisyonunun hafiflemesine işaret ediyor. Brüt kâr marjı %43,1 ve net kâr marjı %19,9 seviyeleri, önceki dönemlerdeki negatif değerlerden (–%241,6 ve –%459,7) sıçrayarak sektör medyanı %24,2 ve %11,9 özkaynak kârlılığına göre daha düşük ancak pozitif bir konuma geldi.
+Özkaynak %12,3 artarak 0,07 milyar TL'den 0,07 milyar TL'ye yükselirken aktif toplamı %15,1 artışla 0,07 milyar TL'den 0,08 milyar TL'ye çıktı; bu büyüme net borcun –0,06 milyar TL'den –0,07 milyar TL'ye derinleşmesiyle birlikte özkaynak-aktif oranının hafifçe iyileşmesine yol açtı. Cari oran 24,06'dan 18,45'e gerilerken net borç/özkaynak oranı –0,93'ten –0,91'e daraldı; likidite sıkışması cari oranda düşüşe, borç-özkaynak dengesinde ise negatif bir borç pozisyonunun hafiflemesine işaret ediyor. Brüt kâr marjı %43,1 ve net kâr marjı %19,9 seviyeleri, önceki dönemlerdeki negatif değerlerden (–%241,6 ve –%459,7) sıçrayarak sektör medyanı %24,2 ve %11,9 özkaynak kârlılığına göre daha düşük ancak pozitif bir konuma geldi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

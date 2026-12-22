@@ -1,7 +1,7 @@
 ---
 slug: issen-2026-3-ceyrek
 baslik: İŞBİR SENTETİK DOKUMA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak borç/özkaynak oranını %0,54'e (sektör medyanı %0,17) çıkarmış; bu, cari oranı %1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor.…
+ozet: Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak net borç/özkaynak oranını 0,54'e (sektör medyanı 0,17) çıkarmış; bu, cari oranı 1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor.…
 sirket: İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.
 kod: ISSEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak borç/özkaynak oranını %0,54'e (sektör medyanı %0,17) çıkarmış; bu, cari oranı %1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor. Faaliyet nakit akışı -0,67 milyar TL'ye (önceki dönem -0,19 milyar TL) gerilemiş, yatırım harcaması %87,8 artarak 0,34 milyar TL'ye ulaşmış; bu artış, faaliyet kârı %5,3 düşüşle 0,33 milyar TL ve FAVÖK %4,0 düşüşle 0,44 milyar TL seviyelerinde kalmasına rağmen özkaynak kârlılığının -%1,6 (sektör medyanı %0,3) olmasına katkı sağladı.
+Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak net borç/özkaynak oranını 0,54'e (sektör medyanı 0,17) çıkarmış; bu, cari oranı 1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor. Faaliyet nakit akışı -0,67 milyar TL'ye (önceki dönem -0,19 milyar TL) gerilemiş, yatırım harcaması %87,8 artarak 0,34 milyar TL'ye ulaşmış; bu artış, faaliyet kârı %5,3 düşüşle 0,33 milyar TL ve FAVÖK %4,0 düşüşle 0,44 milyar TL seviyelerinde kalmasına rağmen özkaynak kârlılığının -%1,6 (sektör medyanı %0,3) olmasına katkı sağladı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

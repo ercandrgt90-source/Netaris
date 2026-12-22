@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kâr birlikte artarken net kâr, hasılatın büyük bölümüne denk geldi ve net kâr marjı sektör medyanının üzerinde konumlandı; buna karşılık faaliyet nakit akışı net kârın altında kaldı, yani dönem kârının tamamı nakit girişiyle eşleşmedi. Özkaynaktaki artış dönemin net kârından belirgin biçimde büyük gerçekleşti ve aktif toplamındaki genişlemeyle aynı yönde hareket etti; bu genişleme sürerken özkaynak kârlılığı sektör medyanının üzerinde bir sıralamada yer aldı. Net borç da arttı, ancak özkaynağın daha hızlı büyümesi nedeniyle borç/özkaynak oranı 0,16 düzeyinde oluştu ve sektör medyanının üzerinde bir konuma karşılık geldi.
+Hasılat ve net kâr birlikte artarken net kâr, hasılatın büyük bölümüne denk geldi ve net kâr marjı sektör medyanının üzerinde konumlandı; buna karşılık faaliyet nakit akışı net kârın altında kaldı, yani dönem kârının tamamı nakit girişiyle eşleşmedi. Özkaynaktaki artış dönemin net kârından belirgin biçimde büyük gerçekleşti ve aktif toplamındaki genişlemeyle aynı yönde hareket etti; bu genişleme sürerken özkaynak kârlılığı sektör medyanının üzerinde bir sıralamada yer aldı. Net borç da arttı, ancak özkaynağın daha hızlı büyümesi nedeniyle net borç/özkaynak oranı 0,16 düzeyinde oluştu ve sektör medyanının üzerinde bir konuma karşılık geldi.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

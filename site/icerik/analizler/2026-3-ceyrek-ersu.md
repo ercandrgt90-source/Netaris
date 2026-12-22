@@ -1,7 +1,7 @@
 ---
 slug: ersu-2026-3-ceyrek
 baslik: ERSU MEYVE VE GIDA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte borç/özkaynak…
+ozet: Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte net…
 sirket: ERSU MEYVE VE GIDA SANAYİ A.Ş.
 kod: ERSU
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte borç/özkaynak oranının –0,36'ya, sektör ortalaması 0,17'nin altında kalmasına neden oldu. Faaliyet nakit akışının %1717,5 artması, negatif brüt kâr ve faaliyet kârının hâlâ –0,01 milyar TL seviyesinde kalmasına rağmen net kâr marjının %11,4'e yükselmesini ve özkaynak kârlılığının %0,2'ye çıkmasını destekledi. Net kârın önceki –0,02 milyar TL'den 0,00 milyar TL'ye yükselmesi, artan özkaynak ve likidite göstergeleriyle paralel bir gelişme olarak görülüyor.
+Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte net borç/özkaynak oranının –0,36'ya, sektör ortalaması 0,17'nin altında kalmasına neden oldu. Faaliyet nakit akışının %1717,5 artması, negatif brüt kâr ve faaliyet kârının hâlâ –0,01 milyar TL seviyesinde kalmasına rağmen net kâr marjının %11,4'e yükselmesini ve özkaynak kârlılığının %0,2'ye çıkmasını destekledi. Net kârın önceki –0,02 milyar TL'den 0,00 milyar TL'ye yükselmesi, artan özkaynak ve likidite göstergeleriyle paralel bir gelişme olarak görülüyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

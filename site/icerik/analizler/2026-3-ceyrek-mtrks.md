@@ -1,7 +1,7 @@
 ---
 slug: mtrks-2026-3-ceyrek
 baslik: MATRİKS FİNANSAL TEKNOLOJİLER A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,4 düşmesi, brüt kârın %79,2 artmasıyla birlikte brüt kâr marjının %11,7 seviyesinde kalması, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kârın korunmaya çalışıldığını gösterir; bu durum, faaliyet kârının önceki dönemde negatiften %0,03 milyar pozitife ve…
+ozet: Hasılatın %8,4 düşmesi, brüt kârın %79,2 artmasıyla birlikte brüt kâr marjının %11,7 seviyesinde kalması, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kârın korunmaya çalışıldığını gösterir; bu durum, faaliyet kârının önceki dönemde negatiften 0,03 milyar pozitife ve…
 sirket: MATRİKS FİNANSAL TEKNOLOJİLER A.Ş.
 kod: MTRKS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,4 düşmesi, brüt kârın %79,2 artmasıyla birlikte brüt kâr marjının %11,7 seviyesinde kalması, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kârın korunmaya çalışıldığını gösterir; bu durum, faaliyet kârının önceki dönemde negatiften %0,03 milyar pozitife ve FAVÖK'ün %235 artarak %0,04 milyara yükselmesine paralel bir iyileşme olarak ortaya çıkar. Net kârın %31,7 gerilemesi, artan özkaynak (%66,5 artış) ve aktif toplamı (%58,2 artış) ile birlikte özkaynak kârlılığının %4,0 seviyesinde kalmasına rağmen, net kâr marjının %13,0 olması sektör medyanı %7,1'in üzerindedir; bu, özkaynak büyümesinin kâr dağılımını sınırlı tutmasına işaret eder. Cari oranının 1,84 olması ve borç/özkaynakın -%0,14 olması, likidite ve borç yapısının sektör medyanı 2,56 ve -%0,01'in altında kalmasına rağmen, faaliyet nakit akışının %0,15 milyar pozitif olmasıyla desteklenmektedir.
+Hasılatın %8,4 düşmesi, brüt kârın %79,2 artmasıyla birlikte brüt kâr marjının %11,7 seviyesinde kalması, satış hacmindeki azalma karşısında maliyetlerin daha fazla düşürülerek kârın korunmaya çalışıldığını gösterir; bu durum, faaliyet kârının önceki dönemde negatiften 0,03 milyar pozitife ve FAVÖK'ün %235 artarak %0,04 milyara yükselmesine paralel bir iyileşme olarak ortaya çıkar. Net kârın %31,7 gerilemesi, artan özkaynak (%66,5 artış) ve aktif toplamı (%58,2 artış) ile birlikte özkaynak kârlılığının %4,0 seviyesinde kalmasına rağmen, net kâr marjının %13,0 olması sektör medyanı %7,1'in üzerindedir; bu, özkaynak büyümesinin kâr dağılımını sınırlı tutmasına işaret eder. Cari oranının 1,84 olması ve net borç/özkaynakın -0,14 olması, likidite ve borç yapısının sektör medyanı 2,56 ve -0,01'in altında kalmasına rağmen, faaliyet nakit akışının 0,15 milyar pozitif olmasıyla desteklenmektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

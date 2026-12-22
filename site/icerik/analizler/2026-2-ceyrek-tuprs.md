@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılattaki artışa kıyasla brüt kârın daha hızlı büyümesi, marj genişlemesinin faaliyet kârı ve FAVÖK'e taşındığını, net kârın da bu zincirin sonunda hasılattan çok daha yüksek oranda arttığını gösteriyor. Faaliyet nakit akışındaki sıçrama yatırım harcamasındaki sınırlı değişimin çok üzerinde kaldı; buna paralel olarak net borç kalemi daha derin negatife geçerek net nakit pozisyonunun büyüdüğüne, borç/özkaynak oranının da negatif değer almasına işaret etti. Özkaynak ile aktif toplamı birlikte genişlerken, dönem kârının özkaynağa oranı %9,9 düzeyinde oluştu ve cari oran 1,35 ile kısa vadeli varlıkların yükümlülükleri aşan konumunu korudu.
+Hasılattaki artışa kıyasla brüt kârın daha hızlı büyümesi, marj genişlemesinin faaliyet kârı ve FAVÖK'e taşındığını, net kârın da bu zincirin sonunda hasılattan çok daha yüksek oranda arttığını gösteriyor. Faaliyet nakit akışındaki sıçrama yatırım harcamasındaki sınırlı değişimin çok üzerinde kaldı; buna paralel olarak net borç kalemi daha derin negatife geçerek net nakit pozisyonunun büyüdüğüne, net borç/özkaynak oranının da negatif değer almasına işaret etti. Özkaynak ile aktif toplamı birlikte genişlerken, dönem kârının özkaynağa oranı %9,9 düzeyinde oluştu ve cari oran 1,35 ile kısa vadeli varlıkların yükümlülükleri aşan konumunu korudu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

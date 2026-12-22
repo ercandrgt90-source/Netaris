@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı. Aktif toplamının %42,6 artışı net borcun %319,2 yükselmesiyle birlikte cari oranı 1,15'e, borç/özkaynak oranını ise sektör medyanının %0,22'sine yakın 0,24 seviyesine taşıdı.
+FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı. Aktif toplamının %42,6 artışı net borcun %319,2 yükselmesiyle birlikte cari oranı 1,15'e, net borç/özkaynak oranını ise sektör medyanının 0,22'sine yakın 0,24 seviyesine taşıdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

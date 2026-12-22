@@ -1,7 +1,7 @@
 ---
 slug: vrgyo-2026-3-ceyrek
 baslik: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum…
+ozet: Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum, net…
 sirket: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: VRGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum, borç/özkaynak oranının sektör medyanının %0,04'ünden çok daha yüksek %0,26'ya çıkmasıyla da ilişkilidir.
+Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum, net borç/özkaynak oranının sektör medyanının 0,04'ünden çok daha yüksek 0,26'ya çıkmasıyla da ilişkilidir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

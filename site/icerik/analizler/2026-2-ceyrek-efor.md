@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken brüt kâr ve brüt kâr marjı aynı seviyede kalmış, bu da ek satışların kâr marjını koruyamadığını gösteriyor; brüt kârdaki düşüş (1,25 → 1,17 milyar TL) net kâr marjının negatif (%-2,3) olmasına yol açtı. Faaliyet ve FAVÖK kârları da brüt kâr düşüşüne paralel olarak azaldı (0,81 → 0,70 milyar TL ve 0,91 → 0,79 milyar TL) ve faaliyet nakit akışı önceki dönemde pozitifken şimdi negatif (-2,32 milyar TL) hâle geldi. Özkaynak artışı (4,58 → 5,38 milyar TL) net borcun azalması (5,04 → 2,80 milyar TL) ile birlikte borç/özkaynak oranı yükselmiş (0,25 → 0,52) ve cari oran da sektör medyanının altında (1,16 < 1,36) kalmıştır.
+Hasılat artarken brüt kâr ve brüt kâr marjı aynı seviyede kalmış, bu da ek satışların kâr marjını koruyamadığını gösteriyor; brüt kârdaki düşüş (1,25 → 1,17 milyar TL) net kâr marjının negatif (%-2,3) olmasına yol açtı. Faaliyet ve FAVÖK kârları da brüt kâr düşüşüne paralel olarak azaldı (0,81 → 0,70 milyar TL ve 0,91 → 0,79 milyar TL) ve faaliyet nakit akışı önceki dönemde pozitifken şimdi negatif (-2,32 milyar TL) hâle geldi. Özkaynak artışı (4,58 → 5,38 milyar TL) net borcun azalması (5,04 → 2,80 milyar TL) ile birlikte net borç/özkaynak oranı yükselmiş (0,25 → 0,52) ve cari oran da sektör medyanının altında (1,16 < 1,36) kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

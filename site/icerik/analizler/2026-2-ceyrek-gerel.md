@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,0 brüt kâr marjı ile birlikte %22,0'lık bir oranla artması, brüt kârın negatiften pozitif 0,41 milyar TL'ye yükselmesine paralel olarak gerçekleşirken, faaliyet ve net kârların da negatiften sırasıyla 0,10 milyar TL ve 0,02 milyar TL'ye geçmesi, kârlılık göstergelerinin (net kâr marjı –%3,5, özkaynak kârlılığı –%0,7) sektör medyanlarının altında kalmasına rağmen özkaynakların 4,11 milyar TL'ye (önceki 0,62 milyar TL) ve aktif toplamının 7,39 milyar TL'ye (önceki 3,42 milyar TL) yükselmesiyle bilanço büyüklüğünün genişlediğini gösterir; bu büyüme, net borcun 2,04 milyar TL'ye (önceki 0,99 milyar TL) artmasıyla birlikte borç/özkaynak oranının %0,50'ye (sektör medyanı %0,16) yükselmesine ve cari oranın 1,75 (sektör medyanı 1,32) seviyesinde kalmasına yol açmıştır.
+Hasılatın %22,0 brüt kâr marjı ile birlikte %22,0'lık bir oranla artması, brüt kârın negatiften pozitif 0,41 milyar TL'ye yükselmesine paralel olarak gerçekleşirken, faaliyet ve net kârların da negatiften sırasıyla 0,10 milyar TL ve 0,02 milyar TL'ye geçmesi, kârlılık göstergelerinin (net kâr marjı –%3,5, özkaynak kârlılığı –%0,7) sektör medyanlarının altında kalmasına rağmen özkaynakların 4,11 milyar TL'ye (önceki 0,62 milyar TL) ve aktif toplamının 7,39 milyar TL'ye (önceki 3,42 milyar TL) yükselmesiyle bilanço büyüklüğünün genişlediğini gösterir; bu büyüme, net borcun 2,04 milyar TL'ye (önceki 0,99 milyar TL) artmasıyla birlikte net borç/özkaynak oranının 0,50'ye (sektör medyanı 0,17) yükselmesine ve cari oranın 1,75 (sektör medyanı 1,32) seviyesinde kalmasına yol açmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

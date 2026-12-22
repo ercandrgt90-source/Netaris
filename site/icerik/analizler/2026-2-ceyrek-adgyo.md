@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat gerilerken brüt kâr yükseldi; bu ayrışma brüt kâr marjını sektör medyanının üzerine taşıdı, faaliyet kârı ise önceki dönemle aynı seviyede kaldı ve FAVÖK sınırlı bir artış gösterdi. Faaliyet tarafındaki bu tabloya karşın net kâr artıdan eksiye döndü; dolayısıyla farkın kaynağı faaliyet dışı kalemlerde yoğunlaştı ve net kâr marjı ile özkaynak kârlılığı sektör medyanının altında konumlandı. Özkaynak ve aktif toplamı iki katına yakın büyürken net borç negatif kalmakla birlikte mutlak büyüklüğü azaldı, faaliyet nakit akışı düştü ve dönemin yatırım harcamasına yakın bir seviyeye indi; cari oran sektör medyanının, borç/özkaynak ise medyanın diğer yönünde yer aldı.
+Hasılat gerilerken brüt kâr yükseldi; bu ayrışma brüt kâr marjını sektör medyanının üzerine taşıdı, faaliyet kârı ise önceki dönemle aynı seviyede kaldı ve FAVÖK sınırlı bir artış gösterdi. Faaliyet tarafındaki bu tabloya karşın net kâr artıdan eksiye döndü; dolayısıyla farkın kaynağı faaliyet dışı kalemlerde yoğunlaştı ve net kâr marjı ile özkaynak kârlılığı sektör medyanının altında konumlandı. Özkaynak ve aktif toplamı iki katına yakın büyürken net borç negatif kalmakla birlikte mutlak büyüklüğü azaldı, faaliyet nakit akışı düştü ve dönemin yatırım harcamasına yakın bir seviyeye indi; cari oran sektör medyanının, net borç/özkaynak ise medyanın diğer yönünde yer aldı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: cment-2026-3-ceyrek
 baslik: ÇİMENTAŞ İZMİR ÇİMENTO FABRİKASI T.A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %6,4 düşmesi brüt kârın %3,1 azalmasına yol açarken, brüt kâr marjının %27,1 seviyesinde sektör medyanının %16,1 üzerindeki konumu, kârların daha hızlı erimesine rağmen kârlılık oranının hâlâ pozitif kalmasını sağladı; bu durum net kârın %72,3 düşerek %0,19 milyar olmasına ve net kâr…
+ozet: Hasılatın %6,4 düşmesi brüt kârın %3,1 azalmasına yol açarken, brüt kâr marjının %27,1 seviyesinde sektör medyanının %16,1 üzerindeki konumu, kârların daha hızlı erimesine rağmen kârlılık oranının hâlâ pozitif kalmasını sağladı; bu durum net kârın %72,3 düşerek 0,19 milyar olmasına ve net kâr…
 sirket: ÇİMENTAŞ İZMİR ÇİMENTO FABRİKASI T.A.Ş.
 kod: CMENT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %6,4 düşmesi brüt kârın %3,1 azalmasına yol açarken, brüt kâr marjının %27,1 seviyesinde sektör medyanının %16,1 üzerindeki konumu, kârların daha hızlı erimesine rağmen kârlılık oranının hâlâ pozitif kalmasını sağladı; bu durum net kârın %72,3 düşerek %0,19 milyar olmasına ve net kâr marjının %3,5 ile sektör medyanının %1,3 üzerindeki seviyesine yansımıştır. Özkaynakların %26,8 artması ve aktif toplamının %28,7 yükselmesi, cari oranın 2,12'ye (sektör medyanı 1,48) ve borç/özkaynak oranının -%0,01'e (sektör medyanı 0,16) gerilemesinin temelini oluşturdu; bu da likidite pozisyonunun güçlenmesine işaret eder. Faaliyet nakit akışının -0,54 milyar TL'ye (önceki dönem +0,88 milyar TL) dönüşmesi, artan yatırım harcaması (%5,4 artış) ve azalan net borç (-0,30 milyar TL) ile birlikte, operasyonel nakit üretiminin gerilemesi ve sermaye harcamalarının artması arasındaki dengesizliği gösterir.
+Hasılatın %6,4 düşmesi brüt kârın %3,1 azalmasına yol açarken, brüt kâr marjının %27,1 seviyesinde sektör medyanının %16,1 üzerindeki konumu, kârların daha hızlı erimesine rağmen kârlılık oranının hâlâ pozitif kalmasını sağladı; bu durum net kârın %72,3 düşerek 0,19 milyar olmasına ve net kâr marjının %3,5 ile sektör medyanının %1,3 üzerindeki seviyesine yansımıştır. Özkaynakların %26,8 artması ve aktif toplamının %28,7 yükselmesi, cari oranın 2,12'ye (sektör medyanı 1,48) ve net borç/özkaynak oranının -0,01'e (sektör medyanı 0,16) gerilemesinin temelini oluşturdu; bu da likidite pozisyonunun güçlenmesine işaret eder. Faaliyet nakit akışının -0,54 milyar TL'ye (önceki dönem +0,88 milyar TL) dönüşmesi, artan yatırım harcaması (%5,4 artış) ve azalan net borç (-0,30 milyar TL) ile birlikte, operasyonel nakit üretiminin gerilemesi ve sermaye harcamalarının artması arasındaki dengesizliği gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

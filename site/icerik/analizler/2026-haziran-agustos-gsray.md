@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,5 düşmesi brüt kârın %70,5 gerilemesine eşlik ederken, brüt kâr marjının %1,8 seviyesinde kalması sektördeki negatif %4,1 medyanından daha iyi bir oran sunar; bu durum, düşük kârlılık marjına rağmen faaliyet kârının -0,86 milyar TL'den -0,91 milyar TL'ye hafif iyileşmesine yansımıştır. Net kârın %87,7 artması özkaynak kârlılığını %0,6'dan %0,6'ya tutmuş ve özkaynakların %36,7 artışı (17,96 milyar TL) aktif toplamının %40,8 artışı (52,78 milyar TL) ile paralel seyretmiştir; aynı zamanda borç/özkaynak oranı %0,28 ile sektör medyanı %0,33'ün altında kalırken, cari oran 0,36'da sabit kalmıştır. Net borçtaki %148,6 artış (5,07 milyar TL) faaliyet nakit akışının -6,63 milyar TL'den -1,70 milyar TL'ye iyileşmesi ve yatırım harcamasının %36,3 düşmesi (0,04 milyar TL) ile birlikte, likidite baskısının hafiflediğini gösterir.
+Hasılatın %7,5 düşmesi brüt kârın %70,5 gerilemesine eşlik ederken, brüt kâr marjının %1,8 seviyesinde kalması sektördeki negatif %4,1 medyanından daha iyi bir oran sunar; bu durum, düşük kârlılık marjına rağmen faaliyet kârının -0,86 milyar TL'den -0,91 milyar TL'ye hafif iyileşmesine yansımıştır. Net kârın %87,7 artması özkaynak kârlılığını %0,6'dan %0,6'ya tutmuş ve özkaynakların %36,7 artışı (17,96 milyar TL) aktif toplamının %40,8 artışı (52,78 milyar TL) ile paralel seyretmiştir; aynı zamanda net borç/özkaynak oranı 0,28 ile sektör medyanı 0,33'ün altında kalırken, cari oran 0,36'da sabit kalmıştır. Net borçtaki %148,6 artış (5,07 milyar TL) faaliyet nakit akışının -6,63 milyar TL'den -1,70 milyar TL'ye iyileşmesi ve yatırım harcamasının %36,3 düşmesi (0,04 milyar TL) ile birlikte, likidite baskısının hafiflediğini gösterir.
 
 ## 2026 haziran–ağustos — bir yıl öncesine göre
 

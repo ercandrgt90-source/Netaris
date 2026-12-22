@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %12,1 düşmesi brüt kârın negatif %1,0'a gerilemesine ve net kâr marjının %15,8 negatif seviyeye inmesine yol açtı; aynı zamanda faaliyet nakit akışının %86,3 azalması, kârların azalmasıyla paralel bir likidite gerilemesi olarak görüldü. Aktif toplamının %24,6 artması net borcun %69,9 yükselmesiyle birleşerek borç/özkaynak oranının %0,97'ye, cari oranın ise 0,99'a gerilemesine neden oldu; bu durum varlık büyümesinin finansmanını daha çok borçla karşılandığını gösteriyor. Özkaynak kârlılığının %1,7 negatif olması, özkaynakların %1,7 küçülmesi ve brüt kâr marjının sektör medyanının %16,9'unun çok altında kalması, şirketin kârlılık ve sermaye verimliliğinin sektörel ortalamanın gerisinde kaldığını ortaya koyuyor.
+Hasılatın %12,1 düşmesi brüt kârın negatif %1,0'a gerilemesine ve net kâr marjının %15,8 negatif seviyeye inmesine yol açtı; aynı zamanda faaliyet nakit akışının %86,3 azalması, kârların azalmasıyla paralel bir likidite gerilemesi olarak görüldü. Aktif toplamının %24,6 artması net borcun %69,9 yükselmesiyle birleşerek net borç/özkaynak oranının 0,97'ye, cari oranın ise 0,99'a gerilemesine neden oldu; bu durum varlık büyümesinin finansmanını daha çok borçla karşılandığını gösteriyor. Özkaynak kârlılığının %1,7 negatif olması, özkaynakların %1,7 küçülmesi ve brüt kâr marjının sektör medyanının %16,9'unun çok altında kalması, şirketin kârlılık ve sermaye verimliliğinin sektörel ortalamanın gerisinde kaldığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

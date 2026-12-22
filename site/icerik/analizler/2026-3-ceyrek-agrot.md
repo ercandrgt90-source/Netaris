@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet ve FAVÖK kayıplarının artması, net kârın -%9,6'dan -%1,1'e (sektör medyanı) yaklaşmasıyla birlikte faaliyet nakit akışının pozitif 0,15 milyar TL'ye çıkması, zararların bir kısmının nakit akışıyla telafi edildiğini ortaya koyuyor. Özkaynak ve aktif toplamının %18,0 ve %13,4 artması, cari oranının 2,47'ye (sektör medyanı 1,40) yükselmesi ve borç/özkaynak oranının 0,00 (sektör medyanı 0,15) olması, bilanço yapısının likiditeyi güçlendirdiğini ve finansal riskin azaldığını işaret ediyor.
+Faaliyet ve FAVÖK kayıplarının artması, net kârın -%9,6'dan -%1,1'e (sektör medyanı) yaklaşmasıyla birlikte faaliyet nakit akışının pozitif 0,15 milyar TL'ye çıkması, zararların bir kısmının nakit akışıyla telafi edildiğini ortaya koyuyor. Özkaynak ve aktif toplamının %18,0 ve %13,4 artması, cari oranının 2,47'ye (sektör medyanı 1,40) yükselmesi ve net borç/özkaynak oranının 0,00 (sektör medyanı 0,15) olması, bilanço yapısının likiditeyi güçlendirdiğini ve finansal riskin azaldığını işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

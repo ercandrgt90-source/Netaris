@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %28,2 artarken net kâr %8,2 azaldı; bu durum faaliyet nakit akışının %78,6 düşmesi ve yatırım harcamasının %38,0 azalmasıyla paralel bir likidite sıkışması oluşturdu. Özkaynak %44,8 yükselmesine rağmen net borç negatif kalmaya devam etti ve borç/özkaynak oranı sektör medyanının altında (%-0,06 vs %0,12) seyrediyor. Aktif toplamı %37,8 artış gösterse de cari oran %0,54 ile sektör medyanının (%0,90) altında kalması, kısa vadeli likidite dengesinin hâlâ zayıf olduğunu gösteriyor.
+Hasılat %28,2 artarken net kâr %8,2 azaldı; bu durum faaliyet nakit akışının %78,6 düşmesi ve yatırım harcamasının %38,0 azalmasıyla paralel bir likidite sıkışması oluşturdu. Özkaynak %44,8 yükselmesine rağmen net borç negatif kalmaya devam etti ve net borç/özkaynak oranı sektör medyanının altında (-0,06 vs 0,12) seyrediyor. Aktif toplamı %37,8 artış gösterse de cari oran 0,54 ile sektör medyanının (0,90) altında kalması, kısa vadeli likidite dengesinin hâlâ zayıf olduğunu gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,0 düşmesi, brüt kârın %20,2 artmasıyla birlikte brüt kâr marjı %11,3 seviyesinde sabit kalırken, faaliyet kârı ve net kârda sırasıyla %183,8 ve %38,8 artışlar görülmüş; bu kâr artışları özkaynak kârlılığının %1,3'e yükselmesine ve özkaynakların %19,4 artarak 5,18 milyar TL'ye ulaşmasına paralel ilerlemiştir. Aktif toplamının %32,1 artması net borcun %29,3 azalmasıyla birleşerek borç/özkaynak oranının %0,02'ye, cari oranın ise %1,39'a gerilemesi, likidite ve finansal yapıdaki iyileşmeyi yansıtmaktadır. Yatırım harcamasının %45,2 düşmesi, faaliyet nakit akışının -0,02 milyar TL'ye iyileşmesiyle birlikte, kâr marjları sektör medyanlarının üzerindedir; bu da kârlılık artışının sermaye harcamalarındaki azalma ve borçlardaki azalma ile desteklendiğini gösterir.
+Hasılatın %2,0 düşmesi, brüt kârın %20,2 artmasıyla birlikte brüt kâr marjı %11,3 seviyesinde sabit kalırken, faaliyet kârı ve net kârda sırasıyla %183,8 ve %38,8 artışlar görülmüş; bu kâr artışları özkaynak kârlılığının %1,3'e yükselmesine ve özkaynakların %19,4 artarak 5,18 milyar TL'ye ulaşmasına paralel ilerlemiştir. Aktif toplamının %32,1 artması net borcun %29,3 azalmasıyla birleşerek net borç/özkaynak oranının 0,02'ye, cari oranın ise 1,39'a gerilemesi, likidite ve finansal yapıdaki iyileşmeyi yansıtmaktadır. Yatırım harcamasının %45,2 düşmesi, faaliyet nakit akışının -0,02 milyar TL'ye iyileşmesiyle birlikte, kâr marjları sektör medyanlarının üzerindedir; bu da kârlılık artışının sermaye harcamalarındaki azalma ve borçlardaki azalma ile desteklendiğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

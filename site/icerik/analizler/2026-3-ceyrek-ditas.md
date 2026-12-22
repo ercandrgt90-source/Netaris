@@ -1,7 +1,7 @@
 ---
 slug: ditas-2026-3-ceyrek
 baslik: DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,9 düşmesi brüt kârın negatif –%1,0'a kaymasına ve ardından FAVÖK ile net kârın sırasıyla –%0,04 milyar ve –%0,18 milyar seviyelerine gerilemesine yol açtı; bu kâr kaybı özkaynak kârlılığının –%15,0'a düşmesinde etkili oldu.…
+ozet: Hasılatın %19,9 düşmesi brüt kârın negatif –%1,0'a kaymasına ve ardından FAVÖK ile net kârın sırasıyla –0,04 milyar ve –0,18 milyar seviyelerine gerilemesine yol açtı; bu kâr kaybı özkaynak kârlılığının –%15,0'a düşmesinde etkili oldu.…
 sirket: DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş.
 kod: DITAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,9 düşmesi brüt kârın negatif –%1,0'a kaymasına ve ardından FAVÖK ile net kârın sırasıyla –%0,04 milyar ve –%0,18 milyar seviyelerine gerilemesine yol açtı; bu kâr kaybı özkaynak kârlılığının –%15,0'a düşmesinde etkili oldu. Özkaynakların %23,4 artması ve aktif toplamının %17,6 yükselmesi net borcun %53,9 azalmasıyla birlikte borç/özkaynak oranının %0,27'ye (sektör medyanı %0,22) yükselmesine, fakat cari oranın 0,53 (sektör medyanı 1,35) seviyesinde gerilemesine neden oldu. Faaliyet nakit akışı sabit kalırken yatırım harcamasının %57,6 artması varlık büyümesinin bir kısmını finanse ederken likidite baskısını artırdı.
+Hasılatın %19,9 düşmesi brüt kârın negatif –%1,0'a kaymasına ve ardından FAVÖK ile net kârın sırasıyla –0,04 milyar ve –0,18 milyar seviyelerine gerilemesine yol açtı; bu kâr kaybı özkaynak kârlılığının –%15,0'a düşmesinde etkili oldu. Özkaynakların %23,4 artması ve aktif toplamının %17,6 yükselmesi net borcun %53,9 azalmasıyla birlikte net borç/özkaynak oranının 0,27'ye (sektör medyanı 0,22) yükselmesine, fakat cari oranın 0,53 (sektör medyanı 1,35) seviyesinde gerilemesine neden oldu. Faaliyet nakit akışı sabit kalırken yatırım harcamasının %57,6 artması varlık büyümesinin bir kısmını finanse ederken likidite baskısını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

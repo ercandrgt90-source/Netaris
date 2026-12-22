@@ -1,7 +1,7 @@
 ---
 slug: conse-2026-3-ceyrek
 baslik: CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %950,7 artmasıyla birlikte aktif toplamı da %40,9 yükselirken, net borç %147,4 artarak cari oranı %1,80'den 0,51'e düşürmüş; bu durum, likiditeyi azaltırken varlık büyümesinin borçlanma yoluyla finanse edildiğini gösteriyor.…
+ozet: Hasılatın %950,7 artmasıyla birlikte aktif toplamı da %40,9 yükselirken, net borç %147,4 artarak cari oranı 1,80'den 0,51'e düşürmüş; bu durum, likiditeyi azaltırken varlık büyümesinin borçlanma yoluyla finanse edildiğini gösteriyor.…
 sirket: CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.
 kod: CONSE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %950,7 artmasıyla birlikte aktif toplamı da %40,9 yükselirken, net borç %147,4 artarak cari oranı %1,80'den 0,51'e düşürmüş; bu durum, likiditeyi azaltırken varlık büyümesinin borçlanma yoluyla finanse edildiğini gösteriyor. Net kâr %81,6 artmış olsa da, faaliyet nakit akışı %30,4 azaldığı için yatırım harcamasındaki %541,3 artışın büyük bir kısmı dış finansmandan sağlanmış gibi durmaktadır. Net kâr marjı %10,1'den %1,7'ye gerilerken özkaynak kârlılığı %2,5'ten %2,9'a yükselmiş, bu da kârın özkaynak bazında daha verimli kullanılmasına rağmen kârın satışlara oranının sektörel medyanın (%2,1) altında kaldığını ortaya koymaktadır.
+Hasılatın %950,7 artmasıyla birlikte aktif toplamı da %40,9 yükselirken, net borç %147,4 artarak cari oranı 1,80'den 0,51'e düşürmüş; bu durum, likiditeyi azaltırken varlık büyümesinin borçlanma yoluyla finanse edildiğini gösteriyor. Net kâr %81,6 artmış olsa da, faaliyet nakit akışı %30,4 azaldığı için yatırım harcamasındaki %541,3 artışın büyük bir kısmı dış finansmandan sağlanmış gibi durmaktadır. Net kâr marjı %10,1'den %1,7'ye gerilerken özkaynak kârlılığı %2,5'ten %2,9'a yükselmiş, bu da kârın özkaynak bazında daha verimli kullanılmasına rağmen kârın satışlara oranının sektörel medyanın (%2,1) altında kaldığını ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

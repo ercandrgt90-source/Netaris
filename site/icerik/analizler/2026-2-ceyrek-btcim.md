@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,4 düşmesi, brüt kârın %198,6 artmasıyla birlikte brüt kâr marjı %25,1'e yükselmiş; bu durum, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor. Brüt kâr ve FAVÖKteki büyük artışlar, faaliyet kârının negatiften pozitif 0,30 milyar TL'ye geçmesine ve net kârın -1,03 milyar TL'den -0,06 milyar TL'ye daralmasına yol açmış; aynı zamanda özkaynak kârlılığı -%0,2'ye gerilemiş. Aktif toplamının %26,3 artması özkaynakların %22,6 yükselmesiyle paralel seyretmiş, net borç ise sadece %4 artarak cari oranı 0,94 ve borç/özkaynak oranını sektör medyanı 0,19'da tutmuş.
+Hasılatın %16,4 düşmesi, brüt kârın %198,6 artmasıyla birlikte brüt kâr marjı %25,1'e yükselmiş; bu durum, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor. Brüt kâr ve FAVÖKteki büyük artışlar, faaliyet kârının negatiften pozitif 0,30 milyar TL'ye geçmesine ve net kârın -1,03 milyar TL'den -0,06 milyar TL'ye daralmasına yol açmış; aynı zamanda özkaynak kârlılığı -%0,2'ye gerilemiş. Aktif toplamının %26,3 artması özkaynakların %22,6 yükselmesiyle paralel seyretmiş, net borç ise sadece %4 artarak cari oranı 0,94 ve net borç/özkaynak oranını sektör medyanı 0,19'da tutmuş.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

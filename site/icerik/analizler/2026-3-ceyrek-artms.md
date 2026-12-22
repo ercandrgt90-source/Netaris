@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %61,3 artarken brüt kâr %1,3 azaldığı için brüt kâr marjı %17,5 seviyesinde sabit kaldı; bu durum artan satışların maliyet artışıyla dengelendiğini gösteriyor. Özkaynak %23,7 yükselmiş, aktif toplamı %42,0 artmış ve cari oran %3,45'e çıkmış; bu artışlar net borcun %186,2 artışıyla birlikte likiditeyi güçlendirmiş ancak borç/özkaynak oranı %0,17'ye yükselerek sektör medyanının %0,05'inden daha yüksek bir finansal kaldıraç oluştuğunu ortaya koyuyor. Net kâr %47,1 düşmüş olmasına rağmen net kâr marjı %4,0 sektör medyanı %3,4'ün üzerinde kalmış; bu da kârın azaldığı dönemde bile satışların kârlılığa olumlu katkı sağladığını gösteriyor.
+Hasılat %61,3 artarken brüt kâr %1,3 azaldığı için brüt kâr marjı %17,5 seviyesinde sabit kaldı; bu durum artan satışların maliyet artışıyla dengelendiğini gösteriyor. Özkaynak %23,7 yükselmiş, aktif toplamı %42,0 artmış ve cari oran 3,45'e çıkmış; bu artışlar net borcun %186,2 artışıyla birlikte likiditeyi güçlendirmiş ancak net borç/özkaynak oranı 0,17'ye yükselerek sektör medyanının 0,05'inden daha yüksek bir finansal kaldıraç oluştuğunu ortaya koyuyor. Net kâr %47,1 düşmüş olmasına rağmen net kâr marjı %4,0 sektör medyanı %3,4'ün üzerinde kalmış; bu da kârın azaldığı dönemde bile satışların kârlılığa olumlu katkı sağladığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat artarken net zarar daralmış, ancak faaliyet nakit akışının pozitif kalıp büyümesi net kârın negatif kalmasıyla aynı dönemde gerçekleşti; yani nakit üretimi ile kâr/zarar kalemi aynı yönde hareket etmedi. Aktif toplamındaki artış özkaynaktaki artıştan daha büyük oldu, dolayısıyla bilançonun yükümlülük tarafı da genişledi; buna karşın net borç negatif bölgede kalarak biraz daha derinleşti ve borç/özkaynak oranını sektör medyanının altında, eksi tarafta tuttu. Zarar kaynaklı olarak net kâr marjı ve özkaynak kârlılığı sektör medyanlarının altında, negatif tarafta konumlandı.
+Hasılat artarken net zarar daralmış, ancak faaliyet nakit akışının pozitif kalıp büyümesi net kârın negatif kalmasıyla aynı dönemde gerçekleşti; yani nakit üretimi ile kâr/zarar kalemi aynı yönde hareket etmedi. Aktif toplamındaki artış özkaynaktaki artıştan daha büyük oldu, dolayısıyla bilançonun yükümlülük tarafı da genişledi; buna karşın net borç negatif bölgede kalarak biraz daha derinleşti ve net borç/özkaynak oranını sektör medyanının altında, eksi tarafta tuttu. Zarar kaynaklı olarak net kâr marjı ve özkaynak kârlılığı sektör medyanlarının altında, negatif tarafta konumlandı.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

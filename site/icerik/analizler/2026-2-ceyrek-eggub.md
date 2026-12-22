@@ -1,7 +1,7 @@
 ---
 slug: eggub-2026-2-ceyrek
 baslik: EGE GÜBRE SANAYİİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın yükselmesiyle brüt kâr, faaliyet kârı, FAVÖK ve net kâr da artış göstererek brüt kâr marjı %53,4 ve net kâr marjı %18,2 seviyelerine ulaşmış; bu kâr artışı özkaynakların %10,20 milyar'dan %7,26 milyara yükselmesiyle özkaynak kârlılığının %2,1'e çıkmasına paralel ilerlemiş.…
+ozet: Hasılatın yükselmesiyle brüt kâr, faaliyet kârı, FAVÖK ve net kâr da artış göstererek brüt kâr marjı %53,4 ve net kâr marjı %18,2 seviyelerine ulaşmış; bu kâr artışı özkaynakların 10,20 milyar'dan %7,26 milyara yükselmesiyle özkaynak kârlılığının %2,1'e çıkmasına paralel ilerlemiş.…
 sirket: EGE GÜBRE SANAYİİ A.Ş.
 kod: EGGUB
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın yükselmesiyle brüt kâr, faaliyet kârı, FAVÖK ve net kâr da artış göstererek brüt kâr marjı %53,4 ve net kâr marjı %18,2 seviyelerine ulaşmış; bu kâr artışı özkaynakların %10,20 milyar'dan %7,26 milyara yükselmesiyle özkaynak kârlılığının %2,1'e çıkmasına paralel ilerlemiş. Aktif toplamının %12,68 milyara çıkması ve net borcun –%0,33 milyara gerilemesi, cari oranı 1,75 ve borç/özkaynak oranını –%0,03'e indirerek likidite ve finansal yapıdaki iyileşmeyi yansıtmaktadır. Yatırım harcamasının %0,51 milyara düşmesi, faaliyet nakit akışının aynı seviyede (1,14 milyar) kalmasıyla birlikte, kârların büyümesinin büyük ölçüde operasyonel verimlilikten kaynaklandığını gösteriyor.
+Hasılatın yükselmesiyle brüt kâr, faaliyet kârı, FAVÖK ve net kâr da artış göstererek brüt kâr marjı %53,4 ve net kâr marjı %18,2 seviyelerine ulaşmış; bu kâr artışı özkaynakların 10,20 milyar'dan %7,26 milyara yükselmesiyle özkaynak kârlılığının %2,1'e çıkmasına paralel ilerlemiş. Aktif toplamının %12,68 milyara çıkması ve net borcun –%0,33 milyara gerilemesi, cari oranı 1,75 ve net borç/özkaynak oranını -0,03'e indirerek likidite ve finansal yapıdaki iyileşmeyi yansıtmaktadır. Yatırım harcamasının %0,51 milyara düşmesi, faaliyet nakit akışının aynı seviyede (1,14 milyar) kalmasıyla birlikte, kârların büyümesinin büyük ölçüde operasyonel verimlilikten kaynaklandığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

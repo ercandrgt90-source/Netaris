@@ -1,7 +1,7 @@
 ---
 slug: ayen-2026-2-ceyrek
 baslik: AYEN ENERJİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum…
+ozet: Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum net…
 sirket: AYEN ENERJİ A.Ş.
 kod: AYEN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum borç/özkaynak oranının %0,33'a yükselmesine ve cari oranın %0,74'e gerilemesine neden olmuş. Faaliyet nakit akışı %42,1 azalmış, ancak yatırım harcaması %12.120,8 artmış; nakit çıkışı artarken özkaynak kârlılığı %0,5 ile sektör medyanının %1,0 altında kalmıştır.
+Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum net borç/özkaynak oranının 0,33'e yükselmesine ve cari oranın 0,74'e gerilemesine neden olmuş. Faaliyet nakit akışı %42,1 azalmış, ancak yatırım harcaması %12.120,8 artmış; nakit çıkışı artarken özkaynak kârlılığı %0,5 ile sektör medyanının %1,0 altında kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,4 düşmesi brüt kârın %29,8 azalmasına yol açmış; brüt kâr marjının %35,0 olması ise azalan satış hacmiyle birlikte kârın daha hızlı erimesine işaret ediyor. Brüt kâr ve faaliyet kârındaki düşüş net kârın -%20,3'ten daha da kötüleşerek -0,17 milyar TL'ye derinleşmesine, özkaynak kârlılığının -%13,5'e gerilemesine neden olurken, özkaynakların %11,3 azalması bilanço büyüklüğündeki %30,2 artış ve net borcun %55,8 yükselmesiyle birlikte borç/özkaynak oranının 2,49'a çıkmasına yol açtı. Artan aktif toplamı ve borç, cari oranı 0,92'ye düşürerek likiditeyi zayıflatırken, faaliyet nakit akışının hafif iyileşmesi (-0,29 milyar TL) yatırım harcamasındaki %67 azalma ile sınırlı kalmıştır.
+Hasılatın %19,4 düşmesi brüt kârın %29,8 azalmasına yol açmış; brüt kâr marjının %35,0 olması ise azalan satış hacmiyle birlikte kârın daha hızlı erimesine işaret ediyor. Brüt kâr ve faaliyet kârındaki düşüş net kârın -%20,3'ten daha da kötüleşerek -0,17 milyar TL'ye derinleşmesine, özkaynak kârlılığının -%13,5'e gerilemesine neden olurken, özkaynakların %11,3 azalması bilanço büyüklüğündeki %30,2 artış ve net borcun %55,8 yükselmesiyle birlikte net borç/özkaynak oranının 2,49'a çıkmasına yol açtı. Artan aktif toplamı ve borç, cari oranı 0,92'ye düşürerek likiditeyi zayıflatırken, faaliyet nakit akışının hafif iyileşmesi (-0,29 milyar TL) yatırım harcamasındaki %67 azalma ile sınırlı kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
