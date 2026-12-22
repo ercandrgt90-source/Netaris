@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-hurmuz-de-tanker-saldirilari-nedeniyle-brent-petrolde-5771b1-2026-12-22
 baslik: Hürmüz’de tanker saldırıları nedeniyle brent petrolde yükseliş yüzde 3’ü aştı
-ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,52 geriledi.
+ozet: Jeopolitik gelişme. Bitcoin 1 saat içinde -%0,25 geriledi.
 sirket: Piyasa tepkisi: Hürmüz’de tanker saldırıları nedeniyle brent petrolde yükseliş yüzde 3’ü aştı
 kod: OLAY
 donem: 2026-12-22
@@ -23,8 +23,8 @@ Jeopolitik bir gelişme yaşandı. Kaynak: Ekonomim.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,11 (son 3582,37).
-- **Bitcoin** 1 saat içinde geriledi: -%0,52 (son 45192,50).
+- **Altın** 1 saat içinde yatay kaldı (son 3579,41).
+- **Bitcoin** 1 saat içinde geriledi: -%0,25 (son 45166,00).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
