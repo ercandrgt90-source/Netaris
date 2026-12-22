@@ -658,6 +658,7 @@ if str(pathlib.Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import tazelik as _tazelik  # noqa: E402
 import bicim as _bicim      # noqa: E402
+import baglam as _baglam    # noqa: E402
 
 _FREKANS: dict[str, str] = {}
 
@@ -1582,6 +1583,18 @@ def kur(konu: str, bolge: str, haber_tarihi: str = "",
               acilis cumlesi uretiliyor, cunku aksi halde sayfada hicbir
               metin kalmiyor.
     """
+    # BASLIK YABANCIYSA BOLGE DUNYA.
+    #
+    # `bolge` kaynak diline bakiyor: Turkce yayin yapan bir ajansin Cin
+    # haberi "TR" oluyor. Olculdu (2026-12-22, yayindaydi): "Cin, kredi
+    # faiz oranlarini 19. ay ust uste degistirmedi", "Portekiz Merkez
+    # Bankasi..." ve "Asya borsalari..." sayfalari ulke anmadan "Kasim
+    # 2026 verisine gore TUFE yillik %30,08" cumlesiyle aciliyordu --
+    # okur bunu Cin'in, Portekiz'in TUFE'si sanar. AI yorumundaki ayni
+    # kusur (`baglam.yanlis_atif`) kapatilmisti; sayfanin KENDI acilisi
+    # ayni sinifin ikinci bicimiydi.
+    if bolge != "DUNYA" and baslik and _baglam.yabanci_baslik(baslik):
+        bolge = "DUNYA"
     tr = turkiye_haberi(bolge, varliklar)
 
     # DUYARLILIK / IZLENECEKLER / SENARYOLAR TURKIYE'YE OZGU.

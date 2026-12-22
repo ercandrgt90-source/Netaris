@@ -333,7 +333,12 @@ ATIF_EK_ULKELER: tuple[str, ...] = (
 #: Cumle Turkiye'yi aciktan aniyorsa atif dogru olabilir: karsilastirma
 #: ("Turkiye'de %30,08 iken Cin'de...") serbest.
 _TURKIYE_ISARETI = re.compile(
-    r"turkiye|\bturk\b|\bturk'|yurt\s?ici|tcmb|tuik|\bbist\b|borsa istanbul")
+    r"turkiye|\bturk\b|\bturk'|yurt\s?ici|tcmb|tuik|\bbist\b|borsa istanbul"
+    # OZNESI TURKIYE OLAN BASLIKLAR (olculdu, 82 adayin icinde):
+    # "Cumhurbaskani Erdogan ABD'de", "Bakan Bayraktar'dan ... Trump ile",
+    # "Disisleri: ABD'de ... kiniyoruz", "Gram altin 6 bin TL sinirinda".
+    # "bakan " BOSLUKLU: "ABD Disisleri Bakani Rubio" eslesmesin.
+    r"|erdogan|\bbakan\s|^\s*disisleri\s*:|gram altin|\btl\b|\blira")
 
 _CUMLE = re.compile(r"(?<=[.!?])\s+")
 
@@ -346,9 +351,20 @@ def _yabanci_anma(cumle_katli: str) -> bool:
     b = " " + re.sub(r"[,;:.!?()\"“”]", " ", cumle_katli.replace(
         "\u2019", "'").replace("\u2018", "'")) + " "
     for isaret, ulke in ULKE_ADLARI + BASLIK_ULKE:
-        if ulke != "TR" and isaret in b:
-            return True
-    return any(f" {x}" in b for x in ATIF_EK_ULKELER)
+        if ulke == "TR" or isaret not in b:
+            continue
+        # KISA YALIN DESEN KELIME ICINDE: "ueda" (BOJ baskani)
+        # "UEDAS'tan deprem tatbikati" icinde eslesiyordu (olculdu).
+        # Bosluk/kesme tasimayan 4 harf ve alti desen harfle devam
+        # etmemeli.
+        if (len(isaret.strip()) <= 4 and isaret[-1].isalpha()
+                and not re.search(re.escape(isaret) + r"(?![a-z])", b)):
+            continue
+        return True
+    # KELIME SINIRI: " sili" (Sili) "GSS borclari SILInIyor" icinde
+    # eslesiyordu (olculdu). Ardindan kesme, "-li" eki ya da sinir.
+    return any(re.search(r"\s" + re.escape(x) + r"(?:'|li\b|\b)", b)
+               for x in ATIF_EK_ULKELER)
 
 
 def yabanci_haber(baslik: str, kurum: str = "") -> bool:
@@ -363,6 +379,18 @@ def yabanci_haber(baslik: str, kurum: str = "") -> bool:
     if kk:
         return kk != "TR"
     return _yabanci_anma(_katla(baslik or ""))
+
+
+def yabanci_baslik(baslik: str) -> bool:
+    """Baslik yabanci bir ulke/kurum aniyor VE Turkiye'yi anmiyor.
+
+    `yabanci_haber`den dar: "Fed karari sonrasi BIST..." Turkiye'yi
+    andigi icin burada yabanci SAYILMAZ. `dosya.kur` bunu Turkiye
+    paneli ve TUFE acilisi icin kullaniyor; orada yanlis pozitif
+    yerli haberin panelini silerdi.
+    """
+    k = _katla(baslik or "")
+    return _yabanci_anma(k) and not _TURKIYE_ISARETI.search(k)
 
 
 def yanlis_atif(b: sqlite3.Connection, metin: str,

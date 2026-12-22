@@ -245,5 +245,38 @@ esit(baglam.yabanci_haber("Herhangi", "Fed"), True, "yabanci_haber: kurum")
 esit(baglam.yabanci_haber("Çin büyüdü", "TCMB"), False,
      "yabanci_haber: kurum TR ise baslik ezilmez")
 
+# --------------------------------------------------------------------
+# YABANCI BASLIK -> sayfanin KENDI acilisi Turkiye TUFE'siyle kurulmaz.
+# Olculdu (2026-12-22, yayindaydi): Cin, Portekiz ve Asya borsalari
+# sayfalari ulke anmadan "Kasim 2026 verisine gore TUFE yillik %30,08"
+# ile aciliyordu; Turkce yayin yapan kaynak bolgeyi "TR" yapiyordu.
+# --------------------------------------------------------------------
+for _b, _bek in (
+        ("Çin, kredi faiz oranlarını 19. ay üst üste değiştirmedi", True),
+        ("Portekiz Merkez Bankası büyüme tahminini yükseltti", True),
+        ("Cumhurbaşkanı Erdoğan ABD'de: Trump'la görüşecek", False),
+        ("Bakan Bayraktar'dan G20'de Trump ile görüşme", False),
+        ("ABD Dışişleri Bakanı Rubio: İran ile çözüm yakın değil", True),
+        ("Dışişleri: ABD'deki saldırıyı kınıyoruz", False),
+        ("UEDAŞ'tan deprem tatbikatı", False),
+        ("Ueda: faiz artabilir", True),
+        ("GSS borçları siliniyor, istihdam teşviki uzatıldı", False),
+        ("Gram altın 6 bin TL sınırında, gözler Fed'de", False),
+        ("Fed kararı sonrası BIST 100 yükseldi", False)):
+    esit(baglam.yabanci_baslik(_b), _bek, f"yabanci_baslik: {_b[:38]}")
+
+import dosya as _dosya  # noqa: E402
+if _dosya.DEPO.exists():
+    _y = _dosya.kur("Enflasyon", "TR", baslik="Çin, kredi faiz oranlarını "
+                    "19. ay üst üste değiştirmedi", ozetsiz=True)
+    esit("TÜFE yıllık" in (_y.acilis or ""), False,
+         "dosya.kur: yabanci baslikta Turkiye TUFE acilisi YOK")
+    esit(bool(_y.turkiye), False, "dosya.kur: yabanci baslikta Turkiye paneli YOK")
+    # Olumlu kontrol: yerli haberde acilis SURUYOR (kural fazla genis olmasin).
+    _t = _dosya.kur("Enflasyon", "TR", baslik="Kasım ayı enflasyon "
+                    "rakamları açıklandı", ozetsiz=True)
+    esit("TÜFE yıllık" in (_t.acilis or ""), True,
+         "dosya.kur: yerli haberde TUFE acilisi var")
+
 print(f"\n{_gecti} gecti, {_kaldi} kaldi")
 sys.exit(1 if _kaldi else 0)
