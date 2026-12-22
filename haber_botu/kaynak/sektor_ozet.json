@@ -1442,12 +1442,56 @@
     "eksik: hasilat"
    ],
    [
-    "TSGYO",
+    "SNGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
    [
+    "SRVGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "SURGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
+   ],
+   [
+    "SVGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TEHOL",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "TSGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
     "UFUK",
-    "eksik: hasilat"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "VKGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "VRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "YGGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "ZERGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "ZRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ]
   ],
   "ana_donem": "2026-09-30",
@@ -1557,18 +1601,7 @@
    "PSGYO",
    "RGYAS",
    "RYGYO",
-   "SEGYO",
-   "SNGYO",
-   "SRVGY",
-   "SURGY",
-   "SVGYO",
-   "TEHOL",
-   "TRGYO",
-   "VKGYO",
-   "VRGYO",
-   "YGGYO",
-   "ZERGY",
-   "ZRGYO"
+   "SEGYO"
   ],
   "mali": {
    "MRGYO": 3

@@ -3,38 +3,6 @@
  "sinir": 80,
  "kayitlar": [
   {
-   "kod": "VESBE",
-   "unvan": "VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "girdide olmayan sayi: 700",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %117,5 artması brüt kârı %29,9 yükseltirken, brüt kâr marjının %4,7 seviyesinde kalması net kârın -%8,3'e düşmesine ve özkaynak kârlılığının -%8,0 olmasına yol açtı; aynı zamanda faaliyet kârı ve FAVÖK'teki büyük negatif değişimler (faaliyet kârı -%2 700, FAVÖK -%397,5) likiditeyi zorlayarak faaliyet nakit akışının -6,53 milyar TL'ye kaymasını ve net borcun %112,8 artarak 39,54 milyar TL'ye yükselmesini tetikledi. Özkaynakların %11,3 artması aktif toplamının %22,4 büyümesiyle birlikte cari oranı 0,96'ya, borç/özkaynak oranını ise sektör medyanının %0,06'sından çok daha yüksek 0,93'e sürükledi. Bu sayısal ilişkiler, gelir artışıyla birlikte kâr marjlarının düşük kalması ve borç yükü",
-   "an": "2026-11-03T14:29:27+00:00",
-   "yakin": {
-    "700": [
-     397.5,
-     275.5,
-     117.5
-    ]
-   }
-  },
-  {
-   "kod": "EDATA",
-   "unvan": "E-DATA TEKNOLOJİ PAZARLAMA A.Ş.",
-   "donem": "2026 3. çeyrek",
-   "neden": "girdide olmayan sayi: 66.7",
-   "model": "@cf/openai/gpt-oss-120b",
-   "ham": "Hasılatın %71,1 artması brüt kârı %29,2 yükselterek brüt kâr marjını %12,8 seviyesinde sabit tutmuş; brüt kârdaki bu artış faaliyet kârını %48,9 artırmış ve sonuçta net kâr %8788,0 yükselerek net kâr marjını %2,4'e çıkarmış. Özkaynakların %17,3 artması aktif toplamındaki %33,8 büyümeyle uyumlu, bu da borç/özkaynak oranının %0,01'e gerilemesi ve cari oranın sektör medyanı 2,16 ile aynı kalmasıyla likidite ve finansal yapıdaki dengeyi göstermiş. Faaliyet nakit akışının -%66,7 (-0,05 milyar TL) düşmesi, artan kârlılık ve özkaynak artışıyla birlikte negatif kalmasına rağmen yatırım harcamasının değişmemesi (0,00 milyar TL) nakit çıkışını sınırlamış.",
-   "an": "2026-11-03T14:29:52+00:00",
-   "yakin": {
-    "66.7": [
-     71.1,
-     48.9,
-     36.1
-    ]
-   }
-  },
-  {
    "kod": "FMIZP",
    "unvan": "FEDERAL MOGUL İZMİT PİSTON VE PİM ÜRETİM TESİSLERİ A.Ş.",
    "donem": "2026 3. çeyrek",
@@ -1098,6 +1066,26 @@
    "model": "",
    "ham": "",
    "an": "2026-12-21T09:14:29+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "TRILC",
+   "unvan": "TURK İLAÇ VE SERUM SANAYİ A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor:  0,80'den 1,16'ya gerilemesiyle",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %56,1 azalarak 0,71 milyar TL'ye düşmüş, brüt kâr da %72,1 gerileyerek 0,15 milyar TL olmuş; bu düşüş brüt kâr marjının %33,0'dan %21,0'a gerilemesine yansımış ve sektör medyanı %32,8'in altında kalmıştır. Faaliyet kârı negatif 0,35 milyar TL'ye kaymış, bu durum net kârın -%95,2 ile -0,68 milyar TL'ye gerilemesi ve özkaynak kârlılığının -%47,4'e düşmesiyle paralel bir zarar artışını göstermektedir. Net borç %39,5 azalarak 1,15 milyar TL olmuş, net borç/özkaynak oranı 0,80'e inmiş; aynı dönemde aktif toplamı %39,4 artarak 8,54 milyar TL'ye ulaşmış, bu da likiditeyi etkileyen cari oranın 0,80'den 1,16'ya gerilemesiyle birlikte şirketin borç yapısındaki iyileşmeyi işaret eder.",
+   "an": "2026-12-22T01:24:10+00:00",
+   "yakin": {}
+  },
+  {
+   "kod": "ALVES",
+   "unvan": "ALVES KABLO SANAYİ VE TİCARET A.Ş.",
+   "donem": "2026 3. çeyrek",
+   "neden": "oran yönü: geçiş yönü sayılarla çelişiyor: %2,9'dan %18,2'ye düşmesine",
+   "model": "@cf/openai/gpt-oss-120b",
+   "ham": "Hasılat %36,0 artarken brüt kâr %78,2 azaldı; bu, satışların yükselmesine rağmen maliyetlerin daha hızlı artmasıyla brüt kâr marjının %2,9'dan %18,2'ye düşmesine yol açtı. Net kâr marjı ise -%86,4 seviyesine gerileyerek sektör medyanı -%0,4'ün çok altında kaldı.",
+   "an": "2026-12-22T01:24:17+00:00",
    "yakin": {}
   }
  ]
