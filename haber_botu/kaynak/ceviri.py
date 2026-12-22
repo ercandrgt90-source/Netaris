@@ -359,8 +359,13 @@ KORUNAN_TERIMLER = (
     # harf, iyelik/ilgi eki ADA degil programa ait.
     ("Trump Hesapları", re.compile(r"\btrump\s+accounts?\b", re.I),
      re.compile(r"\bTrump Hesa[pb]"),
-     ((re.compile(r"\bTrump(?:['’](?:ın|in|un|ün))?\s+[Hh]esa([pb])"),
-       r"Trump Hesa\1"),)),
+     # "will make a Trump Accounts gift" -> MyMemory her seferinde
+     # "Trump'a bir hesap hediye edecek" (olculdu, iki kosuda ayni):
+     # anlam Trump'a hediye. Kalip dar tutuldu; once bu, sonra genel.
+     ((re.compile(r"\bTrump['’]a\s+(?:bir\s+)?hesap\s+hediye\s+edecek"),
+       "Trump Hesaplarına bağışta bulunacak"),
+      (re.compile(r"\bTrump(?:['’](?:ın|in|un|ün))?\s+[Hh]esa([pb])"),
+       r"Trump Hesa\1"))),
     ("önleyici", re.compile(r"\binterceptors?\b", re.I),
      re.compile(r"önle(?:yici|me)|savunma sistem", re.I),
      ((re.compile(r"\bengelleyici"), "önleyici"),

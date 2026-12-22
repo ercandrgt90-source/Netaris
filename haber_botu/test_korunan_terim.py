@@ -177,7 +177,7 @@ b = _depo([
     ("a2", K2, "Hazine, Trump hesapları için uygun yatırımlar öneriyor",
      "FinancialJuice", None, 0, _eski),
     ("a3", "An Anthropic founder will make a Trump Accounts gift",
-     "bir Anthropic kurucusu Trump'a bir hesap hediye edecek",
+     "bir Anthropic kurucusu Trump'a bir hesap armağan edecek",
      "FinancialJuice", None, 1, _simdi),
     ("a4", "Rates steady", "Faizler sabit", "FinancialJuice", None, 0, _eski),
     # Kurtarilamaz ama ESKI ve yayinda degil: ag istegi yok, dokunulmuyor.
@@ -209,7 +209,7 @@ es("depo: ag istegi yalnizca kusurlu ve yayinda/penceredekine",
 # bagimsiz yeniden yayimliyor -- kapi onu da yeniden cevirmeli, yoksa
 # kaynak diline doner ve sayfa Ingilizce baslikla geri gelir.
 _K6 = "Bessent: An Anthropic founder will make a Trump Accounts gift"
-b6 = _depo([("a6", _K6, "Bessent: Anthropic kurucusu Trump'a bir hesap hediye"
+b6 = _depo([("a6", _K6, "Bessent: Anthropic kurucusu Trump'a bir hesap armağan"
              " edecek", "FinancialJuice", None, 0, _eski)])
 cev6 = _Cev({_K6: "Bessent: Bir Anthropic kurucusu Trump Hesaplarına bağış"
                   " yapacak"})
@@ -217,6 +217,42 @@ G.terim_telafi(b6, cev6, {"FinancialJuice": "en"})
 es("program: eski/yayimsiz program haberi yeniden cevriliyor",
    b6.execute("SELECT baslik_tr FROM haber").fetchone()[0],
    "Bessent: Bir Anthropic kurucusu Trump Hesaplarına bağış yapacak")
+
+# BESSENT KALIBI: MyMemory iki kosuda da ayni yanlis ceviriyi verdi
+# ("Trump'a bir hesap hediye edecek"); dar onarim kurali onu kurtariyor.
+_KB = ("US Treasury Secretary Bessent: An Anthropic founder will make a "
+       "Trump Accounts gift in the coming weeks. $ANT")
+_TB = ("ABD Hazine Bakanı Bessent: Önümüzdeki haftalarda bir Anthropic "
+       "kurucusu Trump'a bir hesap hediye edecek. $ANT")
+_OB = C.terim_onar(_KB, _TB)
+es("bessent: onarim Trump Hesaplarina bagis", "Trump Hesaplarına bağışta "
+   "bulunacak" in _OB, True)
+es("bessent: onarilan ceviri kusursuz", bool(C.terim_kusuru(_KB, _OB)), False)
+
+
+# PENCERE DISI PROGRAM HABERI cevrilmemis telafisine giriyor: terim
+# telafisi onu kaynak diline dondurdukten sonra TEK geri donus yolu.
+class _Cev7(_Cev):
+    yeni_ceviri = 0
+
+    def cevir(self, m):
+        self.yeni_ceviri += 1
+        return super().cevir(m)
+
+
+_ing, _ = G.baslik_kur(_KB, "en", lambda m: m)
+b7 = _depo([("a7", _KB, _ing, "FinancialJuice", None, 1, _eski),
+            ("a8", "Rates steady", G.baslik_kur("Rates steady", "en",
+                                               lambda m: m)[0],
+             "FinancialJuice", None, 1, _eski)])
+cev7 = _Cev7({_KB: _TB.replace("Trump'a bir hesap hediye edecek",
+                               "Trump Hesaplarına bağışta bulunacak")})
+G.cevrilmemisleri_telafi(b7, cev7, {"FinancialJuice": "en"})
+_t7 = dict(b7.execute("SELECT adres, baslik_tr FROM haber"))
+es("program: pencere disi Ingilizce program basligi cevriliyor",
+   "Trump Hesaplarına" in _t7["a7"], True)
+es("program: pencere disi siradan basliga dokunulmuyor",
+   "Rates steady" in str(cev7.istenen), False)
 
 # Akis: ana dongu telafiyi cagiriyor.
 _kod = (_BU / "uret_gundem.py").read_text(encoding="utf-8")

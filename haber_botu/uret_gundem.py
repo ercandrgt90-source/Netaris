@@ -215,10 +215,18 @@ def cevrilmemisleri_telafi(b, cevirmen, dil_haritasi: dict[str, str],
         print("  telafi: bu kosuda ceviri zaten basarisiz -- atlandi")
         return 0
     esik = (datetime.now(timezone.utc) - timedelta(days=gun)).isoformat()
+    # PROGRAM HABERI PENCEREDEN BAGIMSIZ: `insa` onu arsiv sinirindan
+    # bagimsiz yayimliyor; `terim_telafi` guvenilmez ceviriyi kaynak
+    # diline dondurunce burasi tek geri donus yolu. Olculdu (2026-12-22):
+    # Bessent/Anthropic basligi Ingilizce yayinda kaldi, ilk_gorulme
+    # 2026-11-20 oldugu icin uc gunluk pencere onu hic gormuyordu.
+    _pd = tuple(gundem_yorum.PROGRAM_DEPO_DESENI)
     satirlar = b.execute(
         "SELECT adres, baslik_kaynak, baslik_tr, kurum, sayfa_veri"
-        " FROM haber WHERE ilk_gorulme >= ? ORDER BY ilk_gorulme DESC",
-        (esik,)).fetchall()
+        " FROM haber WHERE ilk_gorulme >= ?"
+        + "".join(" OR lower(baslik_kaynak) LIKE ?" for _ in _pd)
+        + " ORDER BY ilk_gorulme DESC",
+        (esik, *_pd)).fetchall()
     duzelen = ag = 0
     for adres, kaynak, kayitli, kurum, yuk in satirlar:
         # Bilinmeyen kurum DOKUNULMAZ: dili bilinmeyen bir basligi
