@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 19,
+  "yorumlanan": 18,
   "haberler": [
     {
       "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026)",
@@ -94,10 +94,10 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
-      "baslik": "İngiltere Merkez Bankası açıklaması: Persia International Bank Plc",
+      "baslik": "Bank of England statement: Persia International Bank Plc",
       "baslik_kaynak": "Bank of England statement: Persia International Bank Plc",
       "ozet": "Statement from the Bank of England",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -225,10 +225,10 @@
       "foto_atif": "Calistemon · CC BY-SA 4.0"
     },
     {
-      "baslik": "ABD kurumları yapay zekâ kurallarının uygulanmasına ve modernizasyonuna öncelik verecek",
+      "baslik": "US agencies to prioritize AI rules enforcement, modernization",
       "baslik_kaynak": "US agencies to prioritize AI rules enforcement, modernization.",
       "ozet": "",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1588,10 +1588,10 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
-      "baslik": "Rusya, yasa dışı kripto madenciliği için 5 yıla kadar hapis cezası öngören yasa tasarısını kabul etti",
+      "baslik": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "baslik_kaynak": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "ozet": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1609,10 +1609,10 @@
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
-      "baslik": "Bankalar mı kripto mu: Hangisi yapay zekâ ve kuantum tehditlerine karşı daha dayanıklı?",
+      "baslik": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "baslik_kaynak": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "ozet": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-      "cevrildi": true,
+      "cevrildi": false,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1871,14 +1871,14 @@
       "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
-      "baslik": "THY’nin milyonlarca transit yolcusu Türk turizminin yeni hedefi",
-      "baslik_kaynak": "THY’nin milyonlarca transit yolcusu Türk turizminin yeni hedefi",
+      "baslik": "Bakan Ersoy açıkladı: İşte 2027'nin turizm rotası",
+      "baslik_kaynak": "Bakan Ersoy açıkladı: İşte 2027'nin turizm rotası...",
       "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya’da düzenlenen Türk Hava Yolları Yönetim Zirvesi 2027’de Türk turizminin yeni dönem hedeflerini açıkladı. İstanbul üzerinden dünyanın farklı noktalarına seyahat eden milyonlarca transit yolcuyu Türk turizmine kazandırmayı hedeflediklerini belirten Ersoy, “Bizim ortak…",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.dunya.com/sektorler/turizm/thynin-milyonlarca-transit-yolcusu-turk-turizminin-yeni-hedefi-haberi-851853",
+      "adres": "https://www.dunya.com/sektorler/turizm/bakan-ersoy-acikladi-iste-2027nin-turizm-rotasi-haberi-851853",
       "kurum": "Dünya",
       "kurum_tam": "Dünya Gazetesi",
       "konu": "Turizm",
@@ -1892,8 +1892,8 @@
         "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
       ],
       "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/turizm-8-56f000e8.jpg",
-      "foto_atif": "Johann Jaritz · CC BY-SA 4.0"
+      "foto": "/statik/foto/turizm-7-bfe8f924.jpg",
+      "foto_atif": "Basile Morin · CC BY-SA 4.0"
     },
     {
       "baslik": "TEB sendikasyon kredisini 500 milyon dolara yükseltti",
@@ -1964,6 +1964,53 @@
       "foto_atif": "MBH · CC BY 4.0"
     },
     {
+      "baslik": "Elon Musk ve SpaceX’in Trump Hesapları’na bağışı 21 milyar doları aşabilir",
+      "baslik_kaynak": "Elon Musk ve SpaceX’in Trump Hesapları’na bağışı 21 milyar doları aşabilir",
+      "ozet": "Elon Musk ve SpaceX, ABD’de çocuklar için oluşturulan federal yatırım hesapları Trump Hesapları’na (Trump Accounts) hisse bağışlamaya başladı. SpaceX’in iki hissesinden oluşan bağışın toplam değeri, tüm hesapların etkinleştirilmesi halinde mevcut değerlemeyle 21,2 milyar dolara ulaşabilir.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/kuresel-ekonomi/elon-musk-ve-spacexin-trump-hesaplarina-bagisi-21-milyar-dolari-asabilir-haberi-939138",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Vergi ve kamu maliyesi",
+      "tarih": "2026-12-22",
+      "tarih_gorunur": "22 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Trump Hesapları, ABD'de 2025 vergi yasasıyla kurulan ve çocuklar adına açılan vergi avantajlı uzun vadeli yatırım hesaplarıdır. Haber jeopolitik bir gelişme değil; ABD'nin tasarruf ve kamu maliyesi politikasına ilişkindir.",
+      "kanallar": [
+        "ABD hisse senedi talebi: hesaplardaki birikim ABD hisse endeksi fonlarına yatırılır; katkılar yıllara yayılan düzenli bir alım akımı oluşturur, tek seferlik bir talep şoku değildir.",
+        "Federal bütçe: devlet katkısı ve vergi avantajı bütçeye maliyet getirir; büyüklüğü açılan hesap sayısına ve katkı tutarına bağlıdır.",
+        "Hisse bağışlayan şirketler: bağış ortaklık tabanını genişletir ve görünürlük sağlar; tek başına şirketin kârlılığını ya da değerlemesini değiştirmez.",
+        "Türkiye'ye yansıma: doğrudan bir aktarım kanalı yoktur; etki varsa ABD hisse piyasasının genel seyri üzerinden dolaylıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-4cdf06e3.jpg",
+      "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Bakan Mehmet Şimşek'ten petrol analizi: 76 dolar fırsat, 110 dolarlık şok dahi yönetilebilir",
+      "baslik_kaynak": "Bakan Mehmet Şimşek'ten petrol analizi: 76 dolar fırsat, 110 dolarlık şok dahi yönetilebilir",
+      "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, Türkiye ekonomisinde cari denge, enflasyon ve büyümenin en kritik belirleyicilerinden birinin petrol fiyatları olduğunu ifade etti.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/bakan-mehmet-simsekten-petrol-analizi-76-dolar-firsat-110-dolarlik-sok-dahi-yonetilebilir-haberi-939136",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Enerji",
+      "tarih": "2026-12-22",
+      "tarih_gorunur": "22 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
+      "foto_atif": "WClarke · CC BY-SA 4.0"
+    },
+    {
       "baslik": "118.400 TL işe başlangıç maaşı. İşte mezununa en çok kazandıran bölüm",
       "baslik_kaynak": "118.400 TL işe başlangıç maaşı! İşte mezununa en çok kazandıran bölüm",
       "ozet": "Üniversite mezunlarının ortalama başlangıç maaşları belli oldu. Listenin zirvesindeki bölümde işe başlayanların aylık kazancı 118 bin 400 TL'ye ulaştı. İşte mezunlarına en çok kazandıran 20 bölüm...",
@@ -1983,56 +2030,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/istihdam-ve-ucret-10-2fc976d7.jpg",
       "foto_atif": "YeraC · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Bakan Şimşek açıkladı: Vatandaşın altın serveti 220 milyar dolar eridi",
-      "baslik_kaynak": "Bakan Şimşek açıkladı: Vatandaşın altın serveti 220 milyar dolar eridi",
-      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, yılın başında yaklaşık 745 milyar dolar olan vatandaşların altın stokunun değerinin 525 milyar dolara gerilediğini açıkladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/bakan-simsek-acikladi-vatandasin-altin-serveti-220-milyar-dolar-eridi-haberi-939128",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-12-22",
-      "tarih_gorunur": "22 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Altın hem tasarruf aracı hem rezerv varlığıdır; hanehalkı tasarrufunun önemli bir kısmı Türkiye'de bu araçta tutulur.",
-      "kanallar": [
-        "Tasarruf tercihi: altın getirisi ile TL mevduatın reel getirisi arasındaki fark, hanehalkı tasarruf kompozisyonunu etkiler.",
-        "Cari denge: külçe altın ithalatı cari işlemler dengesinde ayrı ve büyük bir kalemdir.",
-        "Girdi maliyeti: sanayi metalleri (bakır, çelik) imalatta doğrudan girdi maliyetidir."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/altin-ve-emtia-7-f0316ba0.jpg",
-      "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Bakan Şimşek'ten emekli maaşı zammı açıklaması: Yaş ve prim gün sayısı detayı",
-      "baslik_kaynak": "Bakan Şimşek'ten emekli maaşı zammı açıklaması: Yaş ve prim gün sayısı detayı",
-      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilere yönelik maaş artışlarında yaş ve prim ödeme gün sayısının dikkate alınabileceğini belirtti. Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Şimşek, emeklilerin alım gücünü artırmak için enflasyonla mücadele ve ilave maaş…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekli-maasi-zammi-aciklamasi-yas-ve-prim-detayi-one-cikti-haberi-939126",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-22",
-      "tarih_gorunur": "22 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Ücret hem hanehalkı gelirinin hem işletme maliyetinin iki tarafıdır; asgari ücret ve aylık ayarlamaları geniş bir kitleyi aynı anda etkiler.",
-      "kanallar": [
-        "İç talep: ücret ve aylık ayarlamaları harcanabilir geliri değiştirir; perakende ve gıda talebine yansır.",
-        "İşletme maliyeti: emek yoğun sektörlerde (tekstil, hizmet, lojistik) ücret gideri kâr marjının ana belirleyicisidir.",
-        "Bütçe kalemi: kamu personeli ve emekli ödemeleri bütçe harcamalarının büyük bir bölümünü oluşturur."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
-      "foto_atif": "Greg Walters · CC BY 2.0"
     },
     {
       "baslik": "Gelişen piyasa tahvil ihraçlarında son 4 yılın en kötüsü",
