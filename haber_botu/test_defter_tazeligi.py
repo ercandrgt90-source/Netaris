@@ -191,6 +191,69 @@ with tempfile.TemporaryDirectory() as _k:
     esit((ok, not_.startswith("AI GEREKLİ"), "ORNEK" in T.AI_GEREKLI),
          (False, True, True),
          "her cumle atilirsa YAZILMIYOR, model cagrilmadan listeleniyor")
+    esit(T.AI_PUAN.get("ORNEK"), 30.0,
+         "AI listesindeki sayfanin reel sapmasi kaydediliyor (%20 -> -%10)")
+
+# ------------------------------------------------- reel sapma ve sira
+esit(T.reel_sapma(_ESKI, _ESKI.replace("| %34,5 |", "| %5,4 |")), 29.1,
+     "hasilat reel degisimi 34,5 -> 5,4: 29,1 puan")
+esit(T.reel_sapma(_ESKI, _ESKI.replace("| -%9,2 |", "| %300,0 |")), 0.0,
+     "olcut hasilat satiri: oynak kalem siralamayi kurmuyor")
+esit(T.reel_sapma(_ESKI.replace("| Hasılat |", "| Net faiz |"),
+                  _ESKI.replace("| Hasılat |", "| Net faiz |")
+                  .replace("| %34,5 |", "| %1,0 |")), 0.0,
+     "hasilat satiri yoksa 0 (kuyrukta kalir, oncelik almaz)")
+esit(T.reel_sapma(_ESKI.replace("| %11,2 |", "| %50,0 |"), _ESKI), 0.0,
+     "yillik bolum disindaki hucre sayilmiyor")
+esit(T.REEL_SAPMA_ESIGI, 10.0, "reel sapma esigi")
+
+_kodlar = ["G", "E", "D", "A", "B", "C", "F"]
+_kodlar.sort(key=lambda k: U.yeniden_sira_anahtari(
+    k, {"F"}, {"E", "B"}, {"A": 5.0, "B": 40.0, "C": 300.0, "D": 0.0}, 10.0))
+esit(_kodlar, ["F", "C", "B", "A", "D", "E", "G"],
+     "sira: elle; reel sapmali (buyukten kucuge, acil one GECMEZ); "
+     "defter kalani; eski kuyruk (acil once)")
+
+with tempfile.TemporaryDirectory() as _k:
+    _p, _b, _df = _sayfa(_k, _d0, _once, "Hasılat %20,0 arttı.")
+    _asil = (T.U.SITE, T.baglam_kur, T.bilanco_defteri.oku,
+             T.bilanco_ag.tablolardan_donem)
+    try:
+        T.U.SITE = pathlib.Path(_k)
+        T.baglam_kur = lambda: (_b, _df, {})
+        T.bilanco_defteri.oku = lambda *a, **k: {}
+        T.bilanco_ag.tablolardan_donem = lambda *a, **k: (_d2, _once, [], [])
+        _kuyruk = T.defter_ai_kuyrugu()
+        _yazildi = _p.read_text(encoding="utf-8").count("%20,0")
+    finally:
+        (T.U.SITE, T.baglam_kur, T.bilanco_defteri.oku,
+         T.bilanco_ag.tablolardan_donem) = _asil
+    esit(_kuyruk, {("ORNEK", "2026 3. çeyrek"): 30.0},
+         "defter_ai_kuyrugu: (KOD, donem) -> sapma, donem sayfadan")
+    esit(_yazildi >= 1, True, "kuyruk cikarmak sayfaya YAZMIYOR (kuru)")
+
+# Onarilabilir sayfa: kuyruk cikarirken YAZILMAMALI (gecis kuru).
+with tempfile.TemporaryDirectory() as _k:
+    _p, _b, _df = _sayfa(_k, _d0, _once, "Hasılat %20,0 arttı.")
+    _ilk = _p.read_text(encoding="utf-8")
+    _asil = (T.U.SITE, T.baglam_kur, T.bilanco_defteri.oku,
+             T.bilanco_ag.tablolardan_donem, T.yayin.yaz_sektorel)
+    _yazim = []
+    try:
+        T.U.SITE = pathlib.Path(_k)
+        T.baglam_kur = lambda: (_b, _df, {})
+        T.bilanco_defteri.oku = lambda *a, **k: {}
+        T.bilanco_ag.tablolardan_donem = lambda *a, **k: (_d1, _once, [], [])
+        # Yazici GERCEK site klasorune yaziyor: sinama onu yakalamali,
+        # yoksa bozuk bir kod depoya sahte sayfa birakir (olculdu).
+        T.yayin.yaz_sektorel = lambda *a, **k: _yazim.append(1)
+        _kuyruk = T.defter_ai_kuyrugu()
+    finally:
+        (T.U.SITE, T.baglam_kur, T.bilanco_defteri.oku,
+         T.bilanco_ag.tablolardan_donem, T.yayin.yaz_sektorel) = _asil
+    esit((_kuyruk, _p.read_text(encoding="utf-8") == _ilk, _yazim),
+         ({}, True, []),
+         "kuralla onarilabilen sayfa kuyruga girmiyor ve YAZILMIYOR")
 
 # ------------------------------------------------------- yapi
 _kaynak = (_KOK / "bilanco_tazele.py").read_text(encoding="utf-8")
@@ -244,6 +307,48 @@ for _ia in ("bilanco.yml", "otomasyon.yml"):
     _y = (_KOK.parent / ".github" / "workflows" / _ia).read_text(encoding="utf-8")
     _i, _j = _y.find("bilanco_tazele.py --defter"), _y.find("bilanco_tazele.py --birim")
     esit(0 <= _i < _j, True, f"{_ia}: --defter adimi var ve --birim'den once")
+
+# Uretim tarafi: kuyruk, sira, pencere, beklemesizlik.
+_ukaynak = (_KOK / "uret_bilanco_sayfa.py").read_text(encoding="utf-8")
+_uagac = ast.parse(_ukaynak)
+_main = next(n for n in ast.walk(_uagac)
+             if isinstance(n, ast.FunctionDef) and n.name == "main")
+_adlar = {c.func.attr if isinstance(c.func, ast.Attribute) else
+          getattr(c.func, "id", "") for c in ast.walk(_main)
+          if isinstance(c, ast.Call)}
+esit("defter_ai_kuyrugu" in _adlar, True,
+     "yeniden uretim defter listesini kuyruga aliyor")
+esit("yeniden_sira_anahtari" in _adlar, True, "kuyruk sira anahtariyla diziliyor")
+esit(any(isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name)
+         and n.target.id == "_yenilenecek" and isinstance(n.op, ast.BitOr)
+         and "_defter_ai" in ast.dump(n.value) for n in ast.walk(_main)), True,
+     "defter listesi yeniden uretilecekler kumesine ekleniyor (atlanmiyor)")
+esit(any(isinstance(n, ast.Assign) and any(
+         isinstance(h, ast.Name) and h.id == "_kota_bekleme_kalan"
+         for h in n.targets)
+         and isinstance(n.value, ast.Constant) and n.value.value == 0
+         for n in ast.walk(_main)), True,
+     "yeniden uretimde kota BEKLENMIYOR (gece yarisini asmasin)")
+_dongu = next(n for n in ast.walk(_main) if isinstance(n, ast.For)
+              and isinstance(n.iter, ast.Name) and n.iter.id == "kuyruk")
+esit(any(isinstance(c, ast.Call) and getattr(c.func, "id", "")
+         == "yeniden_uretim_saati_mi" for c in ast.walk(_dongu)), True,
+     "pencere her sayfadan once yeniden soruluyor")
+esit(U.YENIDEN_URETIM_UTC_SAATI, 22, "pencere 22:00 UTC'de aciliyor")
+
+_y = (_KOK.parent / ".github" / "workflows" / "otomasyon.yml").read_text(encoding="utf-8")
+_bas = _y.find("- name: Bilanço özetlerini yeniden üret")
+_son = _y.find("- name:", _bas + 10)
+_adim = _y[_bas:_son]
+esit(_bas > _y.find("- name: Veri topla ve içerik üret") > 0, True,
+     "otomasyon: yeniden uretim haber yorumlarindan SONRA")
+esit(0 < _bas < _y.find("bilanco_tazele.py --defter"), True,
+     "otomasyon: yeniden uretim --defter denetiminden ONCE")
+esit(("uret_bilanco_sayfa.py --anlamsiz-yuzde" in _adim,
+      "ANTHROPIC" in _adim, "NETARIS_AI_SAGLAYICI: cloudflare" in _adim,
+      "continue-on-error: true" in _adim),
+     (True, False, True, True),
+     "otomasyon: adim yalnizca ucretsiz saglayiciyla, dusse de hatti durdurmuyor")
 
 print()
 if KALDI:

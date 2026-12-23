@@ -212,10 +212,18 @@ _utc = lambda h: datetime(2026, 12, 21, h, 23, tzinfo=timezone.utc)  # noqa
 iddia(not u.yeniden_uretim_saati_mi(_utc(1), "cloudflare"),
       "01:23 UTC: kuyruk haber kotasini yemiyor")
 iddia(not u.yeniden_uretim_saati_mi(_utc(17), "cloudflare"), "17 UTC: hayir")
-iddia(u.yeniden_uretim_saati_mi(_utc(21), "cloudflare"), "21 UTC: evet")
+iddia(not u.yeniden_uretim_saati_mi(_utc(21), "cloudflare"),
+      "21 UTC (TR 24): aksam haberlerinin kotasi korunuyor")
+iddia(u.yeniden_uretim_saati_mi(_utc(22), "cloudflare"), "22 UTC: evet")
+iddia(u.yeniden_uretim_saati_mi(_utc(23), "cloudflare"), "23 UTC: evet")
+iddia(not u.yeniden_uretim_saati_mi(_utc(0), "cloudflare"),
+      "00 UTC: pencere kapali -- yeni gunun kotasi")
+iddia(u.yeniden_uretim_saati_mi(
+    datetime(2026, 12, 22, 1, 30, tzinfo=timezone(timedelta(hours=3))),
+    "cloudflare") is True, "TR 01:30 = 22:30 UTC: saat UTC'ye cevriliyor")
 iddia(u.yeniden_uretim_saati_mi(
     datetime(2026, 12, 22, 0, 30, tzinfo=timezone(timedelta(hours=3))),
-    "cloudflare") is True, "TR 00:30 = 21:30 UTC: saat UTC'ye cevriliyor")
+    "cloudflare") is False, "TR 00:30 = 21:30 UTC: henuz degil")
 iddia(u.yeniden_uretim_saati_mi(_utc(1), "cloudflare", once="VBTYZ"),
       "elle istenen kod saatten bagimsiz")
 iddia(u.yeniden_uretim_saati_mi(_utc(1), "anthropic"),

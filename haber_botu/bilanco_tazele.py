@@ -162,6 +162,7 @@ def bellegi_bosalt() -> None:
     _BELLEK.clear()
     ONARIM.clear()
     AI_GEREKLI.clear()
+    AI_PUAN.clear()
 
 
 def _sayfa_basi(yol: pathlib.Path, baglam: dict):
@@ -410,6 +411,7 @@ def _sayfa_kur(yol, m, kod, yorum, baglam, defter, kuru, d, once, seri,
             # tutarli kaliyor. Yeniden uretim MODEL CAGRISI -- kota
             # paylasimli, onay bekliyor (listeleniyor, uretilmiyor).
             AI_GEREKLI[kod] = yol.name
+            AI_PUAN[kod] = reel_sapma(m.group(4), govde)
             return False, "AI GEREKLİ: " + (atilan[0][:90] if atilan else "?")
         govde = U.govde_kur(kod, unvan, sektor, donem, d, oran, medyan,
                             n, yeni, mali_not=mali_not,
@@ -1317,6 +1319,70 @@ def birim_gecisi(yaz: bool) -> dict:
 #: gerektiren sayfalar {KOD: dosya}. Kosuya ait; `bellegi_bosalt` sifirlar.
 ONARIM: dict[str, dict] = {}
 AI_GEREKLI: dict[str, str] = {}
+#: {kod: reel sapma puani} -- `AI_GEREKLI` ile ayni anda dolar; yeniden
+#: uretim kuyrugunun SIRASI buradan (bkz. `reel_sapma`).
+AI_PUAN: dict[str, float] = {}
+
+#: Yillik degisim bolumunun basligindaki iz ("2026 3. çeyrek — bir yıl
+#: öncesine göre"). Sutun basligi "Reel değişim".
+_YILLIK_BOLUM = "bir yıl öncesine göre"
+
+#: Bu kadar puan ve ustu sapma: sayfa enflasyona gore DUZELTILMEMIS
+#: buyumeyi "reel" diye gosteriyor -- yeniden uretimde ONCE gelir.
+#: Olculdu (2026-12-23): defterden onceki sayfalarda BIMAS hasilat
+#: %36,8 / defter %5,4 (31 puan), AKSA %339,4 / %11,1. Kaynak
+#: revizyonundan gelen olagan farklar birkac puan.
+REEL_SAPMA_ESIGI = 10.0
+
+
+#: Olcut satiri. Enflasyon izi en temiz hasilatta: kalem isaret
+#: degistirmez ve yuzdesi oynak degil. TUM tablonun en buyuk farki
+#: OLCUT DEGIL -- olculdu: net kar gibi kucuk tabanli kalemler
+#: (KFEIN 2.227 puan) siralamayi enflasyondan degil oynaklıktan
+#: kuruyordu.
+_SAPMA_SATIRI = "Hasılat"
+
+
+def reel_sapma(eski: str, yeni: str) -> float:
+    """Yillik "reel degisim" tablosunda hasilatin eski ile yeni farki (puan).
+
+    Hasilat satiri yoksa (banka, sigorta) ya da okunamiyorsa 0: sayfa
+    kuyrukta kalir, yalnizca oncelik almaz.
+    """
+    e, y = _hucreler(eski), _hucreler(yeni)
+    for k, h in e.items():
+        if (_YILLIK_BOLUM not in k[0] or k[1] != _SAPMA_SATIRI
+                or k not in y):
+            continue
+        a, b = _deger(h), _deger(y[k])
+        if a is not None and b is not None:
+            return round(abs(a - b), 1)
+    return 0.0
+
+
+def defter_ai_kuyrugu() -> dict[tuple[str, str], float]:
+    """{(KOD, donem): reel sapma} -- ozeti kuralla onarilamayan bayat sayfalar.
+
+    `defter_gecisi`nin KURU hali (ag yok, model yok, yazma yok);
+    gunlugu kirletmemek icin ciktisi yutuluyor. Donem SAYFANIN on
+    bilgisinden -- `uret_bilanco_sayfa._yayimlanmis` ile ayni bicim.
+    Liste her kosuda yeniden turetiliyor: yeniden uretilen sayfa
+    defterle ayni veriyi gosterdigi icin bir sonraki kosuda dusuyor.
+    """
+    import contextlib                                  # noqa: PLC0415
+    import io                                          # noqa: PLC0415
+    with contextlib.redirect_stdout(io.StringIO()):
+        defter_gecisi(yaz=False)
+    cikti: dict[tuple[str, str], float] = {}
+    for kod, ad in AI_GEREKLI.items():
+        try:
+            metin = (U.SITE / ad).read_text(encoding="utf-8")
+        except OSError:
+            continue
+        d = _DONEM_DESEN.search(metin)
+        if d:
+            cikti[(kod.upper(), d.group(1))] = AI_PUAN.get(kod, 0.0)
+    return cikti
 
 #: Ondalikli sayi cekirdegi ("34,5", "1.234,56"). Tam sayilar (yil,
 #: adet) bilerek disarida: veriyle eslesmeleri tesadufi.

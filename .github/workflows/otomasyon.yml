@@ -498,6 +498,34 @@ jobs:
         continue-on-error: true
         run: python site/test_bilanco_sayfa_saglam.py --budar
 
+      # BILANCO YENIDEN URETIMI -- GUNUN ARTAN UCRETSIZ KOTASIYLA.
+      #
+      # ONAY (2026-12-23): defterle bayat olup ozeti kuralla
+      # onarilamayan 150 sayfa (`--defter` adiminin "yeniden üretim
+      # bekleyen" listesi). Once enflasyona gore duzeltilmemis buyumeyi
+      # "reel" gosterenler (BIMAS hasilat %36,8 / defter %5,4), sonra
+      # kalanlar; sira `uret_bilanco_sayfa.yeniden_sira_anahtari`.
+      #
+      # KOTA HABER YORUMLARIYLA ORTAK. Uc kural haberi koruyor:
+      #   * adim ancak 22:00-24:00 UTC arasinda calisiyor (TR 01-03);
+      #     haber yorumu ayni koşuda ONCE uretildi ve kalan hak
+      #     00:00'da zaten sifirlanip yanacakti;
+      #   * kota kapaninca BEKLEMEDEN duruyor (beklemek gece yarisini
+      #     asip yeni gunun hakkini yerdi); pencere her sayfadan once
+      #     yeniden soruluyor;
+      #   * yalnizca UCRETSIZ saglayici: Anthropic anahtari bu adima
+      #     VERILMIYOR, saglayici zorla cloudflare.
+      # Ag istegi YOK: listedeki her sirket defterden kuruluyor.
+      - name: Bilanço özetlerini yeniden üret (gece, artan kota)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NETARIS_AI_SAGLAYICI: cloudflare
+        run: python haber_botu/uret_bilanco_sayfa.py --anlamsiz-yuzde --sinir 20
+
       # DEFTER YENILENINCE BAYAT KALAN SAYFA -- AG ISTEGI VE MODEL CAGRISI YOK.
       #
       # OLCULDU (2026-12-23): son donem sayfalarinin 402/524'unde tablo

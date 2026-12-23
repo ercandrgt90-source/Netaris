@@ -1331,7 +1331,15 @@ def karsilastirilamaz_izi(metin: str) -> bool:
 #: Birikmis kuyruk ZAMANA DUYARLI DEGIL; haber yorumu oyle. Kuyruk
 #: gunun son saatlerinde, sifirlanmadan once ARTAN hakki kullaniyor.
 #: Yeni bildirilen bilancolarin ILK uretimi bu kapiya tabi degil.
-YENIDEN_URETIM_UTC_SAATI = 18
+#:
+#: 18 -> 22 (2026-12-23). 150 sayfalik defter kuyrugu onaylandi ve
+#: haber akisinin gece kosularina baglandi; 18'de baslayan kuyruk
+#: aksam haberlerinin (TR 21-24) kotasini yerdi. 22-24 UTC = TR
+#: 01-03, haber yorumu ihtiyacinin en dusuk oldugu iki saat; o
+#: saatte kalan hak zaten sifirlanmada yanacakti. Pencere 00:00'da
+#: KAPANIYOR (saat < 22): gece yarisini asan kosu yeni gunun
+#: kotasina girmesin diye dongu her sayfadan once yeniden soruyor.
+YENIDEN_URETIM_UTC_SAATI = 22
 
 
 def yeniden_uretim_saati_mi(simdi=None, saglayici=None,
@@ -1347,6 +1355,25 @@ def yeniden_uretim_saati_mi(simdi=None, saglayici=None,
         return True        # kota paylasimi yalnizca Cloudflare'de
     simdi = simdi or datetime.now(timezone.utc)
     return simdi.astimezone(timezone.utc).hour >= YENIDEN_URETIM_UTC_SAATI
+
+
+def yeniden_sira_anahtari(kod: str, elle: set, acil: set, puan: dict,
+                          esik: float) -> tuple:
+    """Yeniden uretim kuyrugunda siralama anahtari (kucuk once).
+
+    Sira (onay 2026-12-23): elle istenen kod; defter listesinde reel
+    sapmasi `esik` ve ustu olanlar, sapma buyukten kucuge (enflasyona
+    gore duzeltilmemis buyumeyi "reel" gosteren sayfa); defter
+    listesinin kalani; sonra eski kuyruk, ozeti yanlis olan once.
+    `puan` yalnizca defter listesindeki kodlari tasir.
+    """
+    k = kod.upper()
+    p = puan.get(k)
+    return (k not in elle,
+            p is None or p < esik,
+            -(p or 0.0),
+            p is None,
+            k not in acil)
 
 
 def acil_yeniden_kodlar() -> set[str]:
@@ -1949,6 +1976,8 @@ def main() -> int:
         print(f"{_hic} şirketin HİÇ sayfası yok -- kuyruğun başına alındı")
 
     _bitisler = bitis_haritasi(ozet)
+    import bilanco_tazele as _bt                       # noqa: PLC0415
+    _defter_ai: dict[tuple[str, str], float] = {}
     if n.anlamsiz_yuzde:
         # YENIDEN URETILECEK SAYFALAR -- DEFTER KAPSAMIYLA SINIRLI.
         #
@@ -1983,6 +2012,23 @@ def main() -> int:
               f"yayımlanmış sayfa taşıyor")
         print(f"  defter kapsamında olan {len(_yenilenecek)} tanesi "
               f"yeniden üretim kuyruğuna giriyor (ağ isteği YOK)")
+        # DEFTERLE BAYAT, OZETI KURALLA ONARILAMAYAN SAYFALAR (onay:
+        # 2026-12-23). `bilanco_tazele --defter` bunlari yazmiyor ve
+        # listeliyor; yeniden uretim burada. Hepsi defterden kurulmus,
+        # yani defter sarti zaten saglaniyor. Uretilen sayfa defterle
+        # ayni veriyi gosterdigi icin bir sonraki kosuda listeden dusuyor.
+        _defter_ai = _bt.defter_ai_kuyrugu()
+        _yenilenecek |= set(_defter_ai)
+        _reel = sum(1 for v in _defter_ai.values()
+                    if v >= _bt.REEL_SAPMA_ESIGI)
+        print(f"defterle bayat, özeti kuralla onarılamayan: "
+              f"{len(_defter_ai)} sayfa ({_reel} tanesi enflasyona göre "
+              f"düzeltilmemiş büyümeyi 'reel' gösteriyor -- önce onlar)")
+        # KOTA BEKLEMESI YOK: gunun sonunda kota kapandiysa gunluk hak
+        # bitmistir; beklemek gece yarisini asip YENI gunun kotasini
+        # (sabah haber yorumlarini) yerdi. Kalan sayfa yarin.
+        global _kota_bekleme_kalan
+        _kota_bekleme_kalan = 0
     kuyruk = kuyruk_kur(ozet, _bekleyen, n.sektor, _sayfasi_olan,
                         _bitisler, var)
     # Ayri degisken: `main` icindeki `_yenilenecek`e bakan TEK `if`
@@ -1994,12 +2040,15 @@ def main() -> int:
         _elle = {k.strip().upper() for k in n.once.split(",") if k.strip()}
         _acil = ((acil_yeniden_kodlar() | _elle)
                  & {k for k, _d in _yenilenecek})
-        # Elle istenen once, sonra ozeti yanlis olanlar.
-        kuyruk.sort(key=lambda t: t[4].upper() not in _elle)
+        # SIRA (onay 2026-12-23): elle istenen; enflasyona gore
+        # duzeltilmemis buyumeyi "reel" gosteren defter sayfalari (sapma
+        # buyukten kucuge); defter listesinin KALANI; sonra eski kuyruk
+        # (ozeti yanlis olan once). Onaylanan 150 sayfa once bitiyor.
+        _puan = {k: v for (k, _d), v in _defter_ai.items()}
+        kuyruk.sort(key=lambda t: yeniden_sira_anahtari(
+            t[4], _elle, _acil, _puan, _bt.REEL_SAPMA_ESIGI))
         if _acil:
-            kuyruk.sort(key=lambda t: (t[4].upper() not in _elle,
-                                       t[4].upper() not in _acil))
-            print(f"  özeti yanlış {len(_acil)} sayfa kuyruğun başında")
+            print(f"  özeti yanlış {len(_acil)} sayfa defter listesinden sonra")
     _gecikme_bildir(ozet, var, _sayfasi_olan, _bitisler)
 
     for _oncelik, _sira, sektor, v, kod, oran in kuyruk:
@@ -2038,6 +2087,13 @@ def main() -> int:
         # Model icindeki 5/15 SANIYELIK bekleme bu olcek icin cok
         # kisa; burasi DAKIKA olceginde bekliyor, mandali
         # sifirliyor ve AYNI sirketten devam ediyor.
+        # GUN DONDU MU -- her sayfadan once (bkz. YENIDEN_URETIM_UTC_SAATI).
+        if n.anlamsiz_yuzde and not yeniden_uretim_saati_mi(once=n.once):
+            print("\nyeniden üretim penceresi kapandı (00:00 UTC) -- kalan "
+                  "sayfalar bir sonraki gecenin artan kotasıyla")
+            print(f"yazılan {yazilan}, atlanan {atlanan}")
+            _dokum(sebepler, yazilan, atlanan)
+            return 0
         while _saglayici_kapandi() and _kota_bekle():
             pass
         if _saglayici_kapandi():
