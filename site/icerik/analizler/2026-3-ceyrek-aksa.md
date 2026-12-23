@@ -1,7 +1,7 @@
 ---
 slug: aksa-2026-3-ceyrek
 baslik: AKSA AKRİLİK KİMYA SANAYİİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kârın önceki döneme göre büyük düşüşler göstermesi, satışların maliyet artışları ve/veya giderlerdeki yükselişle ilişkilendirilebilir; aynı zamanda özkaynak ve aktif toplamının %28,5 ve %29,5 artması, şirketin bilançosunu genişletirken…
+ozet: Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kâr büyük ölçüde geriledi; bu, satışların artmasına rağmen maliyet ve giderlerin daha hızlı yükselmesinden kaynaklandığını gösteriyor.…
 sirket: AKSA AKRİLİK KİMYA SANAYİİ A.Ş.
 kod: AKSA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kârın önceki döneme göre büyük düşüşler göstermesi, satışların maliyet artışları ve/veya giderlerdeki yükselişle ilişkilendirilebilir; aynı zamanda özkaynak ve aktif toplamının %28,5 ve %29,5 artması, şirketin bilançosunu genişletirken kârlılık oranlarının (brüt kâr marjı %10,7, net kâr marjı %3,1, özkaynak kârlılığı %0,9) sektör medyanının altında kalmasına yol açmıştır. Yatırım harcamasının %33,9 azalarak 0,71 milyar TL'ye düşmesi, varlık büyümesinin finansmanını daha çok özkaynak artışıyla karşılandığını ve bu durumun kârlılık üzerindeki baskıyı artırdığını gösterir.
+Hasılat ve brüt kâr artarken, faaliyet kârı, FAVÖK ve net kâr büyük ölçüde geriledi; bu, satışların artmasına rağmen maliyet ve giderlerin daha hızlı yükselmesinden kaynaklandığını gösteriyor. Brüt kâr marjı %10,7'ye yükselirken net kâr marjı %3,1'e gerilemiş; brüt kâr marjının sektör medyanı %16,9'un altında kalması, kârın büyük kısmının operasyonel maliyetlerdeki artışla eridiğini işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

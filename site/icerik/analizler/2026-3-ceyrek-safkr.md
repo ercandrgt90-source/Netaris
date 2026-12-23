@@ -1,7 +1,7 @@
 ---
 slug: safkr-2026-3-ceyrek
 baslik: SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %82,8 artarken brüt kâr marjı %30,7'den %20,0'ye gerilemiş, bu da brüt kârın %19,4 artmasına rağmen kâr oranının düşmesine yol açmıştır; aynı düşüş faaliyet kârı, FAVÖK ve net kârda negatif reel değişimlerle (-%10,5; -%12,2; -%39,8) yansımıştır.…
+ozet: Hasılat %82,8 artarak 0,97 milyar TL'ye yükselirken brüt kâr marjı %30,7'den %20,0'e gerilemiş, bu da brüt kârın sadece %19,4 artmasına yol açmıştır; aynı dönemde faaliyet kârı, FAVÖK ve net kâr da sırasıyla %10,5, %12,2 ve %39,8 azalarak 0,10 milyar TL, 0,12 milyar TL ve 0,03 milyar TL'ye…
 sirket: SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş.
 kod: SAFKR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %82,8 artarken brüt kâr marjı %30,7'den %20,0'ye gerilemiş, bu da brüt kârın %19,4 artmasına rağmen kâr oranının düşmesine yol açmıştır; aynı düşüş faaliyet kârı, FAVÖK ve net kârda negatif reel değişimlerle (-%10,5; -%12,2; -%39,8) yansımıştır. Özkaynak %41,1 artıp 1,50 milyar TL'ye ulaşırken aktif toplamı %86,9 artmış, bu büyüme net borcun –0,25 milyar TL'ye derinleşmesiyle (net borç/özkaynak -0,17) şirketin likiditesini artırmış, ancak cari oran 2,35'ten 1,59'a düşerek sektör medyanı 1,32'nin üzerinde kalmasına rağmen önceki döneme göre zayıflamıştır. Net kâr marjı %3,6, özkaynak kârlılığı %2,3 ve net borç/özkaynak -0,17 değerleri sektör medyanlarından daha iyidir, ancak önceki dönemle kıyaslandığında her iki kâr oranı da gerilemiştir.
+Hasılat %82,8 artarak 0,97 milyar TL'ye yükselirken brüt kâr marjı %30,7'den %20,0'e gerilemiş, bu da brüt kârın sadece %19,4 artmasına yol açmıştır; aynı dönemde faaliyet kârı, FAVÖK ve net kâr da sırasıyla %10,5, %12,2 ve %39,8 azalarak 0,10 milyar TL, 0,12 milyar TL ve 0,03 milyar TL'ye gerilemiştir. Özkaynak %41,1 artarak 1,50 milyar TL, aktif toplamı %86,9 artarak 2,90 milyar TL olmuş; net borç ise -0,25 milyar TL'ye derinleşmiş, bu da net borç/özkaynak oranını -0,03'ten -0,17'ye çekmiştir. Cari oran 2,35'ten 1,59'a düşmüş, ancak sektör medyanı 1,32'nin üzerinde kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

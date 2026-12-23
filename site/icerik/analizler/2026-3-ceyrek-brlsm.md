@@ -1,7 +1,7 @@
 ---
 slug: brlsm-2026-3-ceyrek
 baslik: BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %37,5 artarak 2,11 milyar TL'ye yükselirken brüt kâr sadece %3,0 artışla 0,24 milyar TL, brüt kâr marjı ise %14,9'dan %11,2'ye gerileyerek sektör medyanının (%22,4) çok altında kaldı; aynı dönemde faaliyet kârı %46,1 düşerek 0,16 milyar TL, FAVÖK %42,1 azalarak 0,18 milyar TL ve net kâr…
+ozet: Hasılat %37,5 artarak 2,11 milyar TL'ye yükselmiş, ancak brüt kâr marjı %14,9'dan %11,2'ye gerilemesi brüt kârın sadece %3,0 artmasına yol açmış; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %46,1 ve %42,1 düşerek 0,16 milyar TL ve 0,18 milyar TL olmasına yansımış.…
 sirket: BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş.
 kod: BRLSM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %37,5 artarak 2,11 milyar TL'ye yükselirken brüt kâr sadece %3,0 artışla 0,24 milyar TL, brüt kâr marjı ise %14,9'dan %11,2'ye gerileyerek sektör medyanının (%22,4) çok altında kaldı; aynı dönemde faaliyet kârı %46,1 düşerek 0,16 milyar TL, FAVÖK %42,1 azalarak 0,18 milyar TL ve net kâr marjı -%0,3'ten -%1,1'e kötüleşti. Cari oran 1,38'den 1,15'e gerileyerek sektör medyanı (1,37) altında seyrediyor, bu da likidite seviyesinin azaldığını gösteriyor.
+Hasılat %37,5 artarak 2,11 milyar TL'ye yükselmiş, ancak brüt kâr marjı %14,9'dan %11,2'ye gerilemesi brüt kârın sadece %3,0 artmasına yol açmış; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %46,1 ve %42,1 düşerek 0,16 milyar TL ve 0,18 milyar TL olmasına yansımış. Özkaynak 1,63 milyar TL'ye düşerken aktif toplamı %56,7 artarak 8,55 milyar TL'ye ulaşmış, bu da cari oranı 1,38'den 1,15'e ve net borç/özkaynakı 0,57'den 0,51'e indirerek likidite ve finansal kaldıraçta hafif iyileşme sağladı. Net kâr marjı -%0,3'ten -%1,1'e ve özkaynak kârlılığı -%0,2'den -%1,5'e gerilemiş, bu da artan gelir ve varlıkların kârlılıkta yeterli dönüşüm sağlamadığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: hurgz-2026-3-ceyrek
 baslik: HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,5 düşmesiyle birlikte brüt kâr, faaliyet kârı ve FAVÖK negatiften pozitif seviyelere geçerek sırasıyla -0,25 milyar TL, 0,06 milyar TL ve 0,07 milyar TL'ye yükselmiştir; bu iyileşme net kârın -0,56 milyar TL'den -0,21 milyar TL'ye daralmasına ve özkaynakların %24,3 azalarak 1,74…
+ozet: Hasılat %17,5 azalarak 0,30 milyar TL'ye geriledi, aynı dönemde brüt kâr –0,25 milyar TL'ye yükselerek (daha büyük zarar) –%83,0 brüt kâr marjı oluştu; faaliyet kârı ve FAVÖK ise önceki dönemdeki negatif değerlerden sırasıyla 0,06 milyar TL ve 0,07 milyar TL'ye geçerek kâr yönüne döndü.…
 sirket: HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.
 kod: HURGZ
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,5 düşmesiyle birlikte brüt kâr, faaliyet kârı ve FAVÖK negatiften pozitif seviyelere geçerek sırasıyla -0,25 milyar TL, 0,06 milyar TL ve 0,07 milyar TL'ye yükselmiştir; bu iyileşme net kârın -0,56 milyar TL'den -0,21 milyar TL'ye daralmasına ve özkaynakların %24,3 azalarak 1,74 milyar TL'ye gerilemesine paralel olarak gerçekleşmiştir. Aktif toplamının %22,1 artması cari oranı 0,85'ten 1,32'ye yükseltirken, net borç/özkaynak oranı 0,07'den -0,01'e değişmiş, bu da likidite durumunun iyileştiğini göstermektedir. Brüt kâr marjı -%83,0 (sektör medyanı %12,7) ve net kâr marjı -%68,9 (sektör medyanı %4,2) hâlâ negatif olmakla birlikte, önceki dönemle kıyaslandığında marjların daralması şirketin kârlılık performansının toparlandığını işaret eder.
+Hasılat %17,5 azalarak 0,30 milyar TL'ye geriledi, aynı dönemde brüt kâr –0,25 milyar TL'ye yükselerek (daha büyük zarar) –%83,0 brüt kâr marjı oluştu; faaliyet kârı ve FAVÖK ise önceki dönemdeki negatif değerlerden sırasıyla 0,06 milyar TL ve 0,07 milyar TL'ye geçerek kâr yönüne döndü. Özkaynak %24,3 azalarak 1,74 milyar TL'ye düştü, fakat aktif toplamı %22,1 artışla 5,97 milyar TL'ye yükseldi; bu büyüme cari oranı 0,85'ten 1,32'ye yükseltirken net borç –0,02 milyar TL'ye inerek net borç/özkaynak oranı –0,01'e geriledi. Net kâr –0,21 milyar TL'ye iyileşirken (net kâr marjı –%68,9) özkaynak kârlılığı –%11,9'a yükseldi; her iki kâr ölçütü de önceki dönemdeki daha derin negatif seviyelerden (–%155,1 ve –%24,6) geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

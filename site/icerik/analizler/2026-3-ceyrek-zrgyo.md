@@ -1,7 +1,7 @@
 ---
 slug: zrgyo-2026-3-ceyrek
 baslik: ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %52,2 artarken net kâr %13,9 azaldı; bu durum, artan satışların maliyet ve giderlerdeki daha hızlı yükselişle birlikte kâr marjının %65,6'dan %37,1'e gerilemesine yansıdı.…
+ozet: Hasılat 1,18 milyar TL'ye yükselirken net kâr 0,44 milyar TL'ye gerilemiş; bu düşüş net kâr marjının %65,6'dan %37,1'e düşmesiyle paralel seyretmiş ve sektör medyanı %15,5'in çok üzerindedir.…
 sirket: ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: ZRGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %52,2 artarken net kâr %13,9 azaldı; bu durum, artan satışların maliyet ve giderlerdeki daha hızlı yükselişle birlikte kâr marjının %65,6'dan %37,1'e gerilemesine yansıdı. Özkaynak %39,2 yükselmiş ve aktif toplamı %51,1 artmış olsa da net borç %84,6 artarak net borç/özkaynak oranını 0,10'dan 0,13'e yükseltti; bu, şirketin finansal kaldıraç seviyesinin sektörel medyan %0,02'nin çok üzerinde olduğunu gösteriyor. Faaliyet nakit akışı %585,3 artışla 0,75 milyar TL'ye ulaşmış, bu da artan likiditenin net kâr düşüşüne rağmen nakit akışı üzerindeki olumlu etkisini ortaya koyuyor.
+Hasılat 1,18 milyar TL'ye yükselirken net kâr 0,44 milyar TL'ye gerilemiş; bu düşüş net kâr marjının %65,6'dan %37,1'e düşmesiyle paralel seyretmiş ve sektör medyanı %15,5'in çok üzerindedir. Özkaynak 99,39 milyar TL'ye çıkmış, aktif toplamı 124,74 milyar TL'ye yükselmiş; bu büyüme net borcun 12,52 milyar TL'ye (önceki dönem 6,79 milyar TL) artmasıyla birlikte net borç/özkaynak oranını 0,10'dan 0,13'e yükseltmiş, sektör medyanı 0,02'nin oldukça üzerindedir. Özsermaye kârlılığı %0,4'e gerilemiş (sektör medyanı %0,4) ve faaliyet nakit akışı 0,75 milyar TL'ye (önceki dönem 0,11 milyar TL) artmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

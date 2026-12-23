@@ -1,7 +1,7 @@
 ---
 slug: psgyo-2026-3-ceyrek
 baslik: PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat 0,50 milyar TL'ye yükselirken net kâr marjı %-0,9'a gerilemiş, önceki dönemde %481,8 iken sektör medyanı %15,5'ten çok daha düşük bir seviyededir.…
+ozet: Hasılat 0,50 milyar TL'ye yükselirken aktif toplamı 99,96 milyar TL, özkaynak 44,97 milyar TL ve net borç 22,14 milyar TL de sırasıyla %50,7, %53,3 ve %93,0 artış göstermiştir; bu büyüme, varlık ve özkaynak seviyelerinin genişlemesiyle birlikte borçlanmanın da arttığını gösterir.…
 sirket: PASİFİK GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: PSGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,50 milyar TL'ye yükselirken net kâr marjı %-0,9'a gerilemiş, önceki dönemde %481,8 iken sektör medyanı %15,5'ten çok daha düşük bir seviyededir. Özkaynak 44,97 milyar TL ve aktif toplamı 99,96 milyar TL artış gösterirken net borç 22,14 milyar TL'ye çıkmış, net borç/özkaynak oranı 0,49'a yükselmiştir; sektör medyanı 0,02 iken bu oran daha yüksektir. Faaliyet nakit akışı –4,49 milyar TL olarak negatif olmuş, önceki dönemde 9,17 milyar TL pozitif iken aynı dönemde net kârın karşılaştırılamaz olması gelir artışıyla kâr dağılımının ters yönde hareket ettiğini gösterir.
+Hasılat 0,50 milyar TL'ye yükselirken aktif toplamı 99,96 milyar TL, özkaynak 44,97 milyar TL ve net borç 22,14 milyar TL de sırasıyla %50,7, %53,3 ve %93,0 artış göstermiştir; bu büyüme, varlık ve özkaynak seviyelerinin genişlemesiyle birlikte borçlanmanın da arttığını gösterir. Faaliyet nakit akışı –4,49 milyar TL'ye gerilerken net kâr marjı –%0,9 ve özkaynak kârlılığı –%0,0 olmuş, bu da kâr marjının düşmesi ve özkaynak getiriminin negatifleşmesiyle nakit çıkışının paralel bir seyir izlediğini ortaya koyar. Net borç/özkaynak oranı 0,49'a yükselmiş (sektör medyanı 0,02) ve önceki dönemdeki 0,39 seviyesinden artmıştır; bu artış, borçlanmanın özkaynak artışına göre daha hızlı gerçekleştiğini yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

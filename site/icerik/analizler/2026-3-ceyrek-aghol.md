@@ -1,7 +1,7 @@
 ---
 slug: aghol-2026-3-ceyrek
 baslik: AG ANADOLU GRUBU HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat 246,79 milyar TL artarken brüt kâr 70,21 milyar TL ve brüt kâr marjı %28,4 önceki %30,7 seviyesinden geriledi; bu, satışların yükselmesine rağmen kârlılığın düşmesinin bir göstergesi.…
+ozet: Hasılatın %2,3 artması, brüt kârın %5,2 düşmesiyle birlikte brüt kâr marjının %30,7'den %28,4'e gerilemesine yol açtı; bu düşüş, faaliyet kârının %26,9 ve net kârın %46,3 azalmasına paralel olarak gerçekleşti.…
 sirket: AG ANADOLU GRUBU HOLDİNG A.Ş.
 kod: AGHOL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 246,79 milyar TL artarken brüt kâr 70,21 milyar TL ve brüt kâr marjı %28,4 önceki %30,7 seviyesinden geriledi; bu, satışların yükselmesine rağmen kârlılığın düşmesinin bir göstergesi. Faaliyet kârı 16,90 milyar TL ve net kâr 2,40 milyar TL, önceki dönem sırasıyla 23,11 milyar TL ve 4,47 milyar TL iken büyük düşüş yaşadı ve net kâr marjı %1,0 önceki %1,9'dan azaldı.
+Hasılatın %2,3 artması, brüt kârın %5,2 düşmesiyle birlikte brüt kâr marjının %30,7'den %28,4'e gerilemesine yol açtı; bu düşüş, faaliyet kârının %26,9 ve net kârın %46,3 azalmasına paralel olarak gerçekleşti. Cari oran 0,95'ten 0,97'ye yükselerek sektör medyanı 1,37'nin altında kalmaya devam etti, ancak net kâr marjı %1,9'dan %1,0'a gerileyerek sektör medyanı –%0,4'ün üzerindeki tek pozitif yüzdeyi korudu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: samat-2026-3-ceyrek
 baslik: SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net kâr marjı %73,3 (sektör medyanı -%0,4) ve özkaynak kârlılığı %5,0 (sektör medyanı -%0,1) artışları, satışların ve kâr marjlarının yükselmesinin özkaynak verimliliğine yansıdığını gösteriyor.…
+ozet: Hasılat 0,05 milyar TL'ye yükselirken özkaynak 0,79 milyar TL'ye ve aktif toplamı 1,05 milyar TL'ye artmış, bu büyüme brüt kâr marjının %26,7'den %37,8'e, net kâr marjının -%24,7'den %73,3'e ve özkaynak kârlılığının -%1,5'ten %5,0'e yükselmesiyle paralel seyretmiştir; cari oran 0,56'dan 0,50'ye…
 sirket: SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.
 kod: SAMAT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net kâr marjı %73,3 (sektör medyanı -%0,4) ve özkaynak kârlılığı %5,0 (sektör medyanı -%0,1) artışları, satışların ve kâr marjlarının yükselmesinin özkaynak verimliliğine yansıdığını gösteriyor. Yatırım harcaması 0,02 milyar TL olarak sabit kalırken, faaliyet nakit akışı ve net borç gibi kalemlerin önceki dönemle karşılaştırılamaz olması, likidite ve borç yapısının henüz net bir trend oluşturmadığını işaret ediyor.
+Hasılat 0,05 milyar TL'ye yükselirken özkaynak 0,79 milyar TL'ye ve aktif toplamı 1,05 milyar TL'ye artmış, bu büyüme brüt kâr marjının %26,7'den %37,8'e, net kâr marjının -%24,7'den %73,3'e ve özkaynak kârlılığının -%1,5'ten %5,0'e yükselmesiyle paralel seyretmiştir; cari oran 0,56'dan 0,50'ye düşmüş, ancak net borç/özkaynak -0,01 kat olarak negatif kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

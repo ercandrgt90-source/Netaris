@@ -1,7 +1,7 @@
 ---
 slug: vrgyo-2026-3-ceyrek
 baslik: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak 5,56 milyar TL'ye ( %8,8 artış) ve aktif toplamı 9,21 milyar TL'ye ( %14,3 artış) yükselmiş, ancak özkaynak kârlılığı -%2,3'e gerileyerek önceki %2,4'ten düşmüş; bu, varlık büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu gösteriyor.
+ozet: Hasılat 0,06 milyar TL'ye yükselirken net kâr –0,13 milyar TL'ye geriledi; gelir artışı kârın negatif kalmasına yetecek maliyet artışlarını dengeleyemedi.…
 sirket: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: VRGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak 5,56 milyar TL'ye ( %8,8 artış) ve aktif toplamı 9,21 milyar TL'ye ( %14,3 artış) yükselmiş, ancak özkaynak kârlılığı -%2,3'e gerileyerek önceki %2,4'ten düşmüş; bu, varlık büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu gösteriyor.
+Hasılat 0,06 milyar TL'ye yükselirken net kâr –0,13 milyar TL'ye geriledi; gelir artışı kârın negatif kalmasına yetecek maliyet artışlarını dengeleyemedi. Özkaynak 5,56 milyar TL'ye (%8,8) artarken özkaynak kârlılığı –%2,3'e düştü ve net kâr marjı –%228,8 ile önceki %357,9'dan geriledi; bu, özkaynakların büyümesine rağmen kârlılığın azalmasının bir göstergesi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

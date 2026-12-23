@@ -1,7 +1,7 @@
 ---
 slug: aztek-2026-3-ceyrek
 baslik: AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1,8 düşmesiyle birlikte brüt kâr %34,4 gerilemiş, bu da brüt kâr marjının %13,2'den %8,8'e düşmesine yol açmıştır; aynı dönemde net kâr –%4,6'dan –%6,8'e gerileyerek özkaynak kârlılığı –%5,5'ten –%9,5'e düşmüştür.
+ozet: Hasılatın %1,8 düşmesi, brüt kârın %34,4 gerilemesiyle birlikte brüt kâr marjının %13,2'den %8,8'e düşmesine yol açtı; bu düşüş, net kâr marjının -%4,6'dan -%6,8'e gerileyerek net kâr marjının da daha olumsuz bir seviyeye inmesine eşlik etti.…
 sirket: AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş.
 kod: AZTEK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,8 düşmesiyle birlikte brüt kâr %34,4 gerilemiş, bu da brüt kâr marjının %13,2'den %8,8'e düşmesine yol açmıştır; aynı dönemde net kâr –%4,6'dan –%6,8'e gerileyerek özkaynak kârlılığı –%5,5'ten –%9,5'e düşmüştür.
+Hasılatın %1,8 düşmesi, brüt kârın %34,4 gerilemesiyle birlikte brüt kâr marjının %13,2'den %8,8'e düşmesine yol açtı; bu düşüş, net kâr marjının -%4,6'dan -%6,8'e gerileyerek net kâr marjının da daha olumsuz bir seviyeye inmesine eşlik etti. Cari oranın 1,67'den 1,47'ye gerilemesi, aktif toplamının %1,7 artmasıyla birlikte likidite seviyesinin hafifçe zayıfladığını, ancak sektör medyanı 1,29'un hâlâ üzerinde kaldığını ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

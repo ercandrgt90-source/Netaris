@@ -1,7 +1,7 @@
 ---
 slug: efor-2026-3-ceyrek
 baslik: EFOR YATIRIM SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1,6 düşmesi brüt kârın %19,5 gerilemesine yol açarken, faaliyet kârı ve FAVÖK'ün sırasıyla %55,2 ve %43,9 artması, maliyet ve gider kalemlerinde iyileşme olduğunu gösteriyor; bu iyileşme net kâr marjının -%15,3'ten -%7,5'e iyileşmesi ve özkaynak kârlılığının -%20,5'ten -%6,9'a…
+ozet: Hasılatın %1,6 düşmesi brüt kârın %19,5 gerilemesine eşlik ederken, brüt kâr marjı %12,8'den %10,5'e gerileyerek sektör medyanı %19,5'in altında kalmıştır; faaliyet kârı ve FAVÖK ise sırasıyla %55,2 ve %43,9 artmış, bu da faaliyet kârı marjı ve FAVÖK marjının iyileşmesine yol açmıştır.…
 sirket: EFOR YATIRIM SANAYİ TİCARET A.Ş.
 kod: EFOR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,6 düşmesi brüt kârın %19,5 gerilemesine yol açarken, faaliyet kârı ve FAVÖK'ün sırasıyla %55,2 ve %43,9 artması, maliyet ve gider kalemlerinde iyileşme olduğunu gösteriyor; bu iyileşme net kâr marjının -%15,3'ten -%7,5'e iyileşmesi ve özkaynak kârlılığının -%20,5'ten -%6,9'a yükselmesiyle birlikte, özkaynakların %44,2 artmasıyla desteklenmiştir. Aktif toplamının %49,9 artması net borcun %61,8 yükselmesiyle birlikte net borç/özkaynak oranının 0,43'ten 0,48'e yükselmesine neden olurken, faaliyet nakit akışının %68,0 düşmesi bu borç artışının likidite üzerindeki baskısını yansıtmaktadır. Oranlar açısından, brüt kâr marjı %10,5 (sektör medyanı %19,5) ve cari oran 1,13 (sektör medyanı 1,57) sektör ortalamalarının altında kalırken, net borç/özkaynak 0,48 (sektör medyanı 0,14) sektör ortalamasının üzerindedir.
+Hasılatın %1,6 düşmesi brüt kârın %19,5 gerilemesine eşlik ederken, brüt kâr marjı %12,8'den %10,5'e gerileyerek sektör medyanı %19,5'in altında kalmıştır; faaliyet kârı ve FAVÖK ise sırasıyla %55,2 ve %43,9 artmış, bu da faaliyet kârı marjı ve FAVÖK marjının iyileşmesine yol açmıştır. Özkaynakların %44,2 artması özkaynak kârlılığını -%20,5'ten -%6,9'a yükseltmiş, net borçtaki %61,8 artış net borç/özkaynak oranını 0,43'ten 0,48'e çıkararak sektör medyanı 0,14'ün üzerine taşımıştır; aynı zamanda aktif toplamının %49,9 artması cari oranı 1,05'ten 1,13'e yükseltmiş, ancak bu oran hâlâ sektör medyanı 1,57'nin altında kalmaktadır. Net kâr marjının -%15,3'ten -%7,5'e iyileşmesi, faaliyet nakit akışı ve yatırım harcamasındaki düşüşlerle birlikte, kârın azalan zararına rağmen likidite akışının zayıfladığını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

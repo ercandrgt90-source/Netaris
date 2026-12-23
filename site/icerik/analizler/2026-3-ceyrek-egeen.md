@@ -1,7 +1,7 @@
 ---
 slug: egeen-2026-3-ceyrek
 baslik: EGE ENDÜSTRİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %49,2 artması brüt kârın %89,8 yükselmesine ve brüt kâr marjının %24,9'dan %31,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %203,7 artması ve net kâr marjının %1,4'ten %17,9'a yükselmesiyle birlikte özkaynak kârlılığının %0,2'den %3,6'ya çıkmasına da yansıdı.…
+ozet: Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek brüt kâr marjının %24,9'dan %31,7'ye, net kâr marjının %1,4'ten %17,9'a ve özkaynak kârlılığının %0,2'den %3,6'ya çıkmasını, bu oranların sektör medyanı (%16,9, -%2,1, -%0,4)…
 sirket: EGE ENDÜSTRİ VE TİCARET A.Ş.
 kod: EGEEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %49,2 artması brüt kârın %89,8 yükselmesine ve brüt kâr marjının %24,9'dan %31,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %203,7 artması ve net kâr marjının %1,4'ten %17,9'a yükselmesiyle birlikte özkaynak kârlılığının %0,2'den %3,6'ya çıkmasına da yansıdı. Net borçun -0,05 milyar TL'ye (sektör medyanı 0,19) gerilemesi özkaynakların %30,9 artmasıyla birlikte cari oranı 3,46'dan 3,33'e düşürürken, faaliyet nakit akışı %81,8 azalarak 0,04 milyar TL'ye (sektör medyanı %16,9) geriledi. Yatırım harcamasının %70,8 azalması ise faaliyet nakit akışındaki düşüşle paralel bir azalmayı gösteriyor.
+Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek brüt kâr marjının %24,9'dan %31,7'ye, net kâr marjının %1,4'ten %17,9'a ve özkaynak kârlılığının %0,2'den %3,6'ya çıkmasını, bu oranların sektör medyanı (%16,9, -%2,1, -%0,4) üzerinde konumlanmasını destekledi; aynı dönemde özkaynak %30,9 artarak 10,04 milyar TL'ye, aktif toplamı %26,1 artarak 12,73 milyar TL'ye yükselirken net borç -0,05 milyar TL'ye (net borç/özkaynak 0,00) gerileyerek likiditeyi iyileştirdi; faaliyet nakit akışı %81,8 düşüp 0,04 milyar TL'ye gerilerken yatırım harcaması %70,8 azalarak 0,08 milyar TL oldu, bu da nakit çıkışının kâr artışına oranla daha sınırlı kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: psdtc-2026-3-ceyrek
 baslik: PERGAMON STATUS DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %23,5 azaldı ve brüt kâr %20,0 düştü; aynı dönemde özkaynak %29,7 artarak 0,28 milyar TL'ye, aktif toplamı %3,2 yükselerek 5,31 milyar TL'ye ulaştı, bu da özkaynak artışıyla varlık büyümesinin paralel seyrini gösteriyor.…
+ozet: Hasılat %23,5 azalsa da brüt kâr hâlâ %93,6'lık yüksek bir marjda kalmış; bu durum, satışların düşmesine rağmen maliyet yapısının çok düşük kalmasını gösteriyor.…
 sirket: PERGAMON STATUS DIŞ TİCARET A.Ş.
 kod: PSDTC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %23,5 azaldı ve brüt kâr %20,0 düştü; aynı dönemde özkaynak %29,7 artarak 0,28 milyar TL'ye, aktif toplamı %3,2 yükselerek 5,31 milyar TL'ye ulaştı, bu da özkaynak artışıyla varlık büyümesinin paralel seyrini gösteriyor. Brüt kâr marjı %89,4'ten %93,6'ya yükselirken net kâr marjı %62,6'dan %12,6'ya geriledi; brüt kâr marjındaki artış, net kâr marjındaki düşüşün temelini oluşturan faaliyet kârı ve net kârın önceki dönemle karşılaştırılamaz seviyelerde olmasıyla ilişkilendirilebilir. Net borç –0,50 milyar TL'ye derinleşirken net borç/özkaynak –1,68'den –1,79'a düşmüş, bu da özkaynak artışıyla birlikte borçluluk oranının daha negatif bir konuma kaydığını gösteriyor.
+Hasılat %23,5 azalsa da brüt kâr hâlâ %93,6'lık yüksek bir marjda kalmış; bu durum, satışların düşmesine rağmen maliyet yapısının çok düşük kalmasını gösteriyor. Özkaynak %29,7 artarken net borç –0,5 milyar TL'ye gerilemiş, bu da özkaynak/kredi oranının –%1,79'dan –%1,68'e yükselmesiyle şirketin finansal kaldıraç seviyesinin daha da negatif (daha az borçlu) bir konuma geldiğini işaret ediyor. Cari oran 1,06'dan 1,04'e hafif yükselmiş, ancak sektör medyanı 1,37 olduğu için likidite açısından sektör ortalamasının altında kalıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

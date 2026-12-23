@@ -1,7 +1,7 @@
 ---
 slug: ozysr-2026-3-ceyrek
 baslik: ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %22,9 artması, aktif toplamının %54,4 yükselmesi ve özkaynakların %34,0 artmasıyla paralel bir büyüme sağlarken, net kârın -0,01 milyar TL'ye düşmesi net kâr marjının -%0,4'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde brüt kâr marjı hafifçe %13,9'a…
+ozet: Hasılatın %22,9 artmasıyla birlikte aktif toplamı %54,4 yükselmiş ve özkaynak %34,0 artarak 4,46 milyar TL'ye ulaşmış; bu büyüme, net kârın -0,01 milyar TL'ye gerilemesi ve net kâr marjının -%0,4 (sektör medyanı -%0,4) seviyesine düşmesiyle aynı dönemde gerçekleşti.…
 sirket: ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.
 kod: OZYSR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,9 artması, aktif toplamının %54,4 yükselmesi ve özkaynakların %34,0 artmasıyla paralel bir büyüme sağlarken, net kârın -0,01 milyar TL'ye düşmesi net kâr marjının -%0,4'e gerilemesine ve özkaynak kârlılığının -%0,3'e inmesine yol açtı; aynı dönemde brüt kâr marjı hafifçe %13,9'a çıkarak %13,7'den yükselmiş, fakat faaliyet nakit akışı %80,3 azalarak 0,25 milyar TL'ye geriledi. Net borçtaki %92,1 artış (2,26 milyar TL) cari oranı 1,02'ye (1,11'den) ve net borç/özkaynak oranını 0,51'e (0,35'ten) yükselterek likidite ve finansal kaldıraçta bir gerilim oluşturdu. Bu değişimler, gelir artışının varlık ve özkaynak büyümesiyle desteklenirken, kârlılık ve nakit üretiminde gerilemeye yol açtığını gösteriyor.
+Hasılatın %22,9 artmasıyla birlikte aktif toplamı %54,4 yükselmiş ve özkaynak %34,0 artarak 4,46 milyar TL'ye ulaşmış; bu büyüme, net kârın -0,01 milyar TL'ye gerilemesi ve net kâr marjının -%0,4 (sektör medyanı -%0,4) seviyesine düşmesiyle aynı dönemde gerçekleşti. Net borç %92,1 artarak 2,26 milyar TL olmuş ve net borç/özkaynak oranı 0,51 (sektör medyanı 0,20) seviyesine yükselirken, faaliyet nakit akışı %80,3 azalarak 0,25 milyar TL'ye gerilemiş; bu, artan borçlanmanın likidite üzerindeki baskısını gösteriyor. Cari oran 1,02 (sektör medyanı 1,37) olarak düşmüş, brüt kâr marjı ise %13,9 (sektör medyanı %22,4) seviyesinde hafifçe artmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

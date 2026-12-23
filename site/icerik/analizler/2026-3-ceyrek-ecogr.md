@@ -1,7 +1,7 @@
 ---
 slug: ecogr-2026-3-ceyrek
 baslik: ECOGREEN ENERJİ HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %180,4 artması, brüt kârın negatiften 0,48 milyar TL'ye ve faaliyet kârının negatiften 0,67 milyar TL'ye yükselmesine paralel olarak gerçekleşti; bu kâr artışları brüt kâr marjının %14,0'a (sektör medyanı %13,1) ve net kâr marjının %21,1'e (sektör medyanı %2,1) çıkmasını sağladı.…
+ozet: Hasılatın %180,4 artması, brüt kârın negatiften 0,48 milyar TL'ye ve faaliyet kârının negatiften 0,67 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının %-6,2'den %14,0'e ve net kâr marjının %0,4'ten %21,1'e çıkmasına zemin hazırladı; özkaynak ve aktif toplamının sırasıyla %42,2 ve %36,6…
 sirket: ECOGREEN ENERJİ HOLDİNG A.Ş.
 kod: ECOGR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %180,4 artması, brüt kârın negatiften 0,48 milyar TL'ye ve faaliyet kârının negatiften 0,67 milyar TL'ye yükselmesine paralel olarak gerçekleşti; bu kâr artışları brüt kâr marjının %14,0'a (sektör medyanı %13,1) ve net kâr marjının %21,1'e (sektör medyanı %2,1) çıkmasını sağladı. Özkaynak ve aktif toplamı sırasıyla %42,2 artarak 21,36 milyar TL ve %36,6 artarak 42,28 milyar TL'ye yükselirken, net borç %11,8 artarak 9,91 milyar TL oldu; bu durum cari oranı 0,44'ten 0,79'a (sektör medyanı 0,86) ve net borç/özkaynak oranını 0,59'dan 0,46'ya (sektör medyanı 0,13) iyileştirdi. Yatırım harcaması %41,2 artarak 0,11 milyar TL'ye yükselmiş, faaliyet nakit akışı ise önceki dönemle karşılaştırılamaz seviyelerde kaldı.
+Hasılatın %180,4 artması, brüt kârın negatiften 0,48 milyar TL'ye ve faaliyet kârının negatiften 0,67 milyar TL'ye yükselmesine, dolayısıyla brüt kâr marjının %-6,2'den %14,0'e ve net kâr marjının %0,4'ten %21,1'e çıkmasına zemin hazırladı; özkaynak ve aktif toplamının sırasıyla %42,2 ve %36,6 artması bu kârlılık iyileşmesinin bilanço temelli destekleyicisi oldu. Yatırım harcamasının %41,2 artması, artan faaliyet nakit akışıyla (karşılaştırılamaz) desteklenmiş olabileceği izlenimini verir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,7 +1,7 @@
 ---
 slug: glyho-2026-3-ceyrek
 baslik: GLOBAL YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %55,3 artarken brüt kâr %2,9 azaldı; bu durum brüt kâr marjının %44,6'dan %27,9'a düşmesiyle tutarlı ve sektör medyanı %22,4'ün üzerinde kalmasını sağladı.…
+ozet: Hasılat %55,3 artarken brüt kâr %2,9 azaldı; bu, satışların maliyet oranının yükselmesiyle brüt kâr marjının %44,6'dan %27,9'a düşmesinden kaynaklanıyor. Faaliyet kârı ve FAVÖK artışları, faaliyet nakit akışının %47,7 yükselmesi ve yatırım harcamasının %22,2 artmasına paralel olarak gerçekleşti.
 sirket: GLOBAL YATIRIM HOLDİNG A.Ş.
 kod: GLYHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %55,3 artarken brüt kâr %2,9 azaldı; bu durum brüt kâr marjının %44,6'dan %27,9'a düşmesiyle tutarlı ve sektör medyanı %22,4'ün üzerinde kalmasını sağladı. Faaliyet kârı ve FAVÖK hafif artış gösterdi (%3,3 ve %1,9), ancak net kâr %6,4 azaldığı için net kâr marjı %9,2'den %5,6'ya geriledi; sektör medyanı –%0,4 olduğu için hâlâ pozitif bir seviyede bulunuyor.
+Hasılat %55,3 artarken brüt kâr %2,9 azaldı; bu, satışların maliyet oranının yükselmesiyle brüt kâr marjının %44,6'dan %27,9'a düşmesinden kaynaklanıyor. Faaliyet kârı ve FAVÖK artışları, faaliyet nakit akışının %47,7 yükselmesi ve yatırım harcamasının %22,2 artmasına paralel olarak gerçekleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,13 +1,13 @@
 ---
 slug: burva-2026-3-ceyrek
 baslik: BURÇELİK VANA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %149,6 artarken aktif toplamı %66,2 yükselmiş, bu artış net borcun 0,05 milyar TL'ye çıkması ve cari oranın 1,25'e gerilemesiyle birlikte özkaynakların %6,8 azalarak 0,08 milyar TL'ye düşmesiyle dengelenmiştir; brüt kâr marjının %2,8 (sektör medyanı %22,7) seviyesinde kalması ve net kâr…
+ozet: Brüt kâr marjı %2,8'e, net kâr marjı -%29,4'e ve özkaynak kârlılığı -%20,8'e yükselmiş; bu iyileşmeler, cari oranın 2,81'den 1,25'e düşmesiyle likidite rezervlerinin azalması ve faaliyet kârı ile FAVÖK gibi kalemlerin sıfıra yakın seviyelerden karşılaştırılamaz hâle gelmesi arasında bir denge…
 sirket: BURÇELİK VANA SANAYİ VE TİCARET A.Ş.
 kod: BURVA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-20
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılat %149,6 artarken aktif toplamı %66,2 yükselmiş, bu artış net borcun 0,05 milyar TL'ye çıkması ve cari oranın 1,25'e gerilemesiyle birlikte özkaynakların %6,8 azalarak 0,08 milyar TL'ye düşmesiyle dengelenmiştir; brüt kâr marjının %2,8 (sektör medyanı %22,7) seviyesinde kalması ve net kâr marjının -%29,4 (sektör medyanı -%0,1) olması, faaliyet ve FAVÖK kârlarının -0,01 milyar TL'de sabit kalmasıyla birlikte özkaynak kârlılığının -%20,8 (sektör medyanı -%0,0) olmasına yol açmıştır. Faaliyet nakit akışı -0,05 milyar TL'ye gerilemiş ve yatırım harcaması hâlâ 0,00 milyar TL olduğu için likidite sıkıntısı artmış, bu da net borç/özkaynak oranının 0,67'ye (sektör medyanı 0,16) yükselmesine yansımıştır. Bu göstergeler, gelir artışının varlık büyümesi ve borçlanma artışıyla eş zamanlı, kârlılık ve nakit akışı üzerinde olumsuz etkiler yarattığını göstermektedir.
+Brüt kâr marjı %2,8'e, net kâr marjı -%29,4'e ve özkaynak kârlılığı -%20,8'e yükselmiş; bu iyileşmeler, cari oranın 2,81'den 1,25'e düşmesiyle likidite rezervlerinin azalması ve faaliyet kârı ile FAVÖK gibi kalemlerin sıfıra yakın seviyelerden karşılaştırılamaz hâle gelmesi arasında bir denge arayışını yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %149,6 |
+| Hasılat | %92,4 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | -%6,8 |
 | Aktif toplamı | %66,2 |
-| Ticari alacaklar | %340,4 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %31,7 |
-| Yatırım harcaması | %519,2 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,6 +57,7 @@ Hasılat %149,6 artarken aktif toplamı %66,2 yükselmiş, bu artış net borcun
 | Faaliyet nakit akışı | -0,05 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | -0,05 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -68,21 +76,21 @@ Hasılat %149,6 artarken aktif toplamı %66,2 yükselmiş, bu artış net borcun
 | Faaliyet nakit akışı | -0,05 | -0,02 | -0,02 | 0,00 |
 | Yatırım harcaması | 0,00 | — | — | 0,00 |
 | Serbest nakit akışı | -0,05 | — | — | 0,00 |
-| Finansman gideri | — | 0,00 | 0,00 | 0,00 |
+| Finansman gideri | 0,00 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 69 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %2,8 | %22,7 |
-| Net kâr marjı | -%29,4 | -%0,1 |
-| Özkaynak kârlılığı | -%20,8 | -%0,0 |
-| Cari oran | 1,25 | 1,40 |
-| Net borç / özkaynak | 0,67 | 0,16 |
+| Brüt kâr marjı | %2,8 | %22,4 |
+| Net kâr marjı | -%29,4 | -%0,4 |
+| Özkaynak kârlılığı | -%20,8 | -%0,1 |
+| Cari oran | 1,25 | 1,37 |
+| Net borç / özkaynak | 0,67 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,12 +98,8 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 69 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %149,6 arttı.
+- Hasılat reel olarak %92,4 arttı.
 - Brüt marj 7,7 puan genişledi (-%4,9 → %2,8).
-
-**Dikkat gerektirenler**
-
-- Net kâr reel olarak -%10,3 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

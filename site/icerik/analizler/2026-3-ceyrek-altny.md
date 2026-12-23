@@ -1,7 +1,7 @@
 ---
 slug: altny-2026-3-ceyrek
 baslik: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %91,6 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %84,8-%824,7 arasında artışlara yol açmış; bu artışlar brüt kâr marjının %53,0'dan %51,1'e hafif düşmesine rağmen net kâr marjının %4,1'den %19,9'a yükselmesiyle kârlılıkta belirgin iyileşme olarak yansımıştır.…
+ozet: Hasılat 1,07 milyar TL'ye yükselirken brüt kâr 0,55 milyar TL, faaliyet kârı 0,41 milyar TL, FAVÖK 0,49 milyar TL ve net kâr 0,21 milyar TL de artış gösterdi; brüt kâr marjı %51,1 (önceki %53,0) ve net kâr marjı %19,9 (önceki %4,1) ise önceki döneme göre farklı yönlerde değişti.…
 sirket: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.
 kod: ALTNY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %91,6 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %84,8-%824,7 arasında artışlara yol açmış; bu artışlar brüt kâr marjının %53,0'dan %51,1'e hafif düşmesine rağmen net kâr marjının %4,1'den %19,9'a yükselmesiyle kârlılıkta belirgin iyileşme olarak yansımıştır. Özkaynak %31,0 artarken aktif toplamı %48,5 yükselmiş, fakat net borç %169,8 artmış ve net borç/özkaynak oranı 0,23'ten 0,47'ye çıkmış; aynı dönemde faaliyet nakit akışı –0,14 milyar TL'ye iyileşirken yatırım harcaması %46,7 azalarak 0,06 milyar TL'ye gerilemiştir. Cari oran 1,43'ten 1,17'ye düşmüş, bu da likidite seviyesinin hafif gerilemesine işaret ederken, sektör medyanı (1,37) altında kalmıştır.
+Hasılat 1,07 milyar TL'ye yükselirken brüt kâr 0,55 milyar TL, faaliyet kârı 0,41 milyar TL, FAVÖK 0,49 milyar TL ve net kâr 0,21 milyar TL de artış gösterdi; brüt kâr marjı %51,1 (önceki %53,0) ve net kâr marjı %19,9 (önceki %4,1) ise önceki döneme göre farklı yönlerde değişti. Özkaynak 6,38 milyar TL'ye (önceki %31,0) ve aktif toplamı 13,74 milyar TL'ye (önceki %48,5) yükselirken net borç 3,00 milyar TL (önceki %169,8) ve net borç/özkaynak 0,47 (önceki 0,23) de artış kaydetti; cari oran 1,17 (önceki 1,43) ise geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

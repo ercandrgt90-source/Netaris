@@ -1,7 +1,7 @@
 ---
 slug: segyo-2026-3-ceyrek
 baslik: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %171,4 artması, net kârın -%38,7'ye yükselmesiyle birlikte zarar seviyesinin hafiflemesi ve özkaynak kârlılığının -%0,8'e çıkması, gelir artışının maliyet ve faiz giderlerini kısmen dengelediğini gösteriyor.…
+ozet: Hasılat 0,14 milyar TL'ye yükselirken net kâr -0,06 milyar TL'ye iyileşmiş, bu da net kâr marjının -%38,7'ye (sektör medyanı %15,5) ve özkaynak kârlılığının -%0,8'e (sektör medyanı %0,4) yükselmesine yol açtı; özkaynak 7,36 milyar TL (sektör medyanı yok) ve aktif toplamı 8,29 milyar TL (sektör…
 sirket: ŞEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SEGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %171,4 artması, net kârın -%38,7'ye yükselmesiyle birlikte zarar seviyesinin hafiflemesi ve özkaynak kârlılığının -%0,8'e çıkması, gelir artışının maliyet ve faiz giderlerini kısmen dengelediğini gösteriyor. Net borçtaki %65,4 artış, net borç/özkaynak oranının 0,04'e yükselmesiyle birlikte özkaynakların büyümesine kıyasla borç finansmanının daha hızlı genişlediğini, ancak sektör medyanı 0,02'nin hâlâ altında kalmadığını işaret ediyor. Aktif toplamının %2,3 artışı, özkaynakların %4,8 artışıyla paralel seyrederek varlık büyümesinin özkaynak artışını desteklediğini ortaya koyuyor.
+Hasılat 0,14 milyar TL'ye yükselirken net kâr -0,06 milyar TL'ye iyileşmiş, bu da net kâr marjının -%38,7'ye (sektör medyanı %15,5) ve özkaynak kârlılığının -%0,8'e (sektör medyanı %0,4) yükselmesine yol açtı; özkaynak 7,36 milyar TL (sektör medyanı yok) ve aktif toplamı 8,29 milyar TL (sektör medyanı yok) ise hafif artış gösterdi. Net borç 0,30 milyar TL'ye (sektör medyanı 0,02) yükselmiş, bu da net borç/özkaynak oranının 0,04'e (sektör medyanı 0,02) çıkmasına neden oldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
