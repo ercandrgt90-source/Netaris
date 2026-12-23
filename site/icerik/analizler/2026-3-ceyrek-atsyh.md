@@ -1,7 +1,7 @@
 ---
 slug: atsyh-2026-3-ceyrek
 baslik: ATLANTİS YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %159,7 artması, brüt kârın %498,6 yükselmesine yol açarak brüt kâr marjının %27,9 seviyesine, sektör medyanının %16,9'unu aşmasına neden oldu; aynı artış aktif toplamı %142,5 yükselttiği için özkaynak %18,8 artarken özkaynak kârlılığı %2,3'e, sektör ortalamasının %-0,4'ünün üzerinde…
+ozet: Faaliyet kârı ve FAVÖK negatif değişim gösterirken net kâr hâlâ sıfır olduğu için net kâr marjı %4,1'e, sektörün negatif %-2,1 ortalamasının üzerine çıktı; bu durum, artan satışların kârlılıkta tam yansımamış olmasına işaret eder.…
 sirket: ATLANTİS YATIRIM HOLDİNG A.Ş.
 kod: ATSYH
 donem: 2026 3. çeyrek
@@ -18,21 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %159,7 artması, brüt kârın %498,6 yükselmesine yol açarak brüt kâr marjının %27,9 seviyesine, sektör medyanının %16,9'unu aşmasına neden oldu; aynı artış aktif toplamı %142,5 yükselttiği için özkaynak %18,8 artarken özkaynak kârlılığı %2,3'e, sektör ortalamasının %-0,4'ünün üzerinde çıktı. Faaliyet kârı ve FAVÖK negatif değişim gösterirken net kâr hâlâ sıfır olduğu için net kâr marjı %4,1'e, sektörün negatif %-1,6 ortalamasının üzerine çıktı; bu durum, artan satışların kârlılıkta tam yansımamış olmasına işaret eder. Cari oran 0,63 ile sektör medyanı 1,31'in altında kalırken net borç/özkaynak oranı 0,01 ile medyan 0,24'ün çok altında kalması, likidite sıkıntısının özkaynak yapısına göre daha düşük borçlanma riskiyle dengelendiğini gösterir.
+Faaliyet kârı ve FAVÖK negatif değişim gösterirken net kâr hâlâ sıfır olduğu için net kâr marjı %4,1'e, sektörün negatif %-2,1 ortalamasının üzerine çıktı; bu durum, artan satışların kârlılıkta tam yansımamış olmasına işaret eder. Cari oran 0,63 ile sektör medyanı 1,32'in altında kalırken net borç/özkaynak oranı 0,01 ile medyan 0,19'ün çok altında kalması, likidite sıkıntısının özkaynak yapısına göre daha düşük borçlanma riskiyle dengelendiğini gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %159,7 |
-| Brüt kâr | %498,6 |
-| Faaliyet kârı | -%64,7 |
-| FAVÖK | -%31,1 |
+| Hasılat | %100,2 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %18,8 |
 | Aktif toplamı | %142,5 |
 | Ticari alacaklar | %75,5 |
 | Stoklar | %88,8 |
-| Faaliyet nakit akışı | %1331100,0 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -51,6 +53,7 @@ Hasılatın %159,7 artması, brüt kârın %498,6 yükselmesine yol açarak brü
 | Stoklar | 0,06 milyar TL |
 | Net borç | 0,00 milyar TL |
 | Faaliyet nakit akışı | 0,13 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -67,21 +70,21 @@ Hasılatın %159,7 artması, brüt kârın %498,6 yükselmesine yol açarak brü
 | Stoklar | 0,06 | 0,03 | 0,03 | 0,03 |
 | Net borç | 0,00 | 0,00 | 0,00 | 0,00 |
 | Faaliyet nakit akışı | 0,13 | 0,00 | 0,00 | 0,00 |
-| Finansman gideri | — | 0,00 | 0,00 | 0,00 |
+| Finansman gideri | 0,00 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 69 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %27,9 | %16,9 |
-| Net kâr marjı | %4,1 | -%1,6 |
+| Net kâr marjı | %4,1 | -%2,1 |
 | Özkaynak kârlılığı | %2,3 | -%0,4 |
-| Cari oran | 0,63 | 1,31 |
-| Net borç / özkaynak | 0,01 | 0,24 |
+| Cari oran | 0,63 | 1,32 |
+| Net borç / özkaynak | 0,01 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -89,7 +92,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %159,7 arttı.
+- Hasılat reel olarak %100,2 arttı.
 - Brüt marj 15,8 puan genişledi (%12,1 → %27,9).
 - Faaliyet nakit akışı net kârın 36,67 katı; kâr nakde dönüyor.
 

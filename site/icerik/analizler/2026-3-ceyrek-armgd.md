@@ -1,7 +1,7 @@
 ---
 slug: armgd-2026-3-ceyrek
 baslik: ARMADA GIDA TİCARET SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,4 artması brüt kârın %42,3 yükselmesine, ardından faaliyet kârının %69,6 ve FAVÖK'ün %60,9 artmasına yol açarken, net kâr negatif bir seyir izleyerek %-350,8 düşmüş; bu durum artan gelir ve kâr kalemlerinin net kâr üzerindeki negatif etkisini gösteriyor.…
+ozet: Cari oran 1,78 ile sektör medyanı 1,57'in üzerinde kalırken, brüt kâr marjı %20,1 sektör medyanı %19,5'e eşit, fakat net kâr marjı –%16,5 ve özkaynak kârlılığı –%7,0 sektör ortalamalarının çok altında seyrediyor.
 sirket: ARMADA GIDA TİCARET SANAYİ A.Ş.
 kod: ARMGD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,4 artması brüt kârın %42,3 yükselmesine, ardından faaliyet kârının %69,6 ve FAVÖK'ün %60,9 artmasına yol açarken, net kâr negatif bir seyir izleyerek %-350,8 düşmüş; bu durum artan gelir ve kâr kalemlerinin net kâr üzerindeki negatif etkisini gösteriyor. Cari oran 1,78 ile sektör medyanı 1,61'in üzerinde kalırken, brüt kâr marjı %20,1 sektör medyanı %19,4'e eşit, fakat net kâr marjı –%16,5 ve özkaynak kârlılığı –%7,0 sektör ortalamalarının çok altında seyrediyor.
+Cari oran 1,78 ile sektör medyanı 1,57'in üzerinde kalırken, brüt kâr marjı %20,1 sektör medyanı %19,5'e eşit, fakat net kâr marjı –%16,5 ve özkaynak kârlılığı –%7,0 sektör ortalamalarının çok altında seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -80,15 +80,15 @@ Hasılatın %34,4 artması brüt kârın %42,3 yükselmesine, ardından faaliyet
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %20,1 | %19,4 |
-| Net kâr marjı | -%16,5 | -%1,2 |
-| Özkaynak kârlılığı | -%7,0 | -%0,1 |
-| Cari oran | 1,78 | 1,61 |
-| Net borç / özkaynak | 1,15 | 0,16 |
+| Brüt kâr marjı | %20,1 | %19,5 |
+| Net kâr marjı | -%16,5 | %0,1 |
+| Özkaynak kârlılığı | -%7,0 | %0,1 |
+| Cari oran | 1,78 | 1,57 |
+| Net borç / özkaynak | 1,15 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

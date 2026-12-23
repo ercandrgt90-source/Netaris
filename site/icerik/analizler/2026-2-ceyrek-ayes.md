@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,3 düşmesi brüt kârın da %7,0 azalmasına yol açarken, faaliyet kârı ve FAVÖK artışları, maliyet ve giderlerdeki daha düşük oranlı iyileşmelerin etkisiyle gerçekleşti; bu durum net kâr marjının %13,2'ye yükselmesi ve özkaynak kârlılığının %16,1'e çıkmasıyla da destekleniyor. Özkaynak ve aktif toplamının sırasıyla %150,5 ve %104,6 artması, net borcun %20,0 artışıyla birlikte net borç/özkaynak oranının 0,17'ye gerilemesine ve cari oranın 1,52'ye yükselmesine yansıyor. Yatırım harcamasındaki %237,1 artış, faaliyet nakit akışının negatiften pozitife dönmesiyle birlikte şirketin likidite ve büyüme kapasitesinin güçlendiğini gösteriyor.
+Hasılatın %16,3 düşmesi brüt kârın da %7,0 azalmasına yol açarken, faaliyet kârı ve FAVÖK artışları, maliyet ve giderlerdeki daha düşük oranlı iyileşmelerin etkisiyle gerçekleşti; bu durum net kâr marjının %13,2'ye yükselmesi ve özkaynak kârlılığının %16,1'e çıkmasıyla da destekleniyor. Yatırım harcamasındaki %237,1 artış, faaliyet nakit akışının negatiften pozitife dönmesiyle birlikte şirketin likidite ve büyüme kapasitesinin güçlendiğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %16,3 düşmesi brüt kârın da %7,0 azalmasına yol açarken, faal
 | Hasılat | -%16,3 |
 | Brüt kâr | -%7,0 |
 | Faaliyet kârı | %83,1 |
-| FAVÖK | %39,7 |
+| FAVÖK | %54,1 |
 | Özkaynak | %150,5 |
 | Aktif toplamı | %104,6 |
 | Ticari alacaklar | %102,5 |
@@ -64,7 +64,7 @@ Hasılatın %16,3 düşmesi brüt kârın da %7,0 azalmasına yol açarken, faal
 | Hasılat | 5,12 | 7,43 | 6,11 | 5,40 |
 | Brüt kâr | 0,19 | 0,36 | 0,21 | 0,19 |
 | Faaliyet kârı | 0,05 | 0,12 | 0,03 | -0,07 |
-| FAVÖK | 0,08 | 0,16 | 0,06 | -0,04 |
+| FAVÖK | 0,08 | 0,15 | 0,05 | -0,05 |
 | Net kâr | 0,67 | 1,15 | -0,15 | 0,08 |
 | Özkaynak | 4,19 | 3,04 | 1,67 | 2,02 |
 | Aktif toplamı | 8,01 | 5,76 | 3,91 | 4,01 |
@@ -80,15 +80,15 @@ Hasılatın %16,3 düşmesi brüt kârın da %7,0 azalmasına yol açarken, faal
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %3,7 | %14,1 |
-| Net kâr marjı | %13,2 | %2,4 |
-| Özkaynak kârlılığı | %16,1 | %1,1 |
-| Cari oran | 1,52 | 1,36 |
-| Net borç / özkaynak | 0,17 | 0,19 |
+| Brüt kâr marjı | %3,7 | %15,0 |
+| Net kâr marjı | %13,2 | %3,6 |
+| Özkaynak kârlılığı | %16,1 | %1,7 |
+| Cari oran | 1,52 | 1,52 |
+| Net borç / özkaynak | 0,17 | 0,06 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,9 +96,8 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 38 şirk
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %553,9 arttı.
 - Cari oran 1,52; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
-- Özkaynak kârlılığı %16,1; sektör medyanı %1,1.
+- Özkaynak kârlılığı %16,1; sektör medyanı %1,7.
 
 **Dikkat gerektirenler**
 

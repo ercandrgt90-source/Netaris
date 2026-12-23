@@ -26,7 +26,7 @@ Hasılat, brüt kâr, faaliyet kârı ve net kâr aynı negatif değere geriledi
 | --- | ---: |
 | Özkaynak | %23,9 |
 | Aktif toplamı | %24,0 |
-| Finansman gideri | -%99,5 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -62,24 +62,15 @@ Hasılat, brüt kâr, faaliyet kârı ve net kâr aynı negatif değere geriledi
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Özkaynak kârlılığı | -%20,7 | -%2,3 |
-| Cari oran | 22,38 | 5,14 |
+| Özkaynak kârlılığı | -%20,7 | %0,1 |
+| Cari oran | 22,38 | 2,56 |
 | Net borç / özkaynak | -0,02 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%20,7; sektör medyanı -%2,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

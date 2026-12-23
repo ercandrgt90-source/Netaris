@@ -1,7 +1,7 @@
 ---
 slug: klrho-2026-3-ceyrek
 baslik: KİLER HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjının %61,8'e (sektör medyanı %23,2) çıkmasını sağladı; bu yüksek marjın ardından faaliyet kârı ve FAVÖK de sırasıyla %287,3 ve %248,0 artarak kârlılık kalemlerini destekledi.…
+ozet: Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjının %61,8'e (sektör medyanı %22,4) çıkmasını sağladı; bu yüksek marjın ardından faaliyet kârı ve FAVÖK de sırasıyla %287,3 ve %248,0 artarak kârlılık kalemlerini destekledi.
 sirket: KİLER HOLDİNG A.Ş.
 kod: KLRHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjının %61,8'e (sektör medyanı %23,2) çıkmasını sağladı; bu yüksek marjın ardından faaliyet kârı ve FAVÖK de sırasıyla %287,3 ve %248,0 artarak kârlılık kalemlerini destekledi. Net kârın -%3,2'ye (sektör medyanı -%0,1) gerilemesi, faaliyet nakit akışının -0,78 milyar TL'ye (önceki dönemde +0,44 milyar TL) dönüşmesi ve yatırım harcamasının %65,5 azalmasıyla birlikte özkaynak kârlılığının -%0,3'e (sektör medyanı -%0,0) düşmesine yol açtı. Özkaynakların %33,1 artması ve negatif net borç (-9,01 milyar TL) sayesinde cari oran 1,89 (sektör medyanı 1,40) ve net borç/özkaynak -0,16 (sektör medyanı 0,16) gibi likidite ve finansal yapı göstergeleri iyileşti.
+Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjının %61,8'e (sektör medyanı %22,4) çıkmasını sağladı; bu yüksek marjın ardından faaliyet kârı ve FAVÖK de sırasıyla %287,3 ve %248,0 artarak kârlılık kalemlerini destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,6 +33,7 @@ Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjını
 | Ticari alacaklar | %70,8 |
 | Stoklar | %36,5 |
 | Yatırım harcaması | -%65,5 |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | %47,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,15 +80,15 @@ Hasılatın %69,4 artması brüt kârı %156,7 yükselterek brüt kâr marjını
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %61,8 | %23,2 |
-| Net kâr marjı | -%3,2 | -%0,1 |
-| Özkaynak kârlılığı | -%0,3 | -%0,0 |
-| Cari oran | 1,89 | 1,40 |
-| Net borç / özkaynak | -0,16 | 0,16 |
+| Brüt kâr marjı | %61,8 | %22,4 |
+| Net kâr marjı | -%3,2 | -%0,4 |
+| Özkaynak kârlılığı | -%0,3 | -%0,1 |
+| Cari oran | 1,89 | 1,37 |
+| Net borç / özkaynak | -0,16 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

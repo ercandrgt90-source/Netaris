@@ -1,7 +1,7 @@
 ---
 slug: akfye-2026-3-ceyrek
 baslik: AKFEN YENİLENEBİLİR ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir.…
+ozet: Cari oranın 0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
 sirket: AKFEN YENİLENEBİLİR ENERJİ A.Ş.
 kod: AKFYE
 donem: 2026 3. çeyrek
@@ -18,21 +18,22 @@ sayimlar:
 
 ## Özet
 
-Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özkaynak kârlılığının %0,2'ye gerilemesi faaliyet nakit akışının %16,9 düşmesi ve yatırım harcamasının %92,2 azalmasıyla paralel bir seyir izlemiştir. Cari oranın 0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
+Cari oranın 0,59'a düşmesi ise artan kısa vadeli borçların ve azalan nakit akışının bir sonucudur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %26,5 |
-| Net kâr | %5,4 |
+| Hasılat | -%2,5 |
+| Net kâr | -%18,7 |
 | Özkaynak | %54,6 |
 | Aktif toplamı | %38,2 |
 | Ticari alacaklar | %0,7 |
-| Stoklar | -%56,2 |
+| Stoklar | karşılaştırılamaz |
 | Net borç | %12,3 |
-| Faaliyet nakit akışı | -%16,9 |
-| Yatırım harcaması | -%92,2 |
+| Faaliyet nakit akışı | -%36,9 |
+| Yatırım harcaması | -%93,9 |
+| Finansman gideri | %187,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,6 +51,7 @@ Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özk
 | Faaliyet nakit akışı | 1,09 milyar TL |
 | Yatırım harcaması | 0,13 milyar TL |
 | Serbest nakit akışı | 0,96 milyar TL |
+| Finansman gideri | 0,24 milyar TL |
 
 ## Son dört dönem
 
@@ -65,20 +67,20 @@ Net kârın sadece %5,4 artması net kâr marjını %8,8'de sabit tutarken, özk
 | Faaliyet nakit akışı | 1,09 | 0,84 | 0,34 | 2,17 |
 | Yatırım harcaması | 0,13 | 0,03 | 0,14 | 1,70 |
 | Serbest nakit akışı | 0,96 | 0,81 | 0,20 | 0,47 |
-| Finansman gideri | — | 0,21 | 0,24 | — |
+| Finansman gideri | 0,24 | 0,21 | 0,24 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 17 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %8,8 | %8,8 |
-| Özkaynak kârlılığı | %0,2 | %1,0 |
-| Cari oran | 0,59 | 0,87 |
-| Net borç / özkaynak | 0,15 | 0,10 |
+| Net kâr marjı | %8,8 | %2,1 |
+| Özkaynak kârlılığı | %0,2 | %0,3 |
+| Cari oran | 0,59 | 0,86 |
+| Net borç / özkaynak | 0,15 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -86,12 +88,11 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 17 şi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %26,5 arttı.
-- Net kâr reel olarak %5,4 arttı.
 - Faaliyet nakit akışı net kârın 6,49 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**
 
+- Net kâr reel olarak -%18,7 geriledi.
 - Cari oran 0,59; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

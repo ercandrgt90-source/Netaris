@@ -1,7 +1,7 @@
 ---
 slug: sktas-2026-3-ceyrek
 baslik: SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3 düşmüş, bu da brüt kâr marjının %15,9'dan sektör medyanı %16,2'ye yakın seviyede kalmasına yol açmıştır; aynı dönemde faaliyet kârı ve FAVÖK büyük ölçüde gerileyerek net kârın -%2,1'lik negatif marja sürüklenmesi, özkaynak…
+ozet: Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3 düşmüş, bu da brüt kâr marjının %15,9'dan sektör medyanı %16,9'a yakın seviyede kalmasına yol açmıştır; aynı dönemde faaliyet kârı ve FAVÖK büyük ölçüde gerileyerek net kârın -%2,1'lik negatif marja sürüklenmesi, özkaynak…
 sirket: SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.
 kod: SKTAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3 düşmüş, bu da brüt kâr marjının %15,9'dan sektör medyanı %16,2'ye yakın seviyede kalmasına yol açmıştır; aynı dönemde faaliyet kârı ve FAVÖK büyük ölçüde gerileyerek net kârın -%2,1'lik negatif marja sürüklenmesi, özkaynak kârlılığının -%0,4'e gerilemesiyle birlikte özkaynakların %24,7 artışı net borcun %46,3 yükselmesine rağmen net borç/özkaynak oranının 0,33'e (sektör medyanı 0,19) çıkmasına neden olmuştur. Faaliyet nakit akışının önceki dönemdeki -0,14 milyar TL'den 0,01 milyar TL'ye geçişi, yatırım harcamasının %32,4 artmasıyla birlikte likidite ihtiyacını bir nebze dengeleyerek cari oranı 0,86'ya (sektör medyanı 1,35) çekmiştir. Dolayısıyla gelir artışı bilanço büyüklüğünü artırırken kârlılık göstergeleri gerilemiş, borçlanma artışı ise özkaynak artışıyla kısmen karşılanmıştır.
+Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3 düşmüş, bu da brüt kâr marjının %15,9'dan sektör medyanı %16,9'a yakın seviyede kalmasına yol açmıştır; aynı dönemde faaliyet kârı ve FAVÖK büyük ölçüde gerileyerek net kârın -%2,1'lik negatif marja sürüklenmesi, özkaynak kârlılığının -%0,4'e gerilemesiyle birlikte özkaynakların %24,7 artışı net borcun %46,3 yükselmesine rağmen net borç/özkaynak oranının 0,33'e (sektör medyanı 0,19) çıkmasına neden olmuştur. Faaliyet nakit akışının önceki dönemdeki -0,14 milyar TL'den 0,01 milyar TL'ye geçişi, yatırım harcamasının %32,4 artmasıyla birlikte likidite ihtiyacını bir nebze dengeleyerek cari oranı 0,86'ya (sektör medyanı 1,32) çekmiştir. Dolayısıyla gelir artışı bilanço büyüklüğünü artırırken kârlılık göstergeleri gerilemiş, borçlanma artışı ise özkaynak artışıyla kısmen karşılanmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,6 +32,7 @@ Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3
 | Ticari alacaklar | %41,2 |
 | Stoklar | %49,3 |
 | Net borç | %46,3 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | %32,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -77,14 +78,14 @@ Hasılatın %33,7 artmasıyla aktif toplamı %37,0 yükselirken brüt kâr %35,3
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,9 | %16,2 |
-| Net kâr marjı | -%2,1 | -%1,9 |
+| Brüt kâr marjı | %15,9 | %16,9 |
+| Net kâr marjı | -%2,1 | -%2,1 |
 | Özkaynak kârlılığı | -%0,4 | -%0,4 |
-| Cari oran | 0,86 | 1,35 |
+| Cari oran | 0,86 | 1,32 |
 | Net borç / özkaynak | 0,33 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

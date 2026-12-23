@@ -1,7 +1,7 @@
 ---
 slug: bioen-2026-3-ceyrek
 baslik: BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net kâr marjı ve özkaynak kârlılığı hâlâ negatif seviyelerde kalmış; bu durum, artan satışların kâra tam yansımadığını gösteriyor.…
+ozet: Özkaynakların %28,2 düşmesi ve net borç/özkaynak oranının 2,11'e (sektör medyanı 0,13) yükselmesi, net borcun %32,4 artışıyla birlikte finansal kaldıraçta belirgin bir artışa işaret ediyor.
 sirket: BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş.
 kod: BIOEN
 donem: 2026 3. çeyrek
@@ -18,20 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net kâr marjı ve özkaynak kârlılığı hâlâ negatif seviyelerde kalmış; bu durum, artan satışların kâra tam yansımadığını gösteriyor. Özkaynakların %28,2 düşmesi ve net borç/özkaynak oranının 2,11'e (sektör medyanı 0,09) yükselmesi, net borcun %32,4 artışıyla birlikte finansal kaldıraçta belirgin bir artışa işaret ediyor. Cari oranın 0,27 (sektör medyanı 0,86) olması, kısa vadeli likidite durumunun, faaliyet nakit akışının %63,7 azalmasıyla birlikte zayıfladığını ortaya koyuyor.
+Özkaynakların %28,2 düşmesi ve net borç/özkaynak oranının 2,11'e (sektör medyanı 0,13) yükselmesi, net borcun %32,4 artışıyla birlikte finansal kaldıraçta belirgin bir artışa işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %31,3 |
+| Hasılat | %1,2 |
 | Özkaynak | -%28,2 |
 | Aktif toplamı | %15,2 |
 | Ticari alacaklar | %26,7 |
 | Stoklar | -%13,9 |
 | Net borç | %32,4 |
-| Faaliyet nakit akışı | -%63,7 |
-| Yatırım harcaması | -%43,8 |
+| Faaliyet nakit akışı | -%17,9 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | %8,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -49,6 +50,7 @@ Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net k�
 | Faaliyet nakit akışı | 0,11 milyar TL |
 | Yatırım harcaması | 0,14 milyar TL |
 | Serbest nakit akışı | -0,02 milyar TL |
+| Finansman gideri | 0,18 milyar TL |
 
 ## Son dört dönem
 
@@ -64,29 +66,24 @@ Hasılatın %31,3 artmasıyla birlikte aktif toplamı %15,2 yükselirken, net k�
 | Faaliyet nakit akışı | 0,11 | 0,07 | -0,18 | 0,17 |
 | Yatırım harcaması | 0,14 | 0,06 | 0,06 | 0,11 |
 | Serbest nakit akışı | -0,02 | 0,01 | -0,24 | 0,06 |
-| Finansman gideri | — | 0,14 | 0,13 | 0,13 |
+| Finansman gideri | 0,18 | 0,14 | 0,13 | 0,13 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 27 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%12,0 | %5,0 |
-| Özkaynak kârlılığı | -%3,4 | %0,4 |
+| Net kâr marjı | -%12,0 | %2,1 |
+| Özkaynak kârlılığı | -%3,4 | %0,3 |
 | Cari oran | 0,27 | 0,86 |
-| Net borç / özkaynak | 2,11 | 0,09 |
+| Net borç / özkaynak | 2,11 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %31,3 arttı.
-- Net kâr reel olarak %17,1 arttı.
 
 **Dikkat gerektirenler**
 

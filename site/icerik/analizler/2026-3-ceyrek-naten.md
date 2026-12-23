@@ -1,7 +1,7 @@
 ---
 slug: naten-2026-3-ceyrek
 baslik: NATUREL YENİLENEBİLİR ENERJİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar TL'ye dönüşmesi, yatırım harcamasının %639,1 artmasıyla birlikte şirketin operasyonel ve sermaye harcamalarında aynı dönemde artışa işaret ediyor.…
+ozet: Net kâr marjı -%59,1 ve özkaynak kârlılığı -%1,7 gibi negatif kârlılık göstergeleri, sektör medyanı %2,1 ve %0,3 seviyelerinin çok altında kalırken, artan özkaynak ve aktif toplamı bu kârlılık kaybını dengelemeye yetmemiştir.
 sirket: NATUREL YENİLENEBİLİR ENERJİ TİCARET A.Ş.
 kod: NATEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar TL'ye dönüşmesi, yatırım harcamasının %639,1 artmasıyla birlikte şirketin operasyonel ve sermaye harcamalarında aynı dönemde artışa işaret ediyor. Net kâr marjı -%59,1 ve özkaynak kârlılığı -%1,7 gibi negatif kârlılık göstergeleri, sektör medyanı %2,1 ve %0,3 seviyelerinin çok altında kalırken, artan özkaynak ve aktif toplamı bu kârlılık kaybını dengelemeye yetmemiştir.
+Net kâr marjı -%59,1 ve özkaynak kârlılığı -%1,7 gibi negatif kârlılık göstergeleri, sektör medyanı %2,1 ve %0,3 seviyelerinin çok altında kalırken, artan özkaynak ve aktif toplamı bu kârlılık kaybını dengelemeye yetmemiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -30,7 +30,7 @@ Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar T
 | Ticari alacaklar | -%12,2 |
 | Stoklar | %26,7 |
 | Net borç | %149,5 |
-| Yatırım harcaması | %639,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %333,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -48,7 +48,7 @@ Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar T
 | Net borç | 10,34 milyar TL |
 | Faaliyet nakit akışı | 1,01 milyar TL |
 | Yatırım harcaması | 0,09 milyar TL |
-| Serbest nakit akışı | 0,92 milyar TL |
+| Serbest nakit akışı | 0,93 milyar TL |
 | Finansman gideri | 0,63 milyar TL |
 
 ## Son dört dönem
@@ -64,7 +64,7 @@ Faaliyet nakit akışının önceki dönemdeki -0,58 milyar TL'den 1,01 milyar T
 | Net borç | 10,34 | 4,48 | 7,87 | 4,09 |
 | Faaliyet nakit akışı | 1,01 | 0,35 | 0,36 | -0,33 |
 | Yatırım harcaması | 0,09 | 0,01 | 0,02 | 0,09 |
-| Serbest nakit akışı | 0,92 | 0,33 | 0,34 | -0,42 |
+| Serbest nakit akışı | 0,93 | 0,33 | 0,34 | -0,42 |
 | Finansman gideri | 0,63 | 0,29 | 0,31 | 0,17 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*

@@ -1,7 +1,7 @@
 ---
 slug: gsdho-2026-3-ceyrek
 baslik: GSD HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %26,0 artması brüt kârın %20,9 yükselmesiyle paralel seyretmiş; brüt kârın artışı ise faaliyet kârının %19,9 ve FAVÖK'ün %29,2 artmasına zemin hazırlamış.…
+ozet: Net kâr, önceki dönemde 0,04 milyar TL iken %323,5 artışla 0,24 milyar TL'ye yükselmiş ve bu yükseliş özkaynak kârlılığının %1,5'e ulaşmasını sağlamış; aynı zamanda özkaynak %30,9 artarak 16,41 milyar TL, aktif toplamı ise %33,3 artışla 24,18 milyar TL olmuştur.
 sirket: GSD HOLDİNG A.Ş.
 kod: GSDHO
 donem: 2026 3. çeyrek
@@ -18,24 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %26,0 artması brüt kârın %20,9 yükselmesiyle paralel seyretmiş; brüt kârın artışı ise faaliyet kârının %19,9 ve FAVÖK'ün %29,2 artmasına zemin hazırlamış. Net kâr, önceki dönemde 0,04 milyar TL iken %449,5 artışla 0,24 milyar TL'ye yükselmiş ve bu yükseliş özkaynak kârlılığının %1,5'e ulaşmasını sağlamış; aynı zamanda özkaynak %30,9 artarak 16,41 milyar TL, aktif toplamı ise %33,3 artışla 24,18 milyar TL olmuştur.
+Net kâr, önceki dönemde 0,04 milyar TL iken %323,5 artışla 0,24 milyar TL'ye yükselmiş ve bu yükseliş özkaynak kârlılığının %1,5'e ulaşmasını sağlamış; aynı zamanda özkaynak %30,9 artarak 16,41 milyar TL, aktif toplamı ise %33,3 artışla 24,18 milyar TL olmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %26,0 |
-| Brüt kâr | %20,9 |
-| Faaliyet kârı | %19,9 |
-| FAVÖK | %29,2 |
-| Net kâr | %449,5 |
+| Hasılat | -%2,9 |
+| Brüt kâr | %0,5 |
+| Faaliyet kârı | -%7,6 |
+| FAVÖK | -%11,1 |
+| Net kâr | %323,5 |
 | Özkaynak | %30,9 |
 | Aktif toplamı | %33,3 |
 | Ticari alacaklar | %36,3 |
 | Stoklar | %176,6 |
-| Faaliyet nakit akışı | -%8,1 |
-| Yatırım harcaması | %35,2 |
-| Serbest nakit akışı | -%85,7 |
+| Faaliyet nakit akışı | -%28,7 |
+| Yatırım harcaması | %6,3 |
+| Serbest nakit akışı | -%89,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -46,13 +46,13 @@ Hasılatın %26,0 artması brüt kârın %20,9 yükselmesiyle paralel seyretmiş
 | Hasılat | 1,49 milyar TL |
 | Brüt kâr | 1,13 milyar TL |
 | Faaliyet kârı | 0,88 milyar TL |
-| FAVÖK | 0,65 milyar TL |
+| FAVÖK | 1,01 milyar TL |
 | Net kâr | 0,24 milyar TL |
 | Özkaynak | 16,41 milyar TL |
 | Aktif toplamı | 24,18 milyar TL |
 | Ticari alacaklar | 3,11 milyar TL |
 | Stoklar | 0,12 milyar TL |
-| Net borç | 0,54 milyar TL |
+| Net borç | 0,52 milyar TL |
 | Faaliyet nakit akışı | 1,22 milyar TL |
 | Yatırım harcaması | 1,15 milyar TL |
 | Serbest nakit akışı | 0,07 milyar TL |
@@ -64,13 +64,13 @@ Hasılatın %26,0 artması brüt kârın %20,9 yükselmesiyle paralel seyretmiş
 | Hasılat | 1,49 | 1,52 | 1,38 | 1,47 |
 | Brüt kâr | 1,13 | 1,12 | 0,98 | 1,16 |
 | Faaliyet kârı | 0,88 | 0,87 | 0,78 | 0,62 |
-| FAVÖK | 0,65 | 0,64 | 0,54 | 0,38 |
+| FAVÖK | 1,01 | 1,01 | 0,88 | 0,72 |
 | Net kâr | 0,24 | 0,15 | -0,43 | 0,44 |
 | Özkaynak | 16,41 | 15,23 | 14,02 | 13,35 |
 | Aktif toplamı | 24,18 | 23,41 | 22,03 | 20,54 |
 | Ticari alacaklar | 3,11 | 3,69 | 3,70 | 2,82 |
 | Stoklar | 0,12 | 0,02 | 0,04 | 0,04 |
-| Net borç | 0,54 | 0,24 | 1,38 | -0,14 |
+| Net borç | 0,52 | 0,24 | 1,38 | -0,14 |
 | Faaliyet nakit akışı | 1,22 | 0,47 | 0,16 | 0,59 |
 | Yatırım harcaması | 1,15 | 0,29 | 0,95 | 0,29 |
 | Serbest nakit akışı | 0,07 | 0,17 | -0,79 | 0,29 |
@@ -80,15 +80,15 @@ Hasılatın %26,0 artması brüt kârın %20,9 yükselmesiyle paralel seyretmiş
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %75,9 | %23,3 |
-| Net kâr marjı | %16,1 | %0,1 |
-| Özkaynak kârlılığı | %1,5 | %0,1 |
-| Cari oran | 3,54 | 1,48 |
-| Net borç / özkaynak | 0,03 | 0,15 |
+| Brüt kâr marjı | %75,9 | %22,4 |
+| Net kâr marjı | %16,1 | -%0,4 |
+| Özkaynak kârlılığı | %1,5 | -%0,1 |
+| Cari oran | 3,54 | 1,37 |
+| Net borç / özkaynak | 0,03 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,14 +96,10 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 66 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %26,0 arttı.
-- Net kâr reel olarak %449,5 arttı.
+- Net kâr reel olarak %323,5 arttı.
+- Brüt marj 2,6 puan genişledi (%73,3 → %75,9).
 - Faaliyet nakit akışı net kârın 5,10 katı; kâr nakde dönüyor.
 - Cari oran 3,54; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
-
-**Dikkat gerektirenler**
-
-- Brüt marj 3,2 puan daraldı (%79,1 → %75,9).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

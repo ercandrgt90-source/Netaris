@@ -1,7 +1,7 @@
 ---
 slug: obase-2026-3-ceyrek
 baslik: OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,2 artması, brüt kârın %8,1 düşmesiyle birlikte brüt kâr marjının %18,9'dan sektörel %20,3 medyanının altında kalmasına yol açtı; bu durum, faaliyet kârı ve FAVÖK'teki %73,5 ve %90,5 düşüşlerin yanı sıra net kârın hâlâ negatif kalmasına da yansıdı.…
+ozet: Özkaynakların %26,2 artması ve aktif toplamının %40,9 yükselmesi, net borcun %112,2 artarak net borç/özkaynak oranını sektörel 0,04 medyanının çok üzerine (0,17) çıkarmasına rağmen cari oranı 0,84 ile sektörün 1,29 ortalamasının altında tutuyor.…
 sirket: OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş.
 kod: OBASE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,2 artması, brüt kârın %8,1 düşmesiyle birlikte brüt kâr marjının %18,9'dan sektörel %20,3 medyanının altında kalmasına yol açtı; bu durum, faaliyet kârı ve FAVÖK'teki %73,5 ve %90,5 düşüşlerin yanı sıra net kârın hâlâ negatif kalmasına da yansıdı. Özkaynakların %26,2 artması ve aktif toplamının %40,9 yükselmesi, net borcun %112,2 artarak net borç/özkaynak oranını sektörel 0,03 medyanının çok üzerine (0,17) çıkarmasına rağmen cari oranı 0,84 ile sektörün 1,27 ortalamasının altında tutuyor. Faaliyet nakit akışının %8,3 artması, yatırım harcamasının sıfır kalmasıyla birlikte likiditeyi sınırlı tutarken, özkaynak kârlılığı %0,8 negatif kalması, kârlılık göstergelerinin sektörel medyanların gerisinde kaldığını gösteriyor.
+Özkaynakların %26,2 artması ve aktif toplamının %40,9 yükselmesi, net borcun %112,2 artarak net borç/özkaynak oranını sektörel 0,04 medyanının çok üzerine (0,17) çıkarmasına rağmen cari oranı 0,84 ile sektörün 1,29 ortalamasının altında tutuyor. Faaliyet nakit akışının %8,3 artması, yatırım harcamasının sıfır kalmasıyla birlikte likiditeyi sınırlı tutarken, özkaynak kârlılığı %0,8 negatif kalması, kârlılık göstergelerinin sektörel medyanların gerisinde kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,8 +26,9 @@ Hasılatın %7,2 artması, brüt kârın %8,1 düşmesiyle birlikte brüt kâr m
 | --- | ---: |
 | Hasılat | %7,2 |
 | Brüt kâr | -%8,1 |
-| Faaliyet kârı | -%73,5 |
-| FAVÖK | -%90,5 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %26,2 |
 | Aktif toplamı | %40,9 |
 | Ticari alacaklar | %55,3 |
@@ -78,15 +79,15 @@ Hasılatın %7,2 artması, brüt kârın %8,1 düşmesiyle birlikte brüt kâr m
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %18,9 | %20,3 |
+| Brüt kâr marjı | %18,9 | %20,6 |
 | Net kâr marjı | -%2,5 | %0,5 |
-| Özkaynak kârlılığı | -%0,8 | %2,0 |
-| Cari oran | 0,84 | 1,27 |
-| Net borç / özkaynak | 0,17 | 0,03 |
+| Özkaynak kârlılığı | -%0,8 | %1,6 |
+| Cari oran | 0,84 | 1,29 |
+| Net borç / özkaynak | 0,17 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -100,7 +101,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin 
 
 - Brüt marj 3,1 puan daraldı (%22,1 → %18,9).
 - Cari oran 0,84; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
-- Özkaynak kârlılığı -%0,8; sektör medyanı %2,0.
+- Özkaynak kârlılığı -%0,8; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

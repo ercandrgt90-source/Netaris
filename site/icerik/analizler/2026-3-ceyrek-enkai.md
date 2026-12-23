@@ -1,7 +1,7 @@
 ---
 slug: enkai-2026-3-ceyrek
 baslik: ENKA İNŞAAT VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %11,3 düşmesi brüt kârın %8,5 azalmasına, ardından faaliyet kârının %28,2 ve FAVÖK'ün %22,8 gerilemesine yol açarken, net kâr %74,7 düşerek kârlılık marjlarını olumsuz etkilemiştir; buna karşın özkaynak ve aktif toplamı sırasıyla %3,7 ve %2,7 artarak bilanço büyüklüğünü desteklemiş, net…
+ozet: Net kâr marjı %6,8 ve özkaynak kârlılığı %0,7, sektör medyanlarının üzerindedir; bu durum, düşen gelir ve kâr kalemlerine rağmen kârlılık ölçütlerinin pozitif seyretmesinin özkaynak yapısının güçlenmesiyle ilişkili olduğunu gösterir.
 sirket: ENKA İNŞAAT VE SANAYİ A.Ş.
 kod: ENKAI
 donem: 2026 3. çeyrek
@@ -18,24 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,3 düşmesi brüt kârın %8,5 azalmasına, ardından faaliyet kârının %28,2 ve FAVÖK'ün %22,8 gerilemesine yol açarken, net kâr %74,7 düşerek kârlılık marjlarını olumsuz etkilemiştir; buna karşın özkaynak ve aktif toplamı sırasıyla %3,7 ve %2,7 artarak bilanço büyüklüğünü desteklemiş, net borcun daha negatif (-%9,4) olması özkaynak-borç oranını –%0,43'e çekmiştir. Net kâr marjı %6,8 ve özkaynak kârlılığı %0,7, sektör medyanlarının üzerindedir; bu durum, düşen gelir ve kâr kalemlerine rağmen kârlılık ölçütlerinin pozitif seyretmesinin özkaynak yapısının güçlenmesiyle ilişkili olduğunu gösterir. Cari oran 3,09 ile sektör medyanının 1,43'ünden çok daha yüksek seyretmiş, bu da artan likiditenin faaliyet nakit akışındaki %21,0 artışla (0,22 milyar TL) desteklendiğini ortaya koyar.
+Net kâr marjı %6,8 ve özkaynak kârlılığı %0,7, sektör medyanlarının üzerindedir; bu durum, düşen gelir ve kâr kalemlerine rağmen kârlılık ölçütlerinin pozitif seyretmesinin özkaynak yapısının güçlenmesiyle ilişkili olduğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%11,3 |
-| Brüt kâr | -%8,5 |
-| Faaliyet kârı | -%28,2 |
-| FAVÖK | -%22,8 |
-| Net kâr | -%74,7 |
+| Hasılat | -%14,1 |
+| Brüt kâr | -%9,8 |
+| Faaliyet kârı | -%29,7 |
+| FAVÖK | -%21,0 |
+| Net kâr | -%75,5 |
 | Özkaynak | %3,7 |
 | Aktif toplamı | %2,7 |
 | Ticari alacaklar | %8,8 |
 | Stoklar | -%2,6 |
-| Faaliyet nakit akışı | %21,0 |
-| Yatırım harcaması | %6,7 |
-| Serbest nakit akışı | %29,4 |
+| Faaliyet nakit akışı | %17,8 |
+| Yatırım harcaması | %13,3 |
+| Serbest nakit akışı | %20,1 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -56,6 +57,7 @@ Hasılatın %11,3 düşmesi brüt kârın %8,5 azalmasına, ardından faaliyet k
 | Faaliyet nakit akışı | 0,22 milyar TL |
 | Yatırım harcaması | 0,07 milyar TL |
 | Serbest nakit akışı | 0,15 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -64,7 +66,7 @@ Hasılatın %11,3 düşmesi brüt kârın %8,5 azalmasına, ardından faaliyet k
 | Hasılat | 0,95 | 1,08 | 0,82 | 1,11 |
 | Brüt kâr | 0,19 | 0,19 | 0,21 | 0,25 |
 | Faaliyet kârı | 0,13 | 0,13 | 0,15 | 0,18 |
-| FAVÖK | 0,17 | 0,17 | 0,19 | 0,23 |
+| FAVÖK | 0,17 | — | — | 0,22 |
 | Net kâr | 0,07 | 0,34 | 0,08 | 0,23 |
 | Özkaynak | 8,97 | 8,95 | 8,80 | 8,83 |
 | Aktif toplamı | 11,55 | 11,65 | 11,40 | 11,48 |
@@ -74,21 +76,21 @@ Hasılatın %11,3 düşmesi brüt kârın %8,5 azalmasına, ardından faaliyet k
 | Faaliyet nakit akışı | 0,22 | — | — | 0,23 |
 | Yatırım harcaması | 0,07 | — | — | 0,05 |
 | Serbest nakit akışı | 0,15 | — | — | 0,18 |
-| Finansman gideri | — | — | — | 0,00 |
+| Finansman gideri | 0,00 | — | — | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %20,0 | %13,5 |
-| Net kâr marjı | %6,8 | -%2,3 |
-| Özkaynak kârlılığı | %0,7 | -%1,3 |
-| Cari oran | 3,09 | 1,43 |
-| Net borç / özkaynak | -0,43 | 0,08 |
+| Brüt kâr marjı | %20,0 | %22,4 |
+| Net kâr marjı | %6,8 | -%0,4 |
+| Özkaynak kârlılığı | %0,7 | -%0,1 |
+| Cari oran | 3,09 | 1,37 |
+| Net borç / özkaynak | -0,43 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -98,12 +100,11 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 18 şirketin **
 
 - Faaliyet nakit akışı net kârın 3,39 katı; kâr nakde dönüyor.
 - Cari oran 3,09; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
-- Özkaynak kârlılığı %0,7; sektör medyanı -%1,3.
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%11,3 geriledi.
-- Net kâr reel olarak -%74,7 geriledi.
+- Hasılat reel olarak -%14,1 geriledi.
+- Net kâr reel olarak -%75,5 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

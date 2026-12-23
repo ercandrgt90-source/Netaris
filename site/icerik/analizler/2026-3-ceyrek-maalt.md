@@ -1,7 +1,7 @@
 ---
 slug: maalt-2026-3-ceyrek
 baslik: MARMARİS ALTINYUNUS TURİSTİK TESİSLER A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr her ikisi de aynı seviyede kalırken %19,9'luk brüt kâr artışı, brüt kâr marjının %45,1'e yükselmesiyle birlikte gerçekleşti; bu durum, faaliyet kârının hâlâ negatif kalmasına rağmen satışların maliyet yapısını iyileştirdiğini gösteriyor.…
+ozet: Özkaynak ve aktif toplamı sırasıyla %92,5 ve %112,4 artarak özkaynak/kaynak oranını %0,08'den %0,08'e sabit tutarken, net borçun pozitif 0,51 milyar TL'ye çıkması likiditeyi zorlayan bir borçlanma etkisi yarattı.
 sirket: MARMARİS ALTINYUNUS TURİSTİK TESİSLER A.Ş.
 kod: MAALT
 donem: 2026 3. çeyrek
@@ -18,18 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr her ikisi de aynı seviyede kalırken %19,9'luk brüt kâr artışı, brüt kâr marjının %45,1'e yükselmesiyle birlikte gerçekleşti; bu durum, faaliyet kârının hâlâ negatif kalmasına rağmen satışların maliyet yapısını iyileştirdiğini gösteriyor. Özkaynak ve aktif toplamı sırasıyla %92,5 ve %112,4 artarak özkaynak/kaynak oranını %0,08'den %0,08'e sabit tutarken, net borçun pozitif 0,51 milyar TL'ye çıkması likiditeyi zorlayan bir borçlanma etkisi yarattı.
+Özkaynak ve aktif toplamı sırasıyla %92,5 ve %112,4 artarak özkaynak/kaynak oranını %0,08'den %0,08'e sabit tutarken, net borçun pozitif 0,51 milyar TL'ye çıkması likiditeyi zorlayan bir borçlanma etkisi yarattı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %12,5 |
-| Brüt kâr | %19,9 |
-| FAVÖK | -%86,5 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %92,5 |
 | Aktif toplamı | %112,4 |
-| Ticari alacaklar | %738,5 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Stoklar | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%21,5 |
 | Yatırım harcaması | %96,1 |
 
@@ -75,15 +78,15 @@ Hasılat ve brüt kâr her ikisi de aynı seviyede kalırken %19,9'luk brüt kâ
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 73 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %45,1 | %16,9 |
-| Net kâr marjı | -%38,8 | -%1,7 |
-| Özkaynak kârlılığı | -%0,1 | -%0,3 |
+| Net kâr marjı | -%38,8 | -%2,1 |
+| Özkaynak kârlılığı | -%0,1 | -%0,4 |
 | Cari oran | 0,54 | 1,32 |
-| Net borç / özkaynak | 0,08 | 0,20 |
+| Net borç / özkaynak | 0,08 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

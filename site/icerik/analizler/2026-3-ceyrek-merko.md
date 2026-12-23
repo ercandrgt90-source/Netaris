@@ -1,7 +1,7 @@
 ---
 slug: merko-2026-3-ceyrek
 baslik: MERKO GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir.…
+ozet: Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir.
 sirket: MERKO GIDA SANAYİ VE TİCARET A.Ş.
 kod: MERKO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir. Faaliyet kârının %689,6 artması FAVÖK'te pozitif dönüşüm (-0,02 milyar TL'dan 0,05 milyar TL'ye) sağlamış, ancak net kâr hâlâ negatif kalmış; bu, faaliyet kârındaki yükselişin vergi ve finansman kalemleriyle tam olarak yansımadığını işaret eder. Aktif toplamının %39,3 artması özkaynakların %58,6 yükselmesiyle birlikte cari oranı 1,43'e, net borç/özkaynak oranını ise sektör medyanıyla aynı 0,13 seviyesinde tutmuş, bu da bilanço büyümesinin likiditeyi korurken özkaynak yoğunluğunu artırdığını ortaya koyar.
+Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %26,6 seviyesinde kalmış; bu, satışların artışının kârın oranını sınırlı tutarak brüt kârın daha düşük oranda büyümesine yol açtığını gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,15 @@ Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %
 | --- | ---: |
 | Hasılat | %54,9 |
 | Brüt kâr | %13,8 |
-| Faaliyet kârı | %689,6 |
+| Faaliyet kârı | karşılaştırılamaz |
 | Özkaynak | %58,6 |
 | Aktif toplamı | %39,3 |
 | Ticari alacaklar | -%73,8 |
 | Stoklar | %23,9 |
 | Net borç | -%3,0 |
-| Faaliyet nakit akışı | -%99,5 |
-| Yatırım harcaması | -%90,5 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | %124,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -80,17 +81,17 @@ Hasılatın %54,9 artması brüt kârı %13,8 yükseltirken, brüt kâr marjı %
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 Şirketin mali yılı haziran sonunda bitiyor, takvim yılıyla örtüşmüyor; bu yüzden dönemi ay adlarıyla yazılıyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %26,6 | %19,6 |
-| Net kâr marjı | -%21,4 | %0,2 |
+| Brüt kâr marjı | %26,6 | %19,5 |
+| Net kâr marjı | -%21,4 | %0,1 |
 | Özkaynak kârlılığı | -%1,2 | %0,1 |
-| Cari oran | 1,43 | 1,60 |
-| Net borç / özkaynak | 0,13 | 0,13 |
+| Cari oran | 1,43 | 1,57 |
+| Net borç / özkaynak | 0,13 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

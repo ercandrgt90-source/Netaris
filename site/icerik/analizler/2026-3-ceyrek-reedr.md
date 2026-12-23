@@ -1,7 +1,7 @@
 ---
 slug: reedr-2026-3-ceyrek
 baslik: REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi.
+ozet: Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,6'ünün çok üzerindeydi.
 sirket: REEDER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.
 kod: REEDR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,3'ünün çok üzerindeydi.
+Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yansıdı; bu düşüşe rağmen brüt kâr marjı %42,3 ile sektör medyanının %20,6'ünün çok üzerindeydi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,13 +26,14 @@ Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yans�
 | --- | ---: |
 | Hasılat | -%64,6 |
 | Brüt kâr | -%63,6 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | -%6,8 |
 | Aktif toplamı | %2,2 |
 | Ticari alacaklar | -%56,7 |
 | Stoklar | -%10,5 |
 | Net borç | %42,6 |
 | Faaliyet nakit akışı | %14,5 |
-| Yatırım harcaması | %10,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %14,6 |
 | Finansman gideri | -%38,8 |
 
@@ -80,15 +81,15 @@ Hasılatın %64,6 düşmesi brüt kârın %63,6 azalmasına paralel olarak yans�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %42,3 | %20,3 |
+| Brüt kâr marjı | %42,3 | %20,6 |
 | Net kâr marjı | -%59,1 | %0,5 |
-| Özkaynak kârlılığı | -%1,8 | %2,0 |
-| Cari oran | 1,61 | 1,27 |
-| Net borç / özkaynak | 0,05 | 0,03 |
+| Özkaynak kârlılığı | -%1,8 | %1,6 |
+| Cari oran | 1,61 | 1,29 |
+| Net borç / özkaynak | 0,05 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -101,7 +102,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin 
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%64,6 geriledi.
-- Özkaynak kârlılığı -%1,8; sektör medyanı %2,0.
+- Özkaynak kârlılığı -%1,8; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

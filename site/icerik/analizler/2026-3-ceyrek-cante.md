@@ -24,7 +24,7 @@ Net borcun -1,90 milyar TL'ye (negatif) düşmesi, net borç/özkaynak oranını
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %17,7 |
+| Hasılat | -%9,3 |
 | Özkaynak | %24,5 |
 | Aktif toplamı | %17,1 |
 | Ticari alacaklar | %89,7 |
@@ -66,14 +66,14 @@ Net borcun -1,90 milyar TL'ye (negatif) düşmesi, net borç/özkaynak oranını
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 21 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%34,1 | %7,2 |
-| Özkaynak kârlılığı | -%2,2 | %1,0 |
-| Cari oran | 2,78 | 0,87 |
-| Net borç / özkaynak | -0,06 | 0,10 |
+| Net kâr marjı | -%34,1 | %2,1 |
+| Özkaynak kârlılığı | -%2,2 | %0,3 |
+| Cari oran | 2,78 | 0,86 |
+| Net borç / özkaynak | -0,06 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -81,9 +81,11 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 21 şi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %17,7 arttı.
-- Net kâr reel olarak %25,2 arttı.
 - Cari oran 2,78; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
+
+**Dikkat gerektirenler**
+
+- Hasılat reel olarak -%9,3 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

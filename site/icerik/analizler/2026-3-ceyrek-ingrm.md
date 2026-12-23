@@ -1,7 +1,7 @@
 ---
 slug: ingrm-2026-3-ceyrek
 baslik: INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır.…
+ozet: Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır.
 sirket: INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.
 kod: INGRM
 donem: 2026 3. çeyrek
@@ -18,25 +18,26 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır. Brüt kâr ve faaliyet kârı sırasıyla %58,4 ve %324,2 artmış olsa da net kâr %95,8 düşmüş, bu durum brüt kâr marjının %4,6 (sektör medyanı %11,2) ve net kâr marjının %0,0 (sektör medyanı %1,5) seviyelerinde kalmasının, kârın vergi ve diğer kalemlerde eriyerek net sonuca yansımadığını gösterir. Cari oran 1,22 (sektör medyanı 1,42) seviyesinde, artan kısa vadeli borçların likiditeyi sınırlı tutmasıyla özkaynak kârlılığı %0,1 (sektör medyanı %1,6) arasındaki fark ortaya çıkmaktadır.
+Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme özkaynakların %14,5 artışını ve net borcun %34,3 artmasını beraberinde getirmiş; dolayısıyla varlık genişlemesi finansman ihtiyacını artırarak net borç/özkaynak oranının 2,53'e çıkmasına yol açmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %87,3 |
-| Brüt kâr | %58,4 |
+| Brüt kâr | %57,3 |
 | Faaliyet kârı | %324,2 |
-| FAVÖK | %225,0 |
-| Net kâr | -%95,8 |
+| FAVÖK | %244,7 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %14,5 |
 | Aktif toplamı | %100,4 |
 | Ticari alacaklar | %98,6 |
 | Stoklar | %188,2 |
 | Net borç | %34,3 |
 | Faaliyet nakit akışı | %16,8 |
-| Yatırım harcaması | %84,6 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %16,7 |
+| Finansman gideri | %30,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -57,6 +58,7 @@ Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme öz
 | Faaliyet nakit akışı | 0,32 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,32 milyar TL |
+| Finansman gideri | 0,13 milyar TL |
 
 ## Son dört dönem
 
@@ -65,7 +67,7 @@ Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme öz
 | Hasılat | 12,11 | 9,57 | 7,96 | 9,41 |
 | Brüt kâr | 0,56 | 0,58 | 0,40 | 0,51 |
 | Faaliyet kârı | 0,22 | 0,26 | 0,13 | 0,46 |
-| FAVÖK | 0,24 | 0,28 | 0,15 | 0,48 |
+| FAVÖK | 0,24 | 0,28 | 0,15 | 0,46 |
 | Net kâr | 0,00 | 0,03 | -0,01 | -0,06 |
 | Özkaynak | 2,38 | 2,25 | 2,12 | 2,04 |
 | Aktif toplamı | 22,62 | 17,64 | 15,94 | 16,73 |
@@ -75,21 +77,21 @@ Hasılatın %87,3 artmasıyla aktif toplamı %100,4 yükselmiş, bu büyüme öz
 | Faaliyet nakit akışı | 0,32 | 0,11 | -0,29 | -0,13 |
 | Yatırım harcaması | 0,00 | 0,00 | 0,00 | 0,00 |
 | Serbest nakit akışı | 0,32 | 0,11 | -0,30 | -0,13 |
-| Finansman gideri | — | 0,11 | 0,08 | 0,10 |
+| Finansman gideri | 0,13 | 0,11 | 0,08 | 0,10 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 8 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %4,6 | %11,2 |
-| Net kâr marjı | %0,0 | %1,5 |
+| Brüt kâr marjı | %4,6 | %20,6 |
+| Net kâr marjı | %0,0 | %0,5 |
 | Özkaynak kârlılığı | %0,1 | %1,6 |
-| Cari oran | 1,22 | 1,42 |
-| Net borç / özkaynak | 2,53 | 0,00 |
+| Cari oran | 1,22 | 1,29 |
+| Net borç / özkaynak | 2,53 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

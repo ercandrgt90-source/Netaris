@@ -1,7 +1,7 @@
 ---
 slug: ktskr-2026-3-ceyrek
 baslik: KÜTAHYA ŞEKER FABRİKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1990,9 artması, brüt kârın negatiften pozitif 0,06 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı, FAVÖK ve net kârın da sırasıyla -0,04 milyar TL'den 0,03 milyar TL ve 0,00 milyar TL'ye geçişine paralel olarak eşlik etti; bu gelir artışı özkaynakların %19,4 artmasıyla…
+ozet: Brüt kâr marjı %13,0 sektör medyanının %19,5 altında kalırken, net kâr marjı %0,6 ve özkaynak kârlılığı %0,0 sektör ortalamalarının negatif değerlerine kıyasla daha yüksek seviyelerde seyrediyor.
 sirket: KÜTAHYA ŞEKER FABRİKASI A.Ş.
 kod: KTSKR
 donem: 2026 3. çeyrek
@@ -18,17 +18,18 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1990,9 artması, brüt kârın negatiften pozitif 0,06 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı, FAVÖK ve net kârın da sırasıyla -0,04 milyar TL'den 0,03 milyar TL ve 0,00 milyar TL'ye geçişine paralel olarak eşlik etti; bu gelir artışı özkaynakların %19,4 artmasıyla desteklenerek aktif toplamının %20,1 yükselmesine yol açtı. Brüt kâr marjı %13,0 sektör medyanının %13,9 altında kalırken, net kâr marjı %0,6 ve özkaynak kârlılığı %0,0 sektör ortalamalarının negatif değerlerine kıyasla daha yüksek seviyelerde seyrediyor.
+Brüt kâr marjı %13,0 sektör medyanının %19,5 altında kalırken, net kâr marjı %0,6 ve özkaynak kârlılığı %0,0 sektör ortalamalarının negatif değerlerine kıyasla daha yüksek seviyelerde seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %1990,9 |
+| Hasılat | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %19,4 |
 | Aktif toplamı | %20,1 |
 | Stoklar | %39,8 |
-| Yatırım harcaması | -%98,6 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -57,7 +58,7 @@ Hasılatın %1990,9 artması, brüt kârın negatiften pozitif 0,06 milyar TL'ye
 | Hasılat | 0,47 | 0,55 | 0,85 | 0,41 |
 | Brüt kâr | 0,06 | -0,01 | -0,08 | -0,08 |
 | Faaliyet kârı | 0,03 | -0,04 | -0,09 | -0,23 |
-| FAVÖK | 0,03 | -0,03 | -0,09 | -0,23 |
+| FAVÖK | 0,03 | -0,03 | -0,09 | -0,13 |
 | Net kâr | 0,00 | -0,02 | -0,05 | -0,10 |
 | Özkaynak | 7,03 | 6,66 | 6,24 | 5,72 |
 | Aktif toplamı | 8,68 | 8,29 | 7,70 | 7,91 |
@@ -72,15 +73,15 @@ Hasılatın %1990,9 artması, brüt kârın negatiften pozitif 0,06 milyar TL'ye
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %13,0 | %13,9 |
-| Net kâr marjı | %0,6 | -%4,6 |
-| Özkaynak kârlılığı | %0,0 | -%1,3 |
-| Cari oran | 5,70 | 1,32 |
-| Net borç / özkaynak | -0,05 | 0,17 |
+| Brüt kâr marjı | %13,0 | %19,5 |
+| Net kâr marjı | %0,6 | %0,1 |
+| Özkaynak kârlılığı | %0,0 | %0,1 |
+| Cari oran | 5,70 | 1,57 |
+| Net borç / özkaynak | -0,05 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -88,11 +89,9 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şir
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %1990,9 arttı.
-- Net kâr reel olarak %116,4 arttı.
+- Hasılat reel olarak %1511,8 arttı.
 - Brüt marj 83,8 puan genişledi (-%70,8 → %13,0).
 - Faaliyet nakit akışı net kârın 13,06 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %0,0; sektör medyanı -%1,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

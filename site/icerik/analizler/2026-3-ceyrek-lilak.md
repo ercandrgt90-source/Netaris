@@ -79,15 +79,15 @@ Hasılatın %10,3 düşmesi brüt kârın %32,7 azalmasına ve ardından faaliye
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %23,6 | %19,4 |
-| Net kâr marjı | %2,5 | -%0,2 |
-| Özkaynak kârlılığı | %0,5 | -%0,0 |
-| Cari oran | 3,31 | 1,58 |
-| Net borç / özkaynak | -0,22 | 0,12 |
+| Brüt kâr marjı | %23,6 | %19,5 |
+| Net kâr marjı | %2,5 | %0,1 |
+| Özkaynak kârlılığı | %0,5 | %0,1 |
+| Cari oran | 3,31 | 1,57 |
+| Net borç / özkaynak | -0,22 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

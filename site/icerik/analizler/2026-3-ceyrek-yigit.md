@@ -1,7 +1,7 @@
 ---
 slug: yigit-2026-3-ceyrek
 baslik: YİĞİT AKÜ MALZEMELERİ NAKLİYAT TURİZM İNŞAAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %6,1 düşmesi brüt kârın %9,8 azalmasına yol açarken, brüt kâr marjının %11,4 seviyesinde kalması sektör medyanı %23,0'ın altında kalmasına neden oldu; bu durum net kârın -%2,6'dan daha da gerilemesine ve özkaynak kârlılığının -%1,1'e düşmesine yansıdı.…
+ozet: Hasılatın %6,1 düşmesi brüt kârın %9,8 azalmasına yol açarken, brüt kâr marjının %11,4 seviyesinde kalması sektör medyanı %22,4'ın altında kalmasına neden oldu; bu durum net kârın -%2,6'dan daha da gerilemesine ve özkaynak kârlılığının -%1,1'e düşmesine yansıdı.…
 sirket: YİĞİT AKÜ MALZEMELERİ NAKLİYAT TURİZM İNŞAAT SANAYİ VE TİCARET A.Ş.
 kod: YIGIT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %6,1 düşmesi brüt kârın %9,8 azalmasına yol açarken, brüt kâr marjının %11,4 seviyesinde kalması sektör medyanı %23,0'ın altında kalmasına neden oldu; bu durum net kârın -%2,6'dan daha da gerilemesine ve özkaynak kârlılığının -%1,1'e düşmesine yansıdı. Brüt kâr ve faaliyet kârındaki artışların (faaliyet kârı %4,3, FAVÖK %19,9) gerçekleşmesi, yatırım harcamasının %108,6 artması ve faaliyet nakit akışının pozitif (+0,20 milyar TL) olmasına paralel olarak özkaynakların %30,4 artması (8,51 milyar TL) ve aktif toplamının %19,2 yükselmesi (11,47 milyar TL) ile desteklendi. Net borcun -0,55 milyar TL'ye iyileşmesi ve cari oranın 2,46'ya (sektör medyanı 1,39) yükselmesi, net borç/özkaynak oranının -0,06 (sektör medyanı 0,16) altında kalmasıyla likidite ve finansal yapıdaki güçlenmeyi gösterdi.
+Hasılatın %6,1 düşmesi brüt kârın %9,8 azalmasına yol açarken, brüt kâr marjının %11,4 seviyesinde kalması sektör medyanı %22,4'ın altında kalmasına neden oldu; bu durum net kârın -%2,6'dan daha da gerilemesine ve özkaynak kârlılığının -%1,1'e düşmesine yansıdı. Brüt kâr ve faaliyet kârındaki artışların (faaliyet kârı %4,3, FAVÖK %19,9) gerçekleşmesi, yatırım harcamasının %108,6 artması ve faaliyet nakit akışının pozitif (+0,20 milyar TL) olmasına paralel olarak özkaynakların %30,4 artması (8,51 milyar TL) ve aktif toplamının %19,2 yükselmesi (11,47 milyar TL) ile desteklendi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -79,15 +79,15 @@ Hasılatın %6,1 düşmesi brüt kârın %9,8 azalmasına yol açarken, brüt k�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %11,4 | %23,0 |
-| Net kâr marjı | -%2,6 | -%0,1 |
-| Özkaynak kârlılığı | -%1,1 | %0,0 |
-| Cari oran | 2,46 | 1,39 |
-| Net borç / özkaynak | -0,06 | 0,16 |
+| Brüt kâr marjı | %11,4 | %22,4 |
+| Net kâr marjı | -%2,6 | -%0,4 |
+| Özkaynak kârlılığı | -%1,1 | -%0,1 |
+| Cari oran | 2,46 | 1,37 |
+| Net borç / özkaynak | -0,06 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

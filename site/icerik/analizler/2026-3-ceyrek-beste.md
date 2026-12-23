@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,2 artması net kârda %33,2 düşüşle birlikte gerçekleşti; bu durum faaliyet nakit akışının önceki dönemde +0,17 milyar TL iken -0,51 milyar TL'ye gerilemesiyle tutarlı, çünkü kârın azalması nakit çıkışını tetiklemiş. Özkaynak ve aktif toplamı sırasıyla %48,8 ve %43,4 yükselirken net borç neredeyse sabit kaldı (%0,2 artış), bu da özkaynakların büyümesinin borçlanmadan gerçekleştiğini gösteriyor. Net kâr marjı %13,1 sektör medyanının -%1,5'inden çok daha yüksek olduğu için özkaynak kârlılığı %0,4 (medyan -%0,3) ve cari oran 3,05 (medyan 3,40) gibi likidite ve kârlılık göstergeleri de artan özkaynak seviyesine paralel bir iyileşme izliyor.
+Hasılatın %7,2 artması net kârda %33,2 düşüşle birlikte gerçekleşti; bu durum faaliyet nakit akışının önceki dönemde +0,17 milyar TL iken -0,51 milyar TL'ye gerilemesiyle tutarlı, çünkü kârın azalması nakit çıkışını tetiklemiş. Özkaynak ve aktif toplamı sırasıyla %48,8 ve %43,4 yükselirken net borç neredeyse sabit kaldı (%0,2 artış), bu da özkaynakların büyümesinin borçlanmadan gerçekleştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -31,6 +31,7 @@ Hasılatın %7,2 artması net kârda %33,2 düşüşle birlikte gerçekleşti; b
 | Ticari alacaklar | -%7,7 |
 | Net borç | %0,2 |
 | Yatırım harcaması | %139,3 |
+| Finansman gideri | %138,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -47,6 +48,7 @@ Hasılatın %7,2 artması net kârda %33,2 düşüşle birlikte gerçekleşti; b
 | Faaliyet nakit akışı | -0,51 milyar TL |
 | Yatırım harcaması | 0,03 milyar TL |
 | Serbest nakit akışı | -0,54 milyar TL |
+| Finansman gideri | 0,03 milyar TL |
 
 ## Son dört dönem
 
@@ -61,20 +63,20 @@ Hasılatın %7,2 artması net kârda %33,2 düşüşle birlikte gerçekleşti; b
 | Faaliyet nakit akışı | -0,51 | 0,03 | 0,01 | 0,08 |
 | Yatırım harcaması | 0,03 | 0,01 | 0,00 | 0,01 |
 | Serbest nakit akışı | -0,54 | 0,03 | 0,01 | 0,08 |
-| Finansman gideri | — | 0,01 | 0,02 | 0,05 |
+| Finansman gideri | 0,03 | 0,01 | 0,02 | 0,05 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 6 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %13,1 | -%1,5 |
-| Özkaynak kârlılığı | %0,4 | -%0,3 |
-| Cari oran | 3,05 | 3,40 |
-| Net borç / özkaynak | 0,05 | 0,00 |
+| Net kâr marjı | %13,1 | %2,1 |
+| Özkaynak kârlılığı | %0,4 | %0,3 |
+| Cari oran | 3,05 | 0,86 |
+| Net borç / özkaynak | 0,05 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

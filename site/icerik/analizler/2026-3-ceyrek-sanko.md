@@ -1,7 +1,7 @@
 ---
 slug: sanko-2026-3-ceyrek
 baslik: SANKO PAZARLAMA İTHALAT İHRACAT A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %184,1 artmasıyla brüt kâr da %156,7 yükselerek 0,10 milyar TL'ye çıktı; ancak faaliyet kârı ve FAVÖK negatif kalmaya devam etti ve net kâr, önceki dönemdeki -0,03 milyar TL'den -0,16 milyar TL'ye genişledi.…
+ozet: Özkaynak ve aktif toplamı sırasıyla %22,2 ve %20,2 artarken net borç negatiften -0,10 milyar TL'ye düştü, bu da cari oranın 1,54'e (sektör medyanı 1,32) ve net borç/özkaynak oranının -0,04'e (sektör medyanı 0,19) yükselmesine yansıdı.
 sirket: SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.
 kod: SANKO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %184,1 artmasıyla brüt kâr da %156,7 yükselerek 0,10 milyar TL'ye çıktı; ancak faaliyet kârı ve FAVÖK negatif kalmaya devam etti ve net kâr, önceki dönemdeki -0,03 milyar TL'den -0,16 milyar TL'ye genişledi. Özkaynak ve aktif toplamı sırasıyla %22,2 ve %20,2 artarken net borç negatiften -0,10 milyar TL'ye düştü, bu da cari oranın 1,54'e (sektör medyanı 1,35) ve net borç/özkaynak oranının -0,04'e (sektör medyanı 0,19) yükselmesine yansıdı.
+Özkaynak ve aktif toplamı sırasıyla %22,2 ve %20,2 artarken net borç negatiften -0,10 milyar TL'ye düştü, bu da cari oranın 1,54'e (sektör medyanı 1,32) ve net borç/özkaynak oranının -0,04'e (sektör medyanı 0,19) yükselmesine yansıdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -29,9 +29,9 @@ Hasılatın %184,1 artmasıyla brüt kâr da %156,7 yükselerek 0,10 milyar TL'y
 | Özkaynak | %22,2 |
 | Aktif toplamı | %20,2 |
 | Ticari alacaklar | %9,7 |
-| Stoklar | -%96,6 |
+| Stoklar | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%84,7 |
-| Yatırım harcaması | -%38,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%84,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -76,14 +76,14 @@ Hasılatın %184,1 artmasıyla brüt kâr da %156,7 yükselerek 0,10 milyar TL'y
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %2,3 | %16,2 |
-| Net kâr marjı | -%2,2 | -%1,9 |
+| Brüt kâr marjı | %2,3 | %16,9 |
+| Net kâr marjı | -%2,2 | -%2,1 |
 | Özkaynak kârlılığı | -%1,1 | -%0,4 |
-| Cari oran | 1,54 | 1,35 |
+| Cari oran | 1,54 | 1,32 |
 | Net borç / özkaynak | -0,04 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

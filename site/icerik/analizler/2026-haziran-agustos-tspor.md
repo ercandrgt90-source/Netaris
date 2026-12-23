@@ -60,7 +60,7 @@ Hasılatın %32,0 artmasıyla birlikte aktif toplamı %30,1 yükselirken, brüt 
 | Hasılat | 1,60 | 1,11 | 1,11 | 0,75 |
 | Brüt kâr | -1,11 | -0,84 | -0,84 | -0,85 |
 | Faaliyet kârı | -1,34 | -0,97 | -0,97 | -0,94 |
-| FAVÖK | -0,86 | -0,48 | -0,48 | -0,45 |
+| FAVÖK | -0,86 | -0,48 | -0,48 | -0,60 |
 | Net kâr | 0,87 | -1,19 | -1,19 | 1,11 |
 | Özkaynak | 13,60 | 12,16 | 12,16 | 13,06 |
 | Aktif toplamı | 27,83 | 23,57 | 23,57 | 21,88 |
@@ -95,7 +95,6 @@ Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 4 şirketin
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %32,0 arttı.
-- Net kâr reel olarak %199,1 arttı.
 - Özkaynak kârlılığı %6,4; sektör medyanı %3,5.
 
 **Dikkat gerektirenler**

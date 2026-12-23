@@ -1,7 +1,7 @@
 ---
 slug: dogub-2026-3-ceyrek
 baslik: DOĞUSAN BORU SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %73,2 düşmesi, brüt kârın negatif kalmasına ve brüt kâr marjının %-36,6'ya gerilemesine yol açtı; bu kâr kaybı, faaliyet ve FAVÖK kârlarının da aynı seviyede (-0,01 milyar TL) kalmasıyla net kârın %-99,5 negatif marja dönmesini sağladı.…
+ozet: Özkaynakların %18,1 azalması, aktif toplamının %31,4 artmasıyla birlikte cari oranın 0,53'e düşmesine ve net borç/özkaynak oranının –0,18'e gerilemesine neden oldu; aktif artışı, özkaynak erozyonunun etkisini kısmen dengeledi.
 sirket: DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.
 kod: DOGUB
 donem: 2026 3. çeyrek
@@ -18,20 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,2 düşmesi, brüt kârın negatif kalmasına ve brüt kâr marjının %-36,6'ya gerilemesine yol açtı; bu kâr kaybı, faaliyet ve FAVÖK kârlarının da aynı seviyede (-0,01 milyar TL) kalmasıyla net kârın %-99,5 negatif marja dönmesini sağladı. Özkaynakların %18,1 azalması, aktif toplamının %31,4 artmasıyla birlikte cari oranın 0,53'e düşmesine ve net borç/özkaynak oranının –0,18'e gerilemesine neden oldu; aktif artışı, özkaynak erozyonunun etkisini kısmen dengeledi. Faaliyet nakit akışının %100 düşmesi, yatırım harcamasının da sıfır kalmasıyla birlikte likidite sıkışması, negatif kâr marjları ve düşük cari oranla birlikte şirketin finansal kırılganlığını artırdı.
+Özkaynakların %18,1 azalması, aktif toplamının %31,4 artmasıyla birlikte cari oranın 0,53'e düşmesine ve net borç/özkaynak oranının –0,18'e gerilemesine neden oldu; aktif artışı, özkaynak erozyonunun etkisini kısmen dengeledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%73,2 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%18,1 |
 | Aktif toplamı | %31,4 |
-| Ticari alacaklar | -%74,7 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %99,0 |
-| Faaliyet nakit akışı | -%100,0 |
-| Yatırım harcaması | -%100,0 |
-| Serbest nakit akışı | -%100,0 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -75,15 +79,15 @@ Hasılatın %73,2 düşmesi, brüt kârın negatif kalmasına ve brüt kâr marj
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 83 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%36,6 | %22,7 |
-| Net kâr marjı | -%99,5 | -%1,1 |
-| Özkaynak kârlılığı | -%11,1 | -%0,3 |
+| Brüt kâr marjı | -%36,6 | %22,4 |
+| Net kâr marjı | -%99,5 | -%0,4 |
+| Özkaynak kârlılığı | -%11,1 | -%0,1 |
 | Cari oran | 0,53 | 1,37 |
-| Net borç / özkaynak | -0,18 | 0,16 |
+| Net borç / özkaynak | -0,18 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

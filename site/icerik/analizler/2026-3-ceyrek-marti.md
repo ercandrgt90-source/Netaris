@@ -1,7 +1,7 @@
 ---
 slug: marti-2026-3-ceyrek
 baslik: MARTI OTEL İŞLETMELERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu.…
+ozet: Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu.
 sirket: MARTI OTEL İŞLETMELERİ A.Ş.
 kod: MARTI
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu. Cari oran 0,14 seviyesinde düşük kalırken faaliyet nakit akışı pozitif 0,35 milyar TL'ye yükselmiş, yatırım harcaması ise %11,7 azalarak 0,03 milyar TL'de sabit kalmıştır.
+Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklenirken net borç sadece %2,2 artarak net borç/özkaynak oranının 0,28'e (sektör medyanı 0,19) çıkmasına neden oldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,15 @@ Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklen
 | --- | ---: |
 | Hasılat | %31,9 |
 | Brüt kâr | %32,5 |
-| Faaliyet kârı | %5,1 |
-| FAVÖK | %3,4 |
+| Faaliyet kârı | %79,9 |
+| FAVÖK | %67,8 |
 | Özkaynak | %35,4 |
 | Aktif toplamı | %29,0 |
 | Ticari alacaklar | -%85,8 |
 | Stoklar | -%1,2 |
 | Net borç | %2,2 |
 | Yatırım harcaması | -%11,7 |
+| Finansman gideri | %11,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,8 +44,8 @@ Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklen
 | --- | ---: |
 | Hasılat | 1,25 milyar TL |
 | Brüt kâr | 0,63 milyar TL |
-| Faaliyet kârı | 0,23 milyar TL |
-| FAVÖK | 0,35 milyar TL |
+| Faaliyet kârı | 0,36 milyar TL |
+| FAVÖK | 0,48 milyar TL |
 | Net kâr | -0,19 milyar TL |
 | Özkaynak | 18,42 milyar TL |
 | Aktif toplamı | 30,10 milyar TL |
@@ -54,6 +55,7 @@ Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklen
 | Faaliyet nakit akışı | 0,35 milyar TL |
 | Yatırım harcaması | 0,03 milyar TL |
 | Serbest nakit akışı | 0,32 milyar TL |
+| Finansman gideri | 0,27 milyar TL |
 
 ## Son dört dönem
 
@@ -61,8 +63,8 @@ Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklen
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,25 | 0,34 | 0,16 | 0,16 |
 | Brüt kâr | 0,63 | 0,03 | -0,02 | -0,02 |
-| Faaliyet kârı | 0,23 | -0,20 | -0,22 | -0,22 |
-| FAVÖK | 0,35 | -0,09 | -0,11 | -0,11 |
+| Faaliyet kârı | 0,36 | -0,20 | -0,22 | -0,22 |
+| FAVÖK | 0,48 | -0,19 | -0,16 | -0,16 |
 | Net kâr | -0,19 | -0,10 | -0,27 | -0,27 |
 | Özkaynak | 18,42 | 17,42 | 17,14 | 17,14 |
 | Aktif toplamı | 30,10 | 28,86 | 28,63 | 28,63 |
@@ -72,22 +74,22 @@ Aktif toplamının %29,0 artması özkaynakların %35,4 yükselmesiyle desteklen
 | Faaliyet nakit akışı | 0,35 | 0,07 | 0,42 | 0,42 |
 | Yatırım harcaması | 0,03 | 0,04 | 0,01 | 0,01 |
 | Serbest nakit akışı | 0,32 | 0,03 | 0,40 | 0,40 |
-| Finansman gideri | — | 0,27 | 0,29 | 0,29 |
+| Finansman gideri | 0,27 | 0,27 | 0,29 | 0,29 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 Şirketin mali yılı mart sonunda bitiyor, takvim yılıyla örtüşmüyor; bu yüzden dönemi ay adlarıyla yazılıyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %50,7 | %16,2 |
-| Net kâr marjı | -%14,9 | -%1,9 |
+| Brüt kâr marjı | %50,7 | %16,9 |
+| Net kâr marjı | -%14,9 | -%2,1 |
 | Özkaynak kârlılığı | -%1,0 | -%0,4 |
-| Cari oran | 0,14 | 1,35 |
+| Cari oran | 0,14 | 1,32 |
 | Net borç / özkaynak | 0,28 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

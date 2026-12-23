@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %54,8 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %41,5-%44,8 arasında benzer artışlarla birlikte yükselmesi, gelir artışının karlılık kalemlerine de yansıdığını gösteriyor; brüt kâr marjı ise %24,1 seviyesinde sabit kalarak sektör medyanının (%41,5) altında kalması, kârların satış hacmine oranla sınırlı kaldığını işaret ediyor. Aktif toplamının %64,9 artması net borcun %71,8 artmasıyla paralel seyretmiş; bu durum, varlık büyümesinin büyük ölçüde borçlanma yoluyla finanse edildiğini ve özkaynak kârlılığı (%9,8) ile cari oranın (1,22) sektör medyanlarının (-%1,3 ve 4,05) üzerinde olmasına rağmen net borç/özkaynak oranının (3,85) sektörel ortalamanın (-0,01) çok üzerinde olduğunu ortaya koyuyor. Faaliyet nakit akışı negatif kalırken yatırım harcamasının %90,6 düşmesi, nakit çıkışının yatırım harcamalarındaki azalma ile sınırlı kaldığını ve operasyonel nakit ihtiyacının artan borçlanma ve varlık büyümesiyle birlikte daha fazla finanse edildiğini gösteriyor.
+Hasılatın %54,8 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %41,5-%44,8 arasında benzer artışlarla birlikte yükselmesi, gelir artışının karlılık kalemlerine de yansıdığını gösteriyor; brüt kâr marjı ise %24,1 seviyesinde sabit kalarak sektör medyanının (%41,5) altında kalması, kârların satış hacmine oranla sınırlı kaldığını işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,7 +33,7 @@ Hasılatın %54,8 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da 
 | Aktif toplamı | %64,9 |
 | Ticari alacaklar | %70,0 |
 | Net borç | %71,8 |
-| Yatırım harcaması | -%90,6 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %58,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -78,14 +78,14 @@ Hasılatın %54,8 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %24,1 | %41,5 |
-| Net kâr marjı | %18,3 | %6,9 |
-| Özkaynak kârlılığı | %9,8 | -%1,3 |
-| Cari oran | 1,22 | 4,05 |
+| Net kâr marjı | %18,3 | %7,1 |
+| Özkaynak kârlılığı | %9,8 | %0,1 |
+| Cari oran | 1,22 | 2,56 |
 | Net borç / özkaynak | 3,85 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -96,7 +96,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 42 şirketin **
 
 - Hasılat reel olarak %54,8 arttı.
 - Net kâr reel olarak %43,0 arttı.
-- Özkaynak kârlılığı %9,8; sektör medyanı -%1,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

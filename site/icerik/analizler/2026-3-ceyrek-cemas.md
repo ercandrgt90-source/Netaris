@@ -1,7 +1,7 @@
 ---
 slug: cemas-2026-3-ceyrek
 baslik: ÇEMAŞ DÖKÜM SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 milyar TL'ye düştü; bu düşüş, faaliyet kârı ve net kârın da sırasıyla -0,14 milyar TL ve -0,14 milyar TL olarak önceki döneme göre iyileşmesine rağmen hâlâ negatif kalmasına paralel bir seyir izledi.…
+ozet: Özkaynak %6,6 azalarak 4,03 milyar TL'ye geriledi ve aktif toplamı %1,5 düşerek 5,12 milyar TL oldu; aynı anda net borç %70,7 artarak 0,67 milyar TL'ye yükseldi, bu da net borç/özkaynak oranının 0,17'den 0,17'ye sabit kalmasına rağmen cari oranın 1,96 ile sektör medyanının 1,37 üzerindeki…
 sirket: ÇEMAŞ DÖKÜM SANAYİ A.Ş.
 kod: CEMAS
 donem: 2026 3. çeyrek
@@ -18,19 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 milyar TL'ye düştü; bu düşüş, faaliyet kârı ve net kârın da sırasıyla -0,14 milyar TL ve -0,14 milyar TL olarak önceki döneme göre iyileşmesine rağmen hâlâ negatif kalmasına paralel bir seyir izledi. Özkaynak %6,6 azalarak 4,03 milyar TL'ye geriledi ve aktif toplamı %1,5 düşerek 5,12 milyar TL oldu; aynı anda net borç %86,1 artarak 0,67 milyar TL'ye yükseldi, bu da net borç/özkaynak oranının 0,17'den 0,17'ye sabit kalmasına rağmen cari oranın 1,96 ile sektör medyanının 1,40 üzerindeki seviyesini korumasını sağladı. Faaliyet nakit akışı -0,03 milyar TL'ye iyileşirken yatırım harcaması aynı seviyede kalmış, bu da FAVÖK'in -0,05 milyar TL'ye gerilemesiyle birlikte brüt kâr marjının -%27,0 ve net kâr marjının -%31,5 gibi negatif değerlerde kalmasına yol açtı.
+Özkaynak %6,6 azalarak 4,03 milyar TL'ye geriledi ve aktif toplamı %1,5 düşerek 5,12 milyar TL oldu; aynı anda net borç %70,7 artarak 0,67 milyar TL'ye yükseldi, bu da net borç/özkaynak oranının 0,17'den 0,17'ye sabit kalmasına rağmen cari oranın 1,96 ile sektör medyanının 1,37 üzerindeki seviyesini korumasını sağladı. Faaliyet nakit akışı -0,03 milyar TL'ye iyileşirken yatırım harcaması aynı seviyede kalmış, bu da FAVÖK'in -0,04 milyar TL'ye gerilemesiyle birlikte brüt kâr marjının -%27,0 ve net kâr marjının -%31,5 gibi negatif değerlerde kalmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%1,8 |
+| Hasılat | -%24,3 |
 | Özkaynak | -%6,6 |
 | Aktif toplamı | -%1,5 |
 | Ticari alacaklar | -%12,9 |
 | Stoklar | -%31,2 |
-| Net borç | %86,1 |
-| Yatırım harcaması | -%9,9 |
+| Net borç | %70,7 |
+| Yatırım harcaması | -%29,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -40,8 +40,8 @@ Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 mi
 | --- | ---: |
 | Hasılat | 0,43 milyar TL |
 | Brüt kâr | -0,12 milyar TL |
-| Faaliyet kârı | -0,14 milyar TL |
-| FAVÖK | -0,05 milyar TL |
+| Faaliyet kârı | -0,12 milyar TL |
+| FAVÖK | -0,04 milyar TL |
 | Net kâr | -0,14 milyar TL |
 | Özkaynak | 4,03 milyar TL |
 | Aktif toplamı | 5,12 milyar TL |
@@ -58,8 +58,8 @@ Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 mi
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,43 | 0,48 | 0,42 | 0,40 |
 | Brüt kâr | -0,12 | -0,14 | -0,16 | -0,20 |
-| Faaliyet kârı | -0,14 | -0,23 | -0,17 | -0,13 |
-| FAVÖK | -0,05 | -0,14 | -0,08 | -0,04 |
+| Faaliyet kârı | -0,12 | -0,16 | -0,17 | -0,13 |
+| FAVÖK | -0,04 | -0,08 | -0,10 | -0,07 |
 | Net kâr | -0,14 | 0,16 | -0,28 | -0,84 |
 | Özkaynak | 4,03 | 3,96 | 3,82 | 3,50 |
 | Aktif toplamı | 5,12 | 5,09 | 4,90 | 4,64 |
@@ -74,15 +74,15 @@ Hasılat %1,8 azaldı ve brüt kâr da negatiften daha da derinleşerek -0,12 mi
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 13 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%27,0 | %11,7 |
-| Net kâr marjı | -%31,5 | -%2,8 |
-| Özkaynak kârlılığı | -%3,4 | -%2,3 |
-| Cari oran | 1,96 | 1,40 |
-| Net borç / özkaynak | 0,17 | 0,16 |
+| Brüt kâr marjı | -%27,0 | %22,4 |
+| Net kâr marjı | -%31,5 | -%0,4 |
+| Özkaynak kârlılığı | -%3,4 | -%0,1 |
+| Cari oran | 1,96 | 1,37 |
+| Net borç / özkaynak | 0,17 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,7 +94,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 13 şirketin **
 
 **Dikkat gerektirenler**
 
-- Özkaynak kârlılığı -%3,4; sektör medyanı -%2,3.
+- Hasılat reel olarak -%24,3 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

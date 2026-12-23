@@ -72,12 +72,12 @@ Hasılatın %25,5 düşmesi net kârın negatifleşmesine yol açarken, özkayna
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%15,5 | %5,0 |
-| Özkaynak kârlılığı | -%1,9 | %0,4 |
+| Net kâr marjı | -%15,5 | %2,1 |
+| Özkaynak kârlılığı | -%1,9 | %0,3 |
 | Cari oran | 5,73 | 0,86 |
 | Net borç / özkaynak | -0,02 | 0,13 |
 

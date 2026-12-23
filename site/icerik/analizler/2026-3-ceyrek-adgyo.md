@@ -30,10 +30,10 @@ Hasılatın %6,8 artması brüt kârın %22,2 yükselmesine yol açmış; bu art
 | FAVÖK | %32,9 |
 | Özkaynak | %97,2 |
 | Aktif toplamı | %120,8 |
-| Ticari alacaklar | %6906,9 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %230,4 |
-| Yatırım harcaması | %997,4 |
-| Finansman gideri | %23033,3 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -79,15 +79,15 @@ Hasılatın %6,8 artması brüt kârın %22,2 yükselmesine yol açmış; bu art
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %74,5 | %65,1 |
-| Net kâr marjı | -%33,6 | %22,3 |
-| Özkaynak kârlılığı | -%0,5 | %0,7 |
-| Cari oran | 30,07 | 4,97 |
-| Net borç / özkaynak | -0,01 | 0,04 |
+| Brüt kâr marjı | %74,5 | %54,1 |
+| Net kâr marjı | -%33,6 | %15,5 |
+| Özkaynak kârlılığı | -%0,5 | %0,4 |
+| Cari oran | 30,07 | 3,00 |
+| Net borç / özkaynak | -0,01 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

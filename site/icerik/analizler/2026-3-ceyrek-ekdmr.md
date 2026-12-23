@@ -1,7 +1,7 @@
 ---
 slug: ekdmr-2026-3-ceyrek
 baslik: EKİNCİLER DEMİR VE ÇELİK SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %27,9 artarken brüt kâr %17,9 azaldı; bu, satışların yükselmesine rağmen maliyetlerin daha hızlı artmasıyla brüt kâr marjının %3,0 seviyesine gerilemesine yol açtı.…
+ozet: Hasılat %27,9 artarken brüt kâr %15,5 azaldı; bu, satışların yükselmesine rağmen maliyetlerin daha hızlı artmasıyla brüt kâr marjının %3,3 seviyesine gerilemesine yol açtı.
 sirket: EKİNCİLER DEMİR VE ÇELİK SANAYİ A.Ş.
 kod: EKDMR
 donem: 2026 3. çeyrek
@@ -18,18 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılat %27,9 artarken brüt kâr %17,9 azaldı; bu, satışların yükselmesine rağmen maliyetlerin daha hızlı artmasıyla brüt kâr marjının %3,0 seviyesine gerilemesine yol açtı. Brüt kârdaki düşüş, faaliyet kârını %90,4 ve FAVÖK'ü %64,0 azaltarak nakit akışının -%245,9'a sürüklenmesine ve yatırım harcamasının %424,1 artmasına rağmen net kârın %132,4 yükselmesine neden oldu; net kâr artışı, düşük özkaynak kârlılığı (%1,0) ve sektör medyanının üzerindeki cari oran (1,20) ile sınırlı kaldı. Net borç/özkaynak oranı 0,11 olarak sektör medyanıyla eşleşirken, artan net borç (2,03 milyar TL) ve azalan cari oran (1,20) likidite riskinin yükseldiğini gösteriyor.
+Hasılat %27,9 artarken brüt kâr %15,5 azaldı; bu, satışların yükselmesine rağmen maliyetlerin daha hızlı artmasıyla brüt kâr marjının %3,3 seviyesine gerilemesine yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %27,9 |
-| Brüt kâr | -%17,9 |
-| Faaliyet kârı | -%90,4 |
-| FAVÖK | -%64,0 |
+| Brüt kâr | -%15,5 |
+| Faaliyet kârı | -%94,0 |
+| FAVÖK | -%66,7 |
 | Net kâr | %132,4 |
 | Yatırım harcaması | %424,1 |
+| Finansman gideri | %14,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -38,51 +39,52 @@ Hasılat %27,9 artarken brüt kâr %17,9 azaldı; bu, satışların yükselmesin
 | Kalem | Değer |
 | --- | ---: |
 | Hasılat | 7,44 milyar TL |
-| Brüt kâr | 0,22 milyar TL |
+| Brüt kâr | 0,25 milyar TL |
 | Faaliyet kârı | 0,01 milyar TL |
-| FAVÖK | 0,08 milyar TL |
+| FAVÖK | 0,07 milyar TL |
 | Net kâr | 0,17 milyar TL |
 | Özkaynak | 17,80 milyar TL |
 | Aktif toplamı | 26,79 milyar TL |
 | Ticari alacaklar | 0,87 milyar TL |
-| Stoklar | 3,04 milyar TL |
+| Stoklar | 3,34 milyar TL |
 | Net borç | 2,03 milyar TL |
 | Faaliyet nakit akışı | -0,72 milyar TL |
 | Yatırım harcaması | 0,72 milyar TL |
 | Serbest nakit akışı | -1,45 milyar TL |
+| Finansman gideri | 0,14 milyar TL |
 
 ## Son dört dönem
 
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 3. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 7,44 | 7,14 | 4,66 | 5,82 |
-| Brüt kâr | 0,22 | 0,42 | 0,27 | 0,27 |
-| Faaliyet kârı | 0,01 | 0,18 | 0,12 | 0,16 |
-| FAVÖK | 0,08 | 0,24 | 0,18 | 0,22 |
+| Brüt kâr | 0,25 | 0,42 | 0,27 | 0,29 |
+| Faaliyet kârı | 0,01 | 0,18 | 0,12 | 0,18 |
+| FAVÖK | 0,07 | 0,23 | 0,17 | 0,22 |
 | Net kâr | 0,17 | 0,21 | 0,11 | 0,07 |
 | Özkaynak | 17,80 | 17,03 | 14,62 | — |
 | Aktif toplamı | 26,79 | 26,04 | 23,29 | — |
 | Ticari alacaklar | 0,87 | 0,63 | 0,57 | — |
-| Stoklar | 3,04 | 4,16 | 4,27 | — |
+| Stoklar | 3,34 | 4,16 | 4,27 | — |
 | Net borç | 2,03 | 1,06 | 1,95 | — |
 | Faaliyet nakit akışı | -0,72 | 0,16 | -1,38 | 0,50 |
 | Yatırım harcaması | 0,72 | 0,67 | 0,14 | 0,14 |
 | Serbest nakit akışı | -1,45 | -0,51 | -1,52 | 0,36 |
-| Finansman gideri | — | 0,12 | 0,11 | — |
+| Finansman gideri | 0,14 | 0,12 | 0,11 | 0,12 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 19 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %3,0 | %18,7 |
-| Net kâr marjı | %2,3 | %3,1 |
-| Özkaynak kârlılığı | %1,0 | %0,6 |
-| Cari oran | 1,20 | 1,58 |
-| Net borç / özkaynak | 0,11 | 0,11 |
+| Brüt kâr marjı | %3,3 | %18,4 |
+| Net kâr marjı | %2,3 | %1,3 |
+| Özkaynak kârlılığı | %1,0 | %0,5 |
+| Cari oran | 1,20 | 1,48 |
+| Net borç / özkaynak | 0,11 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

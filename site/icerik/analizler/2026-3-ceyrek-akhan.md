@@ -1,7 +1,7 @@
 ---
 slug: akhan-2026-3-ceyrek
 baslik: AKHAN UN FABRİKASI VE TARIM ÜRÜNLERİ GIDA SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %67,2 artması, brüt kârın yalnızca %7,9 yükselmesine yol açarak brüt kâr marjının %11,0 seviyesinde kalmasına ve sektör medyanı %19,4'ün altında kalmasına neden oldu; aynı dönemde faaliyet kârı ve FAVÖK'ün sırasıyla %41,6 ve %18,3 düşmesi, net kârın %90,5 gerilemesiyle net kâr marjının…
+ozet: Hasılatın %67,2 artması, brüt kârın yalnızca %7,9 yükselmesine yol açarak brüt kâr marjının %11,0 seviyesinde kalmasına ve sektör medyanı %19,5'ün altında kalmasına neden oldu; aynı dönemde faaliyet kârı ve FAVÖK'ün sırasıyla %41,6 ve %18,3 düşmesi, net kârın %90,5 gerilemesiyle net kâr marjının…
 sirket: AKHAN UN FABRİKASI VE TARIM ÜRÜNLERİ GIDA SANAYİ TİCARET A.Ş.
 kod: AKHAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %67,2 artması, brüt kârın yalnızca %7,9 yükselmesine yol açarak brüt kâr marjının %11,0 seviyesinde kalmasına ve sektör medyanı %19,4'ün altında kalmasına neden oldu; aynı dönemde faaliyet kârı ve FAVÖK'ün sırasıyla %41,6 ve %18,3 düşmesi, net kârın %90,5 gerilemesiyle net kâr marjının %0,3'e inmesine ve özkaynak kârlılığının %0,2'ye gerilemesine yol açtı. Özkaynakların %78,2 artması ve aktif toplamının %76,3 yükselmesi, net borcun %65,5 artışıyla birlikte net borç/özkaynak oranının 0,71'e (sektör medyanı 0,16) çıkmasını sağladı; bu durum cari oranı sektör medyanı ile aynı 1,61 seviyesinde tutarken likiditeyi korudu. Faaliyet nakit akışının negatif –0,83 milyar TL'ye dönmesi ve yatırım harcamasının %67,6 azalması, büyüyen bilanço kalemlerine rağmen işletme sermayesinin ve nakit üretiminin gerilemesine işaret ediyor.
+Hasılatın %67,2 artması, brüt kârın yalnızca %7,9 yükselmesine yol açarak brüt kâr marjının %11,0 seviyesinde kalmasına ve sektör medyanı %19,5'ün altında kalmasına neden oldu; aynı dönemde faaliyet kârı ve FAVÖK'ün sırasıyla %41,6 ve %18,3 düşmesi, net kârın %90,5 gerilemesiyle net kâr marjının %0,3'e inmesine ve özkaynak kârlılığının %0,2'ye gerilemesine yol açtı. Faaliyet nakit akışının negatif –0,83 milyar TL'ye dönmesi ve yatırım harcamasının %67,6 azalması, büyüyen bilanço kalemlerine rağmen işletme sermayesinin ve nakit üretiminin gerilemesine işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -81,15 +81,15 @@ Hasılatın %67,2 artması, brüt kârın yalnızca %7,9 yükselmesine yol açar
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %11,0 | %19,4 |
-| Net kâr marjı | %0,3 | -%1,2 |
-| Özkaynak kârlılığı | %0,2 | -%0,1 |
-| Cari oran | 1,61 | 1,61 |
-| Net borç / özkaynak | 0,71 | 0,16 |
+| Brüt kâr marjı | %11,0 | %19,5 |
+| Net kâr marjı | %0,3 | %0,1 |
+| Özkaynak kârlılığı | %0,2 | %0,1 |
+| Cari oran | 1,61 | 1,57 |
+| Net borç / özkaynak | 0,71 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

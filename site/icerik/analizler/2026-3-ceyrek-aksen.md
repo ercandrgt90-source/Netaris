@@ -1,7 +1,7 @@
 ---
 slug: aksen-2026-3-ceyrek
 baslik: AKSA ENERJİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %50 artması net kârın %64,8 yükselmesine paralel olarak, net kâr marjı %11,0'a çıkarak sektör medyanının %9,1'inden daha yüksek bir seviyeye ulaşmış; bu durum, gelir artışının kârlılığı da artırdığını gösteriyor.…
+ozet: Faaliyet nakit akışının %262,7 artması yatırım harcamasının %43,8 artmasıyla birlikte, artan nakit akışı yeni yatırımların finanse edilmesinde kullanılmış; aynı zamanda cari oran 0,60'ın sektör medyanı 0,86'ün altında kalması, kısa vadeli likidite ihtiyacının artan borç ve yatırım harcamalarıyla…
 sirket: AKSA ENERJİ ÜRETİM A.Ş.
 kod: AKSEN
 donem: 2026 3. çeyrek
@@ -18,21 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %50 artması net kârın %64,8 yükselmesine paralel olarak, net kâr marjı %11,0'a çıkarak sektör medyanının %9,1'inden daha yüksek bir seviyeye ulaşmış; bu durum, gelir artışının kârlılığı da artırdığını gösteriyor. Özkaynakların %37,2 artması aktif toplamının %47,6 yükselmesiyle uyumlu, ancak net borcun %77,2 artışı özkaynak artışının çok üzerinde olduğu için net borç/özkaynak oranı 0,91'e çıkarak sektör medyanı 0,05'in çok üzerine çıkmış; bu da finansal kaldıraçta belirgin bir yükselişi işaret ediyor. Faaliyet nakit akışının %320,1 artması yatırım harcamasının %79,2 artmasıyla birlikte, artan nakit akışı yeni yatırımların finanse edilmesinde kullanılmış; aynı zamanda cari oran 0,60'ın sektör medyanı 0,94'ün altında kalması, kısa vadeli likidite ihtiyacının artan borç ve yatırım harcamalarıyla birlikte daha baskı altında olduğunu ortaya koyuyor.
+Faaliyet nakit akışının %262,7 artması yatırım harcamasının %43,8 artmasıyla birlikte, artan nakit akışı yeni yatırımların finanse edilmesinde kullanılmış; aynı zamanda cari oran 0,60'ın sektör medyanı 0,86'ün altında kalması, kısa vadeli likidite ihtiyacının artan borç ve yatırım harcamalarıyla birlikte daha baskı altında olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %50,0 |
-| Net kâr | %64,8 |
+| Hasılat | %15,6 |
+| Net kâr | %27,0 |
 | Özkaynak | %37,2 |
 | Aktif toplamı | %47,6 |
 | Ticari alacaklar | %1,1 |
 | Stoklar | %99,8 |
 | Net borç | %77,2 |
-| Faaliyet nakit akışı | %320,1 |
-| Yatırım harcaması | %79,2 |
+| Faaliyet nakit akışı | %262,7 |
+| Yatırım harcaması | %43,8 |
+| Finansman gideri | %94,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,6 +51,7 @@ Hasılatın %50 artması net kârın %64,8 yükselmesine paralel olarak, net kâ
 | Faaliyet nakit akışı | 4,44 milyar TL |
 | Yatırım harcaması | 6,26 milyar TL |
 | Serbest nakit akışı | -1,82 milyar TL |
+| Finansman gideri | 1,17 milyar TL |
 
 ## Son dört dönem
 
@@ -65,20 +67,20 @@ Hasılatın %50 artması net kârın %64,8 yükselmesine paralel olarak, net kâ
 | Faaliyet nakit akışı | 4,44 | 2,44 | 3,55 | 4,57 |
 | Yatırım harcaması | 6,26 | 4,74 | 4,81 | 6,70 |
 | Serbest nakit akışı | -1,82 | -2,30 | -1,26 | -2,12 |
-| Finansman gideri | — | 0,77 | 0,45 | 0,51 |
+| Finansman gideri | 1,17 | 0,77 | 0,45 | 0,51 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 12 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %11,0 | %9,1 |
-| Özkaynak kârlılığı | %2,0 | %1,0 |
-| Cari oran | 0,60 | 0,94 |
-| Net borç / özkaynak | 0,91 | 0,05 |
+| Net kâr marjı | %11,0 | %2,1 |
+| Özkaynak kârlılığı | %2,0 | %0,3 |
+| Cari oran | 0,60 | 0,86 |
+| Net borç / özkaynak | 0,91 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -86,8 +88,8 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 12 şi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %50,0 arttı.
-- Net kâr reel olarak %64,8 arttı.
+- Hasılat reel olarak %15,6 arttı.
+- Net kâr reel olarak %27,0 arttı.
 - Faaliyet nakit akışı net kârın 2,81 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**

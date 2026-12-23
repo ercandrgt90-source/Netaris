@@ -1,7 +1,7 @@
 ---
 slug: golda-2026-3-ceyrek
 baslik: GOLDA GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt kârdaki bu daha büyük düşüş, brüt kâr marjının %12,0 seviyesinde kalmasına rağmen sektör medyanı %19,4'in altında kalmasına yol açar.…
+ozet: Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt kârdaki bu daha büyük düşüş, brüt kâr marjının %12,0 seviyesinde kalmasına rağmen sektör medyanı %19,5'in altında kalmasına yol açar.…
 sirket: GOLDA GIDA SANAYİ VE TİCARET A.Ş.
 kod: GOLDA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt kârdaki bu daha büyük düşüş, brüt kâr marjının %12,0 seviyesinde kalmasına rağmen sektör medyanı %19,4'in altında kalmasına yol açar. Brüt kârdaki azalma ve faaliyet giderlerinin artması, faaliyet kârının -0,03 milyar TL'ye gerilemesine ve net kârın sıfır seviyesinde kalmasına neden olur; net kâr marjı ise sektör medyanı ile aynı -%0,4 seviyesinde sabitlenir. Özkaynak 4,90 milyar TL iken net borçun -0,49 milyar TL olması, cari oranı 4,79 ve net borç/özkaynak oranını -0,10'a indirerek likiditeyi sektör medyanı 1,59'un çok üzerinde tutar.
+Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt kârdaki bu daha büyük düşüş, brüt kâr marjının %12,0 seviyesinde kalmasına rağmen sektör medyanı %19,5'in altında kalmasına yol açar. Brüt kârdaki azalma ve faaliyet giderlerinin artması, faaliyet kârının -0,03 milyar TL'ye gerilemesine ve net kârın sıfır seviyesinde kalmasına neden olur; net kâr marjı ise sektör medyanı ile aynı -%0,4 seviyesinde sabitlenir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,6 +26,7 @@ Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt k�
 | --- | ---: |
 | Hasılat | -%8,9 |
 | Brüt kâr | -%23,1 |
+| Net kâr | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -61,15 +62,15 @@ Hasılatın %8,9 düşmesi brüt kârın %23,1 azalmasına eşlik eder; brüt k�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %12,0 | %19,4 |
-| Net kâr marjı | -%0,4 | -%1,2 |
-| Özkaynak kârlılığı | -%0,0 | -%0,1 |
-| Cari oran | 4,79 | 1,61 |
-| Net borç / özkaynak | -0,10 | 0,16 |
+| Brüt kâr marjı | %12,0 | %19,5 |
+| Net kâr marjı | -%0,4 | %0,1 |
+| Özkaynak kârlılığı | -%0,0 | %0,1 |
+| Cari oran | 4,79 | 1,57 |
+| Net borç / özkaynak | -0,10 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

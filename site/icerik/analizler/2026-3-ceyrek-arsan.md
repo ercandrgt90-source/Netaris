@@ -1,7 +1,7 @@
 ---
 slug: arsan-2026-3-ceyrek
 baslik: ARSAN HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplamındaki yükseliş (%47,8 ve %60,5) ile paralel seyredirken, faaliyet nakit akışı %70,1 azaldığı için net kâr marjı %81,2 negatif kaldı; bu durum brüt kâr marjının %34,1 seviyesinde sektör medyanının (%23,0) üzerinde olmasına…
+ozet: Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplamındaki yükseliş (%47,8 ve %60,5) ile paralel seyredirken, faaliyet nakit akışı %70,1 azaldığı için net kâr marjı %81,2 negatif kaldı; bu durum brüt kâr marjının %34,1 seviyesinde sektör medyanının (%22,4) üzerinde olmasına…
 sirket: ARSAN HOLDİNG A.Ş.
 kod: ARSAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplamındaki yükseliş (%47,8 ve %60,5) ile paralel seyredirken, faaliyet nakit akışı %70,1 azaldığı için net kâr marjı %81,2 negatif kaldı; bu durum brüt kâr marjının %34,1 seviyesinde sektör medyanının (%23,0) üzerinde olmasına rağmen kârın hâlâ zarar olarak kalmasını açıklar. Yatırım harcamasındaki %93,7 azalma, faaliyet nakit akışındaki düşüşle birlikte, şirketin büyüme harcamalarını kısıtlayarak özkaynak kârlılığının (%-0,9) sektör medyanının (%-0,3) altında kalmasına katkıda bulunmuştur.
+Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplamındaki yükseliş (%47,8 ve %60,5) ile paralel seyredirken, faaliyet nakit akışı %70,1 azaldığı için net kâr marjı %81,2 negatif kaldı; bu durum brüt kâr marjının %34,1 seviyesinde sektör medyanının (%22,4) üzerinde olmasına rağmen kârın hâlâ zarar olarak kalmasını açıklar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,12 +28,12 @@ Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplam
 | Brüt kâr | %197,8 |
 | Özkaynak | %47,8 |
 | Aktif toplamı | %60,5 |
-| Ticari alacaklar | %7373,6 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | -%19,3 |
 | Faaliyet nakit akışı | -%70,1 |
 | Yatırım harcaması | -%93,7 |
 | Serbest nakit akışı | %5,0 |
-| Finansman gideri | %127,4 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -79,15 +79,15 @@ Hasılat ve brüt kâr artışları (%217,5 ve %197,8) özkaynak ve aktif toplam
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 80 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %34,1 | %23,0 |
-| Net kâr marjı | -%81,2 | -%0,6 |
-| Özkaynak kârlılığı | -%0,9 | -%0,3 |
-| Cari oran | 3,12 | 1,39 |
-| Net borç / özkaynak | -0,11 | 0,17 |
+| Brüt kâr marjı | %34,1 | %22,4 |
+| Net kâr marjı | -%81,2 | -%0,4 |
+| Özkaynak kârlılığı | -%0,9 | -%0,1 |
+| Cari oran | 3,12 | 1,37 |
+| Net borç / özkaynak | -0,11 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

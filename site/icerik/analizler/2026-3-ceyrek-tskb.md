@@ -66,24 +66,15 @@ Hasılat ve net kâr birlikte düşerken, özkaynak, aktif toplamı ve net borç
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %62,6 | %14,0 |
-| Özkaynak kârlılığı | %5,0 | %1,9 |
-| Net borç / özkaynak | 5,22 | -0,14 |
+| Net kâr marjı | %62,6 | %7,1 |
+| Özkaynak kârlılığı | %5,0 | %0,1 |
+| Net borç / özkaynak | 5,22 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Özkaynak kârlılığı %5,0; sektör medyanı %1,9.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

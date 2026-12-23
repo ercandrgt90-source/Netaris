@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,5 düşmesi brüt kârın %77,3 gerilemesine eşlik ederken, brüt kâr marjının %1,6'ya gerilemesi bu düşüşün kârlılık üzerindeki etkisini gösterir; aynı zamanda faaliyet kârının negatifleşmesi ve net kârın -%3,0'a inmesi özkaynak kârlılığının -%20,8'e düşmesine yol açmıştır. Aktif toplamının %43,3 artması özkaynakta %51,8 azalma ve net borç/özkaynak oranının 0,74'e (sektör medyanı 0,16) yükselmesiyle likiditeyi zayıflatarak cari oranı 0,70 (sektör medyanı 1,48) seviyesine indirmiştir. Yatırım harcamasındaki %54,3 artış ise faaliyet nakit akışının %24,2 azalmasıyla birlikte net borçta sadece %3,2 artış kalmasına neden olmuştur.
+Hasılatın %1,5 düşmesi brüt kârın %77,3 gerilemesine eşlik ederken, brüt kâr marjının %1,6'ya gerilemesi bu düşüşün kârlılık üzerindeki etkisini gösterir; aynı zamanda faaliyet kârının negatifleşmesi ve net kârın -%3,0'a inmesi özkaynak kârlılığının -%20,8'e düşmesine yol açmıştır. Yatırım harcamasındaki %54,3 artış ise faaliyet nakit akışının %24,2 azalmasıyla birlikte net borçta sadece %3,2 artış kalmasına neden olmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -81,15 +81,15 @@ Hasılatın %1,5 düşmesi brüt kârın %77,3 gerilemesine eşlik ederken, brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %1,6 | %16,1 |
+| Brüt kâr marjı | %1,6 | %18,4 |
 | Net kâr marjı | -%3,0 | %1,3 |
 | Özkaynak kârlılığı | -%20,8 | %0,5 |
 | Cari oran | 0,70 | 1,48 |
-| Net borç / özkaynak | 0,74 | 0,16 |
+| Net borç / özkaynak | 0,74 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

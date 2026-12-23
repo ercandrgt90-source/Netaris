@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %21,9 artması brüt kârın %20,8 yükselmesiyle paralel seyretmiş; bu artış brüt kâr marjının %65,6 seviyesinde kalmasını sağlarken, faaliyet kârı ve FAVÖK sadece %3,5 ve %1,1 artarak kârın üst katmanlarda daha sınırlı bir yükseliş gösterdiği görülüyor. Net kârın %23,4 artması net kâr marjını %25,6'ya çıkarırken, aynı dönemde faaliyet nakit akışının –0,02 milyar TL'ye düşmesi ve yatırım harcamasının %62,3 azalarak 0,02 milyar TL'ye gerilemesi, kâr artışının nakit akışı ve yatırım harcamaları üzerinden desteklenmediğini gösteriyor. Özkaynak kârlılığı %11,1 ve cari oran 1,81 gibi göstergeler, sektörel medyanların çok üzerinde olmasına rağmen, net borç/özkaynak oranının 0,33 ile medyan 0,13'ten daha yüksek olması, özkaynakların kârlı olmasına rağmen finansal kaldıraçta sektöre göre daha fazla risk taşıdığını ortaya koyuyor.
+Hasılatın %21,9 artması brüt kârın %20,8 yükselmesiyle paralel seyretmiş; bu artış brüt kâr marjının %65,6 seviyesinde kalmasını sağlarken, faaliyet kârı ve FAVÖK sadece %3,5 ve %1,1 artarak kârın üst katmanlarda daha sınırlı bir yükseliş gösterdiği görülüyor. Net kârın %23,4 artması net kâr marjını %25,6'ya çıkarırken, aynı dönemde faaliyet nakit akışının –0,02 milyar TL'ye düşmesi ve yatırım harcamasının %62,3 azalarak 0,02 milyar TL'ye gerilemesi, kâr artışının nakit akışı ve yatırım harcamaları üzerinden desteklenmediğini gösteriyor. Özkaynak kârlılığı %11,1 ve cari oran 1,81 gibi göstergeler, sektörel medyanların çok üzerinde olmasına rağmen, net borç/özkaynak oranının 0,33 ile medyan 0,14'ten daha yüksek olması, özkaynakların kârlı olmasına rağmen finansal kaldıraçta sektöre göre daha fazla risk taşıdığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -76,15 +76,15 @@ Hasılatın %21,9 artması brüt kârın %20,8 yükselmesiyle paralel seyretmiş
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %65,6 | %19,6 |
-| Net kâr marjı | %25,6 | %0,2 |
+| Brüt kâr marjı | %65,6 | %19,5 |
+| Net kâr marjı | %25,6 | %0,1 |
 | Özkaynak kârlılığı | %11,1 | %0,1 |
-| Cari oran | 1,81 | 1,60 |
-| Net borç / özkaynak | 0,33 | 0,13 |
+| Cari oran | 1,81 | 1,57 |
+| Net borç / özkaynak | 0,33 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

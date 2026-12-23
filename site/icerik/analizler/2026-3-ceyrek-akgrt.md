@@ -1,7 +1,7 @@
 ---
 slug: akgrt-2026-3-ceyrek
 baslik: AKSİGORTA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gelir artışının maliyet ve gider kalemlerinde orantısız bir artışa yol açtığını gösteriyor.…
+ozet: Net kâr %6,1 yükselmiş ve net kâr marjı %13,7'ye yaklaşmış; artan aktif toplamı %40,6 ve özkaynak %30,7 artışı, sermaye yapısının güçlenmesine ve negatif net borcun (-11,27 milyar TL) daha da derinleşmesine (net borç/özkaynak –1,20) katkı sağlamış.
 sirket: AKSİGORTA A.Ş.
 kod: AKGRT
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gelir artışının maliyet ve gider kalemlerinde orantısız bir artışa yol açtığını gösteriyor. Net kâr %6,1 yükselmiş ve net kâr marjı %13,7'ye yaklaşmış; artan aktif toplamı %40,6 ve özkaynak %30,7 artışı, sermaye yapısının güçlenmesine ve negatif net borcun (-11,27 milyar TL) daha da derinleşmesine (net borç/özkaynak –1,20) katkı sağlamış. Faaliyet nakit akışı %80,9 artmışken yatırım harcaması sabit kalmış; bu, artan kârlılığın nakit üretimini desteklediği ve sermaye harcamalarının kontrol altında tutulduğu bir ilişkiyi ortaya koyuyor.
+Net kâr %6,1 yükselmiş ve net kâr marjı %13,7'ye yaklaşmış; artan aktif toplamı %40,6 ve özkaynak %30,7 artışı, sermaye yapısının güçlenmesine ve negatif net borcun (-11,27 milyar TL) daha da derinleşmesine (net borç/özkaynak –1,20) katkı sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gel
 | --- | ---: |
 | Hasılat | %50,7 |
 | Faaliyet kârı | -%7,5 |
-| FAVÖK | -%6,4 |
+| FAVÖK | -%1,1 |
 | Net kâr | %6,1 |
 | Özkaynak | %30,7 |
 | Aktif toplamı | %40,6 |
@@ -57,7 +57,7 @@ Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gel
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 6,38 | 5,66 | 4,97 | 4,49 |
 | Faaliyet kârı | 0,68 | 0,53 | 0,03 | 0,31 |
-| FAVÖK | 0,80 | 0,65 | 0,15 | 0,43 |
+| FAVÖK | 0,80 | 0,63 | 0,13 | 0,38 |
 | Net kâr | 0,88 | 0,75 | 0,27 | 0,45 |
 | Özkaynak | 9,39 | 8,59 | 7,81 | 7,65 |
 | Aktif toplamı | 42,01 | 40,11 | 37,98 | 34,49 |
@@ -70,13 +70,13 @@ Hasılat %50,7 artarken, faaliyet kârı ve FAVÖK %7,5-%6,4 düşmüş; bu, gel
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %13,7 | %13,9 |
-| Özkaynak kârlılığı | %9,3 | %1,9 |
-| Net borç / özkaynak | -1,20 | -0,14 |
+| Net kâr marjı | %13,7 | %7,1 |
+| Özkaynak kârlılığı | %9,3 | %0,1 |
+| Net borç / özkaynak | -1,20 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -86,7 +86,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 18 şirketin **
 
 - Hasılat reel olarak %50,7 arttı.
 - Net kâr reel olarak %6,1 arttı.
-- Özkaynak kârlılığı %9,3; sektör medyanı %1,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -1,7 +1,7 @@
 ---
 slug: inves-2026-3-ceyrek
 baslik: INVESTCO HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın -10,89 milyar TL'ye gerilemesi, brüt kârın da aynı tutara düşmesiyle doğrudan ilişkilidir; brüt kârdaki bu düşüş, faaliyet kârı ve FAVÖK'ün de -10,91 milyar TL'ye inmesine, dolayısıyla net kârın -9,62 milyar TL'ye gerilemesine yol açmıştır.…
+ozet: Özkaynak ve aktif toplamının sırasıyla %28,6 ve %31,2 artması, net borcun -4,67 milyar TL (negatif) seviyesinde kalması ve net borç/özkaynak oranının -0,16 olmasıyla birlikte, özkaynak kârlılığının -%32,1 gibi negatif bir seviyeye sürüklenmesine zemin hazırlamıştır.
 sirket: INVESTCO HOLDİNG A.Ş.
 kod: INVES
 donem: 2026 3. çeyrek
@@ -18,12 +18,13 @@ sayimlar:
 
 ## Özet
 
-Hasılatın -10,89 milyar TL'ye gerilemesi, brüt kârın da aynı tutara düşmesiyle doğrudan ilişkilidir; brüt kârdaki bu düşüş, faaliyet kârı ve FAVÖK'ün de -10,91 milyar TL'ye inmesine, dolayısıyla net kârın -9,62 milyar TL'ye gerilemesine yol açmıştır. Özkaynak ve aktif toplamının sırasıyla %28,6 ve %31,2 artması, net borcun -4,67 milyar TL (negatif) seviyesinde kalması ve net borç/özkaynak oranının -0,16 olmasıyla birlikte, özkaynak kârlılığının -%32,1 gibi negatif bir seviyeye sürüklenmesine zemin hazırlamıştır. Cari oranının 35,25 seviyesinde, sektör medyanı 5,14'ün çok üzerinde olması, likidite açısından yüksek bir tampon oluştururken, aynı anda özkaynak kârlılığı ve net kârda yaşanan düşüşle birlikte karlılık performansının gerilediğini göstermektedir.
+Özkaynak ve aktif toplamının sırasıyla %28,6 ve %31,2 artması, net borcun -4,67 milyar TL (negatif) seviyesinde kalması ve net borç/özkaynak oranının -0,16 olmasıyla birlikte, özkaynak kârlılığının -%32,1 gibi negatif bir seviyeye sürüklenmesine zemin hazırlamıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
+| Hasılat | karşılaştırılamaz |
 | Özkaynak | %28,6 |
 | Aktif toplamı | %31,2 |
 
@@ -65,24 +66,15 @@ Hasılatın -10,89 milyar TL'ye gerilemesi, brüt kârın da aynı tutara dü�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Özkaynak kârlılığı | -%32,1 | -%2,3 |
-| Cari oran | 35,25 | 5,14 |
-| Net borç / özkaynak | -0,16 | 0,00 |
+| Özkaynak kârlılığı | -%32,1 | %0,1 |
+| Cari oran | 35,25 | 2,56 |
+| Net borç / özkaynak | -0,16 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%32,1; sektör medyanı -%2,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

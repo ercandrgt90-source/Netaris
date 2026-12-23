@@ -1,7 +1,7 @@
 ---
 slug: vsnmd-2026-3-ceyrek
 baslik: VİŞNE MADENCİLİK ÜRETİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükselmesiyle brüt kâr marjının %11,0 seviyesine gerilemesine yol açtı.…
+ozet: Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükselmesiyle brüt kâr marjının %11,0 seviyesine gerilemesine yol açtı.
 sirket: VİŞNE MADENCİLİK ÜRETİM SANAYİ VE TİCARET A.Ş.
 kod: VSNMD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükselmesiyle brüt kâr marjının %11,0 seviyesine gerilemesine yol açtı. Brüt kârdaki düşüş ve artan maliyetler, faaliyet kârının -%511,1 değişerek -0,11 milyar TL'ye ve FAVÖK'ün -%109,6 değişerek -0,01 milyar TL'ye kaymasına, net kârın ise -%26,7 negatif marjla -0,12 milyar TL'ye gerilemesine neden oldu.
+Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükselmesiyle brüt kâr marjının %11,0 seviyesine gerilemesine yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,6 +26,7 @@ Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, sa
 | --- | ---: |
 | Hasılat | %19,7 |
 | Brüt kâr | -%42,1 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %24,3 |
 | Aktif toplamı | %25,9 |
 | Ticari alacaklar | %31,1 |
@@ -76,15 +77,15 @@ Hasılatın %19,7 artmasıyla birlikte brüt kâr %42,1 düşmüş; bu durum, sa
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %11,0 | %16,1 |
+| Brüt kâr marjı | %11,0 | %18,4 |
 | Net kâr marjı | -%26,7 | %1,3 |
 | Özkaynak kârlılığı | -%2,7 | %0,5 |
 | Cari oran | 2,88 | 1,48 |
-| Net borç / özkaynak | -0,04 | 0,16 |
+| Net borç / özkaynak | -0,04 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

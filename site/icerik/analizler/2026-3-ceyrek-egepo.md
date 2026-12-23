@@ -30,7 +30,7 @@ Hasılatın %23,5 artmasıyla birlikte brüt kâr negatiften %10,4'lük bir zara
 | Ticari alacaklar | %54,7 |
 | Stoklar | %66,5 |
 | Yatırım harcaması | -%52,6 |
-| Finansman gideri | %183,7 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -76,15 +76,15 @@ Hasılatın %23,5 artmasıyla birlikte brüt kâr negatiften %10,4'lük bir zara
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%10,4 | %38,9 |
+| Brüt kâr marjı | -%10,4 | %32,8 |
 | Net kâr marjı | -%11,2 | %2,1 |
-| Özkaynak kârlılığı | -%2,6 | %0,5 |
-| Cari oran | 1,45 | 2,36 |
-| Net borç / özkaynak | -0,08 | -0,02 |
+| Özkaynak kârlılığı | -%2,6 | %0,9 |
+| Cari oran | 1,45 | 1,45 |
+| Net borç / özkaynak | -0,08 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,7 +1,7 @@
 ---
 slug: betae-2026-3-ceyrek
 baslik: BETA ENERJİ VE TEKNOLOJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr marjının %41,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; ancak brüt kârdan faaliyet kârına geçişte %32,5'lik düşüş, FAVÖK ve net kârda da sırasıyla %23,6 ve %41,3 azalmaya yol açtı.…
+ozet: Net kâr marjı %17,6 ve özkaynak kârlılığı %4,7, her ikisi de sektör medyanının üzerindedir; bu durum kârlılık göstergelerinin sektörel ortalamaya göre daha güçlü olduğunu, fakat finansal yapıdaki yüksek borç seviyesinin risk faktörü oluşturduğunu ortaya koyuyor.
 sirket: BETA ENERJİ VE TEKNOLOJİ A.Ş.
 kod: BETAE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr marjının %41,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; ancak brüt kârdan faaliyet kârına geçişte %32,5'lik düşüş, FAVÖK ve net kârda da sırasıyla %23,6 ve %41,3 azalmaya yol açtı. Faaliyet nakit akışının -0,68 milyar TL'ye gerilemesi, artan yatırım harcaması (%4,6 artış) ve net borcun 3,98 milyar TL olmasıyla birlikte likidite baskısını artırdı; cari oran 1,40 sektör medyanıyla eşit kalırken net borç/özkaynak oranı %0,62, sektör medyanı 0,16'nın çok üzerinde seyrediyor. Net kâr marjı %17,6 ve özkaynak kârlılığı %4,7, her ikisi de sektör medyanının üzerindedir; bu durum kârlılık göstergelerinin sektörel ortalamaya göre daha güçlü olduğunu, fakat finansal yapıdaki yüksek borç seviyesinin risk faktörü oluşturduğunu ortaya koyuyor.
+Net kâr marjı %17,6 ve özkaynak kârlılığı %4,7, her ikisi de sektör medyanının üzerindedir; bu durum kârlılık göstergelerinin sektörel ortalamaya göre daha güçlü olduğunu, fakat finansal yapıdaki yüksek borç seviyesinin risk faktörü oluşturduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,8 +26,8 @@ Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr 
 | --- | ---: |
 | Hasılat | -%7,2 |
 | Brüt kâr | %20,3 |
-| Faaliyet kârı | -%32,5 |
-| FAVÖK | -%23,6 |
+| Faaliyet kârı | %7,9 |
+| FAVÖK | %19,2 |
 | Net kâr | -%41,3 |
 | Yatırım harcaması | %4,6 |
 
@@ -39,13 +39,13 @@ Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr 
 | --- | ---: |
 | Hasılat | 1,72 milyar TL |
 | Brüt kâr | 0,71 milyar TL |
-| Faaliyet kârı | 0,29 milyar TL |
-| FAVÖK | 0,46 milyar TL |
+| Faaliyet kârı | 0,43 milyar TL |
+| FAVÖK | 0,52 milyar TL |
 | Net kâr | 0,30 milyar TL |
 | Özkaynak | 6,45 milyar TL |
 | Aktif toplamı | 15,01 milyar TL |
 | Ticari alacaklar | 0,81 milyar TL |
-| Stoklar | 3,19 milyar TL |
+| Stoklar | 5,10 milyar TL |
 | Net borç | 3,98 milyar TL |
 | Faaliyet nakit akışı | -0,68 milyar TL |
 | Yatırım harcaması | 0,89 milyar TL |
@@ -57,13 +57,13 @@ Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr 
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,72 | 1,29 | 0,75 | 1,85 |
 | Brüt kâr | 0,71 | 0,59 | 0,17 | 0,59 |
-| Faaliyet kârı | 0,29 | 0,23 | -0,01 | 0,44 |
-| FAVÖK | 0,46 | 0,40 | 0,15 | 0,60 |
+| Faaliyet kârı | 0,43 | 0,31 | -0,01 | 0,40 |
+| FAVÖK | 0,52 | 0,24 | 0,14 | 0,44 |
 | Net kâr | 0,30 | -0,03 | 0,05 | 0,51 |
 | Özkaynak | 6,45 | 5,85 | 3,41 | — |
 | Aktif toplamı | 15,01 | 14,10 | 11,17 | — |
 | Ticari alacaklar | 0,81 | 0,77 | 0,74 | — |
-| Stoklar | 3,19 | 3,80 | 3,37 | — |
+| Stoklar | 5,10 | 3,80 | 3,37 | — |
 | Net borç | 3,98 | 2,51 | 4,43 | — |
 | Faaliyet nakit akışı | -0,68 | 0,41 | -0,42 | -0,24 |
 | Yatırım harcaması | 0,89 | 0,36 | 0,45 | 0,85 |
@@ -73,15 +73,15 @@ Hasılatın %7,2 düşmesi, brüt kârın %20,3 artmasıyla birlikte brüt kâr 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 13 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %41,1 | %11,7 |
-| Net kâr marjı | %17,6 | -%2,8 |
-| Özkaynak kârlılığı | %4,7 | -%2,3 |
-| Cari oran | 1,40 | 1,40 |
-| Net borç / özkaynak | 0,62 | 0,16 |
+| Brüt kâr marjı | %41,1 | %22,4 |
+| Net kâr marjı | %17,6 | -%0,4 |
+| Özkaynak kârlılığı | %4,7 | -%0,1 |
+| Cari oran | 1,40 | 1,37 |
+| Net borç / özkaynak | 0,62 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,7 +90,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 13 şirketin **
 **Şirket lehine işleyenler**
 
 - Brüt marj 9,4 puan genişledi (%31,7 → %41,1).
-- Özkaynak kârlılığı %4,7; sektör medyanı -%2,3.
 
 **Dikkat gerektirenler**
 

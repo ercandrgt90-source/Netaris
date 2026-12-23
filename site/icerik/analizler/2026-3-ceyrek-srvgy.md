@@ -64,11 +64,11 @@ Hasılatın %60,5 düşmesi net kârın -%22,1'e gerilemesine ve özkaynak kârl
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 51 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%22,1 | %18,0 |
+| Net kâr marjı | -%22,1 | %15,5 |
 | Özkaynak kârlılığı | -%0,3 | %0,4 |
 | Net borç / özkaynak | 0,02 | 0,02 |
 

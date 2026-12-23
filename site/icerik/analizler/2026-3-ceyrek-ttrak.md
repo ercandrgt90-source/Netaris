@@ -80,15 +80,15 @@ Hasılatın %19,9 düşmesi brüt kârı %38,0 azaltmış; brüt kârdaki bu ger
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %12,6 | %23,0 |
-| Net kâr marjı | -%0,7 | -%0,1 |
-| Özkaynak kârlılığı | -%0,4 | %0,0 |
-| Cari oran | 1,11 | 1,39 |
-| Net borç / özkaynak | 0,40 | 0,16 |
+| Brüt kâr marjı | %12,6 | %22,4 |
+| Net kâr marjı | -%0,7 | -%0,4 |
+| Özkaynak kârlılığı | -%0,4 | -%0,1 |
+| Cari oran | 1,11 | 1,37 |
+| Net borç / özkaynak | 0,40 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,5 artması özkaynakların %19,1 yükselmesiyle paralel seyredirken, net kârın %17,5 düşmesi net kâr marjının %20,5 seviyesine gerilemesine yol açtı; bu kâr düşüşü, faaliyet nakit akışının -58,40 milyar TL'ye iyileşmesi ve yatırım harcamasının %21,8 artmasıyla birlikte likiditeye yöneltilen bir önceliği gösteriyor. Aktif toplamının %29,9 artışı, net borcun %995 yükselmesiyle birlikte net borç/özkaynak oranının 2,04'e çıkmasına neden oldu; bu durum, varlık büyümesinin borçlanma artışıyla desteklendiğini ortaya koyuyor. Özkaynak kârlılığı %3,5 ve net kâr marjı %20,5, sektör medyanlarının gerisinde kalırken, artan özkaynak ve aktif büyüklüğü, kârlılıkta gerilemeye rağmen bilanço genişlemesinin sürdüğünü işaret ediyor.
+Hasılatın %19,5 artması özkaynakların %19,1 yükselmesiyle paralel seyredirken, net kârın %17,5 düşmesi net kâr marjının %20,5 seviyesine gerilemesine yol açtı; bu kâr düşüşü, faaliyet nakit akışının -58,40 milyar TL'ye iyileşmesi ve yatırım harcamasının %21,8 artmasıyla birlikte likiditeye yöneltilen bir önceliği gösteriyor. Aktif toplamının %29,9 artışı, net borcun %995 yükselmesiyle birlikte net borç/özkaynak oranının 2,04'e çıkmasına neden oldu; bu durum, varlık büyümesinin borçlanma artışıyla desteklendiğini ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -66,13 +66,13 @@ Hasılatın %19,5 artması özkaynakların %19,1 yükselmesiyle paralel seyredir
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %20,5 | %14,0 |
-| Özkaynak kârlılığı | %3,5 | %1,9 |
-| Net borç / özkaynak | 2,04 | -0,14 |
+| Net kâr marjı | %20,5 | %7,1 |
+| Özkaynak kârlılığı | %3,5 | %0,1 |
+| Net borç / özkaynak | 2,04 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -81,7 +81,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %19,5 arttı.
-- Özkaynak kârlılığı %3,5; sektör medyanı %1,9.
 
 **Dikkat gerektirenler**
 

@@ -27,7 +27,7 @@ Faaliyet nakit akışının %83,4 düşmesi, yatırım harcamasının %62,9 artm
 | Hasılat | %34,6 |
 | Brüt kâr | %68,7 |
 | Faaliyet kârı | %115,6 |
-| FAVÖK | %32,7 |
+| FAVÖK | %66,5 |
 | Net kâr | %239,4 |
 | Özkaynak | %20,4 |
 | Aktif toplamı | %19,4 |
@@ -66,7 +66,7 @@ Faaliyet nakit akışının %83,4 düşmesi, yatırım harcamasının %62,9 artm
 | Hasılat | 71,29 | 64,88 | 59,69 | 60,99 |
 | Brüt kâr | 7,04 | 5,88 | 4,81 | 6,73 |
 | Faaliyet kârı | 3,52 | 2,43 | 1,94 | 3,38 |
-| FAVÖK | 7,66 | 6,57 | 6,08 | 7,52 |
+| FAVÖK | 7,66 | 6,25 | 5,62 | 6,72 |
 | Net kâr | 2,21 | 8,55 | 0,38 | -1,87 |
 | Özkaynak | 347,73 | 328,78 | 304,85 | 297,28 |
 | Aktif toplamı | 625,03 | 599,10 | 576,75 | 558,53 |
@@ -82,15 +82,15 @@ Faaliyet nakit akışının %83,4 düşmesi, yatırım harcamasının %62,9 artm
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %9,9 | %18,4 |
-| Net kâr marjı | %3,1 | %2,3 |
-| Özkaynak kârlılığı | %0,6 | %0,6 |
-| Cari oran | 1,63 | 1,24 |
-| Net borç / özkaynak | 0,15 | 0,11 |
+| Net kâr marjı | %3,1 | %1,3 |
+| Özkaynak kârlılığı | %0,6 | %0,5 |
+| Cari oran | 1,63 | 1,48 |
+| Net borç / özkaynak | 0,15 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

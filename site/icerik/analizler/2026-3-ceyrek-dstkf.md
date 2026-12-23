@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %0,9 artması, brüt kârın -%108,6 negatif marjla -1,96 milyar TL'ye düşmesine paralel olarak, faaliyet ve FAVÖK kârlarının da sırasıyla -0,31 milyar TL ve -0,27 milyar TL'ye gerilemesine yol açtı; bu kâr düşüşleri net kârın -1,16 milyar TL'ye ve özkaynak kârlılığının -%8,5'e inmesine neden oldu. Faaliyet nakit akışının %7,9 azalması (4,10 milyar TL) ise yatırım harcamasının düşük seviyede (0,08 milyar TL) kalmasıyla birlikte likidite baskısını artırdı.
+Hasılatın %0,9 artması, brüt kârın -%108,6 negatif marjla -1,96 milyar TL'ye düşmesine paralel olarak, faaliyet ve FAVÖK kârlarının da sırasıyla -0,31 milyar TL ve -0,27 milyar TL'ye gerilemesine yol açtı; bu kâr düşüşleri net kârın -1,16 milyar TL'ye ve özkaynak kârlılığının -%8,5'e inmesine neden oldu. Faaliyet nakit akışının %7,9 azalması (4,10 milyar TL) ise yatırım harcamasının düşük seviyede (0,08 milyar TL) kalmasıyla birlikte likidite baskısını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -74,26 +74,17 @@ Hasılatın %0,9 artması, brüt kârın -%108,6 negatif marjla -1,96 milyar T
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | -%108,6 | %41,5 |
-| Net kâr marjı | -%64,2 | %0,3 |
-| Özkaynak kârlılığı | -%8,5 | -%2,3 |
-| Cari oran | 1,46 | 5,14 |
+| Net kâr marjı | -%64,2 | %7,1 |
+| Özkaynak kârlılığı | -%8,5 | %0,1 |
+| Cari oran | 1,46 | 2,56 |
 | Net borç / özkaynak | 1,52 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%8,5; sektör medyanı -%2,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

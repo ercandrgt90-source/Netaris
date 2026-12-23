@@ -1,7 +1,7 @@
 ---
 slug: klypv-2026-3-ceyrek
 baslik: KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %74,9 artması brüt kârın %75,4 yükselmesiyle paralel seyrederek brüt kâr marjının %20,3 seviyesine ulaşmasını sağladı; aynı artışlar faaliyet kârı ve FAVÖK'te sırasıyla %94,9 ve %96,8 artışa yol açarken net kâr, önceki dönemdeki 1,69 milyar TL'dan -0,08 milyar TL'ye düşerek net kâr…
+ozet: Aktif toplamındaki %19,3 artış özkaynakların %34,4 yükselmesiyle desteklenirken net borç %25,9 artarak net borç/özkaynak oranını 0,89'a, cari oranı ise 0,86'ya sürükledi.…
 sirket: KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.
 kod: KLYPV
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %74,9 artması brüt kârın %75,4 yükselmesiyle paralel seyrederek brüt kâr marjının %20,3 seviyesine ulaşmasını sağladı; aynı artışlar faaliyet kârı ve FAVÖK'te sırasıyla %94,9 ve %96,8 artışa yol açarken net kâr, önceki dönemdeki 1,69 milyar TL'dan -0,08 milyar TL'ye düşerek net kâr marjının -%2,3 ve özkaynak kârlılığının -%0,4 olmasına neden oldu. Aktif toplamındaki %19,3 artış özkaynakların %34,4 yükselmesiyle desteklenirken net borç %25,9 artarak net borç/özkaynak oranını 0,89'a, cari oranı ise 0,86'ya sürükledi. Faaliyet nakit akışının önceki dönemdeki -0,37 milyar TL'dan 2,50 milyar TL'ye pozitif dönüşü, yatırım harcamasının %18,8 azalarak 2,42 milyar TL'ye gerilemesiyle birlikte likidite yapısında bir iyileşme sinyali verdi.
+Aktif toplamındaki %19,3 artış özkaynakların %34,4 yükselmesiyle desteklenirken net borç %25,9 artarak net borç/özkaynak oranını 0,89'a, cari oranı ise 0,86'ya sürükledi. Faaliyet nakit akışının önceki dönemdeki -0,37 milyar TL'dan 2,50 milyar TL'ye pozitif dönüşü, yatırım harcamasının %18,8 azalarak 2,42 milyar TL'ye gerilemesiyle birlikte likidite yapısında bir iyileşme sinyali verdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -78,15 +78,15 @@ Hasılatın %74,9 artması brüt kârın %75,4 yükselmesiyle paralel seyrederek
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %20,3 | %15,6 |
-| Net kâr marjı | -%2,3 | %0,4 |
+| Brüt kâr marjı | %20,3 | %20,6 |
+| Net kâr marjı | -%2,3 | %0,5 |
 | Özkaynak kârlılığı | -%0,4 | %1,6 |
-| Cari oran | 0,86 | 1,31 |
-| Net borç / özkaynak | 0,89 | 0,02 |
+| Cari oran | 0,86 | 1,29 |
+| Net borç / özkaynak | 0,89 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

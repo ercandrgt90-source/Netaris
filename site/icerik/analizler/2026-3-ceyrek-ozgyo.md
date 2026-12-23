@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,5 artması net kârın negatiften pozitif 0,02 milyar TL'ye geçmesine paralel olarak özkaynak ve aktif toplamının sırasıyla %31,6 ve %33,4 yükselmesini desteklemiş; bu büyüme net borcun -0,12 milyar TL'den -0,02 milyar TL'ye iyileşmesiyle birlikte likidite pozisyonunun güçlenmesine yansımıştır. Net kâr marjı %30,7 seviyesinde sektör medyanının %18,0'ından çok daha yüksek seyretmişken, özkaynak kârlılığı %0,3 ile medyanın %0,4'üne yakın kalmış; bu durum kârın büyümesinin özkaynak artışına göre daha sınırlı kaldığını gösterir. Net borç/özkaynak oranı 0,00 olarak sektör medyanı 0,02'nin altında kalmış, bu da şirketin finansal kaldıraç kullanmadığını ve özkaynak artışının borçlanmadan gerçekleştiğini ortaya koyar.
+Hasılatın %20,5 artması net kârın negatiften pozitif 0,02 milyar TL'ye geçmesine paralel olarak özkaynak ve aktif toplamının sırasıyla %31,6 ve %33,4 yükselmesini desteklemiş; bu büyüme net borcun -0,12 milyar TL'den -0,02 milyar TL'ye iyileşmesiyle birlikte likidite pozisyonunun güçlenmesine yansımıştır. Net kâr marjı %30,7 seviyesinde sektör medyanının %15,5'ından çok daha yüksek seyretmişken, özkaynak kârlılığı %0,3 ile medyanın %0,4'üne yakın kalmış; bu durum kârın büyümesinin özkaynak artışına göre daha sınırlı kaldığını gösterir. Net borç/özkaynak oranı 0,00 olarak sektör medyanı 0,02'nin altında kalmış, bu da şirketin finansal kaldıraç kullanmadığını ve özkaynak artışının borçlanmadan gerçekleştiğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %20,5 artması net kârın negatiften pozitif 0,02 milyar TL'ye geç
 | Hasılat | %20,5 |
 | Özkaynak | %31,6 |
 | Aktif toplamı | %33,4 |
-| Ticari alacaklar | %38,9 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Faaliyet nakit akışı | %2,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -60,11 +60,11 @@ Hasılatın %20,5 artması net kârın negatiften pozitif 0,02 milyar TL'ye geç
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 51 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %30,7 | %18,0 |
+| Net kâr marjı | %30,7 | %15,5 |
 | Özkaynak kârlılığı | %0,3 | %0,4 |
 | Net borç / özkaynak | 0,00 | 0,02 |
 

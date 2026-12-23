@@ -63,7 +63,7 @@ Hasılatın %5,9 artmasıyla birlikte brüt kâr 0,49 milyar TL'ye yükselmiş, 
 | Hasılat | 7,73 | 8,23 | 8,12 | 7,53 |
 | Brüt kâr | 0,49 | 0,68 | 0,66 | 0,25 |
 | Faaliyet kârı | -0,32 | -0,74 | 0,08 | 1,00 |
-| FAVÖK | 0,02 | -0,40 | 0,41 | 1,34 |
+| FAVÖK | 0,02 | -0,44 | 0,36 | 1,28 |
 | Net kâr | -0,54 | -0,90 | 0,13 | -1,38 |
 | Özkaynak | 1,18 | 1,62 | 2,32 | 2,00 |
 | Aktif toplamı | 19,06 | 18,18 | 17,77 | 16,17 |
@@ -79,15 +79,15 @@ Hasılatın %5,9 artmasıyla birlikte brüt kâr 0,49 milyar TL'ye yükselmiş, 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 57 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %6,3 | %16,9 |
-| Net kâr marjı | -%7,0 | -%0,9 |
-| Özkaynak kârlılığı | -%45,7 | -%0,1 |
-| Cari oran | 0,72 | 1,38 |
-| Net borç / özkaynak | 0,39 | 0,18 |
+| Net kâr marjı | -%7,0 | -%2,1 |
+| Özkaynak kârlılığı | -%45,7 | -%0,4 |
+| Cari oran | 0,72 | 1,32 |
+| Net borç / özkaynak | 0,39 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,7 +96,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %5,9 arttı.
-- Net kâr reel olarak %63,2 arttı.
 - Brüt marj 10,1 puan genişledi (-%3,8 → %6,3).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

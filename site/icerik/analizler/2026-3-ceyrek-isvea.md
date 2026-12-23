@@ -1,7 +1,7 @@
 ---
 slug: isvea-2026-3-ceyrek
 baslik: İSVEA SERAMİK VE BANYO ÜRÜNLERİ SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %26,5 seviyesinde sektör medyanının %16,1'inden hâlâ yüksek kalmasına rağmen net kârın -%9,6'ya gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) negatif yönde…
+ozet: Faaliyet nakit akışı %85,9 düşerek 0,11 milyar TL'ye gerilediği için yatırım harcaması da %53,0 azalarak 0,08 milyar TL oldu; nakit akışındaki bu daralma, faaliyet kârındaki düşüşle paralel bir azalmayı yansıtıyor.
 sirket: İSVEA SERAMİK VE BANYO ÜRÜNLERİ SANAYİ A.Ş.
 kod: ISVEA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %26,5 seviyesinde sektör medyanının %16,1'inden hâlâ yüksek kalmasına rağmen net kârın -%9,6'ya gerilemesiyle birlikte karlılık göstergelerinin (net kâr marjı, özkaynak kârlılığı) negatif yönde kaydığı anlamına geliyor. Faaliyet nakit akışı %85,9 düşerek 0,11 milyar TL'ye gerilediği için yatırım harcaması da %53,0 azalarak 0,08 milyar TL oldu; nakit akışındaki bu daralma, faaliyet kârındaki düşüşle paralel bir azalmayı yansıtıyor. Cari oran 1,70 ile sektör medyanının 1,53'ünden yüksek, ancak net borç/özkaynak oranı 0,33 olarak medyan 0,15'in üzerinde; bu da likiditenin yeterli olduğunu gösterirken finansal kaldıraç seviyesinin sektöre göre daha yüksek olduğunu ortaya koyuyor.
+Faaliyet nakit akışı %85,9 düşerek 0,11 milyar TL'ye gerilediği için yatırım harcaması da %53,0 azalarak 0,08 milyar TL oldu; nakit akışındaki bu daralma, faaliyet kârındaki düşüşle paralel bir azalmayı yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,11 +26,13 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre aza
 | --- | ---: |
 | Hasılat | -%14,7 |
 | Brüt kâr | -%21,1 |
-| Faaliyet kârı | -%21,7 |
-| FAVÖK | -%15,1 |
+| Faaliyet kârı | -%26,3 |
+| FAVÖK | -%13,5 |
+| Net kâr | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%85,9 |
 | Yatırım harcaması | -%53,0 |
 | Serbest nakit akışı | -%95,2 |
+| Finansman gideri | -%63,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -41,7 +43,7 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre aza
 | Hasılat | 0,56 milyar TL |
 | Brüt kâr | 0,15 milyar TL |
 | Faaliyet kârı | 0,10 milyar TL |
-| FAVÖK | 0,16 milyar TL |
+| FAVÖK | 0,15 milyar TL |
 | Net kâr | -0,05 milyar TL |
 | Özkaynak | 2,92 milyar TL |
 | Aktif toplamı | 6,23 milyar TL |
@@ -51,6 +53,7 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre aza
 | Faaliyet nakit akışı | 0,11 milyar TL |
 | Yatırım harcaması | 0,08 milyar TL |
 | Serbest nakit akışı | 0,03 milyar TL |
+| Finansman gideri | 0,13 milyar TL |
 
 ## Son dört dönem
 
@@ -58,8 +61,8 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre aza
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,56 | 0,67 | 0,63 | 0,66 |
 | Brüt kâr | 0,15 | 0,20 | 0,17 | 0,19 |
-| Faaliyet kârı | 0,10 | 0,16 | 0,15 | 0,13 |
-| FAVÖK | 0,16 | 0,22 | 0,21 | 0,19 |
+| Faaliyet kârı | 0,10 | 0,15 | 0,15 | 0,13 |
+| FAVÖK | 0,15 | 0,21 | 0,19 | 0,18 |
 | Net kâr | -0,05 | 0,07 | 0,03 | 0,00 |
 | Özkaynak | 2,92 | 1,64 | 1,46 | — |
 | Aktif toplamı | 6,23 | 4,67 | 4,43 | — |
@@ -69,21 +72,21 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre aza
 | Faaliyet nakit akışı | 0,11 | 0,20 | 0,16 | 0,76 |
 | Yatırım harcaması | 0,08 | 0,08 | 0,02 | 0,17 |
 | Serbest nakit akışı | 0,03 | 0,12 | 0,14 | 0,59 |
-| Finansman gideri | — | 0,11 | 0,09 | — |
+| Finansman gideri | 0,13 | 0,11 | 0,09 | 0,34 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 46 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %26,5 | %16,1 |
-| Net kâr marjı | -%9,6 | %1,0 |
-| Özkaynak kârlılığı | -%1,9 | %0,4 |
-| Cari oran | 1,70 | 1,53 |
-| Net borç / özkaynak | 0,33 | 0,15 |
+| Brüt kâr marjı | %26,5 | %18,4 |
+| Net kâr marjı | -%9,6 | %1,3 |
+| Özkaynak kârlılığı | -%1,9 | %0,5 |
+| Cari oran | 1,70 | 1,48 |
+| Net borç / özkaynak | 0,33 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

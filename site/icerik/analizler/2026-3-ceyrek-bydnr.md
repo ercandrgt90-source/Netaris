@@ -82,15 +82,15 @@ Hasılatın %3,9 artması, aktif toplamındaki %42,4 büyümeyle birlikte özkay
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 69 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %8,3 | %16,9 |
-| Net kâr marjı | %1,4 | -%1,6 |
+| Net kâr marjı | %1,4 | -%2,1 |
 | Özkaynak kârlılığı | %1,1 | -%0,4 |
-| Cari oran | 0,80 | 1,31 |
-| Net borç / özkaynak | 0,45 | 0,24 |
+| Cari oran | 0,80 | 1,32 |
+| Net borç / özkaynak | 0,45 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

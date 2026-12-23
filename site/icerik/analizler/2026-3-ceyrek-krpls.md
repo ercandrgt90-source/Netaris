@@ -1,7 +1,7 @@
 ---
 slug: krpls-2026-3-ceyrek
 baslik: KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr marjının %47,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %203,0 artmasına ve FAVÖK'ün %54,3 yükselmesine yansımış.…
+ozet: Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr marjının %47,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %203,0 artmasına ve FAVÖK'ün %54,3 yükselmesine yansımış.
 sirket: KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.
 kod: KRPLS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr marjının %47,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %203,0 artmasına ve FAVÖK'ün %54,3 yükselmesine yansımış. Özkaynakların %30,8 artması ve net borcun %55,2 azalması, cari oranın 2,11'e (sektör medyanı 1,58) ve net borç/özkaynak oranının 0,11'e (sektör medyanı 0,12) gerilemesiyle likidite ve finansal risk profilinin güçlendiğini işaret ediyor. Net kârın negatiften sıfıra çıkması, net kâr marjının %0,4 (sektör medyanı -%0,2) olmasına ve özkaynak kârlılığının %0,2 (sektör medyanı -%0,0) yükselmesine paralel olarak gerçekleşmiştir.
+Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr marjının %47,1'e yükselmesi, satış hacmindeki azalma yerine maliyet yapısının iyileştiğini gösteriyor; bu iyileşme faaliyet kârının %203,0 artmasına ve FAVÖK'ün %54,3 yükselmesine yansımış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,6 +28,7 @@ Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr m
 | Brüt kâr | %17,2 |
 | Faaliyet kârı | %203,0 |
 | FAVÖK | %54,3 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %30,8 |
 | Aktif toplamı | %24,6 |
 | Ticari alacaklar | %27,6 |
@@ -82,15 +83,15 @@ Hasılatın %5,0 düşmesi brüt kârın %17,2 artmasıyla birlikte brüt kâr m
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 40 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %47,1 | %19,4 |
-| Net kâr marjı | %0,4 | -%0,2 |
-| Özkaynak kârlılığı | %0,2 | -%0,0 |
-| Cari oran | 2,11 | 1,58 |
-| Net borç / özkaynak | 0,11 | 0,12 |
+| Brüt kâr marjı | %47,1 | %19,5 |
+| Net kâr marjı | %0,4 | %0,1 |
+| Özkaynak kârlılığı | %0,2 | %0,1 |
+| Cari oran | 2,11 | 1,57 |
+| Net borç / özkaynak | 0,11 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

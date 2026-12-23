@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,5 artması brüt kârın %38,3 yükselmesine, ardından faaliyet kârı ve FAVÖK'ün sırasıyla %86,2 ve %89,8 artarak net kârda %330,7'lik bir sıçrama (net kâr marjının %1,0'a yükselmesi) gerçekleşti; bu kâr artışları özkaynakların %22,4 artışıyla birlikte aktif toplamının %48,7 büyümesinde yansıdı. Net borçta %83,1 artış (net borç/özkaynak oranının 0,30'a çıkması) aktif büyümesinin finansmanında daha fazla dış kaynak kullanımına işaret ederken, faaliyet nakit akışının negatif (-%0,07 bn) olması artan kârlılığın nakit dönüşümüne henüz tam yansımadığını gösteriyor. Brüt kâr marjının %7,3 seviyesinde (sektör medyanı %20,3) kalması, kârlılık artışının daha çok hacim ve maliyet kontrolünden kaynaklandığını, net kâr marjının %1,0 (sektör medyanı %0,5) ve özkaynak kârlılığının %2,2 (sektör medyanı %2,0) ise şirketin kârlılık verimliliğinin sektörel ortalamanın üzerinde olduğunu ortaya koyar.
+Hasılatın %31,5 artması brüt kârın %38,3 yükselmesine, ardından faaliyet kârı ve FAVÖK'ün sırasıyla %86,2 ve %89,8 artarak net kârda %330,7'lik bir sıçrama (net kâr marjının %1,0'a yükselmesi) gerçekleşti; bu kâr artışları özkaynakların %22,4 artışıyla birlikte aktif toplamının %48,7 büyümesinde yansıdı. Net borçta %83,1 artış (net borç/özkaynak oranının 0,30'a çıkması) aktif büyümesinin finansmanında daha fazla dış kaynak kullanımına işaret ederken, faaliyet nakit akışının negatif (-%0,07 bn) olması artan kârlılığın nakit dönüşümüne henüz tam yansımadığını gösteriyor. Brüt kâr marjının %7,3 seviyesinde (sektör medyanı %20,6) kalması, kârlılık artışının daha çok hacim ve maliyet kontrolünden kaynaklandığını, net kâr marjının %1,0 (sektör medyanı %0,5) ve özkaynak kârlılığının %2,2 (sektör medyanı %1,6) ise şirketin kârlılık verimliliğinin sektörel ortalamanın üzerinde olduğunu ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -81,15 +81,15 @@ Hasılatın %31,5 artması brüt kârın %38,3 yükselmesine, ardından faaliyet
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %7,3 | %20,3 |
+| Brüt kâr marjı | %7,3 | %20,6 |
 | Net kâr marjı | %1,0 | %0,5 |
-| Özkaynak kârlılığı | %2,2 | %2,0 |
-| Cari oran | 1,32 | 1,27 |
-| Net borç / özkaynak | 0,30 | 0,03 |
+| Özkaynak kârlılığı | %2,2 | %1,6 |
+| Cari oran | 1,32 | 1,29 |
+| Net borç / özkaynak | 0,30 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -99,6 +99,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin 
 
 - Hasılat reel olarak %31,5 arttı.
 - Net kâr reel olarak %330,7 arttı.
+- Özkaynak kârlılığı %2,2; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 

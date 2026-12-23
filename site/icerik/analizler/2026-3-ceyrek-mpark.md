@@ -1,7 +1,7 @@
 ---
 slug: mpark-2026-3-ceyrek
 baslik: MLP SAĞLIK HİZMETLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,3 artması, brüt kârın hafif %1,0 düşmesiyle birlikte brüt kâr marjının %28,1 seviyesinde kalmasına yol açtı; bu durum, faaliyet kârının %5,7 ve FAVÖK'ün %12,6 yükselmesiyle, maliyet yapısında daha verimli bir dağılım gerçekleştiğini gösteriyor.…
+ozet: Hasılatın %7,3 artması, brüt kârın hafif %1,0 düşmesiyle birlikte brüt kâr marjının %28,1 seviyesinde kalmasına yol açtı; bu durum, faaliyet kârının %5,7 ve FAVÖK'ün %12,6 yükselmesiyle, maliyet yapısında daha verimli bir dağılım gerçekleştiğini gösteriyor.
 sirket: MLP SAĞLIK HİZMETLERİ A.Ş.
 kod: MPARK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,3 artması, brüt kârın hafif %1,0 düşmesiyle birlikte brüt kâr marjının %28,1 seviyesinde kalmasına yol açtı; bu durum, faaliyet kârının %5,7 ve FAVÖK'ün %12,6 yükselmesiyle, maliyet yapısında daha verimli bir dağılım gerçekleştiğini gösteriyor. Özkaynakların %34,1 artması ve aktif toplamının %46,8 büyümesi, net borcun %19,2 artışına rağmen özkaynak/kaynak oranının %0,32'ye (sektör medyanı %0,07) yükselmesiyle bilanço yapısının güçlendiğini, ancak cari oranın 0,89 (sektör medyanı 1,90) düşük kalması likidite riskinin hâlâ var olduğunu işaret ediyor. Net kâr marjının %12,2 (sektör medyanı %6,5) ve özkaynak kârlılığının %4,9 (sektör medyanı %1,2) seviyeleri, kârlılık açısından sektöre göre daha iyi performans sergilediğini, fakat yatırım harcamasının %35,4 düşmesiyle gelecekteki büyüme potansiyelinin sınırlı kalabileceğini ortaya koyuyor.
+Hasılatın %7,3 artması, brüt kârın hafif %1,0 düşmesiyle birlikte brüt kâr marjının %28,1 seviyesinde kalmasına yol açtı; bu durum, faaliyet kârının %5,7 ve FAVÖK'ün %12,6 yükselmesiyle, maliyet yapısında daha verimli bir dağılım gerçekleştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -82,15 +82,15 @@ Hasılatın %7,3 artması, brüt kârın hafif %1,0 düşmesiyle birlikte brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 12 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %28,1 | %34,5 |
-| Net kâr marjı | %12,2 | %6,5 |
-| Özkaynak kârlılığı | %4,9 | %1,2 |
-| Cari oran | 0,89 | 1,90 |
-| Net borç / özkaynak | 0,32 | 0,07 |
+| Brüt kâr marjı | %28,1 | %32,8 |
+| Net kâr marjı | %12,2 | %2,1 |
+| Özkaynak kârlılığı | %4,9 | %0,9 |
+| Cari oran | 0,89 | 1,45 |
+| Net borç / özkaynak | 0,32 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -101,7 +101,6 @@ Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 12 şirketin 
 - Hasılat reel olarak %7,3 arttı.
 - Net kâr reel olarak %6,0 arttı.
 - Faaliyet nakit akışı net kârın 1,49 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %4,9; sektör medyanı %1,2.
 
 **Dikkat gerektirenler**
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %41,8 düşmesi brüt kârın %51,8 azalmasına, ardından faaliyet kârının %79,3 ve FAVÖK'ün %69,3 gerilemesine yol açtı; gelir kaybı kâr kalemlerini orantısız şekilde aşağı çekti. Net kârın -%62,0'a gerilemesi özkaynak kârlılığının -%4,9 olmasına ve özkaynakların %21,2 artmasına rağmen net borcun %107,9 yükselmesiyle birlikte net borç/özkaynak oranının 0,55'e (sektör medyanı 0,14) çıkmasına neden oldu. Aktif toplamının %35,6 artması cari oranı 1,96 (sektör medyanı 1,60) yükselterek likiditeyi desteklese de, faaliyet nakit akışının -0,07 milyar TL'ye (önceki dönem -0,11 milyar TL) iyileşmesi yatırım harcamasının %83,9 düşmesiyle sınırlı kaldı.
+Hasılatın %41,8 düşmesi brüt kârın %51,8 azalmasına, ardından faaliyet kârının %79,3 ve FAVÖK'ün %69,3 gerilemesine yol açtı; gelir kaybı kâr kalemlerini orantısız şekilde aşağı çekti. Net kârın -%62,0'a gerilemesi özkaynak kârlılığının -%4,9 olmasına ve özkaynakların %21,2 artmasına rağmen net borcun %107,9 yükselmesiyle birlikte net borç/özkaynak oranının 0,55'e (sektör medyanı 0,14) çıkmasına neden oldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,7 +33,7 @@ Hasılatın %41,8 düşmesi brüt kârın %51,8 azalmasına, ardından faaliyet 
 | Ticari alacaklar | %51,0 |
 | Stoklar | %38,1 |
 | Net borç | %107,9 |
-| Yatırım harcaması | -%83,9 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %208,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -80,14 +80,14 @@ Hasılatın %41,8 düşmesi brüt kârın %51,8 azalmasına, ardından faaliyet 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %35,5 | %19,4 |
-| Net kâr marjı | -%62,0 | -%0,8 |
-| Özkaynak kârlılığı | -%4,9 | -%0,0 |
-| Cari oran | 1,96 | 1,60 |
+| Brüt kâr marjı | %35,5 | %19,5 |
+| Net kâr marjı | -%62,0 | %0,1 |
+| Özkaynak kârlılığı | -%4,9 | %0,1 |
+| Cari oran | 1,96 | 1,57 |
 | Net borç / özkaynak | 0,55 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

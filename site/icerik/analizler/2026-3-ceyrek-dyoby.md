@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %21,4 düşmesi brüt kârın %31,7 azalmasına yol açmış; brüt kârdaki daha büyük gerileme ise faaliyet kârının %62,9 ve FAVÖK'ün %52,2 düşmesinde zincirleme bir etki oluşturmuş. Net kârın negatifleşmesi, brüt kâr marjının %31,3 (sektör medyanı %16,1) yüksek olmasına rağmen net kâr marjının -%0,8 (sektör medyanı %1,3) ve özkaynak kârlılığının -%0,2 (sektör medyanı %0,5) ile ters yönde hareket etmesinden kaynaklanıyor. Aktif toplamının %20,7 artması özkaynakların %31,3 yükselmesiyle desteklenirken, cari oranın 0,63'e düşmesi ve net borç/özkaynak oranının 0,64'e (sektör medyanı 0,16) yükselmesi likidite ve finansal kaldıraç riskinin artmasına işaret ediyor.
+Hasılatın %21,4 düşmesi brüt kârın %31,7 azalmasına yol açmış; brüt kârdaki daha büyük gerileme ise faaliyet kârının %62,9 ve FAVÖK'ün %52,2 düşmesinde zincirleme bir etki oluşturmuş. Net kârın negatifleşmesi, brüt kâr marjının %31,3 (sektör medyanı %18,4) yüksek olmasına rağmen net kâr marjının -%0,8 (sektör medyanı %1,3) ve özkaynak kârlılığının -%0,2 (sektör medyanı %0,5) ile ters yönde hareket etmesinden kaynaklanıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -82,15 +82,15 @@ Hasılatın %21,4 düşmesi brüt kârın %31,7 azalmasına yol açmış; brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %31,3 | %16,1 |
+| Brüt kâr marjı | %31,3 | %18,4 |
 | Net kâr marjı | -%0,8 | %1,3 |
 | Özkaynak kârlılığı | -%0,2 | %0,5 |
 | Cari oran | 0,63 | 1,48 |
-| Net borç / özkaynak | 0,64 | 0,16 |
+| Net borç / özkaynak | 0,64 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

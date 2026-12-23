@@ -1,7 +1,7 @@
 ---
 slug: tukas-2026-3-ceyrek
 baslik: TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatta %1,1 artış gerçekleşirken brüt kâr %5,8 düşmüş, bu durum brüt kâr marjının %30,3 seviyesinde kalmasını ve sektör medyanının %19,4'ünün çok üzerindeyken net kârın -%6,7'ye gerilemesiyle net kâr marjının sektör ortalamasının çok altında kalmasına yol açtı.…
+ozet: Hasılatta %1,1 artış gerçekleşirken brüt kâr %5,8 düşmüş, bu durum brüt kâr marjının %30,3 seviyesinde kalmasını ve sektör medyanının %19,5'ünün çok üzerindeyken net kârın -%6,7'ye gerilemesiyle net kâr marjının sektör ortalamasının çok altında kalmasına yol açtı.
 sirket: TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.
 kod: TUKAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatta %1,1 artış gerçekleşirken brüt kâr %5,8 düşmüş, bu durum brüt kâr marjının %30,3 seviyesinde kalmasını ve sektör medyanının %19,4'ünün çok üzerindeyken net kârın -%6,7'ye gerilemesiyle net kâr marjının sektör ortalamasının çok altında kalmasına yol açtı. Özkaynak %32,1 artarak 20,69 milyar TL'ye yükselmiş, bu artış aktif toplamındaki %27,7 büyümeyle paralel olup net borç/özkaynak oranının 0,30'a (sektör medyanı 0,14) yükselmesine ve cari oranın 1,59 (sektör medyanı 1,60) seviyesinde hafif gerilemesine neden oldu. Faaliyet nakit akışı ve yatırım harcamasındaki iyileşmeler (nakit akışı -0,57 milyar TL, yatırım harcaması 0,18 milyar TL) FAVÖK'teki %35,1 düşüş ve faaliyet kârındaki %10,6 azalışla birlikte karlılık göstergelerinin gerilemesine paralel seyretmiştir.
+Hasılatta %1,1 artış gerçekleşirken brüt kâr %5,8 düşmüş, bu durum brüt kâr marjının %30,3 seviyesinde kalmasını ve sektör medyanının %19,5'ünün çok üzerindeyken net kârın -%6,7'ye gerilemesiyle net kâr marjının sektör ortalamasının çok altında kalmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -80,14 +80,14 @@ Hasılatta %1,1 artış gerçekleşirken brüt kâr %5,8 düşmüş, bu durum br
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %30,3 | %19,4 |
-| Net kâr marjı | -%6,7 | -%0,8 |
-| Özkaynak kârlılığı | -%1,0 | -%0,0 |
-| Cari oran | 1,59 | 1,60 |
+| Brüt kâr marjı | %30,3 | %19,5 |
+| Net kâr marjı | -%6,7 | %0,1 |
+| Özkaynak kârlılığı | -%1,0 | %0,1 |
+| Cari oran | 1,59 | 1,57 |
 | Net borç / özkaynak | 0,30 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

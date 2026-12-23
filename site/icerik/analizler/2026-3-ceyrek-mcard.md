@@ -31,7 +31,7 @@ Hasılatın %42,9 artması brüt kârın %217,5 yükselmesine paralel olarak yan
 | Özkaynak | %120,1 |
 | Aktif toplamı | %91,6 |
 | Ticari alacaklar | %58,9 |
-| Stoklar | %111,2 |
+| Stoklar | karşılaştırılamaz |
 | Yatırım harcaması | %119,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -78,15 +78,15 @@ Hasılatın %42,9 artması brüt kârın %217,5 yükselmesine paralel olarak yan
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 26 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %41,5 | %19,9 |
+| Brüt kâr marjı | %41,5 | %20,6 |
 | Net kâr marjı | %16,5 | %0,5 |
-| Özkaynak kârlılığı | %5,0 | %2,1 |
-| Cari oran | 1,15 | 1,26 |
-| Net borç / özkaynak | -1,43 | 0,00 |
+| Özkaynak kârlılığı | %5,0 | %1,6 |
+| Cari oran | 1,15 | 1,29 |
+| Net borç / özkaynak | -1,43 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -97,7 +97,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 26 şirketin 
 - Hasılat reel olarak %42,9 arttı.
 - Brüt marj 22,8 puan genişledi (%18,7 → %41,5).
 - Faaliyet nakit akışı net kârın 6,73 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %5,0; sektör medyanı %2,1.
+- Özkaynak kârlılığı %5,0; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 

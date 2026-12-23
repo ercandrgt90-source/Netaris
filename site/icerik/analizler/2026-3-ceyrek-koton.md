@@ -28,6 +28,7 @@ Hasılatın %9,1 düşmesi brüt kârın %12,1 azalmasına, dolayısıyla brüt 
 | Brüt kâr | -%12,1 |
 | Faaliyet kârı | -%26,7 |
 | FAVÖK | -%17,8 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%11,2 |
 | Aktif toplamı | %14,7 |
 | Ticari alacaklar | -%15,7 |
@@ -80,7 +81,7 @@ Hasılatın %9,1 düşmesi brüt kârın %12,1 azalmasına, dolayısıyla brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 67 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
@@ -88,7 +89,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 | Net kâr marjı | -%6,5 | -%2,1 |
 | Özkaynak kârlılığı | -%10,0 | -%0,4 |
 | Cari oran | 0,94 | 1,32 |
-| Net borç / özkaynak | 1,59 | 0,24 |
+| Net borç / özkaynak | 1,59 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

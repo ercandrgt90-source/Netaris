@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,7 düşmesi brüt kârın %49,0 gerilemesine yol açmış; brüt kârdaki bu keskin düşüş faaliyet kârının %68,9 azalmasına ve net kârın %87,5 gerilemesine zincirleme etki yapmıştır. Özkaynak ve aktif toplamının sırasıyla %24,8 ve %19,7 artması net borcun %24,3 yükselmesine rağmen net borç/özkaynak oranının 0,24 (sektör medyanı 0,13) seviyesinde kalmasını sağlamıştır. Net kâr marjı %1,1 sektör medyanı %0,2'nin üzerinde iken brüt kâr marjı %9,4 (sektör medyanı %19,6) daha düşük kalmış, bu da kârlılıkta satış gelirindeki düşüşün ağırlığını yansıtmaktadır.
+Hasılatın %27,7 düşmesi brüt kârın %49,0 gerilemesine yol açmış; brüt kârdaki bu keskin düşüş faaliyet kârının %68,9 azalmasına ve net kârın %87,5 gerilemesine zincirleme etki yapmıştır. Özkaynak ve aktif toplamının sırasıyla %24,8 ve %19,7 artması net borcun %24,3 yükselmesine rağmen net borç/özkaynak oranının 0,24 (sektör medyanı 0,14) seviyesinde kalmasını sağlamıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -68,15 +68,15 @@ Hasılatın %27,7 düşmesi brüt kârın %49,0 gerilemesine yol açmış; brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %9,4 | %19,6 |
-| Net kâr marjı | %1,1 | %0,2 |
+| Brüt kâr marjı | %9,4 | %19,5 |
+| Net kâr marjı | %1,1 | %0,1 |
 | Özkaynak kârlılığı | %0,2 | %0,1 |
-| Cari oran | 0,92 | 1,60 |
-| Net borç / özkaynak | 0,24 | 0,13 |
+| Cari oran | 0,92 | 1,57 |
+| Net borç / özkaynak | 0,24 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

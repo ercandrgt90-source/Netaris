@@ -1,7 +1,7 @@
 ---
 slug: iheva-2026-3-ceyrek
 baslik: İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e…
+ozet: Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e çıkardı.
 sirket: İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş.
 kod: IHEVA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e çıkardı. Faaliyet nakit akışı %1453,8 artış gösterse de faaliyet kârı negatif kalmış ve net kâr -%14,8 seviyesinde gerçekleşti.
+Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının %10,8'e düşmesine ve net kâr marjının -%14,8'e gerilemesine yol açtı. Özkaynak %25,7 yükselmiş ve aktif toplamı %50,1 artmış olsa da net borç %655,7 artarak net borç/özkaynak oranını sektör medyanının 0,19'undan 0,28'e çıkardı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,14 @@ Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının
 | --- | ---: |
 | Hasılat | %13,3 |
 | Brüt kâr | -%14,7 |
-| FAVÖK | -%77,0 |
+| FAVÖK | -%76,2 |
 | Özkaynak | %25,7 |
 | Aktif toplamı | %50,1 |
 | Ticari alacaklar | -%34,1 |
 | Stoklar | %17,2 |
 | Net borç | %655,7 |
-| Faaliyet nakit akışı | %1453,8 |
-| Yatırım harcaması | %5770,5 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -62,7 +62,7 @@ Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının
 | Hasılat | 0,93 | 1,16 | 0,98 | 1,13 |
 | Brüt kâr | 0,10 | 0,18 | 0,11 | 0,17 |
 | Faaliyet kârı | -0,01 | 0,06 | 0,05 | 0,09 |
-| FAVÖK | 0,03 | 0,10 | 0,09 | 0,13 |
+| FAVÖK | 0,03 | 0,10 | 0,08 | 0,07 |
 | Net kâr | -0,14 | 0,01 | -0,05 | 0,08 |
 | Özkaynak | 2,36 | 2,37 | 2,20 | 2,04 |
 | Aktif toplamı | 3,98 | 3,31 | 3,09 | 2,77 |
@@ -78,14 +78,14 @@ Hasılat %13,3 artarken brüt kâr %14,7 azaldı; bu durum brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %10,8 | %16,2 |
-| Net kâr marjı | -%14,8 | -%1,9 |
+| Brüt kâr marjı | %10,8 | %16,9 |
+| Net kâr marjı | -%14,8 | -%2,1 |
 | Özkaynak kârlılığı | -%5,8 | -%0,4 |
-| Cari oran | 1,41 | 1,35 |
+| Cari oran | 1,41 | 1,32 |
 | Net borç / özkaynak | 0,28 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

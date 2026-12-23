@@ -1,7 +1,7 @@
 ---
 slug: gesan-2026-3-ceyrek
 baslik: GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %15,5 artarken brüt kâr %31,1 düşmüş, bu durum brüt kâr marjının %15,2'ye gerilemesine yol açtı; aynı düşüş faaliyete ilişkin kâr, FAVÖK ve net kârda da sırasıyla %17,2, %17,4 ve %100 azalmaya neden oldu.…
+ozet: Özkaynak %37,6 yükselmiş ve aktif toplamı %86,3 artmış olması, cari oranı 1,94'e (sektör medyanı 1,37) ve net borç/özkaynak oranını 0,30'a (sektör medyanı 0,20) yükseltirken, net borç %240,8 artarak likidite üzerindeki baskıyı artırdı.…
 sirket: GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş.
 kod: GESAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %15,5 artarken brüt kâr %31,1 düşmüş, bu durum brüt kâr marjının %15,2'ye gerilemesine yol açtı; aynı düşüş faaliyete ilişkin kâr, FAVÖK ve net kârda da sırasıyla %17,2, %17,4 ve %100 azalmaya neden oldu. Özkaynak %37,6 yükselmiş ve aktif toplamı %86,3 artmış olması, cari oranı 1,94'e (sektör medyanı 1,39) ve net borç/özkaynak oranını 0,30'a (sektör medyanı 0,16) yükseltirken, net borç %240,8 artarak likidite üzerindeki baskıyı artırdı. Faaliyet nakit akışı negatif (-1,37 milyar TL) hâlâ yatırım harcaması (%101,2 artış) ile birlikte gerçekleşti; bu da artan varlık ve borç yapısının nakit çıkışını dengelemekte zorlandığını gösteriyor.
+Özkaynak %37,6 yükselmiş ve aktif toplamı %86,3 artmış olması, cari oranı 1,94'e (sektör medyanı 1,37) ve net borç/özkaynak oranını 0,30'a (sektör medyanı 0,20) yükseltirken, net borç %240,8 artarak likidite üzerindeki baskıyı artırdı. Faaliyet nakit akışı negatif (-1,37 milyar TL) hâlâ yatırım harcaması (%101,2 artış) ile birlikte gerçekleşti; bu da artan varlık ve borç yapısının nakit çıkışını dengelemekte zorlandığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,7 +28,7 @@ Hasılat %15,5 artarken brüt kâr %31,1 düşmüş, bu durum brüt kâr marjın
 | Brüt kâr | -%31,1 |
 | Faaliyet kârı | -%17,2 |
 | FAVÖK | -%17,4 |
-| Net kâr | -%100,0 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %37,6 |
 | Aktif toplamı | %86,3 |
 | Ticari alacaklar | %58,5 |
@@ -81,15 +81,15 @@ Hasılat %15,5 artarken brüt kâr %31,1 düşmüş, bu durum brüt kâr marjın
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,2 | %23,0 |
-| Net kâr marjı | %0,0 | -%0,1 |
-| Özkaynak kârlılığı | %0,0 | %0,0 |
-| Cari oran | 1,94 | 1,39 |
-| Net borç / özkaynak | 0,30 | 0,16 |
+| Brüt kâr marjı | %15,2 | %22,4 |
+| Net kâr marjı | %0,0 | -%0,4 |
+| Özkaynak kârlılığı | %0,0 | -%0,1 |
+| Cari oran | 1,94 | 1,37 |
+| Net borç / özkaynak | 0,30 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

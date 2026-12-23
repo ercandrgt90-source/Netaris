@@ -1,7 +1,7 @@
 ---
 slug: aksgy-2026-3-ceyrek
 baslik: AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %29,2 artması net kârın %72,9 yükselmesine paralel olarak yansıdı; kâr artışı özkaynak ve aktif toplamının da %36,9-%38,3 oranında genişlemesiyle desteklendi.…
+ozet: Net kâr marjının %55,9'a çıkması özkaynak kârlılığını %1,3'e taşıdı ve bu değerler sektör medyanlarının üzerindedir; aynı zamanda net borç/özkaynak oranının -0,01 olması, net borcun -0,81 milyar TL'ye gerilemesiyle özkaynak yapısının güçlendiğini gösterdi.
 sirket: AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AKSGY
 donem: 2026 3. çeyrek
@@ -18,18 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %29,2 artması net kârın %72,9 yükselmesine paralel olarak yansıdı; kâr artışı özkaynak ve aktif toplamının da %36,9-%38,3 oranında genişlemesiyle desteklendi. Net kâr marjının %55,9'a çıkması özkaynak kârlılığını %1,3'e taşıdı ve bu değerler sektör medyanlarının üzerindedir; aynı zamanda net borç/özkaynak oranının -0,01 olması, net borcun -0,81 milyar TL'ye gerilemesiyle özkaynak yapısının güçlendiğini gösterdi. Faaliyet nakit akışının %36,8 artması, artan kâr ve azalan net borçla birlikte likidite pozisyonunun iyileştiğini, aktif büyümesiyle uyumlu bir nakit üretim kapasitesi sağladığını ortaya koyuyor.
+Net kâr marjının %55,9'a çıkması özkaynak kârlılığını %1,3'e taşıdı ve bu değerler sektör medyanlarının üzerindedir; aynı zamanda net borç/özkaynak oranının -0,01 olması, net borcun -0,81 milyar TL'ye gerilemesiyle özkaynak yapısının güçlendiğini gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %29,2 |
-| Net kâr | %72,9 |
+| Hasılat | -%0,4 |
+| Net kâr | %33,2 |
 | Özkaynak | %36,9 |
 | Aktif toplamı | %38,3 |
 | Ticari alacaklar | %58,6 |
-| Faaliyet nakit akışı | %36,8 |
+| Faaliyet nakit akışı | %16,3 |
+| Finansman gideri | -%73,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,6 +45,7 @@ Hasılatın %29,2 artması net kârın %72,9 yükselmesine paralel olarak yansı
 | Ticari alacaklar | 0,37 milyar TL |
 | Net borç | -0,81 milyar TL |
 | Faaliyet nakit akışı | 0,87 milyar TL |
+| Finansman gideri | 0,04 milyar TL |
 
 ## Son dört dönem
 
@@ -56,19 +58,19 @@ Hasılatın %29,2 artması net kârın %72,9 yükselmesine paralel olarak yansı
 | Ticari alacaklar | 0,37 | 0,36 | 0,28 | 0,33 |
 | Net borç | -0,81 | -0,35 | -0,81 | 0,00 |
 | Faaliyet nakit akışı | 0,87 | 0,76 | 0,71 | 0,78 |
-| Finansman gideri | — | 0,04 | 0,06 | 0,06 |
+| Finansman gideri | 0,04 | 0,04 | 0,06 | 0,06 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %55,9 | %22,4 |
-| Özkaynak kârlılığı | %1,3 | %0,9 |
-| Net borç / özkaynak | -0,01 | 0,00 |
+| Net kâr marjı | %55,9 | %15,5 |
+| Özkaynak kârlılığı | %1,3 | %0,4 |
+| Net borç / özkaynak | -0,01 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -76,8 +78,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 24 şirket
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %29,2 arttı.
-- Net kâr reel olarak %72,9 arttı.
+- Net kâr reel olarak %33,2 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

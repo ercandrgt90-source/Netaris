@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da net borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol açmış. Faaliyet nakit akışı %53,7 azalsa da net kâr marjı %3,9'dan %13,0'a çıkarak sektör medyanıyla eşitlenmiş ve özkaynak kârlılığı %0,1'den %1,0'a yükselerek sektör ortalamasının üzerindedir. Bu artışların bir kısmı, hasılat ve aktif büyümesinin özkaynak ve borç yapısındaki değişimlerle birlikte kârlılık göstergelerinde iyileşmeye yansımasıyla ilişkilendirilebilir.
+Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu büyüme özkaynakların %31,6 artışına paralel bir sermaye genişlemesi olarak görülüyor; net borç ise önceki dönemde negatif iken pozitif 1,22 milyar TL'ye çıkmış, bu da net borç/özkaynak oranının -0,12'den 0,04'e yükselmesine yol açmış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -62,11 +62,11 @@ Hasılatın %578,1 artmasıyla birlikte aktif toplamı %41,3 yükselmiş, bu bü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 53 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %13,0 | %13,0 |
+| Net kâr marjı | %13,0 | %15,5 |
 | Özkaynak kârlılığı | %1,0 | %0,4 |
 | Net borç / özkaynak | 0,04 | 0,02 |
 

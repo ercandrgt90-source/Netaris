@@ -1,7 +1,7 @@
 ---
 slug: garan-2026-3-ceyrek
 baslik: TÜRKİYE GARANTİ BANKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akışının (-186,67 milyar TL) önceki döneme göre iyileşmesiyle birlikte, yatırım harcamasının %61,5 artarak 5,17 milyar TL'ye yükselmesinin finansman ihtiyacını azaltmıştır.…
+ozet: Net kâr marjı %31,5 seviyesinde yükselirken özkaynak kârlılığı %6,3'e gerilemiş, bu da kârın daha çok özkaynak bazlı değil, toplam gelir ve varlık büyümesinden kaynaklandığını göstermektedir.
 sirket: TÜRKİYE GARANTİ BANKASI A.Ş.
 kod: GARAN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akışının (-186,67 milyar TL) önceki döneme göre iyileşmesiyle birlikte, yatırım harcamasının %61,5 artarak 5,17 milyar TL'ye yükselmesinin finansman ihtiyacını azaltmıştır. Net kâr marjı %31,5 seviyesinde yükselirken özkaynak kârlılığı %6,3'e gerilemiş, bu da kârın daha çok özkaynak bazlı değil, toplam gelir ve varlık büyümesinden kaynaklandığını göstermektedir.
+Net kâr marjı %31,5 seviyesinde yükselirken özkaynak kârlılığı %6,3'e gerilemiş, bu da kârın daha çok özkaynak bazlı değil, toplam gelir ve varlık büyümesinden kaynaklandığını göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -65,13 +65,13 @@ Net borçun negatif değerinin (-464,76 milyar TL) artması, faaliyet nakit akı
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %31,5 | %14,0 |
-| Özkaynak kârlılığı | %6,3 | %1,9 |
-| Net borç / özkaynak | -0,35 | -0,14 |
+| Net kâr marjı | %31,5 | %7,1 |
+| Özkaynak kârlılığı | %6,3 | %0,1 |
+| Net borç / özkaynak | -0,35 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -81,7 +81,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **
 
 - Hasılat reel olarak %21,7 arttı.
 - Net kâr reel olarak %8,9 arttı.
-- Özkaynak kârlılığı %6,3; sektör medyanı %1,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

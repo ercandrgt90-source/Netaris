@@ -1,7 +1,7 @@
 ---
 slug: bigch-2026-3-ceyrek
 baslik: BÜYÜK ŞEFLER GIDA TURİZM TEKSTİL DANIŞMANLIK ORGANİZASYON EĞİTİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,6 düşmesi brüt kârın %28,8 azalmasına yol açmış; brüt kârdaki daha büyük gerileme ise faaliyet kârının %90,7 düşerek neredeyse sıfıra inmesine ve net kârın negatif %3,7'ye kaymasına neden olmuştur.…
+ozet: Net borç/özkaynak oranının 0,65'e (sektör medyanı 0,19) yükselmesi, artan borçla birlikte özkaynak artışının kârlılık üzerindeki dengeleyici etkisinin sınırlı kaldığını gösterir.
 sirket: BÜYÜK ŞEFLER GIDA TURİZM TEKSTİL DANIŞMANLIK ORGANİZASYON EĞİTİM SANAYİ VE TİCARET A.Ş.
 kod: BIGCH
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,6 düşmesi brüt kârın %28,8 azalmasına yol açmış; brüt kârdaki daha büyük gerileme ise faaliyet kârının %90,7 düşerek neredeyse sıfıra inmesine ve net kârın negatif %3,7'ye kaymasına neden olmuştur. Özkaynakların %2,1 artması aktif toplamının %17,1 yükselmesiyle uyumlu görünürken, net borcun %16,4 artması cari oranı 0,63'e düşürmüş ve sektör medyanı 1,35 iken likidite sıkışmasını yansıtmıştır. Net borç/özkaynak oranının 0,65'e (sektör medyanı 0,22) yükselmesi, artan borçla birlikte özkaynak artışının kârlılık üzerindeki dengeleyici etkisinin sınırlı kaldığını gösterir.
+Net borç/özkaynak oranının 0,65'e (sektör medyanı 0,19) yükselmesi, artan borçla birlikte özkaynak artışının kârlılık üzerindeki dengeleyici etkisinin sınırlı kaldığını gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın %15,6 düşmesi brüt kârın %28,8 azalmasına yol açmış; brüt 
 | --- | ---: |
 | Hasılat | -%15,6 |
 | Brüt kâr | -%28,8 |
-| Faaliyet kârı | -%90,7 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%14,9 |
 | Özkaynak | %2,1 |
 | Aktif toplamı | %17,1 |
@@ -81,15 +81,15 @@ Hasılatın %15,6 düşmesi brüt kârın %28,8 azalmasına yol açmış; brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %18,3 | %16,7 |
-| Net kâr marjı | -%3,7 | -%1,9 |
+| Brüt kâr marjı | %18,3 | %16,9 |
+| Net kâr marjı | -%3,7 | -%2,1 |
 | Özkaynak kârlılığı | -%3,2 | -%0,4 |
-| Cari oran | 0,63 | 1,35 |
-| Net borç / özkaynak | 0,65 | 0,22 |
+| Cari oran | 0,63 | 1,32 |
+| Net borç / özkaynak | 0,65 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

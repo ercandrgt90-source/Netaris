@@ -26,6 +26,7 @@ Net kârın -9,00 milyar TL'ye derinleşmesi, faaliyet nakit akışının %83,7 
 | --- | ---: |
 | Hasılat | -%17,8 |
 | Brüt kâr | %43,3 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%8,3 |
 | Özkaynak | -%71,5 |
 | Aktif toplamı | -%55,8 |
@@ -80,15 +81,15 @@ Net kârın -9,00 milyar TL'ye derinleşmesi, faaliyet nakit akışının %83,7 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 80 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,7 | %23,0 |
-| Net kâr marjı | -%1994,6 | -%0,6 |
-| Özkaynak kârlılığı | -%356,2 | -%0,3 |
-| Cari oran | 0,87 | 1,39 |
-| Net borç / özkaynak | 0,61 | 0,17 |
+| Brüt kâr marjı | %14,7 | %22,4 |
+| Net kâr marjı | -%1994,6 | -%0,4 |
+| Özkaynak kârlılığı | -%356,2 | -%0,1 |
+| Cari oran | 0,87 | 1,37 |
+| Net borç / özkaynak | 0,61 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın 3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu. Net kârın -0,41 milyar TL'ye (önceki dönem 0,24 milyar TL) düşmesi, net kâr marjının -%13,1 (sektör medyanı %5,0) ve özkaynak kârlılığının -%2,7 (sektör medyanı %0,4) olumsuz seyretmesine neden olurken, faaliyet nakit akışının %75,4 azalarak 0,25 milyar TL'ye gerilemesi bu kârlılık kaybını pekiştirdi. Yatırım harcamasının %44,3 artarak 0,03 milyar TL'ye çıkması, aktif büyümesinin bir kısmını finanse ederken, net borç/özkaynak oranının -0,07 (sektör medyanı 0,13) kalması özkaynak artışının borçlanma ihtiyacını azaltmasıyla ilişkilidir.
+Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkaynakta %45,3 artışa yol açtı; bu büyüme, net borcun negatif seviyede kalmasına rağmen cari oranın 3,74'e (sektör medyanı 0,86) yükselmesinde etkili oldu. Yatırım harcamasının %44,3 artarak 0,03 milyar TL'ye çıkması, aktif büyümesinin bir kısmını finanse ederken, net borç/özkaynak oranının -0,07 (sektör medyanı 0,13) kalması özkaynak artışının borçlanma ihtiyacını azaltmasıyla ilişkilidir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -69,12 +69,12 @@ Hasılatın %31,6 artmasıyla birlikte aktif toplamı %46,5 yükselerek özkayna
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%13,1 | %5,0 |
-| Özkaynak kârlılığı | -%2,7 | %0,4 |
+| Net kâr marjı | -%13,1 | %2,1 |
+| Özkaynak kârlılığı | -%2,7 | %0,3 |
 | Cari oran | 3,74 | 0,86 |
 | Net borç / özkaynak | -0,07 | 0,13 |
 

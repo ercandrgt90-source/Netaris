@@ -1,7 +1,7 @@
 ---
 slug: pgsus-2026-3-ceyrek
 baslik: PEGASUS HAVA TAŞIMACILIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte özkaynak kârlılığının %8,6 (sektör medyanının %0,0 üzeri) olmasını sağlarken, net borçtaki %20,9 artış net borç/özkaynak oranını 1,38'e (sektör medyanı 0,16) yükseltti ve cari oranı 1,02'ye (sektör medyanı 1,43) geriletirken…
+ozet: Yatırım harcamasının %71,0 düşmesi ise faaliyet nakit akışındaki büyük artışla birlikte şirketin sermaye harcamalarını kısıtlayarak nakit akışını güçlendirdi.
 sirket: PEGASUS HAVA TAŞIMACILIĞI A.Ş.
 kod: PGSUS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte özkaynak kârlılığının %8,6 (sektör medyanının %0,0 üzeri) olmasını sağlarken, net borçtaki %20,9 artış net borç/özkaynak oranını 1,38'e (sektör medyanı 0,16) yükseltti ve cari oranı 1,02'ye (sektör medyanı 1,43) geriletirken, faaliyet nakit akışının %96,1 artması bu likidite baskısını bir nebze dengeledi. Yatırım harcamasının %71,0 düşmesi ise faaliyet nakit akışındaki büyük artışla birlikte şirketin sermaye harcamalarını kısıtlayarak nakit akışını güçlendirdi.
+Yatırım harcamasının %71,0 düşmesi ise faaliyet nakit akışındaki büyük artışla birlikte şirketin sermaye harcamalarını kısıtlayarak nakit akışını güçlendirdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte 
 | Hasılat | %37,7 |
 | Brüt kâr | %21,6 |
 | Faaliyet kârı | %19,1 |
-| FAVÖK | %12,9 |
+| FAVÖK | %20,8 |
 | Net kâr | %4,1 |
 | Özkaynak | %16,9 |
 | Aktif toplamı | %26,7 |
@@ -67,7 +67,7 @@ Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte 
 | Hasılat | 72,16 | 45,71 | 32,76 | 39,72 |
 | Brüt kâr | 18,72 | 0,91 | -3,13 | 3,58 |
 | Faaliyet kârı | 15,52 | -2,08 | -4,72 | 0,91 |
-| FAVÖK | 21,81 | 4,21 | 1,56 | 7,19 |
+| FAVÖK | 21,81 | 3,77 | 0,81 | 6,54 |
 | Net kâr | 11,27 | -4,79 | -7,76 | 0,42 |
 | Özkaynak | 131,74 | 112,66 | 115,75 | 116,85 |
 | Aktif toplamı | 492,11 | 440,47 | 421,12 | 410,17 |
@@ -83,15 +83,15 @@ Aktif toplamının %26,7 artması özkaynakların %16,9 yükselmesiyle birlikte 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,9 | %23,0 |
-| Net kâr marjı | %15,6 | -%0,1 |
-| Özkaynak kârlılığı | %8,6 | %0,0 |
-| Cari oran | 1,02 | 1,43 |
-| Net borç / özkaynak | 1,38 | 0,16 |
+| Brüt kâr marjı | %25,9 | %22,4 |
+| Net kâr marjı | %15,6 | -%0,4 |
+| Özkaynak kârlılığı | %8,6 | -%0,1 |
+| Cari oran | 1,02 | 1,37 |
+| Net borç / özkaynak | 1,38 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

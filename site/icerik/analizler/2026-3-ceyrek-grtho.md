@@ -1,7 +1,7 @@
 ---
 slug: grtho-2026-3-ceyrek
 baslik: GRAINTURK HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,4'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL…
+ozet: Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,5'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL…
 sirket: GRAINTURK HOLDİNG A.Ş.
 kod: GRTHO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,4'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL, %32,6) ve aktif toplamı (13,08 milyar TL, %43,4) ile uyumlu bir likidite artışı sağlamıştır. Net kârın -0,81 milyar TL'ye gerilemesi ve net kâr marjının -%56,3 olması, aynı zamanda özkaynak kârlılığının -%7,6 olmasıyla birlikte, kâr üretimindeki gerilemenin özkaynak büyümesinden bağımsız bir düşüş olduğunu gösterir. Cari oran 2,03 ve net borç/özkaynak -0,03 değerleri, sektör medyanı 1,60 ve 0,14 ile karşılaştırıldığında, şirketin likidite pozisyonunun güçlü olduğunu ancak borç yapısının negatif (net borç -0,29 milyar TL) olduğunu ortaya koyar.
+Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brüt kâr marjı %7,2 seviyesinde kalmış ve sektör medyanı %19,5'ün çok altında kalmıştır; aynı dönemde faaliyet nakit akışı 1,97 milyar TL'ye yükselerek önceki 0,60 milyar TL'den %227,1 artmış, bu da artan özkaynak (10,65 milyar TL, %32,6) ve aktif toplamı (13,08 milyar TL, %43,4) ile uyumlu bir likidite artışı sağlamıştır. Net kârın -0,81 milyar TL'ye gerilemesi ve net kâr marjının -%56,3 olması, aynı zamanda özkaynak kârlılığının -%7,6 olmasıyla birlikte, kâr üretimindeki gerilemenin özkaynak büyümesinden bağımsız bir düşüş olduğunu gösterir. Cari oran 2,03 ve net borç/özkaynak -0,03 değerleri, sektör medyanı 1,57 ve 0,14 ile karşılaştırıldığında, şirketin likidite pozisyonunun güçlü olduğunu ancak borç yapısının negatif (net borç -0,29 milyar TL) olduğunu ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,7 @@ Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brü
 | Ticari alacaklar | -%37,0 |
 | Stoklar | %143,2 |
 | Faaliyet nakit akışı | %227,1 |
-| Yatırım harcaması | %2591,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %207,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,14 +79,14 @@ Hasılatın %18,3 düşmesi brüt kârın %54,0 azalmasına eşlik ederken, brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %7,2 | %19,4 |
-| Net kâr marjı | -%56,3 | -%0,8 |
-| Özkaynak kârlılığı | -%7,6 | -%0,0 |
-| Cari oran | 2,03 | 1,60 |
+| Brüt kâr marjı | %7,2 | %19,5 |
+| Net kâr marjı | -%56,3 | %0,1 |
+| Özkaynak kârlılığı | -%7,6 | %0,1 |
+| Cari oran | 2,03 | 1,57 |
 | Net borç / özkaynak | -0,03 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

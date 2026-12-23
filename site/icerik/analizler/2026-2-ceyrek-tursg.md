@@ -26,7 +26,7 @@ Hasılattaki büyümeye faaliyet kârı, FAVÖK ve net kâr aynı yönde eşlik 
 | --- | ---: |
 | Hasılat | %32,0 |
 | Faaliyet kârı | %29,5 |
-| FAVÖK | %29,1 |
+| FAVÖK | %30,1 |
 | Net kâr | %45,0 |
 | Özkaynak | %66,1 |
 | Aktif toplamı | %38,3 |
@@ -57,7 +57,7 @@ Hasılattaki büyümeye faaliyet kârı, FAVÖK ve net kâr aynı yönde eşlik 
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 29,07 | 24,76 | 23,47 | 23,38 |
 | Faaliyet kârı | 9,15 | 8,67 | 6,34 | 6,65 |
-| FAVÖK | 9,25 | 8,77 | 6,44 | 6,74 |
+| FAVÖK | 9,25 | 8,74 | 6,40 | 6,68 |
 | Net kâr | 7,04 | 6,45 | 5,11 | 5,02 |
 | Özkaynak | 59,04 | 54,75 | 49,65 | 40,61 |
 | Aktif toplamı | 191,06 | 181,85 | 154,66 | 151,24 |
@@ -70,13 +70,13 @@ Hasılattaki büyümeye faaliyet kârı, FAVÖK ve net kâr aynı yönde eşlik 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 12 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %24,2 | %14,2 |
-| Özkaynak kârlılığı | %11,9 | %6,1 |
-| Net borç / özkaynak | 0,10 | 0,25 |
+| Net kâr marjı | %24,2 | %24,2 |
+| Özkaynak kârlılığı | %11,9 | %11,9 |
+| Net borç / özkaynak | 0,10 | -0,91 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -86,7 +86,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 12 şirketin **
 
 - Hasılat reel olarak %32,0 arttı.
 - Net kâr reel olarak %45,0 arttı.
-- Özkaynak kârlılığı %11,9; sektör medyanı %6,1.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

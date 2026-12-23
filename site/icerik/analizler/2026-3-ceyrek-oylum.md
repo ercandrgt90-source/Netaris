@@ -1,7 +1,7 @@
 ---
 slug: oylum-2026-3-ceyrek
 baslik: OYLUM SINAİ YATIRIMLAR A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %29,4 düşmesi brüt kâr marjının %19,8 seviyesinde kalmasına rağmen brüt kârın %10,9 azalmasına yol açtı; aynı düşüş FAVÖK'ün %29,3 gerilemesiyle birlikte faaliyet kârının sıfıra yükselmesine neden oldu.…
+ozet: Özkaynak ve aktif toplamının sırasıyla %46,8 ve %49,7 artması, özkaynak kârlılığının -%0,6 ve net kâr marjının -%4,2 olmasına rağmen cari oranın 2,32'ye (sektör medyanı 1,57) yükselmesiyle likidite pozisyonunun güçlenmesine işaret etti.…
 sirket: OYLUM SINAİ YATIRIMLAR A.Ş.
 kod: OYLUM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %29,4 düşmesi brüt kâr marjının %19,8 seviyesinde kalmasına rağmen brüt kârın %10,9 azalmasına yol açtı; aynı düşüş FAVÖK'ün %29,3 gerilemesiyle birlikte faaliyet kârının sıfıra yükselmesine neden oldu. Özkaynak ve aktif toplamının sırasıyla %46,8 ve %49,7 artması, özkaynak kârlılığının -%0,6 ve net kâr marjının -%4,2 olmasına rağmen cari oranın 2,32'ye (sektör medyanı 1,60) yükselmesiyle likidite pozisyonunun güçlenmesine işaret etti. Net borcun -0,05 milyar TL (sektör medyanı 0,13) olması, net borç/özkaynak oranının -0,04'e (sektör medyanı 0,13) gerilemesiyle finansal riskin azaldığını gösteriyor.
+Özkaynak ve aktif toplamının sırasıyla %46,8 ve %49,7 artması, özkaynak kârlılığının -%0,6 ve net kâr marjının -%4,2 olmasına rağmen cari oranın 2,32'ye (sektör medyanı 1,57) yükselmesiyle likidite pozisyonunun güçlenmesine işaret etti. Net borcun -0,05 milyar TL (sektör medyanı 0,14) olması, net borç/özkaynak oranının -0,04'e (sektör medyanı 0,14) gerilemesiyle finansal riskin azaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,9 @@ Hasılatın %29,4 düşmesi brüt kâr marjının %19,8 seviyesinde kalmasına r
 | --- | ---: |
 | Hasılat | -%29,4 |
 | Brüt kâr | -%10,9 |
-| FAVÖK | -%29,3 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %46,8 |
 | Aktif toplamı | %49,7 |
 | Ticari alacaklar | %16,9 |
@@ -78,15 +80,15 @@ Hasılatın %29,4 düşmesi brüt kâr marjının %19,8 seviyesinde kalmasına r
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %19,8 | %19,6 |
-| Net kâr marjı | -%4,2 | %0,2 |
+| Brüt kâr marjı | %19,8 | %19,5 |
+| Net kâr marjı | -%4,2 | %0,1 |
 | Özkaynak kârlılığı | -%0,6 | %0,1 |
-| Cari oran | 2,32 | 1,60 |
-| Net borç / özkaynak | -0,04 | 0,13 |
+| Cari oran | 2,32 | 1,57 |
+| Net borç / özkaynak | -0,04 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

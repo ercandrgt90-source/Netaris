@@ -1,7 +1,7 @@
 ---
 slug: kimmr-2026-3-ceyrek
 baslik: ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış başına maliyetlerin azaldığını ve brüt kâr marjının %25,4 ile sektör medyanının %19,4'ünün üzerinde seyrettiğini gösterir.…
+ozet: Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış başına maliyetlerin azaldığını ve brüt kâr marjının %25,4 ile sektör medyanının %19,5'ünün üzerinde seyrettiğini gösterir.…
 sirket: ERSAN ALIŞVERİŞ HİZMETLERİ VE GIDA SANAYİ TİCARET A.Ş.
 kod: KIMMR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış başına maliyetlerin azaldığını ve brüt kâr marjının %25,4 ile sektör medyanının %19,4'ünün üzerinde seyrettiğini gösterir. Brüt kârdaki yükseliş, faaliyet kârının %1636,8 artmasına, FAVÖK'ün %54,7 ve net kârın %65,9 yükselmesine yol açmış; bu kâr artışları özkaynakların %47,8 artması ve aktif toplamının %36,7 büyümesiyle desteklenmiştir. Net borcun %31,9 azalması, cari oranı 1,02'ye (sektör medyanı 1,60) ve net borç/özkaynak oranını 0,11'e (sektör medyanı 0,14) indirerek likiditeyi iyileştirmiş, ancak cari oran sektör ortalamasının altında kalmıştır.
+Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış başına maliyetlerin azaldığını ve brüt kâr marjının %25,4 ile sektör medyanının %19,5'ünün üzerinde seyrettiğini gösterir. Net borcun %31,9 azalması, cari oranı 1,02'ye (sektör medyanı 1,57) ve net borç/özkaynak oranını 0,11'e (sektör medyanı 0,14) indirerek likiditeyi iyileştirmiş, ancak cari oran sektör ortalamasının altında kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış baş
 | --- | ---: |
 | Hasılat | -%0,6 |
 | Brüt kâr | %9,6 |
-| Faaliyet kârı | %1636,8 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %54,7 |
 | Net kâr | %65,9 |
 | Özkaynak | %47,8 |
@@ -83,14 +83,14 @@ Hasılatın hafif düşmesi %0,6 iken brüt kâr %9,6 artmış; bu, satış baş
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,4 | %19,4 |
-| Net kâr marjı | %4,8 | -%0,8 |
-| Özkaynak kârlılığı | %3,7 | -%0,0 |
-| Cari oran | 1,02 | 1,60 |
+| Brüt kâr marjı | %25,4 | %19,5 |
+| Net kâr marjı | %4,8 | %0,1 |
+| Özkaynak kârlılığı | %3,7 | %0,1 |
+| Cari oran | 1,02 | 1,57 |
 | Net borç / özkaynak | 0,11 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

@@ -1,7 +1,7 @@
 ---
 slug: tuclk-2026-3-ceyrek
 baslik: TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %24,3 düşmesi brüt kârın -0,06 milyar TL'ye gerilemesi ve ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla -0,10, -0,07 ve -0,29 milyar TL'ye kaymasıyla karlılık kalemlerinin hepsi azaldı; aynı dönemde özkaynak %23,0 artarak 4,01 milyar TL'ye, aktif toplamı %18,7 artarak 7,88 milyar…
+ozet: Faaliyet nakit akışı -0,35 milyar TL'ye ve yatırım harcamasının -%69,8 azalarak 0,05 milyar TL'ye düşmesi, nakit çıkışının artmasıyla birlikte sermaye harcamalarının da azaldığını ortaya koyuyor.
 sirket: TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.
 kod: TUCLK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %24,3 düşmesi brüt kârın -0,06 milyar TL'ye gerilemesi ve ardından faaliyet kârı, FAVÖK ve net kârın sırasıyla -0,10, -0,07 ve -0,29 milyar TL'ye kaymasıyla karlılık kalemlerinin hepsi azaldı; aynı dönemde özkaynak %23,0 artarak 4,01 milyar TL'ye, aktif toplamı %18,7 artarak 7,88 milyar TL'ye yükselirken net borç %31,5 artışla 2,87 milyar TL oldu ve bu durum cari oranı 1,07'ye, net borç/özkaynak oranını ise 0,72'ye taşıdı. Brüt kâr marjının -%13,9'a, net kâr marjının -%61,6'ya ve özkaynak kârlılığının -%7,1'e gerilemesi, sektör medyanları (%23,0, -%0,1 ve %0,0) ile karşılaştırıldığında tüm karlılık göstergelerinin daha düşük seviyelerde olduğunu gösteriyor. Faaliyet nakit akışı -0,35 milyar TL'ye ve yatırım harcamasının -%69,8 azalarak 0,05 milyar TL'ye düşmesi, nakit çıkışının artmasıyla birlikte sermaye harcamalarının da azaldığını ortaya koyuyor.
+Faaliyet nakit akışı -0,35 milyar TL'ye ve yatırım harcamasının -%69,8 azalarak 0,05 milyar TL'ye düşmesi, nakit çıkışının artmasıyla birlikte sermaye harcamalarının da azaldığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -77,15 +77,15 @@ Hasılatın %24,3 düşmesi brüt kârın -0,06 milyar TL'ye gerilemesi ve ardı
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%13,9 | %23,0 |
-| Net kâr marjı | -%61,6 | -%0,1 |
-| Özkaynak kârlılığı | -%7,1 | %0,0 |
-| Cari oran | 1,07 | 1,39 |
-| Net borç / özkaynak | 0,72 | 0,16 |
+| Brüt kâr marjı | -%13,9 | %22,4 |
+| Net kâr marjı | -%61,6 | -%0,4 |
+| Özkaynak kârlılığı | -%7,1 | -%0,1 |
+| Cari oran | 1,07 | 1,37 |
+| Net borç / özkaynak | 0,72 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

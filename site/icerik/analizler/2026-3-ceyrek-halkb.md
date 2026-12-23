@@ -1,7 +1,7 @@
 ---
 slug: halkb-2026-3-ceyrek
 baslik: TÜRKİYE HALK BANKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borçun negatif değerinin (-522,53 milyar TL) artması, yani özkaynak karşısında borç pozisyonunun daha da güçlenmesi, net borç/özkaynak oranının –2,02'ye gerilemesiyle birlikte sektörel medyan (-0,02) üzerinde bir fark yaratıyor; bu durum, özkaynak artışıyla birlikte borç yapısının daha az…
+ozet: Net borçun negatif değerinin (-522,53 milyar TL) artması, yani özkaynak karşısında borç pozisyonunun daha da güçlenmesi, net borç/özkaynak oranının –2,02'ye gerilemesiyle birlikte sektörel medyan (-0,01) üzerinde bir fark yaratıyor; bu durum, özkaynak artışıyla birlikte borç yapısının daha az…
 sirket: TÜRKİYE HALK BANKASI A.Ş.
 kod: HALKB
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borçun negatif değerinin (-522,53 milyar TL) artması, yani özkaynak karşısında borç pozisyonunun daha da güçlenmesi, net borç/özkaynak oranının –2,02'ye gerilemesiyle birlikte sektörel medyan (-0,02) üzerinde bir fark yaratıyor; bu durum, özkaynak artışıyla birlikte borç yapısının daha az riskli bir profile kaydığı anlamına geliyor. Faaliyet nakit akışının –192,15 milyar TL'ye düşmesi ve yatırım harcamasının %158,6 artması, artan gelir ve aktif büyümesinin yeni yatırımlara yönelmesiyle nakit çıkışının yükseldiğini, ancak bu harcamaların gelecekteki aktif ve özkaynak artışına katkı sağladığını gösteriyor.
+Net borçun negatif değerinin (-522,53 milyar TL) artması, yani özkaynak karşısında borç pozisyonunun daha da güçlenmesi, net borç/özkaynak oranının –2,02'ye gerilemesiyle birlikte sektörel medyan (-0,01) üzerinde bir fark yaratıyor; bu durum, özkaynak artışıyla birlikte borç yapısının daha az riskli bir profile kaydığı anlamına geliyor. Faaliyet nakit akışının –192,15 milyar TL'ye düşmesi ve yatırım harcamasının %158,6 artması, artan gelir ve aktif büyümesinin yeni yatırımlara yönelmesiyle nakit çıkışının yükseldiğini, ancak bu harcamaların gelecekteki aktif ve özkaynak artışına katkı sağladığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -65,13 +65,13 @@ Net borçun negatif değerinin (-522,53 milyar TL) artması, yani özkaynak 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 33 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %14,2 | %0,3 |
-| Özkaynak kârlılığı | %3,2 | -%0,3 |
-| Net borç / özkaynak | -2,02 | -0,02 |
+| Net kâr marjı | %14,2 | %7,1 |
+| Özkaynak kârlılığı | %3,2 | %0,1 |
+| Net borç / özkaynak | -2,02 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

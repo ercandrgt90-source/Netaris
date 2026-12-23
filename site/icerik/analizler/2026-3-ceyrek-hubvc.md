@@ -1,7 +1,7 @@
 ---
 slug: hubvc-2026-3-ceyrek
 baslik: HUB GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı seviyede artarak %100 brüt kâr marjını oluşturmuş; bu artış, faaliyet kârı, FAVÖK ve net kârın da negatiften pozitif değerlere geçmesine paralel olarak gerçekleşmiş.…
+ozet: Özkaynak ve aktif toplamı %10-%11 civarında azalmış; aynı zamanda net borçun negatif (nakit fazlası) olması, cari oranı 1'in altında tutmuş ve net borç/özkaynak oranını negatif seviyeye çekmiş.…
 sirket: HUB GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: HUBVC
 donem: 2026 3. çeyrek
@@ -18,18 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı seviyede artarak %100 brüt kâr marjını oluşturmuş; bu artış, faaliyet kârı, FAVÖK ve net kârın da negatiften pozitif değerlere geçmesine paralel olarak gerçekleşmiş. Özkaynak ve aktif toplamı %10-%11 civarında azalmış; aynı zamanda net borçun negatif (nakit fazlası) olması, cari oranı 1'in altında tutmuş ve net borç/özkaynak oranını negatif seviyeye çekmiş. Net kâr marjı %33,4 ve özkaynak kârlılığı %1,4, sektör medyanlarının çok üzerinde seyredirken, likidite göstergeleri (cari oran, net borç/özkaynak) sektör ortalamasının çok altında kalmıştır.
+Özkaynak ve aktif toplamı %10-%11 civarında azalmış; aynı zamanda net borçun negatif (nakit fazlası) olması, cari oranı 1'in altında tutmuş ve net borç/özkaynak oranını negatif seviyeye çekmiş. Net kâr marjı %33,4 ve özkaynak kârlılığı %1,4, sektör medyanlarının çok üzerinde seyredirken, likidite göstergeleri (cari oran, net borç/özkaynak) sektör ortalamasının çok altında kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%11,4 |
 | Aktif toplamı | -%10,1 |
+| Net borç | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%4,6 |
-| Yatırım harcaması | -%100,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%4,6 |
-| Finansman gideri | %78,3 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -72,26 +76,17 @@ Hasılat ve brüt kâr aynı seviyede artarak %100 brüt kâr marjını oluştur
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %100,0 | %41,5 |
-| Net kâr marjı | %33,4 | %6,9 |
-| Özkaynak kârlılığı | %1,4 | -%1,3 |
-| Cari oran | 0,93 | 4,05 |
+| Net kâr marjı | %33,4 | %7,1 |
+| Özkaynak kârlılığı | %1,4 | %0,1 |
+| Cari oran | 0,93 | 2,56 |
 | Net borç / özkaynak | -0,04 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Özkaynak kârlılığı %1,4; sektör medyanı -%1,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

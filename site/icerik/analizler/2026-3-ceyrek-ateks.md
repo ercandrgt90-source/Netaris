@@ -18,19 +18,20 @@ sayimlar:
 
 ## Özet
 
-Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95,8) ve negatif kârlarla birlikte şirketin nakit üretimindeki gerilemenin finansal yapı üzerindeki etkisini gösteriyor.
+Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95,8) ve negatif kârlarla birlikte şirketin nakit üretimindeki gerilemenin finansal yapı üzerindeki etkisini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%35,5 |
+| Hasılat | -%50,3 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %132,2 |
 | Aktif toplamı | %113,9 |
 | Ticari alacaklar | -%34,2 |
 | Stoklar | -%10,7 |
 | Net borç | %95,8 |
-| Yatırım harcaması | %611,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -40,8 +41,8 @@ Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95
 | --- | ---: |
 | Hasılat | 0,16 milyar TL |
 | Brüt kâr | -0,06 milyar TL |
-| Faaliyet kârı | -0,24 milyar TL |
-| FAVÖK | -0,20 milyar TL |
+| Faaliyet kârı | -0,13 milyar TL |
+| FAVÖK | -0,09 milyar TL |
 | Net kâr | -0,24 milyar TL |
 | Özkaynak | 8,96 milyar TL |
 | Aktif toplamı | 12,24 milyar TL |
@@ -58,8 +59,8 @@ Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,16 | 0,10 | 0,16 | 0,24 |
 | Brüt kâr | -0,06 | 0,04 | -0,07 | -0,03 |
-| Faaliyet kârı | -0,24 | 0,03 | -0,14 | -0,08 |
-| FAVÖK | -0,20 | 0,07 | -0,10 | -0,08 |
+| Faaliyet kârı | -0,13 | -0,07 | -0,14 | -0,08 |
+| FAVÖK | -0,09 | -0,03 | -0,10 | -0,08 |
 | Net kâr | -0,24 | -0,13 | 0,08 | 1,97 |
 | Özkaynak | 8,96 | 8,73 | 8,27 | 7,42 |
 | Aktif toplamı | 12,24 | 11,57 | 10,93 | 10,07 |
@@ -74,14 +75,14 @@ Faaliyet nakit akışının -0,35 milyar TL'ye düşmesi, artan net borç (%95
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%37,5 | %16,2 |
-| Net kâr marjı | -%152,0 | -%1,9 |
+| Brüt kâr marjı | -%37,5 | %16,9 |
+| Net kâr marjı | -%152,0 | -%2,1 |
 | Özkaynak kârlılığı | -%2,7 | -%0,4 |
-| Cari oran | 2,80 | 1,35 |
+| Cari oran | 2,80 | 1,32 |
 | Net borç / özkaynak | 0,08 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -90,8 +91,8 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%35,5 geriledi.
-- Brüt marj 77,5 puan daraldı (%40,0 → -%37,5).
+- Hasılat reel olarak -%50,3 geriledi.
+- Brüt marj 82,6 puan daraldı (%45,0 → -%37,5).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -62,11 +62,11 @@ Hasılatın %549,6 artması, net kârın negatiften pozitif 1,13 milyar TL'ye y�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 51 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %20,5 | %18,0 |
+| Net kâr marjı | %20,5 | %15,5 |
 | Özkaynak kârlılığı | %1,5 | %0,4 |
 | Net borç / özkaynak | 0,13 | 0,02 |
 

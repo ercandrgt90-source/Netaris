@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %7,6 artması ve aktif toplamının %13,3 büyümesi, net borcun %91,5 azalması ve net borç/özkaynak oranının 0,01'e düşmesiyle birlikte likiditeyi zayıflatan cari oranın 0,53'e gerilemesine rağmen finansal yapıdaki borç azalışı özkaynak bazlı finansman ağırlığını artırmıştır. Brüt kâr marjının %13,9 olması sektör medyanı %16,1'in altında kalırken, negatif net kâr marjı ve özkaynak kârlılığı sektörel ortalamaların çok altında seyretmiştir.
+Özkaynakların %7,6 artması ve aktif toplamının %13,3 büyümesi, net borcun %91,5 azalması ve net borç/özkaynak oranının 0,01'e düşmesiyle birlikte likiditeyi zayıflatan cari oranın 0,53'e gerilemesine rağmen finansal yapıdaki borç azalışı özkaynak bazlı finansman ağırlığını artırmıştır. Brüt kâr marjının %13,9 olması sektör medyanı %18,4'in altında kalırken, negatif net kâr marjı ve özkaynak kârlılığı sektörel ortalamaların çok altında seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -79,15 +79,15 @@ sayimlar:
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %13,9 | %16,1 |
+| Brüt kâr marjı | %13,9 | %18,4 |
 | Net kâr marjı | -%21,8 | %1,3 |
 | Özkaynak kârlılığı | -%2,3 | %0,5 |
 | Cari oran | 0,53 | 1,48 |
-| Net borç / özkaynak | 0,01 | 0,16 |
+| Net borç / özkaynak | 0,01 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

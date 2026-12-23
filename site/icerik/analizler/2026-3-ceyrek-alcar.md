@@ -1,7 +1,7 @@
 ---
 slug: alcar-2026-3-ceyrek
 baslik: ALARKO CARRIER SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %23,0 düşmesi brüt kârın %46,1 gerilemesine yol açmış; brüt kârdaki bu keskin azalma ise FAVÖK'ün %90,9 düşmesi ve faaliyet kârının negatifleşmesiyle birlikte net kârın -%15,7'lik marjda daha da derinleşmesine neden olmuştur.…
+ozet: Özkaynakların %11,6 azalması ve aktif toplamının %5,1 artması, net borç/özkaynak oranının sektör medyanının çok üzerindeki 1,04 seviyesine yükselmesine ve cari oranın sektör ortalamasının altında 1,31'e gerilemesine zemin hazırlamıştır.…
 sirket: ALARKO CARRIER SANAYİ VE TİCARET A.Ş.
 kod: ALCAR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,0 düşmesi brüt kârın %46,1 gerilemesine yol açmış; brüt kârdaki bu keskin azalma ise FAVÖK'ün %90,9 düşmesi ve faaliyet kârının negatifleşmesiyle birlikte net kârın -%15,7'lik marjda daha da derinleşmesine neden olmuştur. Özkaynakların %11,6 azalması ve aktif toplamının %5,1 artması, net borç/özkaynak oranının sektör medyanının çok üzerindeki 1,04 seviyesine yükselmesine ve cari oranın sektör ortalamasının altında 1,31'e gerilemesine zemin hazırlamıştır. Faaliyet nakit akışının negatifleşmesi, yatırım harcamasının hafifçe azalmasına rağmen net borcun sabit kalmasıyla birlikte likidite baskısını artırmıştır.
+Özkaynakların %11,6 azalması ve aktif toplamının %5,1 artması, net borç/özkaynak oranının sektör medyanının çok üzerindeki 1,04 seviyesine yükselmesine ve cari oranın sektör ortalamasının altında 1,31'e gerilemesine zemin hazırlamıştır. Faaliyet nakit akışının negatifleşmesi, yatırım harcamasının hafifçe azalmasına rağmen net borcun sabit kalmasıyla birlikte likidite baskısını artırmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,6 +33,7 @@ Hasılatın %23,0 düşmesi brüt kârın %46,1 gerilemesine yol açmış; brüt
 | Stoklar | %24,3 |
 | Net borç | %0,1 |
 | Yatırım harcaması | -%8,3 |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | %72,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,15 +80,15 @@ Hasılatın %23,0 düşmesi brüt kârın %46,1 gerilemesine yol açmış; brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,5 | %23,0 |
-| Net kâr marjı | -%15,7 | -%0,1 |
-| Özkaynak kârlılığı | -%16,4 | %0,0 |
-| Cari oran | 1,31 | 1,39 |
-| Net borç / özkaynak | 1,04 | 0,16 |
+| Brüt kâr marjı | %14,5 | %22,4 |
+| Net kâr marjı | -%15,7 | -%0,4 |
+| Özkaynak kârlılığı | -%16,4 | -%0,1 |
+| Cari oran | 1,31 | 1,37 |
+| Net borç / özkaynak | 1,04 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

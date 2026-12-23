@@ -1,7 +1,7 @@
 ---
 slug: kartn-2026-3-ceyrek
 baslik: KARTONSAN KARTON SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %21,9 artarken brüt kâr negatiften pozitif 0,02 milyar TL'ye yükselmiş, bu da brüt kâr marjının %2,2'ye çıkmasına yol açmış; aynı dönemde faaliyet kârı ve FAVÖK negatif seviyelerde azalarak sırasıyla -0,24 milyar TL ve -0,17 milyar TL'ye gerilemiş.…
+ozet: Aktif toplamı %6,2 azalarak 4,13 milyar TL'ye gerilemiş, net borç ise -0,32 milyar TL'ye düşerek net borç/özkaynak oranını -0,10'a çekmiş; bu gelişmeler cari oranı 2,08'e yükselterek sektör medyanı 1,32'in çok üzerinde tutmuş.
 sirket: KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.
 kod: KARTN
 donem: 2026 3. çeyrek
@@ -18,18 +18,18 @@ sayimlar:
 
 ## Özet
 
-Hasılat %21,9 artarken brüt kâr negatiften pozitif 0,02 milyar TL'ye yükselmiş, bu da brüt kâr marjının %2,2'ye çıkmasına yol açmış; aynı dönemde faaliyet kârı ve FAVÖK negatif seviyelerde azalarak sırasıyla -0,24 milyar TL ve -0,17 milyar TL'ye gerilemiş. Net kâr, önceki dönemde -0,15 milyar TL iken 0,02 milyar TL'ye dönmüş ve net kâr marjı %1,8 seviyesinde sektör medyanıyla eşitlenmiş; özkaynak 3,10 milyar TL'ye yükselip %14,3 artarken özkaynak kârlılığı %0,6'ya çıkarak sektör medyanının %0,5'inden biraz daha yüksek olmuş. Aktif toplamı %6,2 azalarak 4,13 milyar TL'ye gerilemiş, net borç ise -0,32 milyar TL'ye düşerek net borç/özkaynak oranını -0,10'a çekmiş; bu gelişmeler cari oranı 2,08'e yükselterek sektör medyanı 1,38'in çok üzerinde tutmuş.
+Aktif toplamı %6,2 azalarak 4,13 milyar TL'ye gerilemiş, net borç ise -0,32 milyar TL'ye düşerek net borç/özkaynak oranını -0,10'a çekmiş; bu gelişmeler cari oranı 2,08'e yükselterek sektör medyanı 1,32'in çok üzerinde tutmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %21,9 |
+| Hasılat | -%6,1 |
 | Özkaynak | %14,3 |
 | Aktif toplamı | -%6,2 |
 | Ticari alacaklar | -%8,3 |
 | Stoklar | -%25,3 |
-| Yatırım harcaması | -%47,2 |
+| Yatırım harcaması | -%58,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -39,8 +39,8 @@ Hasılat %21,9 artarken brüt kâr negatiften pozitif 0,02 milyar TL'ye yükselm
 | --- | ---: |
 | Hasılat | 0,99 milyar TL |
 | Brüt kâr | 0,02 milyar TL |
-| Faaliyet kârı | -0,24 milyar TL |
-| FAVÖK | -0,17 milyar TL |
+| Faaliyet kârı | -0,26 milyar TL |
+| FAVÖK | -0,18 milyar TL |
 | Net kâr | 0,02 milyar TL |
 | Özkaynak | 3,10 milyar TL |
 | Aktif toplamı | 4,13 milyar TL |
@@ -57,8 +57,8 @@ Hasılat %21,9 artarken brüt kâr negatiften pozitif 0,02 milyar TL'ye yükselm
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,99 | 1,08 | 1,12 | 1,10 |
 | Brüt kâr | 0,02 | -0,21 | -0,14 | -0,42 |
-| Faaliyet kârı | -0,24 | -0,36 | -0,26 | -0,54 |
-| FAVÖK | -0,17 | -0,29 | -0,19 | -0,47 |
+| Faaliyet kârı | -0,26 | -0,35 | -0,26 | -0,54 |
+| FAVÖK | -0,18 | -0,25 | -0,17 | -0,32 |
 | Net kâr | 0,02 | 0,22 | -0,22 | -0,38 |
 | Özkaynak | 3,10 | 2,92 | 2,53 | 2,47 |
 | Aktif toplamı | 4,13 | 4,42 | 4,41 | 4,30 |
@@ -74,15 +74,15 @@ Hasılat %21,9 artarken brüt kâr negatiften pozitif 0,02 milyar TL'ye yükselm
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 33 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %2,2 | %14,4 |
-| Net kâr marjı | %1,8 | %1,8 |
-| Özkaynak kârlılığı | %0,6 | %0,5 |
-| Cari oran | 2,08 | 1,38 |
-| Net borç / özkaynak | -0,10 | 0,12 |
+| Brüt kâr marjı | %2,2 | %16,9 |
+| Net kâr marjı | %1,8 | -%2,1 |
+| Özkaynak kârlılığı | %0,6 | -%0,4 |
+| Cari oran | 2,08 | 1,32 |
+| Net borç / özkaynak | -0,10 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,12 +90,11 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %21,9 arttı.
-- Net kâr reel olarak %112,2 arttı.
 - Brüt marj 26,6 puan genişledi (-%24,4 → %2,2).
 
 **Dikkat gerektirenler**
 
+- Hasılat reel olarak -%6,1 geriledi.
 - Faaliyet nakit akışı net kârın -%4142 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

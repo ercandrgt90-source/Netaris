@@ -1,7 +1,7 @@
 ---
 slug: sahol-2026-3-ceyrek
 baslik: HACI ÖMER SABANCI HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %13,5 düşmesi, net kârın %384,2 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %27,1 ve %28,4 yükselmiş; bu artışların temelinde faaliyet nakit akışının negatiften 17,38 milyar TL'ye geçmesi ve yatırım harcamasının %11,9 artması etkili olmuş.…
+ozet: Hasılatın %13,5 düşmesi, net kârın %384,2 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %27,1 ve %28,4 yükselmiş; bu artışların temelinde faaliyet nakit akışının negatiften 17,38 milyar TL'ye geçmesi ve yatırım harcamasının %11,9 artması etkili olmuş.
 sirket: HACI ÖMER SABANCI HOLDİNG A.Ş.
 kod: SAHOL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,5 düşmesi, net kârın %384,2 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %27,1 ve %28,4 yükselmiş; bu artışların temelinde faaliyet nakit akışının negatiften 17,38 milyar TL'ye geçmesi ve yatırım harcamasının %11,9 artması etkili olmuş. Net kâr marjı %6,7 ve özkaynak kârlılığı %0,6, her ikisi de sektör medyanlarının (%14,0 ve %1,9) altında kalmakta, bu da kârlılık performansının gelir artışına rağmen sınırlı kaldığını ortaya koyuyor.
+Hasılatın %13,5 düşmesi, net kârın %384,2 artmasıyla birlikte özkaynak ve aktif toplamı da sırasıyla %27,1 ve %28,4 yükselmiş; bu artışların temelinde faaliyet nakit akışının negatiften 17,38 milyar TL'ye geçmesi ve yatırım harcamasının %11,9 artması etkili olmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -64,13 +64,13 @@ Hasılatın %13,5 düşmesi, net kârın %384,2 artmasıyla birlikte özkaynak v
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %6,7 | %14,0 |
-| Özkaynak kârlılığı | %0,6 | %1,9 |
-| Net borç / özkaynak | 1,08 | -0,14 |
+| Net kâr marjı | %6,7 | %7,1 |
+| Özkaynak kârlılığı | %0,6 | %0,1 |
+| Net borç / özkaynak | 1,08 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -83,7 +83,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%13,5 geriledi.
-- Özkaynak kârlılığı %0,6; sektör medyanı %1,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

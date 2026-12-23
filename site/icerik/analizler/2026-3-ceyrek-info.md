@@ -1,7 +1,7 @@
 ---
 slug: info-2026-3-ceyrek
 baslik: İNFO YATIRIM MENKUL DEĞERLER A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %126,6 artmasıyla aktif toplamı %50,0 yükselirken, faaliyet kârı negatiften (+-0,25 milyar TL) pozitif (+0,28 milyar TL) bir önceki döneme göre gerilemiş ve bu durum net kârın –%12,6'dan –%0,3 sektör medyanının çok altında kalmasına yol açmıştır; aynı zamanda özkaynak kârlılığı da…
+ozet: Özkaynakların %46,7 artması, net borcun (-6,52 milyar TL) hafifçe daha da negatifleşmesiyle birlikte net borç/özkaynak oranının –1,64'e yükselmesine neden olmuş; bu yüksek negatif oran, özkaynak artışının borç yapılandırmasıyla tam olarak dengelenmediğini gösterir.…
 sirket: İNFO YATIRIM MENKUL DEĞERLER A.Ş.
 kod: INFO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %126,6 artmasıyla aktif toplamı %50,0 yükselirken, faaliyet kârı negatiften (+-0,25 milyar TL) pozitif (+0,28 milyar TL) bir önceki döneme göre gerilemiş ve bu durum net kârın –%12,6'dan –%0,3 sektör medyanının çok altında kalmasına yol açmıştır; aynı zamanda özkaynak kârlılığı da –%15,8'e düşerek –%2,3 medyanın çok üzerindeki negatif bir performans sergilemiştir. Özkaynakların %46,7 artması, net borcun (-6,52 milyar TL) hafifçe daha da negatifleşmesiyle birlikte net borç/özkaynak oranının –1,64'e yükselmesine neden olmuş; bu yüksek negatif oran, özkaynak artışının borç yapılandırmasıyla tam olarak dengelenmediğini gösterir. Faaliyet nakit akışının %10,3 azalması ve yatırım harcamasının %78,5 düşmesi, artan aktif büyüklüğü ve özkaynak artışıyla uyumsuz bir likidite profilini ortaya koymaktadır.
+Özkaynakların %46,7 artması, net borcun (-6,52 milyar TL) hafifçe daha da negatifleşmesiyle birlikte net borç/özkaynak oranının –1,64'e yükselmesine neden olmuş; bu yüksek negatif oran, özkaynak artışının borç yapılandırmasıyla tam olarak dengelenmediğini gösterir. Faaliyet nakit akışının %10,3 azalması ve yatırım harcamasının %78,5 düşmesi, artan aktif büyüklüğü ve özkaynak artışıyla uyumsuz bir likidite profilini ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -69,12 +69,12 @@ Hasılatın %126,6 artmasıyla aktif toplamı %50,0 yükselirken, faaliyet kâr�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%12,6 | %0,3 |
-| Özkaynak kârlılığı | -%15,8 | -%2,3 |
+| Net kâr marjı | -%12,6 | %7,1 |
+| Özkaynak kârlılığı | -%15,8 | %0,1 |
 | Net borç / özkaynak | -1,64 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -84,10 +84,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %126,6 arttı.
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%15,8; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

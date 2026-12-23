@@ -1,7 +1,7 @@
 ---
 slug: bntas-2026-3-ceyrek
 baslik: BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1,6 düşmesine rağmen brüt kâr %30,4 artarak brüt kâr marjı %20,9 (sektör medyanı %16,7) seviyesine yükselmiş; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %122,9 ve %77,7 artmasına, net kârın negatiften pozitif %8,7'ye (sektör medyanı -%1,9) dönmesine zemin hazırlamıştır.…
+ozet: Özkaynakların %36,5 artması (1,95 milyar TL) aktif toplamının %39,4 artışı (2,25 milyar TL) ile paralel seyretmiş ve özkaynak kârlılığı %1,8 (sektör medyanı -%0,4) elde edilmiştir.…
 sirket: BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.
 kod: BNTAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,6 düşmesine rağmen brüt kâr %30,4 artarak brüt kâr marjı %20,9 (sektör medyanı %16,7) seviyesine yükselmiş; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %122,9 ve %77,7 artmasına, net kârın negatiften pozitif %8,7'ye (sektör medyanı -%1,9) dönmesine zemin hazırlamıştır. Özkaynakların %36,5 artması (1,95 milyar TL) aktif toplamının %39,4 artışı (2,25 milyar TL) ile paralel seyretmiş ve özkaynak kârlılığı %1,8 (sektör medyanı -%0,4) elde edilmiştir. Cari oran 5,14 (sektör medyanı 1,35) ve negatif net borç/özkaynak -0,44 (sektör medyanı 0,22) göstergeleri, likidite ve finansal yapıdaki iyileşmenin faaliyet nakit akışı ve yatırım harcamasındaki artışla birlikte gerçekleştiğini yansıtmaktadır.
+Özkaynakların %36,5 artması (1,95 milyar TL) aktif toplamının %39,4 artışı (2,25 milyar TL) ile paralel seyretmiş ve özkaynak kârlılığı %1,8 (sektör medyanı -%0,4) elde edilmiştir. Cari oran 5,14 (sektör medyanı 1,32) ve negatif net borç/özkaynak -0,44 (sektör medyanı 0,19) göstergeleri, likidite ve finansal yapıdaki iyileşmenin faaliyet nakit akışı ve yatırım harcamasındaki artışla birlikte gerçekleştiğini yansıtmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,6 +32,7 @@ Hasılatın %1,6 düşmesine rağmen brüt kâr %30,4 artarak brüt kâr marjı 
 | Aktif toplamı | %39,4 |
 | Ticari alacaklar | %31,2 |
 | Stoklar | -%17,2 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -75,15 +76,15 @@ Hasılatın %1,6 düşmesine rağmen brüt kâr %30,4 artarak brüt kâr marjı 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %20,9 | %16,7 |
-| Net kâr marjı | %8,7 | -%1,9 |
+| Brüt kâr marjı | %20,9 | %16,9 |
+| Net kâr marjı | %8,7 | -%2,1 |
 | Özkaynak kârlılığı | %1,8 | -%0,4 |
-| Cari oran | 5,14 | 1,35 |
-| Net borç / özkaynak | -0,44 | 0,22 |
+| Cari oran | 5,14 | 1,32 |
+| Net borç / özkaynak | -0,44 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

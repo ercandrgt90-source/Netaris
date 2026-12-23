@@ -1,7 +1,7 @@
 ---
 slug: obams-2026-3-ceyrek
 baslik: OBA MAKARNACILIK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %5,6 düşmesi brüt kârın %23,9 azalmasına eşlik ederken, brüt kâr marjının %10,1 seviyesinde kalması faaliyet kârının sadece %0,4 gerilemesine ve FAVÖK'ün %2,8 artmasına zemin hazırlamıştır; bu durum net kârın -%10,6'dan -%10,6'ya (gerçekleşen -0,66 milyar TL) iyileşmesine rağmen özkaynak…
+ozet: Özkaynakların %15,9 artması ve aktif toplamının %17,3 yükselmesi, cari oranın 4,68'e (sektör medyanı 1,57) ve net borç/özkaynak oranının -0,23'e (sektör medyanı 0,14) yükselmesine, yani likidite ve özkaynak temelli finansal yapının güçlenmesine neden olur.
 sirket: OBA MAKARNACILIK SANAYİ VE TİCARET A.Ş.
 kod: OBAMS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5,6 düşmesi brüt kârın %23,9 azalmasına eşlik ederken, brüt kâr marjının %10,1 seviyesinde kalması faaliyet kârının sadece %0,4 gerilemesine ve FAVÖK'ün %2,8 artmasına zemin hazırlamıştır; bu durum net kârın -%10,6'dan -%10,6'ya (gerçekleşen -0,66 milyar TL) iyileşmesine rağmen özkaynak kârlılığının -%5,1 olarak negatif kalmasına yol açar. Özkaynakların %15,9 artması ve aktif toplamının %17,3 yükselmesi, cari oranın 4,68'e (sektör medyanı 1,60) ve net borç/özkaynak oranının -0,23'e (sektör medyanı 0,13) yükselmesine, yani likidite ve özkaynak temelli finansal yapının güçlenmesine neden olur. Ancak faaliyet nakit akışının -0,58 milyar TL'ye (önceki dönem +0,40 milyar TL) düşmesi, yatırım harcamasının %1518,9 artmasıyla birlikte nakit çıkışının artmasına ve net borcun -3,02 milyar TL (önceki dönem -3,45 milyar TL) seviyesinde hafifleşmesine rağmen, kârlılık üzerindeki baskıyı artırır.
+Özkaynakların %15,9 artması ve aktif toplamının %17,3 yükselmesi, cari oranın 4,68'e (sektör medyanı 1,57) ve net borç/özkaynak oranının -0,23'e (sektör medyanı 0,14) yükselmesine, yani likidite ve özkaynak temelli finansal yapının güçlenmesine neden olur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,7 @@ Hasılatın %5,6 düşmesi brüt kârın %23,9 azalmasına eşlik ederken, brüt
 | Aktif toplamı | %17,3 |
 | Ticari alacaklar | %28,5 |
 | Stoklar | %62,8 |
-| Yatırım harcaması | %1518,9 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -77,15 +77,15 @@ Hasılatın %5,6 düşmesi brüt kârın %23,9 azalmasına eşlik ederken, brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %10,1 | %19,6 |
-| Net kâr marjı | -%10,6 | %0,2 |
+| Brüt kâr marjı | %10,1 | %19,5 |
+| Net kâr marjı | -%10,6 | %0,1 |
 | Özkaynak kârlılığı | -%5,1 | %0,1 |
-| Cari oran | 4,68 | 1,60 |
-| Net borç / özkaynak | -0,23 | 0,13 |
+| Cari oran | 4,68 | 1,57 |
+| Net borç / özkaynak | -0,23 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

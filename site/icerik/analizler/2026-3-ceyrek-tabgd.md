@@ -27,7 +27,7 @@ Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye d�
 | Hasılat | %4,9 |
 | Brüt kâr | %2,0 |
 | Faaliyet kârı | -%5,1 |
-| FAVÖK | -%1,9 |
+| FAVÖK | %5,8 |
 | Net kâr | -%48,6 |
 | Özkaynak | %34,9 |
 | Aktif toplamı | %34,5 |
@@ -66,7 +66,7 @@ Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye d�
 | Hasılat | 16,73 | 17,93 | 14,07 | 13,46 |
 | Brüt kâr | 2,77 | 3,20 | 1,61 | 2,08 |
 | Faaliyet kârı | 1,36 | 1,45 | 0,35 | 0,82 |
-| FAVÖK | 3,68 | 3,77 | 2,67 | 3,14 |
+| FAVÖK | 3,68 | 3,47 | 2,07 | 2,40 |
 | Net kâr | 0,63 | 1,61 | 0,24 | 0,11 |
 | Özkaynak | 28,83 | 26,71 | 24,77 | 22,28 |
 | Aktif toplamı | 46,96 | 43,48 | 40,50 | 36,65 |
@@ -82,15 +82,15 @@ Net borçta önceki dönemde negatif (-2,36 bn TL) iken pozitif 2,58 bn TL'ye d�
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %16,5 | %14,4 |
-| Net kâr marjı | %3,8 | %1,6 |
-| Özkaynak kârlılığı | %2,2 | %0,3 |
-| Cari oran | 1,57 | 1,38 |
-| Net borç / özkaynak | 0,09 | 0,16 |
+| Brüt kâr marjı | %16,5 | %16,9 |
+| Net kâr marjı | %3,8 | -%2,1 |
+| Özkaynak kârlılığı | %2,2 | -%0,4 |
+| Cari oran | 1,57 | 1,32 |
+| Net borç / özkaynak | 0,09 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

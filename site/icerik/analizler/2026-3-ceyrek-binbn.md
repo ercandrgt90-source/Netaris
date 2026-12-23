@@ -1,7 +1,7 @@
 ---
 slug: binbn-2026-3-ceyrek
 baslik: BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %45,6 artması, brüt kârın %63,9 düşmesiyle birlikte brüt kâr marjının %5,1 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum net kâr marjının -%59,7'ye ve özkaynak kârlılığının -%7,4'e düşmesine paralel olarak gerçekleşti.…
+ozet: Faaliyet kârı ve FAVÖK'ün aynı seviyede kalması, gelir artışının kârlılık üzerindeki olumlu etkisinin maliyet baskısı ve nakit akışı daralması nedeniyle sınırlı kaldığını işaret ediyor.
 sirket: BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş.
 kod: BINBN
 donem: 2026 3. çeyrek
@@ -18,21 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %45,6 artması, brüt kârın %63,9 düşmesiyle birlikte brüt kâr marjının %5,1 seviyesine gerilemesi, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor; bu durum net kâr marjının -%59,7'ye ve özkaynak kârlılığının -%7,4'e düşmesine paralel olarak gerçekleşti. Aktif toplamının %3,7 artması ve net borcun -0,16 milyar TL'ye (negatif) iyileşmesi, cari oranın 3,75 (sektör medyanı 1,87) ve net borç/özkaynak oranının -0,09 (sektör medyanı 0,00) olmasıyla likidite ve borç yapılandırmasının güçlendiğini, fakat faaliyet nakit akışının -%83,3 düşmesi ve yatırım harcamasının -%23,5 azalmasıyla işletme sermayesinin sıkıştığını ortaya koyuyor. Faaliyet kârı ve FAVÖK'ün aynı seviyede kalması, gelir artışının kârlılık üzerindeki olumlu etkisinin maliyet baskısı ve nakit akışı daralması nedeniyle sınırlı kaldığını işaret ediyor.
+Faaliyet kârı ve FAVÖK'ün aynı seviyede kalması, gelir artışının kârlılık üzerindeki olumlu etkisinin maliyet baskısı ve nakit akışı daralması nedeniyle sınırlı kaldığını işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %45,6 |
-| Brüt kâr | -%63,9 |
+| Hasılat | %12,2 |
+| Brüt kâr | -%73,8 |
 | Özkaynak | -%7,1 |
 | Aktif toplamı | %3,7 |
 | Ticari alacaklar | %159,1 |
 | Stoklar | -%20,5 |
-| Faaliyet nakit akışı | -%83,3 |
-| Yatırım harcaması | -%23,5 |
-| Serbest nakit akışı | -%89,8 |
+| Faaliyet nakit akışı | -%86,2 |
+| Yatırım harcaması | -%40,3 |
+| Serbest nakit akışı | -%91,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -42,8 +42,8 @@ Hasılatın %45,6 artması, brüt kârın %63,9 düşmesiyle birlikte brüt kâr
 | --- | ---: |
 | Hasılat | 0,23 milyar TL |
 | Brüt kâr | 0,01 milyar TL |
-| Faaliyet kârı | -0,10 milyar TL |
-| FAVÖK | -0,03 milyar TL |
+| Faaliyet kârı | -0,12 milyar TL |
+| FAVÖK | -0,05 milyar TL |
 | Net kâr | -0,14 milyar TL |
 | Özkaynak | 1,85 milyar TL |
 | Aktif toplamı | 2,41 milyar TL |
@@ -59,9 +59,9 @@ Hasılatın %45,6 artması, brüt kârın %63,9 düşmesiyle birlikte brüt kâr
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,23 | 0,19 | 0,09 | 0,10 |
-| Brüt kâr | 0,01 | 0,08 | -0,01 | -0,06 |
-| Faaliyet kârı | -0,10 | -0,08 | -0,12 | -0,18 |
-| FAVÖK | -0,03 | -0,01 | -0,05 | -0,11 |
+| Brüt kâr | 0,01 | 0,06 | -0,01 | -0,06 |
+| Faaliyet kârı | -0,12 | -0,10 | -0,12 | -0,18 |
+| FAVÖK | -0,05 | -0,01 | -0,06 | -0,12 |
 | Net kâr | -0,14 | -0,06 | -0,32 | -0,22 |
 | Özkaynak | 1,85 | 1,89 | 1,78 | 1,88 |
 | Aktif toplamı | 2,41 | 2,21 | 2,11 | 2,16 |
@@ -77,15 +77,15 @@ Hasılatın %45,6 artması, brüt kârın %63,9 düşmesiyle birlikte brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 6 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %5,1 | %11,2 |
-| Net kâr marjı | -%59,7 | %4,2 |
-| Özkaynak kârlılığı | -%7,4 | %2,1 |
-| Cari oran | 3,75 | 1,87 |
-| Net borç / özkaynak | -0,09 | 0,00 |
+| Brüt kâr marjı | %4,8 | %20,6 |
+| Net kâr marjı | -%59,7 | %0,5 |
+| Özkaynak kârlılığı | -%7,4 | %1,6 |
+| Cari oran | 3,75 | 1,29 |
+| Net borç / özkaynak | -0,09 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -93,14 +93,13 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 6 şirketin *
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %45,6 arttı.
+- Hasılat reel olarak %12,2 arttı.
 - Cari oran 3,75; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%9,2 geriledi.
-- Brüt marj 15,5 puan daraldı (%20,6 → %5,1).
-- Özkaynak kârlılığı -%7,4; sektör medyanı %2,1.
+- Brüt marj 15,8 puan daraldı (%20,6 → %4,8).
+- Özkaynak kârlılığı -%7,4; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

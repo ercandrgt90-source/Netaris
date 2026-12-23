@@ -1,7 +1,7 @@
 ---
 slug: dapgm-2026-3-ceyrek
 baslik: DAP GAYRİMENKUL GELİŞTİRME A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriledi; bu düşüş brüt kâr marjının %84,6 seviyesinde kalmasına rağmen net kârın –%37,6'ya sürüklenmesinde ve özkaynak kârlılığının –%1,7'ye düşmesinde etkili oldu.…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriledi; bu düşüş brüt kâr marjının %84,6 seviyesinde kalmasına rağmen net kârın –%37,6'ya sürüklenmesinde ve özkaynak kârlılığının –%1,7'ye düşmesinde etkili oldu.
 sirket: DAP GAYRİMENKUL GELİŞTİRME A.Ş.
 kod: DAPGM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriledi; bu düşüş brüt kâr marjının %84,6 seviyesinde kalmasına rağmen net kârın –%37,6'ya sürüklenmesinde ve özkaynak kârlılığının –%1,7'ye düşmesinde etkili oldu. Özkaynak ve aktif toplamı %30,5 ve %25,0 artarken net borç %84,0 yükseldi; bu durum özkaynak/kaynak oranının %0,11'e (sektör medyanı %0,04) çıkmasına ve cari oranın 2,54 (sektör medyanı 4,97) seviyesinde gerilemesine yol açtı. Faaliyet nakit akışı –0,79 milyar TL'ye (önceki dönem +0,54 milyar TL) dönüşürken yatırım harcaması sıfır kaldı, bu da negatif nakit akışı ile artan borç arasındaki ilişkiyi pekiştirdi.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriledi; bu düşüş brüt kâr marjının %84,6 seviyesinde kalmasına rağmen net kârın –%37,6'ya sürüklenmesinde ve özkaynak kârlılığının –%1,7'ye düşmesinde etkili oldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,7 +33,7 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriled
 | Ticari alacaklar | -%6,1 |
 | Stoklar | %26,2 |
 | Net borç | %84,0 |
-| Yatırım harcaması | -%82,9 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%7,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -80,15 +80,15 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü %65-%69 arasında geriled
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %84,6 | %65,1 |
-| Net kâr marjı | -%37,6 | %22,3 |
-| Özkaynak kârlılığı | -%1,7 | %0,7 |
-| Cari oran | 2,54 | 4,97 |
-| Net borç / özkaynak | 0,11 | 0,04 |
+| Brüt kâr marjı | %84,6 | %54,1 |
+| Net kâr marjı | -%37,6 | %15,5 |
+| Özkaynak kârlılığı | -%1,7 | %0,4 |
+| Cari oran | 2,54 | 3,00 |
+| Net borç / özkaynak | 0,11 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

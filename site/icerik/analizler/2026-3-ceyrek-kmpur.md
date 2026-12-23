@@ -78,15 +78,15 @@ Hasılatın %41,1 artması brüt kârı %10,6 yükseltirken, faaliyet kârı ve 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,0 | %16,1 |
+| Brüt kâr marjı | %14,0 | %18,4 |
 | Net kâr marjı | -%2,2 | %1,3 |
 | Özkaynak kârlılığı | -%2,7 | %0,5 |
 | Cari oran | 1,17 | 1,48 |
-| Net borç / özkaynak | 1,51 | 0,16 |
+| Net borç / özkaynak | 1,51 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

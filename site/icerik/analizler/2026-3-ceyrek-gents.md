@@ -1,7 +1,7 @@
 ---
 slug: gents-2026-3-ceyrek
 baslik: GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,1 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü büyük düşüşler kaydetti; bu, satışların artmasına rağmen maliyet ve giderlerin daha hızlı yükselmesinden kaynaklandığını gösteriyor.…
+ozet: Özkaynak ve aktif toplamı %27,3 ve %17,5 oranında yükselirken net borç negatif kalmaya devam etmiş, bu da şirketin özkaynak bazlı finansmanının güçlendiğini ve likidite durumunun (cari oran 2,14) sektör medyanının üzerindeki seviyede olduğunu ortaya koyuyor.…
 sirket: GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş.
 kod: GENTS
 donem: 2026 3. çeyrek
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,1 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net kâr tümü büyük düşüşler kaydetti; bu, satışların artmasına rağmen maliyet ve giderlerin daha hızlı yükselmesinden kaynaklandığını gösteriyor. Özkaynak ve aktif toplamı %27,3 ve %17,5 oranında yükselirken net borç negatif kalmaya devam etmiş, bu da şirketin özkaynak bazlı finansmanının güçlendiğini ve likidite durumunun (cari oran 2,14) sektör medyanının üzerindeki seviyede olduğunu ortaya koyuyor. Brüt kâr marjı sektör medyanıyla eşleşirken net kâr marjı ve özkaynak kârlılığı negatif değerlerde kalmış; bu, kârlılık kalemlerinin (faaliyet kârı, net kâr) düşüşünün brüt kâr marjını koruyamamasına yol açtığını gösteriyor.
+Özkaynak ve aktif toplamı %27,3 ve %17,5 oranında yükselirken net borç negatif kalmaya devam etmiş, bu da şirketin özkaynak bazlı finansmanının güçlendiğini ve likidite durumunun (cari oran 2,14) sektör medyanının üzerindeki seviyede olduğunu ortaya koyuyor. Brüt kâr marjı sektör medyanıyla eşleşirken net kâr marjı ve özkaynak kârlılığı negatif değerlerde kalmış; bu, kârlılık kalemlerinin (faaliyet kârı, net kâr) düşüşünün brüt kâr marjını koruyamamasına yol açtığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %8,1 |
-| Brüt kâr | -%58,7 |
-| Faaliyet kârı | -%97,1 |
-| FAVÖK | -%80,5 |
+| Hasılat | -%16,6 |
+| Brüt kâr | -%68,1 |
+| Faaliyet kârı | -%97,0 |
+| FAVÖK | -%84,2 |
 | Özkaynak | %27,3 |
 | Aktif toplamı | %17,5 |
 | Ticari alacaklar | %17,8 |
-| Stoklar | %0,3 |
-| Faaliyet nakit akışı | -%80,4 |
-| Yatırım harcaması | %77,5 |
+| Stoklar | %2,2 |
+| Faaliyet nakit akışı | -%84,8 |
+| Yatırım harcaması | %39,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,12 +44,12 @@ Hasılatın %8,1 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net
 | Hasılat | 1,33 milyar TL |
 | Brüt kâr | 0,20 milyar TL |
 | Faaliyet kârı | 0,01 milyar TL |
-| FAVÖK | 0,07 milyar TL |
+| FAVÖK | 0,08 milyar TL |
 | Net kâr | -0,42 milyar TL |
 | Özkaynak | 4,11 milyar TL |
 | Aktif toplamı | 6,02 milyar TL |
 | Ticari alacaklar | 0,78 milyar TL |
-| Stoklar | 1,49 milyar TL |
+| Stoklar | 1,52 milyar TL |
 | Net borç | -0,19 milyar TL |
 | Faaliyet nakit akışı | 0,04 milyar TL |
 | Yatırım harcaması | 0,10 milyar TL |
@@ -61,13 +61,13 @@ Hasılatın %8,1 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,33 | 1,47 | 1,31 | 1,62 |
 | Brüt kâr | 0,20 | 0,34 | 0,26 | 0,33 |
-| Faaliyet kârı | 0,01 | 0,09 | 0,08 | 0,09 |
-| FAVÖK | 0,07 | 0,15 | 0,13 | 0,14 |
+| Faaliyet kârı | 0,01 | 0,11 | 0,08 | 0,09 |
+| FAVÖK | 0,08 | 0,17 | 0,13 | 0,14 |
 | Net kâr | -0,42 | -0,09 | 0,30 | 0,19 |
 | Özkaynak | 4,11 | 4,30 | 4,22 | 3,57 |
 | Aktif toplamı | 6,02 | 6,45 | 6,32 | 5,47 |
 | Ticari alacaklar | 0,78 | 0,79 | 0,77 | 0,86 |
-| Stoklar | 1,49 | 1,61 | 1,59 | 1,40 |
+| Stoklar | 1,52 | 1,61 | 1,59 | 1,40 |
 | Net borç | -0,19 | -0,18 | -0,32 | -0,30 |
 | Faaliyet nakit akışı | 0,04 | -0,03 | -0,03 | 0,14 |
 | Yatırım harcaması | 0,10 | 0,02 | 0,04 | 0,10 |
@@ -77,27 +77,24 @@ Hasılatın %8,1 artmasıyla birlikte brüt kâr, faaliyet kârı, FAVÖK ve net
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,0 | %16,2 |
-| Net kâr marjı | -%31,9 | -%1,9 |
+| Brüt kâr marjı | %15,0 | %16,9 |
+| Net kâr marjı | -%31,9 | -%2,1 |
 | Özkaynak kârlılığı | -%10,3 | -%0,4 |
-| Cari oran | 2,14 | 1,35 |
+| Cari oran | 2,14 | 1,32 |
 | Net borç / özkaynak | -0,05 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %8,1 arttı.
-
 **Dikkat gerektirenler**
 
-- Brüt marj 24,3 puan daraldı (%39,3 → %15,0).
+- Hasılat reel olarak -%16,6 geriledi.
+- Brüt marj 24,3 puan daraldı (%39,4 → %15,0).
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

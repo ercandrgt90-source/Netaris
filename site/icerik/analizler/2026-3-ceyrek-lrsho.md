@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt kârdaki düşüş ise faaliyet kârının %65,9 ve FAVÖK'ün %24,0 gerilemesinde zincirleme etki yaratmış. Aktif toplamının %28,7 artışı ve net borcun %92,1 yükselmesi, cari oranın 2,04 ve net borç/özkaynak oranının 0,07 olmasıyla birlikte likidite pozisyonunun sektör medyanının (1,37) üzerinde kalmasını sağlamış.
+Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt kârdaki düşüş ise faaliyet kârının %65,9 ve FAVÖK'ün %24,0 gerilemesinde zincirleme etki yaratmış. Aktif toplamının %28,7 artışı ve net borcun %93,9 yükselmesi, cari oranın 2,04 ve net borç/özkaynak oranının 0,07 olmasıyla birlikte likidite pozisyonunun sektör medyanının (1,37) üzerinde kalmasını sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,7 +32,7 @@ Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt k
 | Aktif toplamı | %28,7 |
 | Ticari alacaklar | %12,9 |
 | Stoklar | %43,4 |
-| Net borç | %92,1 |
+| Net borç | %93,9 |
 | Faaliyet nakit akışı | -%64,2 |
 | Yatırım harcaması | -%34,2 |
 | Finansman gideri | %209,4 |
@@ -52,7 +52,7 @@ Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt k
 | Aktif toplamı | 40,79 milyar TL |
 | Ticari alacaklar | 1,02 milyar TL |
 | Stoklar | 8,27 milyar TL |
-| Net borç | 2,10 milyar TL |
+| Net borç | 2,12 milyar TL |
 | Faaliyet nakit akışı | 0,22 milyar TL |
 | Yatırım harcaması | 0,32 milyar TL |
 | Serbest nakit akışı | -0,11 milyar TL |
@@ -71,7 +71,7 @@ Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt k
 | Aktif toplamı | 40,79 | 38,53 | 36,66 | 33,41 |
 | Ticari alacaklar | 1,02 | 1,41 | 1,17 | 1,26 |
 | Stoklar | 8,27 | 7,77 | 7,41 | 6,86 |
-| Net borç | 2,10 | 1,54 | 1,22 | 0,76 |
+| Net borç | 2,12 | 1,54 | 1,22 | 0,76 |
 | Faaliyet nakit akışı | 0,22 | 0,16 | 0,01 | -0,67 |
 | Yatırım harcaması | 0,32 | 0,27 | 0,16 | 0,32 |
 | Serbest nakit akışı | -0,11 | -0,11 | -0,16 | -0,99 |
@@ -81,15 +81,15 @@ Hasılatın %2,7 düşmesi brüt kârın %25,1 azalmasına yol açmış; brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 83 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %24,0 | %22,7 |
-| Net kâr marjı | -%16,1 | -%1,1 |
-| Özkaynak kârlılığı | -%0,9 | -%0,3 |
+| Brüt kâr marjı | %24,0 | %22,4 |
+| Net kâr marjı | -%16,1 | -%0,4 |
+| Özkaynak kârlılığı | -%0,9 | -%0,1 |
 | Cari oran | 2,04 | 1,37 |
-| Net borç / özkaynak | 0,07 | 0,16 |
+| Net borç / özkaynak | 0,07 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

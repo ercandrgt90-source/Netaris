@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif artışı %1,0 gerçekleşirken brüt kâr %48,7 düşmüş; bu düşüş brüt kâr marjının %6,2'ye gerilemesine ve net kârın -%22,4'e inerek faaliyet ve FAVÖK kârlarının da negatifleşmesine yol açtı. Özkaynakların %26,1 artması ve aktif toplamının %69,9 yükselmesi net borcun %167,3 artmasıyla birlikte net borç/özkaynak oranının 0,98'e (sektör medyanı 0,19) çıkmasına, cari oranın ise 1,10 (sektör medyanı 1,35) seviyesinde daralmasına neden oldu. Faaliyet nakit akışının -2,79 milyar TL'ye (önceki dönem -0,76 milyar TL) ve yatırım harcamasının %52,0 azalmasına (0,05 milyar TL) gerilemesi, kârlılık ve likidite göstergelerindeki negatif hareketlerle paralel bir seyir izledi.
+Hasılatın hafif artışı %1,0 gerçekleşirken brüt kâr %48,7 düşmüş; bu düşüş brüt kâr marjının %6,2'ye gerilemesine ve net kârın -%22,4'e inerek faaliyet ve FAVÖK kârlarının da negatifleşmesine yol açtı. Özkaynakların %26,1 artması ve aktif toplamının %69,9 yükselmesi net borcun %167,3 artmasıyla birlikte net borç/özkaynak oranının 0,98'e (sektör medyanı 0,19) çıkmasına, cari oranın ise 1,10 (sektör medyanı 1,32) seviyesinde daralmasına neden oldu. Faaliyet nakit akışının -2,79 milyar TL'ye (önceki dönem -0,76 milyar TL) ve yatırım harcamasının %52,0 azalmasına (0,05 milyar TL) gerilemesi, kârlılık ve likidite göstergelerindeki negatif hareketlerle paralel bir seyir izledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -78,14 +78,14 @@ Hasılatın hafif artışı %1,0 gerçekleşirken brüt kâr %48,7 düşmüş; b
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %6,2 | %16,2 |
-| Net kâr marjı | -%22,4 | -%1,9 |
+| Brüt kâr marjı | %6,2 | %16,9 |
+| Net kâr marjı | -%22,4 | -%2,1 |
 | Özkaynak kârlılığı | -%9,7 | -%0,4 |
-| Cari oran | 1,10 | 1,35 |
+| Cari oran | 1,10 | 1,32 |
 | Net borç / özkaynak | 0,98 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

@@ -1,7 +1,7 @@
 ---
 slug: sumas-2026-2-ceyrek
 baslik: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,46) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini…
+ozet: Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,52) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini…
 sirket: SUMAŞ SUNİ TAHTA VE MOBİLYA SANAYİİ A.Ş.
 kod: SUMAS
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,46) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini gösterir. Faaliyet nakit akışı düşmüş (0,01 bn TL) ve yatırım harcaması artmış (0,03 bn TL) olması, artan varlık ve özkaynak büyümesinin nakit akışıyla tam olarak desteklenmediğini ortaya koyar.
+Özkaynak ve aktif toplamı artış gösterirken net borç negatif kalmaya devam etmiş, bu durum cari oranı 2,98 ile sektör medyanının (1,52) çok üzerindeyken net borç/özkaynak oranının -0,31 olmasıyla likidite ve finansal yapıdaki iyileşmenin kârlılık üzerindeki olumsuz etkileri dengeleyemediğini gösterir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -26,12 +26,13 @@ sayimlar:
 | --- | ---: |
 | Hasılat | %69,7 |
 | Brüt kâr | %59,7 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %18,3 |
 | Aktif toplamı | %15,4 |
-| Ticari alacaklar | %379,5 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | -%13,0 |
-| Faaliyet nakit akışı | -%88,9 |
-| Yatırım harcaması | %105,6 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -75,15 +76,15 @@ sayimlar:
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 4 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %15,0 | %15,1 |
-| Net kâr marjı | -%18,1 | %1,0 |
-| Özkaynak kârlılığı | -%10,3 | %0,8 |
-| Cari oran | 2,98 | 1,46 |
-| Net borç / özkaynak | -0,31 | 0,11 |
+| Brüt kâr marjı | %15,0 | %15,0 |
+| Net kâr marjı | -%18,1 | %3,6 |
+| Özkaynak kârlılığı | -%10,3 | %1,7 |
+| Cari oran | 2,98 | 1,52 |
+| Net borç / özkaynak | -0,31 | 0,06 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,6 +97,7 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 4 şirke
 
 **Dikkat gerektirenler**
 
+- Özkaynak kârlılığı -%10,3; sektör medyanı %1,7.
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

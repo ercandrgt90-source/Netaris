@@ -1,7 +1,7 @@
 ---
 slug: mekag-2026-3-ceyrek
 baslik: MEKA GLOBAL MAKİNE İMALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %16,1'in üzerinde kalmasını mümkün kıldı.…
+ozet: Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %18,4'in üzerinde kalmasını mümkün kıldı.
 sirket: MEKA GLOBAL MAKİNE İMALAT SANAYİ VE TİCARET A.Ş.
 kod: MEKAG
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %16,1'in üzerinde kalmasını mümkün kıldı. Faaliyet kârı ve net kâr negatif kalmaya devam ederken, FAVÖK'ün sıfırın üzerine çıkması, faaliyet giderlerinin (özellikle faaliyet nakit akışı –%0,04) önceki dönemdeki pozitif akıştan (%0,22) gerilemesiyle birlikte kâr öncesi likiditenin iyileştiğini gösteriyor. Özkaynak ve aktif toplamındaki %22,6-%22,2 artış, özkaynak kârlılığının negatif (%-1,7) olmasına rağmen cari oranın 1,77 (sektör medyanı 1,48) ve net borç/özkaynakın -0,11 (sektör medyanı 0,16) olmasıyla bilanço likiditesinin güçlendiğini ortaya koyuyor.
+Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağladı; bu artış brüt kâr marjının %21,0 seviyesinde sektör medyanı %18,4'in üzerinde kalmasını mümkün kıldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,6 +26,7 @@ Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağ
 | --- | ---: |
 | Hasılat | %26,1 |
 | Brüt kâr | %25,3 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %22,6 |
 | Aktif toplamı | %22,2 |
 | Ticari alacaklar | %77,9 |
@@ -74,15 +75,15 @@ Hasılat ve brüt kâr aynı oranda yükselerek %26,1 ve %25,3 reel artış sağ
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %21,0 | %16,1 |
+| Brüt kâr marjı | %21,0 | %18,4 |
 | Net kâr marjı | -%3,9 | %1,3 |
 | Özkaynak kârlılığı | -%1,7 | %0,5 |
 | Cari oran | 1,77 | 1,48 |
-| Net borç / özkaynak | -0,11 | 0,16 |
+| Net borç / özkaynak | -0,11 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

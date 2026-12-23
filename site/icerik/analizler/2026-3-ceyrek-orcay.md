@@ -1,7 +1,7 @@
 ---
 slug: orcay-2026-3-ceyrek
 baslik: ORÇAY ORTAKÖY ÇAY SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjının %13,7 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %202,3 ve %237,9 artmasına yol açtı.…
+ozet: Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjının %13,7 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %202,3 ve %237,9 artmasına yol açtı.
 sirket: ORÇAY ORTAKÖY ÇAY SANAYİ VE TİCARET A.Ş.
 kod: ORCAY
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjının %13,7 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %202,3 ve %237,9 artmasına yol açtı. Özkaynakların %97,2 artması aktif toplamının %208,2 yükselmesiyle paralel seyrederken, net borçtaki %191,7 artış net borç/özkaynak oranını sektör medyanının çok altında kalan 0,13'ten 1,60'a çıkardı. Net kârın negatiften sıfıra dönmesi, net kâr marjının %0,2'den %0,3'e yükselmesiyle birlikte, cari oranın 0,89'da kalması ve brüt kâr marjının sektör medyanının altında kalması, kârlılık artışının likidite ve borç yapısına tam yansımadığını gösteriyor.
+Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjının %13,7 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış, faaliyet kârı ve FAVÖK'ün sırasıyla %202,3 ve %237,9 artmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,12 +28,13 @@ Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjın�
 | Brüt kâr | %154,6 |
 | Faaliyet kârı | %202,3 |
 | FAVÖK | %237,9 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %97,2 |
 | Aktif toplamı | %208,2 |
 | Ticari alacaklar | %60,7 |
 | Stoklar | %155,4 |
 | Net borç | %191,7 |
-| Yatırım harcaması | %2217,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %99,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -80,15 +81,15 @@ Hasılatın %241,3 artması brüt kârı %154,6 yükselterek brüt kâr marjın�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 52 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %13,7 | %19,6 |
-| Net kâr marjı | %0,3 | %0,2 |
+| Brüt kâr marjı | %13,7 | %19,5 |
+| Net kâr marjı | %0,3 | %0,1 |
 | Özkaynak kârlılığı | %0,2 | %0,1 |
-| Cari oran | 0,89 | 1,60 |
-| Net borç / özkaynak | 1,60 | 0,13 |
+| Cari oran | 0,89 | 1,57 |
+| Net borç / özkaynak | 1,60 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

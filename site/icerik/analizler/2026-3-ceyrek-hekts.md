@@ -75,15 +75,15 @@ Faaliyet nakit akışı –0,33 milyar TL'ye gerilerken yatırım harcaması %35
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%9,4 | %16,1 |
+| Brüt kâr marjı | -%9,4 | %18,4 |
 | Net kâr marjı | -%106,6 | %1,3 |
 | Özkaynak kârlılığı | -%5,7 | %0,5 |
 | Cari oran | 0,57 | 1,48 |
-| Net borç / özkaynak | 0,62 | 0,16 |
+| Net borç / özkaynak | 0,62 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

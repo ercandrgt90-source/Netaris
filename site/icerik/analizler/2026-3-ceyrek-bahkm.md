@@ -1,7 +1,7 @@
 ---
 slug: bahkm-2026-3-ceyrek
 baslik: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,16) olmasını desteklemiş.…
+ozet: Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,14) olmasını desteklemiş.…
 sirket: BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.
 kod: BAHKM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,16) olmasını desteklemiş. Faaliyet nakit akışı pozitif 0,10 milyar TL'ye (önceki –0,11 milyar TL) dönmüş, ancak yatırım harcamasının %809,3 artması (0,21 milyar TL) bu nakit akışının sınırlı kalmasına yol açmış.
+Özkaynak ve aktif toplamı sırasıyla %8,3 ve %15,1 artarken net borç –%0,04'e yükselmiş, bu durum cari oranın 4,98'e (sektör medyanı 1,48) çıkmasını ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,14) olmasını desteklemiş. Faaliyet nakit akışı pozitif 0,10 milyar TL'ye (önceki –0,11 milyar TL) dönmüş, ancak yatırım harcamasının %809,3 artması (0,21 milyar TL) bu nakit akışının sınırlı kalmasına yol açmış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,7 +33,7 @@ sayimlar:
 | Ticari alacaklar | %40,5 |
 | Stoklar | -%50,0 |
 | Yatırım harcaması | %809,3 |
-| Finansman gideri | %154,1 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -79,15 +79,15 @@ sayimlar:
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %19,7 | %16,1 |
+| Brüt kâr marjı | %19,7 | %18,4 |
 | Net kâr marjı | -%8,3 | %1,3 |
 | Özkaynak kârlılığı | -%1,1 | %0,5 |
 | Cari oran | 4,98 | 1,48 |
-| Net borç / özkaynak | -0,03 | 0,16 |
+| Net borç / özkaynak | -0,03 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,7 +1,7 @@
 ---
 slug: derhl-2026-3-ceyrek
 baslik: DERLÜKS YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr marjının %14,9'dan %16,7 sektör medyanının altında kalmasına yol açmış. Faaliyet kârı ve FAVÖK'teki %71,0 ve %47,2 düşüşler, net kârın sıfıra inmesiyle birlikte faaliyet nakit akışının -0,97 milyar TL'ye gerilemesine bağlanabilir.…
+ozet: Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr marjının %14,9'dan %16,9 sektör medyanının altında kalmasına yol açmış.
 sirket: DERLÜKS YATIRIM HOLDİNG A.Ş.
 kod: DERHL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr marjının %14,9'dan %16,7 sektör medyanının altında kalmasına yol açmış. Faaliyet kârı ve FAVÖK'teki %71,0 ve %47,2 düşüşler, net kârın sıfıra inmesiyle birlikte faaliyet nakit akışının -0,97 milyar TL'ye gerilemesine bağlanabilir. Özkaynak %90,8 artarak 4,42 milyar TL'ye ulaşmış, bu da cari oranı 1,78 (sektör medyanı 1,35) yükseltirken net borç/özkaynak oranının 0,40 (sektör medyanı 0,22) yükselmesine neden olmuştur.
+Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr marjının %14,9'dan %16,9 sektör medyanının altında kalmasına yol açmış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,12 +28,13 @@ Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr
 | Brüt kâr | -%35,6 |
 | Faaliyet kârı | -%71,0 |
 | FAVÖK | -%47,2 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %90,8 |
 | Aktif toplamı | %69,3 |
 | Ticari alacaklar | %28,4 |
 | Stoklar | %105,2 |
 | Net borç | -%3,8 |
-| Yatırım harcaması | -%98,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -78,15 +79,15 @@ Hasılat %16,4 arttığı halde brüt kâr %35,6 düşmüş; bu durum brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,9 | %16,7 |
-| Net kâr marjı | -%0,1 | -%1,9 |
+| Brüt kâr marjı | %14,9 | %16,9 |
+| Net kâr marjı | -%0,1 | -%2,1 |
 | Özkaynak kârlılığı | -%0,0 | -%0,4 |
-| Cari oran | 1,78 | 1,35 |
-| Net borç / özkaynak | 0,40 | 0,22 |
+| Cari oran | 1,78 | 1,32 |
+| Net borç / özkaynak | 0,40 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

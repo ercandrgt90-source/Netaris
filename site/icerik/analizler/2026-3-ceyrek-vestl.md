@@ -1,7 +1,7 @@
 ---
 slug: vestl-2026-3-ceyrek
 baslik: VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, brüt kâr marjının %21,8 seviyesinde kalması sektörel medyanın %14,4'ünden daha yüksek bir kârlılık oranı sağladı; ancak satışların gerilemesi net kâr marjını –%26,3'e sürükleyerek sektör ortalamasının %1,6'sının çok altında bir…
+ozet: Net borcun %56,7 artması ve net borç/özkaynak oranının 4,81'e yükselmesi, cari oranın 0,39'a gerilemesiyle birlikte şirketin kısa vadeli ödeme gücünün sektörel medyanın 1,32'inden çok daha düşük bir seviyeye indi.
 sirket: VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.
 kod: VESTL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, brüt kâr marjının %21,8 seviyesinde kalması sektörel medyanın %14,4'ünden daha yüksek bir kârlılık oranı sağladı; ancak satışların gerilemesi net kâr marjını –%26,3'e sürükleyerek sektör ortalamasının %1,6'sının çok altında bir zarar oluşturdu. Faaliyet kârının –4,74 milyar TL'ye derinleşmesi ve FAVÖK'ün –%203,1 değişimle negatifleşmesi, faaliyet nakit akışının –19,30 milyar TL'ye düşmesiyle paralel bir likidite sıkışması yarattı; bu durum özkaynakların %42,4 azalması ve özkaynak kârlılığının –%24,7'ye gerilemesiyle birleşti. Net borcun %56,7 artması ve net borç/özkaynak oranının 4,81'e yükselmesi, cari oranın 0,39'a gerilemesiyle birlikte şirketin kısa vadeli ödeme gücünün sektörel medyanın 1,38'inden çok daha düşük bir seviyeye indi.
+Net borcun %56,7 artması ve net borç/özkaynak oranının 4,81'e yükselmesi, cari oranın 0,39'a gerilemesiyle birlikte şirketin kısa vadeli ödeme gücünün sektörel medyanın 1,32'inden çok daha düşük bir seviyeye indi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -60,7 +60,7 @@ Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, br�
 | Hasılat | 24,91 | 27,02 | 22,50 | 30,64 |
 | Brüt kâr | 5,43 | 3,72 | 2,93 | 3,80 |
 | Faaliyet kârı | -4,74 | -10,02 | -3,55 | -2,62 |
-| FAVÖK | -1,14 | -6,42 | 0,05 | 0,98 |
+| FAVÖK | -1,14 | -8,07 | -1,91 | -0,91 |
 | Net kâr | -6,55 | -7,25 | -3,03 | -11,38 |
 | Özkaynak | 26,55 | 31,25 | 35,22 | 35,19 |
 | Aktif toplamı | 219,19 | 203,67 | 199,43 | 196,44 |
@@ -76,15 +76,15 @@ Hasılatın %27,9 düşmesi brüt kârın da %13,4 azalmasına yol açarken, br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %21,8 | %14,4 |
-| Net kâr marjı | -%26,3 | %1,6 |
-| Özkaynak kârlılığı | -%24,7 | %0,3 |
-| Cari oran | 0,39 | 1,38 |
-| Net borç / özkaynak | 4,81 | 0,16 |
+| Brüt kâr marjı | %21,8 | %16,9 |
+| Net kâr marjı | -%26,3 | -%2,1 |
+| Özkaynak kârlılığı | -%24,7 | -%0,4 |
+| Cari oran | 0,39 | 1,32 |
+| Net borç / özkaynak | 4,81 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -97,7 +97,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%27,9 geriledi.
-- Net kâr reel olarak -%39,1 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

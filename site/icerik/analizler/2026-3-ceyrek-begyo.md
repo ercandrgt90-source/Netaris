@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kârdeki %61,9 ve %52,0 düşüşler, faaliyet kârı ve FAVÖK'ün ise neredeyse sabit kalmasıyla birlikte net kârın -%251,6'lık negatif marjda derinleşmesi, gelir kaybının maliyet yapısını tam olarak dengeleyemediğini gösteriyor; bu durum özkaynak kârlılığının -%1,3'e gerilemesine yol açarken, özkaynakların %17,6 artması ve aktif toplamının %23,3 yükselmesi bilanço büyüklüğünün genişlediğini, fakat kârlılıkta iyileşme sağlamadığını ortaya koyuyor. Cari oranının 6,47'ye (sektör medyanı 4,97) yükselmesi ve net borç/özkaynak oranının 0,00 (sektör medyanı 0,04) olması, likidite ve finansal yapı açısından sektöre göre daha güçlü bir konumda olduğunu, ancak faaliyet nakit akışının %556,8 artmasıyla birlikte bile net kârın negatif kalmasının kârlılık eksikliğinin devam ettiğini işaret ediyor. Bu bağlamda, gelir ve brüt kârdaki düşüşlerin net kâr ve özkaynak kârlılığı üzerindeki olumsuz etkisi, bilanço büyüklüğündeki artış ve likidite iyileşmesiyle dengelenememiştir.
+Hasılat ve brüt kârdeki %61,9 ve %52,0 düşüşler, faaliyet kârı ve FAVÖK'ün ise neredeyse sabit kalmasıyla birlikte net kârın -%251,6'lık negatif marjda derinleşmesi, gelir kaybının maliyet yapısını tam olarak dengeleyemediğini gösteriyor; bu durum özkaynak kârlılığının -%1,3'e gerilemesine yol açarken, özkaynakların %17,6 artması ve aktif toplamının %23,3 yükselmesi bilanço büyüklüğünün genişlediğini, fakat kârlılıkta iyileşme sağlamadığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -32,9 +32,9 @@ Hasılat ve brüt kârdeki %61,9 ve %52,0 düşüşler, faaliyet kârı ve FAVÖ
 | Aktif toplamı | %23,3 |
 | Ticari alacaklar | -%3,4 |
 | Stoklar | -%36,0 |
-| Faaliyet nakit akışı | %556,8 |
-| Yatırım harcaması | %2650,0 |
-| Serbest nakit akışı | %503,8 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -79,15 +79,15 @@ Hasılat ve brüt kârdeki %61,9 ve %52,0 düşüşler, faaliyet kârı ve FAVÖ
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %66,0 | %65,1 |
-| Net kâr marjı | -%251,6 | %22,3 |
-| Özkaynak kârlılığı | -%1,3 | %0,7 |
-| Cari oran | 6,47 | 4,97 |
-| Net borç / özkaynak | 0,00 | 0,04 |
+| Brüt kâr marjı | %66,0 | %54,1 |
+| Net kâr marjı | -%251,6 | %15,5 |
+| Özkaynak kârlılığı | -%1,3 | %0,4 |
+| Cari oran | 6,47 | 3,00 |
+| Net borç / özkaynak | 0,00 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

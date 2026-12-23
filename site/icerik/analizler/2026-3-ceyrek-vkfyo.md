@@ -1,7 +1,7 @@
 ---
 slug: vkfyo-2026-3-ceyrek
 baslik: VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %14,4 artması, brüt kârın negatiften –%14,8'e düşmesiyle birlikte faaliyet ve FAVÖK kârlarının da –%14,8 seviyesinde negatif kalması, gelir artışının maliyet ve giderlerdeki artışa tam olarak yansımadığını gösteriyor; bu durum özkaynak kârlılığının –%35,2'ye gerilemesi ve özkaynakların…
+ozet: Aktif toplamının %21,5 azalması, özkaynakların azalmasıyla paralel seyrederek cari oranın 17,74 gibi sektör medyanının çok üzerinde olmasına ve net borç/özkaynak oranının –1,04 ile negatif değerlerde kalmasına yol açtı; bu da şirketin likidite açısından güçlü ancak özkaynak bazlı finansman…
 sirket: VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.
 kod: VKFYO
 donem: 2026 3. çeyrek
@@ -18,16 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,4 artması, brüt kârın negatiften –%14,8'e düşmesiyle birlikte faaliyet ve FAVÖK kârlarının da –%14,8 seviyesinde negatif kalması, gelir artışının maliyet ve giderlerdeki artışa tam olarak yansımadığını gösteriyor; bu durum özkaynak kârlılığının –%35,2'ye gerilemesi ve özkaynakların %24,8 azalarak 0,04 milyar TL'ye düşmesiyle de tutarlı. Aktif toplamının %21,5 azalması, özkaynakların azalmasıyla paralel seyrederek cari oranın 17,74 gibi sektör medyanının çok üzerinde olmasına ve net borç/özkaynak oranının –1,04 ile negatif değerlerde kalmasına yol açtı; bu da şirketin likidite açısından güçlü ancak özkaynak bazlı finansman yapısının zayıf olduğunu ortaya koyuyor. Faaliyet nakit akışının önceki dönemde –0,01 milyar TL'den 0,00 milyar TL'ye geçmesi, negatif kârların sürmesine rağmen nakit akışının iyileştiğini, yatırım harcamasının ise sıfır kalmasını, sermaye harcamalarının kâr kaybını dengelemek için kullanılmadığını gösteriyor.
+Aktif toplamının %21,5 azalması, özkaynakların azalmasıyla paralel seyrederek cari oranın 17,74 gibi sektör medyanının çok üzerinde olmasına ve net borç/özkaynak oranının –1,04 ile negatif değerlerde kalmasına yol açtı; bu da şirketin likidite açısından güçlü ancak özkaynak bazlı finansman yapısının zayıf olduğunu ortaya koyuyor. Faaliyet nakit akışının önceki dönemde –0,01 milyar TL'den 0,00 milyar TL'ye geçmesi, negatif kârların sürmesine rağmen nakit akışının iyileştiğini, yatırım harcamasının ise sıfır kalmasını, sermaye harcamalarının kâr kaybını dengelemek için kullanılmadığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %14,4 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%24,8 |
 | Aktif toplamı | -%21,5 |
-| Ticari alacaklar | -%99,9 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -69,14 +74,14 @@ Hasılatın %14,4 artması, brüt kârın negatiften –%14,8'e düşmesiyle bir
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | -%14,8 | %41,5 |
-| Net kâr marjı | -%25,3 | %0,3 |
-| Özkaynak kârlılığı | -%35,2 | -%2,3 |
-| Cari oran | 17,74 | 5,14 |
+| Net kâr marjı | -%25,3 | %7,1 |
+| Özkaynak kârlılığı | -%35,2 | %0,1 |
+| Cari oran | 17,74 | 2,56 |
 | Net borç / özkaynak | -1,04 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -86,10 +91,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %14,4 arttı.
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%35,2; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

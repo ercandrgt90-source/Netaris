@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat bu artışın ardından faaliyet kârı ve FAVÖK %25,3-%25,2 gerilemiş; özkaynak %37,5 artışı ve aktif toplamının %23,8 yükselmesi özkaynak/aktif büyümesinin net borcun %0,8 azalmasıyla birlikte şirketin likidite pozisyonunu %1,53 (sektör medyanı 3,00) seviyesine getirmiş; brüt kâr marjı %14,3 (sektör medyanı %54,1) ve net kâr marjı %4,9 (sektör medyanı %13,0) yükselmiş, özkaynak kârlılığı %0,4 (sektör medyanı %0,4) ise önceki döneme göre artmıştır.
+Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat bu artışın ardından faaliyet kârı ve FAVÖK %25,3-%25,2 gerilemiş; özkaynak %37,5 artışı ve aktif toplamının %23,8 yükselmesi özkaynak/aktif büyümesinin net borcun %0,8 azalmasıyla birlikte şirketin likidite pozisyonunu %1,53 (sektör medyanı 3,00) seviyesine getirmiş; brüt kâr marjı %14,3 (sektör medyanı %54,1) ve net kâr marjı %4,9 (sektör medyanı %15,5) yükselmiş, özkaynak kârlılığı %0,4 (sektör medyanı %0,4) ise önceki döneme göre artmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -83,12 +83,12 @@ Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat bu artışın ardın
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 53 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %14,3 | %54,1 |
-| Net kâr marjı | %4,9 | %13,0 |
+| Net kâr marjı | %4,9 | %15,5 |
 | Özkaynak kârlılığı | %0,4 | %0,4 |
 | Cari oran | 1,53 | 3,00 |
 | Net borç / özkaynak | 0,50 | 0,02 |

@@ -1,7 +1,7 @@
 ---
 slug: bmstl-2026-3-ceyrek
 baslik: BMS BİRLEŞİK METAL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt kâr marjının %25,0 seviyesinde kalması faaliyet kârının %35,7 düşmesine ve FAVÖK'ün %17,9 azalmasına neden oldu; aynı zamanda net kâr marjı %1,6 ile sektör medyanının üzerindeyken net kâr sadece %17,0 artabildi.…
+ozet: Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt kâr marjının %25,0 seviyesinde kalması faaliyet kârının %35,7 düşmesine ve FAVÖK'ün %10,9 azalmasına neden oldu; aynı zamanda net kâr marjı %1,6 ile sektör medyanının üzerindeyken net kâr sadece %17,0 artabildi.…
 sirket: BMS BİRLEŞİK METAL SANAYİ VE TİCARET A.Ş.
 kod: BMSTL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt kâr marjının %25,0 seviyesinde kalması faaliyet kârının %35,7 düşmesine ve FAVÖK'ün %17,9 azalmasına neden oldu; aynı zamanda net kâr marjı %1,6 ile sektör medyanının üzerindeyken net kâr sadece %17,0 artabildi. Aktif toplamındaki %23,4 artış ve faaliyet nakit akışındaki %33,0 yükseliş, cari oranı 1,26'ya getirerek likiditeyi destekledi ancak sektör medyanı 1,58'in altında kaldı.
+Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt kâr marjının %25,0 seviyesinde kalması faaliyet kârının %35,7 düşmesine ve FAVÖK'ün %10,9 azalmasına neden oldu; aynı zamanda net kâr marjı %1,6 ile sektör medyanının üzerindeyken net kâr sadece %17,0 artabildi. Aktif toplamındaki %23,4 artış ve faaliyet nakit akışındaki %33,0 yükseliş, cari oranı 1,26'ya getirerek likiditeyi destekledi ancak sektör medyanı 1,48'in altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt
 | Hasılat | %44,7 |
 | Brüt kâr | %97,4 |
 | Faaliyet kârı | -%35,7 |
-| FAVÖK | -%17,9 |
+| FAVÖK | -%10,9 |
 | Net kâr | %17,0 |
 | Özkaynak | %29,4 |
 | Aktif toplamı | %23,4 |
@@ -35,7 +35,7 @@ Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt
 | Stoklar | %69,2 |
 | Net borç | -%32,7 |
 | Faaliyet nakit akışı | %33,0 |
-| Yatırım harcaması | %35,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %32,6 |
 | Finansman gideri | -%3,8 |
 
@@ -83,15 +83,15 @@ Hasılatın %44,7 artması brüt kârın %97,4 yükselmesine yol açarken, brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,0 | %14,8 |
-| Net kâr marjı | %1,6 | %1,0 |
-| Özkaynak kârlılığı | %0,9 | %0,2 |
-| Cari oran | 1,26 | 1,58 |
-| Net borç / özkaynak | 0,24 | 0,13 |
+| Brüt kâr marjı | %25,0 | %18,4 |
+| Net kâr marjı | %1,6 | %1,3 |
+| Özkaynak kârlılığı | %0,9 | %0,5 |
+| Cari oran | 1,26 | 1,48 |
+| Net borç / özkaynak | 0,24 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

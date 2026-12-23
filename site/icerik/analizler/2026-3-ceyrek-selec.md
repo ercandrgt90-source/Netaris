@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,5 artması brüt kârın %8,2 yükselmesine paralel olarak, brüt kâr marjının %8,1 seviyesinde sabit kalması, ek gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor; bu artışların ardından faaliyet kârı %76,4 ve FAVÖK %54,3 artarak, faaliyet verimliliğinin belirgin bir iyileşme yaşandığını işaret ediyor. Net kârın negatiften pozitif %0,6 net kâr marjına geçmesi, faaliyet nakit akışının -%0,61'den +%0,50'ye dönüşü ve yatırım harcamasının %88,1 artması, şirketin likidite ve sermaye harcama politikalarında aynı dönemde olumlu bir kayma olduğunu ortaya koyuyor. Özkaynak %38,2 artarak 39,49 milyar TL'ye yükselmiş, net borç/özkaynak oranı -0,30'da kalmış ve cari oran 1,37'ye gerilemiş olması, özkaynak büyümesinin borç yapısını iyileştirdiği ancak likidite tamponunun sektör medyanının altında kaldığını gösteriyor.
+Hasılatın %9,5 artması brüt kârın %8,2 yükselmesine paralel olarak, brüt kâr marjının %8,1 seviyesinde sabit kalması, ek gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor; bu artışların ardından faaliyet kârı %76,4 ve FAVÖK %54,3 artarak, faaliyet verimliliğinin belirgin bir iyileşme yaşandığını işaret ediyor. Net kârın negatiften pozitif %0,6 net kâr marjına geçmesi, faaliyet nakit akışının -%0,61'den +%0,50'ye dönüşü ve yatırım harcamasının %88,1 artması, şirketin likidite ve sermaye harcama politikalarında aynı dönemde olumlu bir kayma olduğunu ortaya koyuyor. Özkaynak %38,2 artarak 39,49 milyar TL'ye yükselmiş, net borç/özkaynak oranı -0,30'da kalmış ve cari oran 1,37'ye gerilemiş olması, özkaynak büyümesinin borç yapısını iyileştirdiği ancak likidite tamponunun sektör medyanının altında kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -79,15 +79,15 @@ Hasılatın %9,5 artması brüt kârın %8,2 yükselmesine paralel olarak, brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 14 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %8,1 | %34,5 |
-| Net kâr marjı | %0,6 | %3,5 |
+| Brüt kâr marjı | %8,1 | %32,8 |
+| Net kâr marjı | %0,6 | %2,1 |
 | Özkaynak kârlılığı | %0,9 | %0,9 |
-| Cari oran | 1,37 | 1,90 |
-| Net borç / özkaynak | -0,30 | 0,00 |
+| Cari oran | 1,37 | 1,45 |
+| Net borç / özkaynak | -0,30 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

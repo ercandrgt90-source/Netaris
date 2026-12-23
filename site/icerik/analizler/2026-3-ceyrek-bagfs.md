@@ -1,7 +1,7 @@
 ---
 slug: bagfs-2026-3-ceyrek
 baslik: BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,1 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi.…
+ozet: Hasılat %43,5 artarken brüt kâr %79,2 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %18,4 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi.
 sirket: BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.
 kod: BAGFS
 donem: 2026 3. çeyrek
@@ -18,23 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %16,1 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi. Faaliyet nakit akışı %318,9 artış gösterse de faaliyet kârı -0,23 milyar TL ve FAVÖK -%70,2 düşüşle 0,09 milyar TL'ye geriledi.
+Hasılat %43,5 artarken brüt kâr %79,2 azaldı; bu durum brüt kâr marjının %2,0'dan sektörel %18,4 medyanının çok altında kalmasına yol açtı ve net kâr marjı da -%33,0 seviyesine geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %86,2 |
-| Brüt kâr | -%73,0 |
-| FAVÖK | -%62,6 |
+| Hasılat | %43,5 |
+| Brüt kâr | -%79,2 |
+| FAVÖK | -%61,2 |
 | Özkaynak | %28,4 |
 | Aktif toplamı | %32,6 |
 | Ticari alacaklar | %147,4 |
 | Stoklar | %29,9 |
 | Net borç | %32,1 |
-| Faaliyet nakit akışı | %318,9 |
-| Yatırım harcaması | -%36,5 |
-| Serbest nakit akışı | %399,9 |
+| Faaliyet nakit akışı | %255,7 |
+| Yatırım harcaması | -%48,6 |
+| Serbest nakit akışı | %329,2 |
+| Finansman gideri | %85,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,8 +45,8 @@ Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının
 | --- | ---: |
 | Hasılat | 1,71 milyar TL |
 | Brüt kâr | 0,03 milyar TL |
-| Faaliyet kârı | -0,23 milyar TL |
-| FAVÖK | 0,09 milyar TL |
+| Faaliyet kârı | -0,20 milyar TL |
+| FAVÖK | 0,11 milyar TL |
 | Net kâr | -0,57 milyar TL |
 | Özkaynak | 8,87 milyar TL |
 | Aktif toplamı | 16,89 milyar TL |
@@ -55,6 +56,7 @@ Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının
 | Faaliyet nakit akışı | 0,71 milyar TL |
 | Yatırım harcaması | 0,02 milyar TL |
 | Serbest nakit akışı | 0,69 milyar TL |
+| Finansman gideri | 0,24 milyar TL |
 
 ## Son dört dönem
 
@@ -62,8 +64,8 @@ Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,71 | 2,53 | 1,04 | 0,91 |
 | Brüt kâr | 0,03 | 0,69 | 0,02 | -0,06 |
-| Faaliyet kârı | -0,23 | 0,46 | -0,37 | -0,33 |
-| FAVÖK | 0,09 | 0,74 | -0,12 | -0,07 |
+| Faaliyet kârı | -0,20 | 0,47 | -0,37 | -0,33 |
+| FAVÖK | 0,11 | 0,76 | -0,12 | -0,07 |
 | Net kâr | -0,57 | 0,35 | 0,00 | 0,10 |
 | Özkaynak | 8,87 | 8,94 | 8,04 | 7,31 |
 | Aktif toplamı | 16,89 | 16,47 | 15,22 | 13,67 |
@@ -73,21 +75,21 @@ Hasılat %86,2 artarken brüt kâr %73,0 azaldı; bu durum brüt kâr marjının
 | Faaliyet nakit akışı | 0,71 | 0,62 | 0,65 | -0,26 |
 | Yatırım harcaması | 0,02 | 0,05 | 0,06 | 0,04 |
 | Serbest nakit akışı | 0,69 | 0,57 | 0,59 | -0,30 |
-| Finansman gideri | — | 0,13 | 0,10 | 0,06 |
+| Finansman gideri | 0,24 | 0,13 | 0,10 | 0,06 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %2,0 | %16,1 |
+| Brüt kâr marjı | %2,0 | %18,4 |
 | Net kâr marjı | -%33,0 | %1,3 |
 | Özkaynak kârlılığı | -%6,4 | %0,5 |
 | Cari oran | 0,46 | 1,48 |
-| Net borç / özkaynak | 0,73 | 0,16 |
+| Net borç / özkaynak | 0,73 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,7 +97,7 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirk
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %86,2 arttı.
+- Hasılat reel olarak %43,5 arttı.
 
 **Dikkat gerektirenler**
 

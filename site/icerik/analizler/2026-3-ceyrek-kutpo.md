@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte %32,4 ve %43,7 düşmüş; bu düşüş brüt kâr marjının %30,9 seviyesinde kalmasına rağmen faaliyet kârının negatif –%2,0'ye (-0,02 milyar TL) kaymasıyla sonuçlanmış, çünkü satış gelirindeki azalma maliyetleri orantısız artırmış. Özkaynak ve aktif toplamı ise sırasıyla %26,2 ve %24,9 artarak 5,44 milyar TL ve 6,63 milyar TL'ye yükselmiş; bu sermaye büyümesi net borcun –0,12 milyar TL (nakit pozisyonu) ve cari oranın 3,41 (sektör medyanı 1,32) olmasıyla desteklenmiş. Yatırım harcamasındaki %2647,3 artış (0,22 milyar TL) faaliyet nakit akışının 0,27 milyar TL'ye (önceki –0,20 milyar TL) dönüşmesine katkı sağlamış, ancak kârlılık göstergeleri (net kâr marjı –%1,7, özkaynak kârlılığı –%0,3) sektör medyanıyla aynı seviyede kalmıştır.
+Hasılat ve brüt kâr birlikte %32,4 ve %43,7 düşmüş; bu düşüş brüt kâr marjının %30,9 seviyesinde kalmasına rağmen faaliyet kârının negatif –%2,0'ye (-0,02 milyar TL) kaymasıyla sonuçlanmış, çünkü satış gelirindeki azalma maliyetleri orantısız artırmış. Özkaynak ve aktif toplamı ise sırasıyla %26,2 ve %24,9 artarak 5,44 milyar TL ve 6,63 milyar TL'ye yükselmiş; bu sermaye büyümesi net borcun –0,12 milyar TL (nakit pozisyonu) ve cari oranın 3,41 (sektör medyanı 1,32) olmasıyla desteklenmiş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -31,8 +31,8 @@ Hasılat ve brüt kâr birlikte %32,4 ve %43,7 düşmüş; bu düşüş brüt k�
 | Aktif toplamı | %24,9 |
 | Ticari alacaklar | -%18,9 |
 | Stoklar | %15,3 |
-| Yatırım harcaması | %2647,3 |
-| Finansman gideri | %34,3 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -78,15 +78,15 @@ Hasılat ve brüt kâr birlikte %32,4 ve %43,7 düşmüş; bu düşüş brüt k�
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 73 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %30,9 | %16,9 |
-| Net kâr marjı | -%1,7 | -%1,7 |
-| Özkaynak kârlılığı | -%0,3 | -%0,3 |
+| Net kâr marjı | -%1,7 | -%2,1 |
+| Özkaynak kârlılığı | -%0,3 | -%0,4 |
 | Cari oran | 3,41 | 1,32 |
-| Net borç / özkaynak | -0,02 | 0,20 |
+| Net borç / özkaynak | -0,02 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

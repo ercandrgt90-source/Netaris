@@ -1,7 +1,7 @@
 ---
 slug: ahsgy-2026-3-ceyrek
 baslik: AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda düşmüş (%56,6-%58,8) ve bu düşüş net kârda %90,6'luk bir çöküşe yol açmış; aynı zamanda faaliyet nakit akışı da %76,2 azalarak gelirlerdeki gerilemenin nakit akışına yansıdığını gösteriyor.…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda düşmüş (%66,6-%68,2) ve bu düşüş net kârda %92,8'luk bir çöküşe yol açmış; aynı zamanda faaliyet nakit akışı da %81,7 azalarak gelirlerdeki gerilemenin nakit akışına yansıdığını gösteriyor.
 sirket: AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AHSGY
 donem: 2026 3. çeyrek
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda düşmüş (%56,6-%58,8) ve bu düşüş net kârda %90,6'luk bir çöküşe yol açmış; aynı zamanda faaliyet nakit akışı da %76,2 azalarak gelirlerdeki gerilemenin nakit akışına yansıdığını gösteriyor. Brüt kâr marjı %82,3 ve net kâr marjı %70,6, sektör medyanlarının çok üzerinde kalırken, özkaynak kârlılığı %0,9 sadece %1,0'lık medyanın altında kalmıştır.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda düşmüş (%66,6-%68,2) ve bu düşüş net kârda %92,8'luk bir çöküşe yol açmış; aynı zamanda faaliyet nakit akışı da %81,7 azalarak gelirlerdeki gerilemenin nakit akışına yansıdığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%56,6 |
-| Brüt kâr | -%55,5 |
-| Faaliyet kârı | -%58,8 |
-| FAVÖK | -%58,8 |
-| Net kâr | -%90,6 |
+| Hasılat | -%66,6 |
+| Brüt kâr | -%65,7 |
+| Faaliyet kârı | -%68,2 |
+| FAVÖK | -%68,2 |
+| Net kâr | -%92,8 |
 | Özkaynak | %64,1 |
 | Aktif toplamı | %74,7 |
-| Ticari alacaklar | -%21,6 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %17,0 |
-| Faaliyet nakit akışı | -%76,2 |
+| Faaliyet nakit akışı | -%81,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -73,14 +73,14 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda düşmüş (%56,6-%
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %82,3 | %64,3 |
-| Net kâr marjı | %70,6 | %32,8 |
-| Özkaynak kârlılığı | %0,9 | %1,0 |
-| Cari oran | 47,27 | 11,08 |
+| Brüt kâr marjı | %82,3 | %54,1 |
+| Net kâr marjı | %70,6 | %15,5 |
+| Özkaynak kârlılığı | %0,9 | %0,4 |
+| Cari oran | 47,27 | 3,00 |
 | Net borç / özkaynak | -0,09 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -93,8 +93,8 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirket
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%56,6 geriledi.
-- Net kâr reel olarak -%90,6 geriledi.
+- Hasılat reel olarak -%66,6 geriledi.
+- Net kâr reel olarak -%92,8 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

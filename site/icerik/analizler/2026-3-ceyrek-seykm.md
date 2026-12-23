@@ -1,7 +1,7 @@
 ---
 slug: seykm-2026-3-ceyrek
 baslik: SEYİTLER KİMYA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %56,8 artması brüt kârın %78,7 yükselmesiyle paralel seyrederek brüt kâr marjının %38,7'ye, sektör medyanının %34,5'inin üzerinde çıkmasını sağladı; bu artış faaliyet kârının negatiften pozitif 0,01 milyar TL'ye geçmesine ve FAVÖK'ün 0,00 milyardan 0,02 milyara yükselmesine yol açtı.…
+ozet: Özkaynakların %30,7 artması aktif toplamındaki %26,2'lik büyümeyle birlikte cari oranı 9,86'ya, net borç/özkaynak oranını -0,44'e çekti; net kârın –%4,9 (sektör medyanı %2,1) ve özkaynak kârlılığının –%0,8 (sektör medyanı %0,9) olması ise kârlılık göstergelerinin satış ve kâr artışlarından bağımsız…
 sirket: SEYİTLER KİMYA SANAYİ A.Ş.
 kod: SEYKM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %56,8 artması brüt kârın %78,7 yükselmesiyle paralel seyrederek brüt kâr marjının %38,7'ye, sektör medyanının %34,5'inin üzerinde çıkmasını sağladı; bu artış faaliyet kârının negatiften pozitif 0,01 milyar TL'ye geçmesine ve FAVÖK'ün 0,00 milyardan 0,02 milyara yükselmesine yol açtı. Özkaynakların %30,7 artması aktif toplamındaki %26,2'lik büyümeyle birlikte cari oranı 9,86'ya, net borç/özkaynak oranını -0,44'e çekti; net kârın –%4,9 (sektör medyanı %3,5) ve özkaynak kârlılığının –%0,8 (sektör medyanı %0,9) olması ise kârlılık göstergelerinin satış ve kâr artışlarından bağımsız olarak gerilediğini gösteriyor. Faaliyet nakit akışının %17,8 artması yatırım harcamasındaki %33,7 düşüşle dengelenerek likidite pozisyonunun güçlenmesine katkıda bulundu.
+Özkaynakların %30,7 artması aktif toplamındaki %26,2'lik büyümeyle birlikte cari oranı 9,86'ya, net borç/özkaynak oranını -0,44'e çekti; net kârın –%4,9 (sektör medyanı %2,1) ve özkaynak kârlılığının –%0,8 (sektör medyanı %0,9) olması ise kârlılık göstergelerinin satış ve kâr artışlarından bağımsız olarak gerilediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,12 +26,15 @@ Hasılatın %56,8 artması brüt kârın %78,7 yükselmesiyle paralel seyrederek
 | --- | ---: |
 | Hasılat | %56,8 |
 | Brüt kâr | %78,7 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %30,7 |
 | Aktif toplamı | %26,2 |
 | Ticari alacaklar | %136,7 |
 | Stoklar | %19,1 |
 | Faaliyet nakit akışı | %17,8 |
-| Yatırım harcaması | -%33,7 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %22,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -77,15 +80,15 @@ Hasılatın %56,8 artması brüt kârın %78,7 yükselmesiyle paralel seyrederek
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 14 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %38,7 | %34,5 |
-| Net kâr marjı | -%4,9 | %3,5 |
+| Brüt kâr marjı | %38,7 | %32,8 |
+| Net kâr marjı | -%4,9 | %2,1 |
 | Özkaynak kârlılığı | -%0,8 | %0,9 |
-| Cari oran | 9,86 | 1,90 |
-| Net borç / özkaynak | -0,44 | 0,00 |
+| Cari oran | 9,86 | 1,45 |
+| Net borç / özkaynak | -0,44 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

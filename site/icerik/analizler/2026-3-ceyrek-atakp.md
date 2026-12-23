@@ -1,7 +1,7 @@
 ---
 slug: atakp-2026-3-ceyrek
 baslik: ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr marjının %9,4 seviyesinde kalması, satış hacmindeki artışın maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum faaliyet kârının %43,7 ve FAVÖK'ün %24,0 düşmesine, ancak net kârın %66,3 artarak %3,9 net kâr marjına…
+ozet: Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr marjının %9,4 seviyesinde kalması, satış hacmindeki artışın maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum faaliyet kârının %43,7 ve FAVÖK'ün %26,6 düşmesine, ancak net kârın %66,3 artarak %3,9 net kâr marjına…
 sirket: ATAKEY PATATES GIDA SANAYİ VE TİCARET A.Ş.
 kod: ATAKP
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr marjının %9,4 seviyesinde kalması, satış hacmindeki artışın maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum faaliyet kârının %43,7 ve FAVÖK'ün %24,0 düşmesine, ancak net kârın %66,3 artarak %3,9 net kâr marjına ulaşmasına yol açtı. Özkaynakların %28,7 artması ve aktif toplamının %27,4 yükselmesi, cari oranın 3,85'e (sektör medyanı 1,32) ve net borç/özkaynak oranının -0,05'e (sektör medyanı 0,17) gerilemesiyle likidite ve finansal yapıdaki güçlenmeyi yansıtıyor. Faaliyet nakit akışının %87,5 düşmesi, yatırım harcamasının ise %14,4 azalması, kâr artışının büyük ölçüde bilanço kalemlerindeki özkaynak artışı ve borç azalmasıyla finanse edildiğini işaret ediyor.
+Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr marjının %9,4 seviyesinde kalması, satış hacmindeki artışın maliyet yapısında bir iyileşme sağlamadığını gösteriyor; bu durum faaliyet kârının %43,7 ve FAVÖK'ün %26,6 düşmesine, ancak net kârın %66,3 artarak %3,9 net kâr marjına ulaşmasına yol açtı. Özkaynakların %28,7 artması ve aktif toplamının %27,4 yükselmesi, cari oranın 3,85'e (sektör medyanı 1,57) ve net borç/özkaynak oranının -0,05'e (sektör medyanı 0,14) gerilemesiyle likidite ve finansal yapıdaki güçlenmeyi yansıtıyor. Faaliyet nakit akışının %87,5 düşmesi, yatırım harcamasının ise %14,4 azalması, kâr artışının büyük ölçüde bilanço kalemlerindeki özkaynak artışı ve borç azalmasıyla finanse edildiğini işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr m
 | Hasılat | %8,3 |
 | Brüt kâr | -%4,3 |
 | Faaliyet kârı | -%43,7 |
-| FAVÖK | -%24,0 |
+| FAVÖK | -%26,6 |
 | Net kâr | %66,3 |
 | Özkaynak | %28,7 |
 | Aktif toplamı | %27,4 |
@@ -35,7 +35,7 @@ Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr m
 | Stoklar | %3,4 |
 | Faaliyet nakit akışı | -%87,5 |
 | Yatırım harcaması | -%14,4 |
-| Finansman gideri | -%75,5 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -65,7 +65,7 @@ Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr m
 | Hasılat | 1,28 | 1,26 | 1,01 | 1,00 |
 | Brüt kâr | 0,12 | 0,08 | 0,09 | 0,10 |
 | Faaliyet kârı | 0,07 | -0,09 | 0,01 | 0,12 |
-| FAVÖK | 0,16 | 0,01 | 0,11 | 0,22 |
+| FAVÖK | 0,16 | 0,00 | 0,09 | 0,18 |
 | Net kâr | 0,05 | -0,27 | -0,11 | -0,12 |
 | Özkaynak | 7,41 | 6,98 | 6,81 | 6,27 |
 | Aktif toplamı | 8,55 | 7,64 | 7,61 | 7,22 |
@@ -81,15 +81,15 @@ Hasılatın %8,3 artması, brüt kârın %4,3 düşmesiyle birlikte brüt kâr m
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %9,4 | %13,9 |
-| Net kâr marjı | %3,9 | -%4,6 |
-| Özkaynak kârlılığı | %0,7 | -%1,3 |
-| Cari oran | 3,85 | 1,32 |
-| Net borç / özkaynak | -0,05 | 0,17 |
+| Brüt kâr marjı | %9,4 | %19,5 |
+| Net kâr marjı | %3,9 | %0,1 |
+| Özkaynak kârlılığı | %0,7 | %0,1 |
+| Cari oran | 3,85 | 1,57 |
+| Net borç / özkaynak | -0,05 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -99,7 +99,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şir
 
 - Hasılat reel olarak %8,3 arttı.
 - Net kâr reel olarak %66,3 arttı.
-- Özkaynak kârlılığı %0,7; sektör medyanı -%1,3.
 
 **Dikkat gerektirenler**
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %68,2 düşmesi brüt kârın %79,6, faaliyet kârının %87,1 ve net kârın %93,9 azalmasıyla paralel seyretmiş; bu düşüşler kâr marjlarının hâlihazırda sektör medyanının üzerinde olduğu %17,6 brüt kâr marjı ve %2,3 net kâr marjını korumasına rağmen kâr seviyelerinin gerilemesine yol açmıştır. Özkaynak %6,5 artarken aktif toplamı %11,0 azalmış, bu da özkaynakların varlık içindeki payının yükselmesine ve cari oranın 10,77'ye (sektör medyanı 1,38) çıkmasına neden olmuştur. Net borçın -1,53 milyar TL (net borç/özkaynak -0,40) seviyesinde kalması, faaliyet nakit akışının -0,47 milyar TL'ye (önceki -0,06 milyar TL) düşmesiyle birlikte yatırım harcamasının 0,00 milyar TL'ye gerilemesi, likidite akışının kâr kayıplarına paralel olarak negatifleştiğini göstermektedir.
+Hasılatın %68,2 düşmesi brüt kârın %79,6, faaliyet kârının %87,1 ve net kârın %93,9 azalmasıyla paralel seyretmiş; bu düşüşler kâr marjlarının hâlihazırda sektör medyanının üzerinde olduğu %17,6 brüt kâr marjı ve %2,3 net kâr marjını korumasına rağmen kâr seviyelerinin gerilemesine yol açmıştır. Özkaynak %6,5 artarken aktif toplamı %11,0 azalmış, bu da özkaynakların varlık içindeki payının yükselmesine ve cari oranın 10,77'ye (sektör medyanı 1,32) çıkmasına neden olmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,8 +33,8 @@ Hasılatın %68,2 düşmesi brüt kârın %79,6, faaliyet kârının %87,1 ve ne
 | Aktif toplamı | -%11,0 |
 | Ticari alacaklar | -%41,5 |
 | Stoklar | -%35,4 |
-| Yatırım harcaması | -%84,3 |
-| Finansman gideri | -%91,9 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -64,7 +64,7 @@ Hasılatın %68,2 düşmesi brüt kârın %79,6, faaliyet kârının %87,1 ve ne
 | Hasılat | 0,69 | 0,19 | 0,20 | 0,24 |
 | Brüt kâr | 0,12 | 0,09 | 0,09 | -0,05 |
 | Faaliyet kârı | 0,07 | 0,04 | 0,03 | -0,14 |
-| FAVÖK | 0,08 | 0,06 | 0,04 | -0,12 |
+| FAVÖK | 0,08 | 0,05 | 0,04 | -0,12 |
 | Net kâr | 0,02 | 0,00 | -0,11 | -0,38 |
 | Özkaynak | 3,83 | 3,59 | 3,55 | 3,32 |
 | Aktif toplamı | 4,41 | 4,37 | 4,27 | 3,84 |
@@ -80,15 +80,15 @@ Hasılatın %68,2 düşmesi brüt kârın %79,6, faaliyet kârının %87,1 ve ne
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 57 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %17,6 | %16,9 |
-| Net kâr marjı | %2,3 | -%0,9 |
-| Özkaynak kârlılığı | %0,4 | -%0,1 |
-| Cari oran | 10,77 | 1,38 |
-| Net borç / özkaynak | -0,40 | 0,18 |
+| Net kâr marjı | %2,3 | -%2,1 |
+| Özkaynak kârlılığı | %0,4 | -%0,4 |
+| Cari oran | 10,77 | 1,32 |
+| Net borç / özkaynak | -0,40 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

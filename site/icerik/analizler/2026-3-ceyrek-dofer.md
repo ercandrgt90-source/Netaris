@@ -1,7 +1,7 @@
 ---
 slug: dofer-2026-3-ceyrek
 baslik: DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %55,1 artarken brüt kâr %40,9 düşmüş; bu durum brüt kâr marjının %2,1 seviyesine gerilemesine yol açmış ve faaliyet, FAVÖK ve net kârda da büyük düşüşler (%103,8, %76,8 ve %118,9) görülmüş.…
+ozet: Özkaynak %42,5 artışla 1,77 milyar TL'ye yükselmiş, aktif toplamı %45,1 artarak 3,44 milyar TL olmuş; bu büyüme net borcun %52,8 artışı (%0,14) ve cari oranın 1,21 (sektör medyanı 1,48) altında kalmasıyla birlikte likiditeye sınırlı bir destek sağlamış.
 sirket: DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.
 kod: DOFER
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %55,1 artarken brüt kâr %40,9 düşmüş; bu durum brüt kâr marjının %2,1 seviyesine gerilemesine yol açmış ve faaliyet, FAVÖK ve net kârda da büyük düşüşler (%103,8, %76,8 ve %118,9) görülmüş. Özkaynak %42,5 artışla 1,77 milyar TL'ye yükselmiş, aktif toplamı %45,1 artarak 3,44 milyar TL olmuş; bu büyüme net borcun %52,8 artışı (%0,14) ve cari oranın 1,21 (sektör medyanı 1,48) altında kalmasıyla birlikte likiditeye sınırlı bir destek sağlamış. Faaliyet nakit akışı %177,3 artarak 0,16 milyar TL'ye çıkmış, ancak yatırım harcamasının %87,5 düşmesi (%0,00) gelecekteki kapasite genişlemesinin sınırlı kalabileceğini gösteriyor.
+Özkaynak %42,5 artışla 1,77 milyar TL'ye yükselmiş, aktif toplamı %45,1 artarak 3,44 milyar TL olmuş; bu büyüme net borcun %52,8 artışı (%0,14) ve cari oranın 1,21 (sektör medyanı 1,48) altında kalmasıyla birlikte likiditeye sınırlı bir destek sağlamış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,13 +26,15 @@ Hasılat %55,1 artarken brüt kâr %40,9 düşmüş; bu durum brüt kâr marjın
 | --- | ---: |
 | Hasılat | %19,6 |
 | Brüt kâr | -%54,4 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%81,4 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %42,5 |
 | Aktif toplamı | %45,1 |
 | Ticari alacaklar | %24,1 |
 | Stoklar | %150,3 |
 | Net borç | %52,8 |
-| Yatırım harcaması | -%90,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %26,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,15 +81,15 @@ Hasılat %55,1 artarken brüt kâr %40,9 düşmüş; bu durum brüt kâr marjın
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %2,1 | %16,1 |
+| Brüt kâr marjı | %2,1 | %18,4 |
 | Net kâr marjı | -%0,3 | %1,3 |
 | Özkaynak kârlılığı | -%0,6 | %0,5 |
 | Cari oran | 1,21 | 1,48 |
-| Net borç / özkaynak | 0,08 | 0,16 |
+| Net borç / özkaynak | 0,08 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,7 +1,7 @@
 ---
 slug: golts-2026-3-ceyrek
 baslik: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak %22,7 ve aktif toplamı %27,1 artınca özkaynak kârlılığı %1,0'e yükselmiş, ancak net borç %28,1 artarak cari oranı 1,05 (sektör medyanı 1,47) ve net borç/özkaynak oranını 0,18 (sektör medyanı 0,14) biraz yükseltmiş.…
+ozet: Faaliyet nakit akışı %19,2 artmış, fakat yatırım harcaması %85,6 düşmüş olması, artan likiditenin büyük ölçüde yeni yatırımlara yönlendirilmediğini gösteriyor.
 sirket: GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: GOLTS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak %22,7 ve aktif toplamı %27,1 artınca özkaynak kârlılığı %1,0'e yükselmiş, ancak net borç %28,1 artarak cari oranı 1,05 (sektör medyanı 1,47) ve net borç/özkaynak oranını 0,18 (sektör medyanı 0,14) biraz yükseltmiş. Faaliyet nakit akışı %19,2 artmış, fakat yatırım harcaması %85,6 düşmüş olması, artan likiditenin büyük ölçüde yeni yatırımlara yönlendirilmediğini gösteriyor.
+Faaliyet nakit akışı %19,2 artmış, fakat yatırım harcaması %85,6 düşmüş olması, artan likiditenin büyük ölçüde yeni yatırımlara yönlendirilmediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ sayimlar:
 | Hasılat | %55,8 |
 | Brüt kâr | -%1,0 |
 | Faaliyet kârı | -%43,1 |
-| FAVÖK | -%32,9 |
+| FAVÖK | -%20,3 |
 | Net kâr | %41,3 |
 | Özkaynak | %22,7 |
 | Aktif toplamı | %27,1 |
@@ -65,7 +65,7 @@ sayimlar:
 | Hasılat | 2,72 | 2,56 | 1,81 | 2,02 |
 | Brüt kâr | 0,72 | 0,53 | 0,68 | 0,11 |
 | Faaliyet kârı | 0,24 | -0,07 | 0,40 | -0,23 |
-| FAVÖK | 0,37 | 0,06 | 0,54 | -0,10 |
+| FAVÖK | 0,37 | 0,01 | 0,47 | -0,07 |
 | Net kâr | 0,13 | 0,26 | 0,02 | 0,26 |
 | Özkaynak | 12,53 | 12,06 | 11,27 | 10,31 |
 | Aktif toplamı | 17,05 | 16,75 | 15,38 | 13,85 |
@@ -81,14 +81,14 @@ sayimlar:
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %26,3 | %16,5 |
-| Net kâr marjı | %4,6 | %1,0 |
-| Özkaynak kârlılığı | %1,0 | %0,4 |
-| Cari oran | 1,05 | 1,47 |
+| Brüt kâr marjı | %26,3 | %18,4 |
+| Net kâr marjı | %4,6 | %1,3 |
+| Özkaynak kârlılığı | %1,0 | %0,5 |
+| Cari oran | 1,05 | 1,48 |
 | Net borç / özkaynak | 0,18 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

@@ -1,7 +1,7 @@
 ---
 slug: akenr-2026-3-ceyrek
 baslik: AKENERJİ ELEKTRİK ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %47,8 düşmesi net kârın -%46,8'lik marjla -1,26 milyar TL'ye gerilemesine ve faaliyet nakit akışının %78,8 azalmasına yol açtı; aynı zamanda aktif toplamındaki %16,6 artış, net borcun %32,7 yükselmesiyle birlikte özkaynakların %4,3 azalması ve net borç/özkaynak oranının 1,74'e (sektör…
+ozet: Net kâr marjının negatif olması özkaynak kârlılığının da -%8,1 (sektör medyanı %0,3) olmasını ve cari oranın 0,13 (sektör medyanı 0,86) seviyesine düşmesini tetikledi.
 sirket: AKENERJİ ELEKTRİK ÜRETİM A.Ş.
 kod: AKENR
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %47,8 düşmesi net kârın -%46,8'lik marjla -1,26 milyar TL'ye gerilemesine ve faaliyet nakit akışının %78,8 azalmasına yol açtı; aynı zamanda aktif toplamındaki %16,6 artış, net borcun %32,7 yükselmesiyle birlikte özkaynakların %4,3 azalması ve net borç/özkaynak oranının 1,74'e (sektör medyanı 0,13) çıkmasına neden oldu. Net kâr marjının negatif olması özkaynak kârlılığının da -%8,1 (sektör medyanı %0,4) olmasını ve cari oranın 0,13 (sektör medyanı 0,86) seviyesine düşmesini tetikledi. Yatırım harcamasındaki %177,4 artış ise artan borç ve azalan likiditeyle birlikte şirketin finansal risk profilini yükseltti.
+Net kâr marjının negatif olması özkaynak kârlılığının da -%8,1 (sektör medyanı %0,3) olmasını ve cari oranın 0,13 (sektör medyanı 0,86) seviyesine düşmesini tetikledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -72,12 +72,12 @@ Hasılatın %47,8 düşmesi net kârın -%46,8'lik marjla -1,26 milyar TL'ye ger
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%46,8 | %5,0 |
-| Özkaynak kârlılığı | -%8,1 | %0,4 |
+| Net kâr marjı | -%46,8 | %2,1 |
+| Özkaynak kârlılığı | -%8,1 | %0,3 |
 | Cari oran | 0,13 | 0,86 |
 | Net borç / özkaynak | 1,74 | 0,13 |
 

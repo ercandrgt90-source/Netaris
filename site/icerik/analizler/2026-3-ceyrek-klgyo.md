@@ -1,7 +1,7 @@
 ---
 slug: klgyo-2026-3-ceyrek
 baslik: KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4…
+ozet: Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %15,5 ve %0,4…
 sirket: KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: KLGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %13,0 ve %0,4 seviyelerinin altında kalmasına rağmen, net borç/özkaynak oranı 0,05 (önceki 0,00) ile sektör medyanı 0,02'nin üzerine çıkmıştır.
+Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif toplamı 42,19 milyar TL de sırasıyla %27,0 ve %32,8 artış göstermiş; bu büyümeler, net kâr marjının -%0,7'ye (önceki -%195,0) ve özkaynak kârlılığının -%0,0'a (önceki -%1,7) iyileşmesiyle birlikte, sektör medyanı %15,5 ve %0,4 seviyelerinin altında kalmasına rağmen, net borç/özkaynak oranı 0,05 (önceki 0,00) ile sektör medyanı 0,02'nin üzerine çıkmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -64,11 +64,11 @@ Hasılat 0,79 milyar TL'ye yükselirken özkaynak 28,67 milyar TL ve aktif t
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 53 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%0,7 | %13,0 |
+| Net kâr marjı | -%0,7 | %15,5 |
 | Özkaynak kârlılığı | -%0,0 | %0,4 |
 | Net borç / özkaynak | 0,05 | 0,02 |
 

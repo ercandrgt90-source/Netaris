@@ -1,7 +1,7 @@
 ---
 slug: a1yen-2026-3-ceyrek
 baslik: A1 YENİLENEBİLİR ENERJİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor.…
+ozet: Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor.
 sirket: A1 YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.
 kod: A1YEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor. Özkaynak ve aktif toplamının sırasıyla %25,7 ve %19,9 artması, net borcun %60,3 azalmasıyla birlikte özkaynak/kârlılık oranlarını yükseltirken, cari oranı 1,29'a (sektör medyanı 0,86) ve net borç/özkaynak oranını 0,05'e (sektör medyanı 0,05) sabit tutarak likidite ve finansal yapıdaki iyileşmeyi destekliyor. Faaliyet nakit akışının %553 artması, artan özkaynak ve azalan net borçla paralel bir şekilde şirketin nakit üretim kapasitesinin güçlendiğini ve yatırım harcamasının sıfır kalmasını mümkün kıldığını ortaya koyuyor.
+Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjının %41,4'e yükselmesi, gelir azalmasına rağmen maliyet ve giderlerin daha fazla kontrol edildiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -29,9 +29,12 @@ Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjın�
 | Özkaynak | %25,7 |
 | Aktif toplamı | %19,9 |
 | Ticari alacaklar | -%0,6 |
-| Stoklar | -%56,8 |
+| Stoklar | karşılaştırılamaz |
 | Net borç | -%60,3 |
-| Faaliyet nakit akışı | %553,0 |
+| Faaliyet nakit akışı | -%30,1 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | -%27,8 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -49,6 +52,7 @@ Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjın�
 | Faaliyet nakit akışı | 0,33 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,33 milyar TL |
+| Finansman gideri | 0,01 milyar TL |
 
 ## Son dört dönem
 
@@ -62,22 +66,22 @@ Hasılatın %4,8 düşmesi net kârın %20,1 artmasıyla birlikte, kâr marjın�
 | Stoklar | 0,01 | 0,01 | 0,01 | 0,01 |
 | Net borç | 0,18 | 0,26 | 0,30 | 0,34 |
 | Faaliyet nakit akışı | 0,33 | -0,09 | -0,06 | -0,10 |
-| Yatırım harcaması | 0,00 | 0,00 | — | — |
-| Serbest nakit akışı | 0,33 | -0,09 | — | — |
-| Finansman gideri | — | 0,01 | 0,01 | 0,01 |
+| Yatırım harcaması | 0,00 | 0,00 | — | 0,01 |
+| Serbest nakit akışı | 0,33 | -0,09 | — | -0,12 |
+| Finansman gideri | 0,01 | 0,01 | 0,01 | 0,01 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %41,4 | %6,8 |
-| Özkaynak kârlılığı | %1,6 | %0,9 |
+| Net kâr marjı | %41,4 | %2,1 |
+| Özkaynak kârlılığı | %1,6 | %0,3 |
 | Cari oran | 1,29 | 0,86 |
-| Net borç / özkaynak | 0,05 | 0,05 |
+| Net borç / özkaynak | 0,05 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

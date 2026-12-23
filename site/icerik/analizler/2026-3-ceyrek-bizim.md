@@ -1,7 +1,7 @@
 ---
 slug: bizim-2026-3-ceyrek
 baslik: BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %17,9 seviyesinde sektör medyanı %16,7'nin üzerinde kalmasını sağlamış; aynı zamanda aktif toplamının %4,9 artması bilanço büyüklüğünü desteklemiş.…
+ozet: Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %17,9 seviyesinde sektör medyanı %16,9'nin üzerinde kalmasını sağlamış; aynı zamanda aktif toplamının %4,9 artması bilanço büyüklüğünü desteklemiş.…
 sirket: BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş.
 kod: BIZIM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %17,9 seviyesinde sektör medyanı %16,7'nin üzerinde kalmasını sağlamış; aynı zamanda aktif toplamının %4,9 artması bilanço büyüklüğünü desteklemiş. Brüt kârdaki artışın ardından faaliyet kârı negatif –0,38 milyar TL'ye düşmüş ve FAVÖK %81,9 azalarak 0,12 milyar TL'ye gerilemiş, bu durum net kârın –0,17 milyar TL'ye ve özkaynakların –0,44 milyar TL'ye kaymasına yol açmış. Net borç %19,0 artarak 1,57 milyar TL'ye yükselmiş, cari oran 0,51 seviyesinde kalmış ve faaliyet nakit akışı sadece %2,4 artarak 0,56 milyar TL'ye ulaşmıştır.
+Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %17,9 seviyesinde sektör medyanı %16,9'nin üzerinde kalmasını sağlamış; aynı zamanda aktif toplamının %4,9 artması bilanço büyüklüğünü desteklemiş. Net borç %19,0 artarak 1,57 milyar TL'ye yükselmiş, cari oran 0,51 seviyesinde kalmış ve faaliyet nakit akışı sadece %2,4 artarak 0,56 milyar TL'ye ulaşmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,8 @@ Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerç
 | --- | ---: |
 | Hasılat | %8,6 |
 | Brüt kâr | %14,8 |
-| FAVÖK | -%81,9 |
+| Faaliyet kârı | %421,3 |
+| FAVÖK | %73,9 |
 | Aktif toplamı | %4,9 |
 | Ticari alacaklar | %21,5 |
 | Stoklar | -%8,4 |
@@ -44,8 +45,8 @@ Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerç
 | --- | ---: |
 | Hasılat | 10,19 milyar TL |
 | Brüt kâr | 1,82 milyar TL |
-| Faaliyet kârı | -0,38 milyar TL |
-| FAVÖK | 0,12 milyar TL |
+| Faaliyet kârı | 0,65 milyar TL |
+| FAVÖK | 1,15 milyar TL |
 | Net kâr | -0,17 milyar TL |
 | Özkaynak | -0,44 milyar TL |
 | Aktif toplamı | 13,29 milyar TL |
@@ -63,8 +64,8 @@ Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerç
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 10,19 | 9,60 | 10,25 | 10,65 |
 | Brüt kâr | 1,82 | 1,50 | 1,68 | 1,77 |
-| Faaliyet kârı | -0,38 | -0,18 | -0,12 | 0,01 |
-| FAVÖK | 0,12 | 0,26 | 0,37 | 0,46 |
+| Faaliyet kârı | 0,65 | -0,18 | -0,12 | 0,01 |
+| FAVÖK | 1,15 | 0,26 | 0,37 | 0,46 |
 | Net kâr | -0,17 | -0,28 | -0,21 | 0,03 |
 | Özkaynak | -0,44 | -0,22 | 0,07 | 0,29 |
 | Aktif toplamı | 13,29 | 14,03 | 13,41 | 12,06 |
@@ -80,13 +81,13 @@ Hasılatın %8,6 artması brüt kârın %14,8 yükselmesine paralel olarak gerç
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %17,9 | %16,7 |
-| Net kâr marjı | -%1,6 | -%1,9 |
-| Cari oran | 0,51 | 1,35 |
+| Brüt kâr marjı | %17,9 | %16,9 |
+| Net kâr marjı | -%1,6 | -%2,1 |
+| Cari oran | 0,51 | 1,32 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

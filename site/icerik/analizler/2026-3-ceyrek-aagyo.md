@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,22 milyar TL'ye geçmesine eşlik ederken, faaliyet nakit akışının %222,5 artması bu kâr dönüşümünün likiditeye yansıdığını gösterir; aynı zamanda net borcun –2,58 milyar TL olması özkaynakla (17,73 milyar TL) karşılaştırıldığında net borç/özkaynak oranının –0,15 olması, sektördeki 0,02 medyanının çok altında kalmasına yol açar. Net kâr marjının %76,8 seviyesinde olması, sektördeki %32,8 medyanının iki katından fazla olup, özkaynak kârlılığının %1,2 ile medyan %1,0'ı hafifçe aşması, kârlılık artışının özkaynak verimliliğine de yansıdığını gösterir. Aktif toplamının 21,77 milyar TL olması, özkaynakla (17,73 milyar TL) ve negatif net borçla (–2,58 milyar TL) birlikte şirketin varlık yapısının yüksek özkaynak oranlı ve düşük borçlu bir profil sergilediğini ortaya koyar.
+Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,22 milyar TL'ye geçmesine eşlik ederken, faaliyet nakit akışının %222,5 artması bu kâr dönüşümünün likiditeye yansıdığını gösterir; aynı zamanda net borcun –2,58 milyar TL olması özkaynakla (17,73 milyar TL) karşılaştırıldığında net borç/özkaynak oranının –0,15 olması, sektördeki 0,02 medyanının çok altında kalmasına yol açar. Aktif toplamının 21,77 milyar TL olması, özkaynakla (17,73 milyar TL) ve negatif net borçla (–2,58 milyar TL) birlikte şirketin varlık yapısının yüksek özkaynak oranlı ve düşük borçlu bir profil sergilediğini ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -40,6 +40,7 @@ Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,
 | Ticari alacaklar | 0,02 milyar TL |
 | Net borç | -2,58 milyar TL |
 | Faaliyet nakit akışı | 0,07 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -52,27 +53,23 @@ Hasılatın %25,2 düşmesi net kârın önceki dönemdeki negatiften pozitif 0,
 | Ticari alacaklar | 0,02 | 0,03 | 0,01 | — |
 | Net borç | -2,58 | -2,12 | -0,14 | — |
 | Faaliyet nakit akışı | 0,07 | 0,05 | 0,42 | 0,02 |
-| Finansman gideri | — | 0,01 | 0,00 | — |
+| Finansman gideri | 0,00 | 0,01 | 0,00 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %76,8 | %32,8 |
-| Özkaynak kârlılığı | %1,2 | %1,0 |
+| Net kâr marjı | %76,8 | %15,5 |
+| Özkaynak kârlılığı | %1,2 | %0,4 |
 | Net borç / özkaynak | -0,15 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Net kâr reel olarak %129,6 arttı.
 
 **Dikkat gerektirenler**
 

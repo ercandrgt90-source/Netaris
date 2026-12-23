@@ -27,7 +27,8 @@ Hasılatın %25,1 düşmesi net kârın negatif 0,02 milyar TL'ye kaymasına eş
 | Hasılat | -%25,1 |
 | Özkaynak | %23,1 |
 | Aktif toplamı | %16,1 |
-| Ticari alacaklar | %63,4 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Net borç | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -59,11 +60,11 @@ Hasılatın %25,1 düşmesi net kârın negatif 0,02 milyar TL'ye kaymasına eş
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 51 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%35,4 | %18,0 |
+| Net kâr marjı | -%35,4 | %15,5 |
 | Özkaynak kârlılığı | -%0,3 | %0,4 |
 | Net borç / özkaynak | 0,00 | 0,02 |
 

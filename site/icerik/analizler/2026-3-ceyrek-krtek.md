@@ -1,7 +1,7 @@
 ---
 slug: krtek-2026-3-ceyrek
 baslik: KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %0,7 artması brüt kârın %31,3 yükselmesine yol açarken, brüt kâr marjının %15,1 seviyesinde kalması faaliyet kârı ve FAVÖK'teki %86,9 ve %43,5 düşüşleri tetikledi; bu kâr kayıpları net kârın -%7,0'a gerilemesi ve özkaynak kârlılığının -%2,0 olmasına yansıdı.…
+ozet: Net borç/özkaynak oranının 0,30 olması sektör medyanı 0,19'nin üzerinde, finansal kaldıraçta hafif bir artışa işaret ediyor.
 sirket: KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.
 kod: KRTEK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %0,7 artması brüt kârın %31,3 yükselmesine yol açarken, brüt kâr marjının %15,1 seviyesinde kalması faaliyet kârı ve FAVÖK'teki %86,9 ve %43,5 düşüşleri tetikledi; bu kâr kayıpları net kârın -%7,0'a gerilemesi ve özkaynak kârlılığının -%2,0 olmasına yansıdı. Özkaynakların %22,0 artması özkaynak/kârlılık oranını olumsuz etkilerken, net borcun %7,6 azalması ve cari oranın 1,34'e yükselmesi likiditeyi sektör medyanının biraz üzerindeki 1,32 seviyesine taşıdı. Net borç/özkaynak oranının 0,30 olması sektör medyanı 0,20'nin üzerinde, finansal kaldıraçta hafif bir artışa işaret ediyor.
+Net borç/özkaynak oranının 0,30 olması sektör medyanı 0,19'nin üzerinde, finansal kaldıraçta hafif bir artışa işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın %0,7 artması brüt kârın %31,3 yükselmesine yol açarken, brüt 
 | --- | ---: |
 | Hasılat | %0,7 |
 | Brüt kâr | %31,3 |
-| Faaliyet kârı | -%86,9 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%43,5 |
 | Özkaynak | %22,0 |
 | Aktif toplamı | %3,3 |
@@ -34,7 +34,7 @@ Hasılatın %0,7 artması brüt kârın %31,3 yükselmesine yol açarken, brüt 
 | Stoklar | -%9,3 |
 | Net borç | -%7,6 |
 | Faaliyet nakit akışı | -%58,7 |
-| Yatırım harcaması | %1438,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%59,3 |
 | Finansman gideri | %495,5 |
 
@@ -82,15 +82,15 @@ Hasılatın %0,7 artması brüt kârın %31,3 yükselmesine yol açarken, brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 73 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %15,1 | %16,9 |
-| Net kâr marjı | -%7,0 | -%1,7 |
-| Özkaynak kârlılığı | -%2,0 | -%0,3 |
+| Net kâr marjı | -%7,0 | -%2,1 |
+| Özkaynak kârlılığı | -%2,0 | -%0,4 |
 | Cari oran | 1,34 | 1,32 |
-| Net borç / özkaynak | 0,30 | 0,20 |
+| Net borç / özkaynak | 0,30 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı %93,1 seviyesinde kalmış; bu, gelir artışının maliyet yapısının büyük ölçüde sabit kaldığını gösteriyor. Ancak faaliyet kârı, FAVÖK ve net kâr tümüyle negatif olmuş; gelir artışı ve brüt kâr marjının yüksek olmasına rağmen, net kâr marjı -%488,8 ve özkaynak kârlılığı -%211,4 gibi aşırı düşüşler, artan net borç ( %17,2) ve cari oranın sektörel medyanın çok altında (1,35 vs 5,14) olmasıyla birlikte finansman maliyetlerinin ve likidite baskısının kârı erittiğini ortaya koyuyor. Aktif toplamındaki %18,9 artış ve özkaynakta %3,2 artış, varlıkların büyümesinin özkaynak artışına göre daha hızlı gerçekleştiğini, bu da net borç/özkaynak oranının 1,70'e yükselerek sektörel medyanın çok üzerindeki seviyeye çıktığını gösteriyor.
+Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı %93,1 seviyesinde kalmış; bu, gelir artışının maliyet yapısının büyük ölçüde sabit kaldığını gösteriyor. Aktif toplamındaki %18,9 artış ve özkaynakta %3,2 artış, varlıkların büyümesinin özkaynak artışına göre daha hızlı gerçekleştiğini, bu da net borç/özkaynak oranının 1,70'e yükselerek sektörel medyanın çok üzerindeki seviyeye çıktığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -31,7 +31,7 @@ Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı 
 | Ticari alacaklar | %23,6 |
 | Net borç | %17,2 |
 | Faaliyet nakit akışı | %168,9 |
-| Yatırım harcaması | %250,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %168,3 |
 | Finansman gideri | %41,5 |
 
@@ -77,14 +77,14 @@ Hasılat ve brüt kâr, %34,1 ve %31,9 oranlarıyla artarken, brüt kâr marjı 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %93,1 | %41,5 |
-| Net kâr marjı | -%488,8 | %0,3 |
-| Özkaynak kârlılığı | -%211,4 | -%2,3 |
-| Cari oran | 1,35 | 5,14 |
+| Net kâr marjı | -%488,8 | %7,1 |
+| Özkaynak kârlılığı | -%211,4 | %0,1 |
+| Cari oran | 1,35 | 2,56 |
 | Net borç / özkaynak | 1,70 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -94,10 +94,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %34,1 arttı.
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%211,4; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

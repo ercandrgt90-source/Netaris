@@ -1,7 +1,7 @@
 ---
 slug: mhrgy-2026-3-ceyrek
 baslik: MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %26,1 artmasıyla birlikte aktif toplamı %42,7 yükselmiş, bu büyüme özkaynakların %34,5 artışını da desteklemiş; net kâr ise önceki dönemdeki 0,04 milyar TL'den sıfıra gerileyerek negatif %1,0 marj oluşturmuş ve özkaynak kârlılığı da %0,0'a düşmüş.…
+ozet: Faaliyet nakit akışı %40,3 azalarak 0,11 milyar TL'ye gerilemiş, bu düşüş net borcun -1,52 milyar TL'den -0,65 milyar TL'ye iyileşmesine paralel bir likidite artışı sağlamış.…
 sirket: MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: MHRGY
 donem: 2026 3. çeyrek
@@ -18,13 +18,14 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %26,1 artmasıyla birlikte aktif toplamı %42,7 yükselmiş, bu büyüme özkaynakların %34,5 artışını da desteklemiş; net kâr ise önceki dönemdeki 0,04 milyar TL'den sıfıra gerileyerek negatif %1,0 marj oluşturmuş ve özkaynak kârlılığı da %0,0'a düşmüş. Faaliyet nakit akışı %40,3 azalarak 0,11 milyar TL'ye gerilemiş, bu düşüş net borcun -1,52 milyar TL'den -0,65 milyar TL'ye iyileşmesine paralel bir likidite artışı sağlamış. Net borç/özkaynak oranı -0,06 olarak sektör medyanı 0,02'nin altında kalmış, bu da özkaynakların artışıyla borç yükünün azaldığını gösteriyor.
+Faaliyet nakit akışı %40,3 azalarak 0,11 milyar TL'ye gerilemiş, bu düşüş net borcun -1,52 milyar TL'den -0,65 milyar TL'ye iyileşmesine paralel bir likidite artışı sağlamış. Net borç/özkaynak oranı -0,06 olarak sektör medyanı 0,02'nin altında kalmış, bu da özkaynakların artışıyla borç yükünün azaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %26,1 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %34,5 |
 | Aktif toplamı | %42,7 |
 | Ticari alacaklar | %573,3 |
@@ -60,11 +61,11 @@ Hasılatın %26,1 artmasıyla birlikte aktif toplamı %42,7 yükselmiş, bu büy
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 51 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%1,0 | %18,0 |
+| Net kâr marjı | -%1,0 | %15,5 |
 | Özkaynak kârlılığı | -%0,0 | %0,4 |
 | Net borç / özkaynak | -0,06 | 0,02 |
 

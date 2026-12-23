@@ -26,7 +26,7 @@ Hasılatın %7,5 düşmesi brüt kârın %70,5 gerilemesine eşlik ederken, brü
 | --- | ---: |
 | Hasılat | -%7,5 |
 | Brüt kâr | -%70,5 |
-| FAVÖK | %18,1 |
+| FAVÖK | %93,1 |
 | Net kâr | %87,7 |
 | Özkaynak | %36,7 |
 | Aktif toplamı | %40,8 |
@@ -64,7 +64,7 @@ Hasılatın %7,5 düşmesi brüt kârın %70,5 gerilemesine eşlik ederken, brü
 | Hasılat | 5,19 | 5,65 | 4,51 | 5,61 |
 | Brüt kâr | 0,09 | -0,74 | -0,31 | 0,32 |
 | Faaliyet kârı | -0,86 | 0,47 | -1,33 | -0,91 |
-| FAVÖK | 0,28 | 1,61 | -0,19 | 0,23 |
+| FAVÖK | 0,28 | 1,83 | — | 0,14 |
 | Net kâr | 0,12 | -0,13 | -0,76 | 0,06 |
 | Özkaynak | 17,96 | 17,04 | 15,95 | 13,13 |
 | Aktif toplamı | 52,78 | 43,76 | 41,60 | 37,49 |

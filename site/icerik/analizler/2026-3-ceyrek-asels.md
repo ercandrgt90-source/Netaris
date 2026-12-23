@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %35,1 artması brüt kârın %43,0 yükselmesine yol açmış; brüt kâr marjının %30,7 seviyesinde kalması, satış artışının maliyet artışını aşması anlamına geliyor. Brüt kâr ve faaliyet kârındaki artışlar sırasıyla FAVÖK (%27,8) ve net kâr (%81,6) büyümesini desteklemiş, bu da özkaynak kârlılığının %3,3 seviyesinde sabit kalmasına rağmen özkaynakların %81,3 artmasıyla özkaynak verimliliğinin genişlemesine işaret ediyor. Net borç %132,1 artarken faaliyet nakit akışı %41,2 azalmış; aynı dönemde yatırım harcaması %294,2 yükselmiş ve cari oran 1,45, net borç/özkaynak oranı 0,16 gibi likidite ve finansal kaldıraç göstergeleri artan borçlanma ve yüksek yatırım harcamasına rağmen dengeyi korumuş.
+Hasılatın %35,1 artması brüt kârın %43,0 yükselmesine yol açmış; brüt kâr marjının %30,7 seviyesinde kalması, satış artışının maliyet artışını aşması anlamına geliyor. Brüt kâr ve faaliyet kârındaki artışlar sırasıyla FAVÖK (%46,0) ve net kâr (%81,6) büyümesini desteklemiş, bu da özkaynak kârlılığının %3,3 seviyesinde sabit kalmasına rağmen özkaynakların %81,3 artmasıyla özkaynak verimliliğinin genişlemesine işaret ediyor. Net borç %132,1 artarken faaliyet nakit akışı %41,2 azalmış; aynı dönemde yatırım harcaması %294,2 yükselmiş ve cari oran 1,45, net borç/özkaynak oranı 0,16 gibi likidite ve finansal kaldıraç göstergeleri artan borçlanma ve yüksek yatırım harcamasına rağmen dengeyi korumuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %35,1 artması brüt kârın %43,0 yükselmesine yol açmış; brüt
 | Hasılat | %35,1 |
 | Brüt kâr | %43,0 |
 | Faaliyet kârı | %38,3 |
-| FAVÖK | %27,8 |
+| FAVÖK | %46,0 |
 | Net kâr | %81,6 |
 | Özkaynak | %81,3 |
 | Aktif toplamı | %90,8 |
@@ -64,7 +64,7 @@ Hasılatın %35,1 artması brüt kârın %43,0 yükselmesine yol açmış; brüt
 | Hasılat | 58,06 | 56,71 | 36,71 | 89,57 |
 | Brüt kâr | 17,84 | 18,39 | 11,28 | 29,34 |
 | Faaliyet kârı | 12,92 | 12,84 | 7,53 | 21,43 |
-| FAVÖK | 16,42 | 16,34 | 11,03 | 24,93 |
+| FAVÖK | 16,42 | 15,29 | 9,43 | 23,23 |
 | Net kâr | 11,23 | 9,32 | 5,93 | 18,30 |
 | Özkaynak | 340,07 | 308,52 | 282,74 | 251,79 |
 | Aktif toplamı | 618,87 | 549,75 | 485,02 | 431,59 |
@@ -79,15 +79,15 @@ Hasılatın %35,1 artması brüt kârın %43,0 yükselmesine yol açmış; brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %30,7 | %14,2 |
-| Net kâr marjı | %19,3 | -%2,0 |
-| Özkaynak kârlılığı | %3,3 | -%0,8 |
-| Cari oran | 1,45 | 1,39 |
-| Net borç / özkaynak | 0,16 | 0,09 |
+| Brüt kâr marjı | %30,7 | %22,4 |
+| Net kâr marjı | %19,3 | -%0,4 |
+| Özkaynak kârlılığı | %3,3 | -%0,1 |
+| Cari oran | 1,45 | 1,37 |
+| Net borç / özkaynak | 0,16 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

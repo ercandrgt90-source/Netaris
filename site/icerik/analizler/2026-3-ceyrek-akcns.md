@@ -1,7 +1,7 @@
 ---
 slug: akcns-2026-3-ceyrek
 baslik: AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,3 artması brüt kârın %20,8 yükselmesine paralel olarak, brüt kâr marjının %18,7 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısını orantılı tutabildiğini gösteriyor; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %33,3 ve %19,2 artarak kârlılık kalemlerini de yukarı…
+ozet: Net kârın %45,5 artması, özkaynak kârlılığının %2,6'ya (sektör medyanı %0,5) yükselmesiyle birlikte, özkaynakların %26,2 artması ve aktif toplamının %27,4 büyümesi, sermaye tabanının genişlemesinin kârlılık üzerindeki olumlu etkisini yansıtıyor.
 sirket: AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: AKCNS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,3 artması brüt kârın %20,8 yükselmesine paralel olarak, brüt kâr marjının %18,7 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısını orantılı tutabildiğini gösteriyor; bu durum faaliyet kârı ve FAVÖK'ün sırasıyla %33,3 ve %19,2 artarak kârlılık kalemlerini de yukarı çekti. Net kârın %45,5 artması, özkaynak kârlılığının %2,6'ya (sektör medyanı %0,6) yükselmesiyle birlikte, özkaynakların %26,2 artması ve aktif toplamının %27,4 büyümesi, sermaye tabanının genişlemesinin kârlılık üzerindeki olumlu etkisini yansıtıyor. Net borcun –%183,2 değişmesiyle net borç/özkaynak oranının -0,02'ye (sektör medyanı 0,11) gerilemesi, cari oranın 1,58 (sektör medyanı aynı) kalmasıyla likidite durumunun sabit kalırken, faaliyet nakit akışının %22,0 artması yatırım harcamasındaki %20,5 yükselişi finanse edebildiğini gösteriyor.
+Net kârın %45,5 artması, özkaynak kârlılığının %2,6'ya (sektör medyanı %0,5) yükselmesiyle birlikte, özkaynakların %26,2 artması ve aktif toplamının %27,4 büyümesi, sermaye tabanının genişlemesinin kârlılık üzerindeki olumlu etkisini yansıtıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %4,3 artması brüt kârın %20,8 yükselmesine paralel olarak, brü
 | Hasılat | %4,3 |
 | Brüt kâr | %20,8 |
 | Faaliyet kârı | %33,3 |
-| FAVÖK | %19,2 |
+| FAVÖK | %21,7 |
 | Net kâr | %45,5 |
 | Özkaynak | %26,2 |
 | Aktif toplamı | %27,4 |
@@ -66,7 +66,7 @@ Hasılatın %4,3 artması brüt kârın %20,8 yükselmesine paralel olarak, brü
 | Hasılat | 8,68 | 8,43 | 6,01 | 7,59 |
 | Brüt kâr | 1,63 | 0,37 | 0,42 | 1,21 |
 | Faaliyet kârı | 1,12 | -0,24 | -0,07 | 0,94 |
-| FAVÖK | 1,75 | 0,38 | 0,55 | 1,57 |
+| FAVÖK | 1,75 | 0,32 | 0,42 | 1,43 |
 | Net kâr | 0,78 | 0,25 | -0,35 | 0,24 |
 | Özkaynak | 30,30 | 28,53 | 27,20 | 25,04 |
 | Aktif toplamı | 42,07 | 39,67 | 38,18 | 36,44 |
@@ -82,15 +82,15 @@ Hasılatın %4,3 artması brüt kârın %20,8 yükselmesine paralel olarak, brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 19 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %18,7 | %18,7 |
-| Net kâr marjı | %9,0 | %3,1 |
-| Özkaynak kârlılığı | %2,6 | %0,6 |
-| Cari oran | 1,58 | 1,58 |
-| Net borç / özkaynak | -0,02 | 0,11 |
+| Brüt kâr marjı | %18,7 | %18,4 |
+| Net kâr marjı | %9,0 | %1,3 |
+| Özkaynak kârlılığı | %2,6 | %0,5 |
+| Cari oran | 1,58 | 1,48 |
+| Net borç / özkaynak | -0,02 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

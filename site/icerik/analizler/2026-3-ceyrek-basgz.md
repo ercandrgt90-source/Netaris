@@ -30,7 +30,7 @@ Hasılatın %3,5 artmasıyla birlikte faaliyet nakit akışı da %1,1 yükselmi�
 | Ticari alacaklar | %61,7 |
 | Stoklar | %8,7 |
 | Faaliyet nakit akışı | %1,1 |
-| Yatırım harcaması | -%73,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %1,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -70,12 +70,12 @@ Hasılatın %3,5 artmasıyla birlikte faaliyet nakit akışı da %1,1 yükselmi�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%8,0 | %5,0 |
-| Özkaynak kârlılığı | -%1,5 | %0,4 |
+| Net kâr marjı | -%8,0 | %2,1 |
+| Özkaynak kârlılığı | -%1,5 | %0,3 |
 | Cari oran | 0,25 | 0,86 |
 | Net borç / özkaynak | -0,03 | 0,13 |
 

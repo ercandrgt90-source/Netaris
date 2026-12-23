@@ -1,7 +1,7 @@
 ---
 slug: pltur-2026-3-ceyrek
 baslik: PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %90,0 artması brüt kârı %55,1 yükselterek brüt kâr marjının %17,3 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış faaliyet kârı ve FAVÖK'ün sırasıyla %54,0 ve %41,3 yükselmesine, net kârın negatiften %0,6 pozitif marja dönmesine yol açtı.…
+ozet: Faaliyet nakit akışının %89,5 düşmesi, yatırım harcamasındaki %56,7 azalışla birlikte, artan kârlılık ve likidite oranlarıyla ters bir hareket sergileyerek nakit üretimindeki gerilemenin diğer performans göstergelerinden bağımsız bir seyir izledi.
 sirket: PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.
 kod: PLTUR
 donem: 2026 3. çeyrek
@@ -18,24 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %90,0 artması brüt kârı %55,1 yükselterek brüt kâr marjının %17,3 seviyesine ulaşmasını sağladı; brüt kârdaki bu artış faaliyet kârı ve FAVÖK'ün sırasıyla %54,0 ve %41,3 yükselmesine, net kârın negatiften %0,6 pozitif marja dönmesine yol açtı. Özkaynakların %32,0 artması aktif toplamının %37,6 büyümesiyle birlikte net borç/özkaynak oranının 0,24'e (sektör medyanı 0,16) yükselmesine, fakat cari oranın 1,66 (sektör medyanı 1,43) olması net likiditeyi destekledi. Faaliyet nakit akışının %86,3 düşmesi, yatırım harcamasındaki %36,5 azalışla birlikte, artan kârlılık ve likidite oranlarıyla ters bir hareket sergileyerek nakit üretimindeki gerilemenin diğer performans göstergelerinden bağımsız bir seyir izledi.
+Faaliyet nakit akışının %89,5 düşmesi, yatırım harcamasındaki %56,7 azalışla birlikte, artan kârlılık ve likidite oranlarıyla ters bir hareket sergileyerek nakit üretimindeki gerilemenin diğer performans göstergelerinden bağımsız bir seyir izledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %90,0 |
-| Brüt kâr | %55,1 |
-| Faaliyet kârı | %54,0 |
-| FAVÖK | %41,3 |
+| Hasılat | %46,5 |
+| Brüt kâr | %19,5 |
+| Faaliyet kârı | %18,7 |
+| FAVÖK | %39,9 |
 | Özkaynak | %32,0 |
 | Aktif toplamı | %37,6 |
 | Ticari alacaklar | %57,8 |
 | Stoklar | %50,0 |
-| Net borç | %96,8 |
-| Faaliyet nakit akışı | -%86,3 |
-| Yatırım harcaması | -%36,5 |
-| Serbest nakit akışı | -%89,5 |
+| Net borç | %100,6 |
+| Faaliyet nakit akışı | -%89,5 |
+| Yatırım harcaması | -%56,7 |
+| Serbest nakit akışı | -%91,6 |
+| Finansman gideri | %12,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -52,10 +53,11 @@ Hasılatın %90,0 artması brüt kârı %55,1 yükselterek brüt kâr marjının
 | Aktif toplamı | 17,44 milyar TL |
 | Ticari alacaklar | 5,73 milyar TL |
 | Stoklar | 0,20 milyar TL |
-| Net borç | 2,54 milyar TL |
+| Net borç | 2,59 milyar TL |
 | Faaliyet nakit akışı | 0,06 milyar TL |
-| Yatırım harcaması | 0,02 milyar TL |
+| Yatırım harcaması | 0,01 milyar TL |
 | Serbest nakit akışı | 0,04 milyar TL |
+| Finansman gideri | 0,30 milyar TL |
 
 ## Son dört dönem
 
@@ -64,31 +66,31 @@ Hasılatın %90,0 artması brüt kârı %55,1 yükselterek brüt kâr marjının
 | Hasılat | 2,88 | 2,77 | 2,69 | 2,66 |
 | Brüt kâr | 0,50 | 0,62 | 0,47 | 0,85 |
 | Faaliyet kârı | 0,45 | 0,60 | 0,46 | 0,52 |
-| FAVÖK | 0,54 | 0,69 | 0,54 | 0,61 |
+| FAVÖK | 0,54 | 0,74 | 0,55 | 0,89 |
 | Net kâr | 0,02 | 0,11 | 0,00 | 0,49 |
 | Özkaynak | 10,48 | 10,18 | 9,40 | 8,60 |
 | Aktif toplamı | 17,44 | 17,08 | 15,22 | 15,27 |
 | Ticari alacaklar | 5,73 | 4,49 | 3,40 | 4,36 |
 | Stoklar | 0,20 | 0,19 | 0,18 | 0,13 |
-| Net borç | 2,54 | 1,87 | 1,44 | 2,32 |
+| Net borç | 2,59 | 1,87 | 1,44 | 2,32 |
 | Faaliyet nakit akışı | 0,06 | 0,16 | 1,37 | -0,54 |
-| Yatırım harcaması | 0,02 | 0,02 | 0,00 | 0,01 |
+| Yatırım harcaması | 0,01 | 0,02 | 0,00 | 0,01 |
 | Serbest nakit akışı | 0,04 | 0,14 | 1,36 | -0,56 |
-| Finansman gideri | — | 0,30 | 0,23 | 0,11 |
+| Finansman gideri | 0,30 | 0,30 | 0,23 | 0,11 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %17,3 | %23,0 |
-| Net kâr marjı | %0,6 | -%0,1 |
-| Özkaynak kârlılığı | %0,2 | %0,0 |
-| Cari oran | 1,66 | 1,43 |
-| Net borç / özkaynak | 0,24 | 0,16 |
+| Brüt kâr marjı | %17,3 | %22,4 |
+| Net kâr marjı | %0,6 | -%0,4 |
+| Özkaynak kârlılığı | %0,2 | -%0,1 |
+| Cari oran | 1,66 | 1,37 |
+| Net borç / özkaynak | 0,25 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,8 +98,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %90,0 arttı.
-- Net kâr reel olarak %134,0 arttı.
+- Hasılat reel olarak %46,5 arttı.
 - Faaliyet nakit akışı net kârın 3,16 katı; kâr nakde dönüyor.
 - Cari oran 1,66; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 

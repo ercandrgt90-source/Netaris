@@ -1,7 +1,7 @@
 ---
 slug: smrtg-2026-3-ceyrek
 baslik: SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %17,7 artması brüt kârı %42,4 yükselterek brüt kâr marjının %24,7'ye (sektör medyanı %20,3) çıkmasını sağladı; bu artış faaliyet kârını %78,9 artırıp FAVÖK'ü %57,9 yükselterek net kârın negatiften %0,8'e (sektör medyanı %0,5) dönmesine yol açtı.…
+ozet: Hasılatın %17,7 artması brüt kârı %42,4 yükselterek brüt kâr marjının %24,7'ye (sektör medyanı %20,6) çıkmasını sağladı; bu artış faaliyet kârını %78,9 artırıp FAVÖK'ü %57,9 yükselterek net kârın negatiften %0,8'e (sektör medyanı %0,5) dönmesine yol açtı.…
 sirket: SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş.
 kod: SMRTG
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %17,7 artması brüt kârı %42,4 yükselterek brüt kâr marjının %24,7'ye (sektör medyanı %20,3) çıkmasını sağladı; bu artış faaliyet kârını %78,9 artırıp FAVÖK'ü %57,9 yükselterek net kârın negatiften %0,8'e (sektör medyanı %0,5) dönmesine yol açtı. Özkaynakların %105,6 artması aktif toplamının %53,1 büyümesiyle birlikte özkaynak/kârlılık oranını %0,5 (sektör medyanı %2,0) seviyesine tutarken, borçların %42 artması net borç/özkaynak oranını 1,67'ye (sektör medyanı 0,03) yükseltti. Faaliyet nakit akışının negatif (-%0,94 bn) olması, artan yatırım harcamasının %50,2 azalmasına rağmen net borç artışı ve düşük cari oran (0,99, sektör medyanı 1,27) ile likidite baskısını gösterdi.
+Hasılatın %17,7 artması brüt kârı %42,4 yükselterek brüt kâr marjının %24,7'ye (sektör medyanı %20,6) çıkmasını sağladı; bu artış faaliyet kârını %78,9 artırıp FAVÖK'ü %57,9 yükselterek net kârın negatiften %0,8'e (sektör medyanı %0,5) dönmesine yol açtı. Özkaynakların %105,6 artması aktif toplamının %53,1 büyümesiyle birlikte özkaynak/kârlılık oranını %0,5 (sektör medyanı %1,6) seviyesine tutarken, borçların %42 artması net borç/özkaynak oranını 1,67'ye (sektör medyanı 0,04) yükseltti. Faaliyet nakit akışının negatif (-%0,94 bn) olması, artan yatırım harcamasının %50,2 azalmasına rağmen net borç artışı ve düşük cari oran (0,99, sektör medyanı 1,29) ile likidite baskısını gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -80,15 +80,15 @@ Hasılatın %17,7 artması brüt kârı %42,4 yükselterek brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %24,7 | %20,3 |
+| Brüt kâr marjı | %24,7 | %20,6 |
 | Net kâr marjı | %0,8 | %0,5 |
-| Özkaynak kârlılığı | %0,5 | %2,0 |
-| Cari oran | 0,99 | 1,27 |
-| Net borç / özkaynak | 1,67 | 0,03 |
+| Özkaynak kârlılığı | %0,5 | %1,6 |
+| Cari oran | 0,99 | 1,29 |
+| Net borç / özkaynak | 1,67 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -103,7 +103,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 35 şirketin 
 
 - Faaliyet nakit akışı net kârın -%2556 kadarı; kâr ile nakit üretimi ayrışıyor.
 - Cari oran 0,99; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
-- Özkaynak kârlılığı %0,5; sektör medyanı %2,0.
+- Özkaynak kârlılığı %0,5; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -82,15 +82,15 @@ Hasılatın hafif düşüşüne rağmen brüt kâr neredeyse sabit kaldığı i�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 25 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %97,1 | %19,4 |
+| Brüt kâr marjı | %97,1 | %20,6 |
 | Net kâr marjı | %17,3 | %0,5 |
-| Özkaynak kârlılığı | %6,3 | %2,0 |
-| Cari oran | 0,80 | 1,27 |
-| Net borç / özkaynak | -0,21 | 0,00 |
+| Özkaynak kârlılığı | %6,3 | %1,6 |
+| Cari oran | 0,80 | 1,29 |
+| Net borç / özkaynak | -0,21 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -99,7 +99,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 25 şirketin 
 **Şirket lehine işleyenler**
 
 - Faaliyet nakit akışı net kârın 1,69 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %6,3; sektör medyanı %2,0.
+- Özkaynak kârlılığı %6,3; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 

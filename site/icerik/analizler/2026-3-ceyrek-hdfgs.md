@@ -1,7 +1,7 @@
 ---
 slug: hdfgs-2026-3-ceyrek
 baslik: HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda (%-136,1-%-147,0) gerilemiş; bu düşüş net kârda da %-137,8 azalmaya yol açarak zarar büyümüştür. Özkaynak ve aktif toplamı %37,1-%36,7 artarken net borç –0,02 milyar TL'ye gerilemiş, bu da özkaynak-kârlılığın negatif %2,8 olmasına rağmen cari…
+ozet: Özkaynak ve aktif toplamı %37,1-%36,7 artarken net borç –0,02 milyar TL'ye gerilemiş, bu da özkaynak-kârlılığın negatif %2,8 olmasına rağmen cari oran ve net borç/özkaynak oranının sektör medyanlarıyla aynı seviyede kalmasını sağlamıştır.
 sirket: HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: HDFGS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda (%-136,1-%-147,0) gerilemiş; bu düşüş net kârda da %-137,8 azalmaya yol açarak zarar büyümüştür. Özkaynak ve aktif toplamı %37,1-%36,7 artarken net borç –0,02 milyar TL'ye gerilemiş, bu da özkaynak-kârlılığın negatif %2,8 olmasına rağmen cari oran ve net borç/özkaynak oranının sektör medyanlarıyla aynı seviyede kalmasını sağlamıştır. Faaliyet nakit akışı %33,4 artmış olması, artan özkaynak ve aktif toplamına paralel bir likidite iyileşmesi olarak görülmektedir.
+Özkaynak ve aktif toplamı %37,1-%36,7 artarken net borç –0,02 milyar TL'ye gerilemiş, bu da özkaynak-kârlılığın negatif %2,8 olmasına rağmen cari oran ve net borç/özkaynak oranının sektör medyanlarıyla aynı seviyede kalmasını sağlamıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -67,24 +67,15 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK aynı oranda (%-136,1-%-147,0) g
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Özkaynak kârlılığı | -%2,8 | -%2,3 |
-| Cari oran | 5,14 | 5,14 |
+| Özkaynak kârlılığı | -%2,8 | %0,1 |
+| Cari oran | 5,14 | 2,56 |
 | Net borç / özkaynak | 0,00 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%2,8; sektör medyanı -%2,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

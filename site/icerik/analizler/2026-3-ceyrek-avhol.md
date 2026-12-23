@@ -1,7 +1,7 @@
 ---
 slug: avhol-2026-3-ceyrek
 baslik: AVRUPA YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %312,7 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de sırasıyla 0,07 milyar TL ve 0,08 milyar TL'ye geçmesine yol açtı; ancak artan satışların karlılık yansımaları yetersiz kaldığı için net kâr hâlâ negatif (%-40,9) ve özkaynak kârlılığı…
+ozet: Hasılatın %560,2 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de sırasıyla 0,07 milyar TL ve 0,08 milyar TL'ye geçmesine yol açtı; ancak artan satışların karlılık yansımaları yetersiz kaldığı için net kâr hâlâ negatif (%-40,9) ve özkaynak kârlılığı…
 sirket: AVRUPA YATIRIM HOLDİNG A.Ş.
 kod: AVHOL
 donem: 2026 3. çeyrek
@@ -18,20 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %312,7 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de sırasıyla 0,07 milyar TL ve 0,08 milyar TL'ye geçmesine yol açtı; ancak artan satışların karlılık yansımaları yetersiz kaldığı için net kâr hâlâ negatif (%-40,9) ve özkaynak kârlılığı da negatif (%-8,7) olarak sürdü. Aktif toplamındaki %18,2 artış özkaynakların %8,7 azalmasıyla birlikte net borcun 0,05 milyar TL'ye yükselmesine neden olurken, cari oran 0,92'ye gerileyerek sektör medyanının çok altında kaldı. Faaliyet nakit akışı ve yatırım harcamasındaki %33,0 ve %34,5 artışlar, artan faaliyet kârı ve FAVÖK ile paralel bir likidite ve sermaye harcaması yükselişi gösteriyor.
+Hasılatın %560,2 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bunun sonucunda faaliyet kârı ile FAVÖK'ün de sırasıyla 0,07 milyar TL ve 0,08 milyar TL'ye geçmesine yol açtı; ancak artan satışların karlılık yansımaları yetersiz kaldığı için net kâr hâlâ negatif (%-40,9) ve özkaynak kârlılığı da negatif (%-8,7) olarak sürdü. Aktif toplamındaki %18,2 artış özkaynakların %8,7 azalmasıyla birlikte net borcun 0,05 milyar TL'ye yükselmesine neden olurken, cari oran 0,92'ye gerileyerek sektör medyanının çok altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %312,7 |
+| Hasılat | %560,2 |
 | Özkaynak | -%8,7 |
 | Aktif toplamı | %18,2 |
 | Ticari alacaklar | -%10,3 |
 | Stoklar | %140,0 |
-| Faaliyet nakit akışı | %33,0 |
-| Yatırım harcaması | %34,5 |
-| Serbest nakit akışı | %31,5 |
+| Faaliyet nakit akışı | %72,3 |
+| Yatırım harcaması | %637,9 |
+| Serbest nakit akışı | -%5,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -60,7 +60,7 @@ Hasılatın %312,7 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bun
 | Hasılat | 0,38 | 0,11 | 0,08 | 0,12 |
 | Brüt kâr | 0,12 | 0,05 | 0,02 | -0,06 |
 | Faaliyet kârı | 0,07 | 0,30 | -0,01 | -0,07 |
-| FAVÖK | 0,08 | 0,31 | 0,00 | -0,06 |
+| FAVÖK | 0,08 | 0,31 | 0,00 | -0,07 |
 | Net kâr | -0,16 | 0,31 | -0,41 | -0,51 |
 | Özkaynak | 1,79 | 1,90 | 1,31 | 1,50 |
 | Aktif toplamı | 3,56 | 3,70 | 2,14 | 2,26 |
@@ -76,15 +76,15 @@ Hasılatın %312,7 artması brüt kârın 0,12 milyar TL'ye yükselmesine ve bun
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %30,7 | %39,1 |
-| Net kâr marjı | -%40,9 | %12,2 |
-| Özkaynak kârlılığı | -%8,7 | %1,9 |
-| Cari oran | 0,92 | 16,15 |
-| Net borç / özkaynak | 0,03 | -0,03 |
+| Brüt kâr marjı | %30,7 | %41,5 |
+| Net kâr marjı | -%40,9 | %7,1 |
+| Özkaynak kârlılığı | -%8,7 | %0,1 |
+| Cari oran | 0,92 | 2,56 |
+| Net borç / özkaynak | 0,03 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -92,12 +92,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 24 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %312,7 arttı.
-
-**Dikkat gerektirenler**
-
-- Net kâr reel olarak -%6,4 geriledi.
-- Özkaynak kârlılığı -%8,7; sektör medyanı %1,9.
+- Hasılat reel olarak %560,2 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

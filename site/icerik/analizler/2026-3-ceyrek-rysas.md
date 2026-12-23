@@ -1,7 +1,7 @@
 ---
 slug: rysas-2026-3-ceyrek
 baslik: REYSAŞ TAŞIMACILIK VE LOJİSTİK TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %22,6 artması brüt kârın %15,7 yükselmesine paralel olarak brüt kâr marjının %35,4 seviyesinde sektör medyanının %23,0'ını aşmasını sağladı; bu artış faaliyet kârı ve FAVÖK'ün de sırasıyla %17,1 ve %14,8 artmasına yansıyıp net kârın %43,2 yükselerek %21,3 net kâr marjını sektör…
+ozet: Faaliyet nakit akışının negatif (-3,02 milyar TL) olması, artan yatırım harcamasının (%92,7) ve net borcun %13,0 artışının finansal likidite üzerindeki baskısını gösterdi.
 sirket: REYSAŞ TAŞIMACILIK VE LOJİSTİK TİCARET A.Ş.
 kod: RYSAS
 donem: 2026 3. çeyrek
@@ -18,23 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,6 artması brüt kârın %15,7 yükselmesine paralel olarak brüt kâr marjının %35,4 seviyesinde sektör medyanının %23,0'ını aşmasını sağladı; bu artış faaliyet kârı ve FAVÖK'ün de sırasıyla %17,1 ve %14,8 artmasına yansıyıp net kârın %43,2 yükselerek %21,3 net kâr marjını sektör ortalamasının çok üzerinde konumlandırdı. Faaliyet nakit akışının negatif (-3,02 milyar TL) olması, artan yatırım harcamasının (%139,6) ve net borcun %13,0 artışının finansal likidite üzerindeki baskısını gösterdi.
+Faaliyet nakit akışının negatif (-3,02 milyar TL) olması, artan yatırım harcamasının (%92,7) ve net borcun %13,0 artışının finansal likidite üzerindeki baskısını gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %22,6 |
-| Brüt kâr | %15,7 |
-| Faaliyet kârı | %17,1 |
-| FAVÖK | %14,8 |
-| Net kâr | %43,2 |
+| Hasılat | -%5,5 |
+| Brüt kâr | -%10,9 |
+| Faaliyet kârı | -%2,9 |
+| FAVÖK | -%5,6 |
+| Net kâr | %10,4 |
 | Özkaynak | %55,4 |
 | Aktif toplamı | %78,8 |
 | Ticari alacaklar | %10,6 |
 | Stoklar | %245,2 |
 | Net borç | %13,0 |
-| Yatırım harcaması | %139,6 |
+| Yatırım harcaması | %92,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,8 +44,8 @@ Hasılatın %22,6 artması brüt kârın %15,7 yükselmesine paralel olarak brü
 | --- | ---: |
 | Hasılat | 3,83 milyar TL |
 | Brüt kâr | 1,35 milyar TL |
-| Faaliyet kârı | 1,21 milyar TL |
-| FAVÖK | 1,54 milyar TL |
+| Faaliyet kârı | 1,29 milyar TL |
+| FAVÖK | 1,62 milyar TL |
 | Net kâr | 0,81 milyar TL |
 | Özkaynak | 43,77 milyar TL |
 | Aktif toplamı | 66,64 milyar TL |
@@ -62,8 +62,8 @@ Hasılatın %22,6 artması brüt kârın %15,7 yükselmesine paralel olarak brü
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 3,83 | 3,82 | 3,62 | 3,68 |
 | Brüt kâr | 1,35 | 1,39 | 1,10 | 1,47 |
-| Faaliyet kârı | 1,21 | 1,29 | 0,92 | 1,36 |
-| FAVÖK | 1,54 | 1,59 | 1,20 | 1,48 |
+| Faaliyet kârı | 1,29 | 1,31 | 0,92 | 1,36 |
+| FAVÖK | 1,62 | 1,61 | 1,20 | 1,48 |
 | Net kâr | 0,81 | 0,09 | 0,42 | 2,02 |
 | Özkaynak | 43,77 | 39,90 | 36,60 | 32,55 |
 | Aktif toplamı | 66,64 | 59,09 | 49,82 | 44,93 |
@@ -79,15 +79,15 @@ Hasılatın %22,6 artması brüt kârın %15,7 yükselmesine paralel olarak brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %35,4 | %23,0 |
-| Net kâr marjı | %21,3 | -%0,1 |
-| Özkaynak kârlılığı | %1,9 | %0,0 |
-| Cari oran | 1,37 | 1,39 |
-| Net borç / özkaynak | 0,09 | 0,16 |
+| Brüt kâr marjı | %35,4 | %22,4 |
+| Net kâr marjı | %21,3 | -%0,4 |
+| Özkaynak kârlılığı | %1,9 | -%0,1 |
+| Cari oran | 1,37 | 1,37 |
+| Net borç / özkaynak | 0,09 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,12 +95,12 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %22,6 arttı.
-- Net kâr reel olarak %43,2 arttı.
+- Net kâr reel olarak %10,4 arttı.
 
 **Dikkat gerektirenler**
 
-- Brüt marj 2,1 puan daraldı (%37,5 → %35,4).
+- Hasılat reel olarak -%5,5 geriledi.
+- Brüt marj 2,2 puan daraldı (%37,5 → %35,4).
 - Faaliyet nakit akışı net kârın -%371 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

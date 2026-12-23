@@ -1,7 +1,7 @@
 ---
 slug: gozde-2026-2-ceyrek
 baslik: GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor.…
+ozet: Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor.
 sirket: GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: GOZDE
 donem: 2026 2. çeyrek
@@ -18,20 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor. Özkaynak %5,7 artarak 27,50 milyar TL'ye ulaşmış, aktif toplamı %7,6 artışla 28,95 milyar TL olmuş; aynı dönemde net borç %59,0 artışla 1,42 milyar TL'ye çıkmış ve cari oran 0,05 (sektör medyanı 1,47) ile net borç/özkaynak oranı 0,05 (sektör medyanı 0,07) düşük seviyelerde seyrediyor. Faaliyet nakit akışı ise –%98,2 değişimle 0,07 milyar TL'ye düşmüş, bu da negatif kâr ve artan borçla birlikte likidite sıkışıklığını yansıtıyor.
+Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%12,7 |
-| Brüt kâr | -%12,7 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | %5,7 |
 | Aktif toplamı | %7,6 |
-| Ticari alacaklar | %0,5 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Net borç | %59,0 |
 | Faaliyet nakit akışı | -%98,2 |
-| Yatırım harcaması | %31,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%98,2 |
 | Finansman gideri | -%62,4 |
 
@@ -77,15 +77,15 @@ Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negat
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 6 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %100,0 | %94,1 |
-| Net kâr marjı | -%197183,3 | %22,0 |
-| Özkaynak kârlılığı | -%3,4 | %9,8 |
-| Cari oran | 0,05 | 1,47 |
-| Net borç / özkaynak | 0,05 | 0,07 |
+| Brüt kâr marjı | %100,0 | — |
+| Net kâr marjı | -%197183,3 | %24,2 |
+| Özkaynak kârlılığı | -%3,4 | %11,9 |
+| Cari oran | 0,05 | — |
+| Net borç / özkaynak | 0,05 | -0,91 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,7 +94,7 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 6 şirketin **m
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%12,7 geriledi.
-- Özkaynak kârlılığı -%3,4; sektör medyanı %9,8.
+- Özkaynak kârlılığı -%3,4; sektör medyanı %11,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

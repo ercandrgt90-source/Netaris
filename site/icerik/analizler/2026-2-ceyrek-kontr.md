@@ -78,14 +78,14 @@ Aktif toplamının %30,7 artması ve net borcun %13,4 yükselmesi, özkaynaklar�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 4 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%43,9 | %4,7 |
-| Net kâr marjı | -%179,9 | -%67,1 |
-| Özkaynak kârlılığı | -%31,3 | -%7,1 |
-| Cari oran | 0,69 | 1,21 |
+| Brüt kâr marjı | -%43,9 | -%25,4 |
+| Net kâr marjı | -%179,9 | -%135,2 |
+| Özkaynak kârlılığı | -%31,3 | -%22,9 |
+| Cari oran | 0,69 | 0,97 |
 | Net borç / özkaynak | 2,10 | 0,36 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -97,7 +97,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 8 şirketin **m
 - Hasılat reel olarak -%77,8 geriledi.
 - Brüt marj 59,5 puan daraldı (%15,6 → -%43,9).
 - Cari oran 0,69; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
-- Özkaynak kârlılığı -%31,3; sektör medyanı -%7,1.
+- Özkaynak kârlılığı -%31,3; sektör medyanı -%22,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

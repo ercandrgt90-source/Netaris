@@ -1,7 +1,7 @@
 ---
 slug: imasm-2026-3-ceyrek
 baslik: İMAŞ MAKİNA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %30,5 artması brüt kârın %51,0 yükselmesine yol açarken, brüt kâr marjının %57,4 seviyesinde kalması faaliyet kârının %28,1 düşmesine ve FAVÖK'ün %25,8 gerilemesine neden oldu; aynı dönemde net kârın -%8,7'ye gerilemesi özkaynak kârlılığının -%1,9 olmasına yansırken, özkaynakların %13,5…
+ozet: Faaliyet nakit akışının pozitif 0,12 milyar TL'ye çıkması, önceki dönemdeki -0,01 milyar TL'lik negatif akışın tersine dönmesi, yatırım harcamasının %71,1 azalarak 0,02 milyar TL'ye düşmesiyle birlikte sermaye harcamalarının kısıtlandığını gösterdi.
 sirket: İMAŞ MAKİNA SANAYİ A.Ş.
 kod: IMASM
 donem: 2026 3. çeyrek
@@ -18,22 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %30,5 artması brüt kârın %51,0 yükselmesine yol açarken, brüt kâr marjının %57,4 seviyesinde kalması faaliyet kârının %28,1 düşmesine ve FAVÖK'ün %25,8 gerilemesine neden oldu; aynı dönemde net kârın -%8,7'ye gerilemesi özkaynak kârlılığının -%1,9 olmasına yansırken, özkaynakların %13,5 artması aktif toplamındaki %22,8 büyümeyi destekledi. Aktif toplamındaki artış net borcun %127,6 yükselmesiyle birlikte cari oranı 1,16'ya, net borç/özkaynak oranını ise sektör medyanı 0,16'nın hemen üzerine 0,17'ye taşıdı. Faaliyet nakit akışının pozitif 0,12 milyar TL'ye çıkması, önceki dönemdeki -0,01 milyar TL'lik negatif akışın tersine dönmesi, yatırım harcamasının %88,7 azalarak 0,02 milyar TL'ye düşmesiyle birlikte sermaye harcamalarının kısıtlandığını gösterdi.
+Faaliyet nakit akışının pozitif 0,12 milyar TL'ye çıkması, önceki dönemdeki -0,01 milyar TL'lik negatif akışın tersine dönmesi, yatırım harcamasının %71,1 azalarak 0,02 milyar TL'ye düşmesiyle birlikte sermaye harcamalarının kısıtlandığını gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %30,5 |
-| Brüt kâr | %51,0 |
-| Faaliyet kârı | -%28,1 |
-| FAVÖK | -%25,8 |
+| Hasılat | %0,6 |
+| Brüt kâr | %17,3 |
+| Faaliyet kârı | -%45,5 |
+| FAVÖK | -%43,2 |
 | Özkaynak | %13,5 |
 | Aktif toplamı | %22,8 |
 | Ticari alacaklar | %11,8 |
 | Stoklar | %81,0 |
-| Net borç | %127,6 |
-| Yatırım harcaması | -%88,7 |
+| Net borç | %216,5 |
+| Yatırım harcaması | -%71,1 |
+| Finansman gideri | %245,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,10 +51,11 @@ Hasılatın %30,5 artması brüt kârın %51,0 yükselmesine yol açarken, brüt
 | Aktif toplamı | 6,55 milyar TL |
 | Ticari alacaklar | 1,01 milyar TL |
 | Stoklar | 1,25 milyar TL |
-| Net borç | 0,59 milyar TL |
+| Net borç | 0,82 milyar TL |
 | Faaliyet nakit akışı | 0,12 milyar TL |
 | Yatırım harcaması | 0,02 milyar TL |
 | Serbest nakit akışı | 0,10 milyar TL |
+| Finansman gideri | 0,15 milyar TL |
 
 ## Son dört dönem
 
@@ -68,25 +70,25 @@ Hasılatın %30,5 artması brüt kârın %51,0 yükselmesine yol açarken, brüt
 | Aktif toplamı | 6,55 | 6,45 | 5,78 | 5,54 |
 | Ticari alacaklar | 1,01 | 0,92 | 0,96 | 1,17 |
 | Stoklar | 1,25 | 1,05 | 0,74 | 0,56 |
-| Net borç | 0,59 | 0,92 | 0,59 | 0,40 |
+| Net borç | 0,82 | 0,92 | 0,59 | 0,40 |
 | Faaliyet nakit akışı | 0,12 | -0,20 | -0,20 | -0,05 |
 | Yatırım harcaması | 0,02 | 0,01 | 0,04 | 0,10 |
 | Serbest nakit akışı | 0,10 | -0,21 | -0,24 | -0,15 |
-| Finansman gideri | — | 0,01 | 0,04 | 0,15 |
+| Finansman gideri | 0,15 | 0,01 | 0,04 | 0,15 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %57,4 | %23,0 |
-| Net kâr marjı | -%8,7 | -%0,1 |
-| Özkaynak kârlılığı | -%1,9 | %0,0 |
-| Cari oran | 1,16 | 1,39 |
-| Net borç / özkaynak | 0,17 | 0,16 |
+| Brüt kâr marjı | %57,4 | %22,4 |
+| Net kâr marjı | -%8,7 | -%0,4 |
+| Özkaynak kârlılığı | -%1,9 | -%0,1 |
+| Cari oran | 1,16 | 1,37 |
+| Net borç / özkaynak | 0,23 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,8 +96,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %30,5 arttı.
-- Brüt marj 7,8 puan genişledi (%49,6 → %57,4).
+- Brüt marj 8,2 puan genişledi (%49,2 → %57,4).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

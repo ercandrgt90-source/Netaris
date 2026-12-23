@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %68,7 düşmesi, faaliyet kârının negatif 0,53 milyar TL'ye kayması ve net kârın -0,81 milyar TL'ye gerilemesi, aynı dönemde özkaynakların %36,1 artarak 8,82 milyar TL'ye yükselmesiyle paralel bir seyir izledi; bu artış, aktif toplamının %115,1 artarak 33,89 milyar TL'ye ulaşması ve net borcun -21,50 milyar TL'ye (nakit fazlası) genişlemesiyle desteklenmiştir. Faaliyet nakit akışının %18,1 artarak 1,03 milyar TL'ye çıkması, negatif kâr marjı (%-18,4) ve özkaynak kârlılığı (%-9,2) ile birlikte, net borç/özkaynak oranının -2,44 (sektör medyanı -0,01) seviyesine yükselmesinin bir yansımasıdır. Yatırım harcaması sıfır kalmış olsa da, nakit akışı artışı ve özkaynak büyümesi, aktif ve borç yapısındaki genişlemeye rağmen şirketin likidite pozisyonunu korumasına katkı sağlamıştır.
+Hasılatın %68,7 düşmesi, faaliyet kârının negatif 0,53 milyar TL'ye kayması ve net kârın -0,81 milyar TL'ye gerilemesi, aynı dönemde özkaynakların %36,1 artarak 8,82 milyar TL'ye yükselmesiyle paralel bir seyir izledi; bu artış, aktif toplamının %115,1 artarak 33,89 milyar TL'ye ulaşması ve net borcun -21,50 milyar TL'ye (nakit fazlası) genişlemesiyle desteklenmiştir. Faaliyet nakit akışının %18,1 artarak 1,03 milyar TL'ye çıkması, negatif kâr marjı (%-18,4) ve özkaynak kârlılığı (%-9,2) ile birlikte, net borç/özkaynak oranının -2,44 (sektör medyanı -0,01) seviyesine yükselmesinin bir yansımasıdır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -29,7 +29,7 @@ Hasılatın %68,7 düşmesi, faaliyet kârının negatif 0,53 milyar TL'ye kayma
 | Aktif toplamı | %115,1 |
 | Ticari alacaklar | -%1,5 |
 | Faaliyet nakit akışı | %18,1 |
-| Yatırım harcaması | %882,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %17,8 |
 | Finansman gideri | -%59,1 |
 
@@ -71,12 +71,12 @@ Hasılatın %68,7 düşmesi, faaliyet kârının negatif 0,53 milyar TL'ye kayma
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%18,4 | %0,3 |
-| Özkaynak kârlılığı | -%9,2 | -%2,3 |
+| Net kâr marjı | -%18,4 | %7,1 |
+| Özkaynak kârlılığı | -%9,2 | %0,1 |
 | Net borç / özkaynak | -2,44 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -86,7 +86,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%68,7 geriledi.
-- Özkaynak kârlılığı -%9,2; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

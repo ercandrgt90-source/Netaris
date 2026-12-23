@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,9 artması brüt kârı %80,6 yükselterek brüt kâr marjını %11,7 seviyesine getirdi; bu artış faaliyet kârını %101,2 ve net kârı %103,4 artırarak kârlılık oranlarını (net kâr marjı %8,3, özkaynak kârlılığı %1,9) sektör medyanlarının üzerinde konumlandırdı. Özkaynakların %18,4 artması aktif toplamının %14,8 yükselmesiyle birlikte net borç/özkaynak oranını negatif 0,01'e çekti; bu durum cari oranı 1,60 yaparak likiditeyi sektör ortalamasının (1,53) üzerine taşıdı. Faaliyet nakit akışı ise önceki döneme göre %95,3 azalarak 0,46 milyar TL'ye geriledi, bu düşüş yatırım harcamasının %13,9 artmasına rağmen özkaynak ve kârlılık üzerindeki olumlu etkileri sınırlı tutuyor.
+Hasılatın %15,9 artması brüt kârı %80,6 yükselterek brüt kâr marjını %11,7 seviyesine getirdi; bu artış faaliyet kârını %101,2 ve net kârı %103,4 artırarak kârlılık oranlarını (net kâr marjı %8,3, özkaynak kârlılığı %1,9) sektör medyanlarının üzerinde konumlandırdı. Faaliyet nakit akışı ise önceki döneme göre %95,3 azalarak 0,46 milyar TL'ye geriledi, bu düşüş yatırım harcamasının %13,9 artmasına rağmen özkaynak ve kârlılık üzerindeki olumlu etkileri sınırlı tutuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %15,9 artması brüt kârı %80,6 yükselterek brüt kâr marjını 
 | Hasılat | %15,9 |
 | Brüt kâr | %80,6 |
 | Faaliyet kârı | %101,2 |
-| FAVÖK | %46,6 |
+| FAVÖK | %59,4 |
 | Net kâr | %103,4 |
 | Özkaynak | %18,4 |
 | Aktif toplamı | %14,8 |
@@ -65,7 +65,7 @@ Hasılatın %15,9 artması brüt kârı %80,6 yükselterek brüt kâr marjını 
 | Hasılat | 38,81 | 36,19 | 31,67 | 31,80 |
 | Brüt kâr | 4,54 | 3,26 | 2,67 | 3,69 |
 | Faaliyet kârı | 2,98 | 1,89 | 1,53 | 2,54 |
-| FAVÖK | 4,72 | 3,63 | 3,26 | 4,27 |
+| FAVÖK | 4,72 | 3,50 | 3,04 | 4,00 |
 | Net kâr | 3,23 | 7,73 | 1,50 | 1,48 |
 | Özkaynak | 167,20 | 156,06 | 141,36 | 147,58 |
 | Aktif toplamı | 256,30 | 246,58 | 244,03 | 237,24 |
@@ -81,15 +81,15 @@ Hasılatın %15,9 artması brüt kârı %80,6 yükselterek brüt kâr marjını 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 46 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %11,7 | %16,1 |
-| Net kâr marjı | %8,3 | %1,0 |
-| Özkaynak kârlılığı | %1,9 | %0,4 |
-| Cari oran | 1,60 | 1,53 |
-| Net borç / özkaynak | -0,01 | 0,15 |
+| Brüt kâr marjı | %11,7 | %18,4 |
+| Net kâr marjı | %8,3 | %1,3 |
+| Özkaynak kârlılığı | %1,9 | %0,5 |
+| Cari oran | 1,60 | 1,48 |
+| Net borç / özkaynak | -0,01 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

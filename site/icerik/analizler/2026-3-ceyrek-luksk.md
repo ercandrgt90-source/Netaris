@@ -1,7 +1,7 @@
 ---
 slug: luksk-2026-3-ceyrek
 baslik: LÜKS KADİFE TİCARET VE SANAYİİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %14,5 artması, aktif toplamının %31,4 yükselmesiyle paralel bir sermaye genişlemesi sağlarken, brüt kârın %8,8 düşmesi brüt kâr marjının %15,0 seviyesinde sektör medyanının altında kalmasına yol açtı; bu durum faaliyet kârının negatif (-%2,0) ve FAVÖK'ün sıfıra gerilemesinde etkili oldu.…
+ozet: Özkaynakların %34,0 artması ve net borcun %55,4 azalması, net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,19) düşmesi ve cari oranın 2,23 (sektör medyanı 1,32) yükselmesiyle likidite ve finansal yapıdaki iyileşmeyi gösterdi.
 sirket: LÜKS KADİFE TİCARET VE SANAYİİ A.Ş.
 kod: LUKSK
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,5 artması, aktif toplamının %31,4 yükselmesiyle paralel bir sermaye genişlemesi sağlarken, brüt kârın %8,8 düşmesi brüt kâr marjının %15,0 seviyesinde sektör medyanının altında kalmasına yol açtı; bu durum faaliyet kârının negatif (-%2,0) ve FAVÖK'ün sıfıra gerilemesinde etkili oldu. Özkaynakların %34,0 artması ve net borcun %55,4 azalması, net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,20) düşmesi ve cari oranın 2,23 (sektör medyanı 1,32) yükselmesiyle likidite ve finansal yapıdaki iyileşmeyi gösterdi. Net kâr marjı ve özkaynak kârlılığı sektör medyanlarıyla aynı seviyede kalırken, faaliyet nakit akışının %144,5 artması yatırım harcamasının %99,1 düşmesiyle birlikte nakit akışının operasyonlardan daha fazla desteklendiğini gösteriyor.
+Özkaynakların %34,0 artması ve net borcun %55,4 azalması, net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,19) düşmesi ve cari oranın 2,23 (sektör medyanı 1,32) yükselmesiyle likidite ve finansal yapıdaki iyileşmeyi gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,15 +26,18 @@ Hasılatın %14,5 artması, aktif toplamının %31,4 yükselmesiyle paralel bir 
 | --- | ---: |
 | Hasılat | %14,5 |
 | Brüt kâr | -%8,8 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %34,0 |
 | Aktif toplamı | %31,4 |
 | Ticari alacaklar | %46,6 |
 | Stoklar | %37,3 |
 | Net borç | -%55,4 |
 | Faaliyet nakit akışı | %144,5 |
-| Yatırım harcaması | -%99,1 |
-| Serbest nakit akışı | %471,2 |
-| Finansman gideri | -%53,6 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -80,15 +83,15 @@ Hasılatın %14,5 artması, aktif toplamının %31,4 yükselmesiyle paralel bir 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 73 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %15,0 | %16,9 |
-| Net kâr marjı | -%1,7 | -%1,7 |
-| Özkaynak kârlılığı | -%0,1 | -%0,3 |
+| Net kâr marjı | -%1,7 | -%2,1 |
+| Özkaynak kârlılığı | -%0,1 | -%0,4 |
 | Cari oran | 2,23 | 1,32 |
-| Net borç / özkaynak | 0,02 | 0,20 |
+| Net borç / özkaynak | 0,02 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,7 +1,7 @@
 ---
 slug: flap-2026-3-ceyrek
 baslik: FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %52,2 artması aktif toplamının %31,5 yükselmesiyle paralel seyretmiş; bu büyüme özkaynakların %10,4 artmasına ve net borcun %3450,3 artarak 0,07 milyar TL'ye ulaşmasına yol açmış.…
+ozet: Faaliyet ve FAVÖK kârlarının sabit negatif seviyelerde kalması, net kârın -%354,4 gibi aşırı negatif bir marja sürüklenmesine ve özkaynak kârlılığının -%10,3'e gerilemesine neden olmuş.
 sirket: FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.
 kod: FLAP
 donem: 2026 3. çeyrek
@@ -18,21 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %52,2 artması aktif toplamının %31,5 yükselmesiyle paralel seyretmiş; bu büyüme özkaynakların %10,4 artmasına ve net borcun %3450,3 artarak 0,07 milyar TL'ye ulaşmasına yol açmış. Faaliyet ve FAVÖK kârlarının sabit negatif seviyelerde kalması, net kârın -%354,4 gibi aşırı negatif bir marja sürüklenmesine ve özkaynak kârlılığının -%10,3'e gerilemesine neden olmuş.
+Faaliyet ve FAVÖK kârlarının sabit negatif seviyelerde kalması, net kârın -%354,4 gibi aşırı negatif bir marja sürüklenmesine ve özkaynak kârlılığının -%10,3'e gerilemesine neden olmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %17,3 |
+| Brüt kâr | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %10,4 |
 | Aktif toplamı | %31,5 |
 | Ticari alacaklar | %39,3 |
 | Stoklar | %157,3 |
-| Net borç | %3450,3 |
-| Faaliyet nakit akışı | %72,4 |
-| Yatırım harcaması | -%47,5 |
-| Serbest nakit akışı | %113,8 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -78,14 +80,14 @@ Hasılatın %52,2 artması aktif toplamının %31,5 yükselmesiyle paralel seyre
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%0,4 | %16,2 |
-| Net kâr marjı | -%354,4 | -%1,9 |
+| Brüt kâr marjı | -%0,4 | %16,9 |
+| Net kâr marjı | -%354,4 | -%2,1 |
 | Özkaynak kârlılığı | -%10,3 | -%0,4 |
-| Cari oran | 1,04 | 1,35 |
+| Cari oran | 1,04 | 1,32 |
 | Net borç / özkaynak | 0,06 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

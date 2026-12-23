@@ -1,7 +1,7 @@
 ---
 slug: krvgd-2026-3-ceyrek
 baslik: KERVAN GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,4'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti.…
+ozet: Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,5'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti.
 sirket: KERVAN GIDA SANAYİ VE TİCARET A.Ş.
 kod: KRVGD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,4'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti. Faaliyet nakit akışı negatifleşirken yatırım harcaması %85,9 azaldı; bu durum, faaliyet kârının sıfıra inmesi ve FAVÖK'ün %58,3 düşmesiyle birlikte nakit çıkışının sınırlı kalmasına yol açtı.
+Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr marjının %29,1 seviyesinde sektör medyanının %19,5'ünden hâlâ yüksek kalmasını sağladı, ancak net kârın -%4,3'e düşmesiyle kâr marjı negatifleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,6 +26,7 @@ Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr
 | --- | ---: |
 | Hasılat | -%30,4 |
 | Brüt kâr | -%31,2 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%58,3 |
 | Özkaynak | %31,7 |
 | Aktif toplamı | %18,1 |
@@ -79,15 +80,15 @@ Hasılat ve brüt kâr birlikte %30 civarında geriledi; bu düşüş brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 40 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %29,1 | %19,4 |
-| Net kâr marjı | -%4,3 | -%0,2 |
-| Özkaynak kârlılığı | -%1,5 | -%0,0 |
-| Cari oran | 1,49 | 1,58 |
-| Net borç / özkaynak | 0,57 | 0,12 |
+| Brüt kâr marjı | %29,1 | %19,5 |
+| Net kâr marjı | -%4,3 | %0,1 |
+| Özkaynak kârlılığı | -%1,5 | %0,1 |
+| Cari oran | 1,49 | 1,57 |
+| Net borç / özkaynak | 0,57 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

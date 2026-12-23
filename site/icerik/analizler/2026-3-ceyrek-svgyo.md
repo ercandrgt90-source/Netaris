@@ -1,7 +1,7 @@
 ---
 slug: svgyo-2026-3-ceyrek
 baslik: SAVUR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda brüt kâr marjının %100,0 kalmasını sağladı; faaliyet kârı ve FAVÖK ise önceki dönemde neredeyse sıfır iken %84,7 ve %81,2 artarak pozitif seviyelere yükseldi, bu da net kârın negatiften sıfıra geçmesine yol açtı.…
+ozet: Özkaynak ve aktif toplamı %56,6 ve %52,3 artış gösterirken net borç negatiften daha da negatif (-0,55 milyar) oldu; bu durum cari oranın 16,06'ya yükselmesine ve net borç/özkaynak oranının negatif 0,12'ye gerilemesine yansıdı.…
 sirket: SAVUR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: SVGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda brüt kâr marjının %100,0 kalmasını sağladı; faaliyet kârı ve FAVÖK ise önceki dönemde neredeyse sıfır iken %84,7 ve %81,2 artarak pozitif seviyelere yükseldi, bu da net kârın negatiften sıfıra geçmesine yol açtı. Özkaynak ve aktif toplamı %56,6 ve %52,3 artış gösterirken net borç negatiften daha da negatif (-0,55 milyar) oldu; bu durum cari oranın 16,06'ya yükselmesine ve net borç/özkaynak oranının negatif 0,12'ye gerilemesine yansıdı. Net kâr marjı ve özkaynak kârlılığı negatif kalmış olsa da, brüt kâr marjı sektör medyanının %64,3'ünden çok daha yüksek seyrediyor.
+Özkaynak ve aktif toplamı %56,6 ve %52,3 artış gösterirken net borç negatiften daha da negatif (-0,55 milyar) oldu; bu durum cari oranın 16,06'ya yükselmesine ve net borç/özkaynak oranının negatif 0,12'ye gerilemesine yansıdı. Net kâr marjı ve özkaynak kârlılığı negatif kalmış olsa da, brüt kâr marjı sektör medyanının %54,1'ünden çok daha yüksek seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,8 +26,9 @@ Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda br�
 | --- | ---: |
 | Hasılat | -%23,4 |
 | Brüt kâr | -%23,4 |
-| Faaliyet kârı | %84,7 |
-| FAVÖK | %81,2 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %56,6 |
 | Aktif toplamı | %52,3 |
 | Ticari alacaklar | %22,4 |
@@ -57,8 +58,8 @@ Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda br�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,02 | 0,02 | 0,01 | 0,03 |
 | Brüt kâr | 0,02 | 0,02 | 0,01 | 0,03 |
-| Faaliyet kârı | 0,01 | 0,00 | 0,00 | 0,00 |
-| FAVÖK | 0,01 | 0,00 | 0,00 | 0,00 |
+| Faaliyet kârı | 0,01 | 0,01 | 0,00 | 0,03 |
+| FAVÖK | 0,01 | 0,01 | 0,00 | 0,03 |
 | Net kâr | 0,00 | -0,01 | 0,06 | -0,04 |
 | Özkaynak | 4,76 | 4,51 | 4,23 | 3,04 |
 | Aktif toplamı | 6,35 | 6,00 | 5,59 | 4,17 |
@@ -72,14 +73,14 @@ Hasılat ve brüt kâr aynı oranda %23,4 azaldı, bu düşüş aynı oranda br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %100,0 | %64,3 |
-| Net kâr marjı | -%17,8 | %32,8 |
-| Özkaynak kârlılığı | -%0,1 | %1,0 |
-| Cari oran | 16,06 | 11,08 |
+| Brüt kâr marjı | %100,0 | %54,1 |
+| Net kâr marjı | -%17,8 | %15,5 |
+| Özkaynak kârlılığı | -%0,1 | %0,4 |
+| Cari oran | 16,06 | 3,00 |
 | Net borç / özkaynak | -0,12 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -88,7 +89,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirket
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %90,4 arttı.
 - Cari oran 16,06; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**

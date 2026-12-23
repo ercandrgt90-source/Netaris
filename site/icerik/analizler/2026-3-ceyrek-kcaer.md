@@ -1,7 +1,7 @@
 ---
 slug: kcaer-2026-3-ceyrek
 baslik: KOCAER ÇELİK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın hafif düşmesi (%1,2) ardından brüt kâr, faaliyet kârı ve FAVÖK'ün sırasıyla %19,9, %23,0 ve %23,0 artması, brüt kâr marjının %19,3 seviyesinde sektör medyanının (%16,1) üzerinde kalmasını destekledi; bu kârlılık artışı net kârın %530,2 yükselerek %2,9 net kâr marjına (sektör medyanı %1,3)…
+ozet: Özkaynakların %30,9 artması (15,49 milyar TL) aktif toplamının %47,0 artışı (34,66 milyar TL) ile paralel seyretmesi, net borç/özkaynak oranının 0,10'a (sektör medyanı 0,14) düşmesi ve net borcun %51,4 azalması (1,52 milyar TL) sonucunda cari oranın 1,15'e (sektör medyanı 1,48) gerilemesi arasında…
 sirket: KOCAER ÇELİK SANAYİ VE TİCARET A.Ş.
 kod: KCAER
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın hafif düşmesi (%1,2) ardından brüt kâr, faaliyet kârı ve FAVÖK'ün sırasıyla %19,9, %23,0 ve %23,0 artması, brüt kâr marjının %19,3 seviyesinde sektör medyanının (%16,1) üzerinde kalmasını destekledi; bu kârlılık artışı net kârın %530,2 yükselerek %2,9 net kâr marjına (sektör medyanı %1,3) ulaşmasıyla da yansıyor. Özkaynakların %30,9 artması (15,49 milyar TL) aktif toplamının %47,0 artışı (34,66 milyar TL) ile paralel seyretmesi, net borç/özkaynak oranının 0,10'a (sektör medyanı 0,16) düşmesi ve net borcun %51,4 azalması (1,52 milyar TL) sonucunda cari oranın 1,15'e (sektör medyanı 1,48) gerilemesi arasında bir likidite-kaldıraç dengesi oluştu. Faaliyet nakit akışının önceki dönemde negatiften (+1,50 milyar TL) pozitif seviyeye geçmesi, yatırım harcamasının %74,6 azalması (0,14 milyar TL) ile birlikte sermaye harcamalarının kısıtlanması ve nakit üretiminin artması arasındaki ilişkiyi gösteriyor.
+Özkaynakların %30,9 artması (15,49 milyar TL) aktif toplamının %47,0 artışı (34,66 milyar TL) ile paralel seyretmesi, net borç/özkaynak oranının 0,10'a (sektör medyanı 0,14) düşmesi ve net borcun %51,4 azalması (1,52 milyar TL) sonucunda cari oranın 1,15'e (sektör medyanı 1,48) gerilemesi arasında bir likidite-kaldıraç dengesi oluştu. Faaliyet nakit akışının önceki dönemde negatiften (+1,50 milyar TL) pozitif seviyeye geçmesi, yatırım harcamasının %74,6 azalması (0,14 milyar TL) ile birlikte sermaye harcamalarının kısıtlanması ve nakit üretiminin artması arasındaki ilişkiyi gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -78,15 +78,15 @@ Hasılatın hafif düşmesi (%1,2) ardından brüt kâr, faaliyet kârı ve FAV�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %19,3 | %16,1 |
+| Brüt kâr marjı | %19,3 | %18,4 |
 | Net kâr marjı | %2,9 | %1,3 |
 | Özkaynak kârlılığı | %1,4 | %0,5 |
 | Cari oran | 1,15 | 1,48 |
-| Net borç / özkaynak | 0,10 | 0,16 |
+| Net borç / özkaynak | 0,10 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

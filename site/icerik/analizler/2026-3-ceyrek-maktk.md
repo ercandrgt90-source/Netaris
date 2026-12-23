@@ -1,7 +1,7 @@
 ---
 slug: maktk-2026-3-ceyrek
 baslik: MAKİNA TAKIM ENDÜSTRİSİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak faaliyet kârı %36,5 düşerek net kârın negatif %2,2'ye kaymasına neden olmuştur; bu düşüş özkaynakların %29,4 artmasına rağmen özkaynak kârlılığının -%0,3 kalmasına yansımıştır.…
+ozet: Aktif toplamının %25,5 büyümesi ve cari oranın 4,14'e yükselmesi, net borcun %112,8 artışıyla birlikte net borç/özkaynak oranının sektör medyanının altında 0,09 seviyesinde kalmasını sağlamıştır.
 sirket: MAKİNA TAKIM ENDÜSTRİSİ A.Ş.
 kod: MAKTK
 donem: 2026 3. çeyrek
@@ -18,22 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak faaliyet kârı %36,5 düşerek net kârın negatif %2,2'ye kaymasına neden olmuştur; bu düşüş özkaynakların %29,4 artmasına rağmen özkaynak kârlılığının -%0,3 kalmasına yansımıştır. Aktif toplamının %25,5 büyümesi ve cari oranın 4,14'e yükselmesi, net borcun %112,8 artışıyla birlikte net borç/özkaynak oranının sektör medyanının altında 0,09 seviyesinde kalmasını sağlamıştır. Yatırım harcamasındaki %700,8 artış, faaliyet nakit akışının -0,15 milyar TL'ye derinleşmesiyle birlikte şirketin likidite yapısının genişlemesine rağmen kârlılık baskısını artırmıştır.
+Aktif toplamının %25,5 büyümesi ve cari oranın 4,14'e yükselmesi, net borcun %112,8 artışıyla birlikte net borç/özkaynak oranının sektör medyanının altında 0,09 seviyesinde kalmasını sağlamıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %15,8 |
-| Brüt kâr | %5,2 |
-| Faaliyet kârı | -%36,5 |
-| FAVÖK | %6,0 |
+| Hasılat | -%10,7 |
+| Brüt kâr | -%18,9 |
+| Faaliyet kârı | -%51,1 |
+| FAVÖK | -%17,7 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %29,4 |
 | Aktif toplamı | %25,5 |
 | Ticari alacaklar | %17,4 |
 | Stoklar | %31,3 |
 | Net borç | %112,8 |
-| Yatırım harcaması | %700,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -54,6 +55,7 @@ Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak 
 | Faaliyet nakit akışı | -0,15 milyar TL |
 | Yatırım harcaması | 0,01 milyar TL |
 | Serbest nakit akışı | -0,16 milyar TL |
+| Finansman gideri | 0,01 milyar TL |
 
 ## Son dört dönem
 
@@ -72,21 +74,21 @@ Hasılatın %15,8 artması brüt kârın %5,2 yükselmesine yol açmış, ancak 
 | Faaliyet nakit akışı | -0,15 | -0,35 | -0,02 | 0,20 |
 | Yatırım harcaması | 0,01 | 0,01 | 0,00 | 0,05 |
 | Serbest nakit akışı | -0,16 | -0,36 | -0,02 | 0,15 |
-| Finansman gideri | — | 0,02 | 0,00 | 0,05 |
+| Finansman gideri | 0,01 | 0,02 | 0,00 | 0,05 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,1 | %23,0 |
-| Net kâr marjı | -%2,2 | -%0,1 |
-| Özkaynak kârlılığı | -%0,3 | %0,0 |
-| Cari oran | 4,14 | 1,39 |
-| Net borç / özkaynak | 0,09 | 0,16 |
+| Brüt kâr marjı | %25,1 | %22,4 |
+| Net kâr marjı | -%2,2 | -%0,4 |
+| Özkaynak kârlılığı | -%0,3 | -%0,1 |
+| Cari oran | 4,14 | 1,37 |
+| Net borç / özkaynak | 0,09 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,11 +96,11 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %15,8 arttı.
 - Cari oran 4,14; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
+- Hasılat reel olarak -%10,7 geriledi.
 - Brüt marj 2,5 puan daraldı (%27,6 → %25,1).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

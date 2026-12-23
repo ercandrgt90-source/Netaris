@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %40,0 düşmesi net kârın -%21,9'luk marjla -1,67 milyar TL'ye gerilemesine ve özkaynak kârlılığının -%2,6'ya inmesine yol açtı; aynı zamanda faaliyet nakit akışının pozitif 2,56 milyar TL'ye dönmesi, azalan yatırım harcaması (0,13 milyar TL, %74,5 azalış) ile birlikte likiditeyi destekledi. Net borcun %18,4 artması (60,48 milyar TL) aktif toplamının %2,7 yükselmesi (148,63 milyar TL) ile birlikte net borç/özkaynak oranının 0,13 sektör medyanının çok üzerindeki 0,94 seviyesine çıkmasını sağladı. Cari oran 0,87 ile sektör medyanı 0,86'nın hemen üzerinde kalırken, azalan özkaynak (64,68 milyar TL, %8,5 düşüş) bu likidite dengesinin sürdürülebilirliğini sınırlandırıyor.
+Hasılatın %40,0 düşmesi net kârın -%21,9'luk marjla -1,67 milyar TL'ye gerilemesine ve özkaynak kârlılığının -%2,6'ya inmesine yol açtı; aynı zamanda faaliyet nakit akışının pozitif 2,56 milyar TL'ye dönmesi, azalan yatırım harcaması (0,13 milyar TL, %74,5 azalış) ile birlikte likiditeyi destekledi. Net borcun %18,4 artması (60,48 milyar TL) aktif toplamının %2,7 yükselmesi (148,63 milyar TL) ile birlikte net borç/özkaynak oranının 0,13 sektör medyanının çok üzerindeki 0,94 seviyesine çıkmasını sağladı. Cari oran 0,87 ile sektör medyanı 0,86'nın hemen üzerinde kalırken, azalan özkaynak (64,68 milyar TL, %8,5 düşüş) bu likidite dengesinin sürdürülebilirliğini sınırlandırıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -71,12 +71,12 @@ Hasılatın %40,0 düşmesi net kârın -%21,9'luk marjla -1,67 milyar TL'ye g
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%21,9 | %5,0 |
-| Özkaynak kârlılığı | -%2,6 | %0,4 |
+| Net kâr marjı | -%21,9 | %2,1 |
+| Özkaynak kârlılığı | -%2,6 | %0,3 |
 | Cari oran | 0,87 | 0,86 |
 | Net borç / özkaynak | 0,94 | 0,13 |
 

@@ -1,7 +1,7 @@
 ---
 slug: dagi-2026-3-ceyrek
 baslik: DAGİ GİYİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %55,9 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu.…
+ozet: Net kârın negatif seyri özkaynakların %4,3 azalması ve özkaynak kârlılığının düşmesiyle birlikte, cari oranın 0,95'e gerilemesi ve net borç/özkaynak oranının 1,24'e yükselmesiyle likidite ve finansal kaldıraçta sektör medyanının üzerinde bir gerilim oluştu.
 sirket: DAGİ GİYİM SANAYİ VE TİCARET A.Ş.
 kod: DAGI
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt kâr marjının %55,9 seviyesinde kalmasını sağladı; aynı gelir artışı aktif toplamının %18,7 büyümesine ve net borcun %46,1 artarak 1,89 milyar TL'ye yükselmesine neden oldu. Brüt kârdaki artışa rağmen faaliyet kârı sadece %5,7 artarak 0,12 milyar TL'de sabit kaldı ve bu durum net kârın -%10779,9 değişimle -0,21 milyar TL'ye düşmesine, net kâr marjının -%18,2 ve özkaynak kârlılığının -%13,6 olmasına yol açtı. Net kârın negatif seyri özkaynakların %4,3 azalması ve özkaynak kârlılığının düşmesiyle birlikte, cari oranın 0,95'e gerilemesi ve net borç/özkaynak oranının 1,24'e yükselmesiyle likidite ve finansal kaldıraçta sektör medyanının üzerinde bir gerilim oluştu.
+Net kârın negatif seyri özkaynakların %4,3 azalması ve özkaynak kârlılığının düşmesiyle birlikte, cari oranın 0,95'e gerilemesi ve net borç/özkaynak oranının 1,24'e yükselmesiyle likidite ve finansal kaldıraçta sektör medyanının üzerinde bir gerilim oluştu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,8 +26,9 @@ Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt k
 | --- | ---: |
 | Hasılat | %4,0 |
 | Brüt kâr | %11,0 |
-| Faaliyet kârı | -%21,3 |
-| FAVÖK | %11,7 |
+| Faaliyet kârı | -%15,5 |
+| FAVÖK | %15,4 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%4,3 |
 | Aktif toplamı | %18,7 |
 | Ticari alacaklar | -%15,3 |
@@ -46,8 +47,8 @@ Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt k
 | --- | ---: |
 | Hasılat | 1,14 milyar TL |
 | Brüt kâr | 0,64 milyar TL |
-| Faaliyet kârı | 0,12 milyar TL |
-| FAVÖK | 0,26 milyar TL |
+| Faaliyet kârı | 0,13 milyar TL |
+| FAVÖK | 0,27 milyar TL |
 | Net kâr | -0,21 milyar TL |
 | Özkaynak | 1,52 milyar TL |
 | Aktif toplamı | 4,68 milyar TL |
@@ -65,8 +66,8 @@ Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt k
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,14 | 1,17 | 0,79 | 1,03 |
 | Brüt kâr | 0,64 | 0,65 | 0,46 | 0,46 |
-| Faaliyet kârı | 0,12 | 0,11 | -0,03 | -0,12 |
-| FAVÖK | 0,26 | 0,28 | 0,13 | 0,17 |
+| Faaliyet kârı | 0,13 | 0,10 | -0,03 | -0,12 |
+| FAVÖK | 0,27 | 0,27 | 0,13 | 0,17 |
 | Net kâr | -0,21 | -0,04 | -0,09 | 0,02 |
 | Özkaynak | 1,52 | 1,81 | 1,74 | 1,67 |
 | Aktif toplamı | 4,68 | 4,97 | 4,65 | 4,24 |
@@ -82,14 +83,14 @@ Hasılatın %34,9 artması brüt kârın %44,9 yükselmesine yol açarak brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %55,9 | %16,2 |
-| Net kâr marjı | -%18,2 | -%1,9 |
+| Brüt kâr marjı | %55,9 | %16,9 |
+| Net kâr marjı | -%18,2 | -%2,1 |
 | Özkaynak kârlılığı | -%13,6 | -%0,4 |
-| Cari oran | 0,95 | 1,35 |
+| Cari oran | 0,95 | 1,32 |
 | Net borç / özkaynak | 1,24 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

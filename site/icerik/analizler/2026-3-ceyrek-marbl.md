@@ -1,7 +1,7 @@
 ---
 slug: marbl-2026-3-ceyrek
 baslik: TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brüt kâr marjının %47,8 seviyesine ulaşmasına zemin hazırladı; brüt kârdaki bu artış faaliyet kârını %97,9 artırarak FAVÖK'ü %58,8 yükseltti ve net kârın %364,3 artmasına yol açtı.…
+ozet: Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brüt kâr marjının %47,8 seviyesine ulaşmasına zemin hazırladı; brüt kârdaki bu artış faaliyet kârını %97,9 artırarak FAVÖK'ü %66,4 yükseltti ve net kârın %364,3 artmasına yol açtı.…
 sirket: TUREKS TURUNÇ MADENCİLİK İÇ VE DIŞ TİCARET A.Ş.
 kod: MARBL
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brüt kâr marjının %47,8 seviyesine ulaşmasına zemin hazırladı; brüt kârdaki bu artış faaliyet kârını %97,9 artırarak FAVÖK'ü %58,8 yükseltti ve net kârın %364,3 artmasına yol açtı. Yatırım harcamasının %217,3 artması faaliyet nakit akışının negatiften pozitif 0,08 milyar TL'ye dönüşmesini destekledi.
+Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brüt kâr marjının %47,8 seviyesine ulaşmasına zemin hazırladı; brüt kârdaki bu artış faaliyet kârını %97,9 artırarak FAVÖK'ü %66,4 yükseltti ve net kârın %364,3 artmasına yol açtı. Yatırım harcamasının %217,3 artması faaliyet nakit akışının negatiften pozitif 0,08 milyar TL'ye dönüşmesini destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brü
 | Hasılat | %19,6 |
 | Brüt kâr | %40,2 |
 | Faaliyet kârı | %97,9 |
-| FAVÖK | %58,8 |
+| FAVÖK | %66,4 |
 | Net kâr | %364,3 |
 | Özkaynak | %10,9 |
 | Aktif toplamı | %17,7 |
@@ -35,6 +35,7 @@ Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brü
 | Stoklar | %12,2 |
 | Net borç | -%4,2 |
 | Yatırım harcaması | %217,3 |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -63,7 +64,7 @@ Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brü
 | Hasılat | 1,08 | 1,00 | 0,81 | 0,83 |
 | Brüt kâr | 0,52 | 0,37 | 0,30 | 0,34 |
 | Faaliyet kârı | 0,20 | 0,05 | 0,03 | 0,00 |
-| FAVÖK | 0,26 | 0,12 | 0,10 | 0,07 |
+| FAVÖK | 0,26 | 0,13 | 0,09 | 0,06 |
 | Net kâr | 0,09 | 0,04 | -0,01 | -0,09 |
 | Özkaynak | 2,86 | 2,62 | 2,46 | 2,39 |
 | Aktif toplamı | 5,08 | 4,67 | 4,49 | 4,28 |
@@ -79,15 +80,15 @@ Hasılatın %19,6 artması brüt kârın %40,2 yükselmesine, dolayısıyla brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 30 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %47,8 | %18,6 |
-| Net kâr marjı | %8,7 | %2,6 |
-| Özkaynak kârlılığı | %3,3 | %0,8 |
-| Cari oran | 1,61 | 1,59 |
-| Net borç / özkaynak | 0,27 | 0,10 |
+| Brüt kâr marjı | %47,8 | %18,4 |
+| Net kâr marjı | %8,7 | %1,3 |
+| Özkaynak kârlılığı | %3,3 | %0,5 |
+| Cari oran | 1,61 | 1,48 |
+| Net borç / özkaynak | 0,27 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

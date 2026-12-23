@@ -1,7 +1,7 @@
 ---
 slug: bossa-2026-3-ceyrek
 baslik: BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %22,3 artması, aktif toplamının %26,4 yükselmesiyle paralel bir büyüme gösterirken, brüt kârın %52,2 düşmesi brüt kâr marjının %6,5 seviyesine gerilemesine yol açtı; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor.…
+ozet: Özkaynakların %31,7 artması ve cari oranın 1,32 medyanın üzerindeki 2,05 seviyesine yükselmesi, net borcun sadece %1,4 düşmesine rağmen finansal likiditenin güçlendiğini, ancak özkaynak kârlılığının %0,6 negatif kalmasıyla kârlılık açısından hâlâ sektör ortalamasının altında kaldığını gösteriyor.
 sirket: BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş.
 kod: BOSSA
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %22,3 artması, aktif toplamının %26,4 yükselmesiyle paralel bir büyüme gösterirken, brüt kârın %52,2 düşmesi brüt kâr marjının %6,5 seviyesine gerilemesine yol açtı; bu durum, satışların artmasına rağmen maliyetlerin daha hızlı yükseldiğini gösteriyor. Faaliyet kârı ve FAVÖKteki %89,3 ve %32,5 düşüşler, faaliyet nakit akışının %65,6 azalmasıyla birlikte, işletme faaliyetlerinden elde edilen kârın azaldığını ve nakit üretiminin gerilediğini ortaya koyuyor. Özkaynakların %31,7 artması ve cari oranın 1,35 medyanın üzerindeki 2,05 seviyesine yükselmesi, net borcun sadece %1,4 düşmesine rağmen finansal likiditenin güçlendiğini, ancak özkaynak kârlılığının %0,6 negatif kalmasıyla kârlılık açısından hâlâ sektör ortalamasının altında kaldığını gösteriyor.
+Özkaynakların %31,7 artması ve cari oranın 1,32 medyanın üzerindeki 2,05 seviyesine yükselmesi, net borcun sadece %1,4 düşmesine rağmen finansal likiditenin güçlendiğini, ancak özkaynak kârlılığının %0,6 negatif kalmasıyla kârlılık açısından hâlâ sektör ortalamasının altında kaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -81,14 +81,14 @@ Hasılatın %22,3 artması, aktif toplamının %26,4 yükselmesiyle paralel bir 
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %6,5 | %16,2 |
-| Net kâr marjı | -%4,5 | -%1,9 |
+| Brüt kâr marjı | %6,5 | %16,9 |
+| Net kâr marjı | -%4,5 | -%2,1 |
 | Özkaynak kârlılığı | -%0,6 | -%0,4 |
-| Cari oran | 2,05 | 1,35 |
+| Cari oran | 2,05 | 1,32 |
 | Net borç / özkaynak | 0,15 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

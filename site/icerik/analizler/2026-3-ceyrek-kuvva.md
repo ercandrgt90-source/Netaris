@@ -1,7 +1,7 @@
 ---
 slug: kuvva-2026-3-ceyrek
 baslik: KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %96,5 düşmesiyle brüt kâr da sıfıra geriledi ve brüt kâr marjı –%38,4'e indi; aynı dönemde faaliyet kârı –0,01 milyar TL'ye düşerken FAVÖK 0,08 milyar TL olarak artış gösterdi.…
+ozet: Özkaynak %31,1 azalarak 0,46 milyar TL'ye geriledi, net borç %78,3 artarak 0,63 milyar TL oldu ve net borç/özkaynak oranı 1,38'e yükseldi; bu artış aktif toplamının %11,7 artışı (3,18 milyar TL) ve faaliyet nakit akışının –0,08 milyar TL'den 0,27 milyar TL'ye geçişiyle desteklendi.
 sirket: KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.
 kod: KUVVA
 donem: 2026 3. çeyrek
@@ -18,19 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %96,5 düşmesiyle brüt kâr da sıfıra geriledi ve brüt kâr marjı –%38,4'e indi; aynı dönemde faaliyet kârı –0,01 milyar TL'ye düşerken FAVÖK 0,08 milyar TL olarak artış gösterdi. Özkaynak %31,1 azalarak 0,46 milyar TL'ye geriledi, net borç %78,3 artarak 0,63 milyar TL oldu ve net borç/özkaynak oranı 1,38'e yükseldi; bu artış aktif toplamının %11,7 artışı (3,18 milyar TL) ve faaliyet nakit akışının –0,08 milyar TL'den 0,27 milyar TL'ye geçişiyle desteklendi. Yatırım harcaması %3807,5 artarak 0,27 milyar TL'ye ulaştı ve net kâr –0,07 milyar TL (net kâr marjı –%1638,0) ile negatif seyrederek özkaynak kârlılığının –%14,7 olmasına yol açtı.
+Özkaynak %31,1 azalarak 0,46 milyar TL'ye geriledi, net borç %78,3 artarak 0,63 milyar TL oldu ve net borç/özkaynak oranı 1,38'e yükseldi; bu artış aktif toplamının %11,7 artışı (3,18 milyar TL) ve faaliyet nakit akışının –0,08 milyar TL'den 0,27 milyar TL'ye geçişiyle desteklendi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%96,5 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
 | Özkaynak | -%31,1 |
 | Aktif toplamı | %11,7 |
 | Ticari alacaklar | -%4,3 |
 | Stoklar | -%40,7 |
 | Net borç | %78,3 |
-| Yatırım harcaması | %3807,5 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | -%54,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -51,6 +55,7 @@ Hasılatın %96,5 düşmesiyle brüt kâr da sıfıra geriledi ve brüt kâr mar
 | Faaliyet nakit akışı | 0,27 milyar TL |
 | Yatırım harcaması | 0,27 milyar TL |
 | Serbest nakit akışı | 0,00 milyar TL |
+| Finansman gideri | 0,03 milyar TL |
 
 ## Son dört dönem
 
@@ -58,7 +63,7 @@ Hasılatın %96,5 düşmesiyle brüt kâr da sıfıra geriledi ve brüt kâr mar
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,00 | 0,07 | 0,09 | 0,49 |
 | Brüt kâr | 0,00 | 0,00 | 0,01 | 0,07 |
-| Faaliyet kârı | -0,01 | -0,01 | 0,00 | 0,04 |
+| Faaliyet kârı | -0,01 | -0,02 | 0,00 | 0,04 |
 | FAVÖK | 0,08 | 0,02 | 0,13 | 0,21 |
 | Net kâr | -0,07 | -0,01 | 0,02 | -0,26 |
 | Özkaynak | 0,46 | 0,50 | 0,48 | 0,42 |
@@ -69,21 +74,21 @@ Hasılatın %96,5 düşmesiyle brüt kâr da sıfıra geriledi ve brüt kâr mar
 | Faaliyet nakit akışı | 0,27 | -0,01 | 0,01 | -0,02 |
 | Yatırım harcaması | 0,27 | 0,05 | 0,08 | 0,01 |
 | Serbest nakit akışı | 0,00 | -0,06 | -0,07 | -0,03 |
-| Finansman gideri | — | 0,01 | 0,04 | 0,04 |
+| Finansman gideri | 0,03 | 0,01 | 0,04 | 0,04 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 42 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%38,4 | %19,4 |
-| Net kâr marjı | -%1638,0 | -%0,2 |
-| Özkaynak kârlılığı | -%14,7 | -%0,0 |
-| Cari oran | 0,30 | 1,58 |
-| Net borç / özkaynak | 1,38 | 0,12 |
+| Brüt kâr marjı | -%48,2 | %19,5 |
+| Net kâr marjı | -%1638,0 | %0,1 |
+| Özkaynak kârlılığı | -%14,7 | %0,1 |
+| Cari oran | 0,30 | 1,57 |
+| Net borç / özkaynak | 1,38 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -91,8 +96,8 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 42 şir
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%96,5 geriledi.
-- Brüt marj 48,8 puan daraldı (%10,3 → -%38,4).
+- Hasılat reel olarak -%97,3 geriledi.
+- Brüt marj 58,5 puan daraldı (%10,4 → -%48,2).
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

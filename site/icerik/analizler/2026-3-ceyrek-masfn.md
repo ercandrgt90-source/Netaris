@@ -1,7 +1,7 @@
 ---
 slug: masfn-2026-3-ceyrek
 baslik: MASFEN ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş.…
+ozet: Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş.
 sirket: MASFEN ENERJİ A.Ş.
 kod: MASFN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş. Net borcun negatif (-7,62 milyar TL) ve cari oranın 3,67 olması, net borç/özkaynak oranının -0,54 (sektör medyanı 0,09) ile birlikte likiditeyi artırarak faaliyet nakit akışındaki iyileşmeye (-0,31 milyar TL'ye) katkı sağlamış.
+Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net kâr marjının yüksek olması, özkaynak kârlılığının %4,1'e (sektör medyanı %0,3) yükselmesinde etkili olmuş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,10 +26,11 @@ Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net k�
 | --- | ---: |
 | Hasılat | %77,6 |
 | Brüt kâr | -%14,3 |
-| Faaliyet kârı | -%19,2 |
-| FAVÖK | -%16,2 |
+| Faaliyet kârı | -%17,4 |
+| FAVÖK | -%14,5 |
 | Net kâr | -%2,9 |
-| Yatırım harcaması | -%51,7 |
+| Yatırım harcaması | -%55,2 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -50,6 +51,7 @@ Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net k�
 | Faaliyet nakit akışı | -0,31 milyar TL |
 | Yatırım harcaması | 0,05 milyar TL |
 | Serbest nakit akışı | -0,36 milyar TL |
+| Finansman gideri | 0,01 milyar TL |
 
 ## Son dört dönem
 
@@ -57,8 +59,8 @@ Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net k�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 2,10 | 1,32 | 1,21 | 1,18 |
 | Brüt kâr | 0,48 | 0,34 | 0,29 | 0,56 |
-| Faaliyet kârı | 0,43 | 0,32 | 0,29 | 0,54 |
-| FAVÖK | 0,49 | 0,37 | 0,34 | 0,58 |
+| Faaliyet kârı | 0,43 | 0,32 | 0,29 | 0,52 |
+| FAVÖK | 0,49 | 0,37 | 0,34 | 0,57 |
 | Net kâr | 0,58 | 0,72 | 0,33 | 0,60 |
 | Özkaynak | 14,07 | 10,50 | 9,30 | — |
 | Aktif toplamı | 18,50 | 13,20 | 12,40 | — |
@@ -68,21 +70,21 @@ Faaliyet kârı, FAVÖK ve net kârda da düşüşler görülmüş, ancak net k�
 | Faaliyet nakit akışı | -0,31 | 0,62 | -0,18 | -0,67 |
 | Yatırım harcaması | 0,05 | 0,05 | 0,03 | 0,10 |
 | Serbest nakit akışı | -0,36 | 0,58 | -0,21 | -0,77 |
-| Finansman gideri | — | 0,01 | 0,02 | — |
+| Finansman gideri | 0,01 | 0,01 | 0,02 | 0,01 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 32 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %23,0 | %13,1 |
-| Net kâr marjı | %27,7 | %3,6 |
+| Net kâr marjı | %27,7 | %2,1 |
 | Özkaynak kârlılığı | %4,1 | %0,3 |
-| Cari oran | 3,67 | 0,87 |
-| Net borç / özkaynak | -0,54 | 0,09 |
+| Cari oran | 3,67 | 0,86 |
+| Net borç / özkaynak | -0,54 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,7 +1,7 @@
 ---
 slug: lydye-2026-3-ceyrek
 baslik: LYDİA YEŞİL ENERJİ KAYNAKLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %10,6 düşmesiyle brüt kâr negatif –%63,4'e geriledi ve bu durum net kâr marjının -%13 213,1 seviyesine, özkaynak kârlılığının -%183,0'a düşmesine yol açtı; aynı zamanda özkaynakların %44,6 azalması (1,30 milyar TL) aktif toplamının %49,9 düşmesi (1,54 milyar TL) ile paralel seyrederek…
+ozet: Net borcun negatif (-0,03 milyar TL) olması, özkaynakların azalması ve aktiflerin küçülmesiyle birlikte şirketin finansal yapısının sektörel ortalamanın çok altında bir borçlanma profilini koruduğunu gösteriyor.
 sirket: LYDİA YEŞİL ENERJİ KAYNAKLARI A.Ş.
 kod: LYDYE
 donem: 2026 3. çeyrek
@@ -18,18 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %10,6 düşmesiyle brüt kâr negatif –%63,4'e geriledi ve bu durum net kâr marjının -%13 213,1 seviyesine, özkaynak kârlılığının -%183,0'a düşmesine yol açtı; aynı zamanda özkaynakların %44,6 azalması (1,30 milyar TL) aktif toplamının %49,9 düşmesi (1,54 milyar TL) ile paralel seyrederek likiditeyi artıran cari oranı 9,47'ye (sektör medyanı 0,87) yükseltti. FAVÖK %32,0 artarken (0,01 milyar TL) faaliyet kârı -%100'e (-0,02 milyar TL) geriledi; bu, faaliyet nakit akışının -0,87 milyar TL'den 0,00 milyar TL'ye dönüşmesi ve yatırım harcamasının %100 sıfırlanmasıyla birlikte, net borç/özkaynak oranının sektöre göre daha düşük -0,02 (medyan 0,09) kalmasını sağladı. Net borcun negatif (-0,03 milyar TL) olması, özkaynakların azalması ve aktiflerin küçülmesiyle birlikte şirketin finansal yapısının sektörel ortalamanın çok altında bir borçlanma profilini koruduğunu gösteriyor.
+Net borcun negatif (-0,03 milyar TL) olması, özkaynakların azalması ve aktiflerin küçülmesiyle birlikte şirketin finansal yapısının sektörel ortalamanın çok altında bir borçlanma profilini koruduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%10,6 |
-| FAVÖK | %32,0 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | -%44,6 |
 | Aktif toplamı | -%49,9 |
 | Ticari alacaklar | %8,6 |
-| Yatırım harcaması | -%100,0 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -72,15 +76,15 @@ Hasılatın %10,6 düşmesiyle brüt kâr negatif –%63,4'e geriledi ve bu duru
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 30 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%63,4 | %12,2 |
-| Net kâr marjı | -%13213,1 | %3,6 |
+| Brüt kâr marjı | -%63,4 | %13,1 |
+| Net kâr marjı | -%13213,1 | %2,1 |
 | Özkaynak kârlılığı | -%183,0 | %0,3 |
-| Cari oran | 9,47 | 0,87 |
-| Net borç / özkaynak | -0,02 | 0,09 |
+| Cari oran | 9,47 | 0,86 |
+| Net borç / özkaynak | -0,02 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

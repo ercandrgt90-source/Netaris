@@ -1,7 +1,7 @@
 ---
 slug: pamel-2026-3-ceyrek
 baslik: PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %29,2 azaldı ve aynı dönemde net kâr -0,08 milyar TL'ye geriledi; bu kâr düşüşü özkaynakların %33,5 azalmasıyla (0,60 milyar TL) paralel seyrederek özkaynak kârlılığının -%14,1 olmasına yol açtı.…
+ozet: Hasılat %45,5 azaldı ve aynı dönemde net kâr -0,08 milyar TL'ye geriledi; bu kâr düşüşü özkaynakların %33,5 azalmasıyla (0,60 milyar TL) paralel seyrederek özkaynak kârlılığının -%14,1 olmasına yol açtı.
 sirket: PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.
 kod: PAMEL
 donem: 2026 3. çeyrek
@@ -18,17 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılat %29,2 azaldı ve aynı dönemde net kâr -0,08 milyar TL'ye geriledi; bu kâr düşüşü özkaynakların %33,5 azalmasıyla (0,60 milyar TL) paralel seyrederek özkaynak kârlılığının -%14,1 olmasına yol açtı. Aktif toplamı %11,3 artarak 1,35 milyar TL'ye yükselirken net borç -0,01 milyar TL (önceki dönemde 0,00 milyar TL) olduğu için net borç/özkaynak oranı -0,01 olarak gerçekleşti; artan varlıklar ve negatif net borç, cari oranı 1,22 seviyesinde tutarak sektör medyanı 0,86'nın üzerindeydi. Faaliyet nakit akışı 0,00 milyar TL'ye yükselirken yatırım harcaması da aynı seviyede kalmış, bu da net kâr marjının -%698,2 olmasına rağmen nakit akışında bir iyileşme sağladı.
+Hasılat %45,5 azaldı ve aynı dönemde net kâr -0,08 milyar TL'ye geriledi; bu kâr düşüşü özkaynakların %33,5 azalmasıyla (0,60 milyar TL) paralel seyrederek özkaynak kârlılığının -%14,1 olmasına yol açtı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%29,2 |
+| Hasılat | -%45,5 |
 | Özkaynak | -%33,5 |
 | Aktif toplamı | %11,3 |
-| Ticari alacaklar | -%68,7 |
-| Yatırım harcaması | %450,0 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -65,12 +68,12 @@ Hasılat %29,2 azaldı ve aynı dönemde net kâr -0,08 milyar TL'ye geriledi; b
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%698,2 | %5,0 |
-| Özkaynak kârlılığı | -%14,1 | %0,4 |
+| Net kâr marjı | -%698,2 | %2,1 |
+| Özkaynak kârlılığı | -%14,1 | %0,3 |
 | Cari oran | 1,22 | 0,86 |
 | Net borç / özkaynak | -0,01 | 0,13 |
 
@@ -80,7 +83,7 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şi
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%29,2 geriledi.
+- Hasılat reel olarak -%45,5 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -1,7 +1,7 @@
 ---
 slug: megap-2026-1-ceyrek
 baslik: MEGA POLİETİLEN KÖPÜK SANAYİ VE TİCARET A.Ş. 2026 1. çeyrek bilanço analizi
-ozet: Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur.…
+ozet: Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur.
 sirket: MEGA POLİETİLEN KÖPÜK SANAYİ VE TİCARET A.Ş.
 kod: MEGAP
 donem: 2026 1. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur. Aktif toplamının %43,5 azalması özkaynakta %16,1 düşüşle birlikte özkaynak/aktif oranını yükseltirken, net borçta %0,1 azalma ve cari oranın 1,21 seviyesinde kalması net borç/özkaynak oranının 0,38'e sabit kalmasını sağlamıştır. Faaliyet nakit akışının negatiften -0,01 milyar TL'ye iyileşmesi, aynı dönemde FAVÖK'ün %56,3 düşmesiyle birlikte nakit üretimindeki gerilemenin kısmen sınırlı kaldığını göstermektedir.
+Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yansımış; brüt kârdaki azalma ise faaliyet kârının %71,7 ve net kârın %72,7 düşüşüne yol açmış, bu da özkaynak kârlılığının %0,7'ye gerilemesinde etkili olmuştur.
 
 ## 2026 1. çeyrek — bir yıl öncesine göre
 
@@ -27,13 +27,14 @@ Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yans�
 | Hasılat | -%83,5 |
 | Brüt kâr | -%66,8 |
 | Faaliyet kârı | -%71,7 |
-| FAVÖK | -%56,3 |
+| FAVÖK | -%55,3 |
 | Net kâr | -%72,7 |
 | Özkaynak | -%16,1 |
 | Aktif toplamı | -%43,5 |
 | Ticari alacaklar | -%41,0 |
 | Stoklar | %1,7 |
 | Net borç | -%0,1 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -60,7 +61,7 @@ Hasılatın %83,5 düşmesi brüt kârın %66,8 azalmasına paralel olarak yans�
 | Hasılat | 0,50 | 1,21 | 2,19 | 2,84 |
 | Brüt kâr | 0,02 | 0,12 | 0,03 | 0,14 |
 | Faaliyet kârı | 0,01 | 0,10 | 0,01 | 0,13 |
-| FAVÖK | 0,03 | 0,11 | 0,02 | 0,14 |
+| FAVÖK | 0,03 | 0,72 | 0,19 | 0,09 |
 | Net kâr | 0,02 | -0,83 | -0,06 | 0,10 |
 | Özkaynak | 2,30 | 1,99 | 3,04 | 3,00 |
 | Aktif toplamı | 9,16 | 9,13 | 8,15 | 6,90 |
