@@ -1,13 +1,13 @@
 ---
 slug: blcyt-2026-3-ceyrek
 baslik: BİLİCİ YATIRIM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr marjının %14,0 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısında yeterli tasarruf sağlayamadığını gösteriyor; bu durum faaliyet kârının -0,07 milyar TL'ye ve FAVÖK'ün -0,03 milyar TL'ye gerilemesine yol açtı.…
+ozet: Hasılat %23,5 azaldı ve brüt kâr %71,9 geriledi; bu düşüş brüt kâr marjının %38,0'dan %14,0'a düşmesiyle birlikte görülüyor. Özkaynak %17,6 artarak 6,45 milyar TL'ye, aktif toplamı %13,7 artarak 7,38 milyar TL'ye yükselmiş, bu da cari oranı 17,17'den 20,02'ye ve net borç/özkaynak oranını -0,27'den…
 sirket: BİLİCİ YATIRIM SANAYİ VE TİCARET A.Ş.
 kod: BLCYT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-10
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr marjının %14,0 seviyesinde sabit kalması, satış hacmindeki artışın maliyet yapısında yeterli tasarruf sağlayamadığını gösteriyor; bu durum faaliyet kârının -0,07 milyar TL'ye ve FAVÖK'ün -0,03 milyar TL'ye gerilemesine yol açtı. Net kâr marjının -%32,2 ve özkaynak kârlılığının -%0,7 olması, sektör medyanı %1,6 ve %0,3 olan değerlerin çok altında kalması, karlılık kaybının özkaynak büyümesinden bağımsız bir şekilde sürdüğünü ortaya koyuyor.
+Hasılat %23,5 azaldı ve brüt kâr %71,9 geriledi; bu düşüş brüt kâr marjının %38,0'dan %14,0'a düşmesiyle birlikte görülüyor. Özkaynak %17,6 artarak 6,45 milyar TL'ye, aktif toplamı %13,7 artarak 7,38 milyar TL'ye yükselmiş, bu da cari oranı 17,17'den 20,02'ye ve net borç/özkaynak oranını -0,27'den -0,25'e iyileştirmiş. Faaliyet kârı negatifleşip FAVÖK –0,03 milyar TL'ye gerilerken net kâr marjı -%23,4'ten -%32,2'ye düşmüş, bu da net kârın -0,04 milyar TL'den -0,05 milyar TL'ye artmasına paralel bir zarar artışı olarak ortaya çıkıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %11,7 |
-| Brüt kâr | -%48,2 |
+| Hasılat | -%23,5 |
+| Brüt kâr | -%71,9 |
 | Özkaynak | %17,6 |
 | Aktif toplamı | %13,7 |
 | Ticari alacaklar | %13,7 |
 | Stoklar | -%12,8 |
-| Yatırım harcaması | -%94,4 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -59,7 +59,7 @@ Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr
 | Hasılat | 0,14 | 0,16 | 0,13 | 0,24 |
 | Brüt kâr | 0,02 | 0,01 | 0,00 | 0,07 |
 | Faaliyet kârı | -0,07 | 0,05 | -0,03 | 0,00 |
-| FAVÖK | -0,03 | 0,09 | 0,01 | 0,04 |
+| FAVÖK | -0,03 | 0,08 | 0,00 | 0,04 |
 | Net kâr | -0,05 | -0,02 | -0,12 | 0,23 |
 | Özkaynak | 6,45 | 6,18 | 5,74 | 5,35 |
 | Aktif toplamı | 7,38 | 7,07 | 6,73 | 6,23 |
@@ -74,28 +74,24 @@ Hasılatın %11,7 artması, brüt kârın %48,2 düşmesiyle birlikte brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,0 | %14,4 |
-| Net kâr marjı | -%32,2 | %1,6 |
-| Özkaynak kârlılığı | -%0,7 | %0,3 |
+| Brüt kâr marjı | %14,0 | %16,9 |
+| Net kâr marjı | -%32,2 | -%2,1 |
+| Özkaynak kârlılığı | -%0,7 | -%0,4 |
 | Cari oran | 20,02 | 1,32 |
-| Net borç / özkaynak | -0,25 | 0,12 |
+| Net borç / özkaynak | -0,25 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %11,7 arttı.
-
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%36,7 geriledi.
-- Brüt marj 16,2 puan daraldı (%30,1 → %14,0).
+- Hasılat reel olarak -%23,5 geriledi.
+- Brüt marj 24,1 puan daraldı (%38,0 → %14,0).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

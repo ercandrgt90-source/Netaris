@@ -1,13 +1,13 @@
 ---
 slug: entra-2026-3-ceyrek
 baslik: IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %34,2'ye (sektör medyanı %9,0) çıkmasını sağladı; bu kâr artışı özkaynakların %53,6 artmasıyla birlikte özkaynak kârlılığının %1,0 (sektör medyanı %0,7) seviyesine yükselmesine yol açtı.…
+ozet: Hasılatın %33,8 artması net kârın %578,1 yükselmesine paralel olarak net kâr marjının %6,8'den %34,2'ye çıkmasını sağladı; aynı dönemde aktif toplamı %39,8 artarken özkaynak %53,6 artarak özkaynak kârlılığının %0,2'den %1,0'a yükselmesine katkıda bulundu.…
 sirket: IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş.
 kod: ENTRA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-11-10
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %34,2'ye (sektör medyanı %9,0) çıkmasını sağladı; bu kâr artışı özkaynakların %53,6 artmasıyla birlikte özkaynak kârlılığının %1,0 (sektör medyanı %0,7) seviyesine yükselmesine yol açtı. Aktif toplamının %39,8 artması net borcun sadece %6,3 artmasıyla birleşerek net borç/özkaynak oranının 0,25 (sektör medyanı 0,05) seviyesine yükselmesine ve cari oranın 0,30 (sektör medyanı 1,07) seviyesinde kalmasına neden oldu. Faaliyet nakit akışı 0,46 milyar TL iken yatırım harcaması 0,05 milyar TL olduğundan, artan kâr ve özkaynaklar nakit akışının yatırım harcamasını rahatça karşılamasını mümkün kıldı.
+Hasılatın %33,8 artması net kârın %578,1 yükselmesine paralel olarak net kâr marjının %6,8'den %34,2'ye çıkmasını sağladı; aynı dönemde aktif toplamı %39,8 artarken özkaynak %53,6 artarak özkaynak kârlılığının %0,2'den %1,0'a yükselmesine katkıda bulundu. Faaliyet nakit akışı %22,3 azalsa da yatırım harcamasının %40,2 düşmesi, nakit çıkışını sınırlayarak net borç seviyesindeki sınırlı artışla birlikte bilanço yapısını destekledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %73,5 |
-| Net kâr | %779,2 |
+| Hasılat | %33,8 |
+| Net kâr | %578,1 |
 | Özkaynak | %53,6 |
 | Aktif toplamı | %39,8 |
 | Ticari alacaklar | %95,3 |
 | Net borç | %6,3 |
+| Faaliyet nakit akışı | -%22,3 |
+| Yatırım harcaması | -%40,2 |
+| Serbest nakit akışı | -%19,1 |
+| Finansman gideri | -%66,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -46,6 +50,7 @@ Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %3
 | Faaliyet nakit akışı | 0,46 milyar TL |
 | Yatırım harcaması | 0,05 milyar TL |
 | Serbest nakit akışı | 0,40 milyar TL |
+| Finansman gideri | 0,07 milyar TL |
 
 ## Son dört dönem
 
@@ -60,20 +65,20 @@ Hasılatın %73,5 artması net kârı %779,2 yükselterek net kâr marjının %3
 | Faaliyet nakit akışı | 0,46 | 1,35 | 0,44 | 0,47 |
 | Yatırım harcaması | 0,05 | 0,03 | 0,03 | 0,15 |
 | Serbest nakit akışı | 0,40 | 1,32 | 0,41 | 0,33 |
-| Finansman gideri | — | 0,62 | 0,03 | 0,57 |
+| Finansman gideri | 0,07 | 0,62 | 0,03 | 0,57 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 10 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %34,2 | %9,0 |
-| Özkaynak kârlılığı | %1,0 | %0,7 |
-| Cari oran | 0,30 | 1,07 |
-| Net borç / özkaynak | 0,25 | 0,05 |
+| Net kâr marjı | %34,2 | %2,1 |
+| Özkaynak kârlılığı | %1,0 | %0,3 |
+| Cari oran | 0,30 | 0,86 |
+| Net borç / özkaynak | 0,25 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -81,8 +86,8 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 10 şi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %73,5 arttı.
-- Net kâr reel olarak %779,2 arttı.
+- Hasılat reel olarak %33,8 arttı.
+- Net kâr reel olarak %578,1 arttı.
 
 **Dikkat gerektirenler**
 

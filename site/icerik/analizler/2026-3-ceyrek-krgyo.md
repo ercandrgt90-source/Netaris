@@ -1,13 +1,13 @@
 ---
 slug: krgyo-2026-3-ceyrek
 baslik: KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yansımış; artan satış gelirleri özkaynakların %24,3 artması ve aktif toplamının %38,1 genişlemesiyle birlikte şirketin sermaye tabanını güçlendirmiş.…
+ozet: Hasılat %19,8 artarken aktif toplamı %38,1 yükselmiş, bu da özkaynakların %24,3 artışıyla paralel bir büyüme olduğunu gösteriyor; net borç ise -%0,34 artarak (daha negatif) net borç/özkaynak oranını -0,41'e çekmiş.…
 sirket: KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: KRGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-27
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,18 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yansımış; artan satış gelirleri özkaynakların %24,3 artması ve aktif toplamının %38,1 genişlemesiyle birlikte şirketin sermaye tabanını güçlendirmiş. Net borcun -0,07 milyar TL'ye gerilemesi, net borç/özkaynak oranının -0,02'ye düşmesiyle özkaynakların daha fazla kullanılmasını ve faaliyet nakit akışının %27,3 artmasını desteklemiş. Net kâr marjı (%18,0) ve özkaynak kârlılığı (%0,4) sektör medyanlarıyla aynı seviyede kalırken, artan aktif büyüklüğü ve azalan net borç, kârlılık oranlarının sabit kalmasına rağmen bilanço yapısının iyileştiğini göstermektedir.
+Hasılat %19,8 artarken aktif toplamı %38,1 yükselmiş, bu da özkaynakların %24,3 artışıyla paralel bir büyüme olduğunu gösteriyor; net borç ise -%0,34 artarak (daha negatif) net borç/özkaynak oranını -0,41'e çekmiş. Net kâr marjı %6,5'ten %18,0'e yükselmiş, bu artış faaliyet nakit akışının %7,6 artışıyla birlikte şirketin kârlılık verimliliğinin güçlendiğini yansıtıyor. Özkaynak kârlılığı %0,2'den %0,4'e çıkmış ve sektör medyanı %0,4 ile eşitlenmiş, bu da özkaynakların büyümesi ve kârlılık marjının yükselmesinin birlikte gerçekleştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %55,5 |
-| Net kâr | %328,4 |
+| Hasılat | %19,8 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %24,3 |
 | Aktif toplamı | %38,1 |
-| Ticari alacaklar | %120,1 |
-| Faaliyet nakit akışı | %27,3 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | %7,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -42,7 +42,7 @@ Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yans�
 | Özkaynak | 2,91 milyar TL |
 | Aktif toplamı | 3,50 milyar TL |
 | Ticari alacaklar | 0,02 milyar TL |
-| Net borç | -0,07 milyar TL |
+| Net borç | -1,19 milyar TL |
 | Faaliyet nakit akışı | 0,04 milyar TL |
 
 ## Son dört dönem
@@ -54,7 +54,7 @@ Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yans�
 | Özkaynak | 2,91 | 2,74 | 2,60 | 2,41 |
 | Aktif toplamı | 3,50 | 3,27 | 3,04 | 2,77 |
 | Ticari alacaklar | 0,02 | 0,02 | 0,01 | 0,01 |
-| Net borç | -0,07 | -1,07 | -1,20 | -1,11 |
+| Net borç | -1,19 | -1,07 | -1,20 | -1,11 |
 | Faaliyet nakit akışı | 0,04 | -0,02 | -0,01 | 0,20 |
 | Finansman gideri | — | — | — | 0,00 |
 
@@ -62,13 +62,13 @@ Hasılatın %55,5 artması net kârın %328,4 yükselmesine paralel olarak yans�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 41 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %18,0 | %18,0 |
+| Net kâr marjı | %18,0 | %15,5 |
 | Özkaynak kârlılığı | %0,4 | %0,4 |
-| Net borç / özkaynak | -0,02 | 0,04 |
+| Net borç / özkaynak | -0,41 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -76,8 +76,8 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 41 şirket
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %55,5 arttı.
-- Net kâr reel olarak %328,4 arttı.
+- Hasılat reel olarak %19,8 arttı.
+- Net kâr reel olarak %230,1 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

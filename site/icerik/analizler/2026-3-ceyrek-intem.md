@@ -1,13 +1,13 @@
 ---
 slug: intem-2026-3-ceyrek
 baslik: İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %57,7 artması brüt kârın %86,4 yükselmesine yol açarak brüt kâr marjının %60,0 seviyesine, sektör medyanının %18,6'sının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %111,8 artırıp FAVÖK'ü %72,4 yükselterek net kârın %551,8 artmasına ve net kâr marjının %13,5'e (sektör medyanı…
+ozet: Hasılatın %21,5 artması, brüt kârın %42,0 yükselmesiyle birlikte brüt kâr marjının %50,7'den %59,3'e çıkmasına yol açtı; faaliyet kârı ve FAVÖK de sırasıyla %62,8 ve %52,5 artarak kâr kalemlerinin büyümesinde destek sağladı.…
 sirket: İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.
 kod: INTEM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-05
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,25 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %57,7 artması brüt kârın %86,4 yükselmesine yol açarak brüt kâr marjının %60,0 seviyesine, sektör medyanının %18,6'sının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %111,8 artırıp FAVÖK'ü %72,4 yükselterek net kârın %551,8 artmasına ve net kâr marjının %13,5'e (sektör medyanı %3,4) çıkmasına neden oldu. Özkaynakların %43,6 artması aktif toplamının %51,0 yükselmesiyle birlikte özkaynak kârlılığını %7,0 (sektör medyanı %1,2) seviyesine taşıdı; aynı zamanda net borçtaki %49,1 artış net borç/özkaynak oranını 0,08 (sektör medyanı 0,05) hâline getirerek cari oranı 1,32 (sektör medyanı 1,48) altında tutmaya yol açtı. Faaliyet nakit akışının %95,3 artması, yatırım harcamasındaki %461,1 artışa rağmen sıfır seviyesinde kalmasıyla birlikte şirketin likidite profilinin artan kârlılık ve özkaynak büyümesiyle desteklendiğini gösteriyor.
+Hasılatın %21,5 artması, brüt kârın %42,0 yükselmesiyle birlikte brüt kâr marjının %50,7'den %59,3'e çıkmasına yol açtı; faaliyet kârı ve FAVÖK de sırasıyla %62,8 ve %52,5 artarak kâr kalemlerinin büyümesinde destek sağladı. Net kâr %402,2 artarak %3,3'ten %13,5'e yükselen net kâr marjı, özkaynakların %43,6 artması (1,21 milyar TL) ve özkaynak kârlılığının %2,0'den %7,0'e çıkmasıyla birlikte şirketin kârlılık profilini güçlendirdi. Cari oran 1,33'ten 1,32'ye hafif düşerken net borç/özkaynak oranı 0,08 seviyesinde sabit kaldı; bu durum, aktif toplamının %51,0 artışı (4,62 milyar TL) ve net borcun %49,1 artışı (0,10 milyar TL) arasında borç yükünün orantılı bir şekilde kontrol altında tutuldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %57,7 |
-| Brüt kâr | %86,4 |
-| Faaliyet kârı | %111,8 |
-| FAVÖK | %72,4 |
-| Net kâr | %551,8 |
+| Hasılat | %21,5 |
+| Brüt kâr | %42,0 |
+| Faaliyet kârı | %62,8 |
+| FAVÖK | %52,5 |
+| Net kâr | %402,2 |
 | Özkaynak | %43,6 |
 | Aktif toplamı | %51,0 |
 | Ticari alacaklar | %58,2 |
 | Stoklar | %16,8 |
 | Net borç | %49,1 |
-| Faaliyet nakit akışı | %95,3 |
-| Yatırım harcaması | %461,1 |
-| Serbest nakit akışı | %90,3 |
+| Faaliyet nakit akışı | %48,9 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | %45,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -45,9 +45,9 @@ Hasılatın %57,7 artması brüt kârın %86,4 yükselmesine yol açarak brüt k
 | Kalem | Değer |
 | --- | ---: |
 | Hasılat | 0,63 milyar TL |
-| Brüt kâr | 0,38 milyar TL |
+| Brüt kâr | 0,37 milyar TL |
 | Faaliyet kârı | 0,18 milyar TL |
-| FAVÖK | 0,23 milyar TL |
+| FAVÖK | 0,22 milyar TL |
 | Net kâr | 0,08 milyar TL |
 | Özkaynak | 1,21 milyar TL |
 | Aktif toplamı | 4,62 milyar TL |
@@ -63,9 +63,9 @@ Hasılatın %57,7 artması brüt kârın %86,4 yükselmesine yol açarak brüt k
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,63 | 0,64 | 0,50 | 0,62 |
-| Brüt kâr | 0,38 | 0,38 | 0,32 | 0,26 |
-| Faaliyet kârı | 0,18 | 0,15 | 0,10 | 0,03 |
-| FAVÖK | 0,23 | 0,19 | 0,15 | 0,08 |
+| Brüt kâr | 0,37 | 0,37 | 0,32 | 0,26 |
+| Faaliyet kârı | 0,18 | 0,14 | 0,10 | 0,03 |
+| FAVÖK | 0,22 | 0,18 | 0,14 | 0,07 |
 | Net kâr | 0,08 | 0,09 | -0,01 | -0,03 |
 | Özkaynak | 1,21 | 1,06 | 0,92 | 0,85 |
 | Aktif toplamı | 4,62 | 4,57 | 4,28 | 2,48 |
@@ -80,15 +80,15 @@ Hasılatın %57,7 artması brüt kârın %86,4 yükselmesine yol açarak brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 20 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %60,0 | %18,6 |
-| Net kâr marjı | %13,5 | %3,4 |
-| Özkaynak kârlılığı | %7,0 | %1,2 |
-| Cari oran | 1,32 | 1,48 |
-| Net borç / özkaynak | 0,08 | 0,05 |
+| Brüt kâr marjı | %59,3 | %16,9 |
+| Net kâr marjı | %13,5 | -%2,1 |
+| Özkaynak kârlılığı | %7,0 | -%0,4 |
+| Cari oran | 1,32 | 1,32 |
+| Net borç / özkaynak | 0,08 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,10 +96,9 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %57,7 arttı.
-- Net kâr reel olarak %551,8 arttı.
-- Brüt marj 9,2 puan genişledi (%50,7 → %60,0).
-- Özkaynak kârlılığı %7,0; sektör medyanı %1,2.
+- Hasılat reel olarak %21,5 arttı.
+- Net kâr reel olarak %402,2 arttı.
+- Brüt marj 8,6 puan genişledi (%50,7 → %59,3).
 
 **Dikkat gerektirenler**
 

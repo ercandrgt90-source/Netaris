@@ -1,13 +1,13 @@
 ---
 slug: rubns-2026-3-ceyrek
 baslik: RUBENİS TEKSTİL SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %83,3 artması brüt kârın %77,1 yükselmesine paralel olarak yansıdı; brüt kâr marjının %10,0 seviyesinde kalması ise artan satışların maliyet artışıyla dengelendiğini gösteriyor.…
+ozet: Hasılat ve brüt kârın %41,3 ve %34,6 artması, brüt kâr marjının %10,3'ten %9,8'e düşmesiyle birlikte kârın satış hacmine oranının hafif gerilediğini gösterirken, faaliyet kârının %22,2 azalması ve FAVÖK'ün negatiften pozitif seviyeye kayması, faaliyet giderlerinin daha hızlı yükseldiğini işaret…
 sirket: RUBENİS TEKSTİL SANAYİ TİCARET A.Ş.
 kod: RUBNS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-05
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %83,3 artması brüt kârın %77,1 yükselmesine paralel olarak yansıdı; brüt kâr marjının %10,0 seviyesinde kalması ise artan satışların maliyet artışıyla dengelendiğini gösteriyor. Brüt kârdaki artışa rağmen faaliyet kârı negatif bir değere geriledi ve FAVÖK de -0,11 milyar TL'ye düştü; bu, satış dışı giderlerin ve amortismanların brüt kârdan daha hızlı arttığını işaret ediyor. Özkaynak ve aktif toplamındaki %61,8 ve %38,1 artışlar, net borcun %42,0 azalmasıyla birlikte cari oranı 7,66'ya yükselterek likiditeyi güçlendirdi; net borç/özkaynak oranının 0,04 ile sektör medyanının 0,05 altında kalması bu dengeyi destekliyor.
+Hasılat ve brüt kârın %41,3 ve %34,6 artması, brüt kâr marjının %10,3'ten %9,8'e düşmesiyle birlikte kârın satış hacmine oranının hafif gerilediğini gösterirken, faaliyet kârının %22,2 azalması ve FAVÖK'ün negatiften pozitif seviyeye kayması, faaliyet giderlerinin daha hızlı yükseldiğini işaret eder; net kâr ise önceki dönemde –%20,0 iken %1,6'ya yükselerek kârlılıkta bir dönüş sağladı. Bu gelişmeler, sektör medyanı (brüt kâr marjı %16,9, net kâr marjı –%2,1, özkaynak kârlılığı –%0,4, cari oran 1,32, net borç/özkaynak 0,19) ile karşılaştırıldığında, özellikle likidite ve borç yapısında sektöre göre daha avantajlı bir konuma işaret eder.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %83,3 |
-| Brüt kâr | %77,1 |
+| Hasılat | %41,3 |
+| Brüt kâr | %34,6 |
+| Faaliyet kârı | -%22,2 |
 | Özkaynak | %61,8 |
 | Aktif toplamı | %38,1 |
 | Ticari alacaklar | %254,2 |
 | Stoklar | %34,1 |
 | Net borç | -%42,0 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -40,8 +42,8 @@ Hasılatın %83,3 artması brüt kârın %77,1 yükselmesine paralel olarak yans
 | --- | ---: |
 | Hasılat | 0,89 milyar TL |
 | Brüt kâr | 0,09 milyar TL |
-| Faaliyet kârı | -0,01 milyar TL |
-| FAVÖK | -0,11 milyar TL |
+| Faaliyet kârı | 0,07 milyar TL |
+| FAVÖK | -0,03 milyar TL |
 | Net kâr | 0,01 milyar TL |
 | Özkaynak | 6,03 milyar TL |
 | Aktif toplamı | 6,84 milyar TL |
@@ -56,8 +58,8 @@ Hasılatın %83,3 artması brüt kârın %77,1 yükselmesine paralel olarak yans
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,89 | 0,61 | 0,45 | 0,98 |
 | Brüt kâr | 0,09 | 0,31 | -0,04 | 0,12 |
-| Faaliyet kârı | -0,01 | -0,42 | 0,74 | 0,09 |
-| FAVÖK | -0,11 | -0,53 | 0,64 | -0,01 |
+| Faaliyet kârı | 0,07 | -0,44 | 0,74 | 0,09 |
+| FAVÖK | -0,03 | -1,02 | 1,35 | 0,12 |
 | Net kâr | 0,01 | -0,02 | 0,09 | 0,05 |
 | Özkaynak | 6,03 | 5,42 | 4,89 | 3,96 |
 | Aktif toplamı | 6,84 | 6,54 | 6,19 | 5,24 |
@@ -73,15 +75,15 @@ Hasılatın %83,3 artması brüt kârın %77,1 yükselmesine paralel olarak yans
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 20 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %10,0 | %18,6 |
-| Net kâr marjı | %1,6 | %3,4 |
-| Özkaynak kârlılığı | %0,2 | %1,2 |
-| Cari oran | 7,66 | 1,48 |
-| Net borç / özkaynak | 0,04 | 0,05 |
+| Brüt kâr marjı | %9,8 | %16,9 |
+| Net kâr marjı | %1,6 | -%2,1 |
+| Özkaynak kârlılığı | %0,2 | -%0,4 |
+| Cari oran | 7,66 | 1,32 |
+| Net borç / özkaynak | 0,04 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -89,13 +91,8 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %83,3 arttı.
-- Net kâr reel olarak %114,2 arttı.
+- Hasılat reel olarak %41,3 arttı.
 - Faaliyet nakit akışı net kârın 195,42 katı; kâr nakde dönüyor.
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı %0,2; sektör medyanı %1,2.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
