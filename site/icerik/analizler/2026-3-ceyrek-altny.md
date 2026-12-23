@@ -1,13 +1,13 @@
 ---
 slug: altny-2026-3-ceyrek
 baslik: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften 0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör…
+ozet: Hasılatın %91,6 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %84,8-%824,7 arasında artışlara yol açmış; bu artışlar brüt kâr marjının %53,0'dan %51,1'e hafif düşmesine rağmen net kâr marjının %4,1'den %19,9'a yükselmesiyle kârlılıkta belirgin iyileşme olarak yansımıştır.…
 sirket: ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.
 kod: ALTNY
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-17
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyrederek brüt kâr marjının %51,1 seviyesine, sektör medyanının %23,0'ının çok üzerine çıkmasını sağladı; bu artış faaliyet kârını %157,6 artırıp net kârı negatiften 0,21 milyar pozitife taşıdı ve net kâr marjını %19,9'a, sektör medyanı –%0,1 iken, yükseltti. Özkaynakların %31,0 artması aktif toplamının %48,5 yükselmesiyle birlikte özkaynak kârlılığını %3,3'e, sektör medyanı %0,0 iken, yükseltti; aynı zamanda net borç %169,8 artarak net borç/özkaynak oranını 0,47'ye, sektör medyanı 0,16 iken, yükseltti. Faaliyet nakit akışı negatiften -0,14 milyar'a iyileşirken yatırım harcaması %33,0 azalarak sermaye harcamasının daralması, cari oranı 1,17'ye, sektör medyanı 1,43 iken, gerilemesine yol açtı.
+Hasılatın %91,6 artması brüt kâr, faaliyet kârı, FAVÖK ve net kârda da %84,8-%824,7 arasında artışlara yol açmış; bu artışlar brüt kâr marjının %53,0'dan %51,1'e hafif düşmesine rağmen net kâr marjının %4,1'den %19,9'a yükselmesiyle kârlılıkta belirgin iyileşme olarak yansımıştır. Özkaynak %31,0 artarken aktif toplamı %48,5 yükselmiş, fakat net borç %169,8 artmış ve net borç/özkaynak oranı 0,23'ten 0,47'ye çıkmış; aynı dönemde faaliyet nakit akışı –0,14 milyar TL'ye iyileşirken yatırım harcaması %46,7 azalarak 0,06 milyar TL'ye gerilemiştir. Cari oran 1,43'ten 1,17'ye düşmüş, bu da likidite seviyesinin hafif gerilemesine işaret ederken, sektör medyanı (1,37) altında kalmıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %148,6 |
-| Brüt kâr | %139,8 |
-| Faaliyet kârı | %157,6 |
-| FAVÖK | %58,7 |
+| Hasılat | %91,6 |
+| Brüt kâr | %84,8 |
+| Faaliyet kârı | %171,9 |
+| FAVÖK | %103,7 |
+| Net kâr | %824,7 |
 | Özkaynak | %31,0 |
 | Aktif toplamı | %48,5 |
 | Ticari alacaklar | %69,3 |
-| Stoklar | %40,9 |
+| Stoklar | %86,0 |
 | Net borç | %169,8 |
-| Yatırım harcaması | -%33,0 |
+| Yatırım harcaması | -%46,7 |
+| Finansman gideri | %47,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,17 +45,18 @@ Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyreder
 | --- | ---: |
 | Hasılat | 1,07 milyar TL |
 | Brüt kâr | 0,55 milyar TL |
-| Faaliyet kârı | 0,30 milyar TL |
+| Faaliyet kârı | 0,41 milyar TL |
 | FAVÖK | 0,49 milyar TL |
 | Net kâr | 0,21 milyar TL |
 | Özkaynak | 6,38 milyar TL |
 | Aktif toplamı | 13,74 milyar TL |
 | Ticari alacaklar | 1,66 milyar TL |
-| Stoklar | 2,08 milyar TL |
+| Stoklar | 2,75 milyar TL |
 | Net borç | 3,00 milyar TL |
 | Faaliyet nakit akışı | -0,14 milyar TL |
 | Yatırım harcaması | 0,06 milyar TL |
 | Serbest nakit akışı | -0,21 milyar TL |
+| Finansman gideri | 0,06 milyar TL |
 
 ## Son dört dönem
 
@@ -61,32 +64,32 @@ Hasılatın %148,6 artması brüt kârın %139,8 yükselmesiyle paralel seyreder
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,07 | 0,88 | 0,60 | 1,40 |
 | Brüt kâr | 0,55 | 0,23 | 0,24 | 0,25 |
-| Faaliyet kârı | 0,30 | 0,15 | 0,10 | 0,09 |
-| FAVÖK | 0,49 | 0,35 | 0,30 | 0,28 |
+| Faaliyet kârı | 0,41 | 0,07 | 0,10 | 0,09 |
+| FAVÖK | 0,49 | 0,11 | 0,20 | 0,16 |
 | Net kâr | 0,21 | 0,04 | -0,11 | 0,08 |
 | Özkaynak | 6,38 | 5,89 | 5,53 | 5,10 |
 | Aktif toplamı | 13,74 | 12,32 | 10,89 | 9,66 |
 | Ticari alacaklar | 1,66 | 1,38 | 1,23 | 1,36 |
-| Stoklar | 2,08 | 2,52 | 2,13 | 1,43 |
+| Stoklar | 2,75 | 2,52 | 2,13 | 1,43 |
 | Net borç | 3,00 | 2,27 | 1,91 | 1,59 |
 | Faaliyet nakit akışı | -0,14 | 0,19 | 0,22 | -0,06 |
 | Yatırım harcaması | 0,06 | 0,01 | 0,01 | 0,10 |
 | Serbest nakit akışı | -0,21 | 0,18 | 0,21 | -0,16 |
-| Finansman gideri | — | 0,05 | 0,04 | 0,05 |
+| Finansman gideri | 0,06 | 0,05 | 0,04 | 0,05 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %51,1 | %23,0 |
-| Net kâr marjı | %19,9 | -%0,1 |
-| Özkaynak kârlılığı | %3,3 | %0,0 |
-| Cari oran | 1,17 | 1,43 |
-| Net borç / özkaynak | 0,47 | 0,16 |
+| Brüt kâr marjı | %51,1 | %22,4 |
+| Net kâr marjı | %19,9 | -%0,4 |
+| Özkaynak kârlılığı | %3,3 | -%0,1 |
+| Cari oran | 1,17 | 1,37 |
+| Net borç / özkaynak | 0,47 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,8 +97,8 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %148,6 arttı.
-- Net kâr reel olarak %570,9 arttı.
+- Hasılat reel olarak %91,6 arttı.
+- Net kâr reel olarak %824,7 arttı.
 
 **Dikkat gerektirenler**
 

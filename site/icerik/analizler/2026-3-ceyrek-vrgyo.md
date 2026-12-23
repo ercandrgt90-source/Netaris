@@ -1,13 +1,13 @@
 ---
 slug: vrgyo-2026-3-ceyrek
 baslik: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum, net…
+ozet: Özkaynak 5,56 milyar TL'ye ( %8,8 artış) ve aktif toplamı 9,21 milyar TL'ye ( %14,3 artış) yükselmiş, ancak özkaynak kârlılığı -%2,3'e gerileyerek önceki %2,4'ten düşmüş; bu, varlık büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu gösteriyor.
 sirket: VERA KONSEPT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: VRGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-24
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,17 +18,18 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net kârın -%228,8 gibi negatif bir marjda kalması net borcun %828,4 artışına (1,45 milyar TL'ye) paralel bir özkaynak artışı (%8,8, 5,56 milyar TL) ile birlikte özkaynak kârlılığının -%2,3'e gerilemesine yol açtı; bu durum, net borç/özkaynak oranının sektör medyanının 0,04'ünden çok daha yüksek 0,26'ya çıkmasıyla da ilişkilidir.
+Özkaynak 5,56 milyar TL'ye ( %8,8 artış) ve aktif toplamı 9,21 milyar TL'ye ( %14,3 artış) yükselmiş, ancak özkaynak kârlılığı -%2,3'e gerileyerek önceki %2,4'ten düşmüş; bu, varlık büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %111,0 |
+| Hasılat | %62,7 |
 | Özkaynak | %8,8 |
 | Aktif toplamı | %14,3 |
 | Ticari alacaklar | %220,3 |
-| Net borç | %828,4 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -41,7 +42,7 @@ Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net k
 | Özkaynak | 5,56 milyar TL |
 | Aktif toplamı | 9,21 milyar TL |
 | Ticari alacaklar | 0,46 milyar TL |
-| Net borç | 1,45 milyar TL |
+| Net borç | 1,88 milyar TL |
 | Faaliyet nakit akışı | 0,06 milyar TL |
 
 ## Son dört dönem
@@ -53,7 +54,7 @@ Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net k
 | Özkaynak | 5,56 | 5,39 | 4,89 | 4,89 |
 | Aktif toplamı | 9,21 | 8,85 | 7,96 | 7,72 |
 | Ticari alacaklar | 0,46 | 0,49 | 0,02 | 0,13 |
-| Net borç | 1,45 | 1,60 | 1,15 | 1,24 |
+| Net borç | 1,88 | 1,60 | 1,15 | 1,24 |
 | Faaliyet nakit akışı | 0,06 | -0,42 | 3,97 | -0,10 |
 | Finansman gideri | — | 0,04 | — | 0,07 |
 
@@ -61,13 +62,13 @@ Hasılatın %111,0 artmasıyla birlikte aktif toplamı %14,3 yükselirken, net k
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | -%228,8 | %22,3 |
-| Özkaynak kârlılığı | -%2,3 | %0,7 |
-| Net borç / özkaynak | 0,26 | 0,04 |
+| Net kâr marjı | -%228,8 | %15,5 |
+| Özkaynak kârlılığı | -%2,3 | %0,4 |
+| Net borç / özkaynak | 0,34 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -75,7 +76,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 38 şirket
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %111,0 arttı.
+- Hasılat reel olarak %62,7 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

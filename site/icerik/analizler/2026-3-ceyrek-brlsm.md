@@ -1,13 +1,13 @@
 ---
 slug: brlsm-2026-3-ceyrek
 baslik: BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %78,3 artması aktif toplamının %56,7 yükselmesiyle paralel bir büyüme sağlarken, brüt kârın %33,7 artışı marjın %11,2 seviyesinde kalması ve net kârın –%1,1'e düşmesi, faaliyet kârı ve FAVÖK'ün sırasıyla –%30,1 ve –%25,0 değişim göstermesiyle kârlılıkta gerilemeye işaret ediyor; bu durum…
+ozet: Hasılat %37,5 artarak 2,11 milyar TL'ye yükselirken brüt kâr sadece %3,0 artışla 0,24 milyar TL, brüt kâr marjı ise %14,9'dan %11,2'ye gerileyerek sektör medyanının (%22,4) çok altında kaldı; aynı dönemde faaliyet kârı %46,1 düşerek 0,16 milyar TL, FAVÖK %42,1 azalarak 0,18 milyar TL ve net kâr…
 sirket: BİRLEŞİM MÜHENDİSLİK ISITMA SOĞUTMA HAVALANDIRMA SANAYİ VE TİCARET A.Ş.
 kod: BRLSM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %78,3 artması aktif toplamının %56,7 yükselmesiyle paralel bir büyüme sağlarken, brüt kârın %33,7 artışı marjın %11,2 seviyesinde kalması ve net kârın –%1,1'e düşmesi, faaliyet kârı ve FAVÖK'ün sırasıyla –%30,1 ve –%25,0 değişim göstermesiyle kârlılıkta gerilemeye işaret ediyor; bu durum özkaynak kârlılığının –%1,5'e inmesi ve özkaynakların %4,5 azalarak 1,63 milyar TL'ye gerilemesiyle de tutarlı. Net borcun %57,4 azalması (0,41 milyar TL) cari oranı 1,15'e yükselterek likiditeyi bir ölçüde iyileştirirken, net borç/özkaynak oranının 0,25 (sektör medyanı 0,16) olması finansal kaldıraçta sektöre göre daha yüksek bir seviyeyi gösteriyor. Faaliyet nakit akışının önceki dönemdeki –0,31 milyar TL'den 0,32 milyar TL'ye geçmesi, yatırım harcamasının %48,3 düşmesiyle birlikte sermaye harcamalarının kısıtlanması ve nakit üretiminin artması arasında bir denge oluştuğunu ortaya koyuyor.
+Hasılat %37,5 artarak 2,11 milyar TL'ye yükselirken brüt kâr sadece %3,0 artışla 0,24 milyar TL, brüt kâr marjı ise %14,9'dan %11,2'ye gerileyerek sektör medyanının (%22,4) çok altında kaldı; aynı dönemde faaliyet kârı %46,1 düşerek 0,16 milyar TL, FAVÖK %42,1 azalarak 0,18 milyar TL ve net kâr marjı -%0,3'ten -%1,1'e kötüleşti. Cari oran 1,38'den 1,15'e gerileyerek sektör medyanı (1,37) altında seyrediyor, bu da likidite seviyesinin azaldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %78,3 |
-| Brüt kâr | %33,7 |
-| Faaliyet kârı | -%30,1 |
-| FAVÖK | -%25,0 |
+| Hasılat | %37,5 |
+| Brüt kâr | %3,0 |
+| Faaliyet kârı | -%46,1 |
+| FAVÖK | -%42,1 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%4,5 |
 | Aktif toplamı | %56,7 |
-| Ticari alacaklar | %86,6 |
+| Ticari alacaklar | %92,4 |
 | Stoklar | %8,7 |
-| Net borç | -%57,4 |
-| Yatırım harcaması | -%48,3 |
+| Net borç | -%14,6 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | %2,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -48,12 +50,13 @@ Hasılatın %78,3 artması aktif toplamının %56,7 yükselmesiyle paralel bir b
 | Net kâr | -0,02 milyar TL |
 | Özkaynak | 1,63 milyar TL |
 | Aktif toplamı | 8,55 milyar TL |
-| Ticari alacaklar | 5,03 milyar TL |
+| Ticari alacaklar | 5,19 milyar TL |
 | Stoklar | 0,50 milyar TL |
-| Net borç | 0,41 milyar TL |
+| Net borç | 0,83 milyar TL |
 | Faaliyet nakit akışı | 0,32 milyar TL |
 | Yatırım harcaması | 0,01 milyar TL |
 | Serbest nakit akışı | 0,31 milyar TL |
+| Finansman gideri | 0,18 milyar TL |
 
 ## Son dört dönem
 
@@ -66,27 +69,27 @@ Hasılatın %78,3 artması aktif toplamının %56,7 yükselmesiyle paralel bir b
 | Net kâr | -0,02 | -0,23 | -0,09 | -0,18 |
 | Özkaynak | 1,63 | 1,57 | 1,61 | 1,60 |
 | Aktif toplamı | 8,55 | 7,50 | 6,47 | 5,35 |
-| Ticari alacaklar | 5,03 | 4,42 | 3,47 | 2,62 |
+| Ticari alacaklar | 5,19 | 4,42 | 3,47 | 2,62 |
 | Stoklar | 0,50 | 0,63 | 0,48 | 0,42 |
-| Net borç | 0,41 | 0,80 | 0,55 | 0,63 |
+| Net borç | 0,83 | 0,80 | 0,55 | 0,63 |
 | Faaliyet nakit akışı | 0,32 | -0,16 | 0,42 | 0,04 |
 | Yatırım harcaması | 0,01 | 0,00 | 0,00 | 0,03 |
 | Serbest nakit akışı | 0,31 | -0,16 | 0,41 | 0,01 |
-| Finansman gideri | — | 0,11 | 0,13 | 0,17 |
+| Finansman gideri | 0,18 | 0,11 | 0,13 | 0,17 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %11,2 | %23,0 |
-| Net kâr marjı | -%1,1 | -%0,1 |
-| Özkaynak kârlılığı | -%1,5 | %0,0 |
-| Cari oran | 1,15 | 1,39 |
-| Net borç / özkaynak | 0,25 | 0,16 |
+| Brüt kâr marjı | %11,2 | %22,4 |
+| Net kâr marjı | -%1,1 | -%0,4 |
+| Özkaynak kârlılığı | -%1,5 | -%0,1 |
+| Cari oran | 1,15 | 1,37 |
+| Net borç / özkaynak | 0,51 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,7 +97,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %78,3 arttı.
+- Hasılat reel olarak %37,5 arttı.
 
 **Dikkat gerektirenler**
 

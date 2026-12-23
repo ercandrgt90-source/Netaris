@@ -1,13 +1,13 @@
 ---
 slug: egeen-2026-3-ceyrek
 baslik: EGE ENDÜSTRİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %93,4 artması brüt kârın %146,2 yükselmesine, dolayısıyla brüt kâr marjının %31,7'ye (sektör medyanı %16,9) çıkmasına yol açtı; brüt kârdaki bu artış faaliyet kârının %340,6 yükselmesini ve FAVÖK ile net kârın sırasıyla %161,2 ve %2348,9 artmasını destekledi.…
+ozet: Hasılatın %49,2 artması brüt kârın %89,8 yükselmesine ve brüt kâr marjının %24,9'dan %31,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %203,7 artması ve net kâr marjının %1,4'ten %17,9'a yükselmesiyle birlikte özkaynak kârlılığının %0,2'den %3,6'ya çıkmasına da yansıdı.…
 sirket: EGE ENDÜSTRİ VE TİCARET A.Ş.
 kod: EGEEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-17
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %93,4 artması brüt kârın %146,2 yükselmesine, dolayısıyla brüt kâr marjının %31,7'ye (sektör medyanı %16,9) çıkmasına yol açtı; brüt kârdaki bu artış faaliyet kârının %340,6 yükselmesini ve FAVÖK ile net kârın sırasıyla %161,2 ve %2348,9 artmasını destekledi. Net kârın büyük artışı özkaynak kârlılığını %3,6'ya (sektör medyanı -%0,1) taşıdı ve özkaynakların %30,9 artmasıyla birlikte aktif toplamı %26,1 artarak cari oranı 3,33 (sektör medyanı 1,38) seviyesine yükseltti. Net borcun -0,05 milyar TL'ye (önceki -0,07) gerilemesi, net borç/özkaynak oranının 0,00 (sektör medyanı 0,18) kalmasına rağmen, faaliyet nakit akışının %77,8 düşmesi ve yatırım harcamasının %62,8 azalmasıyla likidite akışının gerilediğini gösteriyor.
+Hasılatın %49,2 artması brüt kârın %89,8 yükselmesine ve brüt kâr marjının %24,9'dan %31,7'ye çıkmasına yol açtı; bu artış faaliyet kârının %203,7 artması ve net kâr marjının %1,4'ten %17,9'a yükselmesiyle birlikte özkaynak kârlılığının %0,2'den %3,6'ya çıkmasına da yansıdı. Net borçun -0,05 milyar TL'ye (sektör medyanı 0,19) gerilemesi özkaynakların %30,9 artmasıyla birlikte cari oranı 3,46'dan 3,33'e düşürürken, faaliyet nakit akışı %81,8 azalarak 0,04 milyar TL'ye (sektör medyanı %16,9) geriledi. Yatırım harcamasının %70,8 azalması ise faaliyet nakit akışındaki düşüşle paralel bir azalmayı gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %93,4 |
-| Brüt kâr | %146,2 |
-| Faaliyet kârı | %340,6 |
-| FAVÖK | %161,2 |
-| Net kâr | %2348,9 |
+| Hasılat | %49,2 |
+| Brüt kâr | %89,8 |
+| Faaliyet kârı | %203,7 |
+| FAVÖK | %85,0 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %30,9 |
 | Aktif toplamı | %26,1 |
 | Ticari alacaklar | %150,4 |
-| Stoklar | -%0,7 |
-| Faaliyet nakit akışı | -%77,8 |
-| Yatırım harcaması | -%62,8 |
+| Stoklar | %1,3 |
+| Faaliyet nakit akışı | -%81,8 |
+| Yatırım harcaması | -%70,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,13 +44,13 @@ Hasılatın %93,4 artması brüt kârın %146,2 yükselmesine, dolayısıyla br�
 | --- | ---: |
 | Hasılat | 2,00 milyar TL |
 | Brüt kâr | 0,63 milyar TL |
-| Faaliyet kârı | 0,43 milyar TL |
-| FAVÖK | 0,54 milyar TL |
+| Faaliyet kârı | 0,38 milyar TL |
+| FAVÖK | 0,49 milyar TL |
 | Net kâr | 0,36 milyar TL |
 | Özkaynak | 10,04 milyar TL |
 | Aktif toplamı | 12,73 milyar TL |
 | Ticari alacaklar | 1,53 milyar TL |
-| Stoklar | 1,22 milyar TL |
+| Stoklar | 1,24 milyar TL |
 | Net borç | -0,05 milyar TL |
 | Faaliyet nakit akışı | 0,04 milyar TL |
 | Yatırım harcaması | 0,08 milyar TL |
@@ -62,13 +62,13 @@ Hasılatın %93,4 artması brüt kârın %146,2 yükselmesine, dolayısıyla br�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 2,00 | 1,43 | 1,12 | 1,07 |
 | Brüt kâr | 0,63 | 0,34 | 0,09 | 0,09 |
-| Faaliyet kârı | 0,43 | 0,18 | -0,08 | -0,01 |
-| FAVÖK | 0,54 | 0,29 | 0,03 | 0,09 |
+| Faaliyet kârı | 0,38 | 0,18 | -0,08 | -0,01 |
+| FAVÖK | 0,49 | 0,26 | -0,02 | 0,00 |
 | Net kâr | 0,36 | 0,04 | -0,13 | -0,18 |
 | Özkaynak | 10,04 | 9,13 | 8,45 | 7,82 |
 | Aktif toplamı | 12,73 | 11,38 | 10,74 | 10,23 |
 | Ticari alacaklar | 1,53 | 0,88 | 0,61 | 0,45 |
-| Stoklar | 1,22 | 1,05 | 1,17 | 1,27 |
+| Stoklar | 1,24 | 1,05 | 1,17 | 1,27 |
 | Net borç | -0,05 | -0,06 | -0,07 | -0,22 |
 | Faaliyet nakit akışı | 0,04 | 0,04 | -0,16 | 0,53 |
 | Yatırım harcaması | 0,08 | 0,08 | 0,08 | 0,03 |
@@ -79,15 +79,15 @@ Hasılatın %93,4 artması brüt kârın %146,2 yükselmesine, dolayısıyla br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 57 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %31,7 | %16,9 |
-| Net kâr marjı | %17,9 | -%0,9 |
-| Özkaynak kârlılığı | %3,6 | -%0,1 |
-| Cari oran | 3,33 | 1,38 |
-| Net borç / özkaynak | 0,00 | 0,18 |
+| Net kâr marjı | %17,9 | -%2,1 |
+| Özkaynak kârlılığı | %3,6 | -%0,4 |
+| Cari oran | 3,33 | 1,32 |
+| Net borç / özkaynak | 0,00 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,8 +95,8 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %93,4 arttı.
-- Net kâr reel olarak %2348,9 arttı.
+- Hasılat reel olarak %49,2 arttı.
+- Net kâr reel olarak %1787,3 arttı.
 - Brüt marj 6,8 puan genişledi (%24,9 → %31,7).
 
 **Dikkat gerektirenler**

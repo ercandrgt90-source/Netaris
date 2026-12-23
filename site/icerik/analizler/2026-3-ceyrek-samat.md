@@ -1,13 +1,13 @@
 ---
 slug: samat-2026-3-ceyrek
 baslik: SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %173,7 artması brüt kârın %304,6 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %37,8 seviyesine ulaşmasını sağlamış; brüt kârdaki artışın ardından faaliyet kârı negatiften pozitif 0,01 milyar TL'ye dönmüş ve net kâr %73,3 marjla 0,04 milyar TL'ye yükselmiştir.…
+ozet: Net kâr marjı %73,3 (sektör medyanı -%0,4) ve özkaynak kârlılığı %5,0 (sektör medyanı -%0,1) artışları, satışların ve kâr marjlarının yükselmesinin özkaynak verimliliğine yansıdığını gösteriyor.…
 sirket: SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.
 kod: SAMAT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-23
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %173,7 artması brüt kârın %304,6 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %37,8 seviyesine ulaşmasını sağlamış; brüt kârdaki artışın ardından faaliyet kârı negatiften pozitif 0,01 milyar TL'ye dönmüş ve net kâr %73,3 marjla 0,04 milyar TL'ye yükselmiştir. Özkaynak %93,5 artarak 0,79 milyar TL'ye çıkmış, aktif toplamı %64,0 artışla 1,05 milyar TL olmuş; özkaynak artışı özkaynak kârlılığını %5,0 seviyesine getirirken, cari oran 0,50 ve net borç/özkaynak -0,01 gibi likidite ve finansal yapı göstergeleri sektör medyanlarının altında kalmıştır. Faaliyet nakit akışı %666,3 artarak 0,03 milyar TL'ye yükselmiş, bu da yatırım harcaması 0,02 milyar TL ile desteklenmiş ve net borç hâlâ 0,00 milyar TL olarak sabit kalmıştır.
+Net kâr marjı %73,3 (sektör medyanı -%0,4) ve özkaynak kârlılığı %5,0 (sektör medyanı -%0,1) artışları, satışların ve kâr marjlarının yükselmesinin özkaynak verimliliğine yansıdığını gösteriyor. Yatırım harcaması 0,02 milyar TL olarak sabit kalırken, faaliyet nakit akışı ve net borç gibi kalemlerin önceki dönemle karşılaştırılamaz olması, likidite ve borç yapısının henüz net bir trend oluşturmadığını işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %173,7 |
-| Brüt kâr | %304,6 |
+| Hasılat | %123,9 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %93,5 |
 | Aktif toplamı | %64,0 |
 | Ticari alacaklar | %12,6 |
 | Stoklar | %16,6 |
-| Faaliyet nakit akışı | %666,3 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -40,8 +44,8 @@ Hasılatın %173,7 artması brüt kârın %304,6 yükselmesine paralel olarak ge
 | --- | ---: |
 | Hasılat | 0,05 milyar TL |
 | Brüt kâr | 0,02 milyar TL |
-| Faaliyet kârı | 0,01 milyar TL |
-| FAVÖK | 0,00 milyar TL |
+| Faaliyet kârı | 0,02 milyar TL |
+| FAVÖK | 0,01 milyar TL |
 | Net kâr | 0,04 milyar TL |
 | Özkaynak | 0,79 milyar TL |
 | Aktif toplamı | 1,05 milyar TL |
@@ -58,8 +62,8 @@ Hasılatın %173,7 artması brüt kârın %304,6 yükselmesine paralel olarak ge
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,05 | 0,01 | 0,00 | 0,01 |
 | Brüt kâr | 0,02 | 0,01 | -0,01 | -0,01 |
-| Faaliyet kârı | 0,01 | -0,01 | -0,01 | -0,02 |
-| FAVÖK | 0,00 | 0,00 | — | — |
+| Faaliyet kârı | 0,02 | 0,00 | -0,01 | -0,02 |
+| FAVÖK | 0,01 | 0,01 | — | — |
 | Net kâr | 0,04 | 0,11 | 0,01 | 0,04 |
 | Özkaynak | 0,79 | 0,74 | 0,67 | 0,56 |
 | Aktif toplamı | 1,05 | 1,01 | 0,93 | 0,81 |
@@ -74,15 +78,15 @@ Hasılatın %173,7 artması brüt kârın %304,6 yükselmesine paralel olarak ge
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %37,8 | %23,0 |
-| Net kâr marjı | %73,3 | -%0,1 |
-| Özkaynak kârlılığı | %5,0 | %0,0 |
-| Cari oran | 0,50 | 1,39 |
-| Net borç / özkaynak | -0,01 | 0,16 |
+| Brüt kâr marjı | %37,8 | %22,4 |
+| Net kâr marjı | %73,3 | -%0,4 |
+| Özkaynak kârlılığı | %5,0 | -%0,1 |
+| Cari oran | 0,50 | 1,37 |
+| Net borç / özkaynak | -0,01 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,8 +94,8 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %173,7 arttı.
-- Brüt marj 12,2 puan genişledi (%25,5 → %37,8).
+- Hasılat reel olarak %123,9 arttı.
+- Brüt marj 11,1 puan genişledi (%26,7 → %37,8).
 
 **Dikkat gerektirenler**
 
