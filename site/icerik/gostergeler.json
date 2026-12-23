@@ -27,12 +27,12 @@
     {
       "kod": "ECB_EURUSD",
       "ad": "EUR/USD",
-      "deger": "1,0690",
-      "fark": "-%0,16",
+      "deger": "1,0678",
+      "fark": "-%0,11",
       "yon": "azalis",
-      "tarih": "2026-12-22",
+      "tarih": "2026-12-23",
       "birim": "USD",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
@@ -213,12 +213,12 @@
         {
           "kod": "ECB_EURUSD",
           "ad": "EUR/USD",
-          "deger": "1,0690",
-          "fark": "-%0,16",
+          "deger": "1,0678",
+          "fark": "-%0,11",
           "yon": "azalis",
-          "tarih": "2026-12-22",
+          "tarih": "2026-12-23",
           "birim": "USD",
-          "gun": 1,
+          "gun": 0,
           "bayat": false
         }
       ]
