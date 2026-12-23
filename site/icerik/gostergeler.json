@@ -38,26 +38,24 @@
     {
       "kod": "DCOILBRENTEU",
       "ad": "BRENT",
-      "deger": "83,33",
-      "fark": "-%1,13",
-      "yon": "azalis",
-      "tarih": "2026-12-15",
+      "deger": "93,05",
+      "fark": "+%1,13",
+      "yon": "artis",
+      "tarih": "2026-12-22",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DCOILWTICO",
       "ad": "WTI",
-      "deger": "77,73",
-      "fark": "-%1,84",
-      "yon": "azalis",
-      "tarih": "2026-12-15",
+      "deger": "86,64",
+      "fark": "+%2,57",
+      "yon": "artis",
+      "tarih": "2026-12-22",
       "birim": "USD/varil",
-      "gun": 6,
-      "bayat": true,
-      "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+      "gun": 1,
+      "bayat": false
     },
     {
       "kod": "DFF",
@@ -123,26 +121,24 @@
         {
           "kod": "DCOILBRENTEU",
           "ad": "Brent",
-          "deger": "83,33",
-          "fark": "-%1,13",
-          "yon": "azalis",
-          "tarih": "2026-12-15",
+          "deger": "93,05",
+          "fark": "+%1,13",
+          "yon": "artis",
+          "tarih": "2026-12-22",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+          "gun": 1,
+          "bayat": false
         },
         {
           "kod": "DCOILWTICO",
           "ad": "WTI",
-          "deger": "77,73",
-          "fark": "-%1,84",
-          "yon": "azalis",
-          "tarih": "2026-12-15",
+          "deger": "86,64",
+          "fark": "+%2,57",
+          "yon": "artis",
+          "tarih": "2026-12-22",
           "birim": "USD/varil",
-          "gun": 6,
-          "bayat": true,
-          "ritim": "EIA bu seriyi haftalık yayımlıyor (çarşamba) · bugün yenileniyor"
+          "gun": 1,
+          "bayat": false
         }
       ]
     },
