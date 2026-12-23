@@ -1119,36 +1119,12 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
     # giderse yorum yok -- ve yorumsuz sayfa yayimlanmiyor.
     if metin:
         _ozgun = metin
-        # ONCE ONARIM, SONRA ELEME: dogrulanabilen etiket kusuru
-        # duzeltiliyor; dogrulanamayani asagidaki suzgec atiyor.
-        metin, _etiket = bilanco_yorum.marj_etiketini_duzelt(
-            metin, oran, oran_once)
+        metin, _etiket, _birim, _atilan = ozet_suzgeci(
+            metin, d, once, oran, oran_once, medyan)
         for _e in _etiket:
             print(f"  {kod}: etiket düzeltildi -- {_e}")
-        # ORAN BIRIMI (2026-12-22): "cari oran %1,24", "%0,54 milyar TL".
-        # Sayi dogruysa birim yerinde duzeliyor; degilse asagida cumle
-        # atiliyor.
-        metin, _birim = bilanco_yorum.birim_duzelt(
-            metin, oran, oran_once, medyan)
         for _e in _birim:
             print(f"  {kod}: birim düzeltildi -- {_e}")
-        metin, _atilan = bilanco_yorum.celiskileri_ayikla(
-            metin, degisim_haritasi(d, once),
-            karsilastirilamaz_kalemler(d, once))
-        # DEGER TABLOYLA UYUSMUYOR ya da birim hala yanlis: o cumle
-        # yayimlanmiyor. Uretimde butun degerler biliniyor (sayfayi
-        # kuran ayni `oran`, `oran_once`, `medyan`); onceki degeri
-        # verilmeyen oran icin metindeki baska sayi uydurmadir.
-        if metin:
-            _tut = []
-            for _c in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9%])",
-                               metin.strip()):
-                _k = bilanco_yorum.birim_kusuru(_c, oran, oran_once, medyan)
-                if _k:
-                    _atilan.append(f"{_k}: {_c}")
-                else:
-                    _tut.append(_c)
-            metin = " ".join(_tut).strip()
         for _a in _atilan:
             # TAM CUMLE: 140 karakterde kesilen gunluk 2026-12-21'de
             # uc atmanin (TERA, GRNYO, OZATD) sebebini okunamaz kildi.
@@ -1253,6 +1229,45 @@ def _ozet_bolumu(metin: str) -> str:
     if OZET_BASLIGI not in metin:
         return ""
     return metin.split(OZET_BASLIGI, 1)[1].split("\n## ", 1)[0]
+
+
+def ozet_suzgeci(metin: str, d, once, oran: dict, oran_once: dict,
+                 medyan: dict) -> tuple[str, list, list, list]:
+    """AI ozetinin YAYIN SUZGECI: (metin, etiket, birim, atilan).
+
+    Tek yerde, cunku iki tuketicisi var: ilk uretim (`sirket_isle`) ve
+    defter yenilenince bayat ozeti onaran `bilanco_tazele --defter`.
+    Onarilan metin ilk uretimin gecemeyecegi bir kapidan gecerse, ayni
+    cumle bir yolda atilip otekinde yayimlanirdi (bkz. "denetleyen
+    ureticinin olcutunu kullanmali").
+
+    Sira olcutun parcasi:
+      1. etiket (kar kalemine yazilmis marj degeri) yerinde duzelir;
+      2. oran BIRIMI (2026-12-22: "cari oran %1,24", "%0,54 milyar TL")
+         sayi dogruysa yerinde duzelir -- etiketten SONRA, cunku etiketi
+         duzelen sayi ancak o zaman dogru orana baglanir;
+      3. verideki reel degisimle celisen yon cumlesi atilir;
+      4. degeri tablodaki hicbir bilinen degere esit olmayan ya da
+         birimi hala yanlis cumle atilir. Uretimde butun degerler
+         biliniyor (sayfayi kuran ayni `oran`, `oran_once`, `medyan`);
+         onceki degeri verilmeyen oran icin metindeki baska sayi
+         uydurmadir.
+    """
+    metin, etiket = bilanco_yorum.marj_etiketini_duzelt(
+        metin, oran, oran_once)
+    metin, birim = bilanco_yorum.birim_duzelt(metin, oran, oran_once, medyan)
+    metin, atilan = bilanco_yorum.celiskileri_ayikla(
+        metin, degisim_haritasi(d, once), karsilastirilamaz_kalemler(d, once))
+    if metin:
+        tut = []
+        for c in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9%])", metin.strip()):
+            k = bilanco_yorum.birim_kusuru(c, oran, oran_once, medyan)
+            if k:
+                atilan.append(f"{k}: {c}")
+            else:
+                tut.append(c)
+        metin = " ".join(tut).strip()
+    return metin, etiket, birim, list(atilan)
 
 
 def ozet_kusuru(metin: str) -> bool:

@@ -217,14 +217,21 @@ esit("birim_kalan_kusur" in _ozet_kusuru, True,
 
 # ------------------------------------------------------ uretim yolu
 _agac = ast.parse(_kaynak)
+# Suzgec `ozet_suzgeci`de (iki tuketicisi var: uretim ve `bilanco_tazele
+# --defter`); uretim yolu onu cagirmali, o da birim islevlerini.
 _isle = next(n for n in ast.walk(_agac)
              if isinstance(n, ast.FunctionDef) and n.name == "sirket_isle")
-_cagri = {c.func.attr for c in ast.walk(_isle)
+_suz = next(n for n in ast.walk(_agac)
+            if isinstance(n, ast.FunctionDef) and n.name == "ozet_suzgeci")
+_cagri = {c.func.attr for c in ast.walk(_suz)
           if isinstance(c, ast.Call) and isinstance(c.func, ast.Attribute)
           and isinstance(c.func.value, ast.Name)
           and c.func.value.id == "bilanco_yorum"}
 esit({"birim_duzelt", "birim_kusuru"} <= _cagri, True,
-     "uretim yolu birimi duzeltiyor ve tabloyla karsilastiriyor")
+     "uretim suzgeci birimi duzeltiyor ve tabloyla karsilastiriyor")
+esit(any(isinstance(c, ast.Call) and isinstance(c.func, ast.Name)
+         and c.func.id == "ozet_suzgeci" for c in ast.walk(_isle)), True,
+     "uretim yolu (sirket_isle) ozet_suzgeci'ni cagiriyor")
 esit("(kat)" in B.SISTEM and "(yüzde)" in B.SISTEM
      and "TL tutarlarının önüne yüzde" in B.SISTEM, True,
      "yonergede birim kurallari")

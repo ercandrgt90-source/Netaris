@@ -160,27 +160,31 @@ _BELLEK: dict[str, tuple] = {}
 def bellegi_bosalt() -> None:
     """Kosu belleğini siler. Sinamalar icin."""
     _BELLEK.clear()
+    ONARIM.clear()
+    AI_GEREKLI.clear()
 
 
-def sayfa_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
-                 kuru: bool, bitisler: dict | None = None
-                 ) -> tuple[bool, str]:
-    """Tek sayfa. Doner: (tazelendi_mi, aciklama)."""
+def _sayfa_basi(yol: pathlib.Path, baglam: dict):
+    """Cekimden ONCEKI denetimler. Doner: (m, kod, yorum) ya da (None, sebep).
+
+    `sayfa_tazele` ve `defterden_tazele` ayni kapilardan geciyor; ikinci
+    bir kopya, birinde sikilasan kuralin otekinde gevsek kalmasi olurdu.
+    """
     m = _ON_DESEN.match(yol.read_text(encoding="utf-8"))
     if not m or "kategori: Bilanço Analizi" not in m.group(2):
-        return False, ""                     # bilanco sayfasi degil
+        return None, ""                      # bilanco sayfasi degil
     k = _KOD_DESEN.search(m.group(2))
     if not k:
-        return False, "kod alanı yok"
+        return None, "kod alanı yok"
     kod = k.group(1).upper()
     if kod not in baglam:
-        return False, "sektör özetinde yok"
+        return None, "sektör özetinde yok"
 
     yorum = yorumu_al(m.group(4))
     if not yorum:
-        return False, "saklı yorum bulunamadı"
+        return None, "saklı yorum bulunamadı"
 
-    sektor, oran, medyan, n, donem, mali_not = baglam[kod]
+    donem = baglam[kod][4]
 
     # SAYFANIN DONEMI OZETIN DONEMIYLE AYNI OLMALI.
     #
@@ -208,7 +212,19 @@ def sayfa_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
     _d = _DONEM_DESEN.search(m.group(2))
     sayfa_donemi = _d.group(1) if _d else ""
     if sayfa_donemi and sayfa_donemi != donem:
-        return False, f"dönem uyuşmuyor (sayfa {sayfa_donemi}, özet {donem})"
+        return None, f"dönem uyuşmuyor (sayfa {sayfa_donemi}, özet {donem})"
+    return m, kod, yorum
+
+
+def sayfa_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
+                 kuru: bool, bitisler: dict | None = None
+                 ) -> tuple[bool, str]:
+    """Tek sayfa. Doner: (tazelendi_mi, aciklama)."""
+    bas = _sayfa_basi(yol, baglam)
+    if bas[0] is None:
+        return False, bas[1]
+    m, kod, yorum = bas
+    sektor, oran, medyan, n, donem, mali_not = baglam[kod]
     # SERI BURADA DA ISTENIYOR -- YOKSA TAZELEME BOLUMU SILER.
     #
     # Tazeleme govdeyi SIFIRDAN kuruyor. `seri` istenmezse
@@ -284,6 +300,38 @@ def sayfa_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
             return False, ("KAYNAK VERMEDI (veri eksikliği DEĞİL): "
                            + ", ".join(_sebep[:2]))
         return False, "eksik: " + ", ".join(eksik[:2])
+    return _sayfa_kur(yol, m, kod, yorum, baglam, defter, kuru,
+                      d, once, seri)
+
+
+def defterden_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
+                     kuru: bool, tablolar: dict) -> tuple[bool, str]:
+    """`sayfa_tazele` -- ama veri DEFTERDEN ve ozet yeni veriye onarilir.
+
+    AG ISTEGI YOK, yapisal olarak: kaynaga ulasabilen hicbir arayuz
+    cagrilmiyor (`bilanco_ag.tablolardan_donem` saf turetme). Yalnizca
+    VERISI DEGISEN sayfa yazilir (`veri_farki`); sakli ozet
+    `bayat_ozet_onar` ile tasinir. Onarilamayan ozet yazilmaz, sayfa
+    `AI_GEREKLI`ye girer. Gerekce `defter_gecisi` uzerinde.
+    """
+    bas = _sayfa_basi(yol, baglam)
+    if bas[0] is None:
+        return False, bas[1]
+    m, kod, yorum = bas
+    sektor, _o, _m, _n, donem, _mn = baglam[kod]
+    d, once, eksik, seri = bilanco_ag.tablolardan_donem(
+        donem, tablolar, ceyrek=bilanco_ag.VARSAYILAN_CEYREK,
+        sektor_tr=sektor, ciftli=True, seri=True)
+    if d is None:
+        return False, "eksik: " + ", ".join(eksik[:2])
+    return _sayfa_kur(yol, m, kod, yorum, baglam, defter, kuru,
+                      d, once, seri, defter_onar=True)
+
+
+def _sayfa_kur(yol, m, kod, yorum, baglam, defter, kuru, d, once, seri,
+               defter_onar: bool = False) -> tuple[bool, str]:
+    """Cekilmis veriden sayfayi kurar ve yazar. AG ISTEGI YOK."""
+    sektor, oran, medyan, n, donem, mali_not = baglam[kod]
 
     # ETIKETI VERISIYLE CELISEN SAYFA TAZELENMIYOR.
     #
@@ -322,6 +370,52 @@ def sayfa_tazele(yol: pathlib.Path, baglam: dict, defter: dict,
                         alt_sektor=(defter.get(kod) or {}).get(
                             "alt_sektor") or "",
                         once=once, seri=seri)
+
+    if defter_onar:
+        degisen = veri_farki(m.group(4), govde)
+        if not degisen:
+            return False, ""                 # veri ayni: dokunulmuyor
+        oran_once = UB._oranlari(once) if once is not None else {}
+        girdi = bilanco_yorum.girdi_kur(
+            kod, unvan, sektor, donem, simdi=d, once=once,
+            oranlar_kendi=oran, medyanlar=medyan, sirket_sayisi=n,
+            degisimler=U.degisim_haritasi(d, once), oranlar_once=oran_once,
+            karsilastirilamaz=U.karsilastirilamaz_kalemler(d, once))
+        yeni, duzelen, atilan = bayat_ozet_onar(yorum, degisen, girdi, govde)
+        if yeni:
+            yeni, _e, _b, _a = U.ozet_suzgeci(yeni, d, once, oran,
+                                              oran_once, medyan)
+            duzelen += _e + _b
+            atilan += _a
+        if yeni:
+            # ORAN YONU -- uretim butun metni reddediyor; burada cumle
+            # atiliyor (`oran_yonu_onar` ile ayni kural ve pay).
+            _tut = []
+            for _c in _CUMLE.split(yeni):
+                _k = bilanco_yorum.oran_yonu_kusuru(
+                    _c, oran, oran_once,
+                    pay={a: _YUVARLAMA.get(a, 0.051) for a in oran})
+                if _k and "önceki değeri olmadan" not in _k:
+                    atilan.append(f"oran yönü: {_k}: {_c}")
+                else:
+                    _tut.append(_c)
+            yeni = " ".join(_tut).strip()
+        if yeni:
+            yeni, _g = gondermeyi_ayikla(yorum, yeni)
+            atilan += _g
+        ONARIM[kod] = {"sayfa": yol.name, "degisen": degisen,
+                       "duzelen": duzelen, "atilan": atilan, "ozet": yeni}
+        if not yeni:
+            # YORUMSUZ SAYFA YAYIMLANMIYOR; eski sayfa kendi verisiyle
+            # tutarli kaliyor. Yeniden uretim MODEL CAGRISI -- kota
+            # paylasimli, onay bekliyor (listeleniyor, uretilmiyor).
+            AI_GEREKLI[kod] = yol.name
+            return False, "AI GEREKLİ: " + (atilan[0][:90] if atilan else "?")
+        govde = U.govde_kur(kod, unvan, sektor, donem, d, oran, medyan,
+                            n, yeni, mali_not=mali_not,
+                            alt_sektor=(defter.get(kod) or {}).get(
+                                "alt_sektor") or "",
+                            once=once, seri=seri)
 
     tamam, bulgular = guvenlik.yayinlanabilir(govde)
     if not tamam:
@@ -1219,6 +1313,252 @@ def birim_gecisi(yaz: bool) -> dict:
     return say
 
 
+#: `defter_onar` kosusunun kaydi: {KOD: {...}} ve yeniden uretim
+#: gerektiren sayfalar {KOD: dosya}. Kosuya ait; `bellegi_bosalt` sifirlar.
+ONARIM: dict[str, dict] = {}
+AI_GEREKLI: dict[str, str] = {}
+
+#: Ondalikli sayi cekirdegi ("34,5", "1.234,56"). Tam sayilar (yil,
+#: adet) bilerek disarida: veriyle eslesmeleri tesadufi.
+_SAYI_OZU = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+,\d+|\d+,\d+)(?![\d,])")
+
+
+def _hucreler(govde: str) -> dict:
+    """{(bolum, satir etiketi, sutun): hucre} -- govdedeki butun tablolar."""
+    bolum, cikti = "", {}
+    for s in govde.splitlines():
+        if s.startswith("## "):
+            bolum = s[3:].strip()
+            continue
+        if not s.startswith("|") or not s.strip("|-: "):
+            continue
+        h = [x.strip() for x in s.strip().strip("|").split("|")]
+        for i, x in enumerate(h[1:], 1):
+            cikti[(bolum, h[0], i)] = x
+    return cikti
+
+
+def _oz(hucre: str):
+    """(cekirdek, isaret) ya da None. Isaret hucredeki eksiden."""
+    m = _SAYI_OZU.search(hucre)
+    if not m:
+        return None
+    sifir = not m.group(1).replace("0", "").replace(",", "").replace(".", "")
+    eksi = ("-" in hucre[:m.start()] or "−" in hucre[:m.start()]) and not sifir
+    return m.group(1), (0 if sifir else (-1 if eksi else 1))
+
+
+#: Yerinde yazilacak sayinin buyuklugu en fazla bu kat degisebilir.
+#: Otesinde cumlenin niteligi ("yalnizca küçük bir artış", "sert
+#: düşüş") yeni sayiyla celisebilir; cumle atilir.
+_KAT_SINIRI = 2.0
+
+
+def _deger(hucre: str) -> float | None:
+    """Hucrenin isaretli sayisi ("-%9,9", "120,00 milyar TL", "5,28")."""
+    o = _oz(hucre)
+    if not o:
+        return None
+    return float(o[0].replace(".", "").replace(",", ".")) * (o[1] or 1)
+
+
+def _yazilabilir(k: tuple, eski: str, yeni: str, y: dict) -> str:
+    """Hucrenin yeni degeri metne YERINDE yazilabilir mi; degilse sebep."""
+    a, b = _deger(eski), _deger(yeni)
+    if a is None or b is None:
+        return "sayı okunamadı"
+    if a and b and not (1 / _KAT_SINIRI <= abs(b) / abs(a) <= _KAT_SINIRI):
+        return "büyüklük değişti"
+    # MEDYAN: `bilanco_yorum.birim_duzelt`deki bayat medyan kuraliyla
+    # ayni -- sirketin medyana gore KONUMU degismemis olmali ve arali
+    # yarisindan fazla kapanmamis olmali ("çok üzerinde").
+    if k[2] == 2 and (k[0], k[1], 1) in y:
+        s = _deger(y[(k[0], k[1], 1)])
+        if s is None or (s - a) * (s - b) <= 0:
+            return "medyana göre konum değişti"
+        if abs(s - b) < 0.5 * abs(s - a):
+            return "medyanla aralık kapandı"
+    return ""
+
+
+def veri_farki(eski_govde: str, yeni_govde: str) -> dict:
+    """Iki govdenin ORTAK hucrelerinde SAYISI degisenler.
+
+    {eski cekirdek: {(yeni cekirdek, eski isaret, yeni isaret, engel)}}
+    `engel` bos degilse sayi metne yerinde yazilamaz (`_yazilabilir`).
+    Bicim farki (yeni bolum, kalkan satir) sayilmiyor: ortak olmayan
+    hucre veri degisimi soylemez. Bos sozluk = veri ayni.
+    """
+    e, y = _hucreler(eski_govde), _hucreler(yeni_govde)
+    cikti: dict[str, set] = {}
+    for k in e.keys() & y.keys():
+        a, b = _oz(e[k]), _oz(y[k])
+        if a and b and a != b:
+            cikti.setdefault(a[0], set()).add(
+                (b[0], a[1], b[1], _yazilabilir(k, e[k], y[k], y)))
+    return cikti
+
+
+#: Onceki cumleye dayanan acilis. Oncesi atilmis boyle bir cumle okura
+#: "Bu dinamikler, ..." diye bos bir gondermeyle baslar (ADESE, 2026-12-23
+#: kuru kosu).
+_GONDERME = re.compile(
+    r"^(?:Bu|Bunun|Buna|Bununla|Bunlar\w*|Söz konusu|Ayrıca|Ancak|Öte yandan"
+    r"|Aynı dönemde|Sonuç olarak|Dolayısıyla|Yine|Diğer yandan)\b")
+
+
+def _iskelet(c: str) -> str:
+    """Sayisi ve sayi eki silinmis cumle -- onarim oncesi/sonrasi eslesir."""
+    return re.sub(r"[-+%]*\d[\d.,]*(?:['’]\w+)?", "", c).strip()
+
+
+def gondermeyi_ayikla(orijinal: str, yeni: str) -> tuple[str, list[str]]:
+    """Orijinalde ONCESI atilan gonderme cumlesini de atar."""
+    orj = [_iskelet(c) for c in _CUMLE.split(orijinal.strip())]
+    kalan = _CUMLE.split(yeni.strip()) if yeni.strip() else []
+    tut, atilan = [], []
+    tutulan_iskelet = set()
+    for c in kalan:
+        isk = _iskelet(c)
+        i = orj.index(isk) if isk in orj else -1
+        if _GONDERME.match(c) and (i <= 0 or orj[i - 1] not in tutulan_iskelet):
+            atilan.append(f"öncesi atılan gönderme: {c}")
+            continue
+        tut.append(c)
+        tutulan_iskelet.add(isk)
+    return " ".join(tut).strip(), atilan
+
+
+def bayat_ozet_onar(yorum: str, degisen: dict, girdi: str,
+                    yeni_govde: str = "") -> tuple[str, list[str], list[str]]:
+    """Defter yenilenince ESKI veriyle yazilmis ozeti yeni veriye tasir.
+
+    (yeni metin, duzeltmeler, atilan cumle sebepleri). Model YOK.
+
+    OLCULDU (2026-12-23): son donem sayfalarinin 78/524'u defterle
+    uyusmuyordu; 48'i defterin git'teki ESKI bir surumuyle birebir
+    tutuyor. Kaynak ayni donemin verisini sonradan revize ediyor
+    (KAREL net borc/ozkaynak 5,28 -> 5,37; ALBRK net borc -39,65 ->
+    +22,7 milyar TL), sayfa ve ozet eski cekimde kaliyordu.
+
+    Cumle basina kural -- en kucuk dogru mudahale:
+      * sayi degisen bir hucrenin eski degeriyse ve tek bir yeni
+        degere karsilik geliyorsa, isaret ayniysa, buyuklugu en fazla
+        `_KAT_SINIRI` kat degistiyse ve (medyansa) sirketin medyana
+        gore konumu korunuyorsa: yerinde yazilir;
+      * isaret dondu (artis -> azalis, kar -> zarar): fiil yanlis
+        kalir, cumle ATILIR;
+      * ayni eski sayi iki farkli yeni degere gidiyor ya da yeni
+        girdide BASKA bir anlamla da geciyor: belirsiz, ATILIR;
+      * sayi ne degisen hucrelerde ne yeni girdide var (eski onceki
+        donem orani gibi, sayfada basilmayan): dogrulanamaz, ATILIR.
+    Girdi, modelin BUGUN gorecegi metnin tamami (`girdi_kur`): oradaki
+    her sayi mesru bir deger.
+    """
+    import turkce_yazim                              # noqa: PLC0415
+    gecerli = {m.group(1) for m in _SAYI_OZU.finditer(girdi)}
+    # Yeni sayfanin KENDI hucreleri de mesru (medyan sutunu, seri).
+    gecerli |= {o[0] for o in map(_oz, _hucreler(yeni_govde).values()) if o}
+    duzelen, atilan, tutulan = [], [], []
+    for c in _CUMLE.split(yorum.strip()):
+        parcalar, son, sebep, duz = [], 0, "", []
+        for m in _SAYI_OZU.finditer(c):
+            oz = m.group(1)
+            if oz in degisen:
+                hedef = degisen[oz]
+                if len({h[:3] for h in hedef}) != 1:
+                    sebep = f"belirsiz: {oz} -> " + "/".join(sorted(h[0] for h in hedef))
+                    break
+                yc, ei, yi, engel = next(iter(hedef))
+                engel = next((h[3] for h in hedef if h[3]), engel)
+                if ei != yi:
+                    sebep = f"işaret döndü: {oz} -> {'-' if yi < 0 else ''}{yc}"
+                    break
+                if engel:
+                    sebep = f"{engel}: {oz} -> {yc}"
+                    break
+                if oz in gecerli and oz != yc:
+                    sebep = f"belirsiz: {oz} yeni veride de geçiyor"
+                    break
+                parcalar += [c[son:m.start()], yc]
+                son = m.end()
+                duz.append(f"{oz} -> {yc}")
+            elif oz not in gecerli:
+                sebep = f"doğrulanamaz: {oz} yeni veride yok"
+                break
+        if sebep:
+            atilan.append(f"{sebep}: {c}")
+            continue
+        duzelen += duz
+        tutulan.append("".join(parcalar) + c[son:])
+    yeni = " ".join(tutulan).strip()
+    if yeni:
+        yeni, ekler = turkce_yazim.sayi_eki_duzelt(yeni)
+        duzelen += ekler
+    return yeni, duzelen, atilan
+
+
+def defter_gecisi(yaz: bool) -> dict:
+    """Defteri yenilenen son donem sayfalarini yeniden kurar. Ag YOK, model YOK.
+
+    NEDEN AYRI GECIS: `--onarim` kuyrugu SAYFADAN okunan kusurlara
+    bakiyor; veri revizyonu sayfada iz birakmiyor -- tablo ve ozet
+    kendi aralarinda tutarli, yalnizca ikisi birden eski. Olcut bu
+    yuzden sayfanin kendisi degil, ayni sayfanin GUNCEL defterden
+    kurulmus hali: ortak hucrelerde sayi degistiyse sayfa bayat.
+
+    Defterden okunamayan sirket atlanir (aga CIKILMAZ -- bu gecis her
+    kosuda butun sayfalara bakiyor). Ozeti onarilamayan sayfa
+    yazilmaz ve listelenir; yeniden uretim kota harcar, onay ister.
+    """
+    bellegi_bosalt()
+    baglam, defter, bitisler = baglam_kur()
+    say = {"sayfa": 0, "guncel": 0, "onarilan": 0, "duzeltme": 0,
+           "atilan_cumle": 0, "ai_gerekli": 0, "defter_yok": 0, "atlanan": 0}
+    for yol in sorted(U.SITE.glob("*.md")):
+        metin = yol.read_text(encoding="utf-8")
+        k = _KOD_DESEN.search(metin)
+        d = _DONEM_DESEN.search(metin)
+        if not k or not d or "kategori: Bilanço Analizi" not in metin:
+            continue
+        kod = k.group(1).upper()
+        if kod not in baglam or baglam[kod][4] != d.group(1):
+            continue                    # son donem sayfasi degil
+        say["sayfa"] += 1
+        try:
+            _d = bilanco_defteri.oku(kod, bilanco_ag.VARSAYILAN_CEYREK,
+                                     bitis=(bitisler or {}).get(kod, ""))
+        except OSError:
+            _d = None
+        if _d is None:
+            say["defter_yok"] += 1
+            continue
+        ok, not_ = defterden_tazele(yol, baglam, defter, kuru=not yaz,
+                                    tablolar=_d)
+        bilgi = ONARIM.get(kod) or {}
+        if ok:
+            say["onarilan"] += 1
+            say["duzeltme"] += len(bilgi.get("duzelen", ()))
+            say["atilan_cumle"] += len(bilgi.get("atilan", ()))
+            print(f"  {yol.stem:<28} onarıldı: {len(bilgi.get('duzelen', ()))} "
+                  f"sayı, {len(bilgi.get('atilan', ()))} cümle atıldı")
+            for a in bilgi.get("atilan", ())[:3]:
+                print(f"      atıldı -- {a[:150]}")
+        elif kod in AI_GEREKLI:
+            say["ai_gerekli"] += 1
+            print(f"  {yol.stem:<28} AI GEREKLİ (yazılmadı): {not_[12:120]}")
+        elif not_:
+            say["atlanan"] += 1
+            print(f"  {yol.stem:<28} ATLANDI -- {not_[:100]}")
+        else:
+            say["guncel"] += 1
+    if AI_GEREKLI:
+        # Model cagrisi sayisi = sayfa sayisi (sirket basina bir yorum).
+        print(f"yeniden üretim bekleyen ({len(AI_GEREKLI)} model çağrısı, "
+              "ONAY BEKLİYOR): " + ", ".join(sorted(AI_GEREKLI)))
+    return say
+
+
 def _defter_donemleri(kayit: dict | None):
     """Defter kaydindan (simdi, onceki yil) Donem ikilisi; ag YOK.
 
@@ -1324,7 +1664,18 @@ def main() -> int:
                         "tabloyla uyusmayan cumleyi atar (ag istegi ve "
                         "model cagrisi YOK; --kuru-calis ile yalnizca "
                         "sayar)")
+    a.add_argument("--defter", action="store_true",
+                   help="defteri yenilenen son donem sayfalarini yeniden "
+                        "kurar, ozetteki eski sayilari yeni veriye tasir; "
+                        "onarilamayani LISTELER (ag istegi ve model cagrisi "
+                        "YOK; --kuru-calis ile yalnizca sayar)")
     n = a.parse_args()
+
+    if n.defter:
+        say = defter_gecisi(yaz=not n.kuru_calis)
+        print(f"defter tazeliği ({'KURU' if n.kuru_calis else 'yazıldı'}): "
+              + ", ".join(f"{k} {v}" for k, v in say.items()))
+        return 0
 
     if n.birim:
         say = birim_gecisi(yaz=not n.kuru_calis)

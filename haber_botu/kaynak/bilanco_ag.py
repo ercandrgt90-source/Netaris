@@ -1101,13 +1101,28 @@ def donem_getir(kod: str, etiket: str,
     AYNEN kosuyor. Kuralin ikinci bir kopyasi yok; yalnizca verinin
     nereden geldigi degisiyor.
     """
+    if tablolar is None:
+        tablolar = ara_donem(kod, ceyrek, istemci)
+    return tablolardan_donem(etiket, tablolar, ceyrek=ceyrek,
+                             sektor_tr=sektor_tr, ciftli=ciftli, seri=seri)
+
+
+def tablolardan_donem(etiket: str, tablolar: dict,
+                      ceyrek: int = VARSAYILAN_CEYREK, sektor_tr: str = "",
+                      ciftli: bool = False, seri: bool = False):
+    """`donem_getir`in TURETME yarisi -- AG ISTEGI YOK.
+
+    Ayri bir islev, cunku defterden calisan bir dongu (`bilanco_tazele
+    --defter`, sayfa basina) kaynaga ULASABILEN bir arayuzu cagirirsa
+    `test_bilanco_penceresi` onu beklemesiz dongu sayar ve haklidir:
+    `tablolar` bos geldigi gun ayni dongu aga cikardi. Doner ve
+    davranir: `donem_getir` ile birebir (o da bunu cagiriyor).
+    """
     import sys as _sys
     import pathlib as _pl
     _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent.parent / "analiz"))
     import oranlar                                    # noqa: PLC0415
 
-    if tablolar is None:
-        tablolar = ara_donem(kod, ceyrek, istemci)
     alanlar = donemi_kur(tablolar)
     tamam, eksik = yeterli(alanlar, sektor_tr)
     if not tamam:
