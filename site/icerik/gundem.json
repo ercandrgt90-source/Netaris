@@ -28,8 +28,34 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 33,
   "haberler": [
+    {
+      "baslik": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
+      "baslik_kaynak": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": false,
+      "bolge": "TR",
+      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/sektorel+enflasyon+beklentileri",
+      "kurum": "TCMB",
+      "kurum_tam": "Türkiye Cumhuriyet Merkez Bankası",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-23",
+      "tarih_gorunur": "23 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "TÜFE yalnızca bir fiyat ölçüsü değildir; politika faizi kararlarının, kira ve ücret yenilemelerinin ve enflasyon muhasebesinin ortak girdisidir.",
+      "kanallar": [
+        "Politika patikası: enflasyonun seyri, Para Politikası Kurulu kararlarına ilişkin piyasa beklentisini değiştirir.",
+        "Reel getiri: nominal faiz ile enflasyon arasındaki fark, mevduatın ve tahvilin reel getirisini belirler.",
+        "Enflasyon muhasebesi: TÜFE, TMS 29 kapsamında finansal tabloların düzeltilmesinde kullanılan endekstir. Düzeltilmiş tablolarda raporlanan büyüme zaten reeldir; bu rakamı ayrıca enflasyondan arındırmak çift sayım olur.",
+        "Maliyet yenilemesi: kira, ücret ve uzun vadeli sözleşme yenilemeleri bu endekse bağlıdır."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/enflasyon-8-4c01d687.jpg",
+      "foto_atif": "Myotus · CC BY 4.0"
+    },
     {
       "baslik": "29 ve 30 Ekim 2024 Tarihli Para Politikası Toplantısı Tutanağı",
       "baslik_kaynak": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
@@ -113,6 +139,31 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/altin-ve-emtia-9-247b97b4.jpg",
       "foto_atif": "TheBest123XD · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "ABD MBA 30 Yıllık Mortgage Oranı: %7,3 — önceki %7,32",
+      "baslik_kaynak": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
+      "ozet": "Açıklanan değer %7,3. Önceki dönem %7,32; geriledi (0,02 puan).",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9905998/US-MBA-30-Yr-Mortgage-Rate-Actual-730-Forecast---Previous-732.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Konut ve kira",
+      "tarih": "2026-12-23",
+      "tarih_gorunur": "23 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Konut hem hanehalkının en büyük varlık kalemi hem tüketici fiyat endeksinde ağırlığı yüksek bir harcama başlığıdır.",
+      "kanallar": [
+        "Enflasyon sepeti: kira, TÜFE'de ağırlığı yüksek kalemlerden biridir ve endekse gecikmeli yansır.",
+        "Bağlantılı sektörler: konut talebi çimento, demir, beyaz eşya ve mobilyaya yayılır.",
+        "Kredi kanalı: konut kredisi faizi talebi belirler; bu da politika faizi kararlarına doğrudan bağlıdır."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/konut-ve-kira-8-07036aec.jpg",
+      "foto_atif": "kallerna · CC BY-SA 4.0"
     },
     {
       "baslik": "Goldman Sachs: Euro Bölgesi Aralık Ayı Enflasyonu - FJElite",
@@ -1439,32 +1490,6 @@
       "foto_atif": "Paul Harrison · CC BY-SA 4.0"
     },
     {
-      "baslik": "Trump ve İsrail'in yeni Başbakanı Eisenkot ilk yüz yüze görüşmelerini gerçekleştirdi",
-      "baslik_kaynak": "Trump, Israel's new Prime Minister Eisenkot start initial in-person discussions",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9905224/Trump-Israels-new-Prime-Minister-Eisenkot-start-initial-in-person-discussions.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-23",
-      "tarih_gorunur": "23 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
-    },
-    {
       "baslik": "\"Başarısız olunmaması gereken görev\": ABD'li yasa koyucular finans ve kripto şirketlerine kuantum hazırlığı konusunda baskı yapıyor",
       "baslik_kaynak": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
       "ozet": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
@@ -1884,32 +1909,6 @@
       "foto_atif": "Malcolm Neal · CC BY-SA 2.0"
     },
     {
-      "baslik": "Erdoğan'dan asgari ücret mesajı: Hayırlı olsun",
-      "baslik_kaynak": "Erdoğan'dan asgari ücret mesajı: Hayırlı olsun",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti Grup Toplantısı'nda 2027 yılı için belirlenen 36 bin 521 liralık asgari ücrete ilişkin açıklamalarda bulundu. İşverenlerin maliyet yükünü hafifletmek amacıyla aylık asgari ücret desteğini 2 bin 270 liraya yükselttiklerini belirten Erdoğan, yeni ücretin işçilere ve…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/gundem/erdogandan-asgari-ucret-mesaji-hayirli-olsun-haberi-851967",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-23",
-      "tarih_gorunur": "23 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
-      "foto_atif": "Greg Walters · CC BY 2.0"
-    },
-    {
       "baslik": "Citi'nin 2027 için favori hisseleri belli oldu",
       "baslik_kaynak": "Citi'nin 2027 için favori hisseleri belli oldu",
       "ozet": "Citi, 2027 yılına ilişkin hisse senedi tercihlerini açıklarken, altı şirketi radarına aldı. Bankanın favori hisseleri arasında Alphabet, Amazon, Meta, Airbnb, Xometry ve Carvana yer aldı.",
@@ -2147,6 +2146,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enflasyon-13-981f6df7.jpg",
       "foto_atif": "Alexander Davronov · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Küresel piyasalar yılın son ABD enflasyon verisine kilitlendi",
+      "baslik_kaynak": "Küresel piyasalar yılın son ABD enflasyon verisine kilitlendi",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/economy-news/kuresel-piyasalar-yln-son-abd-enflasyon-verisine-kilitlendi-4203541",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Enflasyon",
+      "tarih": "2026-12-23",
+      "tarih_gorunur": "23 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
+      "kanallar": [
+        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
+        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
+        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
+        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enflasyon-14-e2f22d70.jpg",
+      "foto_atif": "William Iven firmbee · CC0"
     },
     {
       "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026)",
@@ -2687,27 +2712,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-7-912e1aa5.jpg",
       "foto_atif": "Olga Ernst · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "ABD-Kolombiya Ticaret Anlaşması Amerikan Çiftçilerinden, Üreticilerinden ve İmalatçılarından Övgü Topluyor",
-      "baslik_kaynak": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
-      "ozet": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers pbrouillette Mon, 12/21/2026 - 15:26 WASHINGTON — Last week, President Trump announced an Agreement on Reciprocal Trade with Colombia, eliminating all tariffs on U.S. agricultural exports and unlocking greater access for U.S.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
-      "kurum": "USTR",
-      "kurum_tam": "ABD Ticaret Temsilciliği",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-21",
-      "tarih_gorunur": "21 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/dis-ticaret-12-aa95bbee.jpg",
-      "foto_atif": "Paul Harrison · CC BY-SA 4.0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."

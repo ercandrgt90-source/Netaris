@@ -1,7 +1,7 @@
 ---
 slug: piyasa-tepkisi-avrupa-ve-abd-tahvil-getirileri-kritik-enflasyon-verisi-77e1c3-2026-12-23
 baslik: Avrupa ve ABD tahvil getirileri, kritik enflasyon verisi öncesinde yükseldi
-ozet: Enflasyon verisi. Altın 1 saat içinde -%0,18 geriledi.
+ozet: Enflasyon verisi. Altın 1 saat içinde -%0,19 geriledi.
 sirket: Piyasa tepkisi: Avrupa ve ABD tahvil getirileri, kritik enflasyon verisi öncesinde yükseldi
 kod: OLAY
 donem: 2026-12-23
@@ -23,8 +23,8 @@ Enflasyon verisi yayımlandı. Kaynak: Investing.
 
 ## Piyasada ne oldu
 
-- **Altın** 1 saat içinde geriledi: -%0,18 (son 3602,50).
-- **Bitcoin** 1 saat içinde yükseldi: +%0,05 (son 47180,20).
+- **Altın** 1 saat içinde geriledi: -%0,19 (son 3604,70).
+- **Bitcoin** 1 saat içinde yatay kaldı (son 47172,50).
 
 *Yukarıdaki rakamlar ölçülen fiyat hareketidir. Hareketin sebebinin bu gelişme olduğu iddia edilmemektedir; aynı pencerede başka etkenler de fiyatlanmış olabilir.*
 
