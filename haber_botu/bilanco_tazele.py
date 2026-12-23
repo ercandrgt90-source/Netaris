@@ -1621,7 +1621,8 @@ def defter_gecisi(yaz: bool) -> dict:
     if AI_GEREKLI:
         # Model cagrisi sayisi = sayfa sayisi (sirket basina bir yorum).
         print(f"yeniden üretim bekleyen ({len(AI_GEREKLI)} model çağrısı, "
-              "ONAY BEKLİYOR): " + ", ".join(sorted(AI_GEREKLI)))
+              "gece 22-24 UTC kuyrukta, artan kotayla): "
+              + ", ".join(sorted(AI_GEREKLI)))
     return say
 
 
