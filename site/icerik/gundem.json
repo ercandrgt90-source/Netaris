@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 27,
   "haberler": [
     {
       "baslik": "Emekli maaşına ne kadar zam gelecek? Bakan Şimşek'ten emeklilere zam mesajı: En önemli kriter prim gün sayısı",
@@ -1539,6 +1539,27 @@
       "foto_atif": "Tony Webster · CC BY 2.0"
     },
     {
+      "baslik": "Verilerle yıl özeti: Kripto para birimlerinin 2026'da nasıl değiştiğini gösteren 5 grafik",
+      "baslik_kaynak": "The year in data: 5 charts that show how crypto changed in 2026",
+      "ozet": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-24",
+      "tarih_gorunur": "24 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC BY-SA 4.0"
+    },
+    {
       "baslik": "ZEC ve HYPE yeni rakipler olarak ortaya çıkarken XRP ve SOL, 2026'da altcoin ETF akışlarına hâkim olacak",
       "baslik_kaynak": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
       "ozet": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
@@ -2111,32 +2132,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
       "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "İran'dan ABD ve İsrail'e uyarı: Her türlü saldırıya derhal karşılık verilecek",
-      "baslik_kaynak": "İran'dan ABD ve İsrail'e uyarı: Her türlü saldırıya derhal karşılık verilecek",
-      "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin ulusal güvenliğine ve egemenliğine yönelik saldırılara coğrafi sınır gözetilmeksizin derhal karşılık verileceğini belirterek ABD ve İsrail'e mesaj verdi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/dunya/irandan-abd-ve-israile-uyari-her-turlu-saldiriya-derhal-karsilik-verilecek-haberi-852129",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "KAAN savaş uçağı prototip uçağı ilk uçuşunu yaptı",
