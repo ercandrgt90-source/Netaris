@@ -229,10 +229,10 @@
       "foto_atif": "King of Hearts · CC BY-SA 4.0"
     },
     {
-      "baslik": "Trump: We'll figure out if Cuba is making weapons - NBC",
+      "baslik": "Trump: Küba'nın silah üretiyor olup olmadığını anlayacağız - NBC",
       "baslik_kaynak": "Trump: We'll figure out if Cuba is making weapons - NBC",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -255,10 +255,10 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%",
+      "baslik": "ICE Brent ham petrol vadeli işlemleri varil başına 90,80 $'dan kapandı; bu da 15 sent, yani %0,17'lik bir artış anlamına geliyor",
       "baslik_kaynak": "ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -276,10 +276,10 @@
       "foto_atif": "Sgroey · CC BY-SA 4.0"
     },
     {
-      "baslik": "Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI",
+      "baslik": "23 Aralık'ta sona eren haftada toplam para piyasası fonları 13,45 milyar dolar arttı - ICI",
       "baslik_kaynak": "Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -297,10 +297,10 @@
       "foto_atif": "Gkbediako · CC BY-SA 4.0"
     },
     {
-      "baslik": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU",
+      "baslik": "NYMEX Doğal Gaz Ocak vadeli işlemleri 3,4440 $/MMBTU'dan kapandı",
       "baslik_kaynak": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -318,10 +318,10 @@
       "foto_atif": "AyyanD · CC BY-SA 4.0"
     },
     {
-      "baslik": "US money-market fund assets rise to $8.08 trillion - ICI",
+      "baslik": "ABD para piyasası fonu varlıkları 8,08 trilyon dolara yükseldi - ICI",
       "baslik_kaynak": "US money-market fund assets rise to $8.08 trillion - ICI",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -339,10 +339,10 @@
       "foto_atif": "Moheen Reeyad · CC BY-SA 4.0"
     },
     {
-      "baslik": "New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable",
+      "baslik": "New York Valisi Hochul: Mevzuat, enerji kapasitesi 20 MW ve üzeri olan veri merkezlerinin enerjinin en az %70'ini yenilenebilir kaynaklardan sağlamasını zorunlu kılıyor",
       "baslik_kaynak": "New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -360,10 +360,10 @@
       "foto_atif": "AliAbuRas · CC BY-SA 4.0"
     },
     {
-      "baslik": "New York Gov. Hochul signs law extending 'moratorium' on certain data centers through 2027",
+      "baslik": "New York Valisi Hochul, belirli veri merkezlerine yönelik \"moratoryumu\" 2027 yılına kadar uzatan yasayı imzaladı",
       "baslik_kaynak": "New York Gov. Hochul signs law extending 'moratorium' on certain data centers through 2027",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1859,6 +1859,57 @@
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
+      "baslik": "BDDK, kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı",
+      "baslik_kaynak": "BDDK, kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı",
+      "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Bankacılık",
+      "tarih": "2026-12-24",
+      "tarih_gorunur": "24 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Zorunlu karşılık, likidite ve teminat düzenlemeleri kredi arzının miktarını ve maliyetini doğrudan belirler.",
+      "kanallar": [
+        "Kredi arzı: zorunlu karşılık oranları, bankaların kredi olarak kullandırabileceği kaynağın büyüklüğünü değiştirir.",
+        "Fonlama kompozisyonu: TL ve döviz mevduat arasındaki maliyet farkı, bankaların bilanço yapısını etkiler.",
+        "Reel sektör: kredi kanalının daralması, işletme sermayesini kısa vadeli borçla çeviren şirketlerde önce hissedilir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
+      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "ABD Başkanı Trump, beyaz yakalı işlerin yurt dışına kaydırılmasına karşı önlem alınmasını istedi",
+      "baslik_kaynak": "ABD Başkanı Trump, beyaz yakalı işlerin yurt dışına kaydırılmasına karşı önlem alınmasını istedi",
+      "ozet": "ABD Başkanı Donald Trump, Amerikan şirketlerinin beyaz yakalı iş pozisyonlarını yurt dışına taşımasını önlemeye yönelik ekonomik değerlendirme ve politika önerileri hazırlanması talimatını verdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-24",
+      "tarih_gorunur": "24 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
+      "foto_atif": "usepagov · PDM"
+    },
+    {
       "baslik": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
       "baslik_kaynak": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
       "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Kalkınma Yolu Projesi güzergahında oluşturacakları yeni sanayi hatlarıyla Türkiye'nin üretim ve ihracat gücünü daha da ileriye taşıyacaklarını bildirdi.",
@@ -2010,32 +2061,6 @@
       "foto_atif": "Calistemon · CC BY-SA 4.0"
     },
     {
-      "baslik": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-      "baslik_kaynak": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 18 Aralık haftasında bir önceki haftaya göre 1 milyar 41 milyon dolar azalışla 143 milyar 260 milyon dolar oldu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Para politikası",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
-      "kanallar": [
-        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
-        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
-        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
-        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
-      "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
-    },
-    {
       "baslik": "BDDK'den kredi kartı limitleri için yeni düzenleme",
       "baslik_kaynak": "BDDK'den kredi kartı limitleri için yeni düzenleme",
       "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), kredi kartı limitlerinin gelirle uyumlu hale getirilmesine yönelik uygulamada değişikliğe gitti. Bankalara gelir tespit ve teyit sistemlerini kurmaları için 1 Temmuz 2027'ye kadar süre tanınırken, 400 bin liraya kadar limitlerde yeni kart ve limit artışı talepleri…",
@@ -2183,32 +2208,6 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/enflasyon-15-0af2c135.jpg",
       "foto_atif": "Marek Ślusarczyk ( Tupungato ) Photo portfolio · CC BY 3.0"
-    },
-    {
-      "baslik": "Trump, Çin'e çip kısıtlaması getiren tasarıyı imzalayacak",
-      "baslik_kaynak": "Trump, Çin'e çip kısıtlaması getiren tasarıyı imzalayacak",
-      "ozet": "Bloomberg'in haberine göre ABD Başkanı Donald Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayacak yasa tasarısını, çekincelerine rağmen yakında imzalayacağını söyledi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.bloomberght.com/trump-cin-e-cip-kisitlamasi-getiren-tasariyi-imzalayacak-3798789",
-      "kurum": "BloombergHT",
-      "kurum_tam": "Bloomberg HT",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
