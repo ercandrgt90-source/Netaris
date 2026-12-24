@@ -28,8 +28,29 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 23,
+  "yorumlanan": 22,
   "haberler": [
+    {
+      "baslik": "Japan Tobacco Inc.'in Imperial Brands Plc için potansiyel teklifine ilişkin açıklaması",
+      "baslik_kaynak": "Japan Tobacco Inc. statement on potential bid for Imperial Brands Plc",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9907739/Japan-Tobacco-Inc-statement-on-potential-bid-for-Imperial-Brands-Plc.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-ed7b45c9.jpg",
+      "foto_atif": "Myotus · CC BY-SA 4.0"
+    },
     {
       "baslik": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
       "baslik_kaynak": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
@@ -125,6 +146,27 @@
       "foto_atif": "Hugh Venables · CC BY-SA 2.0"
     },
     {
+      "baslik": "Elektrik ve doğal gaz genelgesi Resmi Gazete'de",
+      "baslik_kaynak": "Elektrik ve doğal gaz genelgesi Resmi Gazete'de",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan genelgeyle elektrik ve doğal gaz iletim sistemi yatırımlarının aksamadan yürütülmesi için kamu kurum ve kuruluşlarına TEİAŞ ve BOTAŞ ile iş birliği yapmaları ve gerekli desteği sağlamaları talimatı verildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/sektorler/enerji/elektrik-ve-dogal-gaz-genelgesi-resmi-gazetede-haberi-939703",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Enerji",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-18-2333f432.jpg",
+      "foto_atif": "Sgroey · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Cirosunun yüzde 80'i grup dışından olan TAV Teknoloji, hizmet verdiği havalimanı sayısını 85'e çıkaracak",
       "baslik_kaynak": "Cirosunun yüzde 80'i grup dışından olan TAV Teknoloji, hizmet verdiği havalimanı sayısını 85'e çıkaracak",
       "ozet": "Yatırımlarında yapay zekâya odaklanan TAV Teknoloji, cirosunun yüzde 80'ini grup dışından sağlıyor. Hizmet verdiği havalimanı sayısını 2027'de 75'ten 85'e çıkarmayı hedefleyen şirketin İcra Kurulu Başkanı Kerem Öztürk, yeni satın almaların gündeme gelebileceğini söyledi.",
@@ -193,32 +235,6 @@
       "foto_atif": "Nathan.cima · CC BY-SA 4.0"
     },
     {
-      "baslik": "2027 asgari ücret kararı Resmî Gazete'de yayımlandı",
-      "baslik_kaynak": "2027 asgari ücret kararı Resmî Gazete'de yayımlandı",
-      "ozet": "Milyonlarca çalışanı ilgilendiren 2027 yılı asgari ücret kararı Resmî Gazete'de yayımlandı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/gundem/2027-asgari-ucret-karari-resmi-gazetede-yayimlandi-haberi-939683",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-25",
-      "tarih_gorunur": "25 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
-      "kanallar": [
-        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
-        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
-        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
-        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/istihdam-ve-ucret-7-786507f1.jpg",
-      "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
       "baslik_kaynak": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
       "ozet": "Elektrik ve doğal gaz iletim yatırımlarının aksamadan yürütülmesi için Cumhurbaşkanlığı Genelgesi yayımlandı. Kamu kurumlarından işlemleri geciktirmemeleri ve TEİAŞ ile BOTAŞ'a gerekli desteği sağlamaları istendi.",
@@ -238,6 +254,31 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-19-7f38d155.jpg",
       "foto_atif": "Calistemon · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "2027 asgari ücret kararı Resmi Gazete'de",
+      "baslik_kaynak": "2027 asgari ücret kararı Resmi Gazete'de",
+      "ozet": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı. Günlük 1432 lira 20 kuruş, aylık brüt 42 bin 966 lira olarak belirlenen asgari ücret, 1 Ocak 2027'den itibaren uygulanacak.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Ücret hem hanehalkı gelirinin hem işletme maliyetinin iki tarafıdır; asgari ücret ve aylık ayarlamaları geniş bir kitleyi aynı anda etkiler.",
+      "kanallar": [
+        "İç talep: ücret ve aylık ayarlamaları harcanabilir geliri değiştirir; perakende ve gıda talebine yansır.",
+        "İşletme maliyeti: emek yoğun sektörlerde (tekstil, hizmet, lojistik) ücret gideri kâr marjının ana belirleyicisidir.",
+        "Bütçe kalemi: kamu personeli ve emekli ödemeleri bütçe harcamalarının büyük bir bölümünü oluşturur."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-0b714338.jpg",
+      "foto_atif": "Unknown author Unknown author · PDM"
     },
     {
       "baslik": "Emekli maaşına ne kadar zam gelecek? Bakan Şimşek'ten emeklilere zam mesajı: En önemli kriter prim gün sayısı",
@@ -356,7 +397,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "adres": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -366,8 +407,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "Merkez Bankası Başkanı UEDA'nın Keidanren Danışmanları Toplantısı'ndaki Konuşması (Yapay Zekâ ve Japonya Ekonomisi)",
@@ -377,7 +418,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "adres": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -387,8 +428,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
-      "foto_atif": "DestinationFearFan · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
+      "foto_atif": "Tony Webster · CC BY 2.0"
     },
     {
       "baslik": "Hizmet Üretici Fiyat Endeksi (Kasım)",
@@ -398,7 +439,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -413,8 +454,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
-      "foto_atif": "ArticCynda · CC BY-SA 4.0"
+      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
+      "foto_atif": "KOMUnews · CC BY 2.0"
     },
     {
       "baslik": "Amerika Birleşik Devletleri, Jugomex'te İşçi Haklarının İhlal Edildiğine İlişkin İddiaların Meksika Tarafından İncelenmesini Talep Ediyor",
@@ -1727,27 +1768,6 @@
       "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
     },
     {
-      "baslik": "Japonya Merkez Bankası, yapay zekâ alanındaki gelişmeleri parasal ayarlamanın zamanlaması ve hızı açısından kilit bir faktör olarak görmektedir",
-      "baslik_kaynak": "boj sees developments around al as key factor in timing and pace of monetary adjustment",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9907018/boj-sees-developments-around-al-as-key-factor-in-timing-and-pace-of-monetary-adjustment.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Para politikası",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
-      "foto_atif": "Tony Webster · CC BY 2.0"
-    },
-    {
       "baslik": "Verilerle yıl özeti: Kripto para birimlerinin 2026'da nasıl değiştiğini gösteren 5 grafik",
       "baslik_kaynak": "The year in data: 5 charts that show how crypto changed in 2026",
       "ozet": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
@@ -2166,32 +2186,6 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
-      "baslik_kaynak": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
-      "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Kalkınma Yolu Projesi güzergahında oluşturacakları yeni sanayi hatlarıyla Türkiye'nin üretim ve ihracat gücünü daha da ileriye taşıyacaklarını bildirdi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-kalkinma-yolu-projesinde-mutabakat-zapti-imzalanmasini-degerlendirdi/4170242",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
       "baslik": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
       "baslik_kaynak": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
       "ozet": "",
@@ -2246,7 +2240,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2256,8 +2250,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
       "baslik": "ESMA'nın en son Spotlight on Markets bülteni 2026'yı sonlandırıyor",
@@ -2435,7 +2429,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "adres": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2445,8 +2439,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
-      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
+      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
+      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "Temel MPE Göstergeleri",
@@ -2456,7 +2450,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "adres": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -2471,8 +2465,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-11-93446832.jpg",
-      "foto_atif": "Wikimedia Commons · CC BY-SA 2.5"
+      "foto": "/statik/foto/enflasyon-12-cbdc7136.jpg",
+      "foto_atif": "Gary Hoover · CC BY 4.0"
     },
     {
       "baslik": "Japonya Merkez Bankası Hesapları (20 Aralık)",
@@ -2482,7 +2476,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2492,7 +2486,7 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
+      "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {

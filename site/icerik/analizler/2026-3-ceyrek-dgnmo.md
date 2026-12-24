@@ -1,13 +1,13 @@
 ---
 slug: dgnmo-2026-3-ceyrek
 baslik: DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %25,8 artması brüt kârın %98,2 yükselmesine yol açarak brüt kâr marjının %29,1 seviyesine, sektör medyanının %16,9'unu aşmasına neden oldu; aynı zamanda aktif toplamındaki %29,8 artış net borcun %41,6 yükselmesiyle birleşince özkaynakların %38,4 düşerek özkaynak/kârlılık oranları negatif…
+ozet: Hasılat %3,0 azalıp 4,17 milyar TL'ye gerilerken brüt kâr %51,5 artarak 1,20 milyar TL oldu; bu artış brüt kâr marjının %18,5'ten %28,9'a yükselmesiyle ve net kâr marjının –%14,4'ten –%7,7'ye iyileşmesiyle paralel seyrediyor.…
 sirket: DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.
 kod: DGNMO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-17
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,20 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,8 artması brüt kârın %98,2 yükselmesine yol açarak brüt kâr marjının %29,1 seviyesine, sektör medyanının %16,9'unu aşmasına neden oldu; aynı zamanda aktif toplamındaki %29,8 artış net borcun %41,6 yükselmesiyle birleşince özkaynakların %38,4 düşerek özkaynak/kârlılık oranları negatif seyredince cari oran 0,48 ve net borç/özkaynak 5,36 gibi sektör ortalamalarının çok altında değerler ortaya çıktı. FAVÖK'teki pozitif dönüşüm (0,18 milyar TL) faaliyet kârının -0,08 milyar TL'ye iyileşmesine ve net kârın -0,32 milyar TL'ye daralmasına (sektör medyanı -%0,9) yansırken, faaliyet nakit akışının -0,09 milyar TL'ye gerilemesi ve yatırım harcamasının %60,1 düşmesi likidite sıkışıklığını pekiştirdi. Bu dinamikler, gelir artışı ve brüt kâr marjındaki iyileşmenin, artan borç yükü ve azalan özkaynakla birlikte kârlılık ve likidite göstergelerinde gerilemeye yol açtığını gösteriyor.
+Hasılat %3,0 azalıp 4,17 milyar TL'ye gerilerken brüt kâr %51,5 artarak 1,20 milyar TL oldu; bu artış brüt kâr marjının %18,5'ten %28,9'a yükselmesiyle ve net kâr marjının –%14,4'ten –%7,7'ye iyileşmesiyle paralel seyrediyor. Aktif toplamı %29,8 artışla 15,03 milyar TL'ye ulaşırken net borç %41,6 artarak 7,55 milyar TL oldu; bu durum net borç/özkaynak oranının 2,33'ten 5,36'ya çıkması ve cari oranın 0,43'ten 0,48'e hafif yükselmesiyle yansıyor. Özkaynak %38,4 düşerek 1,41 milyar TL'ye gerilediği için özkaynak kârlılığı –%27,0'dan –%22,6'ya iyileşse de, sektör medyanı (%16,9) altında brüt kâr marjı, –%2,1 üzerindeki net kâr marjı ve –%0,4 üzerindeki özkaynak kârlılığı gibi oranların konumu aynı kalıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %25,8 |
-| Brüt kâr | %98,2 |
+| Hasılat | -%3,0 |
+| Brüt kâr | %51,5 |
 | Özkaynak | -%38,4 |
 | Aktif toplamı | %29,8 |
 | Ticari alacaklar | %71,4 |
 | Stoklar | %24,6 |
 | Net borç | %41,6 |
-| Yatırım harcaması | -%60,1 |
+| Yatırım harcaması | -%92,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -40,9 +40,9 @@ Hasılatın %25,8 artması brüt kârın %98,2 yükselmesine yol açarak brüt k
 | Kalem | Değer |
 | --- | ---: |
 | Hasılat | 4,17 milyar TL |
-| Brüt kâr | 1,21 milyar TL |
-| Faaliyet kârı | -0,08 milyar TL |
-| FAVÖK | 0,18 milyar TL |
+| Brüt kâr | 1,20 milyar TL |
+| Faaliyet kârı | -0,14 milyar TL |
+| FAVÖK | 0,11 milyar TL |
 | Net kâr | -0,32 milyar TL |
 | Özkaynak | 1,41 milyar TL |
 | Aktif toplamı | 15,03 milyar TL |
@@ -58,9 +58,9 @@ Hasılatın %25,8 artması brüt kârın %98,2 yükselmesine yol açarak brüt k
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 4,17 | 3,78 | 2,32 | 3,36 |
-| Brüt kâr | 1,21 | 0,84 | 0,85 | 0,62 |
-| Faaliyet kârı | -0,08 | -0,52 | -0,21 | -0,17 |
-| FAVÖK | 0,18 | -0,27 | 0,05 | 0,08 |
+| Brüt kâr | 1,20 | 0,83 | 0,85 | 0,62 |
+| Faaliyet kârı | -0,14 | -0,60 | -0,21 | -0,17 |
+| FAVÖK | 0,11 | -0,29 | 0,05 | 0,17 |
 | Net kâr | -0,32 | 0,04 | 0,25 | -1,04 |
 | Özkaynak | 1,41 | 1,65 | 1,47 | 1,39 |
 | Aktif toplamı | 15,03 | 14,24 | 13,06 | 11,73 |
@@ -75,15 +75,15 @@ Hasılatın %25,8 artması brüt kârın %98,2 yükselmesine yol açarak brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 57 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %29,1 | %16,9 |
-| Net kâr marjı | -%7,7 | -%0,9 |
-| Özkaynak kârlılığı | -%22,6 | -%0,1 |
-| Cari oran | 0,48 | 1,38 |
-| Net borç / özkaynak | 5,36 | 0,18 |
+| Brüt kâr marjı | %28,9 | %16,9 |
+| Net kâr marjı | -%7,7 | -%2,1 |
+| Özkaynak kârlılığı | -%22,6 | -%0,4 |
+| Cari oran | 0,48 | 1,32 |
+| Net borç / özkaynak | 5,36 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -91,9 +91,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %25,8 arttı.
-- Net kâr reel olarak %33,1 arttı.
-- Brüt marj 10,6 puan genişledi (%18,5 → %29,1).
+- Brüt marj 10,4 puan genişledi (%18,5 → %28,9).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

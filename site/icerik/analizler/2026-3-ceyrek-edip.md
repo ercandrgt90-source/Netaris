@@ -1,13 +1,13 @@
 ---
 slug: edip-2026-3-ceyrek
 baslik: EDİP GAYRİMENKUL YATIRIM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %16,9 artması, aktif toplamının %29,3 yükselmesiyle paralel bir büyüme sağlarken, net kârın negatiften pozitif 0,07 milyar TL'ye geçmesi özkaynakların %37,2 artışına (8,71 milyar TL) yansımış; bu artış net borcun %14,9 azalması (1,00 milyar TL) ve özkaynak/kârlılık oranının sektör…
+ozet: Özsermaye kârlılığı %0,8 (sektör medyanı %0,4) önceki –%0,8'den yükselmiş, bu da net kâr ve özkaynak artışının birlikte gerçekleştiğini gösterir.
 sirket: EDİP GAYRİMENKUL YATIRIM SANAYİ VE TİCARET A.Ş.
 kod: EDIP
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-20
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,13 +18,13 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,9 artması, aktif toplamının %29,3 yükselmesiyle paralel bir büyüme sağlarken, net kârın negatiften pozitif 0,07 milyar TL'ye geçmesi özkaynakların %37,2 artışına (8,71 milyar TL) yansımış; bu artış net borcun %14,9 azalması (1,00 milyar TL) ve özkaynak/kârlılık oranının sektör medyanının biraz üzerindeki %0,8 seviyesine ulaşmasıyla desteklenmiştir. Net kâr marjının %31,6 olması, sektör medyanının %22,3'ünden daha yüksek olmasına rağmen, net borç/özkaynak oranının 0,12 olarak sektör ortalamasının (0,03) üzerinde kalması, finansal yapıdaki bu genişlemenin borçluluğun görece düşük kalmasıyla dengelendiğini gösterir. Faaliyet nakit akışının iki dönemde de –0,03 milyar TL olarak sabit kalması, artan kârlılık ve özkaynak büyümesinin nakit akışı üzerinden doğrudan yansımadığını ortaya koyar.
+Özsermaye kârlılığı %0,8 (sektör medyanı %0,4) önceki –%0,8'den yükselmiş, bu da net kâr ve özkaynak artışının birlikte gerçekleştiğini gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %16,9 |
+| Hasılat | -%9,9 |
 | Özkaynak | %37,2 |
 | Aktif toplamı | %29,3 |
 | Ticari alacaklar | %17,4 |
@@ -61,22 +61,21 @@ Hasılatın %16,9 artması, aktif toplamının %29,3 yükselmesiyle paralel bir 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %31,6 | %22,3 |
-| Özkaynak kârlılığı | %0,8 | %0,7 |
-| Net borç / özkaynak | 0,12 | 0,03 |
+| Net kâr marjı | %31,6 | %15,5 |
+| Özkaynak kârlılığı | %0,8 | %0,4 |
+| Net borç / özkaynak | 0,12 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
+**Dikkat gerektirenler**
 
-- Hasılat reel olarak %16,9 arttı.
-- Net kâr reel olarak %264,6 arttı.
+- Hasılat reel olarak -%9,9 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

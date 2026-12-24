@@ -1,13 +1,13 @@
 ---
 slug: issen-2026-3-ceyrek
 baslik: İŞBİR SENTETİK DOKUMA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak net borç/özkaynak oranını 0,54'e (sektör medyanı 0,17) çıkarmış; bu, cari oranı 1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor.…
+ozet: Hasılatın %4,6 düşmesi brüt kârın %54,2 azalmasına eşlik ederken, brüt kâr marjı %29,1'den %14,0'e gerilemiş; bu düşüş faaliyet kârı ve FAVÖK'ün de sırasıyla %27,0 ve %19,3 azalmasına yansımıştır.…
 sirket: İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.
 kod: ISSEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-12
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Özkaynak %41,1 yükselmiş ve aktif toplamı %27,9 artmış, ancak net borç %55,6 artarak net borç/özkaynak oranını 0,54'e (sektör medyanı 0,17) çıkarmış; bu, cari oranı 1,39 (sektör medyanı 1,38) hafifçe yükseltirken likiditeyi sınırlı tutuyor. Faaliyet nakit akışı -0,67 milyar TL'ye (önceki dönem -0,19 milyar TL) gerilemiş, yatırım harcaması %87,8 artarak 0,34 milyar TL'ye ulaşmış; bu artış, faaliyet kârı %5,3 düşüşle 0,33 milyar TL ve FAVÖK %4,0 düşüşle 0,44 milyar TL seviyelerinde kalmasına rağmen özkaynak kârlılığının -%1,6 (sektör medyanı %0,3) olmasına katkı sağladı.
+Hasılatın %4,6 düşmesi brüt kârın %54,2 azalmasına eşlik ederken, brüt kâr marjı %29,1'den %14,0'e gerilemiş; bu düşüş faaliyet kârı ve FAVÖK'ün de sırasıyla %27,0 ve %19,3 azalmasına yansımıştır. Özkaynakların %41,1 artması ve aktif toplamının %27,9 yükselmesi net borcun %55,6 artışıyla birlikte net borç/özkaynak oranını 0,49'dan 0,54'e yükseltmiş, ancak cari oran 1,32'den 1,39'a çıkarak sektör medyanının üzerinde kalmıştır. Net kâr negatifliğinde ise önceki dönemdeki –%12,2'den –%7,9'a iyileşme gerçekleşmiş, bu da özkaynak kârlılığının –%3,6'dan –%1,6'ya daralmasıyla uyumludur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %23,8 |
-| Brüt kâr | -%40,6 |
-| Faaliyet kârı | -%5,3 |
-| FAVÖK | -%4,0 |
+| Hasılat | -%4,6 |
+| Brüt kâr | -%54,2 |
+| Faaliyet kârı | -%27,0 |
+| FAVÖK | -%19,3 |
 | Özkaynak | %41,1 |
 | Aktif toplamı | %27,9 |
 | Ticari alacaklar | %18,2 |
 | Stoklar | %32,4 |
 | Net borç | %55,6 |
-| Yatırım harcaması | %87,8 |
+| Yatırım harcaması | %47,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,7 +44,7 @@ sayimlar:
 | Hasılat | 1,43 milyar TL |
 | Brüt kâr | 0,20 milyar TL |
 | Faaliyet kârı | 0,33 milyar TL |
-| FAVÖK | 0,44 milyar TL |
+| FAVÖK | 0,43 milyar TL |
 | Net kâr | -0,11 milyar TL |
 | Özkaynak | 7,24 milyar TL |
 | Aktif toplamı | 13,07 milyar TL |
@@ -54,6 +54,7 @@ sayimlar:
 | Faaliyet nakit akışı | -0,67 milyar TL |
 | Yatırım harcaması | 0,34 milyar TL |
 | Serbest nakit akışı | -1,01 milyar TL |
+| Finansman gideri | 0,05 milyar TL |
 
 ## Son dört dönem
 
@@ -61,8 +62,8 @@ sayimlar:
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,43 | 1,37 | 1,09 | 1,27 |
 | Brüt kâr | 0,20 | 0,20 | 0,15 | 0,23 |
-| Faaliyet kârı | 0,33 | 0,32 | -0,11 | 0,20 |
-| FAVÖK | 0,44 | 0,44 | 0,00 | 0,32 |
+| Faaliyet kârı | 0,33 | -0,01 | -0,11 | 0,20 |
+| FAVÖK | 0,43 | 0,06 | -0,09 | 0,22 |
 | Net kâr | -0,11 | 0,17 | -0,18 | 0,41 |
 | Özkaynak | 7,24 | 6,90 | 6,29 | 5,90 |
 | Aktif toplamı | 13,07 | 12,39 | 11,31 | 10,52 |
@@ -72,30 +73,25 @@ sayimlar:
 | Faaliyet nakit akışı | -0,67 | 0,23 | -0,03 | -0,05 |
 | Yatırım harcaması | 0,34 | 0,34 | 0,17 | 0,14 |
 | Serbest nakit akışı | -1,01 | -0,11 | -0,20 | -0,19 |
-| Finansman gideri | — | 0,05 | 0,04 | — |
+| Finansman gideri | 0,05 | 0,05 | 0,04 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 43 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,0 | %15,0 |
-| Net kâr marjı | -%7,9 | %1,6 |
-| Özkaynak kârlılığı | -%1,6 | %0,3 |
-| Cari oran | 1,39 | 1,38 |
-| Net borç / özkaynak | 0,54 | 0,17 |
+| Brüt kâr marjı | %14,0 | %16,9 |
+| Net kâr marjı | -%7,9 | -%2,1 |
+| Özkaynak kârlılığı | -%1,6 | -%0,4 |
+| Cari oran | 1,39 | 1,32 |
+| Net borç / özkaynak | 0,54 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %23,8 arttı.
-- Net kâr reel olarak %20,0 arttı.
 
 **Dikkat gerektirenler**
 

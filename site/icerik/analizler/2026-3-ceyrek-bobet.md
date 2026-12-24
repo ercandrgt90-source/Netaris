@@ -1,13 +1,13 @@
 ---
 slug: bobet-2026-3-ceyrek
 baslik: BOĞAZİÇİ BETON SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %28,7 artması aktif toplamının %45,1 yükselmesiyle paralel bir büyüme sağlarken, brüt kârın %66,8 düşmesi brüt kâr marjının %0,8 seviyesine gerilemesine yol açtı; bu durum, artan satışların maliyet artışıyla dengelenmediğini gösteriyor.…
+ozet: Aktif toplamı %45,1 artarak 18,30 milyar TL'ye yükselirken net borç %398,2 artıp 1,23 milyar TL oldu; bu artış yatırım harcamasının %72,2 artmasıyla paralel seyrediyor.…
 sirket: BOĞAZİÇİ BETON SANAYİ VE TİCARET A.Ş.
 kod: BOBET
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-25
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %28,7 artması aktif toplamının %45,1 yükselmesiyle paralel bir büyüme sağlarken, brüt kârın %66,8 düşmesi brüt kâr marjının %0,8 seviyesine gerilemesine yol açtı; bu durum, artan satışların maliyet artışıyla dengelenmediğini gösteriyor. Faaliyet kârının negatifleşmesi ve net kârın daha da derinleşmesi, net kâr marjının -%5,5 olmasına ve özkaynak kârlılığının -%3,1'e düşmesine neden olurken, aynı dönemde net borcun %398,2 artması likiditeyi zorlayarak cari oranı 0,97'ye, net borç/özkaynak oranını ise sektör medyanının 0,16'sına yakın 0,17'ye yükseltti. Yatırım harcamasının %116,8 artması ise faaliyet nakit akışının %13,8 azalmasıyla birlikte, büyüme harcamalarının nakit akışı üzerindeki baskısını ortaya koyuyor.
+Aktif toplamı %45,1 artarak 18,30 milyar TL'ye yükselirken net borç %398,2 artıp 1,23 milyar TL oldu; bu artış yatırım harcamasının %72,2 artmasıyla paralel seyrediyor. Özkaynak %6,2 artarak 7,13 milyar TL'ye ulaşsa da özkaynak kârlılığı -%3,1'e geriledi ve net borç/özkaynak oranı 0,17'ye yükselerek sektör medyanı 0,14'ün üzerinde kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %28,7 |
-| Brüt kâr | -%66,8 |
-| FAVÖK | -%27,0 |
+| Hasılat | -%0,8 |
+| Brüt kâr | -%74,4 |
+| FAVÖK | -%44,7 |
 | Özkaynak | %6,2 |
 | Aktif toplamı | %45,1 |
 | Ticari alacaklar | %2,7 |
-| Stoklar | -%60,2 |
+| Stoklar | -%15,7 |
 | Net borç | %398,2 |
-| Faaliyet nakit akışı | -%13,8 |
-| Yatırım harcaması | %116,8 |
+| Faaliyet nakit akışı | -%35,8 |
+| Yatırım harcaması | %72,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,13 +43,13 @@ Hasılatın %28,7 artması aktif toplamının %45,1 yükselmesiyle paralel bir b
 | --- | ---: |
 | Hasılat | 4,05 milyar TL |
 | Brüt kâr | 0,03 milyar TL |
-| Faaliyet kârı | -0,09 milyar TL |
-| FAVÖK | 0,44 milyar TL |
+| Faaliyet kârı | -0,11 milyar TL |
+| FAVÖK | 0,42 milyar TL |
 | Net kâr | -0,22 milyar TL |
 | Özkaynak | 7,13 milyar TL |
 | Aktif toplamı | 18,30 milyar TL |
 | Ticari alacaklar | 1,99 milyar TL |
-| Stoklar | 0,22 milyar TL |
+| Stoklar | 0,46 milyar TL |
 | Net borç | 1,23 milyar TL |
 | Faaliyet nakit akışı | 0,50 milyar TL |
 | Yatırım harcaması | 1,11 milyar TL |
@@ -61,13 +61,13 @@ Hasılatın %28,7 artması aktif toplamının %45,1 yükselmesiyle paralel bir b
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 4,05 | 3,64 | 2,74 | 3,33 |
 | Brüt kâr | 0,03 | -0,24 | -0,24 | -0,23 |
-| Faaliyet kârı | -0,09 | -0,25 | -0,29 | -0,31 |
-| FAVÖK | 0,44 | 0,20 | 0,15 | 0,15 |
+| Faaliyet kârı | -0,11 | -0,29 | -0,29 | -0,31 |
+| FAVÖK | 0,42 | 0,16 | 0,15 | 0,15 |
 | Net kâr | -0,22 | -0,10 | -0,45 | -0,39 |
 | Özkaynak | 7,13 | 7,18 | 6,82 | 6,62 |
 | Aktif toplamı | 18,30 | 16,82 | 15,84 | 13,72 |
 | Ticari alacaklar | 1,99 | 1,66 | 1,30 | 1,36 |
-| Stoklar | 0,22 | 0,46 | 0,72 | 0,47 |
+| Stoklar | 0,46 | 0,46 | 0,72 | 0,47 |
 | Net borç | 1,23 | 0,83 | 0,48 | -0,17 |
 | Faaliyet nakit akışı | 0,50 | 0,00 | 0,36 | 0,74 |
 | Yatırım harcaması | 1,11 | 0,92 | 1,15 | 1,23 |
@@ -77,23 +77,19 @@ Hasılatın %28,7 artması aktif toplamının %45,1 yükselmesiyle paralel bir b
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 50 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %0,8 | %16,1 |
+| Brüt kâr marjı | %0,8 | %18,4 |
 | Net kâr marjı | -%5,5 | %1,3 |
 | Özkaynak kârlılığı | -%3,1 | %0,5 |
 | Cari oran | 0,97 | 1,48 |
-| Net borç / özkaynak | 0,17 | 0,16 |
+| Net borç / özkaynak | 0,17 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %28,7 arttı.
 
 **Dikkat gerektirenler**
 
