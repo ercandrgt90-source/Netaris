@@ -1,13 +1,13 @@
 ---
 slug: ihaas-2026-3-ceyrek
 baslik: İHLAS HABER AJANSI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %47,3 artması brüt kârın 0,01 milyar TL'ye yükselmesine yol açarken, brüt kâr marjının %6,6 seviyesinde kalması sektör medyanının %9,6'sından düşük kalmasına neden oldu; bu durum net kârın -%6,2 ile sektörel medyan -%10,5'in üzerinde kalmasına ve özkaynak kârlılığının -%3,6'ya (sektör…
+ozet: Hasılat %13,5 artarken faaliyet kârı -0,02 milyar TL'ye yükselmiş, bu da zarar seviyesinin daralmasına işaret ediyor; aynı dönemde net kâr -0,01 milyar TL'ye iyileşmiş ve net kâr marjı -%13,3'ten -%6,2'ye yükselmiş.
 sirket: İHLAS HABER AJANSI A.Ş.
 kod: IHAAS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İletişim
-tarih: 2026-11-21
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %47,3 artması brüt kârın 0,01 milyar TL'ye yükselmesine yol açarken, brüt kâr marjının %6,6 seviyesinde kalması sektör medyanının %9,6'sından düşük kalmasına neden oldu; bu durum net kârın -%6,2 ile sektörel medyan -%10,5'in üzerinde kalmasına ve özkaynak kârlılığının -%3,6'ya (sektör medyanı -%3,5) yaklaşmasına yansıdı. Aktif toplamının %10,1 artması özkaynakların %3,0 düşmesiyle birlikte özkaynak/kârlılık oranlarını sınırlarken, net borcun %410,5 artması net borç/özkaynak oranını 0,08'e (sektör medyanı 0,07) yükseltti; buna rağmen cari oran 1,95 ile sektör medyanı 1,51'in üstünde kaldı. Faaliyet kârı ve FAVÖK'teki negatif değerlerin sabit kalması, faaliyet nakit akışının -0,01 milyar TL'de değişmemesi ve yatırım harcamasının %21,5 düşmesi, kâr marjları ve özkaynak kârlılığı üzerindeki iyileşme potansiyelini sınırlayan faktörler olarak birlikte görünüyor.
+Hasılat %13,5 artarken faaliyet kârı -0,02 milyar TL'ye yükselmiş, bu da zarar seviyesinin daralmasına işaret ediyor; aynı dönemde net kâr -0,01 milyar TL'ye iyileşmiş ve net kâr marjı -%13,3'ten -%6,2'ye yükselmiş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %47,3 |
+| Hasılat | %13,5 |
+| Brüt kâr | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | -%3,0 |
 | Aktif toplamı | %10,1 |
 | Ticari alacaklar | %25,5 |
-| Net borç | %410,5 |
-| Yatırım harcaması | -%21,5 |
+| Net borç | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -49,6 +52,7 @@ Hasılatın %47,3 artması brüt kârın 0,01 milyar TL'ye yükselmesine yol aç
 | Faaliyet nakit akışı | -0,01 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | -0,01 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -57,7 +61,7 @@ Hasılatın %47,3 artması brüt kârın 0,01 milyar TL'ye yükselmesine yol aç
 | Hasılat | 0,18 | 0,19 | 0,15 | 0,16 |
 | Brüt kâr | 0,01 | 0,00 | -0,04 | 0,02 |
 | Faaliyet kârı | -0,02 | -0,03 | -0,08 | 0,00 |
-| FAVÖK | 0,00 | -0,01 | -0,06 | 0,02 |
+| FAVÖK | 0,00 | -0,01 | -0,06 | 0,01 |
 | Net kâr | -0,01 | 0,00 | -0,09 | 0,00 |
 | Özkaynak | 0,31 | 0,30 | 0,30 | 0,34 |
 | Aktif toplamı | 0,53 | 0,53 | 0,53 | 0,50 |
@@ -66,21 +70,21 @@ Hasılatın %47,3 artması brüt kârın 0,01 milyar TL'ye yükselmesine yol aç
 | Faaliyet nakit akışı | -0,01 | -0,05 | 0,04 | 0,00 |
 | Yatırım harcaması | 0,00 | 0,00 | 0,00 | 0,01 |
 | Serbest nakit akışı | -0,01 | -0,05 | 0,03 | -0,01 |
-| Finansman gideri | — | 0,00 | 0,02 | 0,02 |
+| Finansman gideri | 0,00 | 0,00 | 0,02 | 0,02 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 6 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %6,6 | %9,6 |
-| Net kâr marjı | -%6,2 | -%10,5 |
-| Özkaynak kârlılığı | -%3,6 | -%3,5 |
-| Cari oran | 1,95 | 1,51 |
-| Net borç / özkaynak | 0,08 | 0,07 |
+| Brüt kâr marjı | %6,6 | %12,7 |
+| Net kâr marjı | -%6,2 | %4,2 |
+| Özkaynak kârlılığı | -%3,6 | %0,7 |
+| Cari oran | 1,95 | 1,48 |
+| Net borç / özkaynak | 0,08 | 0,08 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -88,8 +92,7 @@ Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 6 şirketin
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %47,3 arttı.
-- Net kâr reel olarak %31,7 arttı.
+- Hasılat reel olarak %13,5 arttı.
 - Brüt marj 7,2 puan genişledi (-%0,6 → %6,6).
 - Cari oran 1,95; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 

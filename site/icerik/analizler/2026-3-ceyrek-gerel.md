@@ -1,13 +1,13 @@
 ---
 slug: gerel-2026-3-ceyrek
 baslik: GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %45,6 artması brüt kârın %186,6 yükselmesine paralel olarak brüt kâr marjının %66,3 seviyesinde kalmasını sağladı; bu yüksek marj, net kâr marjının %0,5 olarak hafifçe pozitif kalmasına rağmen net kârın %98,1 düşerek 0,01 milyar TL'ye gerilemesine yol açtı.…
+ozet: Hasılat %12,2 artarken brüt kâr %120,9, faaliyet kârı %138,5 ve FAVÖK %126,9 yükselmiş; bu artışlar, gelirin daha hızlı büyümesinden kaynaklanan kâr kalemlerinin orantısal genişlemesiyle ilişkilidir.…
 sirket: GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş.
 kod: GEREL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-17
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %45,6 artması brüt kârın %186,6 yükselmesine paralel olarak brüt kâr marjının %66,3 seviyesinde kalmasını sağladı; bu yüksek marj, net kâr marjının %0,5 olarak hafifçe pozitif kalmasına rağmen net kârın %98,1 düşerek 0,01 milyar TL'ye gerilemesine yol açtı. Özkaynakların %56,0 artması aktif toplamının %105,9 yükselmesiyle birlikte net borç/özkaynak oranının 0,55'e (sektör medyanı 0,16) çıkmasına ve cari oranın 1,54 (sektör medyanı 1,43) seviyesinde hafif iyileşmesine neden oldu. Faaliyet nakit akışı negatiften -0,16 milyar TL'ye iyileşirken yatırım harcamasının %300,3 artması bilanço büyümesinin bir parçası olarak görülüyor.
+Hasılat %12,2 artarken brüt kâr %120,9, faaliyet kârı %138,5 ve FAVÖK %126,9 yükselmiş; bu artışlar, gelirin daha hızlı büyümesinden kaynaklanan kâr kalemlerinin orantısal genişlemesiyle ilişkilidir. Net kâr marjı %0,5'e gerilemiş (önceki %41,8) ve özkaynak kârlılığı %0,1'e düşmüş (önceki %13,4), çünkü kârların artışı gelirin çok daha yüksek artışıyla orantısız kalmıştır. Cari oran 1,54'e düşmüş (önceki 2,02) ve net borç/özkaynak 0,55'e yükselmiş (önceki 0,23), bu da aktif toplamının %105,9 artışı ve net borcun %279,3 yükselişiyle özkaynak artışının ( %56,0) gerisinde kalmasıyla açıklanabilir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %45,6 |
-| Brüt kâr | %186,6 |
-| Faaliyet kârı | %209,5 |
-| FAVÖK | %196,8 |
-| Net kâr | -%98,1 |
+| Hasılat | %12,2 |
+| Brüt kâr | %120,9 |
+| Faaliyet kârı | %138,5 |
+| FAVÖK | %126,9 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %56,0 |
 | Aktif toplamı | %105,9 |
 | Ticari alacaklar | %59,9 |
 | Stoklar | %211,9 |
 | Net borç | %279,3 |
-| Yatırım harcaması | %300,3 |
+| Yatırım harcaması | %216,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -62,8 +62,8 @@ Hasılatın %45,6 artması brüt kârın %186,6 yükselmesine paralel olarak br�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,99 | 0,88 | 0,68 | 0,83 |
 | Brüt kâr | 0,66 | 0,20 | 0,23 | 0,63 |
-| Faaliyet kârı | 0,49 | 0,06 | 0,11 | 0,49 |
-| FAVÖK | 0,50 | 0,07 | 0,12 | 0,50 |
+| Faaliyet kârı | 0,49 | -0,03 | 0,11 | 0,49 |
+| FAVÖK | 0,50 | -0,01 | 0,13 | 0,50 |
 | Net kâr | 0,01 | -0,03 | 0,05 | 0,31 |
 | Özkaynak | 4,33 | 4,11 | 3,60 | 3,25 |
 | Aktif toplamı | 8,72 | 7,39 | 6,04 | 5,26 |
@@ -78,15 +78,15 @@ Hasılatın %45,6 artması brüt kârın %186,6 yükselmesine paralel olarak br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %66,3 | %23,0 |
-| Net kâr marjı | %0,5 | -%0,1 |
-| Özkaynak kârlılığı | %0,1 | %0,0 |
-| Cari oran | 1,54 | 1,43 |
-| Net borç / özkaynak | 0,55 | 0,16 |
+| Brüt kâr marjı | %66,3 | %22,4 |
+| Net kâr marjı | %0,5 | -%0,4 |
+| Özkaynak kârlılığı | %0,1 | -%0,1 |
+| Cari oran | 1,54 | 1,37 |
+| Net borç / özkaynak | 0,55 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,13 +94,13 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %45,6 arttı.
+- Hasılat reel olarak %12,2 arttı.
 - Brüt marj 32,6 puan genişledi (%33,7 → %66,3).
 - Cari oran 1,54; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%98,1 geriledi.
+- Net kâr reel olarak -%98,5 geriledi.
 - Faaliyet nakit akışı net kârın -%2855 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

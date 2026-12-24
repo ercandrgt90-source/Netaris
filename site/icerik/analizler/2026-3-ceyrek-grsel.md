@@ -1,13 +1,13 @@
 ---
 slug: grsel-2026-3-ceyrek
 baslik: GÜR-SEL TURİZM TAŞIMACILIK VE SERVİS TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %38,5 artması brüt kârın %28,3 yükselmesine paralel olarak brüt kâr marjının %30,6 seviyesinde sektör medyanının %23,0 üzerisine çıkmasını sağladı; aynı artış faaliyet kârı (%21,7) ve FAVÖK (%18,3) artışlarıyla da uyumlu.…
+ozet: Hasılat %6,8 artarken brüt kâr %1,3 azaldı, bu durum brüt kâr marjının %33,0'dan %30,5'e düşmesiyle birlikte gerçekleşti; faaliyet kârı ve FAVÖK de sırasıyla %14,3 ve %8,0 azalarak net kârın %35,2 düşüşüne paralel bir gerileme gösterdi.…
 sirket: GÜR-SEL TURİZM TAŞIMACILIK VE SERVİS TİCARET A.Ş.
 kod: GRSEL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-17
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,24 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %38,5 artması brüt kârın %28,3 yükselmesine paralel olarak brüt kâr marjının %30,6 seviyesinde sektör medyanının %23,0 üzerisine çıkmasını sağladı; aynı artış faaliyet kârı (%21,7) ve FAVÖK (%18,3) artışlarıyla da uyumlu. Net kâr ise %15,9 gerilemiş olsa da net kâr marjı %15,9 olarak sektör medyanının -%0,1'inden çok daha yüksek kalmış; bu durum, faaliyet nakit akışının neredeyse sabit kalması ve yatırım harcamasının %41,1 artmasıyla ilişkilendirilebilir. Özkaynakların %69,7 artması özkaynak kârlılığını %3,5'e yükseltirken, negatif net borç ve net borç/özkaynak oranının -0,16 olması cari oran 2,03 ile birlikte likidite pozisyonunun sektör ortalamasının üzerindeki seviyede kalmasını desteklemiştir.
+Hasılat %6,8 artarken brüt kâr %1,3 azaldı, bu durum brüt kâr marjının %33,0'dan %30,5'e düşmesiyle birlikte gerçekleşti; faaliyet kârı ve FAVÖK de sırasıyla %14,3 ve %8,0 azalarak net kârın %35,2 düşüşüne paralel bir gerileme gösterdi. Özkaynak %69,7 artışı ve aktif toplamının %54,3 yükselmesi, cari oranın 1,69'dan 2,03'e çıkmasıyla birlikte şirketin likiditesinin iyileştiğini, net borç/özkaynak oranının -0,19'dan -0,16'ya hafifçe yükselmesinin ise borç yapısının hâlâ negatif (nakit fazlası) kalmasını yansıttığını gösteriyor. Faaliyet nakit akışı %17,2 azalsa da yatırım harcaması %12,2 artarak varlık büyümesiyle uyumlu bir harcama profili ortaya koydu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %38,5 |
-| Brüt kâr | %28,3 |
-| Faaliyet kârı | %21,7 |
-| FAVÖK | %18,3 |
-| Net kâr | -%15,9 |
+| Hasılat | %6,8 |
+| Brüt kâr | -%1,3 |
+| Faaliyet kârı | -%14,3 |
+| FAVÖK | -%8,0 |
+| Net kâr | -%35,2 |
 | Özkaynak | %69,7 |
 | Aktif toplamı | %54,3 |
 | Ticari alacaklar | %30,0 |
-| Stoklar | -%2,7 |
-| Faaliyet nakit akışı | -%0,1 |
-| Yatırım harcaması | %41,1 |
-| Serbest nakit akışı | -%24,7 |
+| Stoklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | -%17,2 |
+| Yatırım harcaması | %12,2 |
+| Serbest nakit akışı | -%36,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -45,8 +45,8 @@ Hasılatın %38,5 artması brüt kârın %28,3 yükselmesine paralel olarak brü
 | --- | ---: |
 | Hasılat | 3,44 milyar TL |
 | Brüt kâr | 1,05 milyar TL |
-| Faaliyet kârı | 0,90 milyar TL |
-| FAVÖK | 1,04 milyar TL |
+| Faaliyet kârı | 0,84 milyar TL |
+| FAVÖK | 0,98 milyar TL |
 | Net kâr | 0,55 milyar TL |
 | Özkaynak | 15,46 milyar TL |
 | Aktif toplamı | 21,30 milyar TL |
@@ -63,8 +63,8 @@ Hasılatın %38,5 artması brüt kârın %28,3 yükselmesine paralel olarak brü
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 3,44 | 3,56 | 3,41 | 3,74 |
 | Brüt kâr | 1,05 | 1,18 | 1,24 | 1,34 |
-| Faaliyet kârı | 0,90 | 1,17 | 1,10 | 1,28 |
-| FAVÖK | 1,04 | 1,30 | 1,24 | 1,41 |
+| Faaliyet kârı | 0,84 | 1,07 | 1,10 | 1,28 |
+| FAVÖK | 0,98 | 1,21 | 1,20 | 1,21 |
 | Net kâr | 0,55 | 0,91 | 0,91 | 1,04 |
 | Özkaynak | 15,46 | 14,16 | 12,59 | 10,64 |
 | Aktif toplamı | 21,30 | 17,47 | 16,51 | 15,19 |
@@ -79,15 +79,15 @@ Hasılatın %38,5 artması brüt kârın %28,3 yükselmesine paralel olarak brü
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %30,6 | %23,0 |
-| Net kâr marjı | %15,9 | -%0,1 |
-| Özkaynak kârlılığı | %3,5 | %0,0 |
-| Cari oran | 2,03 | 1,43 |
-| Net borç / özkaynak | -0,16 | 0,16 |
+| Brüt kâr marjı | %30,5 | %22,4 |
+| Net kâr marjı | %15,9 | -%0,4 |
+| Özkaynak kârlılığı | %3,5 | -%0,1 |
+| Cari oran | 2,03 | 1,37 |
+| Net borç / özkaynak | -0,16 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,14 +95,14 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 64 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %38,5 arttı.
+- Hasılat reel olarak %6,8 arttı.
 - Faaliyet nakit akışı net kârın 2,64 katı; kâr nakde dönüyor.
 - Cari oran 2,03; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%15,9 geriledi.
-- Brüt marj 2,4 puan daraldı (%33,0 → %30,6).
+- Net kâr reel olarak -%35,2 geriledi.
+- Brüt marj 2,5 puan daraldı (%33,0 → %30,5).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

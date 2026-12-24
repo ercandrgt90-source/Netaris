@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 24,
+  "yorumlanan": 23,
   "haberler": [
     {
       "baslik": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
@@ -219,6 +219,27 @@
       "foto_atif": "Tim Brunauer on behalf of Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) · CC BY-SA 4.0"
     },
     {
+      "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+      "baslik_kaynak": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+      "ozet": "Elektrik ve doğal gaz iletim yatırımlarının aksamadan yürütülmesi için Cumhurbaşkanlığı Genelgesi yayımlandı. Kamu kurumlarından işlemleri geciktirmemeleri ve TEİAŞ ile BOTAŞ'a gerekli desteği sağlamaları istendi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Enerji",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-19-7f38d155.jpg",
+      "foto_atif": "Calistemon · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Emekli maaşına ne kadar zam gelecek? Bakan Şimşek'ten emeklilere zam mesajı: En önemli kriter prim gün sayısı",
       "baslik_kaynak": "Emekli maaşına ne kadar zam gelecek? Bakan Şimşek'ten emeklilere zam mesajı: En önemli kriter prim gün sayısı",
       "ozet": "Emekli maaş zammı milyonlarca emeklinin ve memurların gündeminde. Asgari ücret açıklanmış ve aralık ayına girilmişken emekliler sabırla enflasyon rakamlarını bekliyor. Aralık ayı enflasyonunun belli olmasının ardından emeklilerin maaş zammı şekillenecek.",
@@ -335,7 +356,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "adres": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -345,8 +366,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
     },
     {
       "baslik": "Merkez Bankası Başkanı UEDA'nın Keidanren Danışmanları Toplantısı'ndaki Konuşması (Yapay Zekâ ve Japonya Ekonomisi)",
@@ -356,7 +377,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "adres": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -366,8 +387,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
-      "foto_atif": "Tony Webster · CC BY 2.0"
+      "foto": "/statik/foto/para-politikasi-8-9ac5b7c7.jpg",
+      "foto_atif": "DestinationFearFan · CC BY-SA 4.0"
     },
     {
       "baslik": "Hizmet Üretici Fiyat Endeksi (Kasım)",
@@ -377,7 +398,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -392,8 +413,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
-      "foto_atif": "KOMUnews · CC BY 2.0"
+      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
+      "foto_atif": "ArticCynda · CC BY-SA 4.0"
     },
     {
       "baslik": "Amerika Birleşik Devletleri, Jugomex'te İşçi Haklarının İhlal Edildiğine İlişkin İddiaların Meksika Tarafından İncelenmesini Talep Ediyor",
@@ -2171,32 +2192,6 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
-      "baslik": "Borsa günü yükselişle tamamladı",
-      "baslik_kaynak": "Borsa günü yükselişle tamamladı",
-      "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,32 değer kazanarak 11.094,44 puandan tamamladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Borsa",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
-      "kanallar": [
-        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
-        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
-        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
-        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
-    },
-    {
       "baslik": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
       "baslik_kaynak": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
       "ozet": "",
@@ -2251,7 +2246,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2261,8 +2256,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
-      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
+      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "ESMA'nın en son Spotlight on Markets bülteni 2026'yı sonlandırıyor",
@@ -2440,7 +2435,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2450,8 +2445,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
+      "foto": "/statik/foto/bankacilik-7-62bd3092.jpg",
+      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
     },
     {
       "baslik": "Temel MPE Göstergeleri",
@@ -2461,7 +2456,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "adres": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -2476,8 +2471,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-12-cbdc7136.jpg",
-      "foto_atif": "Gary Hoover · CC BY 4.0"
+      "foto": "/statik/foto/enflasyon-11-93446832.jpg",
+      "foto_atif": "Wikimedia Commons · CC BY-SA 2.5"
     },
     {
       "baslik": "Japonya Merkez Bankası Hesapları (20 Aralık)",
@@ -2487,7 +2482,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2497,7 +2492,7 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-d4d74101.jpg",
+      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {

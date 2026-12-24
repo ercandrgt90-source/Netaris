@@ -1,13 +1,13 @@
 ---
 slug: alka-2026-3-ceyrek
 baslik: ALKİM KAĞIT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın 0,91'e düşmesine neden olurken, net borç/özkaynak oranı 0,30'a yükselmiştir.…
+ozet: Hasılatın %0,6 artması brüt kârın %34,9 yükselmesine paralel olarak brüt kâr marjının %10,7'den %14,3'e çıkmasını sağladı; bu artış faaliyet kârı ve FAVÖK'ün sırasıyla %131,4 ve %74,5 artmasına yansırken net kâr %38,9 azalarak %1,5'e geriledi ve özkaynak kârlılığı %1,1'den %0,5'e düştü.…
 sirket: ALKİM KAĞIT SANAYİ VE TİCARET A.Ş.
 kod: ALKA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-07
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,23 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %22,0 artması aktif toplamının %42,9 yükselmesiyle birlikte borçların %281,1 artmasına (net borç 0,78 milyar TL) ve cari oranın 0,91'e düşmesine neden olurken, net borç/özkaynak oranı 0,30'a yükselmiştir. Faaliyet nakit akışının -%162,3 değişmesi ve yatırım harcamasının %16,8 azalması, faaliyet kârı ve FAVÖK'ün sırasıyla %29,7 ve %16,1 artmasına rağmen likidite baskısını artırmıştır.
+Hasılatın %0,6 artması brüt kârın %34,9 yükselmesine paralel olarak brüt kâr marjının %10,7'den %14,3'e çıkmasını sağladı; bu artış faaliyet kârı ve FAVÖK'ün sırasıyla %131,4 ve %74,5 artmasına yansırken net kâr %38,9 azalarak %1,5'e geriledi ve özkaynak kârlılığı %1,1'den %0,5'e düştü. Aktif toplamının %42,9 artması özkaynakların %22,0 yükselmesiyle birlikte net borcun %281,1 artıp %0,30'a çıkmasına ve cari oranın 1,20'den 0,91'e gerilemesine neden oldu. Brüt kâr marjı sektör medyanı %18,4'ün altında, net kâr marjı %1,3 medyanına yakın, özkaynak kârlılığı %0,5 medyanıyla eşdeğer, cari oran 1,48 medyanının altında ve net borç/özkaynak 0,14 medyanının üzerinde seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %30,5 |
-| Brüt kâr | %75,1 |
-| Faaliyet kârı | %29,7 |
-| FAVÖK | %16,1 |
-| Net kâr | -%20,8 |
+| Hasılat | %0,6 |
+| Brüt kâr | %34,9 |
+| Faaliyet kârı | %131,4 |
+| FAVÖK | %74,5 |
+| Net kâr | -%38,9 |
 | Özkaynak | %22,0 |
 | Aktif toplamı | %42,9 |
 | Ticari alacaklar | %30,2 |
 | Stoklar | %21,9 |
 | Net borç | %281,1 |
-| Yatırım harcaması | -%16,8 |
+| Yatırım harcaması | -%34,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,8 +44,8 @@ sayimlar:
 | --- | ---: |
 | Hasılat | 0,94 milyar TL |
 | Brüt kâr | 0,13 milyar TL |
-| Faaliyet kârı | 0,03 milyar TL |
-| FAVÖK | 0,04 milyar TL |
+| Faaliyet kârı | 0,06 milyar TL |
+| FAVÖK | 0,07 milyar TL |
 | Net kâr | 0,01 milyar TL |
 | Özkaynak | 2,56 milyar TL |
 | Aktif toplamı | 4,65 milyar TL |
@@ -62,8 +62,8 @@ sayimlar:
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,94 | 0,99 | 0,70 | 0,79 |
 | Brüt kâr | 0,13 | 0,10 | 0,03 | 0,18 |
-| Faaliyet kârı | 0,03 | -0,04 | -0,04 | 0,09 |
-| FAVÖK | 0,04 | -0,03 | -0,02 | 0,11 |
+| Faaliyet kârı | 0,06 | 0,00 | -0,04 | 0,09 |
+| FAVÖK | 0,07 | 0,02 | -0,02 | 0,11 |
 | Net kâr | 0,01 | 0,05 | -0,08 | -0,11 |
 | Özkaynak | 2,56 | 2,42 | 2,21 | 2,08 |
 | Aktif toplamı | 4,65 | 4,35 | 3,81 | 3,26 |
@@ -78,15 +78,15 @@ sayimlar:
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 19 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %14,3 | %18,7 |
-| Net kâr marjı | %1,5 | %3,1 |
-| Özkaynak kârlılığı | %0,5 | %0,6 |
-| Cari oran | 0,91 | 1,58 |
-| Net borç / özkaynak | 0,30 | 0,11 |
+| Brüt kâr marjı | %14,3 | %18,4 |
+| Net kâr marjı | %1,5 | %1,3 |
+| Özkaynak kârlılığı | %0,5 | %0,5 |
+| Cari oran | 0,91 | 1,48 |
+| Net borç / özkaynak | 0,30 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,12 +94,11 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 19 şirk
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %30,5 arttı.
 - Brüt marj 3,6 puan genişledi (%10,7 → %14,3).
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%20,8 geriledi.
+- Net kâr reel olarak -%38,9 geriledi.
 - Faaliyet nakit akışı net kârın -%906 kadarı; kâr ile nakit üretimi ayrışıyor.
 - Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 

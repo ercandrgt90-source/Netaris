@@ -1,13 +1,13 @@
 ---
 slug: ensri-2026-3-ceyrek
 baslik: ENSARİ SINAİ YATIRIMLAR A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %38,7 artması brüt kârın %61,4 yükselmesine paralel olarak yansıdı; brüt kâr marjı ise %12,0 seviyesinde kalırken sektör medyanının %16,7'sinin altında kaldı ve net kâr marjı –%7,9 ile sektörün –%1,9 ortalamasının çok daha düşük bir negatif değer gösterdi.…
+ozet: Hasılatın %6,9 artması brüt kârın %24,4 yükselmesi ve özkaynakların %22,6 artmasıyla paralel seyredirken, brüt kâr marjının %10,4'ten %12,0'a yükselmesi net kâr marjının -%2,7'den -%7,9'a ve özkaynak kârlılığının -%0,3'ten -%0,8'e gerilemesine yol açtı; bu durum faaliyet kârının -0,02 milyar TL'den…
 sirket: ENSARİ SINAİ YATIRIMLAR A.Ş.
 kod: ENSRI
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-25
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %38,7 artması brüt kârın %61,4 yükselmesine paralel olarak yansıdı; brüt kâr marjı ise %12,0 seviyesinde kalırken sektör medyanının %16,7'sinin altında kaldı ve net kâr marjı –%7,9 ile sektörün –%1,9 ortalamasının çok daha düşük bir negatif değer gösterdi. Faaliyet nakit akışı –0,09 milyar TL'ye düşerken yatırım harcaması %3823,8 artarak 0,09 milyar TL'ye ulaştı; bu durum faaliyet kârının hâlâ –0,01 milyar TL seviyesinde kalmasıyla birlikte nakit çıkışının artmasına yol açtı.
+Hasılatın %6,9 artması brüt kârın %24,4 yükselmesi ve özkaynakların %22,6 artmasıyla paralel seyredirken, brüt kâr marjının %10,4'ten %12,0'a yükselmesi net kâr marjının -%2,7'den -%7,9'a ve özkaynak kârlılığının -%0,3'ten -%0,8'e gerilemesine yol açtı; bu durum faaliyet kârının -0,02 milyar TL'den -0,01 milyar TL'ye iyileşmesine rağmen kâr kalemlerinin düşüşüne işaret ediyor. Aktif toplamının %36,4 artması ve net borcun %61,4 yükselmesi net borç/özkaynak oranını 0,26'dan 0,34'e çıkarırken, cari oranın 1,77'den 1,62'ye düşmesi likidite baskısını artırdı. Dolayısıyla, gelir ve varlık büyümesi borçlanmanın artması ve kâr marjlarındaki gerileme ile birlikte şirketin finansal risk profilinde yükselişe neden oldu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %38,7 |
-| Brüt kâr | %61,4 |
-| FAVÖK | %337,0 |
+| Hasılat | %6,9 |
+| Brüt kâr | %24,4 |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %22,6 |
 | Aktif toplamı | %36,4 |
 | Ticari alacaklar | -%17,8 |
 | Stoklar | %33,3 |
 | Net borç | %61,4 |
-| Yatırım harcaması | %3823,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -76,15 +77,15 @@ Hasılatın %38,7 artması brüt kârın %61,4 yükselmesine paralel olarak yans
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %12,0 | %16,7 |
-| Net kâr marjı | -%7,9 | -%1,9 |
+| Brüt kâr marjı | %12,0 | %16,9 |
+| Net kâr marjı | -%7,9 | -%2,1 |
 | Özkaynak kârlılığı | -%0,8 | -%0,4 |
-| Cari oran | 1,62 | 1,35 |
-| Net borç / özkaynak | 0,34 | 0,22 |
+| Cari oran | 1,62 | 1,32 |
+| Net borç / özkaynak | 0,34 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -92,7 +93,7 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %38,7 arttı.
+- Hasılat reel olarak %6,9 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

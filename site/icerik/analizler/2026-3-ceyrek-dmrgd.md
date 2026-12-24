@@ -1,13 +1,13 @@
 ---
 slug: dmrgd-2026-3-ceyrek
 baslik: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %43,4 artması brüt kârın %37,8 yükselmesine paralel olarak yansıdı; brüt kâr marjı %58,0 seviyesinde kalırken, artan satış hacmi özkaynakları %31,2 artırarak özkaynak kârlılığının %0,9'da sabit kalmasını sağladı.…
+ozet: Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesine ve özkaynak kârlılığının %2,1'den %0,9'a düşmesine yansımıştır; net kâr %41,5 azalarak %5,1 lik net kâr marjını %9,7'den geriletmiş, ancak net kâr marjı sektör medyanı %0,1'in oldukça üzerindedir.…
 sirket: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.
 kod: DMRGD
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-11-16
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,22 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %43,4 artması brüt kârın %37,8 yükselmesine paralel olarak yansıdı; brüt kâr marjı %58,0 seviyesinde kalırken, artan satış hacmi özkaynakları %31,2 artırarak özkaynak kârlılığının %0,9'da sabit kalmasını sağladı. Faaliyet kârı ve FAVÖK, sırasıyla %89,3 ve %56,2 artış gösterirken, net kâr %24,2 azaldı; bu düşüş, faaliyet nakit akışının -%323,4 değişmesi ve negatif net borç pozisyonunun ortadan kalkmasıyla birlikte likiditeyi %2,04 olan cari oran ve 0,00 net borç/özkaynak oranı üzerinden destekledi. Yatırım harcamasındaki %329,7 artış, aktif toplamının %34,8 büyümesiyle uyumlu olup, varlık bazlı büyümenin finansal risk profilini düşük tutarak sektörel medyanların üzerindeki likidite göstergelerine yansıdı.
+Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesine ve özkaynak kârlılığının %2,1'den %0,9'a düşmesine yansımıştır; net kâr %41,5 azalarak %5,1 lik net kâr marjını %9,7'den geriletmiş, ancak net kâr marjı sektör medyanı %0,1'in oldukça üzerindedir. Özkaynak %31,2 artarak 2,25 milyar TL'ye ulaşmış, aktif toplamı %34,8 yükselmiş ve cari oran 2,25'ten 2,04'e düşmüş olsa da hâlâ sektör medyanı 1,57'nin üzerindedir; net borç/özkaynak ise 0,00 seviyesinde kalmış. Faaliyet nakit akışı negatif (-0,23 milyar TL) ve yatırım harcaması %156,8 artarak 0,05 milyar TL'ye yükselmiş, bu da faaliyet kârının %39,0 düşmesi (%0,07'den %0,11'e) ile paralel bir likidite baskısı oluşturmuştur.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %43,4 |
-| Brüt kâr | %37,8 |
-| Faaliyet kârı | %89,3 |
-| FAVÖK | %56,2 |
-| Net kâr | -%24,2 |
+| Hasılat | %10,6 |
+| Brüt kâr | -%5,6 |
+| Faaliyet kârı | -%39,0 |
+| FAVÖK | %1,7 |
+| Net kâr | -%41,5 |
 | Özkaynak | %31,2 |
 | Aktif toplamı | %34,8 |
 | Ticari alacaklar | -%10,4 |
 | Stoklar | %62,4 |
-| Yatırım harcaması | %329,7 |
+| Net borç | karşılaştırılamaz |
+| Yatırım harcaması | %156,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -54,6 +55,7 @@ Hasılatın %43,4 artması brüt kârın %37,8 yükselmesine paralel olarak yans
 | Faaliyet nakit akışı | -0,23 milyar TL |
 | Yatırım harcaması | 0,05 milyar TL |
 | Serbest nakit akışı | -0,27 milyar TL |
+| Finansman gideri | 0,02 milyar TL |
 
 ## Son dört dönem
 
@@ -62,7 +64,7 @@ Hasılatın %43,4 artması brüt kârın %37,8 yükselmesine paralel olarak yans
 | Hasılat | 0,40 | 0,41 | 0,39 | 0,47 |
 | Brüt kâr | 0,23 | 0,24 | 0,19 | 0,15 |
 | Faaliyet kârı | 0,07 | 0,08 | 0,08 | -0,06 |
-| FAVÖK | 0,09 | 0,10 | 0,10 | -0,04 |
+| FAVÖK | 0,09 | 0,11 | 0,11 | -0,03 |
 | Net kâr | 0,02 | 0,01 | 0,09 | 0,06 |
 | Özkaynak | 2,25 | 2,11 | 1,97 | 1,72 |
 | Aktif toplamı | 3,23 | 2,96 | 2,71 | 2,43 |
@@ -72,21 +74,21 @@ Hasılatın %43,4 artması brüt kârın %37,8 yükselmesine paralel olarak yans
 | Faaliyet nakit akışı | -0,23 | 0,30 | 0,03 | -0,07 |
 | Yatırım harcaması | 0,05 | 0,00 | 0,00 | 0,20 |
 | Serbest nakit akışı | -0,27 | 0,30 | 0,03 | -0,26 |
-| Finansman gideri | — | 0,01 | 0,01 | 0,02 |
+| Finansman gideri | 0,02 | 0,01 | 0,01 | 0,02 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 27 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %58,0 | %20,1 |
-| Net kâr marjı | %5,1 | -%1,6 |
-| Özkaynak kârlılığı | %0,9 | -%0,1 |
+| Brüt kâr marjı | %58,0 | %19,5 |
+| Net kâr marjı | %5,1 | %0,1 |
+| Özkaynak kârlılığı | %0,9 | %0,1 |
 | Cari oran | 2,04 | 1,57 |
-| Net borç / özkaynak | 0,00 | 0,17 |
+| Net borç / özkaynak | 0,00 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -94,12 +96,12 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 27 şir
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %43,4 arttı.
+- Hasılat reel olarak %10,6 arttı.
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%24,2 geriledi.
-- Brüt marj 2,4 puan daraldı (%60,3 → %58,0).
+- Net kâr reel olarak -%41,5 geriledi.
+- Brüt marj 9,9 puan daraldı (%67,9 → %58,0).
 - Faaliyet nakit akışı net kârın -%1100 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
