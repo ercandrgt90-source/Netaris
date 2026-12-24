@@ -1,27 +1,27 @@
 {
-  "guncelleme": "2026-12-23",
+  "guncelleme": "2026-12-24",
   "kaynak": "FRED (St. Louis Fed)",
   "kalemler": [
     {
       "kod": "TCMB_USDTRY",
       "ad": "USD/TRY",
-      "deger": "51,49",
-      "fark": "+%0,05",
+      "deger": "51,51",
+      "fark": "+%0,03",
       "yon": "artis",
-      "tarih": "2026-12-23",
+      "tarih": "2026-12-24",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
       "kod": "TCMB_EURTRY",
       "ad": "EUR/TRY",
-      "deger": "55,01",
-      "fark": "-%0,10",
-      "yon": "azalis",
-      "tarih": "2026-12-23",
+      "deger": "55,03",
+      "fark": "+%0,04",
+      "yon": "artis",
+      "tarih": "2026-12-24",
       "birim": "TL",
-      "gun": 1,
+      "gun": 0,
       "bayat": false
     },
     {
