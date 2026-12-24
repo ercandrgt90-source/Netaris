@@ -516,7 +516,7 @@ for p_ in dosyalar:
     # ANLATMAK icin yaziyor. Yasakladigi -- ya da zorunlu kildigi --
     # metni aciklayan bir not, kuralin karsilanmasi sayilamaz.
     dogru(f"{p_.name} uzak ucta silineni diriltmiyor",
-          "--diff-filter=D" in kod and "GITHUB_SHA" in kod)
+          "--diff-filter=D" in kod and "CEKILEN_SHA" in kod)
     # Bu kosunun YENIDEN URETTIGI dosya korunmali: silinmis olmasi,
     # taze icerigin atilmasi anlamina gelmemeli.
     dogru(f"{p_.name} bu kosunun urettigini koruyor",

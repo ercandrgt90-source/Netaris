@@ -310,6 +310,22 @@ jobs:
     steps:
       - name: Depoyu al
         uses: actions/checkout@v5
+        with:
+          # DALIN O ANKI UCU -- olay anindaki commit DEGIL.
+          #
+          # OLCULDU (2026-12-23): `concurrency` grubunda bekleyen kosu
+          # (22:20 tetik, 22:26'da basladi) olay anindaki 245f58a2'yi
+          # cekti; onundeki kosunun 22:26'da yazdigi ab5807f7'yi hic
+          # gormedi. Ayni 20 bilanco ozetini YENIDEN uretti, model
+          # cagrisi ikiye katlandi ve ucretsiz kota ikinci partide
+          # 13 sayfada doldu. `ref` verilmezse checkout GITHUB_SHA'yi
+          # aliyor; bekleyen her kosu bayat agacta calisiyor.
+          ref: ${{ github.ref_name }}
+
+      # Geri yazma "bu kosu neyi degistirdi" sorusunu CEKILEN commit'e
+      # gore soruyor. GITHUB_SHA artik cekilen agac degil (yukarida).
+      - name: Çekilen commit'i kaydet
+        run: echo "CEKILEN_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Python kur
         uses: actions/setup-python@v6
@@ -816,10 +832,10 @@ jobs:
             # calisma agacindan da dusurulur. SART: yalnizca bu kosunun
             # DOKUNMADIGI dosyalar; yeniden uretilmis olan daha tazedir.
             for y in $(git diff --diff-filter=D --name-only \
-                       "${GITHUB_SHA}" "origin/${GITHUB_REF_NAME}" \
+                       "${CEKILEN_SHA}" "origin/${GITHUB_REF_NAME}" \
                        -- $YOLLAR 2>/dev/null || true); do
               [ -e "$y" ] || continue
-              if git diff --quiet "${GITHUB_SHA}" -- "$y" 2>/dev/null; then
+              if git diff --quiet "${CEKILEN_SHA}" -- "$y" 2>/dev/null; then
                 rm -f "$y"
                 echo "uzak ucta silinmis, diriltilmedi: $y"
               fi
@@ -875,7 +891,7 @@ jobs:
           # (bilanco, otomasyonun `sektor_ozet.json` gibi ortak dosyasini
           # geri almasi) bu kapatiyor.
           KENDI="${RUNNER_TEMP}/kendi-degisen.txt"
-          { git diff --name-only --diff-filter=d "${GITHUB_SHA}" -- $YOLLAR
+          { git diff --name-only --diff-filter=d "${CEKILEN_SHA}" -- $YOLLAR
             git ls-files --others --exclude-standard -- $YOLLAR
           } | sort -u > "$KENDI"
           echo "bu kosunun degistirdigi veri dosyasi: $(wc -l < "$KENDI")"

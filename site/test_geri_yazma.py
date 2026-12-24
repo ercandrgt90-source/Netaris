@@ -145,7 +145,7 @@ for ad in geri_yazan:
     kod = "\n".join(x for x in k.splitlines()
                     if not x.lstrip().startswith("#"))
     esit(bool(re.search(r'git diff --name-only --diff-filter=d '
-                        r'"\$\{GITHUB_SHA\}"', kod)), True,
+                        r'"\$\{CEKILEN_SHA\}"', kod)), True,
          f"{ad}: kendi degisikligi checkout'a gore olculuyor")
     esit("git ls-files --others --exclude-standard" in kod, True,
          f"{ad}: kosunun URETTIGI yeni dosyalar da listede")
@@ -156,6 +156,27 @@ for ad in geri_yazan:
     reset = kod.find('git reset "origin/')
     esit(0 <= kendi < reset, True,
          f"{ad}: liste ILK reset'ten ONCE cikariliyor")
+
+print("")
+print("5. BEKLEYEN KOSU DALIN UCUNU CEKIYOR")
+# OLCULDU (2026-12-23): `concurrency` grubunda bekleyen kosu olay
+# anindaki commit'i (GITHUB_SHA) cekti, onundeki kosunun yazdigini
+# gormedi ve ayni 20 bilanco ozetini yeniden uretti -- kota ikiye
+# katlandi. Olcut: checkout `ref: ${{ github.ref_name }}` aliyor,
+# cekilen commit CEKILEN_SHA olarak kaydediliyor ve geri yazma
+# GITHUB_SHA'yi taban olarak KULLANMIYOR.
+for ad in geri_yazan:
+    k = (AKISLAR / ad).read_text(encoding="utf-8")
+    kod = "\n".join(x for x in k.splitlines()
+                    if not x.lstrip().startswith("#"))
+    esit(bool(re.search(r"uses: actions/checkout@\S+\s*\n\s*with:\s*\n"
+                        r"\s*ref: \$\{\{ github\.ref_name \}\}", kod)), True,
+         f"{ad}: checkout dalin o anki ucunu aliyor")
+    esit(bool(re.search(r'echo "CEKILEN_SHA=\$\(git rev-parse HEAD\)" >> "\$GITHUB_ENV"',
+                        kod)), True,
+         f"{ad}: cekilen commit kaydediliyor")
+    esit('"${GITHUB_SHA}"' in kod, False,
+         f"{ad}: geri yazma olay commit'ini taban almiyor")
 
 print("")
 print(f"TUM TESTLER GECTI ({_gecti})")
