@@ -1,13 +1,13 @@
 ---
 slug: cwene-2026-3-ceyrek
 baslik: CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına rağmen brüt kârın %7,4 düşmesine yol açtı; bu durum maliyetlerin daha hızlı yükselmesiyle ilişkilidir.…
+ozet: Hasılatın %13,2 düşmesi brüt kârın %28,7 azalmasına eşlik ederken, brüt kâr marjı %39,2'den %32,3'e gerilemiş, bu da kârın satıştan daha az oranda kalmasına yol açmıştır; aynı düşüş faaliyet kârı (%25,0) ve FAVÖK (%16,8) üzerinden de izlenmiştir.…
 sirket: CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.
 kod: CWENE
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-11-12
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına rağmen brüt kârın %7,4 düşmesine yol açtı; bu durum maliyetlerin daha hızlı yükselmesiyle ilişkilidir. Brüt kârdaki düşüş ve faaliyet kârının %53,9 azalması, FAVÖK ve net kârın sırasıyla %42,9 ve %98,3 gerilemesine, aynı zamanda faaliyet nakit akışının -%13 937,2 ile negatifleşmesine neden oldu.
+Hasılatın %13,2 düşmesi brüt kârın %28,7 azalmasına eşlik ederken, brüt kâr marjı %39,2'den %32,3'e gerilemiş, bu da kârın satıştan daha az oranda kalmasına yol açmıştır; aynı düşüş faaliyet kârı (%25,0) ve FAVÖK (%16,8) üzerinden de izlenmiştir. Net kâr, önceki dönemde %23,3 iken %0,3'e gerileyerek %98,7 azalmış, bu dramatik düşüş özkaynak kârlılığının %10,1'den %0,1'e düşmesiyle paralel seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %12,6 |
-| Brüt kâr | -%7,4 |
-| Faaliyet kârı | -%53,9 |
-| FAVÖK | -%42,9 |
-| Net kâr | -%98,3 |
+| Hasılat | -%13,2 |
+| Brüt kâr | -%28,7 |
+| Faaliyet kârı | -%25,0 |
+| FAVÖK | -%16,8 |
+| Net kâr | -%98,7 |
 | Özkaynak | %83,1 |
 | Aktif toplamı | %75,6 |
 | Ticari alacaklar | %80,0 |
 | Stoklar | %102,0 |
 | Net borç | %24,1 |
-| Yatırım harcaması | %42,3 |
+| Yatırım harcaması | -%94,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -44,8 +44,8 @@ Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına ra
 | --- | ---: |
 | Hasılat | 4,86 milyar TL |
 | Brüt kâr | 1,57 milyar TL |
-| Faaliyet kârı | 0,60 milyar TL |
-| FAVÖK | 0,94 milyar TL |
+| Faaliyet kârı | 1,27 milyar TL |
+| FAVÖK | 1,60 milyar TL |
 | Net kâr | 0,02 milyar TL |
 | Özkaynak | 23,52 milyar TL |
 | Aktif toplamı | 49,19 milyar TL |
@@ -53,8 +53,8 @@ Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına ra
 | Stoklar | 7,35 milyar TL |
 | Net borç | 8,47 milyar TL |
 | Faaliyet nakit akışı | -3,08 milyar TL |
-| Yatırım harcaması | 2,01 milyar TL |
-| Serbest nakit akışı | -5,09 milyar TL |
+| Yatırım harcaması | 0,26 milyar TL |
+| Serbest nakit akışı | -3,33 milyar TL |
 
 ## Son dört dönem
 
@@ -62,8 +62,8 @@ Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına ra
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 4,86 | 5,00 | 4,63 | 5,81 |
 | Brüt kâr | 1,57 | 1,39 | 1,17 | 1,12 |
-| Faaliyet kârı | 0,60 | 0,43 | 0,75 | 0,53 |
-| FAVÖK | 0,94 | 0,76 | 1,09 | 0,86 |
+| Faaliyet kârı | 1,27 | 0,79 | 0,75 | 0,53 |
+| FAVÖK | 1,60 | 1,10 | 1,03 | 0,75 |
 | Net kâr | 0,02 | 0,57 | 0,79 | 0,66 |
 | Özkaynak | 23,52 | 17,73 | 16,11 | 13,95 |
 | Aktif toplamı | 49,19 | 41,34 | 36,39 | 28,63 |
@@ -71,37 +71,34 @@ Hasılatın %12,6 artması brüt kâr marjının %32,3 seviyesinde kalmasına ra
 | Stoklar | 7,35 | 4,77 | 3,78 | 2,95 |
 | Net borç | 8,47 | 9,43 | 8,07 | 7,04 |
 | Faaliyet nakit akışı | -3,08 | -0,15 | 0,21 | -0,12 |
-| Yatırım harcaması | 2,01 | 0,25 | 0,10 | 1,01 |
-| Serbest nakit akışı | -5,09 | -0,40 | 0,12 | -1,12 |
+| Yatırım harcaması | 0,26 | 0,25 | 0,10 | 1,01 |
+| Serbest nakit akışı | -3,33 | -0,40 | 0,12 | -1,12 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 11 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %32,3 | %12,8 |
-| Net kâr marjı | %0,3 | %0,6 |
-| Özkaynak kârlılığı | %0,1 | %2,0 |
-| Cari oran | 1,36 | 1,36 |
-| Net borç / özkaynak | 0,36 | 0,00 |
+| Brüt kâr marjı | %32,3 | %20,6 |
+| Net kâr marjı | %0,3 | %0,5 |
+| Özkaynak kârlılığı | %0,1 | %1,6 |
+| Cari oran | 1,36 | 1,29 |
+| Net borç / özkaynak | 0,36 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %12,6 arttı.
-
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%98,3 geriledi.
+- Hasılat reel olarak -%13,2 geriledi.
+- Net kâr reel olarak -%98,7 geriledi.
 - Brüt marj 7,0 puan daraldı (%39,2 → %32,3).
 - Faaliyet nakit akışı net kârın -%18519 kadarı; kâr ile nakit üretimi ayrışıyor.
-- Özkaynak kârlılığı %0,1; sektör medyanı %2,0.
+- Özkaynak kârlılığı %0,1; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

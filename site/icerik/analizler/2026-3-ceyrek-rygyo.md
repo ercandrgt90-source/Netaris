@@ -1,13 +1,13 @@
 ---
 slug: rygyo-2026-3-ceyrek
 baslik: REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,0 artması net kârda %365,5 artışa eşlik eder; bu yüksek kâr artışı özkaynakların %64,6 yükselmesiyle birlikte özkaynak kârlılığının %1,6'ya (sektör medyanı %0,9) çıkmasını sağlamıştır.…
+ozet: Net kâr 1,73 milyar TL'ye yükselirken hasılat 1,01 milyar TL'ye geriledi; bu durum net kâr marjının %40,0'dan %171,3'e çıkmasıyla birlikte kârlılığın artışını yansıtır.…
 sirket: REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: RYGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-02
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,14 +18,14 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,0 artması net kârda %365,5 artışa eşlik eder; bu yüksek kâr artışı özkaynakların %64,6 yükselmesiyle birlikte özkaynak kârlılığının %1,6'ya (sektör medyanı %0,9) çıkmasını sağlamıştır. Aktif toplamının %75,3 artması net borcun %313,1 artmasına yol açarak net borç/özkaynak oranının 0,13 (sektör medyanı 0,12) seviyesinde kalmasına rağmen faaliyet nakit akışı –3,17 milyar TL'ye (önceki dönem +0,87 milyar TL) gerilemiştir. Net kâr marjı %174,0 (sektör medyanı %66,6) seviyesine yükselirken, artan borç ve azalan nakit akışı kârın büyük bir kısmının özkaynak dışı finansmanla desteklendiğini göstermektedir.
+Net kâr 1,73 milyar TL'ye yükselirken hasılat 1,01 milyar TL'ye geriledi; bu durum net kâr marjının %40,0'dan %171,3'e çıkmasıyla birlikte kârlılığın artışını yansıtır. Özkaynak 110,72 milyar TL'ye, aktif toplamı 139,24 milyar TL'ye ve net borç 14,16 milyar TL'ye yükselmiş, bu da net borç/özkaynak oranının 0,05'ten 0,13'e çıkmasına ve özkaynak kârlılığının %0,7'den %1,6'ya artmasına paralel bir büyüme profili oluşturur. Faaliyet nakit akışı ise önceki dönemde 0,89 milyar TL pozitifken -3,17 milyar TL negatif seviyeye kaymış, bu da artan kâr ve varlıkların nakit dönüşümünde bir gerileme olduğunu gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %7,0 |
-| Net kâr | %365,5 |
+| Hasılat | -%16,2 |
+| Net kâr | %258,8 |
 | Özkaynak | %64,6 |
 | Aktif toplamı | %75,3 |
 | Ticari alacaklar | -%56,2 |
@@ -37,7 +37,7 @@ Hasılatın %7,0 artması net kârda %365,5 artışa eşlik eder; bu yüksek kâ
 
 | Kalem | Değer |
 | --- | ---: |
-| Hasılat | 0,99 milyar TL |
+| Hasılat | 1,01 milyar TL |
 | Net kâr | 1,73 milyar TL |
 | Özkaynak | 110,72 milyar TL |
 | Aktif toplamı | 139,24 milyar TL |
@@ -49,7 +49,7 @@ Hasılatın %7,0 artması net kârda %365,5 artışa eşlik eder; bu yüksek kâ
 
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 4. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
-| Hasılat | 0,99 | 1,15 | 1,01 | 1,21 |
+| Hasılat | 1,01 | 1,06 | 1,01 | 1,21 |
 | Net kâr | 1,73 | 1,24 | 0,86 | 15,85 |
 | Özkaynak | 110,72 | 103,25 | 95,44 | 86,18 |
 | Aktif toplamı | 139,24 | 128,14 | 113,97 | 102,46 |
@@ -62,13 +62,13 @@ Hasılatın %7,0 artması net kârda %365,5 artışa eşlik eder; bu yüksek kâ
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %174,0 | %66,6 |
-| Özkaynak kârlılığı | %1,6 | %0,9 |
-| Net borç / özkaynak | 0,13 | 0,12 |
+| Net kâr marjı | %171,3 | %15,5 |
+| Özkaynak kârlılığı | %1,6 | %0,4 |
+| Net borç / özkaynak | 0,13 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -76,8 +76,11 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 3 şirketi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %7,0 arttı.
-- Net kâr reel olarak %365,5 arttı.
+- Net kâr reel olarak %258,8 arttı.
+
+**Dikkat gerektirenler**
+
+- Hasılat reel olarak -%16,2 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -1,13 +1,13 @@
 ---
 slug: karsn-2026-3-ceyrek
 baslik: KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr marjının %10,8 seviyesine gerilemesi, satış hacmindeki artışın kârlı satışa dönüşmediğini gösteriyor; bu durum FAVÖK'ün %66,4 azalması ve faaliyet kârının -0,35 milyar TL'ye derinleşmesiyle de tutarlı.…
+ozet: Hasılatın %18,4 düşmesi ve brüt kârın %53,8 gerilemesi, faaliyet kârının -0,38 milyar TL'ye derinleşmesine rağmen, faaliyet nakit akışının 2,58 milyar TL'ye yükselmesi, işletme faaliyetlerinden elde edilen nakdin kâr kaybına rağmen artışını gösteriyor.…
 sirket: KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş.
 kod: KARSN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-11
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr marjının %10,8 seviyesine gerilemesi, satış hacmindeki artışın kârlı satışa dönüşmediğini gösteriyor; bu durum FAVÖK'ün %66,4 azalması ve faaliyet kârının -0,35 milyar TL'ye derinleşmesiyle de tutarlı. Özkaynakların %36,7 artması net borcun %18,4 azalmasıyla birlikte cari oranı 1,00'e yükseltirken, özkaynak/karlılık oranının -%3,7'ye düşmesi, sermaye artışının kârlılıkta iyileşme yaratmadığını ortaya koyuyor. Net borç/özkaynak oranının 0,09 sektör medyanının çok üzerindeki 0,85 seviyesinde kalması, finansal riskin sektörel ortalamanın üzerinde olduğunu, ancak net borcun azalması sayesinde likidite baskısının hafiflediğini işaret ediyor.
+Hasılatın %18,4 düşmesi ve brüt kârın %53,8 gerilemesi, faaliyet kârının -0,38 milyar TL'ye derinleşmesine rağmen, faaliyet nakit akışının 2,58 milyar TL'ye yükselmesi, işletme faaliyetlerinden elde edilen nakdin kâr kaybına rağmen artışını gösteriyor. Özkaynakların %36,7 artması ve net borcun %18,4 azalması net borç/özkaynak oranını 0,85'e indirerek, şirketin finansal kaldıraç seviyesini önceki dönemdeki 1,43'ten düşürmüş; bu durum cari oranının 0,91'den 1,00'e yükselmesiyle likidite durumunun da iyileştiğini yansıtıyor. Brüt kâr marjı %19,2'den %10,8'e gerilerken, net kâr marjı -%13,9'dan -%11,5'e iyileşmiş; bu, satışların azalmasına rağmen kâr zarar oranlarının daraldığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %5,9 |
-| Brüt kâr | -%40,1 |
-| FAVÖK | -%66,4 |
+| Hasılat | -%18,4 |
+| Brüt kâr | -%53,8 |
 | Özkaynak | %36,7 |
 | Aktif toplamı | %3,3 |
 | Ticari alacaklar | %7,2 |
 | Stoklar | -%23,4 |
 | Net borç | -%18,4 |
-| Yatırım harcaması | -%66,9 |
+| Yatırım harcaması | -%73,8 |
+| Finansman gideri | %27,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -42,8 +42,8 @@ Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr 
 | --- | ---: |
 | Hasılat | 2,69 milyar TL |
 | Brüt kâr | 0,29 milyar TL |
-| Faaliyet kârı | -0,35 milyar TL |
-| FAVÖK | 0,15 milyar TL |
+| Faaliyet kârı | -0,38 milyar TL |
+| FAVÖK | -0,30 milyar TL |
 | Net kâr | -0,31 milyar TL |
 | Özkaynak | 8,35 milyar TL |
 | Aktif toplamı | 20,77 milyar TL |
@@ -53,6 +53,7 @@ Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr 
 | Faaliyet nakit akışı | 2,58 milyar TL |
 | Yatırım harcaması | 0,05 milyar TL |
 | Serbest nakit akışı | 2,52 milyar TL |
+| Finansman gideri | 0,61 milyar TL |
 
 ## Son dört dönem
 
@@ -60,8 +61,8 @@ Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr 
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 2,69 | 5,55 | 5,12 | 8,55 |
 | Brüt kâr | 0,29 | 1,13 | 1,49 | 2,76 |
-| Faaliyet kârı | -0,35 | 0,12 | 0,63 | 1,65 |
-| FAVÖK | 0,15 | 0,62 | 1,12 | 2,14 |
+| Faaliyet kârı | -0,38 | 0,00 | 0,63 | 1,65 |
+| FAVÖK | -0,30 | 0,03 | 0,76 | 1,71 |
 | Net kâr | -0,31 | -0,34 | 0,07 | 0,86 |
 | Özkaynak | 8,35 | 8,21 | 8,00 | 7,23 |
 | Aktif toplamı | 20,77 | 22,42 | 23,37 | 20,79 |
@@ -71,33 +72,29 @@ Hasılatın %5,9 artması, brüt kârın %40,1 düşmesiyle birlikte brüt kâr 
 | Faaliyet nakit akışı | 2,58 | 0,37 | -0,08 | 2,26 |
 | Yatırım harcaması | 0,05 | 0,18 | 0,31 | 0,10 |
 | Serbest nakit akışı | 2,52 | 0,19 | -0,39 | 2,16 |
-| Finansman gideri | — | 0,69 | 0,46 | 1,46 |
+| Finansman gideri | 0,61 | 0,69 | 0,46 | 1,46 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %10,8 | %14,2 |
-| Net kâr marjı | -%11,5 | -%2,0 |
-| Özkaynak kârlılığı | -%3,7 | -%0,8 |
-| Cari oran | 1,00 | 1,39 |
-| Net borç / özkaynak | 0,85 | 0,09 |
+| Brüt kâr marjı | %10,8 | %22,4 |
+| Net kâr marjı | -%11,5 | -%0,4 |
+| Özkaynak kârlılığı | -%3,7 | -%0,1 |
+| Cari oran | 1,00 | 1,37 |
+| Net borç / özkaynak | 0,85 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %5,9 arttı.
-- Net kâr reel olarak %12,4 arttı.
-
 **Dikkat gerektirenler**
 
+- Hasılat reel olarak -%18,4 geriledi.
 - Brüt marj 8,3 puan daraldı (%19,2 → %10,8).
 - Cari oran 1,00; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 

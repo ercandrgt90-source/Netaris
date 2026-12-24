@@ -1,13 +1,13 @@
 ---
 slug: ekos-2026-3-ceyrek
 baslik: EKOS TEKNOLOJİ VE ELEKTRİK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,1 düşmesi brüt kârın %41,5 azalmasına eşlik ederken, brüt kâr marjı %8,8 seviyesinde kalmış ve sektör medyanının %23,0'ından hâlâ düşük kalmaktadır; bu durum faaliyet kârının -0,06 milyar TL'ye gerilemesi ve FAVÖK'ün %52,7 azalarak 0,01 milyar TL'de sabit kalmasıyla birlikte net kârın…
+ozet: Hasılat %26,1 azaldığı için brüt kâr da %28,9 gerileyerek aynı düşüş trendini izledi; brüt kâr marjı ise %8,9'dan %8,6'ya hafifçe gerileyerek sektör medyanı %22,4'ün çok altında kaldı.…
 sirket: EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.
 kod: EKOS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,1 düşmesi brüt kârın %41,5 azalmasına eşlik ederken, brüt kâr marjı %8,8 seviyesinde kalmış ve sektör medyanının %23,0'ından hâlâ düşük kalmaktadır; bu durum faaliyet kârının -0,06 milyar TL'ye gerilemesi ve FAVÖK'ün %52,7 azalarak 0,01 milyar TL'de sabit kalmasıyla birlikte net kârın -0,15 milyar TL'ye derinleşmesine yol açmıştır. Özkaynakların %8,4 artması (3,60 milyar TL) aktif toplamının %13,7 yükselmesi (6,03 milyar TL) ile paralel seyretmiş, ancak net borçta %284,2 artış (0,71 milyar TL) ve net borç/özkaynak oranının 0,16'dan 0,20'ye çıkması likiditeyi etkileyerek cari oranın 2,03 seviyesinde yüksek kalmasına rağmen özkaynak kârlılığının -%4,2 olarak sektör medyanının %0,0'ından düşük kalmasına neden olmuştur. Yatırım harcamasının %46,2 azalarak 0,07 milyar TL'ye düşmesi ve faaliyet nakit akışının -0,10 milyar TL'ye gerilemesi, azalan kârlılık ve artan borçlanma baskısının nakit akışı üzerindeki olumsuz etkisini yansıtmaktadır.
+Hasılat %26,1 azaldığı için brüt kâr da %28,9 gerileyerek aynı düşüş trendini izledi; brüt kâr marjı ise %8,9'dan %8,6'ya hafifçe gerileyerek sektör medyanı %22,4'ün çok altında kaldı. Faaliyet kârı negatiften daha da derinleşti ve net kâr marjı da -%11,9'dan -%32,2'ye düşerek zarar oranı yükseldi; bu süreçte özkaynak %8,4 artarken net borç %284,2 artarak net borç/özkaynak oranı 0,06'dan 0,20'ye yükseldi ve sektör medyanı 0,20 ile eşitlendi. Cari oran 2,47'den 2,03'e gerileyerek likidite göstergesi düşse de hâlâ sektör medyanı 1,37'nin üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%4,1 |
-| Brüt kâr | -%41,5 |
-| FAVÖK | -%52,7 |
+| Hasılat | -%26,1 |
+| Brüt kâr | -%28,9 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %8,4 |
 | Aktif toplamı | %13,7 |
 | Ticari alacaklar | -%37,4 |
 | Stoklar | %15,5 |
 | Net borç | %284,2 |
-| Yatırım harcaması | -%46,2 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | -%58,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,7 +44,7 @@ Hasılatın %4,1 düşmesi brüt kârın %41,5 azalmasına eşlik ederken, brüt
 | Hasılat | 0,48 milyar TL |
 | Brüt kâr | 0,04 milyar TL |
 | Faaliyet kârı | -0,06 milyar TL |
-| FAVÖK | 0,01 milyar TL |
+| FAVÖK | 0,00 milyar TL |
 | Net kâr | -0,15 milyar TL |
 | Özkaynak | 3,60 milyar TL |
 | Aktif toplamı | 6,03 milyar TL |
@@ -61,7 +62,7 @@ Hasılatın %4,1 düşmesi brüt kârın %41,5 azalmasına eşlik ederken, brüt
 | Hasılat | 0,48 | 1,27 | 0,44 | 0,79 |
 | Brüt kâr | 0,04 | 0,19 | 0,01 | 0,04 |
 | Faaliyet kârı | -0,06 | 0,07 | -0,08 | -0,14 |
-| FAVÖK | 0,01 | 0,09 | -0,05 | -0,11 |
+| FAVÖK | 0,00 | 0,09 | -0,05 | -0,11 |
 | Net kâr | -0,15 | 0,01 | -0,15 | -0,33 |
 | Özkaynak | 3,60 | 3,56 | 3,32 | 3,14 |
 | Aktif toplamı | 6,03 | 6,09 | 5,51 | 5,01 |
@@ -76,15 +77,15 @@ Hasılatın %4,1 düşmesi brüt kârın %41,5 azalmasına eşlik ederken, brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %8,8 | %23,0 |
-| Net kâr marjı | -%32,2 | -%0,1 |
-| Özkaynak kârlılığı | -%4,2 | %0,0 |
-| Cari oran | 2,03 | 1,39 |
-| Net borç / özkaynak | 0,20 | 0,16 |
+| Brüt kâr marjı | %8,6 | %22,4 |
+| Net kâr marjı | -%32,2 | -%0,4 |
+| Özkaynak kârlılığı | -%4,2 | -%0,1 |
+| Cari oran | 2,03 | 1,37 |
+| Net borç / özkaynak | 0,20 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -96,7 +97,7 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Dikkat gerektirenler**
 
-- Brüt marj 5,7 puan daraldı (%14,5 → %8,8).
+- Hasılat reel olarak -%26,1 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

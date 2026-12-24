@@ -1,13 +1,13 @@
 ---
 slug: bieny-2026-3-ceyrek
 baslik: BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %8,8 artması brüt kârın %37,1 yükselmesine yol açmış; bu artış brüt kâr marjının %22,1 seviyesinde sektör medyanının %23,0 altında kalmasına rağmen faaliyet kârı ve FAVÖK'ün sırasıyla %62,0 ve %44,1 artmasını desteklemiş.…
+ozet: Hasılatın %16,1 düşmesi brüt kâr marjının %17,5'ten %22,1'e yükselmesiyle birlikte brüt kârın %5,7 artmasına yol açtı; aynı düşüş, faaliyet kârının %24,8 ve FAVÖK'ün %12,5 artmasını destekledi.…
 sirket: BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş.
 kod: BIENY
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-24
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,24 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %8,8 artması brüt kârın %37,1 yükselmesine yol açmış; bu artış brüt kâr marjının %22,1 seviyesinde sektör medyanının %23,0 altında kalmasına rağmen faaliyet kârı ve FAVÖK'ün sırasıyla %62,0 ve %44,1 artmasını desteklemiş. Net kârın –%6,3 negatif marjda kalması, özkaynak kârlılığının –%1,5 olmasına ve özkaynakların %21,1 artarak 14,91 milyar TL'ye yükselmesine rağmen, net borcun %73,3 artarak 7,58 milyar TL'ye çıkmasıyla birlikte cari oranı 1,14 ve net borç/özkaynak oranını 0,51'e (sektör medyanı 1,39 ve 0,16) yükseltmiştir. Yatırım harcamasının %78,9 düşmesi faaliyet nakit akışının %24,7 artmasına (0,32 milyar TL) katkı sağlarken, aktif toplamının %23,6 artışı bilanço büyüklüğünü genişletmiştir.
+Hasılatın %16,1 düşmesi brüt kâr marjının %17,5'ten %22,1'e yükselmesiyle birlikte brüt kârın %5,7 artmasına yol açtı; aynı düşüş, faaliyet kârının %24,8 ve FAVÖK'ün %12,5 artmasını destekledi. Net kârın -%6,3'e gerilemesi, net kâr marjının -%1,4'ten -%6,3'e düşmesiyle paralel seyredirken, özkaynakların %21,1 artması özkaynak kârlılığının -%0,5'ten -%1,5'e kötüleşmesine neden oldu. Net borçın %73,3 artması net borç/özkaynak oranını 0,36'dan 0,51'e yükselterek likiditeyi etkiledi; cari oran ise 1,12'den 1,14'e hafif artarak sektör medyanı 1,37'nin altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %8,8 |
-| Brüt kâr | %37,1 |
-| Faaliyet kârı | %62,0 |
-| FAVÖK | %44,1 |
+| Hasılat | -%16,1 |
+| Brüt kâr | %5,7 |
+| Faaliyet kârı | %24,8 |
+| FAVÖK | %12,5 |
 | Özkaynak | %21,1 |
 | Aktif toplamı | %23,6 |
 | Ticari alacaklar | %14,6 |
 | Stoklar | %22,1 |
 | Net borç | %73,3 |
-| Faaliyet nakit akışı | %24,7 |
-| Yatırım harcaması | -%78,9 |
+| Faaliyet nakit akışı | -%3,6 |
+| Yatırım harcaması | -%82,9 |
+| Finansman gideri | -%29,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -55,6 +56,7 @@ Hasılatın %8,8 artması brüt kârın %37,1 yükselmesine yol açmış; bu art
 | Faaliyet nakit akışı | 0,32 milyar TL |
 | Yatırım harcaması | 0,16 milyar TL |
 | Serbest nakit akışı | 0,16 milyar TL |
+| Finansman gideri | 0,52 milyar TL |
 
 ## Son dört dönem
 
@@ -73,21 +75,21 @@ Hasılatın %8,8 artması brüt kârın %37,1 yükselmesine yol açmış; bu art
 | Faaliyet nakit akışı | 0,32 | -1,73 | -0,24 | 1,89 |
 | Yatırım harcaması | 0,16 | 0,11 | 0,28 | 0,51 |
 | Serbest nakit akışı | 0,16 | -1,84 | -0,52 | 1,38 |
-| Finansman gideri | — | 0,39 | 0,26 | — |
+| Finansman gideri | 0,52 | 0,39 | 0,26 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %22,1 | %23,0 |
-| Net kâr marjı | -%6,3 | -%0,1 |
-| Özkaynak kârlılığı | -%1,5 | %0,0 |
-| Cari oran | 1,14 | 1,39 |
-| Net borç / özkaynak | 0,51 | 0,16 |
+| Brüt kâr marjı | %22,1 | %22,4 |
+| Net kâr marjı | -%6,3 | -%0,4 |
+| Özkaynak kârlılığı | -%1,5 | -%0,1 |
+| Cari oran | 1,14 | 1,37 |
+| Net borç / özkaynak | 0,51 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -95,8 +97,11 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %8,8 arttı.
 - Brüt marj 4,6 puan genişledi (%17,5 → %22,1).
+
+**Dikkat gerektirenler**
+
+- Hasılat reel olarak -%16,1 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
