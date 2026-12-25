@@ -1,6 +1,6 @@
 {
  "kod": "LXGYO",
- "cekildi": "2026-11-28T22:10:32Z",
+ "cekildi": "2026-12-25T21:33:08Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -112,6 +112,7 @@
    "Net Cash (Debt)": 741810000.0,
    "Working Capital": 902100000.0
   },
+  "bilanco_g3": {},
   "nakit": {
    "Net Income": -91340000.0,
    "Depreciation & Amortization": 10980000.0,
