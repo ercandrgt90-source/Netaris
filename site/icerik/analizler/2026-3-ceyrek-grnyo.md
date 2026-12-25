@@ -1,13 +1,13 @@
 ---
 slug: grnyo-2026-3-ceyrek
 baslik: GARANTİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
+ozet: Özkaynak ve aktif toplamı sırasıyla %16,7 ve %13,8 azalarak 0,08 milyar TL'ye gerilerken, net borç -0,08 milyar TL'ye yükselmiş (önceki dönem -0,05 milyar TL) ve bu durum özkaynak/aktif oranının düşmesine, cari oranın 25,17'den 15,46'ya gerilemesine yol açmıştır; aynı zamanda brüt kâr marjı %96,5'e…
 sirket: GARANTİ YATIRIM ORTAKLIĞI A.Ş.
 kod: GRNYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-17
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,17 +18,21 @@ sayimlar:
 
 ## Özet
 
-Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 değişim oranlarıyla birlikte, gelir düşüşünün doğrudan kâr kalemlerine yansıdığını gösteriyor.
+Özkaynak ve aktif toplamı sırasıyla %16,7 ve %13,8 azalarak 0,08 milyar TL'ye gerilerken, net borç -0,08 milyar TL'ye yükselmiş (önceki dönem -0,05 milyar TL) ve bu durum özkaynak/aktif oranının düşmesine, cari oranın 25,17'den 15,46'ya gerilemesine yol açmıştır; aynı zamanda brüt kâr marjı %96,5'e (önceki %12,9) çıkarken net kâr marjı -%166,4 (önceki -%2,4) ve özkaynak kârlılığı -%15,3 (önceki -%3,7) gibi negatif kârlılık göstergeleri artmıştır. Net borç/özkaynak oranı -1,01'e (önceki -0,57) yükselmiş, bu da net borç/özkaynak dengesinin daha olumsuz bir seviyeye kaydığını gösterir. Bu değişimler, özkaynak ve aktiflerdeki düşüşün likidite ve kârlılık üzerindeki baskısını yansıtmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%95,0 |
-| Brüt kâr | -%62,7 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%16,7 |
 | Aktif toplamı | -%13,8 |
-| Ticari alacaklar | -%98,1 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -68,14 +72,14 @@ Bu negatif kârlıklar, faaliyet kârının -%290,2 ve FAVÖK'ün -%274,8 deği�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %96,5 | %41,5 |
-| Net kâr marjı | -%166,4 | %0,3 |
-| Özkaynak kârlılığı | -%15,3 | -%2,3 |
-| Cari oran | 15,46 | 5,14 |
+| Net kâr marjı | -%166,4 | %7,1 |
+| Özkaynak kârlılığı | -%15,3 | %0,1 |
+| Cari oran | 15,46 | 2,56 |
 | Net borç / özkaynak | -1,01 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -85,7 +89,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%95,0 geriledi.
-- Özkaynak kârlılığı -%15,3; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

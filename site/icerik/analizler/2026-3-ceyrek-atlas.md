@@ -1,13 +1,13 @@
 ---
 slug: atlas-2026-3-ceyrek
 baslik: ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın -0,06 milyar TL'ye gerilemesi brüt kârın -0,10 milyar TL'ye, faaliyet kârının -0,11 milyar TL'ye ve net kârın -0,14 milyar TL'ye düşmesine paralel olarak eşlik etmiştir; özkaynak (0,43 milyar TL) ve aktif toplamı (0,43 milyar TL) da önceki döneme göre sırasıyla -%9,5 ve -%10,4 azalarak…
+ozet: Hasılatın -0,06 milyar TL'ye düşmesi brüt kârın -0,10 milyar TL'ye gerilemesiyle paralel seyretmiş, bu da faaliyet kârının -0,11 milyar TL'ye inmesine yol açmıştır; özkaynak kârlılığı ise %1,8'den -%33,3'e kayarak negatifleşmiş ve sektör medyanının %0,1'inden çok daha düşük bir seviyeye…
 sirket: ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.
 kod: ATLAS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,15 +18,16 @@ sayimlar:
 
 ## Özet
 
-Hasılatın -0,06 milyar TL'ye gerilemesi brüt kârın -0,10 milyar TL'ye, faaliyet kârının -0,11 milyar TL'ye ve net kârın -0,14 milyar TL'ye düşmesine paralel olarak eşlik etmiştir; özkaynak (0,43 milyar TL) ve aktif toplamı (0,43 milyar TL) da önceki döneme göre sırasıyla -%9,5 ve -%10,4 azalarak aynı yönlü bir gerileme göstermiştir. Net borçun -0,43 milyar TL olması, özkaynak/kaynak oranının -1,01 olmasıyla birlikte net borç/özkaynak dengesinin negatif bir seviyede kalmasına yol açmıştır; aynı zamanda cari oran 269,09 iken sektör medyanı 5,14 olduğu için likidite ölçütü çok daha yüksek seyretmiştir. Faaliyet nakit akışı -0,09 milyar TL'ye düşmüş, yatırım harcaması ise 0,00 milyar TL olarak kalmış, bu da nakit çıkışının artmasıyla yatırım harcamasının tamamen durması arasında bir ilişki ortaya koymaktadır.
+Hasılatın -0,06 milyar TL'ye düşmesi brüt kârın -0,10 milyar TL'ye gerilemesiyle paralel seyretmiş, bu da faaliyet kârının -0,11 milyar TL'ye inmesine yol açmıştır; özkaynak kârlılığı ise %1,8'den -%33,3'e kayarak negatifleşmiş ve sektör medyanının %0,1'inden çok daha düşük bir seviyeye gerilemiştir. Özkaynak ve aktif toplamı sırasıyla 0,43 milyar TL'ye gerileyerek %9,5 ve %10,4 reel azalma göstermiş, bu düşüşler cari oranın 67,59'dan 269,09'a yükselmesiyle likidite pozisyonunun artmasına rağmen net borç/özkaynak oranının -1,02'den -1,01'e hafif iyileşmesiyle borç yapısının çok az değiştiğini göstermektedir. Faaliyet nakit akışı -0,09 milyar TL'ye kaymış, bu da negatif kârlı faaliyetlerin nakit çıkışına dönüşmesinin bir göstergesidir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%9,5 |
 | Aktif toplamı | -%10,4 |
-| Yatırım harcaması | -%100,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -65,24 +66,15 @@ Hasılatın -0,06 milyar TL'ye gerilemesi brüt kârın -0,10 milyar TL'ye, faal
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Özkaynak kârlılığı | -%33,3 | -%2,3 |
-| Cari oran | 269,09 | 5,14 |
+| Özkaynak kârlılığı | -%33,3 | %0,1 |
+| Cari oran | 269,09 | 2,56 |
 | Net borç / özkaynak | -1,01 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
-
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Özkaynak kârlılığı -%33,3; sektör medyanı -%2,3.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
 
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 

@@ -1,13 +1,13 @@
 ---
 slug: httbt-2026-3-ceyrek
 baslik: HİTİT BİLGİSAYAR HİZMETLERİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %47,1 seviyesinde kalmasını sağlarken faaliyet kârı ve net kâr da sırasıyla %9,7 ve %10,8 artarak kârlılık oranlarını desteklemiştir; özkaynakların %34,5 artışı aktif toplamının %32,1 artışıyla uyumlu…
+ozet: Hasılat %28,8 artarken brüt kâr %18,4, faaliyet kârı %12,2 ve net kâr %10,8 yükselmiş; bu artışların ardından brüt kâr marjı %51,3'ten %47,1'e ve net kâr marjı %24,4'ten %21,0'e gerilemesi, satışların büyümesinin kâr oranlarını aşağı çektiğini gösteriyor.…
 sirket: HİTİT BİLGİSAYAR HİZMETLERİ A.Ş.
 kod: HTTBT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-11-20
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş, bu da brüt kâr marjının %47,1 seviyesinde kalmasını sağlarken faaliyet kârı ve net kâr da sırasıyla %9,7 ve %10,8 artarak kârlılık oranlarını desteklemiştir; özkaynakların %34,5 artışı aktif toplamının %32,1 artışıyla uyumlu olup, cari oranı 2,08'e yükseltirken net borç/özkaynak oranı -0,05 ile negatif kalmıştır; faaliyet nakit akışının %123,8 artışı ise artan kâr kalemleri ve azalan net borç (-0,20 milyar TL) ile birlikte likidite pozisyonunun güçlenmesine işaret etmektedir.
+Hasılat %28,8 artarken brüt kâr %18,4, faaliyet kârı %12,2 ve net kâr %10,8 yükselmiş; bu artışların ardından brüt kâr marjı %51,3'ten %47,1'e ve net kâr marjı %24,4'ten %21,0'e gerilemesi, satışların büyümesinin kâr oranlarını aşağı çektiğini gösteriyor. Özkaynak %34,5 artarak 3,74 milyar TL'ye ulaşmış ve aktif toplamı %32,1 artarak 4,53 milyar TL olmuş; bu sermaye artışı net borcun -0,20 milyar TL'ye (önceki -0,24 milyar TL) iyileşmesi ve net borç/özkaynak oranının -0,09'dan -0,05'e çıkmasıyla likidite pozisyonunun güçlendiğini yansıtıyor. Cari oran 2,40'tan 2,08'e düşmüş olsa da sektör medyanı 1,29'un üzerindedir; aynı dönemde faaliyet nakit akışı %123,8 artarak 0,28 milyar TL'ye yükselmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,14 @@ Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş
 | --- | ---: |
 | Hasılat | %28,8 |
 | Brüt kâr | %18,4 |
-| Faaliyet kârı | %9,7 |
-| FAVÖK | %2,7 |
+| Faaliyet kârı | %12,2 |
+| FAVÖK | %11,8 |
 | Net kâr | %10,8 |
 | Özkaynak | %34,5 |
 | Aktif toplamı | %32,1 |
 | Ticari alacaklar | %16,5 |
 | Faaliyet nakit akışı | %123,8 |
-| Yatırım harcaması | -%8,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %127,6 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -44,8 +44,8 @@ Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş
 | --- | ---: |
 | Hasılat | 0,59 milyar TL |
 | Brüt kâr | 0,28 milyar TL |
-| Faaliyet kârı | 0,12 milyar TL |
-| FAVÖK | 0,42 milyar TL |
+| Faaliyet kârı | 0,13 milyar TL |
+| FAVÖK | 0,16 milyar TL |
 | Net kâr | 0,13 milyar TL |
 | Özkaynak | 3,74 milyar TL |
 | Aktif toplamı | 4,53 milyar TL |
@@ -54,6 +54,7 @@ Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş
 | Faaliyet nakit akışı | 0,28 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,27 milyar TL |
+| Finansman gideri | 0,02 milyar TL |
 
 ## Son dört dönem
 
@@ -61,8 +62,8 @@ Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,59 | 0,53 | 0,49 | 0,45 |
 | Brüt kâr | 0,28 | 0,24 | 0,21 | 0,21 |
-| Faaliyet kârı | 0,12 | 0,11 | 0,08 | 0,08 |
-| FAVÖK | 0,42 | 0,40 | 0,37 | 0,37 |
+| Faaliyet kârı | 0,13 | 0,11 | 0,08 | 0,08 |
+| FAVÖK | 0,16 | 0,14 | 0,11 | 0,11 |
 | Net kâr | 0,13 | 0,11 | 0,08 | 0,10 |
 | Özkaynak | 3,74 | 3,43 | 3,16 | 2,97 |
 | Aktif toplamı | 4,53 | 4,10 | 3,72 | 3,69 |
@@ -71,21 +72,21 @@ Hasılatın %28,8 artması brüt kârın %18,4 yükselmesiyle paralel seyretmiş
 | Faaliyet nakit akışı | 0,28 | 0,20 | 0,12 | 0,26 |
 | Yatırım harcaması | 0,00 | 0,00 | 0,00 | 0,00 |
 | Serbest nakit akışı | 0,27 | 0,19 | 0,12 | 0,26 |
-| Finansman gideri | — | 0,02 | — | — |
+| Finansman gideri | 0,02 | 0,02 | — | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 20 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %47,1 | %13,4 |
+| Brüt kâr marjı | %47,1 | %20,6 |
 | Net kâr marjı | %21,0 | %0,5 |
-| Özkaynak kârlılığı | %3,3 | %2,1 |
-| Cari oran | 2,08 | 1,31 |
-| Net borç / özkaynak | -0,05 | 0,02 |
+| Özkaynak kârlılığı | %3,3 | %1,6 |
+| Cari oran | 2,08 | 1,29 |
+| Net borç / özkaynak | -0,05 | 0,04 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -97,7 +98,7 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 20 şirketin 
 - Net kâr reel olarak %10,8 arttı.
 - Faaliyet nakit akışı net kârın 2,22 katı; kâr nakde dönüyor.
 - Cari oran 2,08; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
-- Özkaynak kârlılığı %3,3; sektör medyanı %2,1.
+- Özkaynak kârlılığı %3,3; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**
 

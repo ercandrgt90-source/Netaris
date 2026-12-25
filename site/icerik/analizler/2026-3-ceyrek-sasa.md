@@ -1,13 +1,13 @@
 ---
 slug: sasa-2026-3-ceyrek
 baslik: SASA POLYESTER SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %73,1 artması brüt kârın %78,9 yükselmesine paralel olarak yansıdı; brüt kâr marjının %7,9 seviyesinde sabit kalması ise artan satışların kârı oransal olarak artırmadığını gösteriyor.…
+ozet: Hasılatın %33,5 artması, aktif toplamının %33,7 yükselmesi ve özkaynakların %55,8 artmasıyla paralel seyredirken, brüt kâr marjı %7,9 seviyesinde sektör medyanı %16,9'un altında kalmış; bu durum, gelir artışının kâr üretiminde yeterli verimlilik sağlamadığını gösteriyor.…
 sirket: SASA POLYESTER SANAYİ A.Ş.
 kod: SASA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-10
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %73,1 artması brüt kârın %78,9 yükselmesine paralel olarak yansıdı; brüt kâr marjının %7,9 seviyesinde sabit kalması ise artan satışların kârı oransal olarak artırmadığını gösteriyor. Faaliyet kârı %201,4 artarken net kâr negatif kalmaya devam etti; bu durum, artan faaliyet kârına rağmen net kâr marjının -%7,6 olarak sektör medyanının -%1,9'sının altında kalmasının, vergi, faiz ve diğer kalemlerin kârı erittiğini işaret ediyor.
+Hasılatın %33,5 artması, aktif toplamının %33,7 yükselmesi ve özkaynakların %55,8 artmasıyla paralel seyredirken, brüt kâr marjı %7,9 seviyesinde sektör medyanı %16,9'un altında kalmış; bu durum, gelir artışının kâr üretiminde yeterli verimlilik sağlamadığını gösteriyor. Faaliyet kârı %95,1 artmasına rağmen net kâr -%7,6 (sektör medyanı -%2,1) seviyesine gerilemiş; bu, artan faaliyet kârının yüksek net borç (140,94 milyar TL) ve net borç/özkaynak oranının 0,66 (sektör medyanı 0,19) seviyesinde yüksek seyretmesiyle kârın erimesine yol açtığını işaret ediyor. Cari oran 0,62 (sektör medyanı 1,32) ve brüt kâr marjı gibi temel likidite ve kârlılık göstergeleri de önceki döneme göre iyileşse de sektör ortalamalarının gerisinde kalmaya devam ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -82,14 +82,14 @@ Hasılatın %73,1 artması brüt kârın %78,9 yükselmesine paralel olarak yans
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 64 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %7,9 | %16,2 |
-| Net kâr marjı | -%7,6 | -%1,9 |
+| Brüt kâr marjı | %7,9 | %16,9 |
+| Net kâr marjı | -%7,6 | -%2,1 |
 | Özkaynak kârlılığı | -%0,9 | -%0,4 |
-| Cari oran | 0,62 | 1,35 |
+| Cari oran | 0,62 | 1,32 |
 | Net borç / özkaynak | 0,66 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

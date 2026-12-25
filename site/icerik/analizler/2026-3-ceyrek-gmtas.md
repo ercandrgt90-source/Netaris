@@ -1,13 +1,13 @@
 ---
 slug: gmtas-2026-3-ceyrek
 baslik: GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,2 düşmesi, brüt kârın %7,7 artmasıyla birlikte brüt kâr marjının %19,4 seviyesinde kalmasını sağladı; bu durum, maliyetlerdeki iyileşmenin satış gelirindeki azalmayı dengelediğini gösteriyor.…
+ozet: Hasılatın %7,2 düşmesi, brüt kârın %7,7 artması ve brüt kâr marjının %16,7'den %19,4'e yükselmesi, satışların azalmasına rağmen karlılık oranının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %20,0 artması ve FAVÖK'ün %10,4 yükselmesiyle de destekleniyor.…
 sirket: GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.
 kod: GMTAS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-11-16
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,2 düşmesi, brüt kârın %7,7 artmasıyla birlikte brüt kâr marjının %19,4 seviyesinde kalmasını sağladı; bu durum, maliyetlerdeki iyileşmenin satış gelirindeki azalmayı dengelediğini gösteriyor. Faaliyet kârı ve FAVÖK, brüt kârdan sırasıyla %20,0 ve %15,5 artarak, net kârın -%1,2'den -%0,0'a (zararın küçülmesi) dönüşmesine katkıda bulundu; bu artışlar, faaliyet giderlerinin daha düşük seviyelerde kalmasıyla ilişkilidir.
+Hasılatın %7,2 düşmesi, brüt kârın %7,7 artması ve brüt kâr marjının %16,7'den %19,4'e yükselmesi, satışların azalmasına rağmen karlılık oranının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %20,0 artması ve FAVÖK'ün %10,4 yükselmesiyle de destekleniyor. Net kârın -0,02 milyar TL'ye (önceki -0,11 milyar TL) iyileşmesi, net kâr marjının -%6,6'dan -%1,2'ye çıkması ve özkaynak kârlılığının -%3,2'den -%0,4'e yükselmesiyle birlikte, özkaynakların %35,4 artması (4,84 milyar TL) ve aktif toplamının %33,6 artması (5,97 milyar TL) şirketin sermaye yapısının güçlendiğini gösteriyor. Cari oranın 1,86'dan 2,56'ya yükselmesi ve net borç/özkaynakın -0,01 (önceki 0,01) olması, likidite ve borçluluk açısından sektör medyanının (1,57 ve 0,14) üzerinde bir pozisyon sağladığını ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,12 +27,14 @@ Hasılatın %7,2 düşmesi, brüt kârın %7,7 artmasıyla birlikte brüt kâr m
 | Hasılat | -%7,2 |
 | Brüt kâr | %7,7 |
 | Faaliyet kârı | %20,0 |
-| FAVÖK | %15,5 |
+| FAVÖK | %10,4 |
 | Özkaynak | %35,4 |
 | Aktif toplamı | %33,6 |
 | Ticari alacaklar | %10,5 |
 | Stoklar | %60,8 |
-| Yatırım harcaması | -%92,7 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -61,7 +63,7 @@ Hasılatın %7,2 düşmesi, brüt kârın %7,7 artmasıyla birlikte brüt kâr m
 | Hasılat | 1,61 | 1,73 | 1,74 | 1,58 |
 | Brüt kâr | 0,31 | 0,36 | 0,35 | 0,31 |
 | Faaliyet kârı | 0,09 | 0,16 | 0,15 | 0,19 |
-| FAVÖK | 0,11 | 0,18 | 0,18 | 0,21 |
+| FAVÖK | 0,11 | 0,18 | 0,17 | 0,19 |
 | Net kâr | -0,02 | -0,04 | 0,13 | -0,08 |
 | Özkaynak | 4,84 | 4,60 | 4,34 | 3,85 |
 | Aktif toplamı | 5,97 | 5,60 | 5,51 | 4,75 |
@@ -76,14 +78,14 @@ Hasılatın %7,2 düşmesi, brüt kârın %7,7 artmasıyla birlikte brüt kâr m
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 32 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %19,4 | %19,4 |
-| Net kâr marjı | -%1,2 | -%1,4 |
-| Özkaynak kârlılığı | -%0,4 | -%0,2 |
-| Cari oran | 2,56 | 1,62 |
+| Brüt kâr marjı | %19,4 | %19,5 |
+| Net kâr marjı | -%1,2 | %0,1 |
+| Özkaynak kârlılığı | -%0,4 | %0,1 |
+| Cari oran | 2,56 | 1,57 |
 | Net borç / özkaynak | -0,01 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -92,7 +94,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 32 şir
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %83,4 arttı.
 - Brüt marj 2,7 puan genişledi (%16,7 → %19,4).
 
 **Dikkat gerektirenler**

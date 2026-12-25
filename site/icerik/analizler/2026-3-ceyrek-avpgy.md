@@ -1,13 +1,13 @@
 ---
 slug: avpgy-2026-3-ceyrek
 baslik: AVRUPAKENT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr marjının %64,3 seviyesinde sabit kalması, satış hacmindeki azalma karşısında kârlı projelerin payının yükseldiğini gösteriyor; bu durum faaliyet ve net kârların da sırasıyla %6,6 ve %29,6 düşmesine rağmen net kâr marjının %48,9…
+ozet: Hasılat %60,3 azaldı; bu düşüş brüt kâr, faaliyet kârı, FAVÖK ve net kârda sırasıyla %10,7, %25,3, %25,0 ve %45,8 azalmaya eşlik etti. Özkaynak %25,9 artarak 49,66 milyar TL'ye yükseldi; aktif toplamı da %24,5 artışla 61,87 milyar TL oldu ve bu büyüme özkaynak artışıyla paralel seyrediyor.…
 sirket: AVRUPAKENT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AVPGY
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-07
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,24 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr marjının %64,3 seviyesinde sabit kalması, satış hacmindeki azalma karşısında kârlı projelerin payının yükseldiğini gösteriyor; bu durum faaliyet ve net kârların da sırasıyla %6,6 ve %29,6 düşmesine rağmen net kâr marjının %48,9 ile sektör medyanının %32,8'inin çok üzerinde kalmasını sağladı. Özkaynakların %25,9 artması ve aktif toplamının %24,5 yükselmesi, özkaynak kârlılığının %1,2'ye (sektör medyanı %1,0) çıkmasına ve net borç/özkaynak oranının -0,03 (sektör medyanı 0,02) ile negatif kalmasına yol açtı; bu da şirketin sermaye yapısının daha az borçlu ve özkaynak yoğun olduğunu gösteriyor. Cari oranının 11,88 (sektör medyanı 11,08) olması, faaliyet nakit akışının %12,9 azalmasına rağmen likidite pozisyonunun sektöre göre daha güçlü olduğunu ortaya koyuyor.
+Hasılat %60,3 azaldı; bu düşüş brüt kâr, faaliyet kârı, FAVÖK ve net kârda sırasıyla %10,7, %25,3, %25,0 ve %45,8 azalmaya eşlik etti. Özkaynak %25,9 artarak 49,66 milyar TL'ye yükseldi; aktif toplamı da %24,5 artışla 61,87 milyar TL oldu ve bu büyüme özkaynak artışıyla paralel seyrediyor. Brüt kâr marjı %64,3 ve net kâr marjı %48,9 sektör medyanı (%54,1 ve %15,5) üzerinde, özkaynak kârlılığı %1,2 ise medyan (%0,4) üzerinde, cari oran 11,88 (medyan 3,00) ve net borç/özkaynak -0,03 (medyan 0,02) da sektörel ortalamanın üstünde konumlanıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%48,5 |
-| Brüt kâr | %15,8 |
-| Faaliyet kârı | %6,6 |
-| FAVÖK | %6,6 |
-| Net kâr | -%29,6 |
+| Hasılat | -%60,3 |
+| Brüt kâr | -%10,7 |
+| Faaliyet kârı | -%25,3 |
+| FAVÖK | -%25,0 |
+| Net kâr | -%45,8 |
 | Özkaynak | %25,9 |
 | Aktif toplamı | %24,5 |
 | Ticari alacaklar | -%75,2 |
 | Stoklar | -%30,3 |
-| Faaliyet nakit akışı | -%12,9 |
-| Yatırım harcaması | -%55,4 |
-| Serbest nakit akışı | -%12,8 |
+| Faaliyet nakit akışı | -%30,0 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | -%30,0 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -45,8 +46,8 @@ Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr
 | --- | ---: |
 | Hasılat | 1,17 milyar TL |
 | Brüt kâr | 0,75 milyar TL |
-| Faaliyet kârı | 0,61 milyar TL |
-| FAVÖK | 0,61 milyar TL |
+| Faaliyet kârı | 0,55 milyar TL |
+| FAVÖK | 0,56 milyar TL |
 | Net kâr | 0,57 milyar TL |
 | Özkaynak | 49,66 milyar TL |
 | Aktif toplamı | 61,87 milyar TL |
@@ -56,6 +57,7 @@ Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr
 | Faaliyet nakit akışı | 0,91 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,91 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -63,8 +65,8 @@ Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,17 | 1,87 | 1,38 | 1,75 |
 | Brüt kâr | 0,75 | 0,68 | 0,80 | -0,70 |
-| Faaliyet kârı | 0,61 | 0,73 | 0,85 | -0,61 |
-| FAVÖK | 0,61 | 0,73 | 0,86 | -0,60 |
+| Faaliyet kârı | 0,55 | 0,60 | 0,85 | -0,61 |
+| FAVÖK | 0,56 | 0,60 | 0,86 | -0,60 |
 | Net kâr | 0,57 | 1,03 | 0,17 | -0,08 |
 | Özkaynak | 49,66 | 46,49 | 44,42 | 40,22 |
 | Aktif toplamı | 61,87 | 58,23 | 55,79 | 50,98 |
@@ -74,20 +76,20 @@ Hasılatın %48,5 düşmesi, brüt kârın %15,8 artmasıyla birlikte brüt kâr
 | Faaliyet nakit akışı | 0,91 | 1,37 | 0,62 | 1,83 |
 | Yatırım harcaması | 0,00 | 0,01 | 0,00 | 0,00 |
 | Serbest nakit akışı | 0,91 | 1,36 | 0,62 | 1,83 |
-| Finansman gideri | — | 0,00 | 0,00 | 0,00 |
+| Finansman gideri | 0,00 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %64,3 | %64,3 |
-| Net kâr marjı | %48,9 | %32,8 |
-| Özkaynak kârlılığı | %1,2 | %1,0 |
-| Cari oran | 11,88 | 11,08 |
+| Brüt kâr marjı | %64,3 | %54,1 |
+| Net kâr marjı | %48,9 | %15,5 |
+| Özkaynak kârlılığı | %1,2 | %0,4 |
+| Cari oran | 11,88 | 3,00 |
 | Net borç / özkaynak | -0,03 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -101,8 +103,8 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 18 şirket
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%48,5 geriledi.
-- Net kâr reel olarak -%29,6 geriledi.
+- Hasılat reel olarak -%60,3 geriledi.
+- Net kâr reel olarak -%45,8 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

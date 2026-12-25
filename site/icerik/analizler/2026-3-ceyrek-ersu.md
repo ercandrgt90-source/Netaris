@@ -1,13 +1,13 @@
 ---
 slug: ersu-2026-3-ceyrek
 baslik: ERSU MEYVE VE GIDA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte net…
+ozet: Özkaynak 0,53 milyar TL'ye yükselirken aktif toplamı 0,82 milyar TL'ye artmış, bu da varlıkların özkaynakla birlikte genişlediğini gösteriyor; aynı dönemde cari oran 2,61'e gerileyip önceki 14,31'den düşmüş, likidite ihtiyacının artması varlık büyümesinin bir kısmının kısa vadeli borçlarla finanse…
 sirket: ERSU MEYVE VE GIDA SANAYİ A.Ş.
 kod: ERSU
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-11-09
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,20 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açarken, aynı dönemde özkaynakların %27,7 artması ve aktif toplamının %62,0 yükselmesi cari oranı 2,61'e, sektörel medyanın 1,32'sinin çok üzerine çıkardı; bu artış net borcun –0,19 milyar TL'ye gerilemesiyle birlikte net borç/özkaynak oranının –0,36'ya, sektör ortalaması 0,17'nin altında kalmasına neden oldu. Faaliyet nakit akışının %1717,5 artması, negatif brüt kâr ve faaliyet kârının hâlâ –0,01 milyar TL seviyesinde kalmasına rağmen net kâr marjının %11,4'e yükselmesini ve özkaynak kârlılığının %0,2'ye çıkmasını destekledi. Net kârın önceki –0,02 milyar TL'den 0,00 milyar TL'ye yükselmesi, artan özkaynak ve likidite göstergeleriyle paralel bir gelişme olarak görülüyor.
+Özkaynak 0,53 milyar TL'ye yükselirken aktif toplamı 0,82 milyar TL'ye artmış, bu da varlıkların özkaynakla birlikte genişlediğini gösteriyor; aynı dönemde cari oran 2,61'e gerileyip önceki 14,31'den düşmüş, likidite ihtiyacının artması varlık büyümesinin bir kısmının kısa vadeli borçlarla finanse edildiğini işaret ediyor. Brüt kâr marjı -%176,4'ten -%5,3'e kötüleşirken net kâr marjı %11,4'e yükselmiş, bu durum brüt zararların bir kısmının diğer kalemlerde (örneğin vergi, faiz) telafi edildiğini ve net kâra olumlu yansıdığını gösteriyor. Özkaynak kârlılığı %0,2'ye çıkmış, önceki -%6,8'den iyileşmiş; bu artış, net kâr marjındaki yükselişin özkaynak getirisine olumlu etkisiyle ilişkilidir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%89,9 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %27,7 |
 | Aktif toplamı | %62,0 |
-| Ticari alacaklar | -%92,0 |
-| Stoklar | %144,4 |
-| Faaliyet nakit akışı | %1717,5 |
-| Yatırım harcaması | -%20,5 |
-| Serbest nakit akışı | %59650,0 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Stoklar | karşılaştırılamaz |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -52,6 +57,7 @@ Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açark
 | Faaliyet nakit akışı | 0,04 milyar TL |
 | Yatırım harcaması | 0,00 milyar TL |
 | Serbest nakit akışı | 0,04 milyar TL |
+| Finansman gideri | 0,03 milyar TL |
 
 ## Son dört dönem
 
@@ -60,7 +66,7 @@ Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açark
 | Hasılat | 0,01 | 0,02 | 0,01 | 0,02 |
 | Brüt kâr | -0,01 | -0,01 | 0,00 | 0,00 |
 | Faaliyet kârı | -0,01 | 0,00 | 0,00 | 0,00 |
-| FAVÖK | -0,01 | 0,00 | 0,00 | 0,00 |
+| FAVÖK | -0,01 | 0,01 | -0,01 | 0,00 |
 | Net kâr | 0,00 | 0,01 | -0,02 | -0,01 |
 | Özkaynak | 0,53 | 0,50 | 0,45 | 0,43 |
 | Aktif toplamı | 0,82 | 0,76 | 0,76 | 0,53 |
@@ -70,21 +76,21 @@ Hasılatın %89,9 düşmesi brüt kârın negatif %176,4'e kaymasına yol açark
 | Faaliyet nakit akışı | 0,04 | 0,00 | -0,10 | 0,01 |
 | Yatırım harcaması | 0,00 | — | 0,01 | 0,00 |
 | Serbest nakit akışı | 0,04 | — | -0,11 | 0,01 |
-| Finansman gideri | — | — | 0,00 | — |
+| Finansman gideri | 0,03 | — | 0,00 | — |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%176,4 | %13,9 |
-| Net kâr marjı | %11,4 | -%4,6 |
-| Özkaynak kârlılığı | %0,2 | -%1,3 |
-| Cari oran | 2,61 | 1,32 |
-| Net borç / özkaynak | -0,36 | 0,17 |
+| Brüt kâr marjı | -%176,4 | %19,5 |
+| Net kâr marjı | %11,4 | %0,1 |
+| Özkaynak kârlılığı | %0,2 | %0,1 |
+| Cari oran | 2,61 | 1,57 |
+| Net borç / özkaynak | -0,36 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -92,14 +98,12 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 15 şir
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %103,7 arttı.
 - Faaliyet nakit akışı net kârın 46,22 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %0,2; sektör medyanı -%1,3.
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%89,9 geriledi.
-- Brüt marj 171,1 puan daraldı (-%5,4 → -%176,4).
+- Hasılat reel olarak -%92,2 geriledi.
+- Brüt marj 171,1 puan daraldı (-%5,3 → -%176,4).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 
