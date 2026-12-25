@@ -31,10 +31,10 @@
   "yorumlanan": 32,
   "haberler": [
     {
-      "baslik": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "baslik": "Lido operatörü Launchnodes, güvenlik ihlalinin ardından Ethereum validatörlüğünden çekiliyor",
       "baslik_kaynak": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "ozet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
