@@ -1442,6 +1442,10 @@
     "eksik: hasilat"
    ],
    [
+    "SEGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
     "SNGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
@@ -1451,7 +1455,7 @@
    ],
    [
     "SURGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ],
    [
     "SVGYO",
@@ -1600,8 +1604,7 @@
    "PEKGY",
    "PSGYO",
    "RGYAS",
-   "RYGYO",
-   "SEGYO"
+   "RYGYO"
   ],
   "mali": {
    "MRGYO": 3
