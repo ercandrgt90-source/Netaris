@@ -1,13 +1,13 @@
 ---
 slug: akyho-2026-3-ceyrek
 baslik: AKDENİZ YATIRIM HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve net borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar.…
+ozet: Brüt kâr marjı %59,4 (önceki %63,7) ve net kâr marjı %28,1 (önceki -%357,2) sektör medyanı %22,4 ve -%0,4'ün üzerinde, özkaynak kârlılığı %1,4 ise medyan -%0,1'in üzerindedir.…
 sirket: AKDENİZ YATIRIM HOLDİNG A.Ş.
 kod: AKYHO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,25 @@ sayimlar:
 
 ## Özet
 
-Özkaynakların %17,1 artması ve aktif toplamının %14,6 yükselmesi, cari oranın 3,24'e çıkmasıyla birlikte likidite pozisyonunun güçlenmesine işaret ederken, net borcun sıfır olması ve net borç/özkaynak oranının 0,00 olması, finansal riskin sektöre göre daha düşük olduğunu ortaya koyar. Faaliyet nakit akışının önceki dönemde pozitif iken negatifleşmesi, yatırım harcamasının %50,9 düşmesiyle birlikte nakit çıkışının artmasına rağmen, kârlılık göstergelerinin iyileşmesi arasında bir uyumsuzluk bulunuyor.
+Brüt kâr marjı %59,4 (önceki %63,7) ve net kâr marjı %28,1 (önceki -%357,2) sektör medyanı %22,4 ve -%0,4'ün üzerinde, özkaynak kârlılığı %1,4 ise medyan -%0,1'in üzerindedir. Net kâr 0,01 milyar TL pozitif olmuş, önceki -0,03 milyar TL'den dönüş, artan kâr marjları ve özkaynak büyümesiyle tutarlı bir tablo çizmektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%35,5 |
-| Brüt kâr | %159,7 |
-| FAVÖK | %218,2 |
-| Net kâr | -%45,3 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | -%24,0 |
 | Özkaynak | %17,1 |
 | Aktif toplamı | %14,6 |
 | Ticari alacaklar | %96,4 |
 | Stoklar | %11,8 |
-| Yatırım harcaması | -%50,9 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -43,7 +47,7 @@ sayimlar:
 | Hasılat | 0,04 milyar TL |
 | Brüt kâr | 0,02 milyar TL |
 | Faaliyet kârı | 0,00 milyar TL |
-| FAVÖK | 0,02 milyar TL |
+| FAVÖK | 0,01 milyar TL |
 | Net kâr | 0,01 milyar TL |
 | Özkaynak | 0,80 milyar TL |
 | Aktif toplamı | 0,93 milyar TL |
@@ -53,6 +57,7 @@ sayimlar:
 | Faaliyet nakit akışı | -0,01 milyar TL |
 | Yatırım harcaması | 0,01 milyar TL |
 | Serbest nakit akışı | -0,01 milyar TL |
+| Finansman gideri | 0,00 milyar TL |
 
 ## Son dört dönem
 
@@ -61,7 +66,7 @@ sayimlar:
 | Hasılat | 0,04 | 0,06 | 0,03 | 0,03 |
 | Brüt kâr | 0,02 | -0,01 | -0,01 | 0,00 |
 | Faaliyet kârı | 0,00 | -0,01 | 0,00 | 0,00 |
-| FAVÖK | 0,02 | -0,01 | 0,01 | 0,01 |
+| FAVÖK | 0,01 | -0,01 | 0,01 | 0,01 |
 | Net kâr | 0,01 | -0,03 | -0,02 | -0,03 |
 | Özkaynak | 0,80 | 0,76 | 0,73 | 0,69 |
 | Aktif toplamı | 0,93 | 0,89 | 0,86 | 0,80 |
@@ -71,21 +76,21 @@ sayimlar:
 | Faaliyet nakit akışı | -0,01 | 0,00 | -0,01 | 0,02 |
 | Yatırım harcaması | 0,01 | 0,00 | 0,00 | 0,01 |
 | Serbest nakit akışı | -0,01 | 0,00 | -0,01 | 0,01 |
-| Finansman gideri | — | 0,00 | 0,00 | 0,00 |
+| Finansman gideri | 0,00 | 0,00 | 0,00 | 0,00 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %59,4 | %23,0 |
-| Net kâr marjı | %28,1 | -%0,1 |
-| Özkaynak kârlılığı | %1,4 | %0,0 |
-| Cari oran | 3,24 | 1,39 |
-| Net borç / özkaynak | 0,00 | 0,16 |
+| Brüt kâr marjı | %59,4 | %22,4 |
+| Net kâr marjı | %28,1 | -%0,4 |
+| Özkaynak kârlılığı | %1,4 | -%0,1 |
+| Cari oran | 3,24 | 1,37 |
+| Net borç / özkaynak | 0,00 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -93,13 +98,12 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Brüt marj 44,6 puan genişledi (%14,7 → %59,4).
+- Hasılat reel olarak %453,5 arttı.
 - Cari oran 3,24; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%35,5 geriledi.
-- Net kâr reel olarak -%45,3 geriledi.
+- Brüt marj 4,4 puan daraldı (%63,7 → %59,4).
 - Faaliyet nakit akışı net kârın -%44 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

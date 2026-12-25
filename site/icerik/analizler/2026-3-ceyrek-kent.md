@@ -1,13 +1,13 @@
 ---
 slug: kent-2026-3-ceyrek
 baslik: KENT GIDA MADDELERİ SANAYİİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artmış; bu yükseliş brüt kâr marjının %28,0'a (sektör medyanı %19,4) çıkmasını ve net kârın negatiften %5,9'a (sektör medyanı -%1,2) dönmesini sağlamış.…
+ozet: Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artarak brüt kâr marjı %15,1'den %28,0'e yükselmiş, bu da FAVÖK %168,2 artışına ve net kâr %5,9'a yükselerek net kâr marjının -%1,7'den %5,9'a geçmesine paralel bir kârlılık iyileşmesi göstermektedir; özkaynak %23,1 artışla 8,33 milyar TL'ye ulaşırken…
 sirket: KENT GIDA MADDELERİ SANAYİİ VE TİCARET A.Ş.
 kod: KENT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artmış; bu yükseliş brüt kâr marjının %28,0'a (sektör medyanı %19,4) çıkmasını ve net kârın negatiften %5,9'a (sektör medyanı -%1,2) dönmesini sağlamış. Brüt kâr ve faaliyet kârındaki güçlü artışlar, FAVÖK'ün %168,2 yükselmesiyle birlikte özkaynak kârlılığının %3,4'e (sektör medyanı -%0,1) yükselmesine ve özkaynakların %23,1 artarak 8,33 milyar TL'ye ulaşmasına yol açtı. Net borcun –0,64 milyar TL'ye (pozitif nakit akışı 0,71 milyar TL) dönüşmesi, cari oranı 1,33 (sektör medyanı 1,61) ve net borç/özkaynak oranını –0,08 (sektör medyanı 0,16) tuttururken, yatırım harcamasının sıfıra inmesi faaliyet nakit akışının iyileşmesiyle paralel gerçekleşti.
+Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artarak brüt kâr marjı %15,1'den %28,0'e yükselmiş, bu da FAVÖK %168,2 artışına ve net kâr %5,9'a yükselerek net kâr marjının -%1,7'den %5,9'a geçmesine paralel bir kârlılık iyileşmesi göstermektedir; özkaynak %23,1 artışla 8,33 milyar TL'ye ulaşırken net borç -0,64 milyar TL'ye gerilemiş, bu da net borç/özkaynak oranının 0,05'ten -0,08'e düşmesine ve cari oranın 1,26'dan 1,33'e yükselmesine yansımıştır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,13 +26,13 @@ Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artmış; bu yükseliş br
 | --- | ---: |
 | Hasılat | -%1,6 |
 | Brüt kâr | %82,3 |
-| Faaliyet kârı | %1239,4 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %168,2 |
 | Özkaynak | %23,1 |
 | Aktif toplamı | %15,6 |
 | Ticari alacaklar | %14,2 |
 | Stoklar | %5,3 |
-| Yatırım harcaması | -%100,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%51,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -79,15 +79,15 @@ Hasılatın %1,6 düşmesi ardından brüt kâr %82,3 artmış; bu yükseliş br
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %28,0 | %19,4 |
-| Net kâr marjı | %5,9 | -%1,2 |
-| Özkaynak kârlılığı | %3,4 | -%0,1 |
-| Cari oran | 1,33 | 1,61 |
-| Net borç / özkaynak | -0,08 | 0,16 |
+| Brüt kâr marjı | %28,0 | %19,5 |
+| Net kâr marjı | %5,9 | %0,1 |
+| Özkaynak kârlılığı | %3,4 | %0,1 |
+| Cari oran | 1,33 | 1,57 |
+| Net borç / özkaynak | -0,08 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

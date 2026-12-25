@@ -1,13 +1,13 @@
 ---
 slug: pkart-2026-3-ceyrek
 baslik: PLASTİKKART AKILLI KART İLETİŞİM SİSTEMLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %20,6 artması, aktif toplamının %9,5 yükselmesiyle paralel bir büyüme sağlarken, brüt kâr marjının %6,1 seviyesinde kalması ve brüt kârın %1,0 düşmesi, ek gelir artışının maliyet artışıyla dengelendiğini gösteriyor; bu durum, faaliyet kârının %74,6 azalarak sıfıra yaklaşması ve FAVÖK'ün…
+ozet: Hasılat %20,6 artarken brüt kâr ve FAVÖK düşmüş; bu durum brüt kâr marjının %7,5'ten %6,1'e gerilemesiyle ve FAVÖK'ün %39,4 azalmasıyla yansımıştır. Özkaynak %44,6 yükselmiş ve cari oran 1,49'dan 3,24'e çıkmış; aynı zamanda net borç/özkaynak -0,20'den -0,45'e gerileyerek şirketin likidite pozisyonu…
 sirket: PLASTİKKART AKILLI KART İLETİŞİM SİSTEMLERİ SANAYİ VE TİCARET A.Ş.
 kod: PKART
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,6 artması, aktif toplamının %9,5 yükselmesiyle paralel bir büyüme sağlarken, brüt kâr marjının %6,1 seviyesinde kalması ve brüt kârın %1,0 düşmesi, ek gelir artışının maliyet artışıyla dengelendiğini gösteriyor; bu durum, faaliyet kârının %74,6 azalarak sıfıra yaklaşması ve FAVÖK'ün %39,4 düşmesiyle net kârın sabit negatif kalmasına yansımış. Özkaynakların %44,6 artması, cari oranın 3,24'e (sektör medyanı 1,39) yükselmesi ve net borç/özkaynak oranının -0,45 (sektör medyanı 0,16) olması, şirketin likiditesinin güçlenip özkaynak bazlı finansmanının artmasına işaret ederken, net borcun -%0,28'den -%0,09'a (negatif değer) gerilemesi bu likidite artışını destekliyor. Faaliyet nakit akışının %71,0 artması, yatırım harcamasının %76,5 düşmesiyle birlikte, nakit üretim kapasitesinin artıp sermaye harcamalarının kısıtlandığını, böylece özkaynak artışı ve cari oran iyileşmesinin nakit akışıyla ilişkili olduğunu ortaya koyuyor.
+Hasılat %20,6 artarken brüt kâr ve FAVÖK düşmüş; bu durum brüt kâr marjının %7,5'ten %6,1'e gerilemesiyle ve FAVÖK'ün %39,4 azalmasıyla yansımıştır. Özkaynak %44,6 yükselmiş ve cari oran 1,49'dan 3,24'e çıkmış; aynı zamanda net borç/özkaynak -0,20'den -0,45'e gerileyerek şirketin likidite pozisyonu sektör medyanının (1,37 ve 0,20) üzerinde güçlenmiştir. Net kâr marjı ve özkaynak kârlılığı negatif kalmış, ancak net borç negatif olduğu için finansal risk düşük kalmaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,14 +26,15 @@ Hasılatın %20,6 artması, aktif toplamının %9,5 yükselmesiyle paralel bir b
 | --- | ---: |
 | Hasılat | %20,6 |
 | Brüt kâr | -%1,0 |
-| Faaliyet kârı | -%74,6 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | -%39,4 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %44,6 |
 | Aktif toplamı | %9,5 |
 | Ticari alacaklar | -%44,3 |
 | Stoklar | -%26,3 |
 | Faaliyet nakit akışı | %71,0 |
-| Yatırım harcaması | -%76,5 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %89,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -78,15 +79,15 @@ Hasılatın %20,6 artması, aktif toplamının %9,5 yükselmesiyle paralel bir b
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %6,1 | %23,0 |
-| Net kâr marjı | -%1,7 | -%0,1 |
-| Özkaynak kârlılığı | -%1,5 | %0,0 |
-| Cari oran | 3,24 | 1,39 |
-| Net borç / özkaynak | -0,45 | 0,16 |
+| Brüt kâr marjı | %6,1 | %22,4 |
+| Net kâr marjı | -%1,7 | -%0,4 |
+| Özkaynak kârlılığı | -%1,5 | -%0,1 |
+| Cari oran | 3,24 | 1,37 |
+| Net borç / özkaynak | -0,45 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

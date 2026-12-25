@@ -1,13 +1,13 @@
 ---
 slug: cimsa-2026-3-ceyrek
 baslik: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 azalması, artan kârlılığa rağmen nakit üretimindeki gerilemenin ve sermaye harcamalarındaki kısıtlamanın bir arada gerçekleştiğini ortaya koyuyor.
+ozet: Hasılatın %2,3 artması brüt kârın %0,8 düşmesine rağmen faaliyet kârının %5,5 ve FAVÖK'ün %10,0 yükselmesi, maliyetlerdeki iyileşme ve operasyonel verimlilik artışını gösteriyor; bu durum net kârın %7,7 artması ve net kâr marjının %11,9'a (sektör medyanı %1,3) yükselmesiyle tutarlı.…
 sirket: ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.
 kod: CIMSA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-10-31
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 azalması, artan kârlılığa rağmen nakit üretimindeki gerilemenin ve sermaye harcamalarındaki kısıtlamanın bir arada gerçekleştiğini ortaya koyuyor.
+Hasılatın %2,3 artması brüt kârın %0,8 düşmesine rağmen faaliyet kârının %5,5 ve FAVÖK'ün %10,0 yükselmesi, maliyetlerdeki iyileşme ve operasyonel verimlilik artışını gösteriyor; bu durum net kârın %7,7 artması ve net kâr marjının %11,9'a (sektör medyanı %1,3) yükselmesiyle tutarlı. Özkaynakların %24,0 artması aktif toplamının %25,4 artmasına paralel olup, özkaynak kârlılığının %3,4 (sektör medyanı %0,5) seviyesinde kalması, sermaye büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu işaret ediyor. Net borçın %20,7 artması net borç/özkaynak oranını 0,50'den 0,51'e (sektör medyanı 0,14) hafif yükseltirken, cari oranın 1,18'den 0,89'a düşmesi likidite sıkışmasının bir göstergesi olarak ortaya çıkıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 az
 | Hasılat | %2,3 |
 | Brüt kâr | -%0,8 |
 | Faaliyet kârı | %5,5 |
-| FAVÖK | %3,3 |
+| FAVÖK | %10,0 |
 | Net kâr | %7,7 |
 | Özkaynak | %24,0 |
 | Aktif toplamı | %25,4 |
@@ -67,7 +67,7 @@ Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 az
 | Hasılat | 14,92 | 14,42 | 12,45 | 12,81 |
 | Brüt kâr | 3,12 | 2,93 | 1,78 | 2,52 |
 | Faaliyet kârı | 2,23 | 1,70 | 0,44 | 1,18 |
-| FAVÖK | 3,66 | 3,13 | 1,87 | 2,60 |
+| FAVÖK | 3,66 | 2,95 | 1,59 | 2,78 |
 | Net kâr | 1,77 | 1,44 | 0,69 | 0,75 |
 | Özkaynak | 51,72 | 47,46 | 45,19 | 43,45 |
 | Aktif toplamı | 107,04 | 99,32 | 92,97 | 92,60 |
@@ -83,15 +83,15 @@ Faaliyet nakit akışının %25,0 düşmesi ve yatırım harcamasının %45,6 az
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %20,9 | %18,4 |
-| Net kâr marjı | %11,9 | %2,3 |
-| Özkaynak kârlılığı | %3,4 | %0,6 |
-| Cari oran | 0,89 | 1,24 |
-| Net borç / özkaynak | 0,50 | 0,11 |
+| Net kâr marjı | %11,9 | %1,3 |
+| Özkaynak kârlılığı | %3,4 | %0,5 |
+| Cari oran | 0,89 | 1,48 |
+| Net borç / özkaynak | 0,50 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

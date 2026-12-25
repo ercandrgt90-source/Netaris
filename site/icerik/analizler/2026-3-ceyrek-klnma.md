@@ -1,13 +1,13 @@
 ---
 slug: klnma-2026-3-ceyrek
 baslik: TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcaması %900 artarak 0,17 milyar TL'ye çıktı; bu artış, aktif büyümesinin ve net kâr marjının %58,8 (sektör medyanı %3,5) yüksek seviyede kalmasını destekledi.…
+ozet: Hasılat 4,89 milyar TL ve net kâr 2,88 milyar TL önceki dönemden sırasıyla %20,7 ve %19,5 artarken net kâr marjı %58,8'e gerileyerek %59,3'ten düşmüş; bu, kârın daha yüksek hasılatla büyümesine rağmen kâr oranının hafifçe azaldığını gösterir.…
 sirket: TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.
 kod: KLNMA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-25
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcaması %900 artarak 0,17 milyar TL'ye çıktı; bu artış, aktif büyümesinin ve net kâr marjının %58,8 (sektör medyanı %3,5) yüksek seviyede kalmasını destekledi. Özkaynak kârlılığı %6,9 (sektör medyanı -%2,3) artışı, net kâr ve özkaynak büyümesinin birlikte gerçekleşmesiyle oluşan pozitif getiri ilişkisini yansıtt.
+Hasılat 4,89 milyar TL ve net kâr 2,88 milyar TL önceki dönemden sırasıyla %20,7 ve %19,5 artarken net kâr marjı %58,8'e gerileyerek %59,3'ten düşmüş; bu, kârın daha yüksek hasılatla büyümesine rağmen kâr oranının hafifçe azaldığını gösterir. Özsermaye kârlılığı %6,9'a ( %7,8'den) düşmüş, bu da net kâr marjındaki hafif gerilemenin özsermaye getirisine yansıdığını gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -66,12 +66,12 @@ Faaliyet nakit akışı negatiften 4,31 milyar TL'ye geçerken yatırım harcama
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 40 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %58,8 | %3,5 |
-| Özkaynak kârlılığı | %6,9 | -%2,3 |
+| Net kâr marjı | %58,8 | %7,1 |
+| Özkaynak kârlılığı | %6,9 | %0,1 |
 | Net borç / özkaynak | 3,52 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -82,7 +82,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 40 şirketin **
 
 - Hasılat reel olarak %20,7 arttı.
 - Net kâr reel olarak %19,5 arttı.
-- Özkaynak kârlılığı %6,9; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

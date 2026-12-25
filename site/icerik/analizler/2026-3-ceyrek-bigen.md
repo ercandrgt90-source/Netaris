@@ -1,13 +1,13 @@
 ---
 slug: bigen-2026-3-ceyrek
 baslik: BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %24,0 düşmesi net kârın %176,3 artmasıyla birlikte, faaliyet nakit akışının %168,0 yükselmesi net kâr marjının %19,0'a (sektör medyanı %9,0) ve özkaynak kârlılığının %1,8'e (sektör medyanı %0,7) yükselmesine paralel gerçekleşti; aynı zamanda aktif toplamındaki %7,6 artış özkaynakta %12,0…
+ozet: Hasılat %24,0 azalarak 0,37 milyar TL'ye gerilerken net kâr 0,07 milyar TL'ye yükselerek %176,3 artmış, bu da net kâr marjının %5,2'den %19,0'a çıkmasına yol açmıştır; özkaynak 3,83 milyar TL (%12,0 artış) ve aktif toplamı 7,75 milyar TL (%7,6 artış) de yükselmiştir.…
 sirket: BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.
 kod: BIGEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-11-10
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %24,0 düşmesi net kârın %176,3 artmasıyla birlikte, faaliyet nakit akışının %168,0 yükselmesi net kâr marjının %19,0'a (sektör medyanı %9,0) ve özkaynak kârlılığının %1,8'e (sektör medyanı %0,7) yükselmesine paralel gerçekleşti; aynı zamanda aktif toplamındaki %7,6 artış özkaynakta %12,0 artış ve net borçta %4,9 artışla desteklenirken, cari oran 0,46 (sektör medyanı 1,07) ve net borç/özkaynak 0,81 (sektör medyanı 0,05) değerleri likidite ve finansal kaldıraçta sektör ortalamalarının altında kalmaya devam etti.
+Hasılat %24,0 azalarak 0,37 milyar TL'ye gerilerken net kâr 0,07 milyar TL'ye yükselerek %176,3 artmış, bu da net kâr marjının %5,2'den %19,0'a çıkmasına yol açmıştır; özkaynak 3,83 milyar TL (%12,0 artış) ve aktif toplamı 7,75 milyar TL (%7,6 artış) de yükselmiştir. Faaliyet nakit akışı 0,32 milyar TL'ye (%168,0 artış) çıkmış, yatırım harcaması ise karşılaştırılamaz olarak belirtilmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -31,7 +31,7 @@ Hasılatın %24,0 düşmesi net kârın %176,3 artmasıyla birlikte, faaliyet na
 | Ticari alacaklar | -%45,8 |
 | Net borç | %4,9 |
 | Faaliyet nakit akışı | %168,0 |
-| Yatırım harcaması | -%91,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %281,0 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -68,14 +68,14 @@ Hasılatın %24,0 düşmesi net kârın %176,3 artmasıyla birlikte, faaliyet na
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 10 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %19,0 | %9,0 |
-| Özkaynak kârlılığı | %1,8 | %0,7 |
-| Cari oran | 0,46 | 1,07 |
-| Net borç / özkaynak | 0,81 | 0,05 |
+| Net kâr marjı | %19,0 | %2,1 |
+| Özkaynak kârlılığı | %1,8 | %0,3 |
+| Cari oran | 0,46 | 0,86 |
+| Net borç / özkaynak | 0,81 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

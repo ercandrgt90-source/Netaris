@@ -1,13 +1,13 @@
 ---
 slug: isfin-2026-3-ceyrek
 baslik: İŞ FİNANSAL KİRALAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatırım harcaması (0,11 milyar TL) arasında, artan kâr akışının borç finansmanına yönlendirildiğini göstermektedir.
+ozet: Hasılat %60,1 artarken faaliyet kârı ve FAVÖK de sırasıyla %53,8 ve %51,0 yükselmiş; bu artışların ardından net kâr %12,9 artmış ve net kâr marjı %90,8'den %64,1'e gerilemiş.…
 sirket: İŞ FİNANSAL KİRALAMA A.Ş.
 kod: ISFIN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-10-31
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatırım harcaması (0,11 milyar TL) arasında, artan kâr akışının borç finansmanına yönlendirildiğini göstermektedir.
+Hasılat %60,1 artarken faaliyet kârı ve FAVÖK de sırasıyla %53,8 ve %51,0 yükselmiş; bu artışların ardından net kâr %12,9 artmış ve net kâr marjı %90,8'den %64,1'e gerilemiş. Özkaynak %30,2 artışla 16,23 milyar TL'ye ulaşmış, ancak net borç %40,2 artarak 108,80 milyar TL olmuş; bu durum net borç/özkaynak oranının 6,22'den 6,70'e yükselmesine yol açmış. Özkaynak kârlılığı %7,4'ten %6,4'e düşmüş ve her iki oran da sektör medyanı %0,1'in çok üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatır�
 | --- | ---: |
 | Hasılat | %60,1 |
 | Faaliyet kârı | %53,8 |
-| FAVÖK | %53,9 |
+| FAVÖK | %51,0 |
 | Net kâr | %12,9 |
 | Özkaynak | %30,2 |
 | Aktif toplamı | %38,5 |
@@ -60,7 +60,7 @@ Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatır�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 1,63 | 1,79 | 2,35 | 1,05 |
 | Faaliyet kârı | 1,18 | 1,47 | 1,27 | 1,23 |
-| FAVÖK | 1,18 | 1,47 | 1,27 | 1,23 |
+| FAVÖK | 1,18 | 1,49 | 1,28 | 1,24 |
 | Net kâr | 1,04 | 1,25 | 0,80 | 1,11 |
 | Özkaynak | 16,23 | 15,44 | 14,52 | 13,45 |
 | Aktif toplamı | 135,91 | 124,49 | 106,65 | 101,22 |
@@ -74,13 +74,13 @@ Net borçtaki %40,2 artış, faaliyet nakit akışı (0,48 milyar TL) ve yatır�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %64,1 | %14,0 |
-| Özkaynak kârlılığı | %6,4 | %1,9 |
-| Net borç / özkaynak | 6,70 | -0,14 |
+| Net kâr marjı | %64,1 | %7,1 |
+| Özkaynak kârlılığı | %6,4 | %0,1 |
+| Net borç / özkaynak | 6,70 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,7 +90,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 22 şirketin **
 
 - Hasılat reel olarak %60,1 arttı.
 - Net kâr reel olarak %12,9 arttı.
-- Özkaynak kârlılığı %6,4; sektör medyanı %1,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -1,13 +1,13 @@
 ---
 slug: afyon-2026-3-ceyrek
 baslik: AFYON ÇİMENTO SANAYİ T.A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %34,8 artması brüt kârın %53,1 yükselmesine yol açarak brüt kâr marjının %28,4 seviyesine, sektör medyanının %18,4'ünün üzerinde çıkmasını sağladı; brüt kârdaki artış ise faaliyet kârını %34,7 artırıp FAVÖK'ün %20,3 yükselmesine, net kârın %116,5 artarak %11,9 net kâr marjına ulaşmasına…
+ozet: Hasılatın %1,1 artması brüt kârın %16,6 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %24,6'dan %28,4'e çıkmasını sağlamış; net kâr ise %66,8 artarak %7,2'den %11,9'a yükselmiş ve özkaynak kârlılığı da %1,4'ten %1,9'a yükselmiş.…
 sirket: AFYON ÇİMENTO SANAYİ T.A.Ş.
 kod: AFYON
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-10-31
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,8 artması brüt kârın %53,1 yükselmesine yol açarak brüt kâr marjının %28,4 seviyesine, sektör medyanının %18,4'ünün üzerinde çıkmasını sağladı; brüt kârdaki artış ise faaliyet kârını %34,7 artırıp FAVÖK'ün %20,3 yükselmesine, net kârın %116,5 artarak %11,9 net kâr marjına ulaşmasına zemin hazırladı. Faaliyet nakit akışının pozitif 0,74 milyar TL'ye çıkması, yatırım harcamasının %51,6 azalmasıyla birlikte net borcun -1,26 milyar TL'ye derinleşmesinin bir yansıması olarak görülüyor.
+Hasılatın %1,1 artması brüt kârın %16,6 yükselmesine paralel olarak gerçekleşmiş, bu da brüt kâr marjının %24,6'dan %28,4'e çıkmasını sağlamış; net kâr ise %66,8 artarak %7,2'den %11,9'a yükselmiş ve özkaynak kârlılığı da %1,4'ten %1,9'a yükselmiş. Aktif toplamının %30,3 artması özkaynakların %22,3 artışıyla birlikte şirketin likiditesini artırmış, ancak cari oran 2,98'den 2,19'a gerileyerek sektörel medyanın (1,48) üzerinde kalmaya devam etmiş. Net borçun -1,26 milyar TL'ye (önceki -0,62 milyar TL) düşmesi net borç/özkaynak oranını -0,09'dan -0,14'e getirerek sektör medyanının (0,14) altında kalmasını sürdürmüş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,14 +27,14 @@ Hasılatın %34,8 artması brüt kârın %53,1 yükselmesine yol açarak brüt k
 | Hasılat | %1,1 |
 | Brüt kâr | %16,6 |
 | Faaliyet kârı | -%0,8 |
-| FAVÖK | -%0,6 |
+| FAVÖK | %2,1 |
 | Net kâr | %66,8 |
 | Özkaynak | %22,3 |
 | Aktif toplamı | %30,3 |
 | Ticari alacaklar | -%2,2 |
 | Stoklar | %41,2 |
 | Yatırım harcaması | -%65,6 |
-| Finansman gideri | %84371,4 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -64,7 +64,7 @@ Hasılatın %34,8 artması brüt kârın %53,1 yükselmesine yol açarak brüt k
 | Hasılat | 1,42 | 1,42 | 0,99 | 1,23 |
 | Brüt kâr | 0,40 | 0,14 | 0,20 | 0,30 |
 | Faaliyet kârı | 0,37 | 0,06 | 0,13 | 0,25 |
-| FAVÖK | 0,54 | 0,23 | 0,30 | 0,42 |
+| FAVÖK | 0,54 | 0,21 | 0,27 | 0,37 |
 | Net kâr | 0,17 | -0,14 | -0,08 | 0,17 |
 | Özkaynak | 8,69 | 8,07 | 7,67 | 7,58 |
 | Aktif toplamı | 10,26 | 9,47 | 9,22 | 8,68 |
@@ -80,15 +80,15 @@ Hasılatın %34,8 artması brüt kârın %53,1 yükselmesine yol açarak brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %28,4 | %18,4 |
-| Net kâr marjı | %11,9 | %2,3 |
-| Özkaynak kârlılığı | %1,9 | %0,6 |
-| Cari oran | 2,19 | 1,24 |
-| Net borç / özkaynak | -0,14 | 0,11 |
+| Net kâr marjı | %11,9 | %1,3 |
+| Özkaynak kârlılığı | %1,9 | %0,5 |
+| Cari oran | 2,19 | 1,48 |
+| Net borç / özkaynak | -0,14 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

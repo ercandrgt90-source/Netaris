@@ -1,13 +1,13 @@
 ---
 slug: akfgy-2026-3-ceyrek
 baslik: AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat ve net kârın %17,4 ve %20,9 artışları, özkaynak ve aktif toplamının sırasıyla %34,5 ve %40,3 yükselmesiyle paralel seyredirken, net borç da %72,4 artarak özkaynak artışının altında kalmıştır; bu durum net borç/öz kaynak oranının %0,12 seviyesinde sabit kalmasını sağlamıştır.…
+ozet: Hasılatın %9,5 düşmesi ve net kârın %6,8 gerilemesi, net kâr marjının %64,7'den %66,6'ya hafif yükselmesiyle birlikte, kârın satışlara oranının artmasına işaret eder; aynı dönemde özkaynakların %34,5 artması aktif toplamının %40,3 artışını desteklemiş ve net borçtaki %72,4 artış net borç/özkaynak…
 sirket: AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: AKFGY
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-10-31
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kârın %17,4 ve %20,9 artışları, özkaynak ve aktif toplamının sırasıyla %34,5 ve %40,3 yükselmesiyle paralel seyredirken, net borç da %72,4 artarak özkaynak artışının altında kalmıştır; bu durum net borç/öz kaynak oranının %0,12 seviyesinde sabit kalmasını sağlamıştır. Faaliyet nakit akışı 0,34 milyar TL olarak gerçekleşmiş ve yüksek net kâr marjı %66,6'ya karşılık özkaynak kârlılığı sadece %0,9 olmuştur, bu da kârın büyük bir kısmının özkaynak üzerinden getiriden ziyade faaliyet verimliliğinden kaynaklandığını gösterir.
+Hasılatın %9,5 düşmesi ve net kârın %6,8 gerilemesi, net kâr marjının %64,7'den %66,6'ya hafif yükselmesiyle birlikte, kârın satışlara oranının artmasına işaret eder; aynı dönemde özkaynakların %34,5 artması aktif toplamının %40,3 artışını desteklemiş ve net borçtaki %72,4 artış net borç/özkaynak oranını 0,10'dan 0,12'ye yükseltmiştir. Net borç/özkaynak oranının sektör medyanı 0,02'nin çok üzerinde olması, şirketin finansal kaldıraç kullanımının sektöre göre daha yüksek olduğunu gösterirken, özkaynak kârlılığı %1,3'ten %0,9'a gerilemiş ve sektör medyanı %0,4'ün üzerinde kalmıştır. Faaliyet nakit akışı %10,2 artarak 0,34 milyar TL'ye ulaşmış, bu da artan aktif ve özkaynak büyüklüğüne paralel bir likidite artışı olduğunu ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -65,13 +65,13 @@ Hasılat ve net kârın %17,4 ve %20,9 artışları, özkaynak ve aktif toplamı
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 24 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %66,6 | %22,4 |
-| Özkaynak kârlılığı | %0,9 | %0,9 |
-| Net borç / özkaynak | 0,12 | 0,00 |
+| Net kâr marjı | %66,6 | %15,5 |
+| Özkaynak kârlılığı | %0,9 | %0,4 |
+| Net borç / özkaynak | 0,12 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

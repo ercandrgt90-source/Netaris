@@ -1,13 +1,13 @@
 ---
 slug: nibas-2026-3-ceyrek
 baslik: NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın aynı seviyede kalması ve brüt kârın %52,5 düşmesi, brüt kâr marjının %27,1 ile sektör medyanının %23,0 üzerindeki seviyesini korumasına rağmen faaliyet ve FAVÖK kârının negatifleşmesiyle net kârın %94,1 düşmesine yol açtı; özkaynak ve aktif toplamının %63,2-%65,2 azalışı, özkaynak…
+ozet: Likidite iyileşmesi ve borç yükünün azalması, kârlılıkta yaşanan keskin düşüşle aynı dönemde gerçekleştiği için, şirketin kârlılık kaybının bilanço küçülmesi ve likidite artışıyla ilişkili olduğu söylenebilir.
 sirket: NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş.
 kod: NIBAS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın aynı seviyede kalması ve brüt kârın %52,5 düşmesi, brüt kâr marjının %27,1 ile sektör medyanının %23,0 üzerindeki seviyesini korumasına rağmen faaliyet ve FAVÖK kârının negatifleşmesiyle net kârın %94,1 düşmesine yol açtı; özkaynak ve aktif toplamının %63,2-%65,2 azalışı, özkaynak kârlılığının %12 negatif olmasına ve net borç/özkaynak oranının negatif (-0,05) olmasına neden olurken, cari oranın 9,44'e yükselmesi, net borcun (-0,01 milyar TL) özkaynak düşüşüne rağmen likiditeyi artırdı.
+Likidite iyileşmesi ve borç yükünün azalması, kârlılıkta yaşanan keskin düşüşle aynı dönemde gerçekleştiği için, şirketin kârlılık kaybının bilanço küçülmesi ve likidite artışıyla ilişkili olduğu söylenebilir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%19,6 |
-| Brüt kâr | -%52,5 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%63,2 |
 | Aktif toplamı | -%65,2 |
 | Ticari alacaklar | %5,5 |
 | Stoklar | %44,7 |
-| Yatırım harcaması | -%96,4 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -75,15 +81,15 @@ Hasılatın aynı seviyede kalması ve brüt kârın %52,5 düşmesi, brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %27,1 | %23,0 |
-| Net kâr marjı | -%94,1 | -%0,1 |
-| Özkaynak kârlılığı | -%12,0 | %0,0 |
-| Cari oran | 9,44 | 1,39 |
-| Net borç / özkaynak | -0,05 | 0,16 |
+| Brüt kâr marjı | %27,1 | %22,4 |
+| Net kâr marjı | -%94,1 | -%0,4 |
+| Özkaynak kârlılığı | -%12,0 | -%0,1 |
+| Cari oran | 9,44 | 1,37 |
+| Net borç / özkaynak | -0,05 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

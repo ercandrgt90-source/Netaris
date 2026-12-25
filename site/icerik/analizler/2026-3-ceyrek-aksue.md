@@ -1,13 +1,13 @@
 ---
 slug: aksue-2026-3-ceyrek
 baslik: AKSU ENERJİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve net borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin…
+ozet: Hasılat %46,5 azaldı ve aynı dönemde net kâr 0,07 milyar TL'ye yükselerek önceki –0,04 milyar TL'den pozitif bir sonuç verdi; bu, gelir düşüşüne rağmen kârlılıkta büyük bir iyileşmenin işareti.…
 sirket: AKSU ENERJİ VE TİCARET A.Ş.
 kod: AKSUE
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına yol açarken, özkaynakların %57,4 artması aktif toplamının %22,5 yükselmesiyle paralel bir büyüme gösterdi; bu artışlar net borcun 0,00 milyar TL'ye gerilemesi ve net borç/özkaynak oranının 0,00 olmasıyla birlikte şirketin likiditesini artırdı, cari oran ise 3,81 ile sektör medyanının 0,86'sının çok üzerinde seyrediyor.
+Hasılat %46,5 azaldı ve aynı dönemde net kâr 0,07 milyar TL'ye yükselerek önceki –0,04 milyar TL'den pozitif bir sonuç verdi; bu, gelir düşüşüne rağmen kârlılıkta büyük bir iyileşmenin işareti. Net kâr marjı %490,2'ye (sektör medyanı %2,1) ve özkaynak kârlılığı %6,0'a (sektör medyanı %0,3) yükselmesi, kâr marjı ve özkaynak getirisi arasındaki olumlu ilişkiyi ortaya koymaktadır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -28,9 +28,12 @@ Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına
 | Özkaynak | %57,4 |
 | Aktif toplamı | %22,5 |
 | Ticari alacaklar | -%28,1 |
-| Stoklar | %52,5 |
-| Yatırım harcaması | -%83,7 |
-| Finansman gideri | -%82,9 |
+| Stoklar | karşılaştırılamaz |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -70,12 +73,12 @@ Hasılatın %46,5 düşmesi net kârda %490,2 gibi aşırı bir marj artışına
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 29 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %490,2 | %5,0 |
-| Özkaynak kârlılığı | %6,0 | %0,4 |
+| Net kâr marjı | %490,2 | %2,1 |
+| Özkaynak kârlılığı | %6,0 | %0,3 |
 | Cari oran | 3,81 | 0,86 |
 | Net borç / özkaynak | 0,00 | 0,13 |
 

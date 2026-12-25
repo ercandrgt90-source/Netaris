@@ -1,13 +1,13 @@
 ---
 slug: przma-2026-3-ceyrek
 baslik: PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %92,2 düşmesi, brüt kârın -%128,3 negatif marjla birlikte -0,01 milyar TL'ye gerilemesine ve net kârın -0,05 milyar TL'ye yükselmesine yol açtı; bu kâr kaybı, aktif toplamının %16,0 azalmasıyla birlikte özkaynakların %0,7 sabit kalması ve cari oranın 44,15 seviyesine yükselmesiyle…
+ozet: Net kâr -0,05 milyar TL artarken özkaynak aynı kalmış, bu durum özkaynak kârlılığının -%9,8'e gerilemesine ve brüt kâr marjının -%128,3'e düşmesine paralel olarak yansımış; aynı dönemde aktif toplamı %16,0 azalarak 0,49 milyar TL'ye gerilemiş ve cari oran 44,15'e yükselmiş, bu da likidite artışının…
 sirket: PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.
 kod: PRZMA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %92,2 düşmesi, brüt kârın -%128,3 negatif marjla birlikte -0,01 milyar TL'ye gerilemesine ve net kârın -0,05 milyar TL'ye yükselmesine yol açtı; bu kâr kaybı, aktif toplamının %16,0 azalmasıyla birlikte özkaynakların %0,7 sabit kalması ve cari oranın 44,15 seviyesine yükselmesiyle, likiditeyi artırırken net borç/özkaynak oranının -0,66'ya düşmesiyle net borcun -0,32 milyar TL'ye (kredi fazlası) dönüşmesinde kendini gösterdi. Faaliyet nakit akışı da -0,04 milyar TL'ye (önceki dönem -0,11 milyar TL) iyileşirken, yatırım harcamasının -%97,7 değişimle sıfırda kalması, faaliyet kârının ve FAVÖK'ün de sıfır seviyesinde kalmasına neden oldu. Bu göstergeler, gelir kaybının kâr marjlarını ve özkaynak kârlılığını negatif yönde etkilediğini, aynı zamanda likidite ölçütlerinin (cari oran) sektör medyanının çok üzerinde, net borç/özkaynak oranının ise negatif olmasıyla bilanço yapısının farklı bir profil aldığını ortaya koyar.
+Net kâr -0,05 milyar TL artarken özkaynak aynı kalmış, bu durum özkaynak kârlılığının -%9,8'e gerilemesine ve brüt kâr marjının -%128,3'e düşmesine paralel olarak yansımış; aynı dönemde aktif toplamı %16,0 azalarak 0,49 milyar TL'ye gerilemiş ve cari oran 44,15'e yükselmiş, bu da likidite artışının net borç / özkaynak oranının -0,66'ya (önceki 0,07) dönüşmesiyle birlikte borç yapısının net borçtan özkaynağa kaydığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%92,2 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | -%0,7 |
 | Aktif toplamı | -%16,0 |
 | Ticari alacaklar | -%78,9 |
 | Stoklar | -%33,7 |
-| Yatırım harcaması | -%97,7 |
-| Finansman gideri | -%42,0 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -76,15 +79,15 @@ Hasılatın %92,2 düşmesi, brüt kârın -%128,3 negatif marjla birlikte -0,01
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%128,3 | %23,0 |
-| Net kâr marjı | -%1059,5 | -%0,1 |
-| Özkaynak kârlılığı | -%9,8 | %0,0 |
-| Cari oran | 44,15 | 1,39 |
-| Net borç / özkaynak | -0,66 | 0,16 |
+| Brüt kâr marjı | -%128,3 | %22,4 |
+| Net kâr marjı | -%1059,5 | -%0,4 |
+| Özkaynak kârlılığı | -%9,8 | -%0,1 |
+| Cari oran | 44,15 | 1,37 |
+| Net borç / özkaynak | -0,66 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

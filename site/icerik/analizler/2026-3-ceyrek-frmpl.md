@@ -1,13 +1,13 @@
 ---
 slug: frmpl-2026-3-ceyrek
 baslik: FORMÜL PLASTİK VE METAL SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %64,4 gerilemesinde ve FAVÖK'ün %56,1 azalmasında temel etken olmuştur.…
+ozet: Hasılat %9,0 azaldı; brüt kâr %29,0 ve faaliyet kârı %49,9 düşerken, brüt kâr marjı %27,3'ten %21,3'e gerileyerek sektör medyanı %18,4'ün üzerinde kalmaya devam etti.…
 sirket: FORMÜL PLASTİK VE METAL SANAYİ A.Ş.
 kod: FRMPL
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-10-31
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %64,4 gerilemesinde ve FAVÖK'ün %56,1 azalmasında temel etken olmuştur. Net kârın %104,3 artması, özkaynakların %88,5 yükselmesi ve aktif toplamının %49,4 artmasıyla paralel seyretmiş; aynı zamanda net borcun %100,3 sıfıra inmesi, cari oranı 2,20'ye (sektör medyanı 1,24) ve net borç/özkaynak oranını 0,00'a (sektör medyanı 0,11) çekerek likiditeyi güçlendirmiş. Yatırım harcamasının %114,7 artması, faaliyet nakit akışının %84,0 düşmesiyle birlikte, büyüme odaklı harcamaların nakit üretim üzerindeki baskısını göstermektedir.
+Hasılat %9,0 azaldı; brüt kâr %29,0 ve faaliyet kârı %49,9 düşerken, brüt kâr marjı %27,3'ten %21,3'e gerileyerek sektör medyanı %18,4'ün üzerinde kalmaya devam etti. Net kâr %104,3 artarak %10,6'lık net kâr marjı elde etti ve bu oran sektör medyanı %1,3'ten çok daha yüksek; aynı dönemde özkaynak %88,5 artarak özkaynak kârlılığı %2,5 seviyesinde, sektör medyanı %0,5'in üzerinde seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,12 +27,13 @@ Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt k
 | Hasılat | -%9,0 |
 | Brüt kâr | -%29,0 |
 | Faaliyet kârı | -%49,9 |
-| FAVÖK | -%43,1 |
+| FAVÖK | -%42,2 |
 | Net kâr | %104,3 |
 | Özkaynak | %88,5 |
 | Aktif toplamı | %49,4 |
 | Ticari alacaklar | -%0,1 |
 | Stoklar | %52,7 |
+| Net borç | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%68,0 |
 | Yatırım harcaması | %114,7 |
 | Serbest nakit akışı | -%97,0 |
@@ -64,7 +65,7 @@ Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt k
 | Hasılat | 1,02 | 1,00 | 0,87 | 1,01 |
 | Brüt kâr | 0,22 | 0,32 | 0,27 | 0,29 |
 | Faaliyet kârı | 0,12 | 0,20 | 0,16 | 0,19 |
-| FAVÖK | 0,16 | 0,24 | 0,20 | 0,23 |
+| FAVÖK | 0,16 | 0,23 | 0,19 | 0,22 |
 | Net kâr | 0,11 | 0,12 | 0,03 | 0,05 |
 | Özkaynak | 4,28 | 3,96 | 3,60 | 2,40 |
 | Aktif toplamı | 6,37 | 6,12 | 5,32 | 4,59 |
@@ -79,15 +80,15 @@ Hasılatın %9,0 düşmesi brüt kârın %29,0 azalmasına yol açmış; brüt k
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 23 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %21,3 | %18,4 |
-| Net kâr marjı | %10,6 | %2,3 |
-| Özkaynak kârlılığı | %2,5 | %0,6 |
-| Cari oran | 2,20 | 1,24 |
-| Net borç / özkaynak | 0,00 | 0,11 |
+| Net kâr marjı | %10,6 | %1,3 |
+| Özkaynak kârlılığı | %2,5 | %0,5 |
+| Cari oran | 2,20 | 1,48 |
+| Net borç / özkaynak | 0,00 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: euyo-2026-3-ceyrek
 baslik: EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %80,7 düşmesi brüt kârın %83,2 azalmasına paralel olarak yansıdı; bu düşüş faaliyet kârının negatif –0,01 milyar TL'ye kaymasına ve net kârın –%156,0 negatif marja sürüklenmesine neden oldu.…
+ozet: Özkaynak 0,08 milyar TL ile önceki döneme göre %2,0 azalsa da aktif toplamı 0,09 milyar TL'ye yükselerek %13,6 artış gösterdi; bu büyüme, cari oranın 34,57'den 14,55'e gerilemesiyle birlikte likidite yapısının sıkılaşmasına işaret ediyor.…
 sirket: EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.
 kod: EUYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-24
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %80,7 düşmesi brüt kârın %83,2 azalmasına paralel olarak yansıdı; bu düşüş faaliyet kârının negatif –0,01 milyar TL'ye kaymasına ve net kârın –%156,0 negatif marja sürüklenmesine neden oldu. Yatırım harcamasının %58 450,0 artışı aktif büyümesiyle uyumlu olsa da, artan harcama ve azalan gelir net kâr marjını daha da düşürerek kârlılık üzerindeki baskıyı artırdı.
+Özkaynak 0,08 milyar TL ile önceki döneme göre %2,0 azalsa da aktif toplamı 0,09 milyar TL'ye yükselerek %13,6 artış gösterdi; bu büyüme, cari oranın 34,57'den 14,55'e gerilemesiyle birlikte likidite yapısının sıkılaşmasına işaret ediyor. Brüt kâr marjı %28,6'dan %24,9'a düşerken net kâr marjı -%4,3'ten -%156,0'a derinleşti; kâr marjlarındaki bu gerileme, özkaynak kârlılığının -%1,7'den -%12,6'ya düşmesiyle paralel bir zarar eğilimini yansıtıyor. Net borç / özkaynak oranı -0,90'dan -0,78'e iyileşse de, sektör medyanı -0,01'in çok altında kalması şirketin borçlanma avantajını sınırlı tutuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%80,7 |
-| Brüt kâr | -%83,2 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%2,0 |
 | Aktif toplamı | %13,6 |
-| Ticari alacaklar | -%40,0 |
-| Yatırım harcaması | %58450,0 |
+| Ticari alacaklar | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -71,14 +76,14 @@ Hasılatın %80,7 düşmesi brüt kârın %83,2 azalmasına paralel olarak yans�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %24,9 | %41,5 |
-| Net kâr marjı | -%156,0 | %0,3 |
-| Özkaynak kârlılığı | -%12,6 | -%2,3 |
-| Cari oran | 14,55 | 5,14 |
+| Net kâr marjı | -%156,0 | %7,1 |
+| Özkaynak kârlılığı | -%12,6 | %0,1 |
+| Cari oran | 14,55 | 2,56 |
 | Net borç / özkaynak | -0,78 | -0,01 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -88,7 +93,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 39 şirketin **
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%80,7 geriledi.
-- Özkaynak kârlılığı -%12,6; sektör medyanı -%2,3.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

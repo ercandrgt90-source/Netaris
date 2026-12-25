@@ -1,13 +1,13 @@
 ---
 slug: huner-2026-3-ceyrek
 baslik: HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften 0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e…
+ozet: Hasılat 0,34 milyar TL'ye yükselirken net kâr 0,09 milyar TL'ye geçerek net kâr marjı %25,5'e (önceki dönem -%51,1) çıkmıştır; bu artış, faaliyet nakit akışının 0,18 milyar TL'ye (önceki dönem 0,07 milyar TL) ve yatırım harcamasının 0,28 milyar TL'ye (önceki dönem 0,13 milyar TL) yükselmesiyle…
 sirket: HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.
 kod: HUNER
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Kamu hizmetleri
-tarih: 2026-11-20
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle paralel seyrederek net kârın negatiften 0,09 milyar pozitif seviyeye geçmesini destekledi; aynı zamanda aktif toplamındaki %7,8 artış, net borcun %19,9 azalmasıyla özkaynakların %2,2 düşmesine rağmen özkaynak kârlılığının %1,8'e (sektör medyanı %0,6) yükselmesine katkı sağladı. Net borçtaki azalma, cari oranı 0,26 (sektör medyanı 0,85) ve net borç/özkaynak oranını 0,46 (sektör medyanı 0,13) yükseltirken, net kâr marjının %25,5 (sektör medyanı %5,7) seviyesine ulaşması, kârlılık göstergelerinin diğer likidite ve finansal kaldıraç ölçütlerinden daha güçlü bir performans sergiledi.
+Hasılat 0,34 milyar TL'ye yükselirken net kâr 0,09 milyar TL'ye geçerek net kâr marjı %25,5'e (önceki dönem -%51,1) çıkmıştır; bu artış, faaliyet nakit akışının 0,18 milyar TL'ye (önceki dönem 0,07 milyar TL) ve yatırım harcamasının 0,28 milyar TL'ye (önceki dönem 0,13 milyar TL) yükselmesiyle paralel bir likidite genişlemesi göstermektedir. Özkaynak 4,93 milyar TL'ye (önceki dönem 5,04 milyar TL) gerilerken özkaynak kârlılığı %1,8 (önceki dönem -%2,9) seviyesine yükselmiş, bu durum net borçın 3,38 milyar TL'ye (önceki dönem 2,83 milyar TL) artmasıyla birlikte net borç/özkaynak oranının 0,69'dan 0,56'ya (önceki dönem) yükselmesine ve cari oranın 0,26'dan 0,30'a (önceki dönem) gerilemesine yol açmıştır. Bu ilişkiler, kârlılık iyileşmesinin artan borçlanma ve azalan likidite tamponu (cari oran) ile eş zamanlı olduğunu göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -29,8 +29,8 @@ Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle pa
 | Aktif toplamı | %7,8 |
 | Ticari alacaklar | -%27,1 |
 | Stoklar | %14,6 |
-| Net borç | -%19,9 |
-| Faaliyet nakit akışı | %152,7 |
+| Net borç | %19,5 |
+| Faaliyet nakit akışı | %146,1 |
 | Yatırım harcaması | %122,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -45,7 +45,7 @@ Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle pa
 | Aktif toplamı | 9,71 milyar TL |
 | Ticari alacaklar | 0,07 milyar TL |
 | Stoklar | 0,10 milyar TL |
-| Net borç | 2,26 milyar TL |
+| Net borç | 3,38 milyar TL |
 | Faaliyet nakit akışı | 0,18 milyar TL |
 | Yatırım harcaması | 0,28 milyar TL |
 | Serbest nakit akışı | -0,10 milyar TL |
@@ -60,7 +60,7 @@ Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle pa
 | Aktif toplamı | 9,71 | 9,81 | 9,39 | 9,18 |
 | Ticari alacaklar | 0,07 | 0,05 | 0,03 | 0,04 |
 | Stoklar | 0,10 | 0,06 | 0,04 | 0,06 |
-| Net borç | 2,26 | 3,32 | 3,17 | 2,86 |
+| Net borç | 3,38 | 3,32 | 3,17 | 2,86 |
 | Faaliyet nakit akışı | 0,18 | 0,09 | 0,17 | 0,16 |
 | Yatırım harcaması | 0,28 | 0,37 | 0,07 | 0,20 |
 | Serbest nakit akışı | -0,10 | -0,29 | 0,09 | -0,04 |
@@ -69,14 +69,14 @@ Hasılatın %20,3 artması, faaliyet nakit akışının %152,7 yükselmesiyle pa
 
 ## Sektör içindeki konum
 
-Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 28 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Net kâr marjı | %25,5 | %5,7 |
-| Özkaynak kârlılığı | %1,8 | %0,6 |
-| Cari oran | 0,26 | 0,85 |
-| Net borç / özkaynak | 0,46 | 0,13 |
+| Net kâr marjı | %25,5 | %2,1 |
+| Özkaynak kârlılığı | %1,8 | %0,3 |
+| Cari oran | 0,26 | 0,86 |
+| Net borç / özkaynak | 0,69 | 0,13 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -85,7 +85,6 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 28 şi
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %20,3 arttı.
-- Net kâr reel olarak %162,1 arttı.
 - Faaliyet nakit akışı net kârın 2,05 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**

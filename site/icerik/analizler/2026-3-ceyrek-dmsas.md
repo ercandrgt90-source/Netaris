@@ -1,13 +1,13 @@
 ---
 slug: dmsas-2026-3-ceyrek
 baslik: DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %7,9 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor.…
+ozet: Hasılat %4,5 azaldı ancak brüt kâr %20,3 artarak brüt kâr marjı %6,3'ten %7,9'a yükseldi; bu durum, satışların düşmesine rağmen maliyet yapısının iyileştiğini gösteriyor.…
 sirket: DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.
 kod: DMSAS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-07
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak gerçekleşirken, brüt kâr marjı %7,9 seviyesinde kalmış; bu durum artan satışların kârlılıkta tam yansımadığını gösteriyor. Faaliyet kârı ve net kârın negatif kalması, FAVÖK'ün %1,6 düşmesi ve faaliyet nakit akışının -0,09 milyar TL'ye gerilemesi, artan gelir ve özkaynakların kârlılık ve nakit üretiminde yeterli destek sağlayamadığını ortaya koyuyor.
+Hasılat %4,5 azaldı ancak brüt kâr %20,3 artarak brüt kâr marjı %6,3'ten %7,9'a yükseldi; bu durum, satışların düşmesine rağmen maliyet yapısının iyileştiğini gösteriyor. Faaliyet kârı ve net kâr negatif kalmaya devam ederken, net kâr marjı -%2,4'ten -%3,9'a gerileyerek zarar oranı arttı; aynı dönemde özkaynak %18,9 artarak özkaynak kârlılığı -%1,8'den -%2,3'e düşmüş, bu da özkaynak büyümesinin kârlılık üzerindeki etkisinin sınırlı olduğunu ortaya koyuyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,12 +26,13 @@ Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak ger�
 | --- | ---: |
 | Hasılat | -%4,5 |
 | Brüt kâr | %20,3 |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %18,9 |
 | Aktif toplamı | %16,5 |
 | Ticari alacaklar | %44,2 |
 | Stoklar | %26,8 |
 | Net borç | %13,5 |
-| Yatırım harcaması | -%57,9 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -75,15 +76,15 @@ Hasılatın %23,8 artması brüt kârın %50,6 yükselmesine paralel olarak ger�
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %7,9 | %23,0 |
-| Net kâr marjı | -%3,9 | -%0,1 |
-| Özkaynak kârlılığı | -%2,3 | %0,0 |
-| Cari oran | 0,83 | 1,39 |
-| Net borç / özkaynak | 0,53 | 0,16 |
+| Brüt kâr marjı | %7,9 | %22,4 |
+| Net kâr marjı | -%3,9 | -%0,4 |
+| Özkaynak kârlılığı | -%2,3 | -%0,1 |
+| Cari oran | 0,83 | 1,37 |
+| Net borç / özkaynak | 0,53 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

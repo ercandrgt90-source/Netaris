@@ -1,13 +1,13 @@
 ---
 slug: kocmt-2026-3-ceyrek
 baslik: KOÇ METALURJİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %7,5 düşmesi brüt kârın -0,02 milyar TL'ye gerilemesi ve ardından faaliyet kârının -0,08 milyar TL'ye, net kârın ise -0,58 milyar TL'ye düşmesiyle birlikte, aynı dönemde özkaynakların %15,5 artarak 13,67 milyar TL'ye, aktif toplamının %45,6 yükselerek 23,22 milyar TL'ye ulaşması, varlık…
+ozet: Hasılatın %7,5 düşmesi brüt kârın negatif 0,02 milyar TL'ye kayması ve brüt kâr marjının -%0,3'e gerilemesiyle birlikte faaliyet kârının -0,08 milyar TL'ye, FAVÖK'ün ise %89,7 azalarak 0,03 milyar TL'ye düşmesi, satış gelirindeki azalışın kârlılık üzerindeki baskısını gösteriyor.…
 sirket: KOÇ METALURJİ A.Ş.
 kod: KOCMT
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel malzeme
-tarih: 2026-11-26
+tarih: 2026-12-25
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %7,5 düşmesi brüt kârın -0,02 milyar TL'ye gerilemesi ve ardından faaliyet kârının -0,08 milyar TL'ye, net kârın ise -0,58 milyar TL'ye düşmesiyle birlikte, aynı dönemde özkaynakların %15,5 artarak 13,67 milyar TL'ye, aktif toplamının %45,6 yükselerek 23,22 milyar TL'ye ulaşması, varlık büyümesinin kârlılık kayıplarını dengelemeye yetmediğini gösteriyor; bu varlık artışı, net borcun -2,63 milyar TL'den 0,60 milyar TL'ye geçişiyle finansal riskin yükselmesine rağmen, net borç/özkaynak oranının sektör medyanının 0,15'inden düşük 0,04 kalmasıyla sınırlı kaldı; faaliyet nakit akışının %32,1 artarak 2,14 milyar TL'ye yükselmesi ise, artan yatırım harcaması (%53,2 artışla 0,82 milyar TL) ve düşük cari oran (1,15, sektör medyanı 1,52) koşullarında likiditeyi bir ölçüde destekledi.
+Hasılatın %7,5 düşmesi brüt kârın negatif 0,02 milyar TL'ye kayması ve brüt kâr marjının -%0,3'e gerilemesiyle birlikte faaliyet kârının -0,08 milyar TL'ye, FAVÖK'ün ise %89,7 azalarak 0,03 milyar TL'ye düşmesi, satış gelirindeki azalışın kârlılık üzerindeki baskısını gösteriyor. Özkaynak ve aktif toplamının sırasıyla %15,5 ve %45,6 artması, net borç/özkaynak oranının -0,22'den 0,04'e yükselmesi ve cari oranın 1,70'ten 1,15'e gerilemesi, bilanço büyüklüğünün artarken likidite ve borç yapılandırmasının zayıfladığını ortaya koyuyor. Faaliyet nakit akışının %32,1 artması ve yatırım harcamasının %53,2 yükselmesi, artan faaliyet ve yatırım ihtiyaçlarını finanse etmek için nakit akışının iyileştiğini, ancak aynı anda kârlılık göstergelerinin gerilemesiyle birlikte bu nakdin kâr üretiminden ziyade sermaye harcamalarını karşılamaya yöneldiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,6 +26,7 @@ Hasılatın %7,5 düşmesi brüt kârın -0,02 milyar TL'ye gerilemesi ve ardın
 | --- | ---: |
 | Hasılat | -%7,5 |
 | FAVÖK | -%89,7 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %15,5 |
 | Aktif toplamı | %45,6 |
 | Ticari alacaklar | %251,0 |
@@ -79,15 +80,15 @@ Hasılatın %7,5 düşmesi brüt kârın -0,02 milyar TL'ye gerilemesi ve ardın
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%0,3 | %17,5 |
-| Net kâr marjı | -%8,8 | %1,0 |
+| Brüt kâr marjı | -%0,3 | %18,4 |
+| Net kâr marjı | -%8,8 | %1,3 |
 | Özkaynak kârlılığı | -%4,2 | %0,5 |
-| Cari oran | 1,15 | 1,52 |
-| Net borç / özkaynak | 0,04 | 0,15 |
+| Cari oran | 1,15 | 1,48 |
+| Net borç / özkaynak | 0,04 | 0,14 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
