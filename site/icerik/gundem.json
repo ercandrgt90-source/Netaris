@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 35,
+  "yorumlanan": 34,
   "haberler": [
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
@@ -71,6 +71,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
       "foto_atif": "Daniel Schwen · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Sırbistan Cumhurbaşkanlığı seçimlerinin favori adayı Saicic: Patlamanın nedeni hâlâ belirsiz, Rusya'yı suçlamak için çok erken",
+      "baslik_kaynak": "Serbian presidential frontrunner Saicic: cause of blast still unclear, too early to fault Russia",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9908075/Serbian-presidential-frontrunner-Saicic-cause-of-blast-still-unclear-too-early-to-fault-Russia.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-8-ed7b45c9.jpg",
+      "foto_atif": "Myotus · CC BY-SA 4.0"
     },
     {
       "baslik": "Kuveyt, Irak hükümetini silahlı grupların saldırılarını durdurmak ve topraklarının Kuveyt'e yönelik düşmanca eylemler için üs olarak kullanılmamasını sağlamak amacıyla adımlar atmaya çağırdı: açıklama",
@@ -1344,6 +1365,27 @@
       "foto_atif": "Myotus · CC BY-SA 4.0"
     },
     {
+      "baslik": "Kripto dünyasında 2023'ün en önemli 12 olayı: Bitcoin'in ayı piyasasından Strategy'nin BTC satışlarına, tokenleştirilmiş hisse senetlerinden 6,3 milyar dolarlık Binance hack'ine kadar",
+      "baslik_kaynak": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "ozet": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
+      "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
+    },
+    {
       "baslik": "2026'da Kripto DAT'lar: Hesaplaşma ve iş modellerinin değiştiği bir yıl",
       "baslik_kaynak": "Crypto DATs in 2026: A year of reckoning and changing business models",
       "ozet": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
@@ -1732,30 +1774,30 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Dev bankalardan 2027 petrol tahmini",
-      "baslik_kaynak": "Dev bankalardan 2027 petrol tahmini",
-      "ozet": "Goldman Sachs, JPMorgan, UBS ve Morgan Stanley'nin de aralarında bulunduğu 24 kurumun 2027 yılı Brent petrol tahminleri belli oldu. Kurumların büyük bölümü petrol fiyatlarında yıl içerisinde düşüş beklerken yıl sonu tahminleri 60,10 ile 87 dolar arasında değişiyor.",
+      "baslik": "Mehmet Ali Yıldırımtürk'ten gram altında beş haneli fiyat tahmini: 2027 sonunu işaret etti",
+      "baslik_kaynak": "Mehmet Ali Yıldırımtürk'ten gram altında beş haneli fiyat tahmini: 2027 sonunu işaret etti",
+      "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, altındaki düşüşün geçici ve sınırlı kalabileceğini belirterek 2027'nin ilk ve ikinci yarısına ilişkin ons altın beklentisini ve gram altında ulaşılabilecek fiyat seviyesini açıkladı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.dunya.com/finans/emtia/dev-bankalardan-2027-petrol-tahmini-haberi-852220",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Enerji",
+      "adres": "https://www.ekonomim.com/ekonomi/mehmet-ali-yildirimturkten-gram-altinda-bes-haneli-fiyat-tahmini-2027-sonunu-isaret-etti-haberi-939878",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Altın ve emtia",
       "tarih": "2026-12-25",
       "tarih_gorunur": "25 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "neden_onemli": "Emtia fiyatı reel faiz, dolar endeksi ve fiziki arz-talep dengesinin bileşkesidir; bir habere verilen tepki bu üçünden hangisini değiştirdiğine bağlıdır.",
       "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+        "Reel faiz: getirisi olmayan varlıkların alternatif maliyeti reel faizle belirlenir.",
+        "Dolar endeksi: emtia dolarla fiyatlandığı için doların kendi değeri fiyata doğrudan yazılır.",
+        "Fiziki denge: stok, üretim kesintisi ve sanayi talebi kısa vadeli fiyatın ana sürücüsüdür.",
+        "Resmi rezerv talebi: merkez bankası alımları uzun vadeli talep tabanını değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-16-71b1ce54.jpg",
-      "foto_atif": "HdeK · CC BY-SA 3.0"
+      "foto": "/statik/foto/altin-ve-emtia-9-247b97b4.jpg",
+      "foto_atif": "TheBest123XD · CC BY-SA 4.0"
     },
     {
       "baslik": "Altın, dolar, euro ve borsa yükseldi: Hangisi ne kadar kazandırdı?",
@@ -1836,6 +1878,32 @@
       "foto_atif": "Bernard Gagnon · CC0"
     },
     {
+      "baslik": "Brent petrolde 2027 tahminleri",
+      "baslik_kaynak": "Brent petrolde 2027 tahminleri",
+      "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Enerji",
+      "tarih": "2026-12-25",
+      "tarih_gorunur": "25 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-12-87d7f650.jpg",
+      "foto_atif": "AliAbuRas · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Çin Merkez Bankası tahvil piyasasını yakından izleyecek",
       "baslik_kaynak": "Çin Merkez Bankası tahvil piyasasını yakından izleyecek",
       "ozet": "Çin Merkez Bankası, tahvil piyasasındaki büyük yatırımcıların irrasyonel işlemlerini yakından izleyecek.",
@@ -1881,32 +1949,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
-    },
-    {
-      "baslik": "Güney Kore'deki siber saldırıda 860 bin kişinin verisi sızdırılmış olabilir",
-      "baslik_kaynak": "Güney Kore'deki siber saldırıda 860 bin kişinin verisi sızdırılmış olabilir",
-      "ozet": "Güney Kore'nin gümrük beyannamesi sistemine yönelik siber saldırı sonucu yaklaşık 860 bin kişinin kişisel verilerinin çalınmış olabileceği belirtildi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.bloomberght.com/guney-kore-deki-siber-saldirida-860-bin-kisinin-verisi-sizdirilmis-olabilir-3798886",
-      "kurum": "BloombergHT",
-      "kurum_tam": "Bloomberg HT",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-25",
-      "tarih_gorunur": "25 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "KAP'a bildirildi: GEN İlaç'ta kalan iki temettü taksitinin tarihleri belli oldu",
@@ -1986,32 +2028,6 @@
       "adres": "https://www.ekonomist.com.tr/teknoloji/ajanlik-yapiyor-acik-ariyor-sinirlari-zorluyor-2026-ya-damga-vuran-yapay-zeka-savaslarinda-neler-yasandi--82335",
       "kurum": "Ekonomist",
       "kurum_tam": "Ekonomist",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-25",
-      "tarih_gorunur": "25 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
-    },
-    {
-      "baslik": "Güney Kore gümrüğü: Yapay zeka destekli siber saldırı kişisel verileri sızdırdı",
-      "baslik_kaynak": "Güney Kore gümrüğü: Yapay zeka destekli siber saldırı kişisel verileri sızdırdı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/economy-news/guney-kore-gumrugu-yapay-zeka-destekli-siber-saldr-kisisel-verileri-szdrd-4204743",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
       "konu": "Jeopolitik",
       "tarih": "2026-12-25",
       "tarih_gorunur": "25 Aralık 2026",
@@ -2272,27 +2288,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
       "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "ICE Brent ham petrol vadeli işlemleri varil başına 90,80 $'dan kapandı; bu da 15 sent, yani %0,17'lik bir artış anlamına geliyor",
-      "baslik_kaynak": "ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9907655/ICE-Brent-crude-futures-settle-at-9080bbl-up-15-cents-017.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enerji",
-      "tarih": "2026-12-24",
-      "tarih_gorunur": "24 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-18-2333f432.jpg",
-      "foto_atif": "Sgroey · CC BY-SA 4.0"
     },
     {
       "baslik": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
