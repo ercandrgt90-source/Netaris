@@ -1,7 +1,7 @@
 ---
 slug: lxgyo-2026-3-ceyrek
 baslik: LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %18,8 azalarak 0,08 milyar TL'ye geriledi; aynı dönemde brüt kâr -0,01 milyar TL'ye düşerken brüt kâr marjı %17,1 negatif oldu, bu da gelirdeki düşüşün kârlılık üzerindeki olumsuz etkisini gösteriyor.…
+ozet: Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı.…
 sirket: LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: LXGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %18,8 azalarak 0,08 milyar TL'ye geriledi; aynı dönemde brüt kâr -0,01 milyar TL'ye düşerken brüt kâr marjı %17,1 negatif oldu, bu da gelirdeki düşüşün kârlılık üzerindeki olumsuz etkisini gösteriyor. Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı. Cari oran 1,21 (sektör medyanı 3,00) ve net borç/özkaynak -0,11 (sektör medyanı %0,4) şirketin likidite ve borç yapısının sektöre göre daha düşük olduğunu yansıtır.
+Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı. Cari oran 1,21 (sektör medyanı 3,00) ve net borç/özkaynak -0,11 (sektör medyanı %0,4) şirketin likidite ve borç yapısının sektöre göre daha düşük olduğunu yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -52,10 +52,10 @@ Hasılat %18,8 azalarak 0,08 milyar TL'ye geriledi; aynı dönemde brüt kâr 
 
 | Kalem (milyar TL) | 2026 3. çeyrek | 2026 2. çeyrek | 2026 1. çeyrek | 2025 3. çeyrek |
 | --- | ---: | ---: | ---: | ---: |
-| Hasılat | 0,08 | 0,02 | 0,02 | 0,09 |
+| Hasılat | 0,08 | 0,03 | 0,02 | 0,09 |
 | Brüt kâr | -0,01 | 0,01 | 0,00 | 0,01 |
-| Faaliyet kârı | -0,09 | 0,01 | -0,06 | -0,01 |
-| FAVÖK | -0,08 | 0,02 | -0,05 | -0,01 |
+| Faaliyet kârı | -0,09 | 0,00 | -0,06 | -0,01 |
+| FAVÖK | -0,08 | 0,01 | -0,05 | -0,01 |
 | Net kâr | -0,09 | 0,02 | -0,08 | -0,03 |
 | Özkaynak | 2,86 | 2,88 | 2,74 | — |
 | Aktif toplamı | 11,26 | 9,45 | 7,90 | — |

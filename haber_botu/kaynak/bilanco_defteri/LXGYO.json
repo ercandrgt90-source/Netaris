@@ -1,6 +1,6 @@
 {
  "kod": "LXGYO",
- "cekildi": "2026-12-25T21:33:08Z",
+ "cekildi": "2026-12-26T01:26:08Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -38,10 +38,10 @@
    ]
   },
   "gelir_g1": {
-   "Revenue": 24890000.0,
-   "Gross Profit": 7790000.0,
-   "Operating Income": 5740000.0,
-   "Net Income": 19020000.0,
+   "Revenue": 27470000.0,
+   "Gross Profit": 8359999.999999999,
+   "Operating Income": 2940000.0,
+   "Net Income": 15830000.0,
    "Net Cash (Debt)": 572780000.0,
    "Operating Cash Flow": -120060000.0,
    "Capital Expenditures": -41830000.0
