@@ -1,7 +1,7 @@
 ---
 slug: despc-2026-3-ceyrek
 baslik: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %83,1 düşmesi, brüt kârın da %77,3 azalmasına yol açmış; bu büyük düşüşe rağmen brüt kâr marjı %9,6'ya yükselerek sektör medyanının (%20,6) altında kalmakla birlikte önceki döneme göre iyileşmiştir.…
+ozet: Hasılatın %83,1 düşmesi brüt kâr, faaliyet kârı ve FAVÖK'te büyük gerilemelere yol açtı; aynı zamanda aktif toplamı da %58,6 azaldı. Brüt kâr marjı %7,1'den %9,6'ya, net kâr marjı %0,1'den %0,6'ya ve özkaynak kârlılığı %0,9'dan %1,3'e yükselerek, gelirdeki çöküşe rağmen maliyet ve giderlerdeki…
 sirket: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.
 kod: DESPC
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %83,1 düşmesi, brüt kârın da %77,3 azalmasına yol açmış; bu büyük düşüşe rağmen brüt kâr marjı %9,6'ya yükselerek sektör medyanının (%20,6) altında kalmakla birlikte önceki döneme göre iyileşmiştir. Faaliyet kârı ve FAVÖK de sırasıyla %89,0 ve %88,3 azalmış, ancak net kâr marjı %0,6'ya çıkarak sektör medyanının (%0,5) üzerinde ve önceki %0,1'den artmıştır; bu, sabit maliyetlerin daha fazla oranlandığını gösterir.
+Hasılatın %83,1 düşmesi brüt kâr, faaliyet kârı ve FAVÖK'te büyük gerilemelere yol açtı; aynı zamanda aktif toplamı da %58,6 azaldı. Brüt kâr marjı %7,1'den %9,6'ya, net kâr marjı %0,1'den %0,6'ya ve özkaynak kârlılığı %0,9'dan %1,3'e yükselerek, gelirdeki çöküşe rağmen maliyet ve giderlerdeki iyileşmenin etkisi görüldü. Özkaynak tutarı sabit kalırken cari oran 1,09'dan 1,27'ye ve net borç/özkaynak -1,68'den -0,01'e değişerek likidite ve net borç/özkaynak profilinde pozitif bir hareket gerçekleşti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

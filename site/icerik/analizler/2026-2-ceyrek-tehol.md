@@ -1,13 +1,13 @@
 ---
 slug: tehol-2026-2-ceyrek
 baslik: TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış.…
+ozet: Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş, bu büyüme net borcun -4,66 milyar TL'ye (daha negatif) genişlemesiyle birlikte şirketin likiditesini artırarak cari oranı 1,23'ten (sektör medyanı aynı) düşürmüş; net borç/özkaynak oranı -0,39'a…
 sirket: TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.
 kod: TEHOL
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-12-20
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı ve FAVÖK önceki dönemde negatifken bu çeyrekte sırasıyla 0,45 milyar TL ve 0,70 milyar TL pozitif seviyelere yükselmiş; aynı dönemde net kâr 0,38 milyar TL'ye gerilemiş ve reel %66,9 azalmış. Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş; bu büyüme net borcun -4,66 milyar TL'ye (daha fazla negatif) ve faaliyet nakit akışının 1,39 milyar TL'ye (önceki -0,22 milyar TL) geçmesiyle paralel seyretmiş. Brüt kâr marjı %13,8 (sektör medyanı %13,8) ve cari oran 1,23 (sektör medyanı 1,23) aynı seviyede kalırken, net kâr marjı %9,8 (sektör medyanı -%434,2) ve özkaynak kârlılığı %3,3 (sektör medyanı -%3,2) önceki döneme göre düşmüş; net borç/özkaynak oranı -0,39 (sektör medyanı 0,02) ise önceki -0,23'ten daha negatif bir değere kaymış.
+Özkaynak 11,81 milyar TL'ye (%203,5 artış) ve aktif toplamı 25,92 milyar TL'ye (%367,1 artış) yükselmiş, bu büyüme net borcun -4,66 milyar TL'ye (daha negatif) genişlemesiyle birlikte şirketin likiditesini artırarak cari oranı 1,23'ten (sektör medyanı aynı) düşürmüş; net borç/özkaynak oranı -0,39'a (sektör medyanı 0,02) yükselmiş, yani özkaynak artışı borç yapısını iyileştirmiş. Faaliyet nakit akışı 1,39 milyar TL'ye (önceki -0,22 milyar TL) çıkması, artan kâr ve özkaynakların nakit üretimini desteklediğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

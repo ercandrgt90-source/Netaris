@@ -1,7 +1,7 @@
 ---
 slug: dmrgd-2026-3-ceyrek
 baslik: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %10,6 artarken brüt kâr %5,6 azaldı ve brüt kâr marjı %67,9'dan %58,0'a geriledi; bu durum, satışların büyümesinin maliyet artışına hâkim kalmadığını gösteriyor.…
+ozet: Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesiyle tutarlı; aynı şekilde faaliyet kârı %39,0 azaldığı için net kâr %41,5 düşmüş ve net kâr marjı %9,7'den %5,1'e gerilemiştir.…
 sirket: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.
 kod: DMRGD
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %10,6 artarken brüt kâr %5,6 azaldı ve brüt kâr marjı %67,9'dan %58,0'a geriledi; bu durum, satışların büyümesinin maliyet artışına hâkim kalmadığını gösteriyor. Faaliyet kârı %39,0 düşmüş, net kâr %41,5 azalmış ve net kâr marjı %9,7'den %5,1'e gerilemiş; kâr kalemlerinin düşüşü, faaliyet kârının azalmasıyla birlikte net kârda da belirgin bir azalmaya yol açmış. Özkaynak %31,2 artarak 2,25 milyar TL'ye yükselmiş, aktif toplamı %34,8 artmış ve cari oran 2,25'ten 2,04'e düşmüş; özkaynak ve varlık büyümesi, likidite göstergesi olan cari oranın hafif gerilemesine rağmen şirketin bilançosunu güçlendirmiş.
+Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesiyle tutarlı; aynı şekilde faaliyet kârı %39,0 azaldığı için net kâr %41,5 düşmüş ve net kâr marjı %9,7'den %5,1'e gerilemiştir. Özkaynak %31,2 artarak özkaynak kârlılığı %2,1'den %0,9'a düşmüş, bu da özkaynak büyümesinin kâr artışından daha hızlı gerçekleştiğini gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

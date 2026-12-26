@@ -1,7 +1,7 @@
 ---
 slug: paseu-2026-3-ceyrek
 baslik: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %19,4 artarak 0,82 milyar TL'ye yükselmiş, brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %6,6, %18,7 ve %18,5 artış göstermiş; bu artışların ardından brüt kâr marjı %28,0'dan %25,0'a gerilemiş ve net kâr %47,7 düşerek 0,02 milyar TL'ye inmiş, net kâr marjı da %5,9'dan %2,6'ya düşmüş.…
+ozet: Hasılatın %19,4 artması, aktif toplamının %94,5 yükselmesi ve özkaynakların %84,2 artmasıyla birlikte şirketin büyüklüğü genişledi; aynı zamanda net borç %451,5 artarak net borç/özkaynak oranını 0,14'ten 0,42'ye yükseltti ve cari oranı 2,06'dan 1,95'e düşürdü.…
 sirket: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.
 kod: PASEU
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %19,4 artarak 0,82 milyar TL'ye yükselmiş, brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %6,6, %18,7 ve %18,5 artış göstermiş; bu artışların ardından brüt kâr marjı %28,0'dan %25,0'a gerilemiş ve net kâr %47,7 düşerek 0,02 milyar TL'ye inmiş, net kâr marjı da %5,9'dan %2,6'ya düşmüş. Özkaynak %84,2 artarak 4,42 milyar TL'ye ulaşmış, aktif toplamı %94,5 artmış; aynı dönemde net borç %451,5 artarak 1,86 milyar TL olmuş ve net borç/özkaynak oranı 0,14'ten 0,42'ye yükselmiş. Brüt kâr marjı sektör medyanı %22,4'ün üzerindeyken net kâr marjı %-0,4'ün üzerinde, özkaynak kârlılığı %0,5 ile medyan %-0,1'in üstünde, cari oran 1,95 (medyan 1,37) ve net borç/özkaynak 0,42 (medyan 0,20) da sektör ortalamalarının üzerindedir.
+Hasılatın %19,4 artması, aktif toplamının %94,5 yükselmesi ve özkaynakların %84,2 artmasıyla birlikte şirketin büyüklüğü genişledi; aynı zamanda net borç %451,5 artarak net borç/özkaynak oranını 0,14'ten 0,42'ye yükseltti ve cari oranı 2,06'dan 1,95'e düşürdü. Brüt kâr marjı %28,0'dan %25,0'e gerilerken net kâr marjı %5,9'dan %2,6'ya düşmüş, bu da faaliyet kârı ve FAVÖK'teki artışa rağmen net kârın %47,7 azalarak 0,02 milyar TL'ye gerilemesinin temel nedeni oldu. Özkaynak kârlılığı %1,7'den %0,5'e gerileyerek sektör medyanı –%0,1'in üzerinde kalmasına rağmen kârlılık baskısının arttığını gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

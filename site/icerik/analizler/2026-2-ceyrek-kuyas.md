@@ -1,13 +1,13 @@
 ---
 slug: kuyas-2026-2-ceyrek
 baslik: KUYAŞ YATIRIM A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %32,3 düşmesiyle birlikte brüt kâr marjı –%18,7'ye yükselmiş; bu, önceki dönemdeki –%76,0 seviyesinden iyileşme, ancak hâlen sektör medyanı %13,8'nin altında.…
+ozet: Hasılatın %32,3 düşmesi, faaliyet ve FAVÖK kayıplarının –0,04 milyar TL'ye (önceki –0,06 milyar TL) iyileşmesiyle birlikte, net kârın –1,27 milyar TL'ye (önceki +0,06 milyar TL) gerilemesine paralel bir seyir izledi; özkaynakların %19,6 azalması (2,07 milyar TL) ise net borcun %68,6 düşerek 0,05…
 sirket: KUYAŞ YATIRIM A.Ş.
 kod: KUYAS
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-12-21
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,3 düşmesiyle birlikte brüt kâr marjı –%18,7'ye yükselmiş; bu, önceki dönemdeki –%76,0 seviyesinden iyileşme, ancak hâlen sektör medyanı %13,8'nin altında. Faaliyet ve FAVÖK kârları negatif kalırken net kâr –1,27 milyar TL'ye gerilemiş; aynı zamanda özkaynak %19,6 azalarak 2,07 milyar TL'ye düşmüş, bu da özkaynak kârlılığının –%61,4'e (sektör medyanı –%3,2) gerilemesine yol açmış. Aktif toplamı %0,9 artarak 4,47 milyar TL'ye ulaşmış, net borç %68,6 azalarak 0,05 milyar TL olmuş; bu durum cari oranı 1,39'a (sektör medyanı 1,23) yükseltirken net borç/özkaynak oranı 0,02'ye (sektör medyanı 0,02) gerilemiştir.
+Hasılatın %32,3 düşmesi, faaliyet ve FAVÖK kayıplarının –0,04 milyar TL'ye (önceki –0,06 milyar TL) iyileşmesiyle birlikte, net kârın –1,27 milyar TL'ye (önceki +0,06 milyar TL) gerilemesine paralel bir seyir izledi; özkaynakların %19,6 azalması (2,07 milyar TL) ise net borcun %68,6 düşerek 0,05 milyar TL'ye inmesiyle net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,02) gerilemesinde yansıyor. Brüt kâr marjı –%18,7'ye (önceki –%76,0) yükselirken net kâr marjı –%4439,4 (önceki %153,5) ve özkaynak kârlılığı –%61,4 (önceki %2,5) dramatik bir düşüş gösterdi; bu, cari oranın 1,39'dan (önceki 2,20) sektör medyanı 1,23'e yakın seviyeye gerilemesiyle likidite baskısının hafiflediğini, ancak kârlılıkta ciddi bir gerilemenin sürdüğünü ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

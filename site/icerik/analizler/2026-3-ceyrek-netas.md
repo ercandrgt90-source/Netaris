@@ -1,7 +1,7 @@
 ---
 slug: netas-2026-3-ceyrek
 baslik: NETAŞ TELEKOMÜNİKASYON A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %69,3 artması, brüt kârın %106,6 yükselmesine ve FAVÖK'ün %729,1 artmasına zemin hazırladı; bu artışlar, brüt kâr marjının %6,4'ten %7,8'e çıkmasıyla birlikte gerçekleşti ancak sektör medyanı %20,6'nın çok altında kaldı.…
+ozet: Hasılatın %69,3 artması, brüt kârın %106,6 yükselmesi ve FAVÖK'ün %729,1 artmasıyla birlikte faaliyet kârı negatiften pozitif 0,15 milyar TL'ye dönüştü; bu artışların temelinde satış hacmindeki büyük sıçrama ve brüt kâr marjının %6,4'ten %7,8'e yükselmesi yatıyor.…
 sirket: NETAŞ TELEKOMÜNİKASYON A.Ş.
 kod: NETAS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %69,3 artması, brüt kârın %106,6 yükselmesine ve FAVÖK'ün %729,1 artmasına zemin hazırladı; bu artışlar, brüt kâr marjının %6,4'ten %7,8'e çıkmasıyla birlikte gerçekleşti ancak sektör medyanı %20,6'nın çok altında kaldı. Faaliyet kârının negatiften pozitif (+%?) bir değere dönmesi, net kâr marjının -%5,4'ten %0,2'ye yükselmesiyle paralel seyredirken, özkaynak negatiften -0,12 milyar TL'ye (önceki -0,21 milyar TL) daralması, net borcun %22,6 artarak 3,20 milyar TL'ye yükselmesiyle birlikte likidite baskısını artırdı. Cari oran 0,76'dan 0,82'ye yükselmiş olsa da sektör medyanı 1,29'un altında kalması, artan aktif toplamı (13,21 milyar TL) ve yükselen net borç arasında bir denge sorunu olduğunu gösteriyor.
+Hasılatın %69,3 artması, brüt kârın %106,6 yükselmesi ve FAVÖK'ün %729,1 artmasıyla birlikte faaliyet kârı negatiften pozitif 0,15 milyar TL'ye dönüştü; bu artışların temelinde satış hacmindeki büyük sıçrama ve brüt kâr marjının %6,4'ten %7,8'e yükselmesi yatıyor. Özkaynakların -0,21 milyar TL'den -0,12 milyar TL'ye iyileşmesi, aktif toplamının %65,8 artması ve net borcun %22,6 artması neticesinde cari oran 0,76'dan 0,82'ye yükselmiş, ancak hâlâ sektör medyanı 1,29'un altında kalmıştır. Faaliyet nakit akışının -0,05 milyar TL'den -0,46 milyar TL'ye düşmesi, artan kâr kalemlerine rağmen likidite çıkışının büyüdüğünü gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

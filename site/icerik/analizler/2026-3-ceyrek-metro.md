@@ -1,7 +1,7 @@
 ---
 slug: metro-2026-3-ceyrek
 baslik: METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Brüt kâr marjı %91,1, ki bu sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12583,9 ve özkaynak kârlılığı %35,3 de sektör medyanlarından (%7,1 ve %0,1) çok daha yüksektir.…
+ozet: Brüt kâr marjı %91,1 seviyesinde olup sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12.583,9 ve özkaynak kârlılığı %35,3 de medyanların çok üzerindedir, bu da net kârın (2,89 milyar TL) faaliyet kârı ve FAVÖK'ün (-0,86 milyar TL) negatif olmasına rağmen yüksek kalmasını…
 sirket: METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.
 kod: METRO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr marjı %91,1, ki bu sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12583,9 ve özkaynak kârlılığı %35,3 de sektör medyanlarından (%7,1 ve %0,1) çok daha yüksektir. Ancak faaliyet kârı –0,86 milyar TL ve FAVÖK –0,86 milyar TL negatif olduğu için yüksek brüt kâr marjı, faaliyet giderlerinin kârı erittiği bir yapı ile birlikte görülmektedir. Cari oran 0,47 (sektör medyanı 2,56) düşük seviyededir, net borç / özkaynak ise 0,00 (sektör medyanı –0,01) ile neredeyse sıfırdır.
+Brüt kâr marjı %91,1 seviyesinde olup sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12.583,9 ve özkaynak kârlılığı %35,3 de medyanların çok üzerindedir, bu da net kârın (2,89 milyar TL) faaliyet kârı ve FAVÖK'ün (-0,86 milyar TL) negatif olmasına rağmen yüksek kalmasını açıklar. Cari oran 0,47 olarak sektör medyanı 2,56'dan çok daha düşük seyretmektedir, bu da kısa vadeli likidite durumunun zayıf olduğunu gösterirken net borç / özkaynak 0,00 sektörel –0,01 ortalamasına yakın bir seviyededir. Faaliyet nakit akışı 0,30 milyar TL iken yatırım harcaması 0,00 milyar TL olduğundan, nakit akışı negatif işletme sonuçlarını dengelemekte kullanılmaktadır.
 
 ## 2026 3. çeyrek dönemi ölçümleri
 

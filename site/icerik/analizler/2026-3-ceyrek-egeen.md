@@ -1,7 +1,7 @@
 ---
 slug: egeen-2026-3-ceyrek
 baslik: EGE ENDÜSTRİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle birlikte kâr kalemlerinin güçlü bir artışını yansıtıyor; bu yükseliş brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) çıkmasıyla da destekleniyor.…
+ozet: Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek kârlılık kalemlerinin güçlü bir artışına işaret eder; bu artış brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) yükselmesiyle de desteklenir.…
 sirket: EGE ENDÜSTRİ VE TİCARET A.Ş.
 kod: EGEEN
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle birlikte kâr kalemlerinin güçlü bir artışını yansıtıyor; bu yükseliş brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) çıkmasıyla da destekleniyor. Faaliyet nakit akışı ise %81,8 azalarak 0,04 milyar TL'ye gerilerken, yatırım harcaması %70,8 düşerek 0,08 milyar TL oldu; bu durum kâr artışının nakit akışı ve yatırım harcamalarındaki gerilemeden bağımsız gerçekleştiğini gösteriyor. Özkaynak %30,9 artarak 10,04 milyar TL'ye yükselmiş, net borç -0,05 milyar TL olarak hafifçe iyileşmiş ve cari oran 3,33 (sektör medyanı 1,32) seviyesinde kalırken net borç/özkaynak 0,00 (sektör medyanı 0,19) düzeyine gelmiştir.
+Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek kârlılık kalemlerinin güçlü bir artışına işaret eder; bu artış brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) yükselmesiyle de desteklenir. Özkaynak %30,9 artarak 10,04 milyar TL'ye ulaşırken net borç –0,05 milyar TL olarak hafifçe iyileşmiş, bu da net borç/özkaynak oranının 0,00'a (önceki –0,01) yükselmesiyle likidite pozisyonunun güçlendiğini gösterir. Ancak faaliyet nakit akışı %81,8 düşerek 0,04 milyar TL'ye gerilemiş, bu da artan kâr kalemlerinin nakit dönüşümünün zayıfladığını ortaya koyar.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

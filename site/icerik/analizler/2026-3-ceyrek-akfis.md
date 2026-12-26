@@ -1,7 +1,7 @@
 ---
 slug: akfis-2026-3-ceyrek
 baslik: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat 3,64 milyar TL'ye yükselirken brüt kâr 0,52 milyar TL'ye artmış, bu da brüt kâr marjının %11,4'ten %14,3'e çıkmasına yol açtı; ancak faaliyet kârı 3,45 milyar TL'ye gerileyerek %25,3 düşmüş ve FAVÖK de 3,47 milyar TL'den 4,64 milyar TL'ye düşerek aynı oranda azalmıştır.…
+ozet: Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor.…
 sirket: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.
 kod: AKFIS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 3,64 milyar TL'ye yükselirken brüt kâr 0,52 milyar TL'ye artmış, bu da brüt kâr marjının %11,4'ten %14,3'e çıkmasına yol açtı; ancak faaliyet kârı 3,45 milyar TL'ye gerileyerek %25,3 düşmüş ve FAVÖK de 3,47 milyar TL'den 4,64 milyar TL'ye düşerek aynı oranda azalmıştır. Özkaynak 40,16 milyar TL'ye (%37,5 artış) yükselmiş, net borç ise 20,12 milyar TL (%0,8 azalış) kalmış, bu durum net borç/özkaynak oranının 0,69'dan 0,50'ye düşmesine neden olmuştur. Cari oran 1,47'den 1,53'e yükselmiş, net kâr marjı %0,3'ten %4,9'a artmış ve özkaynak kârlılığı %0,0'dan %0,4'e yükselmiştir.
+Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor. Özkaynak %37,5 artışla 40,16 milyar TL'ye, aktif toplamı %23,8 artışla 68,57 milyar TL'ye yükselmiş, bu da özkaynak kârlılığının %0,4 seviyesinde sabit kalmasına ve cari oranın 1,53 (sektör medyanı 3,00) ile düşük kalmasına yol açmış.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

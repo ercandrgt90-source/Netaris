@@ -1,7 +1,7 @@
 ---
 slug: dgate-2026-3-ceyrek
 baslik: DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %11,9 azaldı ve bu düşüş brüt kârın da %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5 sektörel medyanla eşleşti.…
+ozet: Hasılat %11,9 azaldı ve bu düşüş brüt kârın %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5, sektör medyanı %0,5 ile eşleşti.…
 sirket: DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.
 kod: DGATE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %11,9 azaldı ve bu düşüş brüt kârın da %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5 sektörel medyanla eşleşti. Özkaynak  %48,8 artarak 0,71 milyar TL'ye yükseldi; bu artış özkaynak kârlılığını %3,7'ye (sektör medyanı %1,6) ve net borç/özkaynak oranını 0,03'e (sektör medyanı 0,04) çekti. Cari oran 1,06'da sabit kalarak sektör medyanı 1,29'nın altında seyretti.
+Hasılat %11,9 azaldı ve bu düşüş brüt kârın %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5, sektör medyanı %0,5 ile eşleşti. Özkaynak %48,8 artarak 0,71 milyar TL'ye yükseldi, bu da özkaynak kârlılığını %3,7'ye (sektör medyanı %1,6) ve net borç/özkaynak oranını 0,03'e (sektör medyanı 0,04) yükseltti; cari oran 1,06 sabit kalarak sektör medyanı 1,29'nın altında seyretti. Net borç 0,02 milyar TL'ye (önceki dönem –0,79 milyar TL) daralması, faaliyet nakit akışının –0,09 milyar TL'ye (önceki dönem 1,06 milyar TL) kaymasıyla birlikte likidite baskısını artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

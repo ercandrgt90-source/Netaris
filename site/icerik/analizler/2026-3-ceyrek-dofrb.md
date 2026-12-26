@@ -1,7 +1,7 @@
 ---
 slug: dofrb-2026-3-ceyrek
 baslik: DOF ROBOTİK SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş; bu durum brüt kâr marjının %70,1 (sektör medyanı %16,9) seviyesine çıkmasıyla birlikte net kâr marjının %5,7 (sektör medyanı -%2,1) seviyesinde düşmesinden kaynaklanıyor.…
+ozet: Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş, bu durum brüt kâr marjının %70,1'e (sektör medyanı %16,9) çıkmasıyla birlikte net kâr marjının %5,7'ye (sektör medyanı -%2,1) düşmesinin bir yansımasıdır; brüt kâr artışı FAVÖK'ün 0,05 milyar TL'ye (%77,2) yükselmesine…
 sirket: DOF ROBOTİK SANAYİ A.Ş.
 kod: DOFRB
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş; bu durum brüt kâr marjının %70,1 (sektör medyanı %16,9) seviyesine çıkmasıyla birlikte net kâr marjının %5,7 (sektör medyanı -%2,1) seviyesinde düşmesinden kaynaklanıyor. Faaliyet kârı hafifçe azalsa da FAVÖK 0,05 milyar TL'ye (%77,2 artış) yükselmiş; aynı dönemde özkaynak 2,46 milyar TL (%36,7 artış) ve aktif toplamı 4,08 milyar TL (%35,7 artış) artarken net borç 0,47 milyar TL'ye (önceki dönem -0,10 milyar TL) geçerek net borç/özkaynak oranı 0,19 (sektör medyanı 0,19) seviyesine ulaşmış. Cari oran 2,16 (sektör medyanı 1,32) olarak yüksek kalırken, önceki 3,71 seviyesinden düşmüş; bu, likiditeyi korurken aynı zamanda özkaynak artışıyla finansal kaldıraçta bir dengeye işaret ediyor.
+Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş, bu durum brüt kâr marjının %70,1'e (sektör medyanı %16,9) çıkmasıyla birlikte net kâr marjının %5,7'ye (sektör medyanı -%2,1) düşmesinin bir yansımasıdır; brüt kâr artışı FAVÖK'ün 0,05 milyar TL'ye (%77,2) yükselmesine katkı sağlarken faaliyet kârı 0,03 milyar TL'de (%-1,1) sabit kalmıştır. Özkaynak 2,46 milyar TL'ye (%36,7) artmış, aktif toplamı 4,08 milyar TL'ye (%35,7) yükselmiş, bu da cari oranın 2,16'dan (sektör medyanı 1,32) düşmesine ve net borç/özkaynak oranının 0,19'a (sektör medyanı 0,19) yükselmesine yol açmıştır. Net borçun -0,10 milyar TL'den 0,47 milyar TL'ye geçmesi, net borç/özkaynak oranının negatiften pozitif değere dönmesiyle birlikte likidite yapısının değiştiğini göstermektedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

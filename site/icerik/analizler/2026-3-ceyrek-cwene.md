@@ -1,7 +1,7 @@
 ---
 slug: cwene-2026-3-ceyrek
 baslik: CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %39,2'den %32,3'e gerilemesiyle birlikte kâr kalemlerinin oranının da daralmasına yansımış ve net kâr %98,7 azalarak %0,3'e düşmüş.…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %39,2'den %32,3'e gerilemesiyle birlikte kâr kalemlerinin oran olarak da daraldığını gösteriyor.…
 sirket: CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.
 kod: CWENE
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %39,2'den %32,3'e gerilemesiyle birlikte kâr kalemlerinin oranının da daralmasına yansımış ve net kâr %98,7 azalarak %0,3'e düşmüş. Faaliyet nakit akışı negatif (-3,08 milyar TL) ve yatırım harcaması %94,1 azalarak 0,26 milyar TL'ye gerilemiş, bu da likidite ve sermaye harcamasındaki sıkılaşmanın kâr ve borç yapılarına etkisini göstermektedir.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azaldı; bu düşüş brüt kâr marjının %39,2'den %32,3'e gerilemesiyle birlikte kâr kalemlerinin oran olarak da daraldığını gösteriyor. Net kâr marjı ise %23,3'ten %0,3'e düşerken özkaynak kârlılığı %10,1'den %0,1'e geriledi; aynı zamanda özkaynak 12,85 milyar TL'den 23,52 milyar TL'ye %83,1 artarken aktif toplamı da %75,6 yükselerek bilanço büyüklüğünün artışı net kârdaki çöküşle ters bir seyir izledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

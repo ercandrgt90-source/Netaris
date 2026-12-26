@@ -1,7 +1,7 @@
 ---
 slug: smrtg-2026-3-ceyrek
 baslik: SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat 4,35 milyar TL'ye yükselirken brüt kâr 1,07 milyar TL'ye, faaliyet kârı 0,78 milyar TL'ye ve FAVÖK 1,05 milyar TL'ye artmış; bu artışların ortak noktası brüt kâr marjının %24,7'ye (sektör medyanı %20,6) ve net kâr marjının %0,8'e (sektör medyanı %0,5) yükselmesidir.…
+ozet: Hasılatın %17,7 artması brüt kârın %42,4 yükselmesine, ardından faaliyet kârının %78,9 ve FAVÖK'ün %57,9 artmasına zemin hazırlamış; bu artışlar net kârın negatiften %0,8'e (net kâr marjı %0,8) dönüşmesini ve özkaynak kârlılığının %0,5'e (sektör medyanı %1,6) yükselmesini desteklemiş.…
 sirket: SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş.
 kod: SMRTG
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat 4,35 milyar TL'ye yükselirken brüt kâr 1,07 milyar TL'ye, faaliyet kârı 0,78 milyar TL'ye ve FAVÖK 1,05 milyar TL'ye artmış; bu artışların ortak noktası brüt kâr marjının %24,7'ye (sektör medyanı %20,6) ve net kâr marjının %0,8'e (sektör medyanı %0,5) yükselmesidir. Cari oran 0,99 (sektör medyanı 1,29) artmış, faaliyet nakit akışı ise -0,94 milyar TL'ye (önceki dönem +0,63 milyar TL) düşmüş.
+Hasılatın %17,7 artması brüt kârın %42,4 yükselmesine, ardından faaliyet kârının %78,9 ve FAVÖK'ün %57,9 artmasına zemin hazırlamış; bu artışlar net kârın negatiften %0,8'e (net kâr marjı %0,8) dönüşmesini ve özkaynak kârlılığının %0,5'e (sektör medyanı %1,6) yükselmesini desteklemiş. Faaliyet nakit akışı negatif (-0,94 milyar TL) ve yatırım harcaması %50,2 azalarak 0,14 milyar TL'ye düşmüş, bu da artan kârlılık ve özkaynak büyümesine rağmen likidite çıkışının sürdüğünü gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

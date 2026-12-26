@@ -1,7 +1,7 @@
 ---
 slug: bulgs-2026-3-ceyrek
 baslik: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %83,4 azaldı ve brüt kâr %76,6 düştü; brüt kâr marjı ise %37,9'dan %53,3'e yükselerek sektör medyanının %41,5 üzerinde yer aldı. Faaliyet kârı %80,4 ve FAVÖK %80,0 azalsa da net kâr %2156,8 negatif bir marj (%64,9'dan) gösterdi; özkaynak %41,0 azaldı ve özkaynak kârlılığı %111,6 negatif…
+ozet: Hasılat %83,4 azalarak 0,20 milyar TL'ye düştü; bu düşüş brüt kâr, faaliyet kârı ve FAVÖK gibi kâr kalemlerinin de %76,6-%80,0 arasında gerilemesine yol açtı, ancak brüt kâr marjı %37,9'dan %53,3'e yükselerek sektör medyanı %41,5'in üzerinde kaldı.…
 sirket: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: BULGS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %83,4 azaldı ve brüt kâr %76,6 düştü; brüt kâr marjı ise %37,9'dan %53,3'e yükselerek sektör medyanının %41,5 üzerinde yer aldı. Faaliyet kârı %80,4 ve FAVÖK %80,0 azalsa da net kâr %2156,8 negatif bir marj (%64,9'dan) gösterdi; özkaynak %41,0 azaldı ve özkaynak kârlılığı %111,6 negatif oldu. Cari oran 144,83'ten 99,54'e geriledi, net borç/özkaynak -0,13 seviyesine yükselerek sektör medyanı -0,01'in biraz altında kaldı.
+Hasılat %83,4 azalarak 0,20 milyar TL'ye düştü; bu düşüş brüt kâr, faaliyet kârı ve FAVÖK gibi kâr kalemlerinin de %76,6-%80,0 arasında gerilemesine yol açtı, ancak brüt kâr marjı %37,9'dan %53,3'e yükselerek sektör medyanı %41,5'in üzerinde kaldı. Net kâr, önceki dönemde 0,78 milyar TL pozitifken bu çeyrekte –4,29 milyar TL'ye gerileyerek net kâr marjı –%2156,8 ve özkaynak kârlılığı –%111,6 ile negatif seviyelere indi; bu durum kâr kaybının özkaynak üzerindeki etkisini gösteriyor. Cari oran 144,83'ten 99,54'e düşerken net borç/özkaynak –0,17'den –0,13'e yükselmiş, yani likidite oranı azaldı fakat net borç/özkaynak oranı sektör medyanı –0,01'e daha yakın bir seviyeye geldi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

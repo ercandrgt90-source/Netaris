@@ -1,7 +1,7 @@
 ---
 slug: escom-2026-3-ceyrek
 baslik: ESCORT TEKNOLOJİ YATIRIM A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Özkaynak 4,59 milyar TL'ye yükselirken aktif toplamı 4,67 milyar TL'ye artmış; bu iki kalemin aynı dönemde %120,0 ve %116,9 reel değişim göstermesi, şirketin sermaye ve varlık bazında büyüdüğünü gösteriyor.…
+ozet: Özkaynak 4,59 milyar TL'ye yükselirken (önceki dönem 2,09 milyar TL, %120,0 artış) aktif toplamı da 4,67 milyar TL'ye (önceki dönem 2,15 milyar TL, %116,9 artış) genişledi; bu büyüme özkaynak kârlılığının %2,0'ye (önceki dönem -%0,0) ve net kâr marjının %33,2'ye (önceki dönem -%16,4) yükselmesinde…
 sirket: ESCORT TEKNOLOJİ YATIRIM A.Ş.
 kod: ESCOM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak 4,59 milyar TL'ye yükselirken aktif toplamı 4,67 milyar TL'ye artmış; bu iki kalemin aynı dönemde %120,0 ve %116,9 reel değişim göstermesi, şirketin sermaye ve varlık bazında büyüdüğünü gösteriyor. Brüt kâr marjı %100,0 seviyesinde sabit kalırken net kâr marjı %33,2'ye yükselmiş, bu da kârlılık oranının artışının net kârın (karşılaştırılamaz) olumlu bir yansıması olabileceğini işaret ediyor. Cari oran 0,48'e (önceki 0,42) yükselmiş, ancak sektör medyanı 1,29 olduğu için likidite açısından hâlâ sektör ortalamasının altında kalıyor.
+Özkaynak 4,59 milyar TL'ye yükselirken (önceki dönem 2,09 milyar TL, %120,0 artış) aktif toplamı da 4,67 milyar TL'ye (önceki dönem 2,15 milyar TL, %116,9 artış) genişledi; bu büyüme özkaynak kârlılığının %2,0'ye (önceki dönem -%0,0) ve net kâr marjının %33,2'ye (önceki dönem -%16,4) yükselmesinde destek sağladı. Brüt kâr marjı %100,0 seviyesinde sabit kalırken, cari oran 0,48'e (önceki dönem 0,42) yükselmiş, ancak sektör medyanı 1,29'un altında kalmaya devam etti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

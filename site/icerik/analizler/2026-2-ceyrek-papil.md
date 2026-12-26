@@ -1,7 +1,7 @@
 ---
 slug: papil-2026-2-ceyrek
 baslik: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: FAVÖK –0,04 milyar TL'ye gerileyip 0,02 milyar TL'den düşerken, net kâr –0,11 milyar TL'ye inmiş ve brüt kâr marjı –%311,2'den –%6,0'a, net kâr marjı –%1574,9'dan %323,1'e, özkaynak kârlılığı –%33,1'den %33,4'e değişmiş; bu negatif kâr oranlarının aynı dönemde özkaynakların %27,0 azalarak 0,34…
+ozet: FAVÖK –0,04 milyar TL'ye gerileyip 0,02 milyar TL'den düşerken net kâr –0,11 milyar TL'ye inmiş ve özkaynak 0,34 milyar TL'ye (%27,0) azalmış; bu düşüşler brüt kâr marjının –%311,2'den –%6,0'a, net kâr marjının –%1574,9'dan %323,1'e ve özkaynak kârlılığının –%33,1'den %33,4'e değişmesiyle paralel…
 sirket: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.
 kod: PAPIL
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-FAVÖK –0,04 milyar TL'ye gerileyip 0,02 milyar TL'den düşerken, net kâr –0,11 milyar TL'ye inmiş ve brüt kâr marjı –%311,2'den –%6,0'a, net kâr marjı –%1574,9'dan %323,1'e, özkaynak kârlılığı –%33,1'den %33,4'e değişmiş; bu negatif kâr oranlarının aynı dönemde özkaynakların %27,0 azalarak 0,34 milyar TL'ye düşmesiyle paralel bir erozyon görülüyor. Faaliyet nakit akışı 0,16 milyar TL'ye çıkarken, yatırım harcaması aynı kalıp %24,9 artmış; nakit girişindeki iyileşme, negatif kârların ve artan varlıkların finansman ihtiyacını kısmen dengeledi.
+FAVÖK –0,04 milyar TL'ye gerileyip 0,02 milyar TL'den düşerken net kâr –0,11 milyar TL'ye inmiş ve özkaynak 0,34 milyar TL'ye (%27,0) azalmış; bu düşüşler brüt kâr marjının –%311,2'den –%6,0'a, net kâr marjının –%1574,9'dan %323,1'e ve özkaynak kârlılığının –%33,1'den %33,4'e değişmesiyle paralel bir zarar eğilimini yansıtıyor. Aktif toplamı %24,4 artarak 0,64 milyar TL'ye yükselmiş, cari oran 1,25'e (önceki 23,27) gerilemiş ve net borç/özkaynak 0,24'e (önceki –0,40) yükselmiş; bu, varlık büyümesinin likidite ve borç yapılandırması üzerindeki etkisini gösteriyor. Faaliyet nakit akışı 0,16 milyar TL'ye (önceki –0,03 milyar TL) yükselmiş, yatırım harcaması ise %24,9 artarak 0,02 milyar TL'de sabit kalmış; nakit akışındaki iyileşme, zarar eden kârlılık kalemlerinden bağımsız bir finansal akışın oluştuğunu işaret ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
