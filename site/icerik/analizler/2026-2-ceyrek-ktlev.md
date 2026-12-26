@@ -1,13 +1,13 @@
 ---
 slug: ktlev-2026-2-ceyrek
 baslik: KATILIMEVİM TASARRUF FİNANSMAN A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş.…
+ozet: Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %62,1'den %379,9'a ve özkaynak kârlılığının %26,1'den %57,0'e çıkmasına paralel olarak, kârlılık oranlarının sektör medyanlarının çok üzerinde olduğunu gösteriyor.…
 sirket: KATILIMEVİM TASARRUF FİNANSMAN A.Ş.
 kod: KTLEV
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-12-20
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %379,9'a (sektör medyanı %24,2) ve özkaynak kârlılığının %57,0'a (sektör medyanı %11,9) yükselmesinde etkili olmuş. Net borçun -45,43 milyar TL'ye (önceki dönem -10,11 milyar TL) genişlemesi, net borç/özkaynak oranının -1,32'ye (önceki dönem -1,54) iyileşmesiyle birlikte, özkaynak artışıyla paralel bir finansal kaldıraç artışını gösteriyor. Faaliyet nakit akışı %21,0 düşmüş olsa da yatırım harcamasındaki %0,5 artış, artan aktif ve özkaynak büyüklüğüne paralel bir sermaye harcamasını yansıtıyor.
+Hasılat %86,9 artarken özkaynak %423,2 ve aktif toplamı %282,9 yükselmiş; bu büyümeler net kâr marjının %62,1'den %379,9'a ve özkaynak kârlılığının %26,1'den %57,0'e çıkmasına paralel olarak, kârlılık oranlarının sektör medyanlarının çok üzerinde olduğunu gösteriyor. Net borç –45,43 milyar TL'ye gerilemiş (önceki –10,11 milyar TL) ve net borç/özkaynak –1,32'ye yükselmiş; borç seviyesindeki artış, özkaynak artışıyla birlikte şirketin likiditesini artıran negatif net borç pozisyonunu koruyor. Faaliyet nakit akışı –%21,0 düşmüş olsa da, faaliyet kârı ve FAVÖK değerlerinin önceki dönemle karşılaştırılamaz olması, artan gelir ve özkaynak temelli kârlılığın nakit akışı dışı kalemlerde de etkili olduğunu ima ediyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

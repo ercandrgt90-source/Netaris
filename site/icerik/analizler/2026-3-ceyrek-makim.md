@@ -1,7 +1,7 @@
 ---
 slug: makim-2026-3-ceyrek
 baslik: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azalarak %11,4, %14,6, %28,8 ve %23,5 düşmüş; bu düşüşe paralel olarak brüt kâr marjı %32,0'dan %30,9'a gerilemişken net kâr marjı %9,9'dan %0,3'e ve özkaynak kârlılığı %5,0'dan %0,1'e önemli ölçüde gerilemiştir.…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK 2026-3Ç'de sırasıyla %11,4, %14,6, %28,8 ve %23,5 azalarak önceki döneme göre geriledi; bu düşüşler brüt kâr marjının %32,0'dan %30,9'a, net kâr marjının %9,9'dan %0,3'e ve özkaynak kârlılığının %5,0'dan %0,1'e düşüşle paralel seyrediyor ve brüt kâr marjı…
 sirket: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.
 kod: MAKIM
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azalarak %11,4, %14,6, %28,8 ve %23,5 düşmüş; bu düşüşe paralel olarak brüt kâr marjı %32,0'dan %30,9'a gerilemişken net kâr marjı %9,9'dan %0,3'e ve özkaynak kârlılığı %5,0'dan %0,1'e önemli ölçüde gerilemiştir. Özkaynak ve aktif toplamı ise sırasıyla %37,2 ve %35,2 artarak 1,42 milyar TL ve 2,17 milyar TL seviyelerine yükselmiş; net borç da %75,6 artışla 0,22 milyar TL olmuş, ancak net borç/özkaynak oranı 0,12'den 0,15'e yükselerek sektör medyanı 0,20'nin altında kalmıştır. Cari oran 1,90'dan 1,97'ye yükselerek sektör medyanı 1,37'nin üzerinde seyretmiştir.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK 2026-3Ç'de sırasıyla %11,4, %14,6, %28,8 ve %23,5 azalarak önceki döneme göre geriledi; bu düşüşler brüt kâr marjının %32,0'dan %30,9'a, net kâr marjının %9,9'dan %0,3'e ve özkaynak kârlılığının %5,0'dan %0,1'e düşüşle paralel seyrediyor ve brüt kâr marjı sektör medyanı %22,4'ün, net kâr marjı ise –%0,4'ün üzerinde konumlanıyor. Özkaynak ve aktif toplamı sırasıyla %37,2 ve %35,2 artarak 1,42 milyar TL ve 2,17 milyar TL'ye yükselmiş; net borç ise %75,6 artışla 0,22 milyar TL'ye çıkmış, bu da net borç/özkaynak oranının 0,15 (sektör medyanı 0,20) seviyesinde kalmasını sağladı. Cari oran 1,97 (sektör medyanı 1,37) olarak önceki dönemdeki 1,90 seviyesinden hafif yükselmiş ve likidite durumunun iyileştiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

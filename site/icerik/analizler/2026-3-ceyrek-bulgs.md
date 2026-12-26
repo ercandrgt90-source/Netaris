@@ -1,13 +1,13 @@
 ---
 slug: bulgs-2026-3-ceyrek
 baslik: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %83,4 azaldığı için brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %76,6, %80,4 ve %80,0 düşmüş; bu düşüşler net kârın -4,29 milyar TL'ye gerilemesine yol açmıştır.…
+ozet: Hasılat %83,4 azaldı ve brüt kâr %76,6 düştü; brüt kâr marjı ise %37,9'dan %53,3'e yükselerek sektör medyanının %41,5 üzerinde yer aldı. Faaliyet kârı %80,4 ve FAVÖK %80,0 azalsa da net kâr %2156,8 negatif bir marj (%64,9'dan) gösterdi; özkaynak %41,0 azaldı ve özkaynak kârlılığı %111,6 negatif…
 sirket: BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: BULGS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-12-20
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %83,4 azaldığı için brüt kâr, faaliyet kârı ve FAVÖK de sırasıyla %76,6, %80,4 ve %80,0 düşmüş; bu düşüşler net kârın -4,29 milyar TL'ye gerilemesine yol açmıştır. Brüt kâr marjı %53,3'e yükselmiş (sektör medyanı %41,5) ancak net kâr marjı -%2156,8 (sektör medyanı %7,1) ve özkaynak kârlılığı -%111,6 (sektör medyanı %0,1) gibi negatif oranlar, kârın azaldığı dönemde kârlılık oranlarının gerilediğini göstermektedir. Cari oran 99,54 (sektör medyanı 2,56) ve net borç/özkaynak -0,13 (sektör medyanı -0,01) değerleri, likidite ve finansal yapı açısından önceki döneme göre iyileşme, ancak sektör ortalamalarının çok altında kalma durumunu yansıtmaktadır.
+Hasılat %83,4 azaldı ve brüt kâr %76,6 düştü; brüt kâr marjı ise %37,9'dan %53,3'e yükselerek sektör medyanının %41,5 üzerinde yer aldı. Faaliyet kârı %80,4 ve FAVÖK %80,0 azalsa da net kâr %2156,8 negatif bir marj (%64,9'dan) gösterdi; özkaynak %41,0 azaldı ve özkaynak kârlılığı %111,6 negatif oldu. Cari oran 144,83'ten 99,54'e geriledi, net borç/özkaynak -0,13 seviyesine yükselerek sektör medyanı -0,01'in biraz altında kaldı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

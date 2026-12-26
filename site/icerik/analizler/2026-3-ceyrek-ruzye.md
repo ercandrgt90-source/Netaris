@@ -1,13 +1,13 @@
 ---
 slug: ruzye-2026-3-ceyrek
 baslik: RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif…
+ozet: Hasılat %81,9 azaldı ve bu düşüş, brüt kâr marjının %46,1 negatif, net kâr marjının %365,2 negatif ve özkaynak kârlılığının %4,3 negatif olmasına yol açtı; aynı zamanda faaliyet kârı, FAVÖK ve net kâr tümü sıfırdan negatif seviyelere kaydı.…
 sirket: RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.
 kod: RUZYE
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Enerji
-tarih: 2026-11-24
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,22 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %76,5 düşmesiyle brüt kâr -%46,1 negatif bir marja kaydı ve bu durum faaliyete özgü kârın -%365,2 net kâr marjına gerilemesine, FAVÖK ve net kârın da sırasıyla -0,02 milyar TL ve -0,07 milyar TL'ye düşmesine paralel oldu; aynı dönemde özkaynak %14,7 artarak 1,69 milyar TL'ye, aktif toplamı %15,4 artarak 1,88 milyar TL'ye yükselirken cari oran 6,62 ve net borç/özkaynak -0,07 gibi likidite göstergeleri iyileşti.
+Hasılat %81,9 azaldı ve bu düşüş, brüt kâr marjının %46,1 negatif, net kâr marjının %365,2 negatif ve özkaynak kârlılığının %4,3 negatif olmasına yol açtı; aynı zamanda faaliyet kârı, FAVÖK ve net kâr tümü sıfırdan negatif seviyelere kaydı. Özkaynak %14,7 artarken aktif toplamı %15,4 yükseldi, bu da cari oranı 13,89'dan 6,62'ye düşürürken net borç/özkaynak oranını -0,45'ten -0,07'ye iyileştirdi; cari oran hâlâ sektör medyanı 1,88'in çok üzerindedir, net borç/özkaynak ise sektör medyanı -0,07 ile eşleşmektedir. Faaliyet nakit akışı %42,2 azaldı; bu azalma, faaliyet kârının negatifleşmesi ve yatırım harcamasının karşılaştırılamaz olmasıyla birlikte likidite üzerindeki baskıyı artırdı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%81,9 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | %14,7 |
 | Aktif toplamı | %15,4 |
 | Ticari alacaklar | -%32,0 |
-| Stoklar | %36,4 |
+| Stoklar | karşılaştırılamaz |
 | Faaliyet nakit akışı | -%42,2 |
-| Yatırım harcaması | %2406,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%58,4 |
-| Finansman gideri | %119,6 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

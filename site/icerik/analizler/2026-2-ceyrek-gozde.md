@@ -1,13 +1,13 @@
 ---
 slug: gozde-2026-2-ceyrek
 baslik: GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor.
+ozet: Özkaynak 27,50 milyar TL'ye (%5,7) ve aktif toplamı 28,95 milyar TL'ye (%7,6) yükselirken net borç 1,42 milyar TL'ye (%59,0) artmış, bu da net borç/özkaynak oranını 0,05'e (önceki 0,03) yükseltmiştir; aynı dönemde faaliyet nakit akışı 0,07 milyar TL'ye (%98,2) gerileyerek kâr kayıplarının (faaliyet…
 sirket: GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.
 kod: GOZDE
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-11-17
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr aynı seviyede kalırken, faaliyet kârı ve FAVÖK negatif değerlerde artarak –0,04 milyar TL'ye yükselmiş; bu durum net kârın –0,95 milyar TL'ye (önceki –0,91 milyar TL) gerilemesiyle paralel bir zarar artışını gösteriyor.
+Özkaynak 27,50 milyar TL'ye (%5,7) ve aktif toplamı 28,95 milyar TL'ye (%7,6) yükselirken net borç 1,42 milyar TL'ye (%59,0) artmış, bu da net borç/özkaynak oranını 0,05'e (önceki 0,03) yükseltmiştir; aynı dönemde faaliyet nakit akışı 0,07 milyar TL'ye (%98,2) gerileyerek kâr kayıplarının (faaliyet kârı –0,04 milyar TL, net kâr –0,95 milyar TL) artmasına paralel bir likidite sıkışması ortaya çıkmıştır. Brüt kâr marjı %100,0 sabit kalırken net kâr marjı –%197.183,3 (önceki –%165.872,7) sektörel medyan %24,2'nin çok altında seyretmiş, özkaynak kârlılığı da –%3,4 (önceki –%3,5) sektör medyanı %11,9'un altında kalmıştır. Cari oran 0,05'e (önceki 1,53) gerileyerek kısa vadeli likidite durumunun da zayıfladığını göstermektedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

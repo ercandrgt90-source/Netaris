@@ -1,13 +1,13 @@
 ---
 slug: mndrs-2026-3-ceyrek
 baslik: MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %4,7 düşmesi brüt kârın %38,6 ve faaliyet kârının %84,5 azalmasına eşlik eder; bu düşüş kâr marjlarının %8,7'ye (sektör medyanı %16,9) gerilemesinde yansımıştır.…
+ozet: Hasılatın %4,7 düşmesi brüt kârın %38,6 azalmasına ve brüt kâr marjının %13,4'ten %8,7'ye gerilemesine yol açtı; aynı düşüş faaliyet kârının %84,5, FAVÖK'ün %64,1 ve net kârın ise negatif %3,9 marja dönüşmesine neden oldu.…
 sirket: MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.
 kod: MNDRS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-12-01
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,7 düşmesi brüt kârın %38,6 ve faaliyet kârının %84,5 azalmasına eşlik eder; bu düşüş kâr marjlarının %8,7'ye (sektör medyanı %16,9) gerilemesinde yansımıştır. Özkaynak ve aktif toplamının sırasıyla %28,3 ve %29,9 artması, net borcun %48,4 azalmasıyla birlikte net borç/özkaynak oranının 0,06'ya (sektör medyanı 0,19) düşmesine ve cari oranın 1,91'e (sektör medyanı 1,32) yükselmesine yol açmıştır. Faaliyet nakit akışının pozitif 0,47 milyar TL'ye (önceki dönem –0,37 milyar TL) ve yatırım harcamasının %2662,6 artışla 0,59 milyar TL'ye çıkması, özkaynak artışı ve borç azalmasıyla uyumlu bir likidite iyileşmesi göstermektedir.
+Hasılatın %4,7 düşmesi brüt kârın %38,6 azalmasına ve brüt kâr marjının %13,4'ten %8,7'ye gerilemesine yol açtı; aynı düşüş faaliyet kârının %84,5, FAVÖK'ün %64,1 ve net kârın ise negatif %3,9 marja dönüşmesine neden oldu. Özkaynakların %28,3 artması ve net borcun %48,4 azalması net borç/özkaynak oranını 0,16'dan 0,06'ya indirerek sektörel medyan (0,19) altında bir seviyeye getirdi; cari oran ise 2,14'ten 1,91'e düşerek sektör ortalaması (1,32) üzerinde kaldı. Faaliyet nakit akışının pozitif 0,47 milyar TL'ye yükselmesi, önceki dönemdeki negatif –0,37 milyar TL'den bir iyileşme gösterdi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -33,7 +33,7 @@ Hasılatın %4,7 düşmesi brüt kârın %38,6 ve faaliyet kârının %84,5 azal
 | Ticari alacaklar | %14,0 |
 | Stoklar | -%0,3 |
 | Net borç | -%48,4 |
-| Yatırım harcaması | %2662,6 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

@@ -1,13 +1,13 @@
 ---
 slug: mepet-2026-3-ceyrek
 baslik: MEPET METRO PETROL VE TESİSLERİ SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %53,2 artması brüt kârı %14,3 yükseltirken, brüt kâr marjının sektör medyanı %8,9'da sabit kalması, ek gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor; bu artış aynı zamanda özkaynakların %46,4 artışıyla desteklenerek özkaynak kârlılığının %1,2 seviyesinde medyanla…
+ozet: Hasılat %53,2 artarken brüt kâr %14,3 yükselmiş, bu da brüt kâr marjının %12,0'dan %8,9'a gerilemesine yol açmış; aynı dönemde faaliyet kârı %6,5 artmış ancak FAVÖK %11,5 düşmüş, bu da net kâr marjının %2,8'den %1,8'e ve özkaynak kârlılığının %1,7'den %1,2'ye gerilemesinde yansımış.…
 sirket: MEPET METRO PETROL VE TESİSLERİ SANAYİ TİCARET A.Ş.
 kod: MEPET
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Enerji
-tarih: 2026-12-02
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %53,2 artması brüt kârı %14,3 yükseltirken, brüt kâr marjının sektör medyanı %8,9'da sabit kalması, ek gelirlerin kâr üzerindeki etkisinin sınırlı olduğunu gösteriyor; bu artış aynı zamanda özkaynakların %46,4 artışıyla desteklenerek özkaynak kârlılığının %1,2 seviyesinde medyanla eşleşmesini sağladı. Faaliyet kârı %6,5 artmasına rağmen FAVÖK %11,5 geriledi; bu durum yatırım harcamasının %262,9 artmasıyla birlikte amortisman ve diğer faaliyet dışı kalemlerin kârı çektiğini, net kârın ise %0,7 düşerek %1,8 net kâr marjı seviyesinde medyanla aynı kaldığını ortaya koyuyor. Aktif toplamının %40,6 yükselmesi ve cari oranın 1,88'de medyanla eşitlenmesi, negatif net borcun (-0,06 milyar TL) sabit kalmasıyla birlikte şirketin likidite pozisyonunun istikrarlı olduğunu, ancak faaliyet nakit akışının –0,03 milyar TL'ye iyileşmesiyle likidite akışının hâlâ negatif olduğunu gösteriyor.
+Hasılat %53,2 artarken brüt kâr %14,3 yükselmiş, bu da brüt kâr marjının %12,0'dan %8,9'a gerilemesine yol açmış; aynı dönemde faaliyet kârı %6,5 artmış ancak FAVÖK %11,5 düşmüş, bu da net kâr marjının %2,8'den %1,8'e ve özkaynak kârlılığının %1,7'den %1,2'ye gerilemesinde yansımış. Özkaynak %46,4 artışı aktif toplamının %40,6 yükselmesiyle paralel seyretmiş ve cari oran 1,16'dan 1,88'e çıkarak sektör medyanı ile eşitlenmiş, net borç/özkaynak ise -0,02 seviyesinde sabit kalmıştır. Yatırım harcamasındaki %262,9 artış, faaliyet nakit akışının -%0,10'dan -%0,03'e iyileşmesiyle birlikte gerçekleşmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -34,7 +34,7 @@ Hasılatın %53,2 artması brüt kârı %14,3 yükseltirken, brüt kâr marjın�
 | Ticari alacaklar | %676,7 |
 | Stoklar | %112,0 |
 | Yatırım harcaması | %262,9 |
-| Finansman gideri | %3170,3 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

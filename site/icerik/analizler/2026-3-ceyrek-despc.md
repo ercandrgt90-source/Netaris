@@ -1,13 +1,13 @@
 ---
 slug: despc-2026-3-ceyrek
 baslik: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %83,1 düşmesi brüt kâr, faaliyet kârı ve FAVÖK'te büyük azalmaları (%77,3, %89,0 ve %88,3) tetiklerken, aynı düşüşe rağmen brüt kâr marjı %7,1'den %9,6'ya ve net kâr marjı %0,1'den %0,6'ya yükselerek kârlılık oranları iyileşmiştir; özkaynak kârlılığı da %0,9'dan %1,3'e artmıştır.…
+ozet: Hasılatın %83,1 düşmesi, brüt kârın da %77,3 azalmasına yol açmış; bu büyük düşüşe rağmen brüt kâr marjı %9,6'ya yükselerek sektör medyanının (%20,6) altında kalmakla birlikte önceki döneme göre iyileşmiştir.…
 sirket: DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.
 kod: DESPC
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-12-25
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %83,1 düşmesi brüt kâr, faaliyet kârı ve FAVÖK'te büyük azalmaları (%77,3, %89,0 ve %88,3) tetiklerken, aynı düşüşe rağmen brüt kâr marjı %7,1'den %9,6'ya ve net kâr marjı %0,1'den %0,6'ya yükselerek kârlılık oranları iyileşmiştir; özkaynak kârlılığı da %0,9'dan %1,3'e artmıştır. Faaliyet nakit akışının -0,13 milyar TL'ye gerilemesi, gelir ve kârdaki keskin düşüşün nakit üretimindeki etkisini yansıtmaktadır.
+Hasılatın %83,1 düşmesi, brüt kârın da %77,3 azalmasına yol açmış; bu büyük düşüşe rağmen brüt kâr marjı %9,6'ya yükselerek sektör medyanının (%20,6) altında kalmakla birlikte önceki döneme göre iyileşmiştir. Faaliyet kârı ve FAVÖK de sırasıyla %89,0 ve %88,3 azalmış, ancak net kâr marjı %0,6'ya çıkarak sektör medyanının (%0,5) üzerinde ve önceki %0,1'den artmıştır; bu, sabit maliyetlerin daha fazla oranlandığını gösterir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

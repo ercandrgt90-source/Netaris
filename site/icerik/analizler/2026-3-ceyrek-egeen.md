@@ -1,13 +1,13 @@
 ---
 slug: egeen-2026-3-ceyrek
 baslik: EGE ENDÜSTRİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek brüt kâr marjının %24,9'dan %31,7'ye, net kâr marjının %1,4'ten %17,9'a ve özkaynak kârlılığının %0,2'den %3,6'ya çıkmasını, bu oranların sektör medyanı (%16,9, -%2,1, -%0,4)…
+ozet: Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle birlikte kâr kalemlerinin güçlü bir artışını yansıtıyor; bu yükseliş brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) çıkmasıyla da destekleniyor.…
 sirket: EGE ENDÜSTRİ VE TİCARET A.Ş.
 kod: EGEEN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-12-23
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle paralel seyrederek brüt kâr marjının %24,9'dan %31,7'ye, net kâr marjının %1,4'ten %17,9'a ve özkaynak kârlılığının %0,2'den %3,6'ya çıkmasını, bu oranların sektör medyanı (%16,9, -%2,1, -%0,4) üzerinde konumlanmasını destekledi; aynı dönemde özkaynak %30,9 artarak 10,04 milyar TL'ye, aktif toplamı %26,1 artarak 12,73 milyar TL'ye yükselirken net borç -0,05 milyar TL'ye (net borç/özkaynak 0,00) gerileyerek likiditeyi iyileştirdi; faaliyet nakit akışı %81,8 düşüp 0,04 milyar TL'ye gerilerken yatırım harcaması %70,8 azalarak 0,08 milyar TL oldu, bu da nakit çıkışının kâr artışına oranla daha sınırlı kaldığını gösteriyor.
+Hasılatın %49,2 artması brüt kârın %89,8, faaliyet kârının %203,7 ve FAVÖK'ün %85,0 yükselmesiyle birlikte kâr kalemlerinin güçlü bir artışını yansıtıyor; bu yükseliş brüt kâr marjının %31,7'ye (%24,9'dan) ve net kâr marjının %17,9'a (%1,4'ten) çıkmasıyla da destekleniyor. Faaliyet nakit akışı ise %81,8 azalarak 0,04 milyar TL'ye gerilerken, yatırım harcaması %70,8 düşerek 0,08 milyar TL oldu; bu durum kâr artışının nakit akışı ve yatırım harcamalarındaki gerilemeden bağımsız gerçekleştiğini gösteriyor. Özkaynak %30,9 artarak 10,04 milyar TL'ye yükselmiş, net borç -0,05 milyar TL olarak hafifçe iyileşmiş ve cari oran 3,33 (sektör medyanı 1,32) seviyesinde kalırken net borç/özkaynak 0,00 (sektör medyanı 0,19) düzeyine gelmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

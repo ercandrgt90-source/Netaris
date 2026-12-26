@@ -1,7 +1,7 @@
 ---
 slug: dofrb-2026-3-ceyrek
 baslik: DOF ROBOTİK SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Brüt marj 7,1 puan genişledi (%63,0 → %70,1). Net kâr reel olarak -%44,7 geriledi. Faaliyet nakit akışı net kârın -%2250 kadarı; kâr ile nakit üretimi ayrışıyor.
+ozet: Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş; bu durum brüt kâr marjının %70,1 (sektör medyanı %16,9) seviyesine çıkmasıyla birlikte net kâr marjının %5,7 (sektör medyanı -%2,1) seviyesinde düşmesinden kaynaklanıyor.…
 sirket: DOF ROBOTİK SANAYİ A.Ş.
 kod: DOFRB
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt marj 7,1 puan genişledi (%63,0 → %70,1). Net kâr reel olarak -%44,7 geriledi. Faaliyet nakit akışı net kârın -%2250 kadarı; kâr ile nakit üretimi ayrışıyor.
+Brüt kâr 0,16 milyar TL'ye yükselirken net kâr 0,01 milyar TL'ye gerilemiş; bu durum brüt kâr marjının %70,1 (sektör medyanı %16,9) seviyesine çıkmasıyla birlikte net kâr marjının %5,7 (sektör medyanı -%2,1) seviyesinde düşmesinden kaynaklanıyor. Faaliyet kârı hafifçe azalsa da FAVÖK 0,05 milyar TL'ye (%77,2 artış) yükselmiş; aynı dönemde özkaynak 2,46 milyar TL (%36,7 artış) ve aktif toplamı 4,08 milyar TL (%35,7 artış) artarken net borç 0,47 milyar TL'ye (önceki dönem -0,10 milyar TL) geçerek net borç/özkaynak oranı 0,19 (sektör medyanı 0,19) seviyesine ulaşmış. Cari oran 2,16 (sektör medyanı 1,32) olarak yüksek kalırken, önceki 3,71 seviyesinden düşmüş; bu, likiditeyi korurken aynı zamanda özkaynak artışıyla finansal kaldıraçta bir dengeye işaret ediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

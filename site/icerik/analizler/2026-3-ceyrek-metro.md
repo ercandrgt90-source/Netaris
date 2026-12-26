@@ -1,13 +1,13 @@
 ---
 slug: metro-2026-3-ceyrek
 baslik: METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Brüt kâr, hasılatla aynı seviyede olduğu için brüt kâr marjı %91,1 olarak sektör medyanının %41,5'ini aşmış; bu yüksek marj, faaliyet kârının –0,86 milyar TL'ye düşmesinde net kârın 2,89 milyar TL olarak pozitif kalmasını dengeleyememiş.…
+ozet: Brüt kâr marjı %91,1, ki bu sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12583,9 ve özkaynak kârlılığı %35,3 de sektör medyanlarından (%7,1 ve %0,1) çok daha yüksektir.…
 sirket: METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.
 kod: METRO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Finans
-tarih: 2026-12-18
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Brüt kâr, hasılatla aynı seviyede olduğu için brüt kâr marjı %91,1 olarak sektör medyanının %41,5'ini aşmış; bu yüksek marj, faaliyet kârının –0,86 milyar TL'ye düşmesinde net kârın 2,89 milyar TL olarak pozitif kalmasını dengeleyememiş. Özkaynak kârlılığı %35,3, özkaynakların 8,19 milyar TL olması ve net borcun –0,04 milyar TL (nakit fazlası) olmasıyla birlikte, cari oran 0,47 ve net borç/özkaynak 0,00 gibi likidite ve finansal yapı göstergelerinin sektör medyanı 2,56 ve –0,01'den düşük kalması, aktif toplamının 9,25 milyar TL'ye kıyasla özkaynak ağırlığının yüksek olduğunu gösteriyor. Faaliyet nakit akışı 0,30 milyar TL ve yatırım harcamasının 0,00 milyar TL olması, negatif faaliyet kârı ve FAVÖK'ün aynı seviyede (–0,86 milyar TL) olmasına rağmen net kârın pozitif seyretmesinde nakit akışının destekleyici rol oynadığını ortaya koyuyor.
+Brüt kâr marjı %91,1, ki bu sektör medyanı %41,5'in çok üzerindedir; aynı zamanda net kâr marjı %12583,9 ve özkaynak kârlılığı %35,3 de sektör medyanlarından (%7,1 ve %0,1) çok daha yüksektir. Ancak faaliyet kârı –0,86 milyar TL ve FAVÖK –0,86 milyar TL negatif olduğu için yüksek brüt kâr marjı, faaliyet giderlerinin kârı erittiği bir yapı ile birlikte görülmektedir. Cari oran 0,47 (sektör medyanı 2,56) düşük seviyededir, net borç / özkaynak ise 0,00 (sektör medyanı –0,01) ile neredeyse sıfırdır.
 
 ## 2026 3. çeyrek dönemi ölçümleri
 

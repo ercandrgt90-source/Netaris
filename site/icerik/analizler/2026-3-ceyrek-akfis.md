@@ -1,13 +1,13 @@
 ---
 slug: akfis-2026-3-ceyrek
 baslik: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat bu artışın ardından faaliyet kârı ve FAVÖK %25,3-%25,2 gerilemiş; özkaynak %37,5 artışı ve aktif toplamının %23,8 yükselmesi özkaynak/aktif büyümesinin net borcun %0,8 azalmasıyla birlikte şirketin likidite pozisyonunu %1,53 (sektör medyanı…
+ozet: Hasılat 3,64 milyar TL'ye yükselirken brüt kâr 0,52 milyar TL'ye artmış, bu da brüt kâr marjının %11,4'ten %14,3'e çıkmasına yol açtı; ancak faaliyet kârı 3,45 milyar TL'ye gerileyerek %25,3 düşmüş ve FAVÖK de 3,47 milyar TL'den 4,64 milyar TL'ye düşerek aynı oranda azalmıştır.…
 sirket: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.
 kod: AKFIS
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-12-20
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat bu artışın ardından faaliyet kârı ve FAVÖK %25,3-%25,2 gerilemiş; özkaynak %37,5 artışı ve aktif toplamının %23,8 yükselmesi özkaynak/aktif büyümesinin net borcun %0,8 azalmasıyla birlikte şirketin likidite pozisyonunu %1,53 (sektör medyanı 3,00) seviyesine getirmiş; brüt kâr marjı %14,3 (sektör medyanı %54,1) ve net kâr marjı %4,9 (sektör medyanı %15,5) yükselmiş, özkaynak kârlılığı %0,4 (sektör medyanı %0,4) ise önceki döneme göre artmıştır.
+Hasılat 3,64 milyar TL'ye yükselirken brüt kâr 0,52 milyar TL'ye artmış, bu da brüt kâr marjının %11,4'ten %14,3'e çıkmasına yol açtı; ancak faaliyet kârı 3,45 milyar TL'ye gerileyerek %25,3 düşmüş ve FAVÖK de 3,47 milyar TL'den 4,64 milyar TL'ye düşerek aynı oranda azalmıştır. Özkaynak 40,16 milyar TL'ye (%37,5 artış) yükselmiş, net borç ise 20,12 milyar TL (%0,8 azalış) kalmış, bu durum net borç/özkaynak oranının 0,69'dan 0,50'ye düşmesine neden olmuştur. Cari oran 1,47'den 1,53'e yükselmiş, net kâr marjı %0,3'ten %4,9'a artmış ve özkaynak kârlılığı %0,0'dan %0,4'e yükselmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

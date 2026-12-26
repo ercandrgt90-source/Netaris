@@ -1,13 +1,13 @@
 ---
 slug: dgate-2026-3-ceyrek
 baslik: DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %11,9 düşmesi brüt kârın da %12,5 azalmasına eşlik eder; brüt kârın azalması ise faaliyet kârının %30,9 gerilemesinde bir temel oluşturmuş, bu da FAVÖK'te %20,0 düşüşe yansımıştır.…
+ozet: Hasılat %11,9 azaldı ve bu düşüş brüt kârın da %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5 sektörel medyanla eşleşti.…
 sirket: DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.
 kod: DGATE
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Bilişim
-tarih: 2026-12-21
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %11,9 düşmesi brüt kârın da %12,5 azalmasına eşlik eder; brüt kârın azalması ise faaliyet kârının %30,9 gerilemesinde bir temel oluşturmuş, bu da FAVÖK'te %20,0 düşüşe yansımıştır. Özkaynakların %48,8 artması ve aktif toplamının %25,0 yükselmesi, net borcun önceki dönemdeki negatif değerden pozitif 0,02 milyara dönmesiyle birlikte özkaynak/kârlılık oranının %3,7'ye (sektör medyanı %1,6) çıkmasını sağlamış; aynı zamanda cari oran sabit kalarak sektör medyanının (1,29) altında kalmıştır. Net kâr marjı %0,5'e (sektör medyanı %0,5) yükselirken, brüt kâr marjı %6,1 (sektör medyanı %20,6) seviyesinde kalmıştır.
+Hasılat %11,9 azaldı ve bu düşüş brüt kârın da %12,5 gerilemesine, ardından faaliyet kârının %30,9 ve FAVÖK'ün %20,0 düşmesine yol açtı; brüt kâr marjı %6,1 ile sektör medyanı %20,6'nın çok altında kalırken net kâr marjı %0,5 sektörel medyanla eşleşti. Özkaynak  %48,8 artarak 0,71 milyar TL'ye yükseldi; bu artış özkaynak kârlılığını %3,7'ye (sektör medyanı %1,6) ve net borç/özkaynak oranını 0,03'e (sektör medyanı 0,04) çekti. Cari oran 1,06'da sabit kalarak sektör medyanı 1,29'nın altında seyretti.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
