@@ -1442,6 +1442,10 @@
     "eksik: hasilat"
    ],
    [
+    "UFUK",
+    "eksik: hasilat"
+   ],
+   [
     "SEGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
    ],
@@ -1451,7 +1455,7 @@
    ],
    [
     "SRVGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
    ],
    [
     "SURGY",
@@ -1471,10 +1475,6 @@
    ],
    [
     "TSGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
-   ],
-   [
-    "UFUK",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ],
    [

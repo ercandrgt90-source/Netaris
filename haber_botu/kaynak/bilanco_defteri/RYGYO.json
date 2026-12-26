@@ -1,6 +1,6 @@
 {
  "kod": "RYGYO",
- "cekildi": "2026-11-24T18:22:27Z",
+ "cekildi": "2026-12-26T21:34:04Z",
  "ceyrek": 1,
  "sema": "cd5f150b28ca53cb",
  "bitis": "2026-09-30",
@@ -26,9 +26,6 @@
     "Q3 2026"
    ],
    "bilanco": [
-    "Q3 2026"
-   ],
-   "nakit": [
     "Q3 2026"
    ]
   },
@@ -95,35 +92,6 @@
    "Shareholders' Equity": 86176000000.0,
    "Total Liabilities & Equity": 102456000000.0,
    "Net Cash (Debt)": -4602000000.0
-  },
-  "nakit": {
-   "Net Income": 1839000000.0,
-   "Depreciation & Amortization": 59470000.0,
-   "Operating Cash Flow": -3174000000.0
-  },
-  "nakit_onceki": {
-   "Net Income": 1171000000.0,
-   "Depreciation & Amortization": 168040000.0,
-   "Operating Cash Flow": 893200000.0,
-   "Cash Interest Paid": 546270000.0
-  },
-  "nakit_g1": {
-   "Net Income": 1369000000.0,
-   "Depreciation & Amortization": 57710000.0,
-   "Operating Cash Flow": -3938000000.0,
-   "Cash Interest Paid": 487910000.0
-  },
-  "nakit_g2": {
-   "Net Income": 615790000.0,
-   "Depreciation & Amortization": 52460000.0,
-   "Operating Cash Flow": 349220000.0,
-   "Cash Interest Paid": 686210000.0
-  },
-  "nakit_g3": {
-   "Net Income": 15845000000.0,
-   "Depreciation & Amortization": -170820000.0,
-   "Operating Cash Flow": 4105000000.0,
-   "Cash Interest Paid": 433610000.0
   }
  }
 }
