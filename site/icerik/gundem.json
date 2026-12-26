@@ -2480,27 +2480,6 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Fed Kurulu, en büyük ve en karmaşık bankalar için ek sermaye gereksiniminin, gereksinimi gözden geçiren nihai kural yürürlüğe girene kadar 31 Aralık 2027 tarihine kadar 2026 seviyelerinde tutulacağını duyurdu",
-      "baslik_kaynak": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "ozet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "kurum": "Fed",
-      "kurum_tam": "Federal Reserve",
-      "konu": "Bankacılık",
-      "tarih": "2026-12-22",
-      "tarih_gorunur": "22 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
-    },
-    {
       "baslik": "İngiltere Merkez Bankası açıklaması: Persia International Bank Plc",
       "baslik_kaynak": "Bank of England statement: Persia International Bank Plc",
       "ozet": "Statement from the Bank of England",
@@ -2714,6 +2693,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
       "foto_atif": "Tony Webster · CC BY 2.0"
+    },
+    {
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)",
+      "baslik_kaynak": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": false,
+      "bolge": "TR",
+      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/iktisadi+yonelim+istatistikleri+ve+reel+kesim+guven+endeksi",
+      "kurum": "TCMB",
+      "kurum_tam": "Türkiye Cumhuriyet Merkez Bankası",
+      "konu": "Borsa",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
+      "foto_atif": "Syced · CC0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."
