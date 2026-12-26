@@ -1,13 +1,13 @@
 ---
 slug: rodrg-2026-3-ceyrek
 baslik: RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %72,9'a yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının…
+ozet: Brüt marj 60,5 puan genişledi (%12,5 → %72,9). Faaliyet nakit akışı net kârın 2,63 katı; kâr nakde dönüyor. Hasılat reel olarak -%37,0 geriledi.
 sirket: RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş.
 kod: RODRG
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-10-31
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,23 +18,25 @@ sayimlar:
 
 ## Özet
 
-Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr marjının %72,9'a yükselmesiyle birlikte faaliyet ve FAVÖK kârlarının negatiften sıfıra çıkması, satış hacmindeki daralmaya rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme net kâr marjının %16,4'e (sektör medyanının %1,6'i üzerinde) ve özkaynak kârlılığının %3,3'e (sektör medyanının %0,3'si üzerinde) yükselmesine de yansımış. Faaliyet nakit akışının %3,9 artması ve yatırım harcamasının %1100,0 artması, nakit üretiminin sürdürülebilir olduğunu ve büyüme için yeni harcamaların henüz kâra yansımadığını gösteriyor.
+Brüt marj 60,5 puan genişledi (%12,5 → %72,9). Faaliyet nakit akışı net kârın 2,63 katı; kâr nakde dönüyor. Hasılat reel olarak -%37,0 geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%37,0 |
-| Brüt kâr | %268,1 |
-| Net kâr | -%88,9 |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %8,2 |
 | Aktif toplamı | %22,3 |
-| Ticari alacaklar | %0,0 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %4,0 |
-| Net borç | -%20,1 |
-| Faaliyet nakit akışı | -%23,6 |
-| Yatırım harcaması | %1100,0 |
-| Serbest nakit akışı | -%24,8 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -79,15 +81,15 @@ Hasılatın aynı seviyede kalması ve brüt kârın %176,3 artması, brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 35 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %72,9 | %14,4 |
-| Net kâr marjı | %16,4 | %1,6 |
-| Özkaynak kârlılığı | %3,3 | %0,3 |
-| Cari oran | 1,38 | 1,38 |
-| Net borç / özkaynak | 0,03 | 0,16 |
+| Brüt kâr marjı | %72,9 | %16,9 |
+| Net kâr marjı | %16,4 | -%2,1 |
+| Özkaynak kârlılığı | %3,3 | -%0,4 |
+| Cari oran | 1,38 | 1,32 |
+| Net borç / özkaynak | 0,03 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

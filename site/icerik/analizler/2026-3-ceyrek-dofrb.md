@@ -1,13 +1,13 @@
 ---
 slug: dofrb-2026-3-ceyrek
 baslik: DOF ROBOTİK SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %0,8 düşmesi yanında brüt kâr %13,8 artarak brüt kâr marjının %70,5 seviyesinde kalması, faaliyet kârının -%107,9 değişmesi ve FAVÖK'ün %62,5 gerilemesiyle kârlılık göstergelerinin aynı dönemde farklı yönlerde hareket ettiğini gösteriyor; özkaynak %36,7 artarak özkaynak kârlılığı %0,5…
+ozet: Brüt marj 7,1 puan genişledi (%63,0 → %70,1). Net kâr reel olarak -%44,7 geriledi. Faaliyet nakit akışı net kârın -%2250 kadarı; kâr ile nakit üretimi ayrışıyor.
 sirket: DOF ROBOTİK SANAYİ A.Ş.
 kod: DOFRB
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-12
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,21 +18,23 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %0,8 düşmesi yanında brüt kâr %13,8 artarak brüt kâr marjının %70,5 seviyesinde kalması, faaliyet kârının -%107,9 değişmesi ve FAVÖK'ün %62,5 gerilemesiyle kârlılık göstergelerinin aynı dönemde farklı yönlerde hareket ettiğini gösteriyor; özkaynak %36,7 artarak özkaynak kârlılığı %0,5 seviyesine yükselmiş, bu da cari oran 2,16 ve net borç/özkaynak 0,18 gibi likidite ve finansal yapı göstergelerinin sektör medyanlarının üzerinde kalmasına paralel bir gelişmedir. Net borç 0,43 milyar TL'ye yükselirken faaliyet nakit akışı -0,29 milyar TL'ye iyileşmiş, bu da yatırım harcamasının %72,7 artmasıyla birlikte nakit çıkışının azaldığını ve özkaynak artışının finansman ihtiyacını kısmadığını ortaya koyar. Net kâr %49,9 gerilemiş olsa da net kâr marjı %5,7 olarak sektör medyanının %1,6'sının üzerinde kalmıştır.
+Brüt marj 7,1 puan genişledi (%63,0 → %70,1). Net kâr reel olarak -%44,7 geriledi. Faaliyet nakit akışı net kârın -%2250 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%0,8 |
-| Brüt kâr | %13,8 |
-| FAVÖK | -%62,5 |
-| Net kâr | -%49,9 |
+| Brüt kâr | %10,4 |
+| Faaliyet kârı | -%1,1 |
+| FAVÖK | %77,2 |
+| Net kâr | -%44,7 |
 | Özkaynak | %36,7 |
 | Aktif toplamı | %35,7 |
 | Ticari alacaklar | %67,2 |
 | Stoklar | %10,9 |
-| Yatırım harcaması | %72,7 |
+| Yatırım harcaması | %277,4 |
+| Finansman gideri | %80,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -42,17 +44,18 @@ Hasılatın %0,8 düşmesi yanında brüt kâr %13,8 artarak brüt kâr marjın�
 | --- | ---: |
 | Hasılat | 0,22 milyar TL |
 | Brüt kâr | 0,16 milyar TL |
-| Faaliyet kârı | -0,01 milyar TL |
-| FAVÖK | 0,06 milyar TL |
+| Faaliyet kârı | 0,03 milyar TL |
+| FAVÖK | 0,05 milyar TL |
 | Net kâr | 0,01 milyar TL |
 | Özkaynak | 2,46 milyar TL |
 | Aktif toplamı | 4,08 milyar TL |
 | Ticari alacaklar | 0,99 milyar TL |
 | Stoklar | 0,20 milyar TL |
-| Net borç | 0,43 milyar TL |
+| Net borç | 0,47 milyar TL |
 | Faaliyet nakit akışı | -0,29 milyar TL |
 | Yatırım harcaması | 0,14 milyar TL |
 | Serbest nakit akışı | -0,43 milyar TL |
+| Finansman gideri | 0,06 milyar TL |
 
 ## Son dört dönem
 
@@ -60,32 +63,32 @@ Hasılatın %0,8 düşmesi yanında brüt kâr %13,8 artarak brüt kâr marjın�
 | --- | ---: | ---: | ---: | ---: |
 | Hasılat | 0,22 | 0,25 | 0,20 | 0,52 |
 | Brüt kâr | 0,16 | 0,14 | 0,13 | 0,36 |
-| Faaliyet kârı | -0,01 | 0,05 | -0,02 | 0,13 |
-| FAVÖK | 0,06 | 0,12 | 0,05 | 0,20 |
+| Faaliyet kârı | 0,03 | 0,05 | -0,02 | 0,13 |
+| FAVÖK | 0,05 | 0,06 | -0,01 | 0,14 |
 | Net kâr | 0,01 | 0,07 | 0,01 | 0,21 |
 | Özkaynak | 2,46 | 2,34 | 2,16 | 2,08 |
 | Aktif toplamı | 4,08 | 4,01 | 3,44 | 3,48 |
 | Ticari alacaklar | 0,99 | 0,87 | 0,64 | 0,56 |
 | Stoklar | 0,20 | 0,19 | 0,16 | 0,29 |
-| Net borç | 0,43 | 0,25 | 0,32 | 0,16 |
+| Net borç | 0,47 | 0,25 | 0,32 | 0,16 |
 | Faaliyet nakit akışı | -0,29 | 0,10 | -0,47 | 0,53 |
 | Yatırım harcaması | 0,14 | 0,22 | 0,07 | 0,20 |
 | Serbest nakit akışı | -0,43 | -0,12 | -0,54 | 0,34 |
-| Finansman gideri | — | 0,05 | 0,03 | 0,02 |
+| Finansman gideri | 0,06 | 0,05 | 0,03 | 0,02 |
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 43 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %70,5 | %15,0 |
-| Net kâr marjı | %5,7 | %1,6 |
-| Özkaynak kârlılığı | %0,5 | %0,3 |
-| Cari oran | 2,16 | 1,38 |
-| Net borç / özkaynak | 0,18 | 0,17 |
+| Brüt kâr marjı | %70,1 | %16,9 |
+| Net kâr marjı | %5,7 | -%2,1 |
+| Özkaynak kârlılığı | %0,5 | -%0,4 |
+| Cari oran | 2,16 | 1,32 |
+| Net borç / özkaynak | 0,19 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -93,11 +96,11 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Brüt marj 9,0 puan genişledi (%61,5 → %70,5).
+- Brüt marj 7,1 puan genişledi (%63,0 → %70,1).
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%49,9 geriledi.
+- Net kâr reel olarak -%44,7 geriledi.
 - Faaliyet nakit akışı net kârın -%2250 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

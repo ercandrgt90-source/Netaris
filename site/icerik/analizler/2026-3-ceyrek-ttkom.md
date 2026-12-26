@@ -1,13 +1,13 @@
 ---
 slug: ttkom-2026-3-ceyrek
 baslik: TÜRK TELEKOMÜNİKASYON A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %45,1 artması brüt kârı %25,8 yükselterek brüt kâr marjının %38,8 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârını %13,2 artırarak FAVÖK'ün sadece %5,9 yükselmesine yol açtı.…
+ozet: Hasılatın %11,9 artmasıyla birlikte FAVÖK %7,6 yükselmiş, fakat brüt kâr %3,0 düşerek brüt kâr marjı %44,8'den %38,8'e gerilemiş; bu durum faaliyet kârının %7,0 ve net kârın %42,2 azalmasına yol açmış.…
 sirket: TÜRK TELEKOMÜNİKASYON A.Ş.
 kod: TTKOM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İletişim
-tarih: 2026-11-07
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %45,1 artması brüt kârı %25,8 yükselterek brüt kâr marjının %38,8 seviyesinde kalmasını sağladı; brüt kârdaki artış ise faaliyet kârını %13,2 artırarak FAVÖK'ün sadece %5,9 yükselmesine yol açtı. Yatırım harcamasındaki %313,1 artış, faaliyet nakit akışının %41,9 artmasıyla birlikte net borcun %116,0 yükselmesine rağmen, artan özkaynak ve aktif büyüklüğüyle net borç/özkaynak dengesini korudu.
+Hasılatın %11,9 artmasıyla birlikte FAVÖK %7,6 yükselmiş, fakat brüt kâr %3,0 düşerek brüt kâr marjı %44,8'den %38,8'e gerilemiş; bu durum faaliyet kârının %7,0 ve net kârın %42,2 azalmasına yol açmış. Özkaynak %41,6 artarken aktif toplamı %100,7 yükselmiş, bu da net borcun %116,0 artmasına ve net borç/özkaynak oranının 0,28'den 0,43'e çıkmasına neden olmuş. Cari oran 0,95'ten 0,77'ye düşmüş, ancak özkaynak kârlılığı %6,6'dan %2,7'ye gerilemişken hâlâ sektör medyanı %0,7'nin üzerindedir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %45,1 artması brüt kârı %25,8 yükselterek brüt kâr marjının
 | Hasılat | %11,9 |
 | Brüt kâr | -%3,0 |
 | Faaliyet kârı | -%7,0 |
-| FAVÖK | -%3,5 |
+| FAVÖK | %7,6 |
 | Net kâr | -%42,2 |
 | Özkaynak | %41,6 |
 | Aktif toplamı | %100,7 |
@@ -67,7 +67,7 @@ Hasılatın %45,1 artması brüt kârı %25,8 yükselterek brüt kâr marjının
 | Hasılat | 86,38 | 80,72 | 69,41 | 76,53 |
 | Brüt kâr | 33,55 | 31,83 | 28,82 | 30,64 |
 | Faaliyet kârı | 19,22 | 13,58 | 13,84 | 13,69 |
-| FAVÖK | 39,09 | 33,45 | 33,72 | 33,56 |
+| FAVÖK | 39,09 | 31,42 | 28,55 | -22,16 |
 | Net kâr | 7,68 | 6,92 | 11,19 | 1,65 |
 | Özkaynak | 287,01 | 265,25 | 243,60 | 212,44 |
 | Aktif toplamı | 695,72 | 641,16 | 601,47 | 426,66 |
@@ -83,14 +83,14 @@ Hasılatın %45,1 artması brüt kârı %25,8 yükselterek brüt kâr marjının
 
 ## Sektör içindeki konum
 
-Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 3 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %38,8 | %12,5 |
-| Net kâr marjı | %8,9 | -%14,7 |
-| Özkaynak kârlılığı | %2,7 | -%3,4 |
-| Cari oran | 0,77 | 0,87 |
+| Brüt kâr marjı | %38,8 | %12,7 |
+| Net kâr marjı | %8,9 | %4,2 |
+| Özkaynak kârlılığı | %2,7 | %0,7 |
+| Cari oran | 0,77 | 1,48 |
 | Net borç / özkaynak | 0,43 | 0,08 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
@@ -101,7 +101,6 @@ Karşılaştırma İletişim sektöründe **aynı dönemi bildiren** 3 şirketin
 
 - Hasılat reel olarak %11,9 arttı.
 - Faaliyet nakit akışı net kârın 5,21 katı; kâr nakde dönüyor.
-- Özkaynak kârlılığı %2,7; sektör medyanı -%3,4.
 
 **Dikkat gerektirenler**
 

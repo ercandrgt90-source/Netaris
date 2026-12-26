@@ -1,13 +1,13 @@
 ---
 slug: balsu-2026-3-ceyrek
 baslik: BALSU GIDA SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %2,6 düşmesiyle birlikte brüt kâr %1157,1 artmış; bu yüksek artış, brüt kâr marjının %12,5 seviyesine yükselmesine rağmen sektör medyanı %19,5'in altında kalmasını sağlamış.…
+ozet: Hasılat %2,6 azalsa da faaliyet kârı 0,06 milyar TL'ye yükselerek önceki dönemdeki –0,33 milyar TL'den iyileşti; bu artış, brüt kâr marjının %1,0'dan %12,5'e çıkmasıyla birlikte FAVÖK de 0,12 milyar TL'ye yükselmesinde etkili oldu.…
 sirket: BALSU GIDA SANAYİ VE TİCARET A.Ş.
 kod: BALSU
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-12-17
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,14 +18,14 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %2,6 düşmesiyle birlikte brüt kâr %1157,1 artmış; bu yüksek artış, brüt kâr marjının %12,5 seviyesine yükselmesine rağmen sektör medyanı %19,5'in altında kalmasını sağlamış. Faaliyet kârı ve FAVÖK, önceki dönemde negatif iken sıfırın üzerine çıkmış; bu iyileşme net kârın -%38,1 (sektör medyanı %0,1) seviyesinde kalmasına rağmen özkaynakların %178,0 artmasıyla özkaynak kârlılığının -%6,9 (sektör medyanı %0,1) olmasına yol açmış. Aktif toplamındaki %34,8 artış ve net borçtaki %8,7 yükseliş, cari oranı 1,43 (sektör medyanı 1,57) ve net borç/özkaynak oranını 1,16 (sektör medyanı 0,14) tutarak likidite ve finansal kaldıraçta sektöre göre daha düşük bir konuma işaret ediyor.
+Hasılat %2,6 azalsa da faaliyet kârı 0,06 milyar TL'ye yükselerek önceki dönemdeki –0,33 milyar TL'den iyileşti; bu artış, brüt kâr marjının %1,0'dan %12,5'e çıkmasıyla birlikte FAVÖK de 0,12 milyar TL'ye yükselmesinde etkili oldu. Net kâr hâlâ –0,72 milyar TL (%38,1 negatif) olarak sürse de özkaynak kârlılığı –%6,9'a (sektör medyanı %0,1) iyileşerek önceki dönemdeki –%18,8 seviyesinden geriledi.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%2,6 |
-| Brüt kâr | %1157,1 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | %178,0 |
 | Aktif toplamı | %34,8 |
 | Ticari alacaklar | %459,2 |

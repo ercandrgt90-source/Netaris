@@ -1,13 +1,13 @@
 ---
 slug: papil-2026-2-ceyrek
 baslik: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu iki negatif sonuç özkaynakların 0,34 milyar TL'ye (%27,0 azalarak) gerilemesiyle paralel bir seyir izledi; aktif toplamı ise 0,64 milyar TL'ye (%24,4 artarak) yükseldi.…
+ozet: FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu iki kâr kaleminin aynı dönemde negatifleşmesi brüt kâr marjının –%311,2'den –%6,0'a ve net kâr marjının %323,1'den –%1574,9'a kaymasıyla paralel bir seyre işaret ediyor; özkaynak 0,34 milyar TL'ye (%27,0 azalarak) gerilerken…
 sirket: PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.
 kod: PAPIL
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-12-22
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu iki negatif sonuç özkaynakların 0,34 milyar TL'ye (%27,0 azalarak) gerilemesiyle paralel bir seyir izledi; aktif toplamı ise 0,64 milyar TL'ye (%24,4 artarak) yükseldi. Net borç 0,08 milyar TL'ye (önceki dönemde –0,19 milyar TL) geçerken net borç/özkaynak oranı 0,24'e (önceki dönemde –0,40) yükseldi; aynı zamanda faaliyet nakit akışı 0,16 milyar TL'ye (önceki dönemde –0,03 milyar TL) çıkması, kâr kaybına rağmen likiditenin iyileştiğini gösteriyor. Brüt kâr marjı –%311,2 (önceki –%6,0) ve net kâr marjı –%1574,9 (önceki %323,1) gibi büyük negatif değişimler, özkaynak kârlılığının –%33,1'e (önceki %33,4) gerilemesiyle birlikte, şirketin kârlılık performansının düşüşte olduğunu, ancak cari oran 1,25 (önceki 23,27) ile sektör medyanı 0,97'ye yakın bir likidite seviyesini koruduğunu ortaya koyuyor.
+FAVÖK –0,04 milyar TL'ye gerilerken net kâr –0,11 milyar TL'ye düşmüş, bu iki kâr kaleminin aynı dönemde negatifleşmesi brüt kâr marjının –%311,2'den –%6,0'a ve net kâr marjının %323,1'den –%1574,9'a kaymasıyla paralel bir seyre işaret ediyor; özkaynak 0,34 milyar TL'ye (%27,0 azalarak) gerilerken aktif toplamı 0,64 milyar TL'ye (%24,4 artarak) yükselmiş, bu da özkaynak kârlılığının –%33,1'den %33,4'e ters yönde değişmesiyle ilişkilendirilebilir. Cari oran 1,25 (sektör medyanı 0,97) seviyesinde kalırken önceki dönemde 23,27'den dramatik bir düşüş göstermiş; net borç/özkaynak 0,24 (sektör medyanı 0,36) pozitif bir değere dönüşmüş, önceki dönemde –0,40 iken özkaynak azalmasıyla birlikte borç yapısında bir kayma olduğunu gösteriyor. Faaliyet nakit akışı 0,16 milyar TL'ye (önceki dönem –0,03 milyar TL) yükselmiş, bu artış yatırım harcamasının %24,9 artmasıyla birlikte şirketin likidite akışının iyileştiğini, ancak aynı anda kâr kalemlerinin negatifleşmesiyle net kâr marjı ve özkaynak kârlılığı gibi kârlılık göstergelerinin gerilediğini ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 

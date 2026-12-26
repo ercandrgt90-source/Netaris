@@ -1,13 +1,13 @@
 ---
 slug: rtalb-2026-3-ceyrek
 baslik: RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %27,2 artması brüt kârda %6,6 artışa yol açmış, ancak brüt kâr marjının %30,9 seviyesinde kalması sektör medyanının (%38,9) altında kalması net kârın -%234,8'e sürüklenmesine ve özkaynak kârlılığının -%7,0 olmasına neden olmuştur; bu arada faaliyet kârı sıfıra yükselirken, önceki dönemde…
+ozet: Hasılat reel olarak %27,2 arttı. Cari oran 4,23; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde. Brüt marj 6,0 puan daraldı (%37,0 → %30,9).
 sirket: RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.
 kod: RTALB
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sağlık
-tarih: 2026-11-24
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,2 artması brüt kârda %6,6 artışa yol açmış, ancak brüt kâr marjının %30,9 seviyesinde kalması sektör medyanının (%38,9) altında kalması net kârın -%234,8'e sürüklenmesine ve özkaynak kârlılığının -%7,0 olmasına neden olmuştur; bu arada faaliyet kârı sıfıra yükselirken, önceki dönemde negatif olan FAVÖK %228,6 artarak 0,01 milyar TL'ye ulaşmıştır. Özkaynakların %23,4 artması (2,88 milyar TL) ve aktif toplamının %31,9 artması (3,26 milyar TL) net borcun -0,06 milyar TL'ye (nakit fazlası) dönüşmesiyle birlikte cari oran 4,23'e yükselmiş, net borç/özkaynak oranı ise sektör medyanıyla aynı -0,02 seviyesinde kalmıştır. Faaliyet nakit akışı önceki dönemdeki 0,01 milyar TL'den %66,0 düşüşle 0,00 milyar TL'ye gerilemiş, yatırım harcaması ise %95,8 azalarak yine 0,00 milyar TL olarak sabit kalmıştır.
+Hasılat reel olarak %27,2 arttı. Cari oran 4,23; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde. Brüt marj 6,0 puan daraldı (%37,0 → %30,9).
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,15 +26,16 @@ Hasılatın %27,2 artması brüt kârda %6,6 artışa yol açmış, ancak brüt 
 | --- | ---: |
 | Hasılat | %27,2 |
 | Brüt kâr | %6,6 |
-| FAVÖK | %228,6 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Özkaynak | %23,4 |
 | Aktif toplamı | %31,9 |
 | Ticari alacaklar | %85,8 |
 | Stoklar | %56,4 |
-| Faaliyet nakit akışı | -%66,0 |
-| Yatırım harcaması | -%95,8 |
-| Serbest nakit akışı | -%49,0 |
-| Finansman gideri | -%67,6 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -80,15 +81,15 @@ Hasılatın %27,2 artması brüt kârda %6,6 artışa yol açmış, ancak brüt 
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 9 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %30,9 | %38,9 |
+| Brüt kâr marjı | %30,9 | %32,8 |
 | Net kâr marjı | -%234,8 | %2,1 |
-| Özkaynak kârlılığı | -%7,0 | %0,5 |
-| Cari oran | 4,23 | 2,36 |
-| Net borç / özkaynak | -0,02 | -0,02 |
+| Özkaynak kârlılığı | -%7,0 | %0,9 |
+| Cari oran | 4,23 | 1,45 |
+| Net borç / özkaynak | -0,02 | 0,03 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: dmrgd-2026-3-ceyrek
 baslik: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesine ve özkaynak kârlılığının %2,1'den %0,9'a düşmesine yansımıştır; net kâr %41,5 azalarak %5,1 lik net kâr marjını %9,7'den geriletmiş, ancak net kâr marjı sektör medyanı %0,1'in oldukça üzerindedir.…
+ozet: Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu da brüt kâr marjının %67,9'dan %58,0'a gerilemesine yol açmıştır; faaliyet kârı %39,0 azalarak 7,0 milyar TL'ye, net kâr ise %41,5 düşerek 2,0 milyar TL'ye gerilemiştir.…
 sirket: DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.
 kod: DMRGD
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-12-24
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu durum brüt kâr marjının %67,9'dan %58,0'a gerilemesine ve özkaynak kârlılığının %2,1'den %0,9'a düşmesine yansımıştır; net kâr %41,5 azalarak %5,1 lik net kâr marjını %9,7'den geriletmiş, ancak net kâr marjı sektör medyanı %0,1'in oldukça üzerindedir. Özkaynak %31,2 artarak 2,25 milyar TL'ye ulaşmış, aktif toplamı %34,8 yükselmiş ve cari oran 2,25'ten 2,04'e düşmüş olsa da hâlâ sektör medyanı 1,57'nin üzerindedir; net borç/özkaynak ise 0,00 seviyesinde kalmış. Faaliyet nakit akışı negatif (-0,23 milyar TL) ve yatırım harcaması %156,8 artarak 0,05 milyar TL'ye yükselmiş, bu da faaliyet kârının %39,0 düşmesi (%0,07'den %0,11'e) ile paralel bir likidite baskısı oluşturmuştur.
+Hasılat %10,6 artarken brüt kâr %5,6 düşmüş, bu da brüt kâr marjının %67,9'dan %58,0'a gerilemesine yol açmıştır; faaliyet kârı %39,0 azalarak 7,0 milyar TL'ye, net kâr ise %41,5 düşerek 2,0 milyar TL'ye gerilemiştir. Yatırım harcaması %156,8 artarak 0,05 milyar TL'ye çıkmış, faaliyet nakit akışı ise –0,23 milyar TL'ye (önceki dönem 0,13 milyar TL) dönmüş.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

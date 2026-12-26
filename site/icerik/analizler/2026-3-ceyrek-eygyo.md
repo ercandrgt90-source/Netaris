@@ -1,13 +1,13 @@
 ---
 slug: eygyo-2026-3-ceyrek
 baslik: EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %63,4 düşmesi brüt kârın da negatifleşmesine ve brüt kâr marjının %4,6 negatif seviyeye inmesine yol açtı; aynı dönemde faaliyet kârı ve FAVÖK de düşüşe paralel olarak -0,05 milyar TL'ye geriledi.…
+ozet: Hasılat reel olarak -%71,8 geriledi. Brüt marj 5,7 puan daraldı (%0,5 → -%5,2). Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 sirket: EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: EYGYO
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Gayrimenkul
-tarih: 2026-11-13
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,19 +18,20 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %63,4 düşmesi brüt kârın da negatifleşmesine ve brüt kâr marjının %4,6 negatif seviyeye inmesine yol açtı; aynı dönemde faaliyet kârı ve FAVÖK de düşüşe paralel olarak -0,05 milyar TL'ye geriledi. Net kârın -%137,0 negatif marjla -0,13 milyar TL'ye artması özkaynak kârlılığının -%6,3'e düşmesine ve özkaynakların %4,3 azalarak 2,03 milyar TL'ye gerilemesine eşlik ederken, aktif toplamının %7,6 artması net borcun %25,4 yükselerek 1,22 milyar TL'ye çıkmasıyla likiditeyi zayıflatan cari oran 0,91 ve net borç/özkaynak oranı 0,60'ın yükselmesine neden oldu. Faaliyet nakit akışı -0,26 milyar TL'ye derinleşirken yatırım harcaması sabit kalmış, bu da nakit çıkışının artmasıyla özkaynakların azalması arasındaki ilişkiyi pekiştiriyor.
+Hasılat reel olarak -%71,8 geriledi. Brüt marj 5,7 puan daraldı (%0,5 → -%5,2). Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | -%63,4 |
+| Hasılat | -%71,8 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | -%4,3 |
 | Aktif toplamı | %7,6 |
 | Ticari alacaklar | %2,3 |
 | Stoklar | -%23,6 |
 | Net borç | %25,4 |
-| Yatırım harcaması | -%22,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
@@ -74,15 +75,15 @@ Hasılatın %63,4 düşmesi brüt kârın da negatifleşmesine ve brüt kâr mar
 
 ## Sektör içindeki konum
 
-Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 28 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%4,6 | %64,3 |
-| Net kâr marjı | -%137,0 | %29,8 |
-| Özkaynak kârlılığı | -%6,3 | %0,9 |
-| Cari oran | 0,91 | 6,47 |
-| Net borç / özkaynak | 0,60 | 0,00 |
+| Brüt kâr marjı | -%5,2 | %54,1 |
+| Net kâr marjı | -%137,0 | %15,5 |
+| Özkaynak kârlılığı | -%6,3 | %0,4 |
+| Cari oran | 0,91 | 3,00 |
+| Net borç / özkaynak | 0,60 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
@@ -90,9 +91,8 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 28 şirket
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%63,4 geriledi.
-- Net kâr reel olarak -%6,7 geriledi.
-- Brüt marj 5,1 puan daraldı (%0,5 → -%4,6).
+- Hasılat reel olarak -%71,8 geriledi.
+- Brüt marj 5,7 puan daraldı (%0,5 → -%5,2).
 - Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

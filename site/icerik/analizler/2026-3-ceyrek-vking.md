@@ -1,13 +1,13 @@
 ---
 slug: vking-2026-3-ceyrek
 baslik: VİKİNG KAĞIT VE SELÜLOZ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %76,2 azaldı ve brüt kâr da negatif %39,1'e gerileyerek -0,02 milyar TL'ye düştü; aynı dönemde aktif toplamı %33,3 artarak 5,01 milyar TL'ye yükselirken net borç %61,1 artışla 4,63 milyar TL oldu, bu da cari oranın 0,04 seviyesine gerilemesine yol açtı.…
+ozet: Hasılat %76,2 azaldı; bu düşüş brüt kâr marjının %3,7'den –%39,1'e ve net kâr marjının –%135,4'ten –%572,5'e gerilemesiyle birlikte faaliyet ve FAVÖK kayıplarının artmasına (faaliyet kârı –0,12 milyar TL, FAVÖK –0,07 milyar TL) yol açtı.…
 sirket: VİKİNG KAĞIT VE SELÜLOZ A.Ş.
 kod: VKING
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Temel tüketim
-tarih: 2026-11-25
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,18 +18,19 @@ sayimlar:
 
 ## Özet
 
-Hasılat %76,2 azaldı ve brüt kâr da negatif %39,1'e gerileyerek -0,02 milyar TL'ye düştü; aynı dönemde aktif toplamı %33,3 artarak 5,01 milyar TL'ye yükselirken net borç %61,1 artışla 4,63 milyar TL oldu, bu da cari oranın 0,04 seviyesine gerilemesine yol açtı. Faaliyet kârı -0,12 milyar TL'ye geriledi ve FAVÖK -0,07 milyar TL olarak azaldı; net kâr ise -0,33 milyar TL'de sabit kaldı ve net kâr marjı -%572,5 seviyesinde seyrederek sektör medyanının -%0,8'inden çok daha düşük bir değer gösterdi. Faaliyet nakit akışı -0,31 milyar TL'ye düşerken yatırım harcaması 0,00 milyar TL'ye geriledi, bu da özkaynakların -0,27 milyar TL'ye düşmesine ve negatif özkaynak durumuna yol açtı.
+Hasılat %76,2 azaldı; bu düşüş brüt kâr marjının %3,7'den –%39,1'e ve net kâr marjının –%135,4'ten –%572,5'e gerilemesiyle birlikte faaliyet ve FAVÖK kayıplarının artmasına (faaliyet kârı –0,12 milyar TL, FAVÖK –0,07 milyar TL) yol açtı. Aktif toplamı %33,3 artarak 5,01 milyar TL'ye yükselirken net borç %61,1 artıp 4,63 milyar TL oldu; artan varlıkların büyük kısmı borçla finanse edildiği için özkaynak –0,27 milyar TL'ye geriledi. Cari oran 0,04'e düşerek sektör medyanı 1,57'nin çok altında kalırken, brüt kâr marjı ve net kâr marjı sektör medyanlarının (%19,5 ve %0,1) çok altında seyrediyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%76,2 |
+| Brüt kâr | karşılaştırılamaz |
 | Aktif toplamı | %33,3 |
 | Ticari alacaklar | -%56,9 |
 | Stoklar | -%65,1 |
 | Net borç | %61,1 |
-| Yatırım harcaması | -%70,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%6,9 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
@@ -76,13 +77,13 @@ Hasılat %76,2 azaldı ve brüt kâr da negatif %39,1'e gerileyerek -0,02 milyar
 
 ## Sektör içindeki konum
 
-Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 36 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%39,1 | %19,4 |
-| Net kâr marjı | -%572,5 | -%0,8 |
-| Cari oran | 0,04 | 1,60 |
+| Brüt kâr marjı | -%39,1 | %19,5 |
+| Net kâr marjı | -%572,5 | %0,1 |
+| Cari oran | 0,04 | 1,57 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

@@ -1,13 +1,13 @@
 ---
 slug: hatsn-2026-3-ceyrek
 baslik: HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %48,2 düşmesiyle brüt kâr negatif %20,3'e gerileyerek brüt kâr marjı sektör medyanının %23,0'ından çok altına indi ve bu durum faaliyet kârının da -%23,0 seviyesine, ardından FAVÖK ve net kârın sırasıyla -%5,0 ve -%21,2'ye düşmesine yol açtı; aynı dönemde özkaynak %10,2 artarken aktif…
+ozet: Hasılat 1,00 milyar TL'ye gerileyip önceki dönem 1,94 milyar TL'den %48,2 azaldı; bu düşüş brüt kârın –0,20 milyar TL'ye (önceki dönem 0,04 milyar TL) ve faaliyet kârının –0,23 milyar TL'ye (önceki dönem 0,06 milyar TL) kaymasına, dolayısıyla brüt kâr marjının –%20,3 (önceki dönem %2,2) ve net kâr…
 sirket: HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.
 kod: HATSN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-11-24
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %48,2 düşmesiyle brüt kâr negatif %20,3'e gerileyerek brüt kâr marjı sektör medyanının %23,0'ından çok altına indi ve bu durum faaliyet kârının da -%23,0 seviyesine, ardından FAVÖK ve net kârın sırasıyla -%5,0 ve -%21,2'ye düşmesine yol açtı; aynı dönemde özkaynak %10,2 artarken aktif toplamı %24,8 yükselmiş, bu da özkaynak kârlılığının -%3,2'ye gerilemesine ve cari oranın 0,95'e, net borç/özkaynak oranının ise 0,05'e düşmesine neden oldu.
+Hasılat 1,00 milyar TL'ye gerileyip önceki dönem 1,94 milyar TL'den %48,2 azaldı; bu düşüş brüt kârın –0,20 milyar TL'ye (önceki dönem 0,04 milyar TL) ve faaliyet kârının –0,23 milyar TL'ye (önceki dönem 0,06 milyar TL) kaymasına, dolayısıyla brüt kâr marjının –%20,3 (önceki dönem %2,2) ve net kâr marjının –%21,2 (önceki dönem %2,9) gerilemesine yol açtı. Aktif toplamı 9,53 milyar TL (önceki dönem 7,63 milyar TL) ve özkaynak 6,61 milyar TL (önceki dönem 6,00 milyar TL) artarken, cari oran 0,95 (önceki dönem 1,67) ve net borç/özkaynak 0,05 (önceki dönem 0,05) neredeyse sabit kalarak sektör medyanlarının (cari oran 1,37, net borç/özkaynak 0,20) altında seyretti. Net borç 0,35 milyar TL (önceki dönem 0,29 milyar TL) yükselmiş, faaliyet nakit akışı –0,02 milyar TL'ye (önceki dönem 0,30 milyar TL) ve yatırım harcaması 0,02 milyar TL'ye (önceki dönem 0,46 milyar TL) gerileyerek kârlılık ve likidite akışındaki zayıflığı yansıttı.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -76,15 +76,15 @@ Hasılatın %48,2 düşmesiyle brüt kâr negatif %20,3'e gerileyerek brüt kâr
 
 ## Sektör içindeki konum
 
-Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 74 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | -%20,3 | %23,0 |
-| Net kâr marjı | -%21,2 | -%0,1 |
-| Özkaynak kârlılığı | -%3,2 | %0,0 |
-| Cari oran | 0,95 | 1,39 |
-| Net borç / özkaynak | 0,05 | 0,16 |
+| Brüt kâr marjı | -%20,3 | %22,4 |
+| Net kâr marjı | -%21,2 | -%0,4 |
+| Özkaynak kârlılığı | -%3,2 | -%0,1 |
+| Cari oran | 0,95 | 1,37 |
+| Net borç / özkaynak | 0,05 | 0,20 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

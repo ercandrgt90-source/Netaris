@@ -1,13 +1,13 @@
 ---
 slug: ebebk-2026-3-ceyrek
 baslik: EBEBEK MAĞAZACILIK A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %14,4) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı.…
+ozet: Hasılatın %17,6 artması brüt kârın %26,1 yükselmesine, ardından brüt kâr marjının %36,6-den %39,2'ye çıkmasına yol açtı; brüt kârdaki artış faaliyet kârının %141,3 artmasını ve net kârın %115,1 yükselmesini destekledi.…
 sirket: EBEBEK MAĞAZACILIK A.Ş.
 kod: EBEBK
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-10-31
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, brüt kâr marjının %39,2'ye (sektör medyanı %14,4) çıkmasını sağladı; bu da faaliyet kârı ve net kârda sırasıyla %214,6 ve %179,1 artışa yansıdı. Özkaynakların %40,8 artması aktif toplamının %52,1 yükselmesiyle birlikte, net borcun -%176,5 değişerek negatif (nakit pozisyonu) hâle gelmesi, cari oranı sektör medyanı 1,13 ile aynı seviyede tutarken net borç/özkaynak oranını -0,08 (sektör medyanı 0,12) altında bırakmasını mümkün kıldı. Faaliyet nakit akışı neredeyse sabit kalırken (%1,7 artış) yatırım harcamasının %41,2 artması, büyüme odaklı sermaye harcamalarının kârlılık üzerindeki olumlu etkisini destekledi.
+Hasılatın %17,6 artması brüt kârın %26,1 yükselmesine, ardından brüt kâr marjının %36,6-den %39,2'ye çıkmasına yol açtı; brüt kârdaki artış faaliyet kârının %141,3 artmasını ve net kârın %115,1 yükselmesini destekledi. Özkaynakların %40,8 artması özkaynak kârlılığını %3,2-den %4,9'a taşıdı ve net borç/özkaynak oranının -0,08'e (negatif) gerilemesiyle birlikte şirketin borçsuz bir likidite pozisyonu oluştu. Faaliyet nakit akışı ise %20,9 azalarak 1,02 milyar TL'ye düştü, bu da artan kârların bir kısmının nakit dışı kalemlere (örneğin yatırım harcaması %15,3 artış) yönlendirildiğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, br�
 | Hasılat | %17,6 |
 | Brüt kâr | %26,1 |
 | Faaliyet kârı | %141,3 |
-| FAVÖK | %47,3 |
+| FAVÖK | %52,9 |
 | Net kâr | %115,1 |
 | Özkaynak | %40,8 |
 | Aktif toplamı | %52,1 |
@@ -64,7 +64,7 @@ Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, br�
 | Hasılat | 10,51 | 10,36 | 8,93 | 8,37 |
 | Brüt kâr | 4,12 | 3,82 | 2,97 | 3,10 |
 | Faaliyet kârı | 0,56 | 0,23 | -0,09 | 0,33 |
-| FAVÖK | 1,02 | 0,69 | 0,37 | 0,79 |
+| FAVÖK | 1,02 | 0,66 | 0,30 | 0,58 |
 | Net kâr | 0,31 | 0,33 | 0,08 | 0,01 |
 | Özkaynak | 6,40 | 5,74 | 5,08 | 4,57 |
 | Aktif toplamı | 20,99 | 18,82 | 16,55 | 14,62 |
@@ -80,15 +80,15 @@ Hasılatın %52,6 artması brüt kârın %63,6 yükselmesine paralel olarak, br�
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 33 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %39,2 | %14,4 |
-| Net kâr marjı | %3,0 | %1,8 |
-| Özkaynak kârlılığı | %4,9 | %0,5 |
-| Cari oran | 1,13 | 1,38 |
-| Net borç / özkaynak | -0,08 | 0,12 |
+| Brüt kâr marjı | %39,2 | %16,9 |
+| Net kâr marjı | %3,0 | -%2,1 |
+| Özkaynak kârlılığı | %4,9 | -%0,4 |
+| Cari oran | 1,13 | 1,32 |
+| Net borç / özkaynak | -0,08 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

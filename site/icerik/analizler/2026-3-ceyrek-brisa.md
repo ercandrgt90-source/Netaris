@@ -1,13 +1,13 @@
 ---
 slug: brisa-2026-3-ceyrek
 baslik: BRİSA BRİDGESTONE SABANCI LASTİK SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %27,5 artması brüt kârın %42,5 yükselmesine yol açmış; brüt kâr marjının %25,6 seviyesinde sabit kalması ise brüt kâr artışının büyük kısmının maliyetlerdeki düşüşten ziyade satış hacmindeki artıştan kaynaklandığını gösteriyor.…
+ozet: Hasılat %1,7 azalsa da brüt kâr %9,8 artmış, bu durum brüt kâr marjının %22,9'dan %25,6'ya yükselmesiyle tutarlı bir kâr marjı iyileşmesini gösterir; net kâr %36,7 artarak net kâr marjını %2,8'den %3,9'a çıkarırken, net borç %21,0 düşmüş ve net borç/özkaynak oranı 0,33'ten 0,20'ye gerileyerek…
 sirket: BRİSA BRİDGESTONE SABANCI LASTİK SANAYİ VE TİCARET A.Ş.
 kod: BRISA
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-10-31
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %27,5 artması brüt kârın %42,5 yükselmesine yol açmış; brüt kâr marjının %25,6 seviyesinde sabit kalması ise brüt kâr artışının büyük kısmının maliyetlerdeki düşüşten ziyade satış hacmindeki artıştan kaynaklandığını gösteriyor. Brüt kâr ve faaliyet kârı artışları, FAVÖK ve net kârda da sırasıyla %7,5 ve %77,4 artışa yansımış; bu artışlar, faaliyet nakit akışının %23,4 yükselmesi ve yatırım harcamasının %55,2 artmasıyla desteklenmiş.
+Hasılat %1,7 azalsa da brüt kâr %9,8 artmış, bu durum brüt kâr marjının %22,9'dan %25,6'ya yükselmesiyle tutarlı bir kâr marjı iyileşmesini gösterir; net kâr %36,7 artarak net kâr marjını %2,8'den %3,9'a çıkarırken, net borç %21,0 düşmüş ve net borç/özkaynak oranı 0,33'ten 0,20'ye gerileyerek finansal kaldıraçta azalma ve özkaynak %32,2 artışıyla desteklenmiştir. Faaliyet kârı %4,1 artış ve FAVÖK %1,5 yükselişi, faaliyet nakit akışının %1,6 düşmesine rağmen, artan aktif toplamı (%26,4) ve yatırım harcamasının (%24,9) büyümesiyle şirketin operasyonel kapasitesinin genişlediğini yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %27,5 artması brüt kârın %42,5 yükselmesine yol açmış; brüt
 | Hasılat | -%1,7 |
 | Brüt kâr | %9,8 |
 | Faaliyet kârı | %4,1 |
-| FAVÖK | %2,5 |
+| FAVÖK | %1,5 |
 | Net kâr | %36,7 |
 | Özkaynak | %32,2 |
 | Aktif toplamı | %26,4 |
@@ -67,7 +67,7 @@ Hasılatın %27,5 artması brüt kârın %42,5 yükselmesine yol açmış; brüt
 | Hasılat | 13,46 | 12,46 | 12,82 | 12,08 |
 | Brüt kâr | 3,45 | 3,06 | 2,88 | 3,17 |
 | Faaliyet kârı | 1,63 | 1,00 | 1,49 | 1,47 |
-| FAVÖK | 2,61 | 1,98 | 2,47 | 2,45 |
+| FAVÖK | 2,61 | 1,90 | 2,28 | 2,26 |
 | Net kâr | 0,53 | 0,24 | 0,03 | -0,20 |
 | Özkaynak | 30,18 | 28,11 | 26,15 | 23,63 |
 | Aktif toplamı | 65,92 | 60,10 | 56,31 | 52,03 |
@@ -83,15 +83,15 @@ Hasılatın %27,5 artması brüt kârın %42,5 yükselmesine yol açmış; brüt
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 33 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %25,6 | %14,4 |
-| Net kâr marjı | %3,9 | %1,8 |
-| Özkaynak kârlılığı | %1,7 | %0,5 |
-| Cari oran | 1,09 | 1,38 |
-| Net borç / özkaynak | 0,20 | 0,12 |
+| Brüt kâr marjı | %25,6 | %16,9 |
+| Net kâr marjı | %3,9 | -%2,1 |
+| Özkaynak kârlılığı | %1,7 | -%0,4 |
+| Cari oran | 1,09 | 1,32 |
+| Net borç / özkaynak | 0,20 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 

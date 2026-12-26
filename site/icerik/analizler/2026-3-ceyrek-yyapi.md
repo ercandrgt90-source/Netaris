@@ -1,13 +1,13 @@
 ---
 slug: yyapi-2026-3-ceyrek
 baslik: YEŞİL YAPI ENDÜSTRİSİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Faaliyet kârı ve FAVÖK aynı seviyede kalırken, net kâr -0,13 milyar TL'ye gerileyip önceki dönemdeki +0,11 milyar TL'den düşüş gösterdi; bu düşüş net kâr marjının -%3343,1'e (önceki %3406,8) ve özkaynak kârlılığının -%2,2'ye (önceki %2,0) kaymasına eşlik etti.…
+ozet: Faaliyet kârı ve FAVÖK aynı seviyede –0,03 milyar TL olarak kalırken net kâr –0,13 milyar TL'ye düşmüş; bu düşüş, faaliyet kârının negatif olmasının yanı sıra brüt kâr marjının –%319,5 (önceki –%212,3) seviyesine gerilemesinden kaynaklandığını gösteriyor.…
 sirket: YEŞİL YAPI ENDÜSTRİSİ A.Ş.
 kod: YYAPI
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-12-21
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı ve FAVÖK aynı seviyede kalırken, net kâr -0,13 milyar TL'ye gerileyip önceki dönemdeki +0,11 milyar TL'den düşüş gösterdi; bu düşüş net kâr marjının -%3343,1'e (önceki %3406,8) ve özkaynak kârlılığının -%2,2'ye (önceki %2,0) kaymasına eşlik etti. Özkaynak ve aktif toplamı sırasıyla %17,5 artışla 6,14 milyar TL ve %25,5 artışla 6,90 milyar TL'ye yükselirken, cari oran 5,70'e (önceki 5,01) çıkmış ve net borç/özkaynak -0,01'e (önceki 0,00) gerilemiştir; bu likidite artışı faaliyet nakit akışının -0,07 milyar TL'ye (önceki -1,14 milyar TL) iyileşmesiyle paralel seyretmiştir. Brüt kâr marjı -%319,5 (önceki -%212,3) seviyesine gerileyerek sektör medyanı %22,4'ün çok altında kalmıştır.
+Faaliyet kârı ve FAVÖK aynı seviyede –0,03 milyar TL olarak kalırken net kâr –0,13 milyar TL'ye düşmüş; bu düşüş, faaliyet kârının negatif olmasının yanı sıra brüt kâr marjının –%319,5 (önceki –%212,3) seviyesine gerilemesinden kaynaklandığını gösteriyor. Özkaynak 6,14 milyar TL'ye yükselmiş (önceki 5,22 milyar TL, %17,5 artış) ve aktif toplamı 6,90 milyar TL'ye (önceki 5,50 milyar TL, %25,5 artış) çıkmış; bu büyüme, cari oranın 5,70 (önceki 5,01) seviyesine yükselmesiyle birlikte likidite pozisyonunun güçlendiğini, net borç/özkaynak oranının ise –0,01 (önceki 0,00) olarak negatif kalmasıyla borç yükünün azaldığını ortaya koyuyor. Faaliyet nakit akışı –0,07 milyar TL'ye (önceki –1,14 milyar TL) iyileşmiş olması, negatif net kâr ve yüksek brüt kâr marjı negatifliğine rağmen nakit çıkışının azaldığını, bu da özkaynak artışı ve cari oran yükselişiyle paralel bir seyir izlediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

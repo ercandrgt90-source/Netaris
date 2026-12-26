@@ -1,13 +1,13 @@
 ---
 slug: isbir-2026-2-ceyrek
 baslik: İŞBİR HOLDİNG A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak 0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak 0,51 milyar TL'ye çıkmasına…
+ozet: Hasılat %14,7 azalsa da brüt kâr %4,1 artarak brüt kâr marjı %19,4'ten %23,7'ye yükselmiştir; bu durum faaliyet kârının %75,8 artıp 0,31 milyar TL'ye ulaşması ve net kâr marjının negatiften %2,5'e dönmesiyle birlikte net kârın -1,22 milyar TL'den 0,11 milyar TL'ye geçmesine yansımıştır.…
 sirket: İŞBİR HOLDİNG A.Ş.
 kod: ISBIR
 donem: 2026 2. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-22
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr marjının %23,7'ye yükselmesi, satışların azalmasına rağmen maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %75,8 artarak 0,31 milyar TL'ye ve FAVÖK'ün %36,2 artarak 0,51 milyar TL'ye çıkmasına yansımıştır. Net kârın önceki dönemdeki -1,22 milyar TL'den pozitif 0,11 milyar TL'ye dönmesi, özkaynakların %50,2 artarak 10,47 milyar TL'ye yükselmesi ve özkaynak kârlılığının %1,1'e (sektör medyanı %0,4) çıkmasıyla paralel bir gelişmedir. Aktif toplamının %34,9 artması net borcun %46,9 yükselmesiyle birlikte cari oranı 1,42 (sektör medyanı 1,28) ve net borç/özkaynak oranını 0,39 (sektör medyanı 0,44) seviyelerinde tutmuş, likidite ve finansal kaldıraçta sektöre göre daha sıkı bir yapı oluşturmuştur.
+Hasılat %14,7 azalsa da brüt kâr %4,1 artarak brüt kâr marjı %19,4'ten %23,7'ye yükselmiştir; bu durum faaliyet kârının %75,8 artıp 0,31 milyar TL'ye ulaşması ve net kâr marjının negatiften %2,5'e dönmesiyle birlikte net kârın -1,22 milyar TL'den 0,11 milyar TL'ye geçmesine yansımıştır. Yatırım harcaması %71,1 artarak 0,50 milyar TL'ye çıkmış, faaliyet nakit akışı ise -0,08 milyar TL'den -0,14 milyar TL'ye gerilemiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr 
 | Hasılat | -%14,7 |
 | Brüt kâr | %4,1 |
 | Faaliyet kârı | %75,8 |
-| FAVÖK | %36,2 |
+| FAVÖK | -%9,4 |
 | Özkaynak | %50,2 |
 | Aktif toplamı | %34,9 |
 | Ticari alacaklar | %26,5 |
@@ -64,7 +64,7 @@ Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr 
 | Hasılat | 4,57 | 4,92 | 5,36 | 5,45 |
 | Brüt kâr | 1,08 | 1,18 | 1,04 | 1,04 |
 | Faaliyet kârı | 0,31 | 0,63 | 0,18 | 0,18 |
-| FAVÖK | 0,51 | 0,82 | 0,37 | 0,38 |
+| FAVÖK | 0,51 | 0,68 | 0,56 | 0,34 |
 | Net kâr | 0,11 | 0,60 | -1,22 | -0,90 |
 | Özkaynak | 10,47 | 8,79 | 6,97 | 8,98 |
 | Aktif toplamı | 17,51 | 15,08 | 12,98 | 13,90 |
@@ -78,19 +78,11 @@ Hasılatın %14,7 düşmesi, brüt kârın %4,1 artmasıyla birlikte brüt kâr 
 
 *Dönemler **ardışık** çeyreklerdir ve her biri TMS 29 enflasyon muhasebesine göre düzenlenmiş tablolardan alınmıştır; aralarındaki fark **reeldir**. Yukarıdaki "bir yıl öncesine göre" bölümü ise aynı dönemi bir yıl öncesiyle kıyaslar — mevsimselliği dışarıda bırakmak için.*
 
-## Sektör içindeki konum
+## Sektör karşılaştırması bu dönem yapılmadı
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 4 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** en az 3 şirket yok, bu yüzden sektör medyanı üretilmedi ve karşılaştırma tablosu yazılmadı. İki şirketin ortasını "sektör medyanı" diye sunmak, ölçülmemiş bir şeyi ölçülmüş gibi göstermek olurdu.
 
-| Oran | Şirket | Sektör medyanı |
-| --- | ---: | ---: |
-| Brüt kâr marjı | %23,7 | %18,6 |
-| Net kâr marjı | %2,5 | %0,5 |
-| Özkaynak kârlılığı | %1,1 | %0,4 |
-| Cari oran | 1,42 | 1,28 |
-| Net borç / özkaynak | 0,39 | 0,44 |
-
-*Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
+Yukarıdaki **bir yıl öncesine göre** değişim ve ölçüm tablosu şirketin kendi geçmişine dayanıyor; onlar için kıyas kümesi gerekmiyor.
 
 ## Öne çıkan ölçümler
 

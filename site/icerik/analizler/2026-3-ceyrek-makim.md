@@ -1,13 +1,13 @@
 ---
 slug: makim-2026-3-ceyrek
 baslik: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %11,4 azaldı ve bu düşüş brüt kârın %14,6, faaliyet kârının %28,8 ve FAVÖK'ün %23,5 gerilemesiyle paralel seyretmiştir; brüt kâr marjı %32,0'dan %30,9'a gerileyerek sektör medyanı %22,4'ün üzerinde kalmıştır.…
+ozet: Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azalarak %11,4, %14,6, %28,8 ve %23,5 düşmüş; bu düşüşe paralel olarak brüt kâr marjı %32,0'dan %30,9'a gerilemişken net kâr marjı %9,9'dan %0,3'e ve özkaynak kârlılığı %5,0'dan %0,1'e önemli ölçüde gerilemiştir.…
 sirket: MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.
 kod: MAKIM
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-12-22
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %11,4 azaldı ve bu düşüş brüt kârın %14,6, faaliyet kârının %28,8 ve FAVÖK'ün %23,5 gerilemesiyle paralel seyretmiştir; brüt kâr marjı %32,0'dan %30,9'a gerileyerek sektör medyanı %22,4'ün üzerinde kalmıştır. Özkaynak %37,2 artış gösterirken net borç %75,6 yükselmiş, ancak net borç/özkaynak oranı 0,15 seviyesinde kalmış ve sektör medyanı 0,20'nin altında seyretmiştir; cari oran 1,97'ye yükselerek sektör medyanı 1,37'nin üzerindedir. Net kâr marjı %0,3'e gerilemiş ve önceki döneme göre düşmüş olsa da sektör medyanı –%0,4'ün üzerinde kalmıştır.
+Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre azalarak %11,4, %14,6, %28,8 ve %23,5 düşmüş; bu düşüşe paralel olarak brüt kâr marjı %32,0'dan %30,9'a gerilemişken net kâr marjı %9,9'dan %0,3'e ve özkaynak kârlılığı %5,0'dan %0,1'e önemli ölçüde gerilemiştir. Özkaynak ve aktif toplamı ise sırasıyla %37,2 ve %35,2 artarak 1,42 milyar TL ve 2,17 milyar TL seviyelerine yükselmiş; net borç da %75,6 artışla 0,22 milyar TL olmuş, ancak net borç/özkaynak oranı 0,12'den 0,15'e yükselerek sektör medyanı 0,20'nin altında kalmıştır. Cari oran 1,90'dan 1,97'ye yükselerek sektör medyanı 1,37'nin üzerinde seyretmiştir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

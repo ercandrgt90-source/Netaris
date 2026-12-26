@@ -1,13 +1,13 @@
 ---
 slug: paseu-2026-3-ceyrek
 baslik: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %19,4 artmasıyla birlikte aktif toplamı %94,5 ve özkaynak %84,2 yükselmiş; bu büyüme net borcun %451,5 artması ve net borç/özkaynak oranının 0,14'ten 0,42'ye çıkmasıyla finansal kaldıraçta belirgin bir artışa yol açmıştır.…
+ozet: Hasılatın %19,4 artması brüt kârı %6,6 yükselterek brüt kâr marjını %28,0'dan %25,0'a düşürmesine, faaliyet kârının %18,7 artması ise FAVÖK'ün %18,5 yükselmesine yol açtı; aynı zamanda özkaynak %84,2 artıp aktif toplamı %94,5 genişlerken net borç %451,5 artarak net borç/özkaynak oranını 0,14'ten…
 sirket: PASİFİK EURASİA LOJİSTİK DIŞ TİCARET A.Ş.
 kod: PASEU
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: Sanayi
-tarih: 2026-12-22
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %19,4 artmasıyla birlikte aktif toplamı %94,5 ve özkaynak %84,2 yükselmiş; bu büyüme net borcun %451,5 artması ve net borç/özkaynak oranının 0,14'ten 0,42'ye çıkmasıyla finansal kaldıraçta belirgin bir artışa yol açmıştır. Brüt kâr ve faaliyet kârı artarken net kâr %47,7 azaldığı için brüt kâr marjı %28,0'dan %25,0'e ve net kâr marjı %5,9'dan %2,6'ya gerilemiş, özkaynak kârlılığı da %1,7'den %0,5'e düşmüştür. Cari oran 2,06'dan 1,95'e hafif gerilemiş ancak sektör medyanı 1,37'nin hâlâ üzerindedir.
+Hasılatın %19,4 artması brüt kârı %6,6 yükselterek brüt kâr marjını %28,0'dan %25,0'a düşürmesine, faaliyet kârının %18,7 artması ise FAVÖK'ün %18,5 yükselmesine yol açtı; aynı zamanda özkaynak %84,2 artıp aktif toplamı %94,5 genişlerken net borç %451,5 artarak net borç/özkaynak oranını 0,14'ten 0,42'ye yükseltti ve cari oran 2,06'dan 1,95'e geriledi; net kâr %47,7 azalarak %2,6 net kâr marjı ve %0,5 özkaynak kârlılığına gerilemesi, kâr kalemlerinin artışına rağmen kâr marjlarının düşmesiyle ilişkilendirilebilir.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

@@ -1,13 +1,13 @@
 ---
 slug: klsyn-2026-3-ceyrek
 baslik: KOLEKSİYON MOBİLYA SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı.…
+ozet: Hasılatın %31,4 artmasıyla birlikte aktif toplamı %42,6 yükselerek 6,89 milyar TL'ye, özkaynak ise %28,0 artarak 4,17 milyar TL'ye ulaşmış; bu büyüme, net borçtaki %319,2 artışın (0,99 milyar TL) ardından net borç/özkaynak oranının 0,07'den 0,24'e çıkmasına yol açmış.…
 sirket: KOLEKSİYON MOBİLYA SANAYİ A.Ş.
 kod: KLSYN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-11-25
+tarih: 2026-12-26
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-0,01 milyar TL) geriledi, bu da net kârın %81,1 düşmesine rağmen net kâr marjının %1,1 olarak sektör ortalamasının üzerindeki pozitif bir değer elde etmesine yol açtı. Aktif toplamının %42,6 artışı net borcun %319,2 yükselmesiyle birlikte cari oranı 1,15'e, net borç/özkaynak oranını ise sektör medyanının 0,22'sine yakın 0,24 seviyesine taşıdı.
+Hasılatın %31,4 artmasıyla birlikte aktif toplamı %42,6 yükselerek 6,89 milyar TL'ye, özkaynak ise %28,0 artarak 4,17 milyar TL'ye ulaşmış; bu büyüme, net borçtaki %319,2 artışın (0,99 milyar TL) ardından net borç/özkaynak oranının 0,07'den 0,24'e çıkmasına yol açmış. Brüt kâr %24,2 artıp 0,32 milyar TL olurken brüt kâr marjı %43,6'dan %41,2'ye gerilemiş, faaliyet kârı ise -0,01 milyar TL'ye iyileşmiş; ancak net kâr marjı %7,8'den %1,1'e düşmüş ve özkaynak kârlılığı %1,4'ten %0,2'ye gerilemiştir. Cari oran 1,13'ten 1,15'e hafif yükselmiş (sektör medyanı 1,32) ve net borç/özkaynak 0,07'den 0,24'e çıkmış (sektör medyanı 0,19).
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -27,7 +27,7 @@ FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-
 | Hasılat | %31,4 |
 | Brüt kâr | %24,2 |
 | FAVÖK | %76,9 |
-| Net kâr | -%81,1 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %28,0 |
 | Aktif toplamı | %42,6 |
 | Ticari alacaklar | %238,3 |
@@ -78,15 +78,15 @@ FAVÖK %76,9 artarken faaliyet kârı negatiften daha az negatif bir seviyeye (-
 
 ## Sektör içindeki konum
 
-Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 66 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
+Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildiren** 77 şirketin **medyanına** göre yapılıyor. Medyan seçildi çünkü tek bir şirketin uç değeri ortalamayı tek başına taşıyabiliyor.
 
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
-| Brüt kâr marjı | %41,2 | %16,7 |
-| Net kâr marjı | %1,1 | -%1,9 |
+| Brüt kâr marjı | %41,2 | %16,9 |
+| Net kâr marjı | %1,1 | -%2,1 |
 | Özkaynak kârlılığı | %0,2 | -%0,4 |
-| Cari oran | 1,15 | 1,35 |
-| Net borç / özkaynak | 0,24 | 0,22 |
+| Cari oran | 1,15 | 1,32 |
+| Net borç / özkaynak | 0,24 | 0,19 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
