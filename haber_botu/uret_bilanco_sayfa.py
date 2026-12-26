@@ -742,6 +742,73 @@ def ret_yaz(kod: str, unvan: str, donem: str, neden: str,
     _ret_defterine_yaz(kod, unvan, donem, neden, model, ham, girdi)
 
 
+#: Bu kadar ICERIK reddinden sonra eski sayfa model beklemeden, kural
+#: ozetiyle yenileniyor -- bkz. `kural_ozeti`.
+#:
+#: IKI, UC DEGIL: olculdu (2026-12-23..25) -- bir kez reddedilip
+#: ikinci gece gecen sayfalar oldu (ALKLC, RUBNS), ama iki kez
+#: reddedilen yedi sayfanin HICBIRI ucuncude gecmedi. Her ek deneme
+#: haber yorumlariyla paylasilan kotadan bir cagri.
+ICERIK_RET_ESIGI = 2
+
+#: Sayaca GIRMEYEN retler: icerikle ilgisi olmayan, saglayici/kota
+#: kaynakli olanlar. Kota dolunca reddedilen sayfa "model bu sayfada
+#: basarisiz" demek degil; saymak kotanin bedelini sayfaya odetirdi.
+_ICERIK_DISI_RET = re.compile(r"^\s*(saglayici|sağlayıcı)|HTTP \d{3}",
+                              re.IGNORECASE)
+
+
+def icerik_ret_sayisi(kod: str, donem: str) -> int:
+    """`ai_ret`te bu sayfanin ICERIK sebebiyle kac kez reddedildigi.
+
+    Veritabani otomasyon akisinda geri yaziliyor, yani sayac geceler
+    boyunca kaliyor. Okunamazsa 0 -- kural ozetine KARAR VERDIREMEZ,
+    sayfa eskisi gibi modeli bekler.
+    """
+    try:
+        import contextlib                              # noqa: PLC0415
+        import sqlite3                                 # noqa: PLC0415
+        with contextlib.closing(sqlite3.connect(VT)) as b:
+            satirlar = b.execute(
+                "SELECT neden FROM ai_ret WHERE adres = ?",
+                (f"bilanco:{kod.upper()}:{donem}",)).fetchall()
+    except Exception:                                  # noqa: BLE001
+        return 0
+    return sum(1 for (nd,) in satirlar
+               if nd and not _ICERIK_DISI_RET.search(nd))
+
+
+def kural_ozeti(d, once, oran, medyan, sektor: str,
+                en_cok: int = 4) -> str:
+    """Sayfanin kendi olcumlerinden, MODEL OLMADAN kurulan ozet.
+
+    NEDEN VAR -- OLCULDU (2026-12-26)
+    ---------------------------------
+    Defter revizyonu 150 bilanco sayfasini bayatlatti ve yeniden
+    uretim 135'ini yeniledi. YAPRK, KATMR, EYGYO, RTALB, DOFRB, RODRG
+    ve EUKYO her gece reddedildi (oran yonu fiili sayilarla celisiyor).
+    "Yorumsuz sayfa yayimlanmiyor" karari yuzunden bu sayfalar ESKI
+    tablolariyla yayinda kaldi -- YAPRK hasilati defterden 26 puan
+    farkli, "reel" etiketiyle. Yanlis tablo, kural ozetinden kotu.
+
+    Ozet `one_cikan.bulgular`in maddeleri: sayfanin "Öne çıkan
+    ölçümler" bolumuyle AYNI islev, ayni veri. Her madde dayandigi
+    rakami tasiyor ve yon onun isaretinden okunuyor -- model fiil
+    secmiyor, yani oran yonu kusuru yapisal olarak olusamiyor.
+
+    YENI SAYFADA KULLANILMIYOR: yalnizca yayindaki eski sayfanin
+    ICERIK_RET_ESIGI kez reddedildigi durumda (bkz. `main`). Bos
+    donerse sayfa eskisi gibi atlanir.
+    """
+    lehte, aleyhte = one_cikan.bulgular(d, once, oran, medyan, sektor)
+    yarim = max(1, en_cok // 2)
+    secilen = lehte[:yarim] + aleyhte[:yarim]
+    # Bir taraf bossa digerinin payi kullaniliyor.
+    if len(secilen) < en_cok:
+        secilen += (lehte[yarim:] + aleyhte[yarim:])[:en_cok - len(secilen)]
+    return " ".join(b.metin.strip() for b in secilen).strip()
+
+
 #: Reddedilen yorumlarin GERI YAZILAN defteri.
 RET_DEFTERI = _KOK / "kaynak" / "bilanco_ai_ret.json"
 
@@ -1033,7 +1100,8 @@ DEFTERDEN: set[str] = set()
 
 
 def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
-                kuru=False, mali_not="", bitis_iso="") -> tuple[bool, str]:
+                kuru=False, mali_not="", bitis_iso="",
+                kural: bool = False) -> tuple[bool, str]:
     alt_sektor = bilgi.get("alt_sektor") or ""
     # VERI ONCE DEFTERDEN, SONRA AGDAN.
     #
@@ -1113,7 +1181,13 @@ def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
         degisimler=degisim_haritasi(d, once), oranlar_once=oran_once,
         karsilastirilamaz=karsilastirilamaz_kalemler(d, once))
 
-    metin, model, sebep, ham = bilanco_yorum.yorum_uret(girdi)
+    if kural:
+        # MODEL CAGRILMIYOR -- bkz. `kural_ozeti`. Asagidaki suzgec,
+        # oran yonu ve guvenlik kapilari AYNEN kosuyor.
+        metin = kural_ozeti(d, once, oran, medyan, sektor)
+        model, sebep, ham = "kural", "kural özeti boş", ""
+    else:
+        metin, model, sebep, ham = bilanco_yorum.yorum_uret(girdi)
     # CELISKILI YON CUMLELERI YAYINDAN ONCE ATILIYOR (2026-12-20).
     # Cumle duzeyinde: tek kotu cumle butun yorumu harcamasin. Hepsi
     # giderse yorum yok -- ve yorumsuz sayfa yayimlanmiyor.
@@ -2137,11 +2211,22 @@ def main() -> int:
         # Sayfanin geri kalani kiyasa bagli DEGIL: olcum tablosu, bir
         # yil oncesine gore degisim ve AI yorumu. Bolum yazilmiyor ve
         # NEDENI soyleniyor; bkz. `govde_kur`.
+        # TEKRAR TEKRAR REDDEDILEN ESKI SAYFA KURAL OZETIYLE -- bkz.
+        # `kural_ozeti`. Yalnizca defterle bayat, YAYINDAKI sayfa;
+        # yeni sayfa ve elle istenen sayfa modeli bekliyor.
+        _kural = False
+        if (kod.upper(), _donem) in _defter_ai:
+            _ret = icerik_ret_sayisi(kod, _donem)
+            if _ret >= ICERIK_RET_ESIGI:
+                _kural = True
+                print(f"  {kod}: {_ret} içerik reddi -- kural özetiyle "
+                      f"yazılıyor (model çağrısı yok)")
         islenen += 1
         ok, not_ = sirket_isle(kod, bilgi, sektor, _donem, oran,
                                _medyan, _n, kuru=n.kuru_calis,
                                mali_not=_mali_not,
-                               bitis_iso=_bitisler.get(kod.upper(), ""))
+                               bitis_iso=_bitisler.get(kod.upper(), ""),
+                               kural=_kural)
         # KAYNAGA NAZIK DAVRANMAK BU ADIMDA DA GECERLI.
         #
         # OLCULDU (2026-10-31, kosu #61): bu adim 20 sayfa yazdiktan
