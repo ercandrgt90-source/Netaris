@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 40,
+  "yorumlanan": 39,
   "haberler": [
     {
       "baslik": "Belediye Başkanı Vitali Kliçko: Ukrayna'nın başkentinde patlamalar meydana gelirken sakinler sığınaklara girmeye çağrıldı - FT muhabiri X'te",
@@ -290,6 +290,27 @@
       "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
+      "baslik": "Altın fiyatlarında son durum: İşte 26 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+      "baslik_kaynak": "Altın fiyatlarında son durum: İşte 26 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+      "ozet": "Altın fiyatları hafta sonunda da yatırımcıların gündemindeki yerini koruyor. Gram altın 6 bin TL'nin üzerinde seyrederken çeyrek altın 10 bin TL sınırına yakın fiyatlanıyor. Peki, bugün gram, çeyrek, yarım ve Cumhuriyet altını ne kadar? İşte 26 Aralık 2026 Cumartesi güncel altın fiyatları...",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/altin-fiyatlarinda-son-durum-iste-26-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940012",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Altın ve emtia",
+      "tarih": "2026-12-26",
+      "tarih_gorunur": "26 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/altin-ve-emtia-9-247b97b4.jpg",
+      "foto_atif": "TheBest123XD · CC BY-SA 4.0"
+    },
+    {
       "baslik": "En düşük emekli maaşında yeni hesaplama: Mert Nayır seyyanen zammı da ekleyip rakam verdi",
       "baslik_kaynak": "En düşük emekli maaşında yeni hesaplama: Mert Nayır seyyanen zammı da ekleyip rakam verdi",
       "ozet": "Sosyal Güvenlik Uzmanı Mert Nayır, yaklaşık 6 milyon emekliyi ilgilendiren en düşük emekli maaşı için enflasyon farkı ve seyyanen zam üzerinden hesaplama yaparak ocak ayına ilişkin beklentisini açıkladı.",
@@ -413,27 +434,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
       "foto_atif": "United Nation · PDM"
-    },
-    {
-      "baslik": "Dedektörle ararken buldular: 500 yıllık som altın. Tek elle taşınması zor",
-      "baslik_kaynak": "Dedektörle ararken buldular: 500 yıllık som altın! Tek elle taşınması zor",
-      "ozet": "İngiltere'de metal dedektörüyle arama yapan üç hobi meraklısı, yaklaşık 500 yıl öncesine ait son derece nadir bir tarihi eser ortaya çıkardı. Kral 8. Henry'nin eski av sahalarından birinde bulunan som altından yapılmış, değerli taşlarla süslenmiş koku küresinin (pomander) masa tenisi topu büyüklüğünde olduğu…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/dedektorle-ararken-buldular-500-yillik-som-altin-tek-elle-tasinmasi-zor-haberi-940000",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-12-26",
-      "tarih_gorunur": "26 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/altin-ve-emtia-8-882b68ff.jpg",
-      "foto_atif": "Stevebidmead · CC0"
     },
     {
       "baslik": "Borsada geri alımlar son dört yılın toplamına ulaştı",
@@ -645,30 +645,25 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Citi’nin 2027 USD/JPY tahmini: Temel faiz etkenleri ve kur hedefleri",
-      "baslik_kaynak": "Citi’nin 2027 USD/JPY tahmini: Temel faiz etkenleri ve kur hedefleri",
+      "baslik": "Rus LNG tankerleri AB yasağı öncesinde limanlara koşuyor",
+      "baslik_kaynak": "Rus LNG tankerleri AB yasağı öncesinde limanlara koşuyor",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://tr.investing.com/news/forex-news/citinin-2027-usdjpy-tahmini-temel-faiz-etkenleri-ve-kur-hedefleri-4204809",
+      "adres": "https://tr.investing.com/news/commodities-news/rus-lng-tankerleri-ab-yasag-oncesinde-limanlara-kosuyor-4204831",
       "kurum": "Investing",
       "kurum_tam": "Investing.com Türkiye",
-      "konu": "Döviz",
+      "konu": "Enerji",
       "tarih": "2026-12-26",
       "tarih_gorunur": "26 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Kur, ithalat maliyetinin ve döviz cinsi borç servisinin ortak değişkenidir. Üretimin ara malı ithalatına bağımlılığı yüksek olduğu için kur hareketi maliyet tarafına hızlı geçer.",
-      "kanallar": [
-        "İthalat maliyeti: ara malı ve enerji ithalatı döviz cinsinden fiyatlanır; kur hareketi üretici maliyetine doğrudan yansır.",
-        "Enflasyon geçişi: maliyet artışının tüketici fiyatına yansıma hızı, sektörün fiyatlama gücüne ve stok devir süresine bağlıdır.",
-        "Şirket bilançosu: döviz açık pozisyonu taşıyan şirkette kur farkı gideri kâr tablosuna yazılır; ihracatçıda ters yönde çalışır. Yön, şirketin net döviz pozisyonuna bağlıdır.",
-        "Dış borç servisi: döviz cinsi yükümlülüğün TL karşılığı değişir."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/doviz-10-fecd7a02.jpg",
-      "foto_atif": "Oldgayracist · CC0"
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
+      "foto_atif": "Sw257 · CC BY-SA 4.0"
     },
     {
       "baslik": "Kiraz, kayısı ve şeftalide yüzde 100'ü aşan artış üreticiyi mutlu etti",
@@ -694,6 +689,27 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/konut-ve-kira-8-07036aec.jpg",
       "foto_atif": "kallerna · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Van'da depremin hasar bilançosu",
+      "baslik_kaynak": "Van'da depremin hasar bilançosu",
+      "ozet": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yürütülen hasar tespit çalışmalarında, 1170 binadaki 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.haberturk.com/ekonomi/van-da-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi-3938058",
+      "kurum": "Habertürk",
+      "kurum_tam": "Habertürk",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-26",
+      "tarih_gorunur": "26 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-17-a6dd0c61.jpg",
+      "foto_atif": "Stephen Craven · CC BY-SA 2.0"
     },
     {
       "baslik": "\"Türkiye, artık enerjide bağımsız bir ülke olacak\"",
@@ -762,27 +778,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
       "foto_atif": "Kidfly182 · CC BY 4.0"
-    },
-    {
-      "baslik": "Rekabet Kurumu'ndan 27 restoran ve kahve zincirine soruşturma",
-      "baslik_kaynak": "Rekabet Kurumu'ndan 27 restoran ve kahve zincirine soruşturma!",
-      "ozet": "Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 şirket hakkında soruşturma açılmasına karar verdi. Starbucks, Caribou, Baydöner, Simit Sarayı ve TAB Gıda gibi markaların da yer aldığı incelemede, franchise sistemi üzerinden yürütülen ticari uygulamalar mercek altına alınacak.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.cnnturk.com/ekonomi/rekabet-kurumundan-27-restoran-ve-kahve-zincirine-sorusturma-starbucks-baydoner-ve-burger-king-de-listede-3513927",
-      "kurum": "CNN Türk",
-      "kurum_tam": "CNN Türk",
-      "konu": "Piyasa düzenlemesi",
-      "tarih": "2026-12-26",
-      "tarih_gorunur": "26 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/piyasa-duzenlemesi-7-24361cea.jpg",
-      "foto_atif": "Ank Kumar · CC BY-SA 4.0"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
@@ -2512,27 +2507,6 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
-      "baslik": "Fed Kurulu, en büyük ve en karmaşık bankalar için ek sermaye gereksiniminin, gereksinimi gözden geçiren nihai kural yürürlüğe girene kadar 31 Aralık 2027 tarihine kadar 2026 seviyelerinde tutulacağını duyurdu",
-      "baslik_kaynak": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "ozet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "kurum": "Fed",
-      "kurum_tam": "Federal Reserve",
-      "konu": "Bankacılık",
-      "tarih": "2026-12-22",
-      "tarih_gorunur": "22 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
-    },
-    {
       "baslik": "İngiltere Merkez Bankası açıklaması: Persia International Bank Plc",
       "baslik_kaynak": "Bank of England statement: Persia International Bank Plc",
       "ozet": "Statement from the Bank of England",
@@ -2746,6 +2720,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-10-bce0f56d.jpg",
       "foto_atif": "Tony Webster · CC BY 2.0"
+    },
+    {
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)",
+      "baslik_kaynak": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": false,
+      "bolge": "TR",
+      "adres": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/iktisadi+yonelim+istatistikleri+ve+reel+kesim+guven+endeksi",
+      "kurum": "TCMB",
+      "kurum_tam": "Türkiye Cumhuriyet Merkez Bankası",
+      "konu": "Borsa",
+      "tarih": "2026-12-21",
+      "tarih_gorunur": "21 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
+      "foto_atif": "Syced · CC0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."
