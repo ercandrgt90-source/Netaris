@@ -63,7 +63,31 @@ def temizle(metin: str) -> str:
     return _TABLO_CIZGI.sub(" ", metin)
 
 
+#: DESENIN KENDISI -- derlemeye bakmadan once. Derleme bugun temizse
+#: desenin bozuldugu (hicbir seyi yakalamadigi) da gorunmez.
+DOGRU_BULGU = ["2026 mart–mayıs dönemi dönemi ölçümleri", "bir bir arttı",
+               "faiz faiz kararı"]
+#: Mesru Turkce: kesme isaretli ek + "de/da" baglaci (2026-12-26).
+YANLIS_ALARM = ["2027'de de sıkı duruşunu", "Türkiye’de de enflasyon",
+                "ABD'de de faiz"]
+
+
+def desen_sinamasi() -> int:
+    kusur = 0
+    for c in DOGRU_BULGU:
+        if not DESEN.search(c):
+            print(f"DUSTU  desen tekrari YAKALAMIYOR: {c!r}")
+            kusur += 1
+    for c in YANLIS_ALARM:
+        if DESEN.search(c):
+            print(f"DUSTU  mesru Turkce tekrar sayiliyor: {c!r}")
+            kusur += 1
+    return kusur
+
+
 def main() -> int:
+    if desen_sinamasi():
+        return 1
     if not ICERIK.is_dir():
         print(f"DUSTU  içerik dizini yok: {ICERIK}")
         return 1

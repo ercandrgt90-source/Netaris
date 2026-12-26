@@ -1262,8 +1262,14 @@ def saglayici() -> str:
 #: uretim kapisi ile yayin korumasi FARKLI seyi elerdi -- bu depoda
 #: tam o kusur bir kez olculup kayda gecti ("ayni karari veren iki
 #: liste").
+#:
+#: KESME ISARETLI EK KELIME DEGIL (olculdu 2026-12-26): "2027'de de
+#: sıkı duruşunu" mesru Turkce -- ek + "de" baglaci. `\b` kesme
+#: isaretinden sonra da sinir sayiyordu; yayin korumasi bu cumleyle
+#: otomasyonu 08:17'den itibaren her kosuda durdurdu. Ilk kelimenin
+#: onunde kesme isareti ya da harf OLAMAZ.
 YINELENEN_KELIME = re.compile(
-    r"\b([0-9A-Za-zÇĞİÖŞÜçğıöşü]{2,})\s+\1\b")
+    r"(?<!['’ʼ])\b([0-9A-Za-zÇĞİÖŞÜçğıöşü]{2,})\s+\1\b")
 
 _DUZELTME = {
     "sayi": (
