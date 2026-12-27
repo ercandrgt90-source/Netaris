@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 36,
+  "yorumlanan": 35,
   "haberler": [
     {
       "baslik": "Suudi Arabistan liderliğindeki koalisyon: Yemen'deki Husiler Cidde elektrik santralindeki transformatörü vurdu - X'te yayımlanan gönderi",
@@ -747,32 +747,6 @@
       "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC BY-SA 4.0"
     },
     {
-      "baslik": "İran’dan yeni askeri yatırım hamlesi: Füze ve İHA üretimi sürecek",
-      "baslik_kaynak": "İran’dan yeni askeri yatırım hamlesi: Füze ve İHA üretimi sürecek",
-      "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, 2027 bütçe taslağında savunma altyapısının genel bütçedeki payının yüzde 5 yerine yüzde 12,9’a çıkarıldığını açıkladı. Pezeşkiyan, askeri personel ve emeklilerinin maaşlarının yüzde 60 artırılacağını, füze ve İHA üretiminin kesintisiz sürdürüleceğini belirtti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/dunya/irandan-yeni-askeri-yatirim-hamlesi-fuze-ve-iha-uretimi-surecek-haberi-852333",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-27",
-      "tarih_gorunur": "27 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
-      "foto_atif": "Peter Griffin · CC0"
-    },
-    {
       "baslik": "Tuncer Bakırhan cevapladı: Selahattin Demirtaş, DEM Parti'nin cumhurbaşkanı adayı olur mu?",
       "baslik_kaynak": "Tuncer Bakırhan cevapladı: Selahattin Demirtaş, DEM Parti'nin cumhurbaşkanı adayı olur mu?",
       "ozet": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan, Selahattin Demirtaş'ın olası cumhurbaşkanı adaylığına ilişkin soruya, adaylık konusunu henüz görüşmediklerini belirterek yanıt verdi.",
@@ -818,27 +792,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/istihdam-ve-ucret-9-46336a81.jpg",
       "foto_atif": "namisito · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "TOKİ’den 2026’da 199 bin konut teslimi: Bakan Kurum duyurdu",
-      "baslik_kaynak": "TOKİ’den 2026’da 199 bin konut teslimi: Bakan Kurum duyurdu",
-      "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TOKİ’nin bu yıl 199 bin 623 konutu hak sahiplerine teslim ettiğini, bugüne kadar üretilen toplam konut sayısının ise 1 milyon 770 bine ulaştığını açıkladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/tokiden-2026da-199-bin-konut-teslimi-bakan-kurum-duyurdu-haberi-940088",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Konut ve kira",
-      "tarih": "2026-12-27",
-      "tarih_gorunur": "27 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/konut-ve-kira-8-07036aec.jpg",
-      "foto_atif": "kallerna · CC BY-SA 4.0"
     },
     {
       "baslik": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
@@ -1021,6 +974,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
       "foto_atif": "Colin Stepney · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "TOKİ bu yıl 199.623 konut teslim etti",
+      "baslik_kaynak": "TOKİ bu yıl 199.623 konut teslim etti",
+      "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, bu yıl TOKİ ile 199 bin 623 konutun teslim edildiğini, üretilen toplam konut sayısının ise 1 milyon 770 bine çıktığını bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.haberturk.com/ekonomi/toki-bu-yil-199-623-konut-teslim-etti-3938158",
+      "kurum": "Habertürk",
+      "kurum_tam": "Habertürk",
+      "konu": "Konut ve kira",
+      "tarih": "2026-12-27",
+      "tarih_gorunur": "27 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/konut-ve-kira-7-63b59cb3.jpg",
+      "foto_atif": "Joseph23gt · CC BY-SA 4.0"
     },
     {
       "baslik": "BOTAŞ'ın 2027 doğalgaz iletim bedelleri belirlendi",
@@ -1235,6 +1209,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
       "foto_atif": "Peter Griffin · CC0"
+    },
+    {
+      "baslik": "Kuzey Koreli hacker'lar, ayrı bir grubun 6,3 milyar dolar çalmasından önce iki Binance yöneticisinin bilgisayarlarını ele geçirdi: WSJ",
+      "baslik_kaynak": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "ozet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-26",
+      "tarih_gorunur": "26 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC BY 2.0"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
