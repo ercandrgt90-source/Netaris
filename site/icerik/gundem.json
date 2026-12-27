@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 30,
+  "yorumlanan": 29,
   "haberler": [
     {
       "baslik": "Kuveyt Merkez Bankası: Kasım Ayında Özel Sektöre Verilen Banka Kredileri Yıllık Bazda %6,70 Arttı",
@@ -183,6 +183,32 @@
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
+      "baslik": "Bitcoin'de Noel rallisi kısa sürdü:Yılbaşından bu yana kayıp yüzde 44'e ulaştı",
+      "baslik_kaynak": "Bitcoin'de Noel rallisi kısa sürdü:Yılbaşından bu yana kayıp yüzde 44'e ulaştı",
+      "ozet": "Kripto para piyasalarında yılın son günlerine girilirken Bitcoin, Noel rallisiyle aştığı 50 bin dolar seviyesinde tutunamadı. Fed'in faiz artıracağına yönelik beklentiler ve likidite endişeleri fiyatları baskılarken Bitcoin'in yılbaşından bu yana kaybı yüzde 44'e ulaştı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/finans/kripto-para/bitcoinde-noel-rallisi-kisa-surduyilbasindan-bu-yana-kayip-yuzde-44e-ulasti-haberi-852312",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-27",
+      "tarih_gorunur": "27 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
+      "kanallar": [
+        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
+        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
+        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
+        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
+    },
+    {
       "baslik": "Araç kiralamada yeni dönem: Büyümenin yerini kârlılık alacak",
       "baslik_kaynak": "Araç kiralamada yeni dönem: Büyümenin yerini kârlılık alacak",
       "ozet": "Yılın ilk dokuz ayında 253 milyar TL’lik araç yatırımı gerçekleştiren araç kiralama sektörü, 2027’ye yeni düzenlemelerle girmeye hazırlanıyor. TOKKDER Başkanı Özarslan A.",
@@ -272,6 +298,48 @@
       "foto_atif": "Stevebidmead · CC0"
     },
     {
+      "baslik": "Rekabet Kurumu harekete geçti: 32 fenomenlere 'örtülü reklam' cezası",
+      "baslik_kaynak": "Rekabet Kurumu harekete geçti: 32 fenomenlere 'örtülü reklam' cezası",
+      "ozet": "Sosyal medya içerikleri ve markalarla gerçekleştirdikleri reklam çalışmalarıyla öne çıkan çok sayıda fenomen, Reklam Kurulu'nun aldığı kararla gündeme taşındı. Reklam veya işbirliği olduğunu belirtmeden ürün ve hizmet tanıtımı yaptıkları gerekçesiyle yürütülen inceleme sonucunda 32 kişi hakkında yaptırım kararı…",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/gundem/rekabet-kurumu-harekete-gecti-32-fenomenlere-ortulu-reklam-cezasi-haberi-940045",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Piyasa düzenlemesi",
+      "tarih": "2026-12-27",
+      "tarih_gorunur": "27 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/piyasa-duzenlemesi-9-29b01285.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
+      "baslik": "Elektrik faturasında 820 TL sınırı: Yeni dönem 1 Ocak'ta başlıyor",
+      "baslik_kaynak": "Elektrik faturasında 820 TL sınırı: Yeni dönem 1 Ocak'ta başlıyor",
+      "ozet": "Elektrikte yeni kademe uygulaması 1 Ocak itibarıyla yürürlüğe giriyor. Aylık faturası 820 lirayı geçen haneler devlet desteği kapsamı dışında kalacak. Yeni düzenlemeyle abonelerin yüzde 86'sı destek almaya devam edecek.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/elektrik-faturasinda-820-tl-siniri-yeni-donem-1-ocakta-basliyor-haberi-940044",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Enerji",
+      "tarih": "2026-12-27",
+      "tarih_gorunur": "27 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
+      "foto_atif": "W.carter · CC0"
+    },
+    {
       "baslik": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
       "baslik_kaynak": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
       "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları ne? İşte 27 Aralık 2026 Pazar gününe ilişkin döviz kuru fiyatları...",
@@ -291,32 +359,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/doviz-11-d1f90514.jpg",
       "foto_atif": "Ralff Nestor Nacor · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
-      "baslik_kaynak": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında elektrikte uygulanacak serbest tüketici limitini, BOTAŞ'ın gelir tavanını, doğal gaz iletim bedellerini ve elektrik, doğal gaz, petrol, LPG ile şarj ağı işletmeciliğine ilişkin lisans ücretlerini belirledi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Enerji",
-      "tarih": "2026-12-27",
-      "tarih_gorunur": "27 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
-      "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-11-0e06d6d4.jpg",
-      "foto_atif": "Djmaschek · CC BY-SA 3.0"
     },
     {
       "baslik": "Çin’de yapay zeka destekli siber saldırılar ödeme hesaplarını vurdu",
@@ -696,27 +738,6 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
-      "baslik": "Emekli promosyonunda yılın son fırsatı: Bankalar avantajları sundu, limit 1 milyon TL'ye ulaştı",
-      "baslik_kaynak": "Emekli promosyonunda yılın son fırsatı: Bankalar avantajları sundu, limit 1 milyon TL'ye ulaştı",
-      "ozet": "Aralık ayının son günlerine girilirken bankaların emekli maaşı promosyonları ve kredi kampanyaları öne çıktı. Ek ödüllerle birlikte emeklilere sağlanan avantajlar 35 bin TL'ye ulaşırken, faizsiz finansman ve ihtiyaç kredisi seçeneklerinde de farklı limitler sunuluyor. İşte banka banka güncel kampanyalar...",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonunda-yilin-son-firsati-bankalar-avantajlari-sundu-limit-1-milyon-tlye-ulasti-galeri-852300",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "İstihdam ve ücret",
-      "tarih": "2026-12-26",
-      "tarih_gorunur": "26 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/istihdam-ve-ucret-8-418ab6fc.jpg",
-      "foto_atif": "Greg Walters · CC BY 2.0"
-    },
-    {
       "baslik": "Borsada geri alımlar son dört yılın toplamına ulaştı",
       "baslik_kaynak": "Borsada geri alımlar son dört yılın toplamına ulaştı",
       "ozet": "Borsa İstanbul'da fon kriziyle birlikte yaşanan yüzde 30'a yakın düşüş şirketleri harekete geçirdi. Borsada oluşan piyasa değerlerinin gerçeği yansıtmadığını düşünen şirketler hem hisselerini desteklemek hem de yatırımcılarına güven vermek için hisse geri alımlarına yöneldi.",
@@ -872,32 +893,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
       "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "Etiyopya, RSF saldırılarının kendi topraklarından düzenlendiği iddialarını reddetti",
-      "baslik_kaynak": "Etiyopya, RSF saldırılarının kendi topraklarından düzenlendiği iddialarını reddetti",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/economy-news/etiyopya-rsf-saldrlarnn-kendi-topraklarndan-duzenlendigi-iddialarn-reddetti-4204811",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-26",
-      "tarih_gorunur": "26 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
