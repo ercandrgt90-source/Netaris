@@ -96,7 +96,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %70,2 arttı.
-- Net kâr reel olarak %1524,5 arttı.
 
 **Dikkat gerektirenler**
 

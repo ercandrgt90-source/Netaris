@@ -92,7 +92,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 68 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %1180,3 arttı.
 - Cari oran 2,75; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**

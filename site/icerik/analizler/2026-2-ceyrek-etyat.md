@@ -88,10 +88,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **m
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %351,6 arttı.
-
 **Dikkat gerektirenler**
 
 - Özkaynak kârlılığı %3,8; sektör medyanı %11,9.

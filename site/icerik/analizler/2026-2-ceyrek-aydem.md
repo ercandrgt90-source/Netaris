@@ -88,7 +88,6 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 24 şi
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %23,7 arttı.
-- Net kâr reel olarak %9342,0 arttı.
 - Cari oran 1,57; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 - Özkaynak kârlılığı %9,3; sektör medyanı %1,0.
 

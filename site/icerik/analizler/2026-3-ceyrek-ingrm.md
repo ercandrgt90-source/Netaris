@@ -104,7 +104,6 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin 
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%95,8 geriledi.
 - Özkaynak kârlılığı %0,1; sektör medyanı %1,6.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

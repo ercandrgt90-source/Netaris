@@ -77,7 +77,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %578,1 arttı.
-- Net kâr reel olarak %2178,7 arttı.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

@@ -101,7 +101,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%11,4 geriledi.
-- Net kâr reel olarak -%97,7 geriledi.
 - Faaliyet nakit akışı net kârın -%2286 kadarı; kâr ile nakit üretimi ayrışıyor.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

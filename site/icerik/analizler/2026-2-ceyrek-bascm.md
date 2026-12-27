@@ -97,7 +97,6 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 3 şirke
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %31,9 arttı.
-- Net kâr reel olarak %1486,5 arttı.
 
 **Dikkat gerektirenler**
 

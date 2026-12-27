@@ -100,7 +100,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %14,3 arttı.
-- Net kâr reel olarak %1603,8 arttı.
 - Brüt marj 2,9 puan genişledi (%11,4 → %14,3).
 - Cari oran 1,53; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 

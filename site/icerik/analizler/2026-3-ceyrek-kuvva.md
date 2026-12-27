@@ -96,7 +96,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şir
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%97,3 geriledi.
 - Brüt marj 58,5 puan daraldı (%10,4 → -%48,2).
 - Yatırım harcaması faaliyet nakit akışını aşıyor; aradaki fark dış kaynakla karşılanıyor.
 

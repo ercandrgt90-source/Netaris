@@ -96,7 +96,6 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin 
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %17580,0 arttı.
 - Özkaynak kârlılığı %3,7; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**

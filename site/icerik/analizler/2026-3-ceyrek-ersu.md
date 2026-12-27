@@ -102,7 +102,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şir
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%92,2 geriledi.
 - Brüt marj 171,1 puan daraldı (-%5,3 → -%176,4).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

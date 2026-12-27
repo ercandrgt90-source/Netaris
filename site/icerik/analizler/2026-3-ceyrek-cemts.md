@@ -96,7 +96,6 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirk
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %1414,6 arttı.
 - Cari oran 4,94; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**

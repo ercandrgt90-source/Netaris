@@ -62,7 +62,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 30 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %312908,3 arttı.
 - Net kâr reel olarak %179,3 arttı.
 
 **Dikkat gerektirenler**

@@ -88,7 +88,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %28,7 arttı.
 - Cari oran 5,70; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 
 **Dikkat gerektirenler**

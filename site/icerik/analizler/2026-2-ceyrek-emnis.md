@@ -83,7 +83,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %1917,4 arttı.
 - Brüt marj 4,6 puan genişledi (%21,1 → %25,7).
 
 **Dikkat gerektirenler**

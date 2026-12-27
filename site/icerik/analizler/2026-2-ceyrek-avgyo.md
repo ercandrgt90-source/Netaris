@@ -69,10 +69,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 32 şirket
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Net kâr reel olarak %3701,8 arttı.
-
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%17,9 geriledi.

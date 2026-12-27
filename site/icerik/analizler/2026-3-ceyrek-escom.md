@@ -84,7 +84,6 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin 
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %50152,7 arttı.
 - Özkaynak kârlılığı %2,0; sektör medyanı %1,6.
 
 **Dikkat gerektirenler**

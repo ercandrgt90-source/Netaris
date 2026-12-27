@@ -90,7 +90,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 3 şirketi
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %8746,6 arttı.
 - Özkaynak kârlılığı %3,3; sektör medyanı -%3,2.
 
 **Dikkat gerektirenler**

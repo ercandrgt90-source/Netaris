@@ -97,7 +97,6 @@ Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin 
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %5,3 arttı.
-- Net kâr reel olarak %1901,1 arttı.
 
 **Dikkat gerektirenler**
 

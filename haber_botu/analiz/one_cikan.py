@@ -151,6 +151,19 @@ def _degisim(simdi, once) -> float | None:
     return _yuzde_degisim(simdi, once)
 
 
+def _karsilastirilamaz(d, once, alan: str) -> bool:
+    """Tablo bu kalem icin "karşılaştırılamaz" yaziyor mu.
+
+    AYNI SAYFADA IKI KURAL VARDI (olculdu 2026-12-27): tablo
+    `oranlar.karsilastirilamaz_mi`yi uyguluyor, bu bolum
+    uygulamiyordu -- 73 sayfada tablo "karşılaştırılamaz", madde
+    "Net kâr reel olarak %17580,0 arttı" (DGATE). Kural tek yerde.
+    """
+    from oranlar import karsilastirilamaz_mi       # noqa: PLC0415
+    return karsilastirilamaz_mi(getattr(d, alan, None),
+                                getattr(once, alan, None))
+
+
 def _marj(kar, hasilat) -> float | None:
     if kar is None or not hasilat:
         return None
@@ -170,13 +183,15 @@ def bulgular(d, once=None, oran=None, medyan=None,
 
     # --- 1. HASILAT (reel) -------------------------------------
     y = _degisim(getattr(d, "hasilat", None), getattr(once, "hasilat", None))
-    if y is not None and abs(y) >= ESIK_DEGISIM:
+    if (y is not None and abs(y) >= ESIK_DEGISIM
+            and not _karsilastirilamaz(d, once, "hasilat")):
         cikti.append(Bulgu(y > 0, f"Hasılat reel olarak {_yuzde(y)} "
                                   f"{'arttı' if y > 0 else 'geriledi'}."))
 
     # --- 2. NET KAR (reel) -------------------------------------
     y = _degisim(getattr(d, "net_kar", None), getattr(once, "net_kar", None))
-    if y is not None and abs(y) >= ESIK_DEGISIM:
+    if (y is not None and abs(y) >= ESIK_DEGISIM
+            and not _karsilastirilamaz(d, once, "net_kar")):
         cikti.append(Bulgu(y > 0, f"Net kâr reel olarak {_yuzde(y)} "
                                   f"{'arttı' if y > 0 else 'geriledi'}."))
 

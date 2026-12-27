@@ -99,7 +99,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%92,2 geriledi.
 - Brüt marj 135,0 puan daraldı (%6,7 → -%128,3).
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*

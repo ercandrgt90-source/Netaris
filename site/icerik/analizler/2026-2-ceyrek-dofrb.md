@@ -98,7 +98,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %66,0 arttı.
-- Net kâr reel olarak %2330,9 arttı.
 - Faaliyet nakit akışı net kârın 1,58 katı; kâr nakde dönüyor.
 
 **Dikkat gerektirenler**

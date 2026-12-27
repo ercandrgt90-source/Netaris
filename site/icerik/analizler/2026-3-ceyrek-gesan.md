@@ -102,7 +102,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%100,0 geriledi.
 - Brüt marj 10,2 puan daraldı (%25,4 → %15,2).
 - Faaliyet nakit akışı net kârın -%804706 kadarı; kâr ile nakit üretimi ayrışıyor.
 

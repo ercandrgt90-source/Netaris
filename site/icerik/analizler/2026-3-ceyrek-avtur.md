@@ -91,15 +91,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 48 şirketin **
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
-## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %16,6 arttı.
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
-
 ## Bankada ve finans kuruluşunda hangi kalem okunur
 
 Bankaların gelir tablosunda **hasılat** kalemi, sanayi şirketlerindekiyle aynı anlama gelmez. Bir bankanın brüt faiz geliri, mevduata ödediği faizi içermez; şirkete kalan tutar **net faiz geliri**dir. Hasılatı tek başına okumak, maliyeti görmeden ciroya bakmak olur.

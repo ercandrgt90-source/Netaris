@@ -98,7 +98,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 **Dikkat gerektirenler**
 
-- Net kâr reel olarak -%81,1 geriledi.
 - Brüt marj 2,4 puan daraldı (%43,6 → %41,2).
 - Faaliyet nakit akışı net kârın -%540 kadarı; kâr ile nakit üretimi ayrışıyor.
 

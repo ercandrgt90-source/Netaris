@@ -95,7 +95,6 @@ Karşılaştırma Bilişim sektöründe **aynı dönemi bildiren** 36 şirketin 
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %34,2 arttı.
 - Brüt marj 2,4 puan genişledi (%7,1 → %9,6).
 
 **Dikkat gerektirenler**

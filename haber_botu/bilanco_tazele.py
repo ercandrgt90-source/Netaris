@@ -1033,6 +1033,87 @@ def anlamsiz_satirlari_kirp(metin: str) -> tuple[str, int]:
     return _bos_tablolari_at(nl.join(cikti)), kirpilan
 
 
+#: "Öne çıkan ölçümler" maddesi -> tablodaki kalem etiketi.
+_MADDE_KALEMI = re.compile(
+    r"^- (Hasılat|Net kâr) reel olarak (-?%)([\d.]+(?:,\d+)?) ")
+
+
+def karsilastirilamaz_maddeyi_kirp(metin: str) -> tuple[str, int]:
+    """Tablonun "karşılaştırılamaz" dedigi kalemin maddesini siler.
+
+    OLCULDU (2026-12-27): `one_cikan.bulgular` tablonun kuralini
+    (`oranlar.karsilastirilamaz_mi`) tasimiyordu; 73 sayfada tablo
+    "| Net kâr | karşılaştırılamaz |" derken madde "Net kâr reel
+    olarak %17580,0 arttı" diyordu (DGATE). Uretici duzeldi; bu,
+    YAYINDAKI sayfalar icin. Veri gerekmiyor -- ayni sayfanin kendi
+    tablosu ya da maddenin kendi sayisi yetiyor:
+
+      * tablo satiri "karşılaştırılamaz"  -> madde gider;
+      * maddedeki yuzde > KARSILASTIRILAMAZ_YUZDE -> tanim geregi
+        ayni kume (eski bicimli sayfada tablo hucresi sayi olabilir).
+
+    Bos kalan alt baslik ("**Dikkat gerektirenler**") ve tamamen
+    bos kalan bolum de gidiyor: uretici bulgusuz bolumu YAZMIYOR
+    (`one_cikan.markdown` bos liste doner).
+    """
+    import oranlar                                    # noqa: PLC0415
+    nl = chr(10)
+    satirlar = metin.split(nl)
+    kapali = set()
+    degisimde = False
+    for s in satirlar:
+        if s.startswith("## "):
+            degisimde = U.DEGISIM_BASLIGI in s
+        elif degisimde and s.startswith("|"):
+            h = [x.strip() for x in s.strip().strip("|").split("|")]
+            if len(h) >= 2 and h[1] == "karşılaştırılamaz":
+                kapali.add(h[0])
+    cikti, kirpilan, bolumde = [], 0, False
+    for s in satirlar:
+        if s.startswith("## "):
+            bolumde = s.strip() == "## Öne çıkan ölçümler"
+        m = _MADDE_KALEMI.match(s) if bolumde else None
+        if m:
+            y = float(m.group(3).replace(".", "").replace(",", "."))
+            if m.group(1) in kapali or y > oranlar.KARSILASTIRILAMAZ_YUZDE:
+                kirpilan += 1
+                continue
+        cikti.append(s)
+    if not kirpilan:
+        return metin, 0
+    return _bos_maddeleri_at(nl.join(cikti)), kirpilan
+
+
+def _bos_maddeleri_at(metin: str) -> str:
+    """Maddesi kalmayan alt basligi ve bolumu siler."""
+    nl = chr(10)
+    bas = metin.find(nl + "## Öne çıkan ölçümler" + nl)
+    if bas < 0:
+        return metin
+    son = metin.find(nl + "## ", bas + 1)
+    son = len(metin) if son < 0 else son
+    govde = metin[bas:son].split(nl)
+    # Yalnizca bos alt baslik ve ONU IZLEYEN bos satirlar gidiyor;
+    # sayfanin geri kalan bos satir duzenine dokunulmuyor (kirpilan
+    # sayfa uretilen sayfadan ancak silinen satirlarla ayrilsin).
+    temiz, atla = [], False
+    for i, s in enumerate(govde):
+        if atla and not s.strip():
+            continue
+        atla = False
+        if s.startswith("**") and s.endswith("**"):
+            j = i + 1
+            while j < len(govde) and not govde[j].strip():
+                j += 1
+            if j >= len(govde) or not govde[j].startswith("- "):
+                atla = True
+                continue
+        temiz.append(s)
+    if not any(s.startswith("- ") for s in temiz):
+        return metin[:bas] + metin[son:]
+    return metin[:bas] + nl.join(temiz) + metin[son:]
+
+
 def _bos_tablolari_at(metin: str) -> str:
     """Govdesi kalmayan tablo bolumunu basligiyla birlikte siler."""
     nl = chr(10)
@@ -1790,12 +1871,14 @@ def main() -> int:
             _y, _n = anlamsiz_satirlari_kirp(_m)
             _y, _n2 = anlamsiz_yuzdeyi_dus(_y)
             _n += _n2
+            _y, _n3 = karsilastirilamaz_maddeyi_kirp(_y)
+            _n += _n3
             if not _n:
                 continue
             _degisen += 1
             _satir += _n
             if not n.kuru_calis:
-                _p.write_text(_y, encoding='utf-8')
+                _p.write_text(_y, encoding='utf-8', newline='\n')
             if _degisen <= 8:
                 print(f'  {_p.stem:<26}{_n} satır')
         _kip = 'KURU' if n.kuru_calis else 'yazıldı'

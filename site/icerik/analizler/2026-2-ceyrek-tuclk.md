@@ -85,7 +85,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 68 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %3158,7 arttı.
 - Brüt marj 6,5 puan genişledi (%0,7 → %7,2).
 - Faaliyet nakit akışı net kârın 9,58 katı; kâr nakde dönüyor.
 

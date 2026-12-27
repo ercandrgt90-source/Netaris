@@ -350,32 +350,10 @@ def _degisim(simdi, once) -> float | None:
     return oranlar._yuzde_degisim(simdi, once)
 
 
-#: Bu yuzdenin USTUNDEKI degisim "karsilastirilamaz" yaziliyor.
-#:
-#: OLCULDU (2026-12-20, VBTYZ 2026 3. ceyrek): tabloda "Faaliyet kârı
-#: %7018,0", "Yatırım harcaması %10813,1"; ozet "faaliyet kârının %7018
-#: artmasına" diyordu. Taban sifira yakin oldugunda bolme bir olcum
-#: degil artik; okur dort haneli yuzdeyi buyume sanar.
-KARSILASTIRILAMAZ_YUZDE = 1000.0
-
-#: Bundan kucuk (mutlak) deger "sifira yakin": sayfada 0,00 ya da
-#: 0,01 milyar TL diye basiliyor. OSTIM'de faaliyet kari 0,00 milyar
-#: TL'ydi ve ozet "faaliyet kârının sıfıra yükselmesi" diyordu.
-SIFIRA_YAKIN_TL = 1e7
-
-
-def karsilastirilamaz_mi(simdi, once) -> bool:
-    """Iki donem var ama yuzde degisim okura bir sey olcmuyor mu.
-
-    Isaret degisimi BURADA DEGIL: o `oranlar._yuzde_degisim`de eleniyor
-    ve kendi diliyle anlatiliyor ("donem zararla kapandi").
-    """
-    if simdi is None or once is None:
-        return False
-    if abs(once) < SIFIRA_YAKIN_TL or abs(simdi) < SIFIRA_YAKIN_TL:
-        return True
-    y = oranlar._yuzde_degisim(simdi, once)
-    return y is not None and abs(y) > KARSILASTIRILAMAZ_YUZDE
+#: Kural `oranlar`da -- "Öne çıkan ölçümler" de ayni kurali kullaniyor.
+KARSILASTIRILAMAZ_YUZDE = oranlar.KARSILASTIRILAMAZ_YUZDE
+SIFIRA_YAKIN_TL = oranlar.SIFIRA_YAKIN_TL
+karsilastirilamaz_mi = oranlar.karsilastirilamaz_mi
 
 
 def karsilastirilamaz_kalemler(simdi, once) -> frozenset:
@@ -1299,6 +1277,63 @@ def _tazelik(iso: str) -> int:
 _DORT_HANE = re.compile(r"-?%\s?(\d{1,3}(?:\.\d{3})+|\d{4,})(?:,\d+)?")
 
 
+#: Yuzdesi bir DEGISIM degil SEVIYE olan bolumler -- olculdu
+#: (2026-12-27). Yeniden uretim bunlari degistiremez: sektor tablosu
+#: oranin kendisi ("| Net kâr marjı | %12583,9 |", METRO), "Öne çıkan"
+#: maddesi nakit/kar orani ("net kârın -%18519 kadarı", CWENE). Eski
+#: olcut sayfanin tamamina bakiyordu; bu sayfalar her gece yeniden
+#: uretildi ve kuyrugun basini tuttu: 22:30 ve 23:30 kosularinin
+#: yazdigi 23'er sayfanin 20'si AYNI sayfalardi.
+SEVIYE_BOLUMLERI = ("## Sektör içindeki konum", "## Öne çıkan ölçümler")
+
+
+def _yuzde_sayisi(m) -> float | None:
+    """`_DORT_HANE` eslesmesinin mutlak degeri (ondalik dahil)."""
+    try:
+        return float(m.group(0).lstrip("-%– ").replace("%", "").strip()
+                     .replace(".", "").replace(",", "."))
+    except ValueError:
+        return None
+
+
+def _bolumler(metin: str) -> list[str]:
+    return metin.split("\n## ")
+
+
+def _seviyesiz(metin: str) -> str:
+    """Metin, SEVIYE_BOLUMLERI cikarilmis halde."""
+    return "\n## ".join(
+        b for b in _bolumler(metin)
+        if not any(("\n" + "## " + b).startswith("\n" + s)
+                   or b.startswith(s) for s in SEVIYE_BOLUMLERI))
+
+
+def _seviye_degerleri(metin: str) -> set[float]:
+    """Sektor tablosundaki yuzdelerin mutlak degerleri."""
+    cikti: set[float] = set()
+    for b in _bolumler(metin):
+        if ("## " + b).startswith(SEVIYE_BOLUMLERI[0]):
+            for m in _DORT_HANE.finditer(b):
+                v = _yuzde_sayisi(m)
+                if v is not None:
+                    cikti.add(v)
+    return cikti
+
+
+def _seviye_mi(metin: str, m, seviye: set[float]) -> bool:
+    """Bu yuzde bir SEVIYE mi (degisim degil).
+
+    Iki olcut: sayfanin sektor tablosunda AYNEN duruyor, ya da hemen
+    onunde "marj" geciyor. Ikincisi ozetteki ONCEKI donem marji icin
+    ("net kâr marjının –%197.183,3'e (önceki –%165.872,7)", GOZDE):
+    o deger hicbir tabloda yok ama marj bir seviyedir -- marjdaki
+    DEGISIM puanla yaziliyor, yuzdeyle degil.
+    """
+    if _yuzde_sayisi(m) in seviye:
+        return True
+    return "marj" in metin[max(0, m.start() - 45):m.start()].lower()
+
+
 def _ozet_bolumu(metin: str) -> str:
     if OZET_BASLIGI not in metin:
         return ""
@@ -1355,12 +1390,16 @@ def ozet_kusuru(metin: str) -> bool:
     ozet = _ozet_bolumu(metin)
     if not ozet.strip():
         return False
+    # SAYFANIN KENDI TABLOSUNDAKI SEVIYE DEGISIM DEGIL. "net kâr marjı
+    # –%4439,4" (KUYAS) sektor tablosundaki oranin aynisi; yeniden
+    # uretim onu yine yazar ve sayfa her gece kuyruga geri girer
+    # (bkz. `SEVIYE_BOLUMLERI`).
+    seviye = _seviye_degerleri(metin)
     for m in _DORT_HANE.finditer(ozet):
-        try:
-            if float(m.group(1).replace(".", "")) > KARSILASTIRILAMAZ_YUZDE:
-                return True
-        except ValueError:
-            continue
+        v = _yuzde_sayisi(m)
+        if (v is not None and v > KARSILASTIRILAMAZ_YUZDE
+                and not _seviye_mi(ozet, m, seviye)):
+            return True
     if re.search(r"sıfıra\s+(yüksel|çık)", ozet, re.I):
         return True
     if bilanco_yorum.celiskili_cumleler(" ".join(ozet.split())):
@@ -1381,12 +1420,13 @@ def karsilastirilamaz_izi(metin: str) -> bool:
     duzeltiyor; yayindaki sayfa ancak yeniden uretimle duzeliyor
     (bkz. `anlamsiz_yuzde_sayfalari`).
     """
-    for m in _DORT_HANE.finditer(metin):
-        try:
-            if float(m.group(1).replace(".", "")) > KARSILASTIRILAMAZ_YUZDE:
-                return True
-        except ValueError:
-            continue
+    seviye = _seviye_degerleri(metin)
+    kalan = _seviyesiz(metin)
+    for m in _DORT_HANE.finditer(kalan):
+        v = _yuzde_sayisi(m)
+        if (v is not None and v > KARSILASTIRILAMAZ_YUZDE
+                and not _seviye_mi(kalan, m, seviye)):
+            return True
     return ozet_kusuru(metin)
 
 

@@ -332,6 +332,42 @@ def _yuzde_degisim(yeni: float | None, eski: float | None) -> float | None:
     return (yeni / eski - 1) * 100
 
 
+#: Bu yuzdenin USTUNDEKI degisim "karsilastirilamaz" yaziliyor.
+#:
+#: OLCULDU (2026-12-20, VBTYZ 2026 3. ceyrek): tabloda "Faaliyet kârı
+#: %7018,0", "Yatırım harcaması %10813,1"; ozet "faaliyet kârının %7018
+#: artmasına" diyordu. Taban sifira yakin oldugunda bolme bir olcum
+#: degil artik; okur dort haneli yuzdeyi buyume sanar.
+KARSILASTIRILAMAZ_YUZDE = 1000.0
+
+#: Bundan kucuk (mutlak) deger "sifira yakin": sayfada 0,00 ya da
+#: 0,01 milyar TL diye basiliyor. OSTIM'de faaliyet kari 0,00 milyar
+#: TL'ydi ve ozet "faaliyet kârının sıfıra yükselmesi" diyordu.
+SIFIRA_YAKIN_TL = 1e7
+
+
+def karsilastirilamaz_mi(simdi, once) -> bool:
+    """Iki donem var ama yuzde degisim okura bir sey olcmuyor mu.
+
+    TEK YER (2026-12-27). Kural `uret_bilanco_sayfa` icinde yaziliydi
+    ve yalnizca tabloya ve modele uygulaniyordu; ayni sayfanin "Öne
+    çıkan ölçümler" bolumunu kuran `one_cikan.bulgular` onu
+    TASIMIYORDU. Olculdu: 73 sayfada tablo "Net kâr |
+    karşılaştırılamaz" derken madde "Net kâr reel olarak %17580,0
+    arttı" diyordu (DGATE); EUKYO'nun kural ozeti de bu yuzden her
+    gece reddedildi. Iki tuketici, tek kural: burada.
+
+    Isaret degisimi BURADA DEGIL: o `_yuzde_degisim`de eleniyor
+    ve kendi diliyle anlatiliyor ("donem zararla kapandi").
+    """
+    if simdi is None or once is None:
+        return False
+    if abs(once) < SIFIRA_YAKIN_TL or abs(simdi) < SIFIRA_YAKIN_TL:
+        return True
+    y = _yuzde_degisim(simdi, once)
+    return y is not None and abs(y) > KARSILASTIRILAMAZ_YUZDE
+
+
 def _reel(nominal_yuzde: float, enflasyon_yuzde: float) -> float:
     """Nominal buyumeyi enflasyondan aritir.
 

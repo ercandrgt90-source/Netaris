@@ -94,10 +94,6 @@ Karşılaştırma İsteğe bağlı tüketim sektöründe **aynı dönemi bildire
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Net kâr reel olarak %2652,9 arttı.
-
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%13,5 geriledi.

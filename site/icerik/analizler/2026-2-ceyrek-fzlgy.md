@@ -70,18 +70,6 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 32 şirket
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
-## Öne çıkan ölçümler
-
-**Şirket lehine işleyenler**
-
-- Hasılat reel olarak %1589,3 arttı.
-
-**Dikkat gerektirenler**
-
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
-
 ## Gayrimenkul yatırım ortaklığında kâr nereden gelir
 
 GYO'ların kârı iki ayrı kaynaktan gelir ve ikisi aynı şey değildir: **kira geliri** (nakit yaratan, tekrarlayan) ve **yeniden değerleme kârı** (portföydeki gayrimenkulün değerinin yükselmesi). İkincisi nakit üretmez.

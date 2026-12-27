@@ -105,7 +105,6 @@ Karşılaştırma Sağlık sektöründe **aynı dönemi bildiren** 15 şirketin 
 **Dikkat gerektirenler**
 
 - Hasılat reel olarak -%5,1 geriledi.
-- Net kâr reel olarak -%72,8 geriledi.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
 

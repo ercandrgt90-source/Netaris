@@ -96,7 +96,6 @@ Karşılaştırma Temel malzeme sektöründe **aynı dönemi bildiren** 60 şirk
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %92,6 arttı.
-- Net kâr reel olarak %1105,6 arttı.
 - Brüt marj 12,8 puan genişledi (%35,8 → %48,6).
 
 **Dikkat gerektirenler**

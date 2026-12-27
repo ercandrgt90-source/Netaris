@@ -95,7 +95,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%73,2 geriledi.
 - Brüt marj 14,4 puan daraldı (-%22,2 → -%36,6).
 - Cari oran 0,53; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 

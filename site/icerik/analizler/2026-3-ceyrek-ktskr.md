@@ -89,7 +89,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 55 şir
 
 **Şirket lehine işleyenler**
 
-- Hasılat reel olarak %1511,8 arttı.
 - Brüt marj 83,8 puan genişledi (-%70,8 → %13,0).
 - Faaliyet nakit akışı net kârın 13,06 katı; kâr nakde dönüyor.
 

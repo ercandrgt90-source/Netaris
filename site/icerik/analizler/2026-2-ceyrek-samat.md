@@ -92,7 +92,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 55 şirketin **
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %15,9 arttı.
-- Net kâr reel olarak %1504,2 arttı.
 - Brüt marj 58,6 puan genişledi (%16,5 → %75,1).
 
 **Dikkat gerektirenler**

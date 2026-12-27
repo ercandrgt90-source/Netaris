@@ -87,7 +87,6 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 25 şi
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %31,8 arttı.
-- Net kâr reel olarak %1048,0 arttı.
 
 **Dikkat gerektirenler**
 

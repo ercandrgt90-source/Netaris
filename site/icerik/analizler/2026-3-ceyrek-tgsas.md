@@ -93,10 +93,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 104 şirketin *
 
 ## Öne çıkan ölçümler
 
-**Şirket lehine işleyenler**
-
-- Net kâr reel olarak %1803,4 arttı.
-
 **Dikkat gerektirenler**
 
 - Faaliyet nakit akışı net kârın -%67 kadarı; kâr ile nakit üretimi ayrışıyor.

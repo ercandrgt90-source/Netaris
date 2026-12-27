@@ -93,7 +93,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 4 şirketin **m
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%85,1 geriledi.
 - Brüt marj 305,2 puan daraldı (-%6,0 → -%311,2).
 - Özkaynak kârlılığı -%33,1; sektör medyanı -%22,9.
 

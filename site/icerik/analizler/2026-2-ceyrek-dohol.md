@@ -98,7 +98,6 @@ Karşılaştırma Sanayi sektöründe **aynı dönemi bildiren** 65 şirketin **
 
 **Şirket lehine işleyenler**
 
-- Net kâr reel olarak %3204,6 arttı.
 - Brüt marj 4,9 puan genişledi (%15,9 → %20,9).
 - Cari oran 1,59; dönen varlıklar kısa vadeli yükümlülüklerin üzerinde.
 

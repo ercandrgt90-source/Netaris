@@ -97,7 +97,6 @@ Karşılaştırma Kamu hizmetleri sektöründe **aynı dönemi bildiren** 37 şi
 **Şirket lehine işleyenler**
 
 - Hasılat reel olarak %180,4 arttı.
-- Net kâr reel olarak %15325,4 arttı.
 - Brüt marj 20,2 puan genişledi (-%6,2 → %14,0).
 
 **Dikkat gerektirenler**

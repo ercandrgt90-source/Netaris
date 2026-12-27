@@ -93,7 +93,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **m
 
 **Dikkat gerektirenler**
 
-- Hasılat reel olarak -%12,7 geriledi.
 - Özkaynak kârlılığı -%3,4; sektör medyanı %11,9.
 
 *Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
