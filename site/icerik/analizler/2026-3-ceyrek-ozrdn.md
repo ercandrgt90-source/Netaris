@@ -1,13 +1,13 @@
 ---
 slug: ozrdn-2026-3-ceyrek
 baslik: ÖZERDEN AMBALAJ SANAYİ A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %9,0 artması brüt kârı %110,0 yükselterek brüt kâr marjının %63,6 seviyesine ulaşmasını sağladı; brüt kârdaki bu yükseliş, faaliyet kârının negatiften pozitif 0,02 milyar TL'ye geçmesine ve FAVÖK'ün 0,00 milyar TL'den 0,06 milyar TL'ye çıkmasına yol açtı.…
+ozet: Hasılatın %9,0 artması brüt kârın %110,0 yükselmesine paralel olarak brüt kâr marjının %33,0'dan %63,6'ya çıkmasını sağladı; aynı dönemde özkaynak %22,1 azalarak 0,25 milyar TL'ye gerilerken aktif toplamı %32,0 artarak 0,53 milyar TL'ye yükseldi ve bu durum özkaynak kârlılığının -%6,6'dan -%0,1'e…
 sirket: ÖZERDEN AMBALAJ SANAYİ A.Ş.
 kod: OZRDN
 donem: 2026 3. çeyrek
 kategori: Bilanço Analizi
 sektor: İsteğe bağlı tüketim
-tarih: 2026-12-01
+tarih: 2026-12-27
 veri_kaynagi: Çeyreklik mali tablolardan türetildi; sektör medyanı Netaris hesabı
 kurgusal: hayir
 grafik_tur: sutun
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %9,0 artması brüt kârı %110,0 yükselterek brüt kâr marjının %63,6 seviyesine ulaşmasını sağladı; brüt kârdaki bu yükseliş, faaliyet kârının negatiften pozitif 0,02 milyar TL'ye geçmesine ve FAVÖK'ün 0,00 milyar TL'den 0,06 milyar TL'ye çıkmasına yol açtı. Aktif toplamının %32,0 artması özkaynakların %22,1 düşmesiyle birlikte özkaynak kârlılığının -%0,1 seviyesinde kalmasına ve net kârın hâlâ 0,00 milyar TL olmasına neden oldu. Net borcun -0,07 milyar TL'den 0,01 milyar TL'ye yükselmesi, cari oranı 1,35 (sektör medyanı 1,32) ve net borç/özkaynak oranını 0,03 (sektör medyanı 0,19) tutarak likidite ve finansal risk profilini iyileştirdi.
+Hasılatın %9,0 artması brüt kârın %110,0 yükselmesine paralel olarak brüt kâr marjının %33,0'dan %63,6'ya çıkmasını sağladı; aynı dönemde özkaynak %22,1 azalarak 0,25 milyar TL'ye gerilerken aktif toplamı %32,0 artarak 0,53 milyar TL'ye yükseldi ve bu durum özkaynak kârlılığının -%6,6'dan -%0,1'e iyileşmesine yansıyabilir. Cari oran 4,00'den 1,35'e gerileyerek sektör medyanı 1,32'ye yakınlaştı, bu da likidite yapısındaki değişimin özkaynak azalması ve aktif büyümesiyle ilişkili olduğunu gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -26,13 +26,17 @@ Hasılatın %9,0 artması brüt kârı %110,0 yükselterek brüt kâr marjının
 | --- | ---: |
 | Hasılat | %9,0 |
 | Brüt kâr | %110,0 |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | -%22,1 |
 | Aktif toplamı | %32,0 |
 | Ticari alacaklar | %73,9 |
 | Stoklar | %8,5 |
-| Faaliyet nakit akışı | %1504,7 |
-| Yatırım harcaması | %6692,9 |
-| Finansman gideri | %916,9 |
+| Net borç | karşılaştırılamaz |
+| Faaliyet nakit akışı | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
+| Serbest nakit akışı | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 
