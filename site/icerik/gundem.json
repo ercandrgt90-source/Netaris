@@ -31,6 +31,27 @@
   "yorumlanan": 38,
   "haberler": [
     {
+      "baslik": "Krediler ve İskontolar için Ortalama Sözleşme Faiz Oranları (Kasım)",
+      "baslik_kaynak": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": false,
+      "bolge": "DUNYA",
+      "adres": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "kurum": "BoJ",
+      "kurum_tam": "Japonya Merkez Bankası",
+      "konu": "Para politikası",
+      "tarih": "2026-12-29",
+      "tarih_gorunur": "29 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
+    },
+    {
       "baslik": "ABD Merkez Komutanlığı: Hürmüz Boğazı'na mayın döşediğinden şüphelenilen İran deniz dronu imha edildi",
       "baslik_kaynak": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
       "ozet": "",
@@ -2717,27 +2738,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
       "foto_atif": "Huhu Uet · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Enerji Bakanlığı, Beş Eyaletteki Yedi Rafineride Kapasiteyi Artırmak İçin Savunma Üretimi Yasası Kapsamındaki Fonları Kullanacak",
-      "baslik_kaynak": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
-      "ozet": "The U.S. Department of Energy today announced more than $26 million in Defense Production Act Title III funding to modernize and expand seven refineries across five states.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": false,
-      "bolge": "DUNYA",
-      "adres": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
-      "kurum": "DOE",
-      "kurum_tam": "ABD Enerji Bakanlığı",
-      "konu": "Enerji",
-      "tarih": "2026-12-22",
-      "tarih_gorunur": "22 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-19-7f38d155.jpg",
-      "foto_atif": "Calistemon · CC BY-SA 4.0"
     }
   ],
   "sinir_notu": "Yukarıdaki maddeler yapısal aktarım kanallarıdır, öngörü değildir. Etkinin ne zaman ve ne ölçüde görüleceği kur seviyesi, vergi düzenlemeleri ve sözleşme yapılarına bağlı olarak değişir; bu sayfada bir büyüklük tahmini yapılmamaktadır."
