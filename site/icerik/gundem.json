@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 37,
+  "yorumlanan": 38,
   "haberler": [
     {
       "baslik": "17 ve 18 Aralık 2026 Tarihli Para Politikası Toplantısında Belirtilen Görüşlerin Özeti",
@@ -742,6 +742,27 @@
       "foto_atif": "Peter Griffin · CC0"
     },
     {
+      "baslik": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "baslik_kaynak": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "ozet": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+      "cevrildi": false,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2026-12-28",
+      "tarih_gorunur": "28 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/istihdam-ve-ucret-9-46336a81.jpg",
+      "foto_atif": "namisito · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Bitcoin madenciliği zorluğu %5,9 azaldı ve böylece 2026, zorluğun azaldığı ilk yıl oldu",
       "baslik_kaynak": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
       "ozet": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
@@ -902,6 +923,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
       "foto_atif": "Norbert Nagel · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Yen, BOJ’un politika sinyallerinin ardından 5 aylık dibe geriledi",
+      "baslik_kaynak": "Yen, BOJ’un politika sinyallerinin ardından 5 aylık dibe geriledi",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/forex-news/yen-bojun-politika-sinyallerinin-ardndan-5-aylk-dibe-geriledi-4204888",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Para politikası",
+      "tarih": "2026-12-28",
+      "tarih_gorunur": "28 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
+      "kanallar": [
+        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
+        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
+        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
+        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
     },
     {
       "baslik": "Altın fiyatları Fed faiz artışı beklentileri ve güçlü dolarla geriledi",
@@ -2000,48 +2047,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
       "foto_atif": "Peter Griffin · CC0"
-    },
-    {
-      "baslik": "Trump, Çin’e yapay zeka çipi ihracatını kısıtlayan yasayı onaylamadı",
-      "baslik_kaynak": "Trump, Çin’e yapay zeka çipi ihracatını kısıtlayan yasayı onaylamadı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/stock-market-news/trump-cine-yapay-zeka-cipi-ihracatn-kstlayan-yasay-onaylamad-4204874",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-27",
-      "tarih_gorunur": "27 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
-      "foto_atif": "Huhu Uet · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Bir haftada %22 yükselen İş Bankası hisseleri hâlâ ucuz mu?",
-      "baslik_kaynak": "Bir haftada %22 yükselen İş Bankası hisseleri hâlâ ucuz mu?",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/stock-market-news/bir-haftada-22-yukselen-is-bankas-hisseleri-hala-ucuz-mu-4204872",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2026-12-27",
-      "tarih_gorunur": "27 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-11-39672784.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "İsrail ordusu: Hizbullah Genelkurmay Başkanı'nı vurduk ve öldürdük",
