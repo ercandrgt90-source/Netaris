@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %32,3 düşmesi, faaliyet ve FAVÖK kayıplarının –0,04 milyar TL'ye (önceki –0,06 milyar TL) iyileşmesiyle birlikte, net kârın –1,27 milyar TL'ye (önceki +0,06 milyar TL) gerilemesine paralel bir seyir izledi; özkaynakların %19,6 azalması (2,07 milyar TL) ise net borcun %68,6 düşerek 0,05 milyar TL'ye inmesiyle net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,02) gerilemesinde yansıyor. Brüt kâr marjı –%18,7'ye (önceki –%76,0) yükselirken net kâr marjı –%4439,4 (önceki %153,5) ve özkaynak kârlılığı –%61,4 (önceki %2,5) dramatik bir düşüş gösterdi; bu, cari oranın 1,39'dan (önceki 2,20) sektör medyanı 1,23'e yakın seviyeye gerilemesiyle likidite baskısının hafiflediğini, ancak kârlılıkta ciddi bir gerilemenin sürdüğünü ortaya koyuyor.
+Hasılatın %32,3 düşmesi, faaliyet ve FAVÖK kayıplarının –0,04 milyar TL'ye (önceki –0,06 milyar TL) iyileşmesiyle birlikte, net kârın –1,27 milyar TL'ye (önceki +0,06 milyar TL) gerilemesine paralel bir seyir izledi; özkaynakların %19,6 azalması (2,07 milyar TL) ise net borcun %68,6 düşerek 0,05 milyar TL'ye inmesiyle net borç/özkaynak oranının 0,02'ye (sektör medyanı 0,02) gerilemesinde yansıyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
