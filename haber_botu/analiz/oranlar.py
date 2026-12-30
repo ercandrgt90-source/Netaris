@@ -399,9 +399,46 @@ def _buyume(
     return Buyume(ad=ad, esas=esas, ham=ham, reel=reel)
 
 
+#: Mutlak degeri bunu asan marj OLCULMEMIS sayilir (None).
+#:
+#: Marj "hasilatin ne kadari kara kaldi" sorusunun cevabi. Kalem
+#: hasilatin on katini astiginda kar hasilattan gelmiyor demektir
+#: (holding satis kazanci, deger artisi, hasilati neredeyse durmus
+#: sirket) ve sayi bir marj olcmuyor. Olculdu (2026-12-31): METRO
+#: hasilat 0,02 milyar TL, net kar 2,89 milyar TL -> "net kâr marjı
+#: %12583,9", ozet de "medyanin cok uzerinde" diye siraladi; GOZDE
+#: -%197183,3. 13 sayfa. Esik `KARSILASTIRILAMAZ_YUZDE` ile AYNI
+#: gerekce: %1000'i asan oran bir buyukluk olcmuyor.
+MARJ_TAVANI = KARSILASTIRILAMAZ_YUZDE
+
+
+def marj_anlamli(yuzde: float | None) -> bool:
+    """Yuzde cinsinden marj bir marj olcuyor mu."""
+    return yuzde is not None and abs(yuzde) <= MARJ_TAVANI
+
+
+#: `sektor_ozet.json`daki sirket oranlarindan MARJ olanlar.
+_MARJ_ANAHTARLARI = ("brut_marj", "net_marj")
+
+
+def anlamli_oranlar(oran: dict | None) -> dict:
+    """`sektor_ozet.json` sirket kaydindan marj tavanini asanlari atar.
+
+    Ozet dosyasi `_oranlari` ile yazilir ve o artik tavani uyguluyor;
+    ama dosya bir sonraki bilanco kosusuna kadar ESKI hesabi tasir.
+    Okuyan her yer (sayfa, tazeleme, mobil besleme) bu islevden
+    gecmezse kural bir yuzeyde uygulanip otekinde uygulanmaz.
+    """
+    return {k: v for k, v in (oran or {}).items()
+            if k not in _MARJ_ANAHTARLARI or marj_anlamli(v)}
+
+
 def _marj(pay: float | None, hasilat: float) -> float | None:
     o = _bol(pay, hasilat)
-    return o * 100 if o is not None else None
+    if o is None:
+        return None
+    y = o * 100
+    return y if marj_anlamli(y) else None
 
 
 def _yuz(oran: float | None) -> float | None:

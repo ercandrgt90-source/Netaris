@@ -233,6 +233,63 @@ esit(U.karsilastirilamaz_izi("## Özet\n\n" + m7 + "\n\n## X\n"), False,
 esit(U.kural_ozeti(NS(hasilat=5 * M), NS(hasilat=4.9 * M), {}, {}, "Finans"),
      "", "karsilastirilamaz kalem de yoksa bos")
 
+print("8. MARJ TAVANI: HASILATIN ON KATINI ASAN KALEM MARJ DEGIL")
+# METRO 2026 Q3: hasilat 0,02 milyar TL, net kar 2,89 milyar TL.
+esit(oranlar._marj(2.89 * M, 0.023 * M), None, "METRO net marji olculmedi")
+esit(oranlar._marj(-11 * M, 1 * M), None, "eksi yonde de tavan")
+esit(oranlar._marj(10 * M, 1 * M), 1000.0, "tavanin kendisi marjdir")
+esit(oranlar._marj(0.07 * M, 1 * M) is not None, True, "olagan marj kalir")
+import uret_bilanco                    # noqa: E402
+_d8 = NS(hasilat=0.023 * M, brut_kar=0.021 * M, net_kar=2.89 * M,
+         ozkaynak=8.19 * M, donen_varliklar=1 * M,
+         kisa_vadeli_yukumlulukler=2 * M, net_borc=-0.04 * M)
+_o8 = uret_bilanco._oranlari(_d8)
+esit("net_marj" in _o8, False, "sektor ozetine anlamsiz marj yazilmiyor")
+esit("brut_marj" in _o8 and "roe" in _o8, True, "diger oranlar yaziliyor")
+esit(one_cikan._marj(2.89 * M, 0.023 * M), None,
+     "one_cikan ayni tavani kullaniyor")
+esit(oranlar.anlamli_oranlar({"net_marj": 12583.9, "roe": 35.3,
+                              "brut_marj": 91.1}),
+     {"roe": 35.3, "brut_marj": 91.1}, "eski ozet dosyasi suzuluyor")
+esit(oranlar.anlamli_oranlar({"net_marj": -7.1, "cari_oran": 1500.0}),
+     {"net_marj": -7.1, "cari_oran": 1500.0},
+     "marj olmayan oran tavana tabi degil")
+esit(oranlar.anlamli_oranlar(None), {}, "kayit yoksa bos")
+# Ozet dosyasini okuyan UC yuzey de suzgecten geciyor.
+for _ad in ("uret_bilanco_sayfa.py", "bilanco_tazele.py",
+            "bilanco_besleme.py"):
+    esit("anlamli_oranlar(" in (_KOK / _ad).read_text(encoding="utf-8"),
+         True, f"{_ad} ozet oranini suzuyor")
+# Brut marj maddesi anlamsiz marjla kurulmuyor.
+_l8, _a8 = one_cikan.bulgular(
+    NS(hasilat=0.02 * M, brut_kar=0.5 * M),
+    NS(hasilat=1 * M, brut_kar=0.4 * M), {}, {}, "Sanayi")
+esit(any("Brüt marj" in b.metin for b in _l8 + _a8), False,
+     "anlamsiz brut marjla madde yok")
+
+sayfa8 = ("## Özet\n\nMetin.\n\n" + U.KIYAS_BASLIGI + "\n\nGiris.\n\n"
+          "| Oran | Şirket | Sektör medyanı |\n| --- | ---: | ---: |\n"
+          "| Brüt kâr marjı | %91,1 | %41,5 |\n"
+          "| Net kâr marjı | %12583,9 | %7,1 |\n"
+          "| Özkaynak kârlılığı | %35,3 | %0,1 |\n\n"
+          "*Not.*\n\n## Başka\n\n| Net kâr marjı | %5000,0 |\n")
+y8, n8 = T.anlamsiz_marji_at(sayfa8)
+esit(n8, 1, "konumda tek satir silindi")
+esit("%12583,9" in y8, False, "anlamsiz satir yok")
+esit("| Brüt kâr marjı | %91,1 | %41,5 |" in y8
+     and "| Özkaynak kârlılığı | %35,3 | %0,1 |" in y8, True,
+     "komsu satirlar yerinde")
+esit("| Net kâr marjı | %5000,0 |" in y8, True, "bolum disina dokunulmadi")
+esit(T.anlamsiz_marji_at(y8), (y8, 0), "ikinci gecis bos")
+_s8b = sayfa8.replace("%12583,9", "-%999,0")
+esit(T.anlamsiz_marji_at(_s8b), (_s8b, 0), "tavan altindaki eksi marj kalir")
+_s8c = sayfa8.replace("| %12583,9 | %7,1 |", "| %7,1 | -%4434,2 |")
+esit(T.anlamsiz_marji_at(_s8c)[1], 0, "olcut sirket hucresi, medyan degil")
+esit(T.anlamsiz_marji_at("## Özet\n\n| Net kâr marjı | %5000,0 |\n")[1], 0,
+     "konum bolumu yoksa dokunulmuyor")
+esit("anlamsiz_marji_at(_y)" in kaynak[_i:_i + 3500], True,
+     "--yuzde-kirp gecisi anlamsiz marji da atiyor")
+
 print("")
 if _kaldi:
     print(f"{_gecti} gecti, {_kaldi} KALDI")

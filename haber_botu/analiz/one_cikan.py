@@ -165,9 +165,14 @@ def _karsilastirilamaz(d, once, alan: str) -> bool:
 
 
 def _marj(kar, hasilat) -> float | None:
+    # Tavan `oranlar.marj_anlamli`da: hasilatin on katini asan kalem
+    # bir marj olcmuyor (gerekcesi orada). Burada ayri bir hesap
+    # tutmak, kuralin bir akista uygulanip otekinde unutulmasiydi.
+    from oranlar import marj_anlamli            # noqa: PLC0415
     if kar is None or not hasilat:
         return None
-    return kar / hasilat * 100
+    y = kar / hasilat * 100
+    return y if marj_anlamli(y) else None
 
 
 def bulgular(d, once=None, oran=None, medyan=None,

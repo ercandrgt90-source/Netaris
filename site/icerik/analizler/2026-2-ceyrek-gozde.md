@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Özkaynak 27,50 milyar TL'ye (%5,7) ve aktif toplamı 28,95 milyar TL'ye (%7,6) yükselirken net borç 1,42 milyar TL'ye (%59,0) artmış, bu da net borç/özkaynak oranını 0,05'e (önceki 0,03) yükseltirken cari oran 0,05'e (önceki 1,53) gerilemiştir; özkaynak artışı ve aktif büyümesi borç artışıyla birlikte gerçekleşmiştir. Faaliyet kârı –0,04 milyar TL (önceki –0,03 milyar TL) ve FAVÖK –0,04 milyar TL (önceki –0,03 milyar TL) aynı seviyede kalırken net kâr –0,95 milyar TL (önceki –0,91 milyar TL) daha da kötüleşmiş, bu da net kâr marjının –%197.183,3'e (önceki –%165.872,7) düşmesine yol açmıştır. Brüt kâr marjı %100,0 olarak sabit kalmış, özkaynak kârlılığı ise –%3,4'e (önceki –%3,5) hafifçe iyileşmiştir.
+Özkaynak 27,50 milyar TL'ye (%5,7) ve aktif toplamı 28,95 milyar TL'ye (%7,6) yükselirken net borç 1,42 milyar TL'ye (%59,0) artmış, bu da net borç/özkaynak oranını 0,05'e (önceki 0,03) yükseltirken cari oran 0,05'e (önceki 1,53) gerilemiştir; özkaynak artışı ve aktif büyümesi borç artışıyla birlikte gerçekleşmiştir. Faaliyet kârı –0,04 milyar TL (önceki –0,03 milyar TL) ve FAVÖK –0,04 milyar TL (önceki –0,03 milyar TL) aynı seviyede kalırken net kâr –0,95 milyar TL (önceki –0,91 milyar TL) daha da kötüleşmiştir. Brüt kâr marjı %100,0 olarak sabit kalmış, özkaynak kârlılığı ise –%3,4'e (önceki –%3,5) hafifçe iyileşmiştir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -82,7 +82,6 @@ Karşılaştırma Finans sektöründe **aynı dönemi bildiren** 5 şirketin **m
 | Oran | Şirket | Sektör medyanı |
 | --- | ---: | ---: |
 | Brüt kâr marjı | %100,0 | — |
-| Net kâr marjı | -%197183,3 | %24,2 |
 | Özkaynak kârlılığı | -%3,4 | %11,9 |
 | Cari oran | 0,05 | — |
 | Net borç / özkaynak | 0,05 | -0,91 |

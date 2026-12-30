@@ -286,7 +286,8 @@ def sirket_kaydi(kod: str, bilgi: dict, sektor_kaydi: dict,
     kod = str(kod or "").upper()
     if not kod:
         return None
-    oran = ((sektor_kaydi.get("sirket") or {}).get(kod)) or {}
+    oran = oranlar.anlamli_oranlar(
+        (sektor_kaydi.get("sirket") or {}).get(kod))
     bitis = ((sektor_kaydi.get("bitis") or {}).get(kod)) or ""
     donem = str(sektor_kaydi.get("donem") or "")
     medyan = sektor_kaydi.get("medyan") or {}

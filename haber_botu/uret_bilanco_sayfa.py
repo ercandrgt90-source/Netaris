@@ -1109,6 +1109,8 @@ DEFTERDEN: set[str] = set()
 def sirket_isle(kod, bilgi, sektor, donem, oran, medyan, n,
                 kuru=False, mali_not="", bitis_iso="",
                 kural: bool = False) -> tuple[bool, str]:
+    # Ozet dosyasi eski hesabi tasiyabilir: marj tavani BURADA da.
+    oran = oranlar.anlamli_oranlar(oran)
     alt_sektor = bilgi.get("alt_sektor") or ""
     # VERI ONCE DEFTERDEN, SONRA AGDAN.
     #

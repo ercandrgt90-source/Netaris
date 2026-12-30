@@ -120,6 +120,7 @@ def baglam_kur() -> tuple[dict, dict, dict]:
     baglam: dict[str, tuple] = {}
     for sektor, v in ozet.items():
         for kod, oran in v["sirket"].items():
+            oran = U.oranlar.anlamli_oranlar(oran)
             medyan, n, donem, mali_not = U.kiyas_kumesi(v, kod, _bitisler)
             # KIYASSIZ SAYFA DA TAZELENIYOR. Medyan yoksa `govde_kur`
             # bolumu yazmiyor ve sebebini soyluyor; sayfayi hic
@@ -1181,6 +1182,41 @@ def buyuk_degisimi_onar(metin: str) -> tuple[str, int]:
     return metin, n
 
 
+#: Konum tablosunda marj olan satirlar.
+_MARJ_SATIRLARI = ("Brüt kâr marjı", "Net kâr marjı")
+
+
+def anlamsiz_marji_at(metin: str) -> tuple[str, int]:
+    """Konum tablosundan marj tavanini asan SIRKET satirini siler.
+
+    OLCULDU (2026-12-31): 13 sayfa "Net kâr marjı | %12583,9" gibi
+    bir satir tasiyordu (METRO, GOZDE -%197183,3). Uretec artik bu
+    orani hic yazmiyor (`oranlar.marj_anlamli`) ve oran olmayinca
+    satir tablodan dusuyor -- onarim ayni bicimi uretiyor: satir
+    silinir, hucre doldurulmaz. Veri gerektirmiyor; esik uretecle
+    AYNI islevden.
+    """
+    nl = chr(10)
+    satirlar = metin.split(nl)
+    bas = next((i for i, x in enumerate(satirlar)
+                if x.strip() == U.KIYAS_BASLIGI), None)
+    if bas is None:
+        return metin, 0
+    son = next((i for i in range(bas + 1, len(satirlar))
+                if satirlar[i].startswith("## ")), len(satirlar))
+    n, tutulan = 0, []
+    for i, s in enumerate(satirlar):
+        if bas < i < son and s.startswith("|"):
+            h = [x.strip() for x in s.strip().strip("|").split("|")]
+            if len(h) >= 2 and h[0] in _MARJ_SATIRLARI:
+                v = bilanco_yorum._metin_sayisi(h[1])
+                if v is not None and not U.oranlar.marj_anlamli(v):
+                    n += 1
+                    continue
+        tutulan.append(s)
+    return (nl.join(tutulan) if n else metin), n
+
+
 def _bos_tablolari_at(metin: str) -> str:
     """Govdesi kalmayan tablo bolumunu basligiyla birlikte siler."""
     nl = chr(10)
@@ -1942,6 +1978,8 @@ def main() -> int:
             _n += _n3
             _y, _n4 = buyuk_degisimi_onar(_y)
             _n += _n4
+            _y, _n5 = anlamsiz_marji_at(_y)
+            _n += _n5
             if not _n:
                 continue
             _degisen += 1
