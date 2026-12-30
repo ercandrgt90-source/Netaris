@@ -1,7 +1,7 @@
 ---
 slug: eygyo-2026-3-ceyrek
 baslik: EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat reel olarak -%71,8 geriledi. Brüt marj 5,7 puan daraldı (%0,5 → -%5,2). Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
+ozet: Hasılat reel olarak -%71,8 geriledi. Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 sirket: EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.
 kod: EYGYO
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat reel olarak -%71,8 geriledi. Brüt marj 5,7 puan daraldı (%0,5 → -%5,2). Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
+Hasılat reel olarak -%71,8 geriledi. Cari oran 0,91; kısa vadeli yükümlülükler dönen varlıkları aşıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -82,7 +82,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 | Brüt kâr marjı | -%5,2 | %54,1 |
 | Net kâr marjı | -%137,0 | %15,5 |
 | Özkaynak kârlılığı | -%6,3 | %0,4 |
-| Cari oran | 0,91 | 3,00 |
+| Cari oran | 0,91 | 2,54 |
 | Net borç / özkaynak | 0,60 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

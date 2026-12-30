@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı. Cari oran 1,21 (sektör medyanı 3,00) ve net borç/özkaynak -0,11 (sektör medyanı %0,4) şirketin likidite ve borç yapısının sektöre göre daha düşük olduğunu yansıtır.
+Faaliyet kârı -0,09 milyar TL'ye yükselirken net kâr da -0,09 milyar TL'ye artmış, bu artış net kâr marjının %116,3 negatif olmasına (sektör medyanı %15,5) yol açtı. Cari oran 1,21 (sektör medyanı 2,54) ve net borç/özkaynak -0,11 (sektör medyanı %0,4) şirketin likidite ve borç yapısının sektöre göre daha düşük olduğunu yansıtır.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -77,7 +77,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 | Brüt kâr marjı | -%17,1 | %54,1 |
 | Net kâr marjı | -%116,3 | %15,5 |
 | Özkaynak kârlılığı | -%3,1 | %0,4 |
-| Cari oran | 1,21 | 3,00 |
+| Cari oran | 1,21 | 2,54 |
 | Net borç / özkaynak | -0,11 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

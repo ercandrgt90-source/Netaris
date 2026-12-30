@@ -1,7 +1,7 @@
 ---
 slug: akfis-2026-3-ceyrek
 baslik: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor.…
+ozet: Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor.
 sirket: AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.
 kod: AKFIS
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor. Özkaynak %37,5 artışla 40,16 milyar TL'ye, aktif toplamı %23,8 artışla 68,57 milyar TL'ye yükselmiş, bu da özkaynak kârlılığının %0,4 seviyesinde sabit kalmasına ve cari oranın 1,53 (sektör medyanı 3,00) ile düşük kalmasına yol açmış.
+Hasılat %14,3 artarken brüt kâr %43,6 yükselmiş, fakat faaliyet kârı %25,3 ve FAVÖK %25,2 gerilemiş; bu, gelir artışının kâr marjlarını yeterince yükseltmediğini gösteriyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -90,7 +90,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 | Brüt kâr marjı | %14,3 | %54,1 |
 | Net kâr marjı | %4,9 | %15,5 |
 | Özkaynak kârlılığı | %0,4 | %0,4 |
-| Cari oran | 1,53 | 3,00 |
+| Cari oran | 1,53 | 2,54 |
 | Net borç / özkaynak | 0,50 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat %60,3 azaldı; bu düşüş brüt kâr, faaliyet kârı, FAVÖK ve net kârda sırasıyla %10,7, %25,3, %25,0 ve %45,8 azalmaya eşlik etti. Özkaynak %25,9 artarak 49,66 milyar TL'ye yükseldi; aktif toplamı da %24,5 artışla 61,87 milyar TL oldu ve bu büyüme özkaynak artışıyla paralel seyrediyor. Brüt kâr marjı %64,3 ve net kâr marjı %48,9 sektör medyanı (%54,1 ve %15,5) üzerinde, özkaynak kârlılığı %1,2 ise medyan (%0,4) üzerinde, cari oran 11,88 (medyan 3,00) ve net borç/özkaynak -0,03 (medyan 0,02) da sektörel ortalamanın üstünde konumlanıyor.
+Hasılat %60,3 azaldı; bu düşüş brüt kâr, faaliyet kârı, FAVÖK ve net kârda sırasıyla %10,7, %25,3, %25,0 ve %45,8 azalmaya eşlik etti. Özkaynak %25,9 artarak 49,66 milyar TL'ye yükseldi; aktif toplamı da %24,5 artışla 61,87 milyar TL oldu ve bu büyüme özkaynak artışıyla paralel seyrediyor. Brüt kâr marjı %64,3 ve net kâr marjı %48,9 sektör medyanı (%54,1 ve %15,5) üzerinde, özkaynak kârlılığı %1,2 ise medyan (%0,4) üzerinde, cari oran 11,88 (medyan 2,54) ve net borç/özkaynak -0,03 (medyan 0,02) da sektörel ortalamanın üstünde konumlanıyor.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 
@@ -89,7 +89,7 @@ Karşılaştırma Gayrimenkul sektöründe **aynı dönemi bildiren** 54 şirket
 | Brüt kâr marjı | %64,3 | %54,1 |
 | Net kâr marjı | %48,9 | %15,5 |
 | Özkaynak kârlılığı | %1,2 | %0,4 |
-| Cari oran | 11,88 | 3,00 |
+| Cari oran | 11,88 | 2,54 |
 | Net borç / özkaynak | -0,03 | 0,02 |
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
