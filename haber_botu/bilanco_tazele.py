@@ -1201,9 +1201,10 @@ def anlamsiz_marji_at(metin: str) -> tuple[str, int]:
     bas = next((i for i, x in enumerate(satirlar)
                 if x.strip() == U.KIYAS_BASLIGI), None)
     if bas is None:
-        return metin, 0
-    son = next((i for i in range(bas + 1, len(satirlar))
-                if satirlar[i].startswith("## ")), len(satirlar))
+        bas = son = -1
+    else:
+        son = next((i for i in range(bas + 1, len(satirlar))
+                    if satirlar[i].startswith("## ")), len(satirlar))
     n, tutulan = 0, []
     for i, s in enumerate(satirlar):
         if bas < i < son and s.startswith("|"):
@@ -1213,8 +1214,23 @@ def anlamsiz_marji_at(metin: str) -> tuple[str, int]:
                 if v is not None and not U.oranlar.marj_anlamli(v):
                     n += 1
                     continue
+        if s.startswith("- Brüt marj ") and " puan " in s:
+            # One cikan maddesi "(%8,9 → -%5100,0)": uretec artik
+            # anlamsiz uc ile bu maddeyi KURMUYOR (`one_cikan._marj`).
+            # GUNDG 2026 Q2 tasiyordu.
+            uc = re.findall(r"\(([^()→]+)→([^()]+)\)", s)
+            # Okunamayan uc SILME GEREKCESI DEGIL: yalnizca okunup
+            # tavani astigi gorulen deger.
+            vs = [bilanco_yorum._metin_sayisi(x.strip())
+                  for x in (uc[-1] if uc else ())]
+            if any(v is not None and not U.oranlar.marj_anlamli(v)
+                   for v in vs):
+                n += 1
+                continue
         tutulan.append(s)
-    return (nl.join(tutulan) if n else metin), n
+    if not n:
+        return metin, 0
+    return _bos_maddeleri_at(nl.join(tutulan)), n
 
 
 def _bos_tablolari_at(metin: str) -> str:

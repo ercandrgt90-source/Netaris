@@ -87,15 +87,6 @@ Karşılaştırma Temel tüketim sektöründe **aynı dönemi bildiren** 4 şirk
 
 *Medyana göre konum bir sıralamadır, değerlendirme değildir. Hangi oranın yüksek olmasının iyi olduğu iş modeline göre değişir.*
 
-## Öne çıkan ölçümler
-
-**Dikkat gerektirenler**
-
-- Brüt marj 5108,9 puan daraldı (%8,9 → -%5100,0).
-
-*Bu maddeler tablodaki ölçümlerden kural ile türetildi; her biri dayandığı rakamı taşıyor. Bir kalemin lehte ya da aleyhte sayılması sektöre göre değişir — bankada yüksek borçluluk olağandır, sanayide değil — ve bu ayrım uygulanmıştır.*
-
-
 ## Gıda ve perakendede marj neden düşük okunur
 
 Temel tüketimde **brüt marj** yapısal olarak düşüktür; iş modeli marjdan değil **devir hızından** kâr eder. Düşük marj burada bir zayıflık göstergesi değildir.

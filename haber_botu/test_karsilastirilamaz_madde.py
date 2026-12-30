@@ -287,6 +287,23 @@ _s8c = sayfa8.replace("| %12583,9 | %7,1 |", "| %7,1 | -%4434,2 |")
 esit(T.anlamsiz_marji_at(_s8c)[1], 0, "olcut sirket hucresi, medyan degil")
 esit(T.anlamsiz_marji_at("## Özet\n\n| Net kâr marjı | %5000,0 |\n")[1], 0,
      "konum bolumu yoksa dokunulmuyor")
+# GUNDG 2026 Q2: one cikan maddesi anlamsiz uc tasiyordu.
+oc8 = ("## Özet\n\nX.\n\n## Öne çıkan ölçümler\n\n**Lehte işleyenler**\n\n"
+       "- Net kâr reel olarak %20,0 arttı.\n\n"
+       "**Dikkat gerektirenler**\n\n"
+       "- Brüt marj 5108,9 puan daraldı (%8,9 → -%5100,0).\n\n"
+       "*Not.*\n\n## Son\n")
+y8b, n8b = T.anlamsiz_marji_at(oc8)
+esit(n8b, 1, "anlamsiz uclu brut marj maddesi silindi")
+esit("5108,9" in y8b or "Dikkat gerektirenler" in y8b, False,
+     "bos kalan alt baslik da gitti")
+esit("- Net kâr reel olarak %20,0 arttı." in y8b, True, "diger madde kaldi")
+_oc8b = oc8.replace("5108,9 puan daraldı (%8,9 → -%5100,0)",
+                    "12,0 puan daraldı (%30,0 → %18,0)")
+esit(T.anlamsiz_marji_at(_oc8b), (_oc8b, 0), "olagan brut marj maddesi kalir")
+_oc8c = oc8.replace("(%8,9 → -%5100,0)", "(%8,9 → bilinmiyor)")
+esit(T.anlamsiz_marji_at(_oc8c), (_oc8c, 0),
+     "okunamayan uc silme gerekcesi degil")
 esit("anlamsiz_marji_at(_y)" in kaynak[_i:_i + 3500], True,
      "--yuzde-kirp gecisi anlamsiz marji da atiyor")
 
