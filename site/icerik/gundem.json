@@ -31,10 +31,10 @@
   "yorumlanan": 16,
   "haberler": [
     {
-      "baslik": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
       "baslik_kaynak": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "ozet": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
@@ -73,10 +73,31 @@
       "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
-      "baslik": "NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU",
+      "baslik": "Brent ham petrol vadeli işlemleri varil başına 2,34 $ (%2,62) düşüşle 87,03 $'dan kapandı",
+      "baslik_kaynak": "Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9912055/Brent-crude-futures-settle-at-8703bbl-down-234-262.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Enerji",
+      "tarih": "2026-12-30",
+      "tarih_gorunur": "30 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
+      "foto_atif": "Colin Stepney · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "NYMEX Doğal Gaz Şubat vadeli işlemleri 2,7480 $/MMBTU'dan kapandı",
       "baslik_kaynak": "NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -94,10 +115,10 @@
       "foto_atif": "Calistemon · CC BY-SA 4.0"
     },
     {
-      "baslik": "NYMEX diesel Jan. futures settle at $2.9876 a gallon",
+      "baslik": "NYMEX dizel Ocak vadeli işlemleri galon başına 2,9876 $'dan kapandı",
       "baslik_kaynak": "NYMEX diesel Jan. futures settle at $2.9876 a gallon",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -115,31 +136,10 @@
       "foto_atif": "Myotus · CC BY-SA 4.0"
     },
     {
-      "baslik": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%",
-      "baslik_kaynak": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enerji",
-      "tarih": "2026-12-30",
-      "tarih_gorunur": "30 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-20-09c93149.jpg",
-      "foto_atif": "MBH · CC BY 4.0"
-    },
-    {
-      "baslik": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger",
+      "baslik": "Fed personelinin enflasyon tahmini, Ekim ayı toplantısı için hazırlanan tahminin üzerindeydi; 2026 ve 2027 yılları için GSYİH büyüme görünümü biraz daha güçlüydü",
       "baslik_kaynak": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -157,10 +157,10 @@
       "foto_atif": "Basile Morin · CC BY-SA 4.0"
     },
     {
-      "baslik": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+      "baslik": "Fed Tutanakları: Birçok katılımcı, finansal koşulların bir miktar sıkılaştığını, ancak genel olarak toplam talebi kısıtlamadığını belirtti",
       "baslik_kaynak": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -178,10 +178,10 @@
       "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
     },
     {
-      "baslik": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
+      "baslik": "Fed Tutanakları: Birkaç katılımcı, son dönemdeki fiyat baskılarının sektörler arasında daha yaygın hâle geldiğini belirtti",
       "baslik_kaynak": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -199,10 +199,10 @@
       "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
     },
     {
-      "baslik": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
+      "baslik": "FED Tutanakları: Katılımcıların çoğu, %2'lik enflasyon hedefine yönelik ilerlemenin durduğunu değerlendirdi",
       "baslik_kaynak": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -220,10 +220,10 @@
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
-      "baslik": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
+      "baslik": "Fed Tutanakları: Birçok katılımcı siber güvenlik olaylarının aşağı yönlü riskleri artırabileceğini belirtti",
       "baslik_kaynak": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -241,10 +241,10 @@
       "foto_atif": "Innotata · CC BY-SA 3.0"
     },
     {
-      "baslik": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
+      "baslik": "Fed Tutanakları: Bazı katılımcılar, %2'lik enflasyon hedefine ulaşmak için yeterince kısıtlayıcı bir politika duruşunun işgücü piyasası koşullarının yumuşamasıyla ilişkilendirilebileceğini belirtti",
       "baslik_kaynak": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -262,10 +262,10 @@
       "foto_atif": "Gary Hoover · CC BY 4.0"
     },
     {
-      "baslik": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
+      "baslik": "Fed tutanakları: Katılımcılar ayrıca teknoloji sektörü beklentilerinin yeniden değerlendirilmesi, finans piyasası oynaklığı ve jeopolitik gelişmelerden kaynaklanan aşağı yönlü risklere de dikkat çekti",
       "baslik_kaynak": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -288,10 +288,10 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
+      "baslik": "FED Tutanakları: Katılımcılar, düşük enerji fiyatlarının ve yapay zekâ yatırımlarındaki azalmanın enflasyonu düşürmeye ne ölçüde yardımcı olabileceği konusunda \"önemli bir belirsizlik\" olduğunu belirtti",
       "baslik_kaynak": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -309,10 +309,10 @@
       "foto_atif": "Gary Hoover · CC BY 4.0"
     },
     {
-      "baslik": "Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks",
+      "baslik": "Fed Tutanakları: 8-9 Aralık tarihlerindeki toplantıya katılanların neredeyse tamamı, temel tahminleri doğrultusunda muhtemelen daha fazla faiz artırımının uygun olacağı kanaatine vardı",
       "baslik_kaynak": "Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -330,10 +330,10 @@
       "foto_atif": "Norbert Nagel · CC BY-SA 4.0"
     },
     {
-      "baslik": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
+      "baslik": "FED Tutanakları: Katılımcılardan birkaçı, enflasyonun %2'ye doğru ikna edici bir ilerleme göstermemesi hâlinde 25 baz puanın üzerinde faiz artırımlarının uygun olabileceğini değerlendirdi",
       "baslik_kaynak": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -351,10 +351,10 @@
       "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
-      "baslik": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation",
+      "baslik": "Fed Tutanakları: Bazı katılımcılar, daha güçlü ekonomik faaliyet, daha yaygın ve daha kalıcı enflasyon ve enflasyonda yukarı yönlü riskler olduğunu belirterek faiz oranı görünümünü Eylül ayı tahminlerine göre yükselttiler",
       "baslik_kaynak": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1368,10 +1368,10 @@
       "foto_atif": "Stephen Craven · CC BY-SA 2.0"
     },
     {
-      "baslik": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "baslik": "Trump, savaş ve suikastlarla ilgili tahmin piyasası bahislerini yasaklayan DEATH BETS Yasası'nı imzaladı",
       "baslik_kaynak": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
       "ozet": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1478,10 +1478,10 @@
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
-      "baslik": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "baslik": "Ethereum araştırmacısı, yapay zekâdaki ilerlemenin kripto cüzdanlarının güvenliğini zayıflatabileceğini iddia ediyor",
       "baslik_kaynak": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "ozet": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1667,27 +1667,6 @@
       "foto_atif": "Satheesh Sankaran · CC BY 2.0"
     },
     {
-      "baslik": "Bittensor, şüpheli bir kripto saldırısı nedeniyle blok üretmeyi durdurdu",
-      "baslik_kaynak": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "ozet": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-30",
-      "tarih_gorunur": "30 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
-      "foto_atif": "Karlalhdz · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Musk'ın Mühendislerinin Grok'u Eğitmek İçin Gizlice Claude'u Kullandıkları Ortaya Çıkınca SpaceX Hisseleri Düştü",
       "baslik_kaynak": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
       "ozet": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
@@ -1730,10 +1709,10 @@
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
-      "baslik": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "baslik": "Coinbase, Noel Günü Yaşanan Hack Olayının Kendisine 87,5 Milyon $'a Mal Olduğunu Doğruladı ve Suçu Yazılımındaki Solana Para Yatırma Hatasına Attı",
       "baslik_kaynak": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "ozet": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -2026,6 +2005,27 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
       "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
+    },
+    {
+      "baslik": "Gram altında hesaplar değişti: Mehmet Ali Yıldırımtürk 10 bin TL için tarih verdi",
+      "baslik_kaynak": "Gram altında hesaplar değişti: Mehmet Ali Yıldırımtürk 10 bin TL için tarih verdi",
+      "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, gram altında 7 bin TL beklentisinin neden gerçekleşmediğini anlatırken 2027 yılı için tahminlerini paylaştı, yeni zirve öncesinde görülebilecek fiyat seviyelerini tek tek açıkladı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/gram-altinda-hesaplar-degisti-mehmet-ali-yildirimturk-10-bin-tl-icin-tarih-verdi-haberi-940773",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Altın ve emtia",
+      "tarih": "2026-12-30",
+      "tarih_gorunur": "30 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/altin-ve-emtia-8-0eb87a46.jpg",
+      "foto_atif": "Osmar Valdebenito from Santiago, Chile · CC BY-SA 2.0"
     },
     {
       "baslik": "Kurumlar, Topluluk Yeniden Yatırım Yasası yönetmelikleri kapsamında yıllık varlık büyüklüğü eşiklerini yayımlamaktadır",
