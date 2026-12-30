@@ -34,7 +34,7 @@ Hasılatın %85,7 brüt kâr marjı ile birlikte yükselmesi brüt kârın da 3,
 | Ticari alacaklar | -%6,1 |
 | Stoklar | %38,8 |
 | Net borç | -%20,0 |
-| Yatırım harcaması | %1250,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

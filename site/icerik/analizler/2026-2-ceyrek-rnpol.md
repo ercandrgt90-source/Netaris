@@ -1,7 +1,7 @@
 ---
 slug: rnpol-2026-2-ceyrek
 baslik: RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde sektör medyanının biraz üzerindeki konumunu korumasını sağladı; net kârın %3611,1 artışı ise net kâr marjını %23,7'ye çıkararak…
+ozet: Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde sektör medyanının biraz üzerindeki konumunu korumasını sağladı; net kârın artışı ise net kâr marjını %23,7'ye çıkararak…
 sirket: RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.
 kod: RNPOL
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde sektör medyanının biraz üzerindeki konumunu korumasını sağladı; net kârın %3611,1 artışı ise net kâr marjını %23,7'ye çıkararak sektördeki %2,4 ortalamanın çok üzerine taşıdı. Faaliyet kârı ve FAVÖK'teki sırasıyla %11,7 ve %10,7 artışlar, faaliyet nakit akışındaki negatifin (-0,12 milyar TL) büyümesine rağmen özkaynak kârlılığını %11,3'e yükseltti. Net borçtaki %48,9 artış, net borç/özkaynak oranını 0,72'ye getirirken, cari oran 1,44 ile sektör medyanı 1,36'nın üzerinde kalmaya devam etti.
+Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte özkaynakta %25,6 artışa yol açarken, brüt kârın %25,9 düşmesi brüt kâr marjının %15,3 seviyesinde sektör medyanının biraz üzerindeki konumunu korumasını sağladı; net kârın artışı ise net kâr marjını %23,7'ye çıkararak sektördeki %2,4 ortalamanın çok üzerine taşıdı. Faaliyet kârı ve FAVÖK'teki sırasıyla %11,7 ve %10,7 artışlar, faaliyet nakit akışındaki negatifin (-0,12 milyar TL) büyümesine rağmen özkaynak kârlılığını %11,3'e yükseltti. Net borçtaki %48,9 artış, net borç/özkaynak oranını 0,72'ye getirirken, cari oran 1,44 ile sektör medyanı 1,36'nın üzerinde kalmaya devam etti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -28,7 +28,7 @@ Hasılatın %25,0 artması, aktif toplamının %61,8 yükselmesiyle birlikte öz
 | Brüt kâr | -%25,9 |
 | Faaliyet kârı | %11,7 |
 | FAVÖK | %10,7 |
-| Net kâr | %3611,1 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %25,6 |
 | Aktif toplamı | %61,8 |
 | Ticari alacaklar | %85,2 |

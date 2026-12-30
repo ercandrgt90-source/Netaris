@@ -26,13 +26,13 @@ Hasılatın üçte birinden biraz daha fazlası brüt kâr olarak kalırken, br�
 | --- | ---: |
 | Hasılat | %225,4 |
 | Brüt kâr | %290,6 |
-| Faaliyet kârı | %1231,0 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %408,9 |
-| Net kâr | %2115,7 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %96,1 |
 | Aktif toplamı | %111,4 |
 | Ticari alacaklar | %131,1 |
-| Stoklar | %3755,7 |
+| Stoklar | karşılaştırılamaz |
 | Net borç | %18,2 |
 | Yatırım harcaması | %13,4 |
 

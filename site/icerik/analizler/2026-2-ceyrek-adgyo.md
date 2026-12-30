@@ -30,10 +30,10 @@ Hasılat gerilerken brüt kâr yükseldi; bu ayrışma brüt kâr marjını sekt
 | FAVÖK | -%49,1 |
 | Özkaynak | %102,9 |
 | Aktif toplamı | %125,2 |
-| Ticari alacaklar | %1146,7 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %226,0 |
-| Yatırım harcaması | %92112,5 |
-| Finansman gideri | %36650,0 |
+| Yatırım harcaması | karşılaştırılamaz |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

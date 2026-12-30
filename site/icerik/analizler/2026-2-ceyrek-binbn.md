@@ -31,7 +31,7 @@ Hasılat gerilerken brüt kâr artmış, bu ayrışma brüt kâr marjını sekt�
 | Aktif toplamı | -%1,7 |
 | Ticari alacaklar | -%16,1 |
 | Stoklar | -%38,0 |
-| Yatırım harcaması | %17608,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

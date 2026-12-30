@@ -33,7 +33,7 @@ Hasılatın %7,3 artması, aktif toplamının %31,8 yükselmesiyle özkaynaklar�
 | Stoklar | -%8,3 |
 | Faaliyet nakit akışı | -%20,1 |
 | Yatırım harcaması | -%93,8 |
-| Serbest nakit akışı | %2658,2 |
+| Serbest nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

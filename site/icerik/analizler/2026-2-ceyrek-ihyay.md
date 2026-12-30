@@ -31,7 +31,7 @@ Hasılatın %3,8 düşmesi, brüt kârın %60,4 artmasıyla birlikte brüt kâr 
 | Ticari alacaklar | %63,6 |
 | Stoklar | %47,1 |
 | Yatırım harcaması | %81,2 |
-| Finansman gideri | %1173,8 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

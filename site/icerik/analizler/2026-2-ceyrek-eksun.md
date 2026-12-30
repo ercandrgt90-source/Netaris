@@ -1,7 +1,7 @@
 ---
 slug: eksun-2026-2-ceyrek
 baslik: EKSUN GIDA TARIM SANAYİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %4,6 artması brüt kârın %16,9 yükselmesine paralel olarak, brüt kâr marjının %12,2 seviyesinde kalması brüt kârın hasılat artışından daha hızlı büyüdüğünü gösteriyor; bu durum faaliyet kârının %1365,5 artması ve FAVÖK'ün %102,9 yükselmesiyle birlikte, kâr kalemlerinin hasılat artışına…
+ozet: Hasılatın %4,6 artması brüt kârın %16,9 yükselmesine paralel olarak, brüt kâr marjının %12,2 seviyesinde kalması brüt kârın hasılat artışından daha hızlı büyüdüğünü gösteriyor; bu durum faaliyet kârının artması ve FAVÖK'ün %102,9 yükselmesiyle birlikte, kâr kalemlerinin hasılat artışına…
 sirket: EKSUN GIDA TARIM SANAYİ VE TİCARET A.Ş.
 kod: EKSUN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %4,6 artması brüt kârın %16,9 yükselmesine paralel olarak, brüt kâr marjının %12,2 seviyesinde kalması brüt kârın hasılat artışından daha hızlı büyüdüğünü gösteriyor; bu durum faaliyet kârının %1365,5 artması ve FAVÖK'ün %102,9 yükselmesiyle birlikte, kâr kalemlerinin hasılat artışına göre daha yüksek oranda genişlediğini ortaya koyuyor. Özkaynakların %23,8 artması aktif toplamının %36,4 yükselmesiyle uyumlu olup, net borcun %94,3 artışı ve net borç/özkaynak oranının sektör medyanının 0,28 üzerindeki 0,74 seviyesine çıkması bilanço yapısında borç finansmanının artışını yansıtıyor. Faaliyet nakit akışının %46,2 düşmesi, yatırım harcamasının %498,8 artmasıyla ters bir seyir izlerken, cari oran 1,31 ile sektör medyanının 1,36'sına yakın kalması likidite durumunun nispeten sabit kaldığını gösteriyor.
+Hasılatın %4,6 artması brüt kârın %16,9 yükselmesine paralel olarak, brüt kâr marjının %12,2 seviyesinde kalması brüt kârın hasılat artışından daha hızlı büyüdüğünü gösteriyor; bu durum faaliyet kârının artması ve FAVÖK'ün %102,9 yükselmesiyle birlikte, kâr kalemlerinin hasılat artışına göre daha yüksek oranda genişlediğini ortaya koyuyor. Özkaynakların %23,8 artması aktif toplamının %36,4 yükselmesiyle uyumlu olup, net borcun %94,3 artışı ve net borç/özkaynak oranının sektör medyanının 0,28 üzerindeki 0,74 seviyesine çıkması bilanço yapısında borç finansmanının artışını yansıtıyor. Faaliyet nakit akışının %46,2 düşmesi, yatırım harcamasının %498,8 artmasıyla ters bir seyir izlerken, cari oran 1,31 ile sektör medyanının 1,36'sına yakın kalması likidite durumunun nispeten sabit kaldığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın %4,6 artması brüt kârın %16,9 yükselmesine paralel olarak, brü
 | --- | ---: |
 | Hasılat | %4,6 |
 | Brüt kâr | %16,9 |
-| Faaliyet kârı | %1365,5 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %102,9 |
 | Özkaynak | %23,8 |
 | Aktif toplamı | %36,4 |

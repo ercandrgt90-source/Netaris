@@ -26,14 +26,14 @@ Hasılatın %30 azalması (0,20 milyar TL) gerçekleşirken brüt kâr aynı sev
 | --- | ---: |
 | Hasılat | -%33,0 |
 | Brüt kâr | %2,8 |
-| Faaliyet kârı | %2380,9 |
-| FAVÖK | %1267,1 |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
 | Net kâr | %44,7 |
 | Özkaynak | -%4,7 |
 | Aktif toplamı | %24,6 |
 | Ticari alacaklar | %97,8 |
 | Stoklar | %110,7 |
-| Faaliyet nakit akışı | %16678,1 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | %996,2 |
 | Finansman gideri | %5,7 |
 

@@ -28,7 +28,7 @@ Hasılatın %57,1 brüt kâr marjı ile %25,7 net kâr marjına dönüşmesi, br
 | Brüt kâr | %53,4 |
 | Faaliyet kârı | -%4,1 |
 | FAVÖK | -%3,3 |
-| Net kâr | %2330,9 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %477,7 |
 | Aktif toplamı | %139,7 |
 | Ticari alacaklar | %96,3 |

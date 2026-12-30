@@ -29,7 +29,7 @@ Hasılat ve brüt kâr aynı seviyede kalırken brüt kâr marjı %8,5 olarak sa
 | Özkaynak | %22,3 |
 | Aktif toplamı | %38,0 |
 | Faaliyet nakit akışı | -%84,2 |
-| Yatırım harcaması | %12152,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

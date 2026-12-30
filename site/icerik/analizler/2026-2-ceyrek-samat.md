@@ -31,7 +31,7 @@ Hasılatın sabit kalmasına rağmen brüt kâr, faaliyet kârı, FAVÖK ve net 
 | Aktif toplamı | %47,2 |
 | Ticari alacaklar | %114,7 |
 | Stoklar | %47,3 |
-| Faaliyet nakit akışı | %1658,7 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

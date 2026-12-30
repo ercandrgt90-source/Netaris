@@ -29,7 +29,7 @@ Hasılatın %32,4 oranındaki brüt kâr marjı ile birlikte brüt kâr 0,56 mil
 | Faaliyet kârı | %13,4 |
 | FAVÖK | %11,0 |
 | Net kâr | %112,4 |
-| Faaliyet nakit akışı | %1050,4 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | %312,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

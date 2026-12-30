@@ -30,7 +30,7 @@ Hasılat, brüt kâr, faaliyet kârı ve FAVÖK tümü önceki döneme göre bü
 | FAVÖK | -%89,3 |
 | Özkaynak | %40,2 |
 | Aktif toplamı | %40,7 |
-| Yatırım harcaması | %1205,3 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

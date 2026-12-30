@@ -1114,6 +1114,73 @@ def _bos_maddeleri_at(metin: str) -> str:
     return metin[:bas] + nl.join(temiz) + metin[son:]
 
 
+#: Ozette %1000 ustu DEGISIM: sayi + bosluk + degisim fiili. Fiil
+#: TUKETILMIYOR (ileriye bakis) -- yalnizca SAYI dusuyor.
+_BUYUK_DEGISIM = re.compile(
+    r"[-−–]?%(\d[\d.]*(?:,\d+)?)\s+"
+    r"(?=(?:art|yüksel|azal|geril|düş|daral|değiş|büyü))")
+
+
+def buyuk_degisimi_onar(metin: str) -> tuple[str, int]:
+    """%1000 ustu degisimi uretecinin BUGUN yazdigi bicime getirir.
+
+    OLCULDU (2026-12-30): yeniden uretim kuyrugundaki 76 sayfanin
+    74'u ESKI CEYREK sayfasiydi ve yeniden uretim yalnizca sirketin
+    SON donemini yazar -- bu sayfalar hicbir gece islenmeyecekti.
+    57'sinin degisim tablosunda %1000 ustu hucre vardi (ADGYO
+    "Yatırım harcaması | %92112,5"), 23'unun ozetinde ayni buyukluk
+    ("brüt kârın %2781,7 yükselmesine").
+
+    Iki onarim, ikisi de VERI GEREKTIRMIYOR:
+
+      * degisim tablosu hucresi > KARSILASTIRILAMAZ_YUZDE ->
+        "karşılaştırılamaz" (uretici `karsilastirilamaz_mi` ile
+        AYNISINI yaziyor; %1000 ustu tanim geregi o kumede);
+      * ozette o buyuklukteki DEGISIM sayisi duser, cumle kalir
+        ("brüt kârın yükselmesine") -- `anlamsiz_yuzdeyi_dus` ile
+        ayni ilke ve ayni siralama korumasi. Yon dogru: iki deger
+        de pozitifken hesaplanan bir yuzde, isaretini tasiyor.
+
+    SEVIYEYE DOKUNULMUYOR: sektor tablosundaki ya da "marj" ile
+    anilan yuzde degisim degil (`U._seviye_mi`).
+    """
+    import oranlar                                    # noqa: PLC0415
+    esik = oranlar.KARSILASTIRILAMAZ_YUZDE
+    nl = chr(10)
+    satirlar, n, degisimde = [], 0, False
+    for s in metin.split(nl):
+        if s.startswith("## "):
+            degisimde = U.DEGISIM_BASLIGI in s
+        elif degisimde and s.startswith("|"):
+            h = s.strip().strip("|").split("|")
+            if len(h) == 2:
+                m = re.fullmatch(r"\s*-?%([\d.]+(?:,\d+)?)\s*", h[1])
+                if m and float(m.group(1).replace(".", "")
+                               .replace(",", ".")) > esik:
+                    s = f"| {h[0].strip()} | karşılaştırılamaz |"
+                    n += 1
+        satirlar.append(s)
+    metin = nl.join(satirlar)
+    seviye = U._seviye_degerleri(metin)
+    cikti, son = [], 0
+    for mm in _BUYUK_DEGISIM.finditer(metin):
+        try:
+            v = float(mm.group(1).replace(".", "").replace(",", "."))
+        except ValueError:
+            continue
+        if v <= esik or U._seviye_mi(metin, mm, seviye):
+            continue
+        if not _ozet_yuzdesi_guvenli(metin, mm.start()):
+            continue
+        cikti.append(metin[son:mm.start()])
+        son = mm.end()
+        n += 1
+    if son:
+        cikti.append(metin[son:])
+        metin = "".join(cikti)
+    return metin, n
+
+
 def _bos_tablolari_at(metin: str) -> str:
     """Govdesi kalmayan tablo bolumunu basligiyla birlikte siler."""
     nl = chr(10)
@@ -1873,6 +1940,8 @@ def main() -> int:
             _n += _n2
             _y, _n3 = karsilastirilamaz_maddeyi_kirp(_y)
             _n += _n3
+            _y, _n4 = buyuk_degisimi_onar(_y)
+            _n += _n4
             if not _n:
                 continue
             _degisen += 1

@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %34,9 artması brüt kârın %94,4 yükselmesine paralel olarak FAVÖK %275,5 artmış; bu yükseliş faaliyet kârı ve net kârda da sırasıyla %48,9 ve %48,9 artışa yansımış. Özkaynak %54,7 artarken aktif toplamı %74,2 yükselmiş, ancak net borç %5434,1 artarak cari oranı 1,18 seviyesine, sektör medyanı 1,36'nın altında tutmuş; net borç/özkaynak oranı da 0,15 ile sektör medyanı 0,19'un altında kalmıştır. Brüt kâr marjı %4,6 ve net kâr marjı %2,1 sektör medyanlarının altında kalırken, özkaynak kârlılığı %3,2 sektör medyanı %1,1'in üzerindedir.
+Hasılatın %34,9 artması brüt kârın %94,4 yükselmesine paralel olarak FAVÖK %275,5 artmış; bu yükseliş faaliyet kârı ve net kârda da sırasıyla %48,9 ve %48,9 artışa yansımış. Özkaynak %54,7 artarken aktif toplamı %74,2 yükselmiş, ancak net borç artarak cari oranı 1,18 seviyesine, sektör medyanı 1,36'nın altında tutmuş; net borç/özkaynak oranı da 0,15 ile sektör medyanı 0,19'un altında kalmıştır. Brüt kâr marjı %4,6 ve net kâr marjı %2,1 sektör medyanlarının altında kalırken, özkaynak kârlılığı %3,2 sektör medyanı %1,1'in üzerindedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -30,7 +30,7 @@ Hasılatın %34,9 artması brüt kârın %94,4 yükselmesine paralel olarak FAV�
 | Net kâr | %48,9 |
 | Özkaynak | %54,7 |
 | Aktif toplamı | %74,2 |
-| Net borç | %5434,1 |
+| Net borç | karşılaştırılamaz |
 | Yatırım harcaması | -%95,1 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

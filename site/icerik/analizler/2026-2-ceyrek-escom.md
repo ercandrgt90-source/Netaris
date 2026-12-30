@@ -24,11 +24,11 @@ Hasılatın %100 brüt kâr marjı ile eşleşmesi, brüt kârın aynı tutarda 
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %73961,7 |
-| Brüt kâr | %73958,3 |
-| Faaliyet kârı | %12771,8 |
-| FAVÖK | %13034,7 |
-| Net kâr | %7564,3 |
+| Hasılat | karşılaştırılamaz |
+| Brüt kâr | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
+| FAVÖK | karşılaştırılamaz |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %119,5 |
 | Aktif toplamı | %116,3 |
 | Net borç | -%16,5 |

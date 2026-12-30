@@ -25,10 +25,10 @@ Hasılatın %5 katına yakın artışı brüt kârın %77,6'lık yüksek marjıy
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %409,3 |
-| Brüt kâr | %5925,5 |
+| Brüt kâr | karşılaştırılamaz |
 | Özkaynak | %46,9 |
 | Aktif toplamı | %65,4 |
-| Ticari alacaklar | %3966,4 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | -%22,4 |
 | Faaliyet nakit akışı | %36,3 |
 | Yatırım harcaması | %38,0 |

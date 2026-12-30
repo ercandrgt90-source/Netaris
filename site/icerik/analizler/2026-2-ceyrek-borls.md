@@ -31,7 +31,7 @@ Hasılatın 2,30 milyar TL'ye gerilemesi brüt kârın 0,43 milyar TL'ye düşme
 | Ticari alacaklar | %100,5 |
 | Stoklar | -%89,8 |
 | Net borç | %18,4 |
-| Faaliyet nakit akışı | %1906,3 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | -%99,7 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

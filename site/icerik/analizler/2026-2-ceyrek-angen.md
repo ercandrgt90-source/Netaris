@@ -33,7 +33,7 @@ Hasılat ve brüt kâr birlikte yükselirken brüt kâr marjı %65,5 seviyesinde
 | Stoklar | -%11,5 |
 | Faaliyet nakit akışı | %939,5 |
 | Yatırım harcaması | -%23,5 |
-| Finansman gideri | %1440,8 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

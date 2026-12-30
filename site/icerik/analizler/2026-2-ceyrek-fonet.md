@@ -33,7 +33,7 @@ Hasılatın %41,4 brüt kâr marjı ile yükselmesi brüt kârı 0,08 milyar TL 
 | Aktif toplamı | %33,5 |
 | Ticari alacaklar | %124,1 |
 | Faaliyet nakit akışı | %446,2 |
-| Yatırım harcaması | %2014,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | %423,3 |
 | Finansman gideri | -%43,8 |
 

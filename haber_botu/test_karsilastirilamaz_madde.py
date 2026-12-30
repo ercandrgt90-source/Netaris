@@ -186,6 +186,53 @@ esit(U.karsilastirilamaz_izi(sayfa2(temiz, DEG.replace(
     "| Hasılat | -%11,9 |", "| Hasılat | %10.813,1 |"))), True,
      "degisim tablosundaki yuzde hala iz")
 
+print("6. ESKI CEYREK SAYFASI: %1000 USTU DEGISIM MODELSIZ ONARILIYOR")
+# Olculdu (2026-12-30): kuyruktaki 76 sayfanin 74'u eski ceyrekti;
+# yeniden uretim yalnizca son donemi yazar.
+oz = ("Hasılatın %23,0 artması brüt kârın %2781,7 yükselmesine yol açtı; "
+      "net borç %5434,1 artarak 1,2 milyar TL'ye çıktı. Net kâr marjı "
+      "%4439,4 yükselerek zirve yaptı. Aktif toplamı %189,4 yükseldi. FAVÖK ve net kârda sırasıyla %113,5 ve %1336,6 "
+      "artış görüldü.")
+deg6 = DEG.replace("| Hasılat | -%11,9 |",
+                   "| Hasılat | %23,0 |\n| Yatırım harcaması | %92112,5 |"
+                   "\n| Finansman gideri | -%1.336,6 |")
+s = sayfa2(oz, deg6)
+y, n = T.buyuk_degisimi_onar(s)
+esit("| Yatırım harcaması | karşılaştırılamaz |" in y
+     and "| Finansman gideri | karşılaştırılamaz |" in y, True,
+     "tablo hucresi (binlik ayracli dahil) karsilastirilamaz oldu")
+esit("| Hasılat | %23,0 |" in y, True, "esik alti hucre duruyor")
+esit("brüt kârın yükselmesine" in y and "%2781,7" not in y, True,
+     "ozette degisim sayisi dustu, cumle kaldi")
+esit("net borç artarak 1,2 milyar" in y, True, "'artarak' kalibi")
+esit("Net kâr marjı %4439,4 yükselerek" in y, True,
+     "fiilli marj seviyesine dokunulmadi")
+esit("Aktif toplamı %189,4 yükseldi" in y, True, "esik alti degisim duruyor")
+esit("| Net kâr marjı | -%4439,4 |" in y, True, "sektor tablosu ayni")
+esit("sırasıyla %113,5 ve %1336,6" in y, True,
+     "siralama baglaminda dokunulmadi")
+esit(n, 2 + 2 * 2, "sayi: 2 hucre + on bilgi ve ozette ikiser sayi")
+esit(T.buyuk_degisimi_onar(y), (y, 0), "ikinci gecis bos (esgucluluk)")
+_i = kaynak.index("if n.yuzde_kirp:")
+esit("buyuk_degisimi_onar(_y)" in kaynak[_i:_i + 3000], True,
+     "--yuzde-kirp gecisi buyuk degisimi de onariyor")
+
+print("7. KURAL OZETI BOSSA TABLONUN SOYLEDIGI")
+# EUKYO: Finans'ta kurallar bastirili, ROE medyani taban altinda.
+once7 = NS(hasilat=0.06 * M, net_kar=0.01 * M, brut_kar=0.02 * M)
+simdi7 = NS(hasilat=0.005 * M, net_kar=-0.006 * M, brut_kar=0.001 * M)
+m7 = U.kural_ozeti(simdi7, once7, {"roe": -11.4}, {"roe": 0.13}, "Finans")
+esit(m7.startswith("Hasılat, brüt kâr ve net kâr bir yıl öncesiyle karşılaştırılamıyor"),
+     True, "yedek cumle kalemleri sayiyor")
+import bilanco_yorum                   # noqa: E402
+esit(bilanco_yorum.celiskili_cumleler(
+    m7, {}, U.karsilastirilamaz_kalemler(simdi7, once7)), [],
+     "yedek cumle yon iddiasi tasimiyor")
+esit(U.karsilastirilamaz_izi("## Özet\n\n" + m7 + "\n\n## X\n"), False,
+     "yedek cumle yeniden uretim izi degil")
+esit(U.kural_ozeti(NS(hasilat=5 * M), NS(hasilat=4.9 * M), {}, {}, "Finans"),
+     "", "karsilastirilamaz kalem de yoksa bos")
+
 print("")
 if _kaldi:
     print(f"{_gecti} gecti, {_kaldi} KALDI")

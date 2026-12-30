@@ -26,12 +26,12 @@ Hasılatın %35,6 düşmesi brüt kârın %68,7 gerilemesine yol açmış; brüt
 | --- | ---: |
 | Hasılat | -%35,6 |
 | Brüt kâr | -%68,7 |
-| Özkaynak | %12827,0 |
+| Özkaynak | karşılaştırılamaz |
 | Aktif toplamı | %505,0 |
 | Ticari alacaklar | %149,5 |
 | Stoklar | %153,5 |
 | Net borç | %122,9 |
-| Yatırım harcaması | %2183,9 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%5,3 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

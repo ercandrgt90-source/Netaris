@@ -24,7 +24,7 @@ Hasılat 2,81 milyar TL'ye yükselirken net kâr –0,25 milyar TL'ye gerilemiş
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %1589,3 |
+| Hasılat | karşılaştırılamaz |
 | Özkaynak | %1,8 |
 | Aktif toplamı | %0,3 |
 | Ticari alacaklar | %340,6 |

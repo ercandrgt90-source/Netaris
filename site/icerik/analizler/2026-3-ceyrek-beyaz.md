@@ -1,7 +1,7 @@
 ---
 slug: beyaz-2026-3-ceyrek
 baslik: BEYAZ FİLO OTO KİRALAMA A.Ş. 2026 3. çeyrek bilanço analizi
-ozet: Hasılatın %14,5 düşmesi brüt kârın %80,8 gerilemesine ve ardından faaliyet kârının negatif %174,1 değişimine yol açarak FAVÖK ve net kârın da sırasıyla %125,1 ve %246,8 azalışına neden oldu; bu kâr düşüşleri özkaynak kârlılığının -%7,0 seviyesine sürüklenmesinde etkili oldu.…
+ozet: Hasılatın %14,5 düşmesi brüt kârın %80,8 gerilemesine ve ardından faaliyet kârının zarara dönmesine yol açarak FAVÖK ve net kârın da negatife geçmesine neden oldu; bu kâr düşüşleri özkaynak kârlılığının -%7,0 seviyesine sürüklenmesinde etkili oldu.…
 sirket: BEYAZ FİLO OTO KİRALAMA A.Ş.
 kod: BEYAZ
 donem: 2026 3. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %14,5 düşmesi brüt kârın %80,8 gerilemesine ve ardından faaliyet kârının negatif %174,1 değişimine yol açarak FAVÖK ve net kârın da sırasıyla %125,1 ve %246,8 azalışına neden oldu; bu kâr düşüşleri özkaynak kârlılığının -%7,0 seviyesine sürüklenmesinde etkili oldu. Aynı dönemde aktif toplamının %19,8 artması özkaynakların %5,4 yükselmesiyle birlikte net borcun -0,08 milyar TL'ye (negatif) iyileşmesine ve net borç/özkaynak oranının sektör medyanının 0,16'sının çok altında -0,06 olmasına yol açtı. Ancak faaliyet nakit akışının düşmesi (negatif -0,15 milyar TL) cari oranı 0,99'a (sektör medyanı 1,40) geriletirken, yatırım harcamasındaki %16,1 artışın kâr marjları üzerindeki etkisi sınırlı kalarak brüt kâr marjını %0,8 (sektör medyanı %23,2) ve net kâr marjını -%2,8 (sektör medyanı -%2,8) seviyelerinde tuttu.
+Hasılatın %14,5 düşmesi brüt kârın %80,8 gerilemesine ve ardından faaliyet kârının zarara dönmesine yol açarak FAVÖK ve net kârın da negatife geçmesine neden oldu; bu kâr düşüşleri özkaynak kârlılığının -%7,0 seviyesine sürüklenmesinde etkili oldu. Aynı dönemde aktif toplamının %19,8 artması özkaynakların %5,4 yükselmesiyle birlikte net borcun -0,08 milyar TL'ye (negatif) iyileşmesine ve net borç/özkaynak oranının sektör medyanının 0,16'sının çok altında -0,06 olmasına yol açtı. Ancak faaliyet nakit akışının düşmesi (negatif -0,15 milyar TL) cari oranı 0,99'a (sektör medyanı 1,40) geriletirken, yatırım harcamasındaki %16,1 artışın kâr marjları üzerindeki etkisi sınırlı kalarak brüt kâr marjını %0,8 (sektör medyanı %23,2) ve net kâr marjını -%2,8 (sektör medyanı -%2,8) seviyelerinde tuttu.
 
 ## 2026 3. çeyrek — bir yıl öncesine göre
 

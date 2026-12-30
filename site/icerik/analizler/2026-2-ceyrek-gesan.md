@@ -27,7 +27,7 @@ Hasılatın düşmesine rağmen brüt kâr, faaliyet kârı, FAVÖK ve net kâr 
 | Hasılat | -%60,1 |
 | Brüt kâr | -%80,4 |
 | FAVÖK | -%82,8 |
-| Net kâr | %2223,4 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %42,4 |
 | Aktif toplamı | %80,4 |
 | Ticari alacaklar | %67,1 |

@@ -1,7 +1,7 @@
 ---
 slug: tmsn-2026-2-ceyrek
 baslik: TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %652,5 artmasıyla birlikte faaliyet nakit akışı da %3059,9 yükselerek 0,91 milyar TL'ye çıktı; bu artış, brüt kârın -0,40 milyar TL'ye (önceki -0,81 milyar TL) ve FAVÖK'ün -0,60 milyar TL'ye (önceki -1,02 milyar TL) iyileşmesine paralel gerçekleşti.…
+ozet: Hasılatın %652,5 artmasıyla birlikte faaliyet nakit akışı da yükselerek 0,91 milyar TL'ye çıktı; bu artış, brüt kârın -0,40 milyar TL'ye (önceki -0,81 milyar TL) ve FAVÖK'ün -0,60 milyar TL'ye (önceki -1,02 milyar TL) iyileşmesine paralel gerçekleşti.…
 sirket: TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş.
 kod: TMSN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %652,5 artmasıyla birlikte faaliyet nakit akışı da %3059,9 yükselerek 0,91 milyar TL'ye çıktı; bu artış, brüt kârın -0,40 milyar TL'ye (önceki -0,81 milyar TL) ve FAVÖK'ün -0,60 milyar TL'ye (önceki -1,02 milyar TL) iyileşmesine paralel gerçekleşti. Net kâr ise -1,35 milyar TL'ye (önceki -0,05 milyar TL) derinleşirken, özkaynak 15,18 milyar TL'ye (-%6,7) geriledi ve özkaynak kârlılığı -%8,9 oldu; bu durum, artan net borç 7,61 milyar TL'ye (%151) ve net borç/özkaynak oranının 0,50'ye (sektör medyanı 0,31) yükselmesiyle finansal riskin arttığını gösteriyor. Aktif toplamının %18,8 artarak 29,15 milyar TL'ye ulaşması, cari oranının 1,68 (sektör medyanı 1,29) olmasıyla likiditeyi desteklese de, brüt kâr marjının -%27,7 (sektör medyanı %22,8) ve net kâr marjının -%92,6 (sektör medyanı -%32,0) gibi negatif oranlarla karlılıkta ciddi bir gerileme olduğunu ortaya koyuyor.
+Hasılatın %652,5 artmasıyla birlikte faaliyet nakit akışı da yükselerek 0,91 milyar TL'ye çıktı; bu artış, brüt kârın -0,40 milyar TL'ye (önceki -0,81 milyar TL) ve FAVÖK'ün -0,60 milyar TL'ye (önceki -1,02 milyar TL) iyileşmesine paralel gerçekleşti. Net kâr ise -1,35 milyar TL'ye (önceki -0,05 milyar TL) derinleşirken, özkaynak 15,18 milyar TL'ye (-%6,7) geriledi ve özkaynak kârlılığı -%8,9 oldu; bu durum, artan net borç 7,61 milyar TL'ye (%151) ve net borç/özkaynak oranının 0,50'ye (sektör medyanı 0,31) yükselmesiyle finansal riskin arttığını gösteriyor. Aktif toplamının %18,8 artarak 29,15 milyar TL'ye ulaşması, cari oranının 1,68 (sektör medyanı 1,29) olmasıyla likiditeyi desteklese de, brüt kâr marjının -%27,7 (sektör medyanı %22,8) ve net kâr marjının -%92,6 (sektör medyanı -%32,0) gibi negatif oranlarla karlılıkta ciddi bir gerileme olduğunu ortaya koyuyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -30,9 +30,9 @@ Hasılatın %652,5 artmasıyla birlikte faaliyet nakit akışı da %3059,9 yüks
 | Ticari alacaklar | %36,6 |
 | Stoklar | %17,8 |
 | Net borç | %151,0 |
-| Faaliyet nakit akışı | %3059,9 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | -%70,4 |
-| Finansman gideri | %1039,9 |
+| Finansman gideri | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

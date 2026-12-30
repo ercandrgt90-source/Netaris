@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %64,0 artması brüt kârı %37,8 yükselterek brüt kâr marjının %6,8 seviyesinde kalmasına yol açtı; brüt kârdaki artış ise faaliyet kârının %135,5 yükselmesine, dolayısıyla FAVÖKün %44,8 artmasına ve net kârın %82,7 düşmesine (net kâr marjı %1,3 sabit kalırken) neden oldu. Aktif toplamının %71,5 artması özkaynakların %30,1 yükselmesiyle birlikte net borcun %120,3 artmasına ve net borç/özkaynak oranının sektör medyanının 0,17 üzerindeki 1,51 seviyesine çıkmasına sebep oldu. Yatırım harcamasındaki %1633,2 artış, faaliyet nakit akışının negatiften pozitif 0,02 milyar TL'ye dönmesine paralel gerçekleşti.
+Hasılatın %64,0 artması brüt kârı %37,8 yükselterek brüt kâr marjının %6,8 seviyesinde kalmasına yol açtı; brüt kârdaki artış ise faaliyet kârının %135,5 yükselmesine, dolayısıyla FAVÖKün %44,8 artmasına ve net kârın %82,7 düşmesine (net kâr marjı %1,3 sabit kalırken) neden oldu. Aktif toplamının %71,5 artması özkaynakların %30,1 yükselmesiyle birlikte net borcun %120,3 artmasına ve net borç/özkaynak oranının sektör medyanının 0,17 üzerindeki 1,51 seviyesine çıkmasına sebep oldu. Yatırım harcamasındaki artış, faaliyet nakit akışının negatiften pozitif 0,02 milyar TL'ye dönmesine paralel gerçekleşti.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -34,7 +34,7 @@ Hasılatın %64,0 artması brüt kârı %37,8 yükselterek brüt kâr marjının
 | Ticari alacaklar | %50,4 |
 | Stoklar | %86,2 |
 | Net borç | %120,3 |
-| Yatırım harcaması | %1633,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %24,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

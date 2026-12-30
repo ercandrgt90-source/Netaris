@@ -31,7 +31,7 @@ Hasılat hafifçe gerilerken brüt kâr iki katına yaklaştı; buna karşın fa
 | Ticari alacaklar | %36,2 |
 | Stoklar | -%23,5 |
 | Net borç | %437,3 |
-| Yatırım harcaması | %4317,2 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %262,5 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

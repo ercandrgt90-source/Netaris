@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %13,5 düşmesi brüt kârın %43,9 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %47,7 ve FAVÖK'ün %36,3 gerilemesinde zincirleme bir etki oluşturmuş. Net kârın %2652,9 artması özkaynakların %86 yükselmesiyle paralel seyretmiş ve negatif net borç (-%153,8) sayesinde cari oran 2,26'ya, net borç/özkaynak oranı ise -0,12'ye yükselerek sektör medyanlarının (1,28 ve 0,19) üzerinde konumlanmıştır. Brüt kâr marjı (%8,8) sektör medyanının (%16,3) altında kalırken, net kâr marjı (%7,6) ve özkaynak kârlılığı (%7,6) sektör medyanlarının (%0,6 ve %0,5) çok üzerindedir.
+Hasılatın %13,5 düşmesi brüt kârın %43,9 azalmasına yol açmış; brüt kârdaki bu düşüş ise faaliyet kârının %47,7 ve FAVÖK'ün %36,3 gerilemesinde zincirleme bir etki oluşturmuş. Net kârın artması özkaynakların %86 yükselmesiyle paralel seyretmiş ve negatif net borç (-%153,8) sayesinde cari oran 2,26'ya, net borç/özkaynak oranı ise -0,12'ye yükselerek sektör medyanlarının (1,28 ve 0,19) üzerinde konumlanmıştır. Brüt kâr marjı (%8,8) sektör medyanının (%16,3) altında kalırken, net kâr marjı (%7,6) ve özkaynak kârlılığı (%7,6) sektör medyanlarının (%0,6 ve %0,5) çok üzerindedir.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -28,7 +28,7 @@ Hasılatın %13,5 düşmesi brüt kârın %43,9 azalmasına yol açmış; brüt 
 | Brüt kâr | -%43,9 |
 | Faaliyet kârı | -%47,7 |
 | FAVÖK | -%36,3 |
-| Net kâr | %2652,9 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %86,0 |
 | Aktif toplamı | %12,0 |
 | Ticari alacaklar | %10,1 |

@@ -33,7 +33,7 @@ Hasılatın düşmesine rağmen brüt kâr ve brüt kâr marjı artmış; bu, sa
 | Ticari alacaklar | %28,2 |
 | Stoklar | %162,0 |
 | Net borç | -%4,5 |
-| Faaliyet nakit akışı | %7096,7 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 | Yatırım harcaması | -%81,7 |
 | Finansman gideri | %11,4 |
 

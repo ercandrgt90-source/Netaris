@@ -25,7 +25,7 @@ Hasılat ile net kâr birlikte arttı; kârdaki artışın hasılattakini aşmas
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | %31,8 |
-| Net kâr | %1048,0 |
+| Net kâr | karşılaştırılamaz |
 | Özkaynak | %44,6 |
 | Aktif toplamı | %68,0 |
 | Ticari alacaklar | %57,7 |

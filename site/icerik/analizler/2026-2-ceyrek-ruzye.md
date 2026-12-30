@@ -29,7 +29,7 @@ Hasılat gerilerken brüt kâr sıfır seviyesinden negatife geçti; maliyetleri
 | Aktif toplamı | %47,2 |
 | Ticari alacaklar | -%46,9 |
 | Stoklar | %4,8 |
-| Yatırım harcaması | %10700,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

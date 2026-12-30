@@ -784,7 +784,36 @@ def kural_ozeti(d, once, oran, medyan, sektor: str,
     # Bir taraf bossa digerinin payi kullaniliyor.
     if len(secilen) < en_cok:
         secilen += (lehte[yarim:] + aleyhte[yarim:])[:en_cok - len(secilen)]
-    return " ".join(b.metin.strip() for b in secilen).strip()
+    metin = " ".join(b.metin.strip() for b in secilen).strip()
+    return metin or karsilastirilamaz_cumlesi(d, once)
+
+
+def karsilastirilamaz_cumlesi(d, once) -> str:
+    """Bulgu yoksa: tablonun "karşılaştırılamaz" dedigi kalemler.
+
+    OLCULDU (2026-12-30, EUKYO): Finans sektorunde marj, nakit,
+    borc ve cari kurallari bastiriliyor (`one_cikan.BASTIRMA`); kalan
+    tek kural ozkaynak karliligi ve sektor medyani 0,13 -- taban
+    (1,0) altinda. Kural ozeti BOS cikti ve sayfa uc gece "kural
+    özeti boş" diye atlandi; yayinda kalan eski ozet "Hasılatın %84,3
+    düşmesi" diyordu, oysa hasilat bugun karsilastirilamaz.
+
+    Bu cumle yeni bir iddia KURMUYOR: sayfanin kendi tablosunun
+    soyledigini soyluyor, yon fiili tasimiyor.
+    """
+    k = karsilastirilamaz_kalemler(d, once)
+    adlar = [e for a, e in KALEMLER if a in k]
+    if not adlar:
+        return ""
+    # Ilk ad buyuk harfle; ardindakiler cumle icinde ("brüt kâr").
+    # Kisaltma (FAVÖK) oldugu gibi kaliyor.
+    adlar = adlar[:1] + [e if e.isupper() else e[0].lower() + e[1:]
+                         for e in adlar[1:]]
+    liste = (adlar[0] if len(adlar) == 1
+             else ", ".join(adlar[:-1]) + " ve " + adlar[-1])
+    return (f"{liste} bir yıl öncesiyle karşılaştırılamıyor: değerlerden "
+            f"biri sıfıra çok yakın ya da değişim %1000'i aşıyor, yani "
+            f"yüzde bir büyüklük ölçmüyor.")
 
 
 #: Reddedilen yorumlarin GERI YAZILAN defteri.

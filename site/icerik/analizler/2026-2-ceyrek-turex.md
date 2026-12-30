@@ -35,7 +35,7 @@ Hasılatın 4,36 milyar TL'ye yükselmesi brüt kârın 0,91 milyar TL'ye, brüt
 | Stoklar | %52,2 |
 | Faaliyet nakit akışı | %108,7 |
 | Yatırım harcaması | -%99,2 |
-| Serbest nakit akışı | %1176,8 |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | -%59,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

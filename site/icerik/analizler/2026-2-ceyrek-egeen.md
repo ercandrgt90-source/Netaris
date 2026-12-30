@@ -1,7 +1,7 @@
 ---
 slug: egeen-2026-2-ceyrek
 baslik: EGE ENDÜSTRİ VE TİCARET A.Ş. 2026 2. çeyrek bilanço analizi
-ozet: Hasılatın %15,1 düşmesi, brüt kârın %55,0 artmasıyla birlikte brüt kâr marjının %24,7'ye yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %2047,4 artması ve FAVÖK'ün %171,5 yükselmesiyle net kârın da %9,7 artmasına yansımış.…
+ozet: Hasılatın %15,1 düşmesi, brüt kârın %55,0 artmasıyla birlikte brüt kâr marjının %24,7'ye yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının artması ve FAVÖK'ün %171,5 yükselmesiyle net kârın da %9,7 artmasına yansımış.…
 sirket: EGE ENDÜSTRİ VE TİCARET A.Ş.
 kod: EGEEN
 donem: 2026 2. çeyrek
@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %15,1 düşmesi, brüt kârın %55,0 artmasıyla birlikte brüt kâr marjının %24,7'ye yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının %2047,4 artması ve FAVÖK'ün %171,5 yükselmesiyle net kârın da %9,7 artmasına yansımış. Özkaynakların %27,8 artması ve aktif toplamının %20,3 büyümesi, cari oranın 3,48'e (sektör medyanı 1,28) çıkmasını sağlarken, net borcun -%460,3 değişmesi net borç/özkaynak oranını negatif -0,01'e (sektör medyanı 0,19) indirmiş. Faaliyet nakit akışı %92,5 azalırken yatırım harcaması %51,2 düşmüş, bu da nakit çıkışının kâr artışına tam olarak eşlik etmediğini gösteriyor.
+Hasılatın %15,1 düşmesi, brüt kârın %55,0 artmasıyla birlikte brüt kâr marjının %24,7'ye yükselmesi, maliyet yapısının iyileştiğini gösteriyor; bu iyileşme, faaliyet kârının artması ve FAVÖK'ün %171,5 yükselmesiyle net kârın da %9,7 artmasına yansımış. Özkaynakların %27,8 artması ve aktif toplamının %20,3 büyümesi, cari oranın 3,48'e (sektör medyanı 1,28) çıkmasını sağlarken, net borcun -%460,3 değişmesi net borç/özkaynak oranını negatif -0,01'e (sektör medyanı 0,19) indirmiş. Faaliyet nakit akışı %92,5 azalırken yatırım harcaması %51,2 düşmüş, bu da nakit çıkışının kâr artışına tam olarak eşlik etmediğini gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -26,7 +26,7 @@ Hasılatın %15,1 düşmesi, brüt kârın %55,0 artmasıyla birlikte brüt kâr
 | --- | ---: |
 | Hasılat | -%15,1 |
 | Brüt kâr | %55,0 |
-| Faaliyet kârı | %2047,4 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %171,5 |
 | Net kâr | %9,7 |
 | Özkaynak | %27,8 |

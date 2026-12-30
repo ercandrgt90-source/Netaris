@@ -18,21 +18,21 @@ sayimlar:
 
 ## Özet
 
-Hasılatın %16,2 düşmesi brüt kârın %9,2 seviyesinde kalmasına rağmen negatif bir değere kaymasına yol açtı; bu durum brüt kâr marjının sektör medyanının çok altında kalmasına ve net kârın %17,1 negatif olmasına yansırken, faaliyet kârı ve FAVÖK de sırasıyla -%5,0 ve +%0,01 seviyelerine iyileşti. Aktif toplamının %119,3 artması özkaynakların %23.308,7 yükselmesiyle birlikte özkaynak/kârlılık oranını negatif %7,1'den sektörel medyanın %0,5'ine yaklaştırdı; aynı zamanda net borcun %73,7 azalması cari oranı 0,59'dan 1,28 medyanının altında tutsa da net borç/özkaynak oranını 0,21 ile sektörel ortalamanın biraz üzerindeki seviyeye taşıdı. Faaliyet nakit akışının %76,3 artması yatırım harcamasındaki %76,8 düşüşle birlikte nakit akışının desteklenmesine yardımcı oldu.
+Hasılatın %16,2 düşmesi brüt kârın %9,2 seviyesinde kalmasına rağmen negatif bir değere kaymasına yol açtı; bu durum brüt kâr marjının sektör medyanının çok altında kalmasına ve net kârın %17,1 negatif olmasına yansırken, faaliyet kârı ve FAVÖK de sırasıyla -%5,0 ve +%0,01 seviyelerine iyileşti. Aktif toplamının %119,3 artması özkaynakların yükselmesiyle birlikte özkaynak/kârlılık oranını negatif %7,1'den sektörel medyanın %0,5'ine yaklaştırdı; aynı zamanda net borcun %73,7 azalması cari oranı 0,59'dan 1,28 medyanının altında tutsa da net borç/özkaynak oranını 0,21 ile sektörel ortalamanın biraz üzerindeki seviyeye taşıdı. Faaliyet nakit akışının %76,3 artması yatırım harcamasındaki %76,8 düşüşle birlikte nakit akışının desteklenmesine yardımcı oldu.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
 | Kalem | Reel değişim |
 | --- | ---: |
 | Hasılat | -%16,2 |
-| Özkaynak | %23308,7 |
+| Özkaynak | karşılaştırılamaz |
 | Aktif toplamı | %119,3 |
 | Ticari alacaklar | -%4,6 |
 | Stoklar | %72,7 |
 | Net borç | -%73,7 |
 | Faaliyet nakit akışı | %76,3 |
 | Yatırım harcaması | -%76,8 |
-| Serbest nakit akışı | %1718,9 |
+| Serbest nakit akışı | karşılaştırılamaz |
 | Finansman gideri | -%66,2 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

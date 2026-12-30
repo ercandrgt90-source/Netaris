@@ -30,7 +30,7 @@ Hasılatın 1,48 milyar TL'ye düşmesi net kârın -0,57 milyar TL'den 0,06 mil
 | Ticari alacaklar | %68,8 |
 | Stoklar | -%22,6 |
 | Net borç | %29,9 |
-| Yatırım harcaması | %4596,1 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | %2,4 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

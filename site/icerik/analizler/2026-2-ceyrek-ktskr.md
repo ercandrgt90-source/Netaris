@@ -27,7 +27,7 @@ Hasılatın %3,9 artmasıyla birlikte brüt kâr, faaliyet kârı ve FAVÖK nega
 | Hasılat | -%4,0 |
 | Özkaynak | %21,1 |
 | Aktif toplamı | %25,1 |
-| Ticari alacaklar | %1136000,0 |
+| Ticari alacaklar | karşılaştırılamaz |
 | Stoklar | %169,2 |
 | Yatırım harcaması | -%96,0 |
 

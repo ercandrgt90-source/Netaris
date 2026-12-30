@@ -24,13 +24,13 @@ Hasılatın önceki dönemdeki sıfır seviyesinden 0,38 milyar TL'ye çıkması
 
 | Kalem | Reel değişim |
 | --- | ---: |
-| Hasılat | %312908,3 |
-| Faaliyet kârı | %11953,8 |
+| Hasılat | karşılaştırılamaz |
+| Faaliyet kârı | karşılaştırılamaz |
 | Net kâr | %179,3 |
 | Özkaynak | %723,5 |
 | Aktif toplamı | %626,2 |
 | Net borç | %19,3 |
-| Faaliyet nakit akışı | %2874,6 |
+| Faaliyet nakit akışı | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

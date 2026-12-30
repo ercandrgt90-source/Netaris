@@ -26,7 +26,7 @@ Hasılattaki üç katın üzerindeki büyümeye brüt kâr aynı yönde eşlik e
 | --- | ---: |
 | Hasılat | %194,5 |
 | Brüt kâr | %434,4 |
-| Faaliyet kârı | %2524,2 |
+| Faaliyet kârı | karşılaştırılamaz |
 | FAVÖK | %508,3 |
 | Özkaynak | %271,9 |
 | Aktif toplamı | %391,7 |

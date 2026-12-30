@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum net borç/özkaynak oranının 0,33'e yükselmesine ve cari oranın 0,74'e gerilemesine neden olmuş. Faaliyet nakit akışı %42,1 azalmış, ancak yatırım harcaması %12.120,8 artmış; nakit çıkışı artarken özkaynak kârlılığı %0,5 ile sektör medyanının %1,0 altında kalmıştır.
+Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3 azalma, bu da net kâr marjının %11,3 seviyesinde sabit kalmasına yol açmış. Özkaynak ve aktif toplamı artarken net borç neredeyse aynı kalmış; özkaynak %28,2, aktif toplam %17,1 artış, net borç %0,5 azalış, bu durum net borç/özkaynak oranının 0,33'e yükselmesine ve cari oranın 0,74'e gerilemesine neden olmuş. Faaliyet nakit akışı %42,1 azalmış, ancak yatırım harcaması artmış; nakit çıkışı artarken özkaynak kârlılığı %0,5 ile sektör medyanının %1,0 altında kalmıştır.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -31,7 +31,7 @@ Hasılat ve net kâr birlikte düşmüş; gelirde %53,3 azalma, net kârda %44,3
 | Ticari alacaklar | -%60,2 |
 | Net borç | -%0,5 |
 | Faaliyet nakit akışı | -%42,1 |
-| Yatırım harcaması | %12120,8 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Serbest nakit akışı | -%47,6 |
 | Finansman gideri | -%40,7 |
 

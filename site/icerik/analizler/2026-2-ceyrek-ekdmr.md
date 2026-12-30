@@ -29,7 +29,7 @@ Brüt kâr marjının %6,0 olması, hasılatın %6,0'ı kadar brüt kâr (0,69 m
 | Faaliyet kârı | -%16,6 |
 | FAVÖK | -%13,1 |
 | Net kâr | %63,1 |
-| Yatırım harcaması | %1342380,0 |
+| Yatırım harcaması | karşılaştırılamaz |
 | Finansman gideri | -%20,8 |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*

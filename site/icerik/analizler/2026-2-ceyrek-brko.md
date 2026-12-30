@@ -18,7 +18,7 @@ sayimlar:
 
 ## Özet
 
-Hasılat ve brüt kâr artışları %334,9 ve %454,8 ile birlikte, brüt kâr marjının %42,4 seviyesine yükselmesi, satışların maliyet yapısına göre daha hızlı büyüdüğünü gösteriyor; bu durum aynı zamanda FAVÖK'ün %331,0 artması ve faaliyet kârının negatiften pozitif 0,02 milyar TL'ye geçmesiyle de tutarlı. Özkaynakların %54,3 artması ve aktif toplamının %189,4 yükselmesi, net borcun %4609,0 artarak 0,90 milyar TL'ye çıkmasıyla birlikte, özkaynak/karlılık oranları (öz kaynak kârlılığı -%0,0) sektör medyanının altında kalırken, cari oran 0,55 ile likidite baskısı ortaya çıkıyor. Yatırım harcamasının %43300,0 artması ve faaliyet nakit akışının -0,64 milyar TL'ye derinleşmesi, büyüme harcamalarının nakit çıkışını artırdığını ve likidite sıkışıklığının artmasına yol açtığını gösteriyor.
+Hasılat ve brüt kâr artışları %334,9 ve %454,8 ile birlikte, brüt kâr marjının %42,4 seviyesine yükselmesi, satışların maliyet yapısına göre daha hızlı büyüdüğünü gösteriyor; bu durum aynı zamanda FAVÖK'ün %331,0 artması ve faaliyet kârının negatiften pozitif 0,02 milyar TL'ye geçmesiyle de tutarlı. Özkaynakların %54,3 artması ve aktif toplamının %189,4 yükselmesi, net borcun artarak 0,90 milyar TL'ye çıkmasıyla birlikte, özkaynak/karlılık oranları (öz kaynak kârlılığı -%0,0) sektör medyanının altında kalırken, cari oran 0,55 ile likidite baskısı ortaya çıkıyor. Yatırım harcamasının artması ve faaliyet nakit akışının -0,64 milyar TL'ye derinleşmesi, büyüme harcamalarının nakit çıkışını artırdığını ve likidite sıkışıklığının artmasına yol açtığını gösteriyor.
 
 ## 2026 2. çeyrek — bir yıl öncesine göre
 
@@ -30,9 +30,9 @@ Hasılat ve brüt kâr artışları %334,9 ve %454,8 ile birlikte, brüt kâr ma
 | Özkaynak | %54,3 |
 | Aktif toplamı | %189,4 |
 | Ticari alacaklar | %167,4 |
-| Stoklar | %1107,2 |
-| Net borç | %4609,0 |
-| Yatırım harcaması | %43300,0 |
+| Stoklar | karşılaştırılamaz |
+| Net borç | karşılaştırılamaz |
+| Yatırım harcaması | karşılaştırılamaz |
 
 *Finansal tablolar TMS 29 enflasyon muhasebesine göre düzenlenmiştir; yukarıdaki değişimler **reeldir**, ayrıca enflasyondan arındırmak gerekmez.*
 

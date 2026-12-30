@@ -29,7 +29,7 @@ Hasılatın 0,64 milyar TL'ye yükselmesi brüt kârın 0,14 milyar TL'ye ve FAV
 | FAVÖK | -%98,8 |
 | Özkaynak | %11,1 |
 | Aktif toplamı | %39,9 |
-| Net borç | %8800,0 |
+| Net borç | karşılaştırılamaz |
 | Faaliyet nakit akışı | %204,4 |
 | Yatırım harcaması | -%30,4 |
 
