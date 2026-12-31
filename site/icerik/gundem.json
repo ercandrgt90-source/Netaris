@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Enerji Bakanı, ABD Virjin Adaları'nda Şebeke Güvenilirliğini Güçlendirmek İçin Acil Durum Emri Yayınladı",
@@ -50,6 +50,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
       "foto_atif": "Sw257 · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "ABD'de 30 yıllık sabit faizli konut kredisi, 31 Aralık haftasında ortalama %7,25 iken bir önceki hafta %7,21'di - Freddie Mac",
+      "baslik_kaynak": "US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9913139/US-30-yr-fixed-rate-mortgage-averages-725-in-Dec-31-week-vs-721-prior-week---Freddie-Mac.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Konut ve kira",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/konut-ve-kira-7-63b59cb3.jpg",
+      "foto_atif": "Joseph23gt · CC BY-SA 4.0"
     },
     {
       "baslik": "FCC: Starcloud'un 88.000 yörünge veri merkezini işletmesine onay verdi",
@@ -1381,25 +1402,25 @@
       "foto_atif": "Moheen Reeyad · CC BY-SA 4.0"
     },
     {
-      "baslik": "Çin'de Aralık ayı resmî bileşik PMI 50,4 oldu",
-      "baslik_kaynak": "China December official composite PMI at 50.4",
-      "ozet": "",
+      "baslik": "Ethereum, RWA Hacminin %80'inden %14'üne Düştü. İşte Bu Payı Kimin Aldığı",
+      "baslik_kaynak": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+      "ozet": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries.",
       "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9912342/China-December-official-composite-PMI-at-504.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Borsa",
+      "adres": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
       "baslik": "Sahte Android VPN uygulaması, hacker'lara kripto cüzdanlarının özel anahtarlarına erişim sağlıyor: Kaspersky",
@@ -1483,6 +1504,27 @@
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
+      "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
+    },
+    {
+      "baslik": "Ethereum araştırmacısı, gizlilik protokolüyle yapılan para çekme işlemlerinin durdurulması çağrısında bulunuyor ve 500 milyon doların risk altında olduğu uyarısında bulunuyor",
+      "baslik_kaynak": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "ozet": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "kurum": "Cointelegraph",
+      "kurum_tam": "Cointelegraph",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
     },
     {
@@ -1701,14 +1743,14 @@
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
-      "baslik": "Bakanı Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
-      "baslik_kaynak": "Bakanı Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+      "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+      "baslik_kaynak": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varil ile rekor kırdığını bildirdi.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/bakani-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
       "kurum": "AA",
       "kurum_tam": "Anadolu Ajansı",
       "konu": "Enerji",
@@ -1723,8 +1765,8 @@
         "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-16-71b1ce54.jpg",
-      "foto_atif": "HdeK · CC BY-SA 3.0"
+      "foto": "/statik/foto/enerji-13-2cf47f9f.jpg",
+      "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
       "baslik": "Genel KDV uygulamalarında düzenleme yapıldı",
@@ -2036,57 +2078,6 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/vergi-ve-kamu-maliyesi-9-779592cd.jpg",
       "foto_atif": "Myotus · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "2027 MTV zammı belli oldu: Hangi araç sahibi ne kadar vergi ödeyecek?",
-      "baslik_kaynak": "2027 MTV zammı belli oldu: Hangi araç sahibi ne kadar vergi ödeyecek?",
-      "ozet": "Motorlu Taşıtlar Vergisi (MTV) tutarları yeniden değerleme oranı olan yüzde 27,83 oranında artırılırken otomobilden motosiklete, minibüsten kamyona kadar tüm taşıtlar için 2027 yılında uygulanacak vergi tarifeleri açıklandı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/2027-mtv-tutarlari-belli-oldu-hangi-arac-sahibi-ne-kadar-vergi-odeyecek-haberi-940989",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Vergi düzenlemeleri ve bütçe dengesi hem şirket kârlılığını hem devletin borçlanma ihtiyacını belirler.",
-      "kanallar": [
-        "Şirket kârlılığı: vergi oranı ve istisna değişiklikleri net kâra doğrudan yansır.",
-        "Borçlanma ihtiyacı: bütçe açığı iç borçlanmayı artırır; bu da tahvil getirilerini ve banka bilançolarını etkiler.",
-        "Tüketici fiyatı: dolaylı vergiler (ÖTV, KDV) nihai fiyata doğrudan geçer."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-7-c3df51bc.jpg",
-      "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Cep telefonunda tutar yükseldi: İthalatta hangi ürünler için ne belirlendi?",
-      "baslik_kaynak": "Cep telefonunda tutar yükseldi: İthalatta hangi ürünler için ne belirlendi?",
-      "ozet": "Ticaret Bakanlığı, cep telefonu, robot süpürge, klima, airfryer, motosiklet, otomobil lastiği ve çok sayıda sanayi ürününün ithalatında uygulanacak gözetim kıymetlerini 26 ayrı tebliğle düzenledi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/cep-telefonunda-tutar-yukseldi-ithalatta-hangi-urunler-icin-ne-belirlendi-haberi-940988",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Dış ticaret",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Ticaret politikası kararları tarafların birbirine bağımlılığı ölçüsünde fiyatlanır; etki önce ilgili sektör hisselerinde ve para birimlerinde görülür.",
-      "kanallar": [
-        "Sektör maruziyeti: gümrük vergisi ihracatçı sektörün marjını doğrudan sıkıştırır; otomotiv, çelik ve tarım en sık hedef alınan kalemlerdir.",
-        "Para birimi: ticaret dengesinde beklenen değişim ilgili ülke kurunu yeniden fiyatlar.",
-        "Tedarik zinciri: ara mal akışı kesilirse maliyet üretici fiyatlarına yazılır ve etki üçüncü ülkelere yayılır.",
-        "Anlaşma yapısı: USMCA ya da gümrük birliği gibi çerçeveler, etkinin hangi kalemlerde ve hangi takvimde doğacağını belirler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/dis-ticaret-10-e6df7852.jpg",
-      "foto_atif": "ImagePerson · CC BY 4.0"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
