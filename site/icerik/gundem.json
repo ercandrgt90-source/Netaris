@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 33,
+  "yorumlanan": 32,
   "haberler": [
     {
       "baslik": "Enerji Bakanı, ABD Virjin Adaları'nda Şebeke Güvenilirliğini Güçlendirmek İçin Acil Durum Emri Yayınladı",
@@ -52,10 +52,10 @@
       "foto_atif": "Sw257 · CC BY-SA 4.0"
     },
     {
-      "baslik": "US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7",
+      "baslik": "ABD, 4 Ocak'ta 98 milyar dolarlık 3 aylık senet satacak ve 7 Ocak'ta takas edilecek; ayrıca 4 Ocak'ta 85 milyar dolarlık 6 aylık senet satacak ve 7 Ocak'ta takas edilecek",
       "baslik_kaynak": "US to sell $98 bln of 3-Month Bills on January 4, to settle on January 7, and $85 bln of 6-Month Bills on January 4, to settle on January 7.",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1659,10 +1659,10 @@
       "foto_atif": "Innotata · CC BY-SA 3.0"
     },
     {
-      "baslik": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "baslik": "Yapay Zekâ ve Kuantum Korkuları 2026'da Bitcoin'i Nasıl Çökertti?",
       "baslik_kaynak": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "ozet": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1840,32 +1840,6 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
       "foto_atif": "Innotata · CC BY-SA 3.0"
-    },
-    {
-      "baslik": "Kripto para piyasası 2026'yı 2,36 trilyon dolarlık erime ve artan siber saldırılarla kapatmaya hazırlanıyor",
-      "baslik_kaynak": "Kripto para piyasası 2026'yı 2,36 trilyon dolarlık erime ve artan siber saldırılarla kapatmaya hazırlanıyor",
-      "ozet": "Kripto para piyasası, yüksek faizler, büyük çaplı siber saldırılar, yatırım fonlarından para çıkışları ve yapay zeka kaynaklı endişelerin etkisiyle bu yılı sert kayıplarla geride bırakmaya hazırlanıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/kripto-para-piyasasi-2026yi-2-36-trilyon-dolarlik-erime-ve-artan-siber-saldirilarla-kapatmaya-hazirlaniyor/4176924",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Kripto varlıklar",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
-      "kanallar": [
-        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
-        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
-        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
-        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
-      "foto_atif": "Satheesh Sankaran · CC BY 2.0"
     },
     {
       "baslik": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu",
@@ -2093,6 +2067,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/konut-ve-kira-9-7ea67053.jpg",
       "foto_atif": "Dominic Nelson · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "ABD’nin tarım ihracatında mısır ve soya fasulyesi öne çıktı",
+      "baslik_kaynak": "ABD’nin tarım ihracatında mısır ve soya fasulyesi öne çıktı",
+      "ozet": "ABD Tarım Bakanlığı’nın yayımladığı haftalık verilere göre 2026-2027 sezonunda mısırda 1,32 milyon ton, soya fasulyesinde 1,13 milyon ton net ihracat satışı yapıldı. Buğday satışları ise 300 bin 700 ton olarak kaydedildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/emtia/abdnin-tarim-ihracatinda-misir-ve-soya-fasulyesi-one-cikti-haberi-940980",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Tarım ve gıda",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/tarim-ve-gida-9-f860582e.jpg",
+      "foto_atif": "Hugh Venables · CC BY-SA 2.0"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
