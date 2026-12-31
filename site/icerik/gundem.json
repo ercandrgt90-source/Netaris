@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 34,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "İran Dışişleri Bakanı: ABD tarafında müzakerelerle ilgili ciddiyet göremiyoruz",
@@ -1636,32 +1636,6 @@
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
-      "baslik": "Piyasalarda yılın son günü hareketli. Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-      "baslik_kaynak": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-      "ozet": "Küresel piyasalar yılın son işlem gününde Fed'in faiz artırımına devam edeceğine ilişkin endişeler, jeopolitik gerilimler ve siber saldırı risklerinin gölgesinde yön arıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez 107 seviyesini aşarken, altın ve petrol fiyatları da yükselişe geçti.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-gunu-hareketli-dolar-21-ayin-zirvesinde-bakirda-sert-yukselis-haberi-852725",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Altın ve emtia",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Emtia fiyatı reel faiz, dolar endeksi ve fiziki arz-talep dengesinin bileşkesidir; bir habere verilen tepki bu üçünden hangisini değiştirdiğine bağlıdır.",
-      "kanallar": [
-        "Reel faiz: getirisi olmayan varlıkların alternatif maliyeti reel faizle belirlenir.",
-        "Dolar endeksi: emtia dolarla fiyatlandığı için doların kendi değeri fiyata doğrudan yazılır.",
-        "Fiziki denge: stok, üretim kesintisi ve sanayi talebi kısa vadeli fiyatın ana sürücüsüdür.",
-        "Resmi rezerv talebi: merkez bankası alımları uzun vadeli talep tabanını değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/altin-ve-emtia-8-0eb87a46.jpg",
-      "foto_atif": "Osmar Valdebenito from Santiago, Chile · CC BY-SA 2.0"
-    },
-    {
       "baslik": "İran duyurdu: Hürmüz Boğazı’nda 7 tanker mayına çarptı",
       "baslik_kaynak": "İran duyurdu: Hürmüz Boğazı’nda 7 tanker mayına çarptı",
       "ozet": "İran Devrim Muhafızları Ordusu, dün saat 23.30’dan 02.00’a kadar 7 petrol tankerinin Hürmüz Boğazı’nda mayına çarptığını bildirdi.",
@@ -1765,30 +1739,50 @@
       "foto_atif": "Joyofmuseums · CC BY-SA 4.0"
     },
     {
-      "baslik": "Barrack'tan S-400 ve F-35 açıklaması: Trump ve Erdoğan'ın başarısı, sırada doğrulama süreci var",
-      "baslik_kaynak": "Barrack'tan S-400 ve F-35 açıklaması: Trump ve Erdoğan'ın başarısı, sırada doğrulama süreci var",
-      "ozet": "ABD'nin Ankara Büyükelçisi Tom Barrack, Türkiye'nin S-400'lerin ülkeden ayrıldığını duyurmasının ardından ABD'nin doğrulama sürecinin başlayacağını açıkladı. Barrack, CAATSA yaptırımlarının kaldırılması ve F-35 savaş uçaklarının alımına ilişkin süreçlerin ise Kongre'yi de içeren ayrı yasal prosedürlerle ilerleyeceğini…",
+      "baslik": "Altın, 2013'ten beri en kötü yılını geride bırakıyor",
+      "baslik_kaynak": "Altın, 2013'ten beri en kötü yılını geride bırakıyor",
+      "ozet": "Altın, 2013 yılından beri en büyük yıllık kaybına hazırlanıyor. 2026 yılında ABD-İran çatışması, yapay zeka yatırımlarının çöküşü ve sıkı para politikasına yönelik küresel eğilim, değerli metallerde olağanüstü tersine dönüşe yol açtı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.bloomberght.com/altin-2013-ten-beri-en-kotu-yilini-geride-birakiyor-3799319",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Altın ve emtia",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/altin-ve-emtia-8-0eb87a46.jpg",
+      "foto_atif": "Osmar Valdebenito from Santiago, Chile · CC BY-SA 2.0"
+    },
+    {
+      "baslik": "Dünya Bankası 2027'de tarım emtia piyasasında yükseliş bekliyor",
+      "baslik_kaynak": "Dünya Bankası 2027'de tarım emtia piyasasında yükseliş bekliyor",
+      "ozet": "Dünya Bankası, 2027'de tarımsal emtia fiyatlarında yüzde 7 artış bekliyor.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/gundem/barracktan-s-400-ve-f-35-aciklamasi-trump-ve-erdoganin-basarisi-sirada-dogrulama-sureci-var-haberi-940882",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
+      "adres": "https://www.bloomberght.com/dunya-bankasi-2027-de-de-tarim-emtia-piyasasinda-yukselis-bekliyor-3799318",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Tarım ve gıda",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "neden_onemli": "Gıda, tüketici fiyat endeksinde en yüksek ağırlıklı gruplardan biridir; rekolte ve girdi maliyeti enflasyona hızlı geçer.",
       "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+        "Enflasyon: gıda fiyatları manşet enflasyonun en oynak bileşenidir; bu yüzden çekirdek enflasyon ayrıca izlenir.",
+        "Girdi maliyeti: gübre, yem ve akaryakıt fiyatı üretici maliyetini belirler; bunların çoğu ithal ve döviz cinsidir.",
+        "Dış ticaret: hububat ve yağlı tohumda ithalat bağımlılığı, rekolte sonucunu cari dengeye bağlar."
       ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
-      "foto_atif": "Peter Griffin · CC0"
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/tarim-ve-gida-9-f860582e.jpg",
+      "foto_atif": "Hugh Venables · CC BY-SA 2.0"
     },
     {
       "baslik": "Çin imalat PMI yılı zayıf kapattı",
