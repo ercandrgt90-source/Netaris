@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 29,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Enerji Bakanı, ABD Virjin Adaları'nda Şebeke Güvenilirliğini Güçlendirmek İçin Acil Durum Emri Yayınladı",
@@ -52,10 +52,10 @@
       "foto_atif": "Sw257 · CC BY-SA 4.0"
     },
     {
-      "baslik": "MUFG FX Daily - FJElite",
+      "baslik": "MUFG FX Günlük - FJElite",
       "baslik_kaynak": "MUFG FX Daily - FJElite",
       "ozet": "The US dollar is finishing the year with strong upward momentum, having climbed to its highest levels of 2026. The dollar index has risen back above the 107.00 level and continues to move closer to its highs from early 2025. at just above the 110.00 level.",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -1747,6 +1747,32 @@
       "foto_atif": "W.carter · CC0"
     },
     {
+      "baslik": "Hürmüz Boğazı’nda savaşın 10 aylık faturası: Gemi trafiği yüzde 81 azaldı",
+      "baslik_kaynak": "Hürmüz Boğazı’nda savaşın 10 aylık faturası: Gemi trafiği yüzde 81 azaldı",
+      "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarıyla başlayan savaşın üzerinden geçen 10 ayda Hürmüz Boğazı’ndaki gemi trafiği, savaş öncesi seviyenin yüzde 81 altında kaldı. Günlük ortalama gemi geçişi 129’dan 24,3’e gerilerken Körfez kaynaklı petrol arzında 2,8 milyar varillik kayıp yaşandı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/dunya/hurmuz-bogazinda-savasin-10-aylik-faturasi-gemi-trafigi-yuzde-81-azaldi-haberi-852754",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
+    {
       "baslik": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
       "baslik_kaynak": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
       "ozet": "Bursa Büyükşehir Belediyesi, 2027 yılında ulaşımda elektrikli dönüşümü hızlandırırken sosyal hizmetler, gençlik, spor ve sağlık alanlarına ayrılan bütçeyi 3 milyar 242 milyon TL'ye yükseltti. BURULAŞ filosuna katılacak 75 elektrikli otobüsün mart ayına kadar teslim edilmesi planlanıyor.",
@@ -1867,25 +1893,30 @@
       "foto_atif": "usepagov · PDM"
     },
     {
-      "baslik": "Avrupa'da enerji krizi derinleşiyor. Elektrik fiyatları iki katını aştı",
-      "baslik_kaynak": "Avrupa'da enerji krizi derinleşiyor! Elektrik fiyatları iki katını aştı",
-      "ozet": "Avrupa, rekor seviyedeki güneş ve rüzgar enerjisi üretimine rağmen 2022 enerji krizinden bu yana en yüksek elektrik fiyatlarıyla yılı kapatıyor. Doğal gaza bağımlılık, kuraklık ve azalan nükleer enerji kapasitesi fiyatlar üzerindeki baskıyı artırıyor.",
+      "baslik": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
+      "baslik_kaynak": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
+      "ozet": "İran Dışişleri Bakanı Abbas Arakçi, ABD ve İsrail'in 28 Şubat'ta hedef aldığı Minab kentindeki ilkokulun önünde yaptığı konuşmada, \"Bizi tehdit etmeyin. Savaşa hazırız, her zamankinden daha hazırız. Güçlü bir irademiz ve sizi tekrar şaşırtacak yeteneklerimiz var\" dedi.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/ekonomi/avrupada-enerji-krizi-derinlesiyor-elektrik-fiyatlari-iki-katini-asti-haberi-852742",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Enerji",
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/dunya/iran-disisleri-bakani-arakci-savasa-her-zamankinden-daha-fazla-haziriz-haberi-940934",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
-      "foto_atif": "W.carter · CC0"
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
     },
     {
       "baslik": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
@@ -1911,32 +1942,6 @@
       "kanal_basligi": "Piyasaya nasıl yansır?",
       "foto": "/statik/foto/tarim-ve-gida-9-5b46670d.jpg",
       "foto_atif": "Malcolm Neal · CC BY-SA 2.0"
-    },
-    {
-      "baslik": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
-      "baslik_kaynak": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
-      "ozet": "İran Dışişleri Bakanı Abbas Arakçi, ABD ve İsrail'in 28 Şubat'ta hedef aldığı Minab kentindeki ilkokulun önünde yaptığı konuşmada, \"Bizi tehdit etmeyin. Savaşa hazırız, her zamankinden daha hazırız. Güçlü bir irademiz ve sizi tekrar şaşırtacak yeteneklerimiz var\" dedi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/iran-disisleri-bakani-arakci-savasa-her-zamankinden-daha-fazla-haziriz-haberi-940928",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
       "baslik": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
