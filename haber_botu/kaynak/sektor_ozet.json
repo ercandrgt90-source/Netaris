@@ -1445,16 +1445,88 @@
     "eksik: hasilat"
    ],
    [
-    "SEGYO",
+    "ISGYO",
     "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "KGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+   ],
+   [
+    "KLGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
+   ],
+   [
+    "KRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "KUYAS",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "KZBGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "LXGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "MHRGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "MRGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "MSGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "NUGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "OZGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "OZKGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "PAGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "PEKGY",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "PSGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "RGYAS",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "RYGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
+   ],
+   [
+    "SEGYO",
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ],
    [
     "SNGYO",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ],
    [
     "SRVGY",
-    "KAYNAK VERMEDI (veri eksikliği DEĞİL): HTTP 429, kaynak kapandi"
+    "KAYNAK VERMEDI (veri eksikliği DEĞİL): kaynak kapandi"
    ],
    [
     "SURGY",
@@ -1585,25 +1657,7 @@
    "FZLGY",
    "HLGYO",
    "IDGYO",
-   "IHLGM",
-   "ISGYO",
-   "KGYO",
-   "KLGYO",
-   "KRGYO",
-   "KUYAS",
-   "KZBGY",
-   "LXGYO",
-   "MHRGY",
-   "MRGYO",
-   "MSGYO",
-   "NUGYO",
-   "OZGYO",
-   "OZKGY",
-   "PAGYO",
-   "PEKGY",
-   "PSGYO",
-   "RGYAS",
-   "RYGYO"
+   "IHLGM"
   ],
   "mali": {
    "MRGYO": 3
