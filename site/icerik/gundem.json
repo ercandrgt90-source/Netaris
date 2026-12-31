@@ -141,27 +141,6 @@
       "foto_atif": "namisito · CC BY-SA 4.0"
     },
     {
-      "baslik": "Bütçeye Göre Yılbaşı Hediyeleri 2027: Az Parayla Alınabilecek En İyi Yeni Yıl Hediyeleri - 250, 500, 1.000 ve 2.000 TL Altı Hediye Fikirleri",
-      "baslik_kaynak": "BÜTÇEYE GÖRE YILBAŞI HEDİYELERİ 2027: Az Parayla Alınabilecek En İyi Yeni Yıl Hediyeleri - 250, 500, 1.000 ve 2.000 TL Altı Hediye Fikirleri",
-      "ozet": "2027 yılbaşı hediyeleri, uygun fiyatlı yılbaşı hediyesi önerileri ve bütçeye göre yeni yıl hediyeleri aramaları hız kazandı. Yeni yıla kısa süre kala sevdiklerine anlamlı bir sürpriz hazırlamak isteyenler, 250 TL, 500 TL, 1.000 TL ve 2.000 TL altındaki seçenekleri araştırıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.cnnturk.com/ekonomi/butceye-gore-yilbasi-hediyeleri-2027-az-parayla-alinabilecek-en-iyi-yeni-yil-hediyeleri-250-500-1-000-ve-2-000-tl-alti-hediye-fikirleri-3513304",
-      "kurum": "CNN Türk",
-      "kurum_tam": "CNN Türk",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-4cdf06e3.jpg",
-      "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Haftalık Akım Faiz ve Kâr Payı İstatistikleri",
       "baslik_kaynak": "Haftalık Akım Faiz ve Kâr Payı İstatistikleri",
       "ozet": "",
@@ -265,6 +244,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
       "foto_atif": "Sw257 · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "İran Dışişleri Bakanlığı Sözcüsü: Önümüzdeki günlerde İran'da bölgesel ülkelerin katılımıyla bir toplantı düzenlenmesi planlanıyor",
+      "baslik_kaynak": "Iran's Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9913270/Irans-Foreign-Ministry-Spokesperson-Planning-to-hold-a-meeting-in-the-coming-days-in-Iran-with-the-participation-of-regional-countries.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Katar Emiri ve Trump, gerilimi azaltmaya ve bölgesel çatışmanın genişlemesini önlemeye yönelik diplomatik çabaları telefon görüşmesinde ele aldı - Amiri Divanı",
@@ -1241,32 +1246,6 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "İran Dışişleri Bakanı: Şu anda bölge ülkeleri arasında bir diyalog var",
-      "baslik_kaynak": "Iran's Foreign Minister: There is a dialogue now between the countries of the region",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9912681/Irans-Foreign-Minister-There-is-a-dialogue-now-between-the-countries-of-the-region.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
       "baslik": "İran Dışişleri Bakanı: Bu, bölgede hâlihazırda yürütülen girişimleri baltalama tehdididir",
       "baslik_kaynak": "Iran's Foreign Minister: It is a threat to undermine the initiatives currently underway in the region",
       "ozet": "",
@@ -1620,6 +1599,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-9-9686a70e.jpg",
       "foto_atif": "Huhu Uet · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "2026'nın en iyi ve en kötü kripto hisseleri: Coinbase, Strategy ve diğerlerinin düşüşü karşısında Riot Platforms trendin tersine dönüyor",
+      "baslik_kaynak": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+      "ozet": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-651bf869.jpg",
+      "foto_atif": "Satheesh Sankaran · CC BY 2.0"
     },
     {
       "baslik": "CryptoQuant, Fed ve kuantum gelişmelerine bağlı olarak Bitcoin fiyatının 2027'de 99.000 $'a ulaşabileceğini söylüyor",
