@@ -52,10 +52,10 @@
       "foto_atif": "Sw257 · CC BY-SA 4.0"
     },
     {
-      "baslik": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
+      "baslik": "Teminatlı Gecelik Finansman Oranı %4,20 30 Aralık/%4,21 29 Aralık",
       "baslik_kaynak": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
       "ozet": "",
-      "cevrildi": false,
+      "cevrildi": true,
       "dil": "en",
       "ticari": true,
       "bolge": "DUNYA",
@@ -2035,6 +2035,31 @@
       "foto_atif": "Calistemon · CC BY-SA 4.0"
     },
     {
+      "baslik": "TMO'dan buğday satış kararı",
+      "baslik_kaynak": "TMO'dan buğday satış kararı",
+      "ozet": "Toprak Mahsulleri Ofisi (TMO), ocak ayı itibarıyla \"No.1 kalite\" buğdaylar, 2026 mahsulü elektronik ürün senedi (ELÜS) stokları ve TMO kapalı depolarında bulunan stokların da satışa açılacağını bildirdi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/ekonomi/tmodan-bugday-satis-karari-haberi-940968",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Tarım ve gıda",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Gıda, tüketici fiyat endeksinde en yüksek ağırlıklı gruplardan biridir; rekolte ve girdi maliyeti enflasyona hızlı geçer.",
+      "kanallar": [
+        "Enflasyon: gıda fiyatları manşet enflasyonun en oynak bileşenidir; bu yüzden çekirdek enflasyon ayrıca izlenir.",
+        "Girdi maliyeti: gübre, yem ve akaryakıt fiyatı üretici maliyetini belirler; bunların çoğu ithal ve döviz cinsidir.",
+        "Dış ticaret: hububat ve yağlı tohumda ithalat bağımlılığı, rekolte sonucunu cari dengeye bağlar."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/tarim-ve-gida-7-023d5242.jpg",
+      "foto_atif": "Vyacheslav Argenberg · CC BY 4.0"
+    },
+    {
       "baslik": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
       "baslik_kaynak": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
       "ozet": "Çin yönetimi, 2024’te başlattığı tüketim teşvik programını 2027’de sürdürecek ancak beyaz eşya, akıllı telefon ve benzinli araçları kapsam dışına çıkaracak. Zayıf perakende satışlar, üreticilerin ihracata yönelerek küresel rekabeti sertleştirebileceğine işaret ediyor.",
@@ -2054,32 +2079,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/vergi-ve-kamu-maliyesi-7-9252c67a.jpg",
       "foto_atif": "23artashes · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "KKTC Dışişleri Bakanlığı: Erzurum’daki otobüs kazasında KKTC vatandaşları da bulunuyor",
-      "baslik_kaynak": "KKTC Dışişleri Bakanlığı: Erzurum’daki otobüs kazasında KKTC vatandaşları da bulunuyor",
-      "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Dışişleri Bakanlığı, Erzurum’da kaza yapan otobüste Kıbrıs Türklerinin de bulunduğunu açıkladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/gundem/kktc-disisleri-bakanligi-erzurumdaki-otobus-kazasinda-kktc-vatandaslari-da-bulunuyor-haberi-940957",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
