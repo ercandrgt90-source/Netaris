@@ -1334,6 +1334,27 @@
       "foto_atif": "Innotata · CC BY-SA 3.0"
     },
     {
+      "baslik": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda",
+      "baslik_kaynak": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda",
+      "ozet": "Türkiye'de tüketicilerin kendi elektriğini üretmesinin önünü açan lisanssız elektrik üretiminde, mevcut kapasitenin yarısından fazlasına karşılık gelen 14 bin 576 megavatlık yeni yatırımın hayata geçirilmesi için çalışmalar sürüyor.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.aa.com.tr/tr/ekonomi/turkiyede-lisanssiz-elektrik-uretiminde-14-bin-megavati-asan-yatirim-yolda/4176604",
+      "kurum": "AA",
+      "kurum_tam": "Anadolu Ajansı",
+      "konu": "Enerji",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/enerji-11-a5cdd29f.jpg",
+      "foto_atif": "W.carter · CC0"
+    },
+    {
       "baslik": "Hububat üretiminde yağış ve sıcaklık koşullarıyla üretim maliyetleri belirleyici olacak",
       "baslik_kaynak": "Hububat üretiminde yağış ve sıcaklık koşullarıyla üretim maliyetleri belirleyici olacak",
       "ozet": "Türkiye'de ekim ve kasım ayı yağışlarındaki seyir, hububat ekilişlerine de olumlu yansırken gelecek dönemde sıcaklık koşullarıyla birlikte üretim maliyetlerinin durumu ve alternatif ürünlerin getirisi süreçte önem kazanacak.",
@@ -1449,27 +1470,6 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Kurumların iştirak hissesi ve belirli varlıkların satış kazançlarındaki vergi istisnası sıfıra indirildi",
-      "baslik_kaynak": "Kurumların iştirak hissesi ve belirli varlıkların satış kazançlarındaki vergi istisnası sıfıra indirildi",
-      "ozet": "Kurumların en az iki yıl aktiflerinde bulundurdukları iştirak hisseleri ve belirli menkul kıymetlerin satışından elde edilen kazançlara uygulanan yüzde 50'lik kurumlar vergisi istisnası sıfıra indirildi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.aa.com.tr/tr/ekonomi/kurumlarin-istirak-hissesi-ve-belirli-varliklarin-satis-kazanclarindaki-vergi-istisnasi-sifira-indirildi/4176430",
-      "kurum": "AA",
-      "kurum_tam": "Anadolu Ajansı",
-      "konu": "Borsa",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
-      "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
       "baslik": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
       "baslik_kaynak": "Google'ın ardından Claude'un geliştiricisi Anthropic'e de siber saldırı",
       "ozet": "Google'ın iki Gemini modeline ait yazılım kodlarının çalındığını açıklamasının ardından Claude'un geliştiricisi Anthropic'in de aynı dönemde siber saldırı girişimlerine maruz kaldığı ortaya çıktı.",
@@ -1564,8 +1564,8 @@
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
-      "baslik": "Vergi artışının satış fiyatına etkisini sınırlayacak düzenleme: Sigarada vergide 2 puanlık indirim, maktu vergide 4.5 liralık artış",
-      "baslik_kaynak": "Vergi artışının satış fiyatına etkisini sınırlayacak düzenleme: Sigarada vergide 2 puanlık indirim, maktu vergide 4.5 liralık artış",
+      "baslik": "Sigarada vergi oranı değişti. 2027'nin ilk yarısında otomatik artış yok",
+      "baslik_kaynak": "Sigarada vergi oranı değişti! 2027'nin ilk yarısında otomatik artış yok",
       "ozet": "Özel Tüketim Vergisi Kanunu’nun III sayılı listesinde yer alan sigarada doğrudan satış fiyatı üzerinden alınan yüzde 42’lik vergi oranı 2 puan indirilerek yüzde 40’a düşürüldü.",
       "cevrildi": false,
       "dil": "tr",
@@ -1678,30 +1678,30 @@
       "foto_atif": "Stevebidmead · CC0"
     },
     {
-      "baslik": "Siber saldırıdan petrol krizine kadar yatırımcıların gözü bu risklerde",
-      "baslik_kaynak": "Siber saldırıdan petrol krizine kadar yatırımcıların gözü bu risklerde",
-      "ozet": "Küresel piyasalar, 2027 yılına jeopolitik gerilimler, enerji arzında yaşanabilecek kesintiler, siber saldırılar ve ABD-Çin arasındaki teknoloji rekabetinin gölgesinde giriyor.",
+      "baslik": "Bitcoin'de kuantum uzlaşısı fiyatı yükseltti",
+      "baslik_kaynak": "Bitcoin'de kuantum uzlaşısı fiyatı yükseltti",
+      "ozet": "Bitcoin geliştiricilerinin kuantum tehdidine karşı hazırlanan güvenlik güncellemesinde uzlaşmaya yaklaşması, kripto para piyasasında risk iştahını artırdı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.ekonomim.com/kuresel-ekonomi/siber-saldiridan-petrol-krizine-kadar-yatirimcilarin-gozu-bu-risklerde-haberi-940896",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Enerji",
+      "adres": "https://www.bloomberght.com/bitcoin-de-kuantum-uzlasisi-fiyati-yukseltti-3799325",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Kripto varlıklar",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "neden_onemli": "Kripto varlıklar risk iştahının en uçtaki göstergelerinden biridir; hareketin kaynağı düzenleme, likidite ya da kaldıraç çözülmesi olabilir ve üçünün sonuçları farklıdır.",
       "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+        "Likidite koşulları: küresel likidite daraldığında en riskli varlıklar önce satılır.",
+        "Düzenleme: saklama, borsa yatırım fonu ve vergi kuralları kurumsal talebin önünü açar ya da kapatır.",
+        "Kaldıraç: türev piyasadaki açık pozisyon ve fonlama oranı sert hareketlerin büyüklüğünü belirler.",
+        "Piyasa yapısı: işlem hacminin borsalar arası dağılımı fiyat farklarının ne kadar sürdüğünü etkiler."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-12-34dd93e8.jpg",
-      "foto_atif": "WClarke · CC BY-SA 4.0"
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC BY-SA 4.0"
     },
     {
       "baslik": "Avrupa 2026'yı 4 yılın en pahalı elektrik fiyatlarıyla kapatıyor",
@@ -1797,29 +1797,28 @@
       "foto_atif": "Hugh Venables · CC BY-SA 2.0"
     },
     {
-      "baslik": "Çiftçilere yönelik kredi ve finansman desteğinde yeni dönem. Limitler yüzde 100'e varan oranlarda artırıldı",
-      "baslik_kaynak": "Çiftçilere yönelik kredi ve finansman desteğinde yeni dönem! Limitler yüzde 100'e varan oranlarda artırıldı",
-      "ozet": "Çiftçilere yönelik Hazine faiz ve kar payı destekli kredi ve finansmanlarda yeni dönemin detayları belli oldu. Resmi Gazete'de yayımlanan kararlarla kredi ve finansman üst limitleri üretim konularına göre yüzde 100'e varan oranlarda artırılırken, aile işletmelerine yönelik faizsiz kredi ve kar paysız finansman limiti…",
+      "baslik": "Esnaf ve sanatkarları ilgilendiren karar Resmi Gazete'de. Krediye erişim kolaylaşıyor",
+      "baslik_kaynak": "Esnaf ve sanatkarları ilgilendiren karar Resmi Gazete'de! Krediye erişim kolaylaşıyor",
+      "ozet": "Esnaf ve sanatkarlara yönelik Hazine faiz destekli kredilerde yeni dönem başlıyor. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile kredi tutarının yüzde 33'lük kısmının fatura karşılığında kullandırılması şartına alternatif olarak kartla kullanım imkanı getirildi.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/tarim/ciftcilere-yonelik-kredi-ve-finansman-desteginde-yeni-donem-limitler-yuzde-100-e-varan-oranlarda-artirildi-82512",
+      "adres": "https://www.ekonomist.com.tr/ekonomi-haberleri/esnaf-ve-sanatkarlari-ilgilendiren-karar-resmi-gazete-de-krediye-erisim-kolaylasiyor-82514",
       "kurum": "Ekonomist",
       "kurum_tam": "Ekonomist",
       "konu": "Bankacılık",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Bankacılık kararları kredi kanalının genişliğini belirler; etki önce fonlama maliyetinde, sonra kredi hacminde görünür.",
+      "neden_onemli": "Zorunlu karşılık, likidite ve teminat düzenlemeleri kredi arzının miktarını ve maliyetini doğrudan belirler.",
       "kanallar": [
-        "Fonlama maliyeti: mevduat ve tahvil faizindeki değişim net faiz marjına yazılır.",
-        "Sermaye yeterliliği: rasyo üzerindeki baskı kredi büyümesini sınırlar.",
-        "Aktif kalitesi: takipteki kredi oranı, karşılık giderleri üzerinden kârlılığa geçer.",
-        "Yayılım: bankacılık sistemi ekonominin geri kalanına kredi kanalıyla bağlı olduğu için etki sektörle sınırlı kalmaz."
+        "Kredi arzı: zorunlu karşılık oranları, bankaların kredi olarak kullandırabileceği kaynağın büyüklüğünü değiştirir.",
+        "Fonlama kompozisyonu: TL ve döviz mevduat arasındaki maliyet farkı, bankaların bilanço yapısını etkiler.",
+        "Reel sektör: kredi kanalının daralması, işletme sermayesini kısa vadeli borçla çeviren şirketlerde önce hissedilir."
       ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-9-8cfafe78.jpg",
       "foto_atif": "Myotus · CC BY 4.0"
     },
     {
