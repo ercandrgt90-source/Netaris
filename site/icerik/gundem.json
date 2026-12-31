@@ -1794,6 +1794,32 @@
       "foto_atif": "Basile Morin · CC BY-SA 4.0"
     },
     {
+      "baslik": "Fransa'da siber saldırı alarmı. İki kritik kamu hizmeti askıya alındı",
+      "baslik_kaynak": "Fransa'da siber saldırı alarmı! İki kritik kamu hizmeti askıya alındı",
+      "ozet": "Fransa'da son günlerde artan siber saldırılar nedeniyle kamu kurumlarında alarm verildi. Vergi işlemlerinin yapıldığı internet sitesi 4 Ocak'a kadar erişime kapatılırken, ehliyet başvurularının gerçekleştirildiği platform da devre dışı bırakıldı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.dunya.com/dunya/fransada-siber-saldiri-alarmi-iki-kritik-kamu-hizmeti-askiya-alindi-haberi-852758",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Jeopolitik",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
+    },
+    {
       "baslik": "Lüks devinin CEO'su müşterilere 'İnek' dedi, hisseler çakıldı",
       "baslik_kaynak": "Lüks devinin CEO'su müşterilere 'İnek' dedi, hisseler çakıldı",
       "ozet": "Gucci'nin sahibi Kering'in CEO'su Luca de Meo, yüksek harcama yapan müşterileri için kullandığı \"İnek gibi sağıyoruz\" ifadesinin ortaya çıkmasının ardından özür diledi.",
@@ -1940,30 +1966,29 @@
       "foto_atif": "King of Hearts · CC BY-SA 4.0"
     },
     {
-      "baslik": "Cezaevlerinde yer kalmadı: Mahkumlar için askeri tesisler gündemde",
-      "baslik_kaynak": "Cezaevlerinde yer kalmadı: Mahkumlar için askeri tesisler gündemde",
-      "ozet": "Belçika'da cezaevlerindeki aşırı doluluğun insani kriz boyutuna ulaşması, hükümeti yeni çözüm arayışlarına yöneltti. Yaklaşık 11 bin kişilik cezaevlerinde 13 bin 500 mahkumun bulunduğu ülkede, 600 kişi yerde uyumak zorunda kalıyor.",
+      "baslik": "BDDK açıkladı: Bankacılık sektörünün kredi hacmi yükseldi",
+      "baslik_kaynak": "BDDK açıkladı: Bankacılık sektörünün kredi hacmi yükseldi",
+      "ozet": "Bankacılık sektörünün toplam kredi hacmi, 25 Aralık haftasında 268 milyar 179 milyon lira artarak 30 trilyon 109 milyar 269 milyon liraya yükseldi.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.dunya.com/dunya/cezaevlerinde-yer-kalmadi-mahkumlar-icin-askeri-tesisler-gundemde-haberi-852747",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
+      "adres": "https://www.ekonomim.com/ekonomi/bddk-acikladi-bankacilik-sektorunun-kredi-hacmi-yukseldi-haberi-940941",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Bankacılık",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "neden_onemli": "Zorunlu karşılık, likidite ve teminat düzenlemeleri kredi arzının miktarını ve maliyetini doğrudan belirler.",
       "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+        "Kredi arzı: zorunlu karşılık oranları, bankaların kredi olarak kullandırabileceği kaynağın büyüklüğünü değiştirir.",
+        "Fonlama kompozisyonu: TL ve döviz mevduat arasındaki maliyet farkı, bankaların bilanço yapısını etkiler.",
+        "Reel sektör: kredi kanalının daralması, işletme sermayesini kısa vadeli borçla çeviren şirketlerde önce hissedilir."
       ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-9-93533b82.jpg",
+      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "Nissan borç batağından çıkış için hisse satışına hazırlanıyor",
@@ -2053,32 +2078,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/dis-ticaret-12-aa95bbee.jpg",
       "foto_atif": "Paul Harrison · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
-      "baslik_kaynak": "İran Dışişleri Bakanı Arakçi: Savaşa her zamankinden daha fazla hazırız",
-      "ozet": "İran Dışişleri Bakanı Abbas Arakçi, ABD ve İsrail'in 28 Şubat'ta hedef aldığı Minab kentindeki ilkokulun önünde yaptığı konuşmada, \"Bizi tehdit etmeyin. Savaşa hazırız, her zamankinden daha hazırız. Güçlü bir irademiz ve sizi tekrar şaşırtacak yeteneklerimiz var\" dedi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/dunya/iran-disisleri-bakani-arakci-savasa-her-zamankinden-daha-fazla-haziriz-haberi-940934",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
-      "foto_atif": "Peter Griffin · CC0"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
