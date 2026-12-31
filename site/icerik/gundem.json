@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 32,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Enerji Bakanı, ABD Virjin Adaları'nda Şebeke Güvenilirliğini Güçlendirmek İçin Acil Durum Emri Yayınladı",
@@ -50,6 +50,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
       "foto_atif": "Sw257 · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
+      "baslik_kaynak": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9912918/Secured-overnight-Financing-rate-420-December-30th-vs-421-Dec-29th.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-9-c71a9b17.jpg",
+      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
     },
     {
       "baslik": "Yatırımcılar ECB faiz oranlarına ilişkin tahminlerini artırıyor, 2027'de 25 baz puanlık iki zam daha yapılmasını bekliyor",
@@ -1376,32 +1397,6 @@
       "foto_atif": "Bill Boaden · CC BY-SA 2.0"
     },
     {
-      "baslik": "Axios, iki ABD'li yetkiliye dayanarak Trump'ın İran konulu toplantısının çarşamba akşamı yapılması beklendiğini bildiriyor",
-      "baslik_kaynak": "Trump's meeting on Iran expected Wednesday evening - Axios, citing two US officials",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9912119/Trumps-meeting-on-Iran-expected-Wednesday-evening---Axios-citing-two-US-officials.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
-      "foto_atif": "United Nation · PDM"
-    },
-    {
       "baslik": "Kamboçya, 1,2 milyar dolarlık Bitcoin transferiyle bağlantılı dolandırıcılık ve kara para aklama suçlamalarıyla bir Kuzey Koreli'yi gözaltına aldı: Haber",
       "baslik_kaynak": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
       "ozet": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
@@ -1816,6 +1811,27 @@
       "foto_atif": "Djmaschek · CC BY-SA 3.0"
     },
     {
+      "baslik": "Bankacılık sektörünün mevduatı arttı",
+      "baslik_kaynak": "Bankacılık sektörünün mevduatı arttı",
+      "ozet": "Bankacılık sektörünün toplam mevduatı, 25 Aralık ile biten haftada bir önceki haftaya göre 410 milyar 898 milyon 5 bin lira artarak 35 trilyon 61 milyar 817 milyon 700 bin liraya çıktı.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/bankacilik-sektorunun-mevduati-artti-haberi-852763",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Bankacılık",
+      "tarih": "2026-12-31",
+      "tarih_gorunur": "31 Aralık 2026",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+    },
+    {
       "baslik": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı",
       "baslik_kaynak": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı",
       "ozet": "BDDK verilerine göre, bankacılık sektörünün toplam kredi hacmi 25 Aralık haftasında 268,2 milyar lira artarak 30,1 trilyon liraya ulaştı. Toplam mevduat 33,7 trilyon liraya, tüketici kredileri 3,7 trilyon liraya yükselirken bireysel kredi kartı borçları 3,6 trilyon liraya yaklaştı.",
@@ -2019,25 +2035,25 @@
       "foto_atif": "Calistemon · CC BY-SA 4.0"
     },
     {
-      "baslik": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-      "baslik_kaynak": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-      "ozet": "Bursa Ticaret Borsası'nın 2027 yılı bütçesi 150 milyon TL olarak oy birliğiyle kabul edildi. Yönetim Kurulu Başkanı İbrahim Özhan, 11 ayda 76 milyar TL'yi aşan tescil işlem hacminin yıl sonunda 80 milyar TL'yi geçmesini beklediklerini belirterek, yeni yılda finansman koşullarının iyileşmesini ve yatırım ortamının…",
+      "baslik": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
+      "baslik_kaynak": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
+      "ozet": "Çin yönetimi, 2024’te başlattığı tüketim teşvik programını 2027’de sürdürecek ancak beyaz eşya, akıllı telefon ve benzinli araçları kapsam dışına çıkaracak. Zayıf perakende satışlar, üreticilerin ihracata yönelerek küresel rekabeti sertleştirebileceğine işaret ediyor.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.dunya.com/ekonomi/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-852752",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Borsa",
+      "adres": "https://www.ekonomim.com/kuresel-ekonomi/cinde-tuketim-tesvikleri-daraltiliyor-ic-talep-zayifligi-deflasyon-baskisini-derinlestiriyor-haberi-940963",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Vergi ve kamu maliyesi",
       "tarih": "2026-12-31",
       "tarih_gorunur": "31 Aralık 2026",
       "yorumlanir": false,
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
+      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-7-9252c67a.jpg",
+      "foto_atif": "23artashes · CC BY-SA 4.0"
     },
     {
       "baslik": "KKTC Dışişleri Bakanlığı: Erzurum’daki otobüs kazasında KKTC vatandaşları da bulunuyor",
@@ -2064,32 +2080,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
       "foto_atif": "usepagov · PDM"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
-      "baslik_kaynak": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine ulaşılması planlanıyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/bakan-bayraktardan-enerji-aciklamasi-turkiye-uretimde-vites-yukseltiyor-haberi-940955",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Enerji",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
-      "kanallar": [
-        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
-        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
-        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
-        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enerji-13-2cf47f9f.jpg",
-      "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
