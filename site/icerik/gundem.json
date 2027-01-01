@@ -27,8 +27,34 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 18,
+  "yorumlanan": 19,
   "haberler": [
+    {
+      "baslik": "Trump: Kanada ile anlaşma yapma olasılığı yüksek",
+      "baslik_kaynak": "Trump: likely to strike a deal with Canada",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
     {
       "baslik": "Tayvan Cumhurbaşkanı Lai: Kabine değişikliği acil bir öncelik değil ve şu anda gündemde değil",
       "baslik_kaynak": "Taiwan President Lai: Cabinet shuffle is not an urgent priority or under consideration now",
@@ -1767,27 +1793,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
       "foto_atif": "Kidfly182 · CC BY 4.0"
-    },
-    {
-      "baslik": "Çin Devlet Başkanı Şi: Çin'de petrol fiyatları ve TÜFE temel olarak istikrarlı seyrediyor",
-      "baslik_kaynak": "China’s President Xi: China oil prices and CPI remain basically stable",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9912823/Chinas-President-Xi-China-oil-prices-and-CPI-remain-basically-stable.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enflasyon",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-9-a96a4da4.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "2026'nın en iyi ve en kötü kripto hisseleri: Coinbase, Strategy ve diğerlerinin düşüşü karşısında Riot Platforms trendin tersine dönüyor",
