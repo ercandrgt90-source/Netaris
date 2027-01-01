@@ -28,8 +28,29 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 19,
+  "yorumlanan": 20,
   "haberler": [
+    {
+      "baslik": "Birleşik Krallık Dışişleri Bakanlığı: Güvenlik endişeleri nedeniyle Birleşik Krallık personeli İran'dan geçici olarak çekildi",
+      "baslik_kaynak": "UK foreign office: UK personnel in Iran temporarily pulled amid security concerns",
+      "ozet": "",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
+      "kurum": "FinancialJuice",
+      "kurum_tam": "FinancialJuice",
+      "konu": "Şirket haberleri",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/sirket-haberleri-9-0b526049.jpg",
+      "foto_atif": "Moheen Reeyad · CC BY-SA 4.0"
+    },
     {
       "baslik": "Trump Perşembe günü İsrail Başbakanı Gadi Eisenkot ile görüştü: İran'ı ele aldı - Axios",
       "baslik_kaynak": "Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran - Axios",
@@ -1153,6 +1174,27 @@
       "foto_atif": "H. Zell · CC BY-SA 3.0"
     },
     {
+      "baslik": "Warren, Waters ve Brown'ın sorumluluk almasıyla yeni yıl ve yeni Kongre kripto dünyasının eğlencesini bozmaya hazırlanıyor",
+      "baslik_kaynak": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "ozet": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-9-b82c3e85.jpg",
+      "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
+    },
+    {
       "baslik": "Kripto girişim sermayesi yatırımları 2026'da %40 azaldı; anlaşma sayısı azaldı ancak anlaşma hacmi arttı",
       "baslik_kaynak": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
       "ozet": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
@@ -1277,6 +1319,27 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Satoshi Dönemi Cüzdanları Uyanmaya Devam Ediyor. İşte 2026'da Bitcoin'ini Hareket Ettirenler",
+      "baslik_kaynak": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "ozet": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "kurum": "Decrypt",
+      "kurum_tam": "Decrypt",
+      "konu": "Kripto varlıklar",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
     },
     {
       "baslik": "Bitcoin'iniz Kuantum Bilgisayarlarına Karşı Savunmasız mı? İşte Bunu Kontrol Etmenin Yolu",
@@ -1639,6 +1702,32 @@
       "foto_atif": "King of Hearts · CC BY-SA 4.0"
     },
     {
+      "baslik": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor",
+      "baslik_kaynak": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor",
+      "ozet": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.bloomberght.com/trump-iran-da-yeni-bir-askeri-hamle-yapmayi-dusunuyor-3799428",
+      "kurum": "BloombergHT",
+      "kurum_tam": "Bloomberg HT",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
+    },
+    {
       "baslik": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
       "baslik_kaynak": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
       "ozet": "2026 Aralık ayında İstanbul'da perakende fiyat hareketlerinin göstergesi olan İTO İstanbul tüketici fiyat endeksi aylık artışı yüzde 1,73 olarak gerçekleşti.",
@@ -1688,27 +1777,6 @@
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-9-78cc676a.jpg",
-      "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
-      "baslik_kaynak": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
-      "ozet": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426",
-      "kurum": "BloombergHT",
-      "kurum_tam": "Bloomberg HT",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-11-39672784.jpg",
       "foto_atif": "Syced · CC0"
     },
     {
@@ -1778,48 +1846,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/altin-ve-emtia-9-96578871.jpg",
       "foto_atif": "Bill Holler · CC BY-SA 2.0"
-    },
-    {
-      "baslik": "Bakan Şimşek'ten 2027 mesajları: \"Büyüme kademeli artacak, enflasyon düşecek\"",
-      "baslik_kaynak": "Bakan Şimşek'ten 2027 mesajları: \"Büyüme kademeli artacak, enflasyon düşecek\"",
-      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 ve 2027 yıllarındaki ekonomik görünüme ilişkin sosyal medya hesabından paylaşım yaptı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomist.com.tr/ekonomi-haberleri/bakan-simsek-ten-2027-mesajlari-buyume-kademeli-artacak-enflasyon-dusecek-82531",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Enflasyon",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enflasyon-14-e2f22d70.jpg",
-      "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
-      "baslik": "Moderna, 2026’nın en iyi S&P 500 hissesi; Fair Isaac en kötü performansı sergiledi",
-      "baslik_kaynak": "Moderna, 2026’nın en iyi S&P 500 hissesi; Fair Isaac en kötü performansı sergiledi",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/stock-market-news/moderna-2026nn-en-iyi-sp-500-hissesi-fair-isaac-en-kotusu-4207582",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Haftalık Akım Faiz ve Kâr Payı İstatistikleri",
@@ -2089,27 +2115,6 @@
       "foto_atif": "United Nation · PDM"
     },
     {
-      "baslik": "NYMEX Doğal Gaz Şubat vadeli işlemleri 2,6890 $/MMBtu'dan kapandı",
-      "baslik_kaynak": "NYMEX Nat Gas Feb. futures settle at $2.6890/MMBtu",
-      "ozet": "",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.financialjuice.com/News/9913227/NYMEX-Nat-Gas-Feb-futures-settle-at-26890MMBtu.aspx?xy=rss",
-      "kurum": "FinancialJuice",
-      "kurum_tam": "FinancialJuice",
-      "konu": "Enerji",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-12-87d7f650.jpg",
-      "foto_atif": "AliAbuRas · CC BY-SA 4.0"
-    },
-    {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
       "baslik_kaynak": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "ozet": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -2138,7 +2143,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2148,8 +2153,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
+      "foto_atif": "Kidfly182 · CC BY 4.0"
     },
     {
       "baslik": "2026: Amerikan Enerji Üstünlüğünün Ortaya Çıkacağı Bir Başka Tarihî Yıl",
@@ -2222,7 +2227,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2232,8 +2237,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
+      "foto_atif": "Norbert Nagel · CC BY-SA 4.0"
     },
     {
       "baslik": "FCA, 8 tüketiciden 1'inin yapay zekâ destekli aracıların kendi adına yatırım yapmasına izin vermekten rahatsızlık duymaması nedeniyle tüketicileri kontrolü ellerinde tutmaya çağırıyor",
@@ -2285,7 +2290,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "adres": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2295,8 +2300,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
-      "foto_atif": "Tony Webster · CC BY 2.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
@@ -2306,7 +2311,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2327,7 +2332,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "adres": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2337,8 +2342,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
-      "foto_atif": "Daniel Schwen · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
+      "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
     },
     {
       "baslik": "Isabel Schnabel: Frankfurter Allgemeine Zeitung ile Röportaj",
@@ -2369,7 +2374,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "adres": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2379,8 +2384,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
+      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
     },
     {
       "baslik": "Hizmet Üretici Fiyat Endeksi (Kasım)",
@@ -2390,7 +2395,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "adres": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -2405,8 +2410,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
-      "foto_atif": "KOMUnews · CC BY 2.0"
+      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
+      "foto_atif": "ArticCynda · CC BY-SA 4.0"
     },
     {
       "baslik": "Amerika Birleşik Devletleri, Jugomex'te İşçi Haklarının İhlal Edildiğine İlişkin İddiaların Meksika Tarafından İncelenmesini Talep Ediyor",
@@ -2484,7 +2489,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "adres": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2494,8 +2499,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
-      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
+      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "ESMA'nın en son Spotlight on Markets bülteni 2026'yı sonlandırıyor",
