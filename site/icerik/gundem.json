@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
@@ -78,6 +78,32 @@
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
+      "baslik": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
+      "baslik_kaynak": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
+      "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/irandan-yanit-geldi-abdnin-olasi-yeni-saldirilarina-karsilik-veririz-haberi-941143",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
+      "foto_atif": "United Nation · PDM"
+    },
+    {
       "baslik": "A101’de Bütçe Dostu Hafta: Gıdadan Deterjana Kaçırılmayacak Fırsatlar. (a101 2-8 Ocak)",
       "baslik_kaynak": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
       "ozet": "A101’in 2-8 Ocak tarihleri arasında geçerli olacak Haftanın Yıldızları kataloğu yayınlandı! Temel gıdadan deterjana, deodoranttan duş jeli ve sabuna kadar pek çok üründe dev indirimler alışveriş tutkunlarını bekliyor.",
@@ -99,9 +125,9 @@
       "foto_atif": "Dreamy Pixel · CC BY 4.0"
     },
     {
-      "baslik": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
-      "baslik_kaynak": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), ticari mal ve hizmet tedarikinde geç ödemelere uygulanacak yeni temerrüt faiz oranı ile asgari giderim tutarını belirledi. Karar Resmi Gazete'de yayımlandı.",
+      "baslik": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+      "baslik_kaynak": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+      "ozet": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranını 2027 yılı için yüzde 41 olarak belirledi. Aynı tebliğ kapsamında, alacaklının alacağını tahsil etmek için yaptığı masraflara karşılık borçludan talep edebileceği asgari giderim tutarı ise 2.190,00 Türk lirası olarak açıklandı.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
@@ -112,10 +138,15 @@
       "konu": "Para politikası",
       "tarih": "2027-01-02",
       "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "yorumlanir": true,
+      "neden_onemli": "Politika faizi kararları küresel sermayenin fiyatını belirler; asıl fiyatlanan şey kararın kendisi değil, karar sonrası patikaya dair beklentidir.",
+      "kanallar": [
+        "Tahvil getirisi: kısa vadeli faiz beklentisi getiri eğrisinin ön ucunu, enflasyon beklentisi uzun ucunu hareket ettirir.",
+        "Parite: iki merkez bankası arasındaki faiz farkı beklentisi kuru yeniden fiyatlar.",
+        "Değerleme: iskonto oranı değişimi en çok uzun vadeli nakit akışı olan teknoloji ve büyüme hisselerinde hissedilir.",
+        "Sermaye akımı: gelişmiş ülke faizi yükseldiğinde gelişmekte olan piyasalardan çıkış görülebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
       "foto_atif": "Innotata · CC BY-SA 3.0"
     },
