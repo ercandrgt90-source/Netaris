@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 30,
+  "yorumlanan": 28,
   "haberler": [
     {
       "baslik": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
@@ -725,32 +725,6 @@
       "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
-      "baslik": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
-      "baslik_kaynak": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
-      "ozet": "Dışişleri Bakanlığı, \"İsrail’in Gazze’de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınıyoruz. Gazzeli kardeşlerimizin ateşkese rağmen her gün ölüm tehdidi altında yaşamak durumunda bırakılması kabul edilemez\" açıklamasını yaptı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-kinadi-haberi-941131",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
-      "foto_atif": "Peter Griffin · CC0"
-    },
-    {
       "baslik": "Trump ve Eisenkot İran'ı görüştü",
       "baslik_kaynak": "Trump ve Eisenkot İran'ı görüştü",
       "ozet": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
@@ -918,6 +892,27 @@
       "foto_atif": "William Iven firmbee · CC0"
     },
     {
+      "baslik": "Citi’nin en beğendiği ABD çok sektörlü ve mühendislik hisseleri",
+      "baslik_kaynak": "Citi’nin en beğendiği ABD çok sektörlü ve mühendislik hisseleri",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/analyst-ratings/citinin-en-begendigi-abd-cok-sektorlu-ve-muhendislikinsaat-hisseleri-4207595",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-12-5544ef41.jpg",
+      "foto_atif": "Bernard Lee · CC0"
+    },
+    {
       "baslik": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
       "baslik_kaynak": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
       "ozet": "",
@@ -977,32 +972,6 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
-      "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
-      "baslik": "InvestingPro, 2024’te KZGYO’yu aşırı değerli ilan etti — hisse yüzde 39 düştü",
-      "baslik_kaynak": "InvestingPro, 2024’te KZGYO’yu aşırı değerli ilan etti — hisse yüzde 39 düştü",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/investment-ideas/investingpro-2024te-kzgyoyu-asr-degerli-ilan-etti--hisse-yuzde-39-dustu-93CH-4207557",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Endeks hareketi tek başına bir bilgi değildir; hareketi hangi sektörlerin taşıdığı ve işlem hacminin ne olduğu kalıcılığı belirler.",
-      "kanallar": [
-        "Sektör dağılımı: hareketin dar bir gruptan mı geniş tabandan mı geldiği, kalıcılığa dair ipucu verir.",
-        "Hacim: düşük hacimli hareket fiyat keşfinden çok pozisyon ayarlaması olabilir.",
-        "Volatilite: opsiyon fiyatlarındaki değişim piyasanın beklediği oynaklığı gösterir.",
-        "Korelasyon: hisse ile tahvil arasındaki ilişkinin işareti portföy riskinin nasıl dağıldığını değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
     },
