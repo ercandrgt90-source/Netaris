@@ -31,6 +31,27 @@
   "yorumlanan": 28,
   "haberler": [
     {
+      "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
+      "baslik_kaynak": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "ozet": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+      "cevrildi": true,
+      "dil": "en",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "kurum": "The Block",
+      "kurum_tam": "The Block",
+      "konu": "Kripto varlıklar",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
+      "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
+    },
+    {
       "baslik": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
       "baslik_kaynak": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
       "ozet": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, telefon görüşmesinde İran konusunu ele aldı. Trump’ın gelecek günlerde İran’a yönelik yeni bir askeri harekat düzenlemeyi değerlendirdiği öne sürülürken, İngiltere güvenlik gerekçesiyle ülkedeki personelini geri çekti.",
@@ -191,31 +212,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-eb2911ed.jpg",
       "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
-      "baslik_kaynak": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
-      "ozet": "KONUTDER üyelerinin yüzde 96’sı konut fiyatlarının artmasını veya değişmemesini bekliyor. Kredi faizinde düşüş bekleyenlerin oranı yüzde 65’e çıktı. KONUTDER Başkanı Ziya Yılmaz, “2027 için temkinli ancak iyimser bir bakış açısına sahibiz” dedi.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/sektorler/emlak/konut-sektorunde-kredide-indirim-fiyatta-artis-bekleniyor-haberi-941135",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Konut ve kira",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Konut hem hanehalkının en büyük varlık kalemi hem tüketici fiyat endeksinde ağırlığı yüksek bir harcama başlığıdır.",
-      "kanallar": [
-        "Enflasyon sepeti: kira, TÜFE'de ağırlığı yüksek kalemlerden biridir ve endekse gecikmeli yansır.",
-        "Bağlantılı sektörler: konut talebi çimento, demir, beyaz eşya ve mobilyaya yayılır.",
-        "Kredi kanalı: konut kredisi faizi talebi belirler; bu da politika faizi kararlarına doğrudan bağlıdır."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/konut-ve-kira-7-34f1cc1a.jpg",
-      "foto_atif": "Matti Blume · CC BY-SA 4.0"
     },
     {
       "baslik": "Kripto risk sermayesi 2026'da nasıl değişti ve likit fonlar ayı piyasasında nasıl işlem gördü?",
@@ -890,6 +886,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enflasyon-14-e2f22d70.jpg",
       "foto_atif": "William Iven firmbee · CC0"
+    },
+    {
+      "baslik": "ABD ve İsrail’in İran’a saldırı düzenlediği bildirildi",
+      "baslik_kaynak": "ABD ve İsrail’in İran’a saldırı düzenlediği bildirildi",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
+      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Citi’nin en beğendiği ABD çok sektörlü ve mühendislik hisseleri",
