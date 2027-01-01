@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 29,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -97,6 +97,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "İran karşı saldırıya geçti. Bu kez İsrail'de sirenler çalıyor",
+      "baslik_kaynak": "İran karşı saldırıya geçti! Bu kez İsrail'de sirenler çalıyor",
+      "ozet": "İran'da başkent Tahran dahil 6 kentte patlama seslerinin duyulmasının ardından İran, İsrail'e karşı saldırıya geçti. Siren seslerinin duyulduğu İsrail'de halk sığınaklara yönlendirildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/iran-karsi-saldiriya-gecti-bu-kez-israilde-sirenler-caliyor-haberi-941147",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
@@ -191,27 +217,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-18-3ea88e13.jpg",
       "foto_atif": "Basile Morin · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
-      "baslik_kaynak": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
-      "ozet": "Yeni yılın, harç ve ceza tutarları ile vergi düzenlemeleri Resmi Gazete’de yayınlanarak yürürlüğe girdi. En çok kullanılan hizmetlere yönelik harçlar yeniden değerleme oranı kadar artırıldı. Gelir Vergisi dilimlerindeki artış ise yüzde 26.31’de kaldı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Vergi ve kamu maliyesi",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/vergi-ve-kamu-maliyesi-8-eb2911ed.jpg",
-      "foto_atif": "RegionalQueenslander · CC BY-SA 4.0"
     },
     {
       "baslik": "Kripto risk sermayesi 2026'da nasıl değişti ve likit fonlar ayı piyasasında nasıl işlem gördü?",
@@ -935,8 +940,8 @@
       "foto_atif": "Bernard Lee · CC0"
     },
     {
-      "baslik": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
-      "baslik_kaynak": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
+      "baslik": "Cisco, 2026’nın en iyi; Nike ise en kötü Dow 30 hissesi oldu",
+      "baslik_kaynak": "Cisco, 2026’nın en iyi; Nike ise en kötü Dow 30 hissesi oldu",
       "ozet": "",
       "cevrildi": false,
       "dil": "tr",
@@ -953,27 +958,6 @@
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-11-39672784.jpg",
-      "foto_atif": "Syced · CC0"
-    },
-    {
-      "baslik": "Moderna, 2026’nın en iyi S&P 500 hissesi; Fair Isaac en kötü performansı sergiledi",
-      "baslik_kaynak": "Moderna, 2026’nın en iyi S&P 500 hissesi; Fair Isaac en kötü performansı sergiledi",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://tr.investing.com/news/stock-market-news/moderna-2026nn-en-iyi-sp-500-hissesi-fair-isaac-en-kotusu-4207582",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
       "foto_atif": "Syced · CC0"
     },
     {
@@ -1967,7 +1951,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -1977,8 +1961,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
-      "foto_atif": "Kidfly182 · CC BY 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "2026: Amerikan Enerji Üstünlüğünün Ortaya Çıkacağı Bir Başka Tarihî Yıl",
@@ -2161,7 +2145,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2171,8 +2155,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
-      "foto_atif": "Norbert Nagel · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "FCA, 8 tüketiciden 1'inin yapay zekâ destekli aracıların kendi adına yatırım yapmasına izin vermekten rahatsızlık duymaması nedeniyle tüketicileri kontrolü ellerinde tutmaya çağırıyor",
@@ -2224,7 +2208,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2234,8 +2218,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
+      "foto_atif": "Tony Webster · CC BY 2.0"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
@@ -2245,7 +2229,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2266,7 +2250,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "adres": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2276,8 +2260,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
-      "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
+      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
+      "foto_atif": "Daniel Schwen · CC BY-SA 4.0"
     },
     {
       "baslik": "Isabel Schnabel: Frankfurter Allgemeine Zeitung ile Röportaj",
@@ -2308,7 +2292,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "adres": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2318,8 +2302,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "Hizmet Üretici Fiyat Endeksi (Kasım)",
@@ -2329,7 +2313,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -2344,8 +2328,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
-      "foto_atif": "ArticCynda · CC BY-SA 4.0"
+      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
+      "foto_atif": "KOMUnews · CC BY 2.0"
     },
     {
       "baslik": "Amerika Birleşik Devletleri, Jugomex'te İşçi Haklarının İhlal Edildiğine İlişkin İddiaların Meksika Tarafından İncelenmesini Talep Ediyor",
@@ -2423,7 +2407,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2433,8 +2417,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
       "baslik": "ESMA'nın en son Spotlight on Markets bülteni 2026'yı sonlandırıyor",
