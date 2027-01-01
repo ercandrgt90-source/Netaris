@@ -27,7 +27,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 19,
+  "yorumlanan": 18,
   "haberler": [
     {
       "baslik": "Tayvan Cumhurbaşkanı Lai: Kabine değişikliği acil bir öncelik değil ve şu anda gündemde değil",
@@ -664,6 +664,48 @@
       "foto_atif": "Tony Webster · CC BY 2.0"
     },
     {
+      "baslik": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Bullish ve Coinbase aldı",
+      "baslik_kaynak": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Bullish ve Coinbase aldı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://tr.investing.com/news/company-news/cathie-woodun-ark-amazon-hissesi-satt-bullish-ve-coinbase-ald-93CH-4207480",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Kripto varlıklar",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
+      "foto_atif": "Karlalhdz · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Glenbrook Capital, SenesTech hisselerinde 41.454 dolar değerinde alım yaptı",
+      "baslik_kaynak": "Glenbrook Capital, SenesTech hisselerinde 41.454 dolar değerinde alım yaptı",
+      "ozet": "",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://tr.investing.com/news/insider-trading-news/glenbrook-capital-senestech-hisselerinde-41454-dolar-degerinde-alm-yapt-93CH-4207479",
+      "kurum": "Investing",
+      "kurum_tam": "Investing.com Türkiye",
+      "konu": "Borsa",
+      "tarih": "2027-01-01",
+      "tarih_gorunur": "1 Ocak 2027",
+      "yorumlanir": false,
+      "neden_onemli": "",
+      "kanallar": [],
+      "kanal_basligi": "Türkiye'ye nasıl yansır?",
+      "foto": "/statik/foto/borsa-10-1d3f5b6f.jpg",
+      "foto_atif": "Syced · CC0"
+    },
+    {
       "baslik": "Seabridge Gold’un KSM ortak girişim görüşmeleri çöktü, kredi uzatıldı",
       "baslik_kaynak": "Seabridge Gold’un KSM ortak girişim görüşmeleri çöktü, kredi uzatıldı",
       "ozet": "",
@@ -688,27 +730,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/altin-ve-emtia-7-f0316ba0.jpg",
       "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Nirmal Bastola, SRX Global hisselerinde 20.000 dolar değerinde alım yaptı",
-      "baslik_kaynak": "Nirmal Bastola, SRX Global hisselerinde 20.000 dolar değerinde alım yaptı",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/insider-trading-news/nirmal-bastola-srx-global-hisselerinde-20000-dolar-degerinde-alm-yapt-93CH-4207477",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-11-39672784.jpg",
-      "foto_atif": "Syced · CC0"
     },
     {
       "baslik": "Güney Kore’nin ticaret fazlası aralıkta rekor kırdı",
@@ -2082,32 +2103,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-8bf172e8.jpg",
       "foto_atif": "CryptoWallet.com Images · CC BY 2.0"
-    },
-    {
-      "baslik": "Trump, ABD tahmin piyasalarında savaş ve ölümle ilgili bahisleri yasaklayan yasayı imzaladı: Haber",
-      "baslik_kaynak": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "ozet": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
-      "cevrildi": true,
-      "dil": "en",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "kurum": "Cointelegraph",
-      "kurum_tam": "Cointelegraph",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
     },
     {
       "baslik": "Federal Açık Piyasa Komitesi Tutanakları, 8-9 Aralık 2026",
