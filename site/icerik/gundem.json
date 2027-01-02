@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 35,
+  "yorumlanan": 33,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -149,32 +149,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
       "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
-      "baslik_kaynak": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
-      "ozet": "ABD ve İsrail, İran'a yönelik \"Destansı Öfke\" (Epic Fury) adı verilen geniş çaplı yeni hava saldırıları başlattı. ABD Başkanı Donald Trump, askeri operasyonların hedeflerine ulaşıncaya kadar devam edeceğini açıklarken İran; İsrail'e ve bölgedeki ABD üslerine yönelik karşı \"Fetih-ül Mübin\" operasyonu başlattı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
       "baslik": "İran saldırılarının perde arkası: Trump ve Eisenkot haftalardır görüşüyormuş",
@@ -302,6 +276,32 @@
       "foto_atif": "Alexander Davronov · CC BY-SA 4.0"
     },
     {
+      "baslik": "ABD ve İsrail, İran'a yeniden saldırdı. İran karşı saldırıya geçti",
+      "baslik_kaynak": "ABD ve İsrail, İran'a yeniden saldırdı! İran karşı saldırıya geçti",
+      "ozet": "İran medyası başkent Tahran'a yönelik en az 50 hava saldırısı düzenlendiğini ve hava savunma sistemlerinin devreye girdiğini duyurdu. İran'ın başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan dahil birçok kentte patlama sesleri duyuldu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/son-dakika-abd-yeniden-irana-saldirdi-tahranda-patlama-sesleri-haberi-941146",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
+      "foto_atif": "Bernard Gagnon · CC0"
+    },
+    {
       "baslik": "İran'dan petrol tankerlerine yasak kararı. Uymayan terminaller hedef alınacak",
       "baslik_kaynak": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak",
       "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını açıkladı.",
@@ -328,56 +328,30 @@
       "foto_atif": "Djmaschek · CC BY-SA 3.0"
     },
     {
-      "baslik": "Trump'tan İran açıklaması: \"Savaşarak yenmek anlaşmaktan daha kolay\"",
-      "baslik_kaynak": "Trump'tan İran açıklaması: \"Savaşarak yenmek anlaşmaktan daha kolay\"",
-      "ozet": "ABD Başkanı Donald Trump, İran'a yönelik saldırılar devam ederken, Tahran yönetimini savaş yoluyla yenmenin \"anlaşmaktan daha kolay\" olduğunu belirtti.",
+      "baslik": "TEİAŞ Kasım ayı kapasite ödemelerini açıkladı: 14 santrale kaç TL ödenecek?",
+      "baslik_kaynak": "TEİAŞ Kasım ayı kapasite ödemelerini açıkladı: 14 santrale kaç TL ödenecek?",
+      "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline Kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/trumptan-iran-aciklamasi-savasarak-yenmek-anlasmaktan-daha-kolay-haberi-941163",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
+      "bolge": "TR",
+      "adres": "https://www.ekonomist.com.tr/enerji/teias-kasim-ayi-kapasite-odemelerini-acikladi-14-santrale-kac-tl-odenecek--82540",
+      "kurum": "Ekonomist",
+      "kurum_tam": "Ekonomist",
+      "konu": "Enerji",
       "tarih": "2027-01-02",
       "tarih_gorunur": "2 Ocak 2027",
       "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
       "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
-      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
-    },
-    {
-      "baslik": "İran'dan ABD, İsrail ve müttefiklerine misilleme uyarısı: Çaresiz düşmana tarihi ve unutulmaz bir ders vereceğiz",
-      "baslik_kaynak": "İran'dan ABD, İsrail ve müttefiklerine misilleme uyarısı: Çaresiz düşmana tarihi ve unutulmaz bir ders vereceğiz",
-      "ozet": "İran Yüksek Ulusal Güvenlik Konseyi Sekreteri Muhsin Rızai, ABD ve İsrail'in ülkesine yönelik son saldırılarının karşılıksız kalmayacağını belirterek, \"İran Silahlı Kuvvetleri'nin güçlü eli, bölgede ve hatta ötesinde ABD'nin, Siyonist rejimin ve savaşa katılan tüm tarafların çıkarlarına ağır darbeler indirecek.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/irandan-abd-israil-ve-muttefiklerine-misilleme-uyarisi-caresiz-dusmana-tarihi-ve-unutulmaz-bir-ders-verecegiz-haberi-941162",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
-      "foto_atif": "Peter Griffin · CC0"
+      "foto": "/statik/foto/enerji-17-1a57ece0.jpg",
+      "foto_atif": "Colin Stepney · CC BY-SA 4.0"
     },
     {
       "baslik": "Enerji Bakanlığı duyurdu: BOTAŞ’a 152 daimi işçi alımı yapılacak",
@@ -1911,32 +1885,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-7-62d77ad7.jpg",
       "foto_atif": "Karlalhdz · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Hollanda’da siber saldırı alarmı: Veri ihlalleri 2026’da 5 bini aştı",
-      "baslik_kaynak": "Hollanda’da siber saldırı alarmı: Veri ihlalleri 2026’da 5 bini aştı",
-      "ozet": "Hollanda Kişisel Verileri Koruma Kurumu'nun (AP) ön değerlendirmesine göre, ülkede siber saldırılar nedeniyle meydana gelen veri ihlallerinin sayısı 2026'da bir önceki yılın iki katını aştı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomist.com.tr/teknoloji/hollanda-da-siber-saldiri-alarmi-veri-ihlalleri-2026-da-5-bini-asti-82528",
-      "kurum": "Ekonomist",
-      "kurum_tam": "Ekonomist",
-      "konu": "Jeopolitik",
-      "tarih": "2026-12-31",
-      "tarih_gorunur": "31 Aralık 2026",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
-      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Trump, Kanada’dan ithal edilen otomobillere yüzde 35 tarife uygulayacak",
