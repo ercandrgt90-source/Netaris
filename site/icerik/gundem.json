@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 29,
+  "yorumlanan": 30,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -50,6 +50,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
+    },
+    {
+      "baslik": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
+      "baslik_kaynak": "Orta Doğu'da savaş yeniden şiddetlendi: ABD ve İsrail İran'a saldırdı",
+      "ozet": "ABD ve İsrail, İran'a yönelik geniş çaplı yeni hava saldırıları başlattı. ABD Başkanı Donald Trump, askeri operasyonların hedeflerine ulaşıncaya kadar devam edeceğini açıklarken İran, İsrail'e ve bölgedeki ABD üslerine yönelik karşı saldırılar başlattığını duyurdu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-36-7cb6152c.jpg",
+      "foto_atif": "Captain Albert E. Theberge, NOAA Corps (ret.) · PDM"
     },
     {
       "baslik": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
@@ -97,6 +123,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "CENTCOM duyurdu: ABD'nin İran'a yönelik saldırıları devam ediyor (Video)",
+      "baslik_kaynak": "CENTCOM duyurdu: ABD'nin İran'a yönelik saldırıları devam ediyor (Video)",
+      "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), İran'a yönelik bu akşam başlatılan saldırıların devam ettiğini duyurdu.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/centcom-duyurdu-abdnin-irana-yonelik-saldirilari-devam-ediyor-video-haberi-941155",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-15-ccd8ab8d.jpg",
+      "foto_atif": "usepagov · PDM"
     },
     {
       "baslik": "Trump'tan Mücteba Hamaney açıklaması: Saldırılarda ölmüş olabilir",
@@ -196,53 +248,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/istihdam-ve-ucret-8-0b714338.jpg",
       "foto_atif": "Unknown author Unknown author · PDM"
-    },
-    {
-      "baslik": "ABD ve İsrail, İran'a yeniden saldırdı. İran karşı saldırıya geçti",
-      "baslik_kaynak": "ABD ve İsrail, İran'a yeniden saldırdı! İran karşı saldırıya geçti",
-      "ozet": "İran medyası başkent Tahran'a yönelik en az 50 hava saldırısı düzenlendiğini ve hava savunma sistemlerinin devreye girdiğini duyurdu. İran'ın başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan dahil 6 kentte patlama sesleri duyuldu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/son-dakika-abd-yeniden-irana-saldirdi-tahranda-patlama-sesleri-haberi-941146",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
-      "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "A101’de Bütçe Dostu Hafta: Gıdadan Deterjana Kaçırılmayacak Fırsatlar. (a101 2-8 Ocak)",
-      "baslik_kaynak": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
-      "ozet": "A101’in 2-8 Ocak tarihleri arasında geçerli olacak Haftanın Yıldızları kataloğu yayınlandı! Temel gıdadan deterjana, deodoranttan duş jeli ve sabuna kadar pek çok üründe dev indirimler alışveriş tutkunlarını bekliyor.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Tarım ve gıda",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/tarim-ve-gida-8-40e6368c.jpg",
-      "foto_atif": "Dreamy Pixel · CC BY 4.0"
     },
     {
       "baslik": "İstanbul Vakıflar 1. Bölge Müdürlüğü Vakıf Taşınmazlar Kira İhalesi Şartnamesi",
@@ -865,27 +870,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/sirket-haberleri-9-c71a9b17.jpg",
       "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Çin'den ABD'nin saldırdığı Küba'ya elektrik desteği",
-      "baslik_kaynak": "Çin'den ABD'nin saldırdığı Küba'ya elektrik desteği",
-      "ozet": "ABD'nin askeri saldırısının ardından Çin, enerji tedarikinde ciddi sıkıntılar yaşayan Küba'ya yönelik elektrik yardımının devam edeceğini açıkladı. Pekin yönetimi, ülkedeki güneş enerjisi santrallerine destek sağlayan depolama ünitesinin de devreye alındığını duyurdu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/dunya/cinden-abdnin-saldirdigi-kubaya-elektrik-destegi-haberi-852865",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Enerji",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/enerji-14-d727b7f7.jpg",
-      "foto_atif": "Quintin Soloviev · CC BY 4.0"
     },
     {
       "baslik": "Trump ve Eisenkot İran'ı görüştü",
