@@ -42,7 +42,13 @@ Daha yavaş ama farklı ağlardan çalışır.
 Evet. Projedeki yerel modüllerin tamamı Expo Go içinde var:
 `expo-router`, `expo-secure-store`, `expo-splash-screen`,
 `react-native-safe-area-context`, `react-native-screens`,
-`react-native-webview`. Ayrı bir derleme gerekmiyor.
+`react-native-webview`, `expo-notifications`. Ayrı bir derleme
+gerekmiyor.
+
+**Tek istisna uzak bildirim:** Expo Go SDK 53'ten beri uzak bildirim
+almıyor. Profil → Bildirim ayarları ekranı bunu kendisi söylüyor ve
+anahtarları kapalı tutuyor; bildirimi denemek için EAS'a bağlı bir
+derleme (`eas build --profile gelistirme`) gerekiyor.
 
 Mağazaya göndermek için derleme ayrı konudur —
 [`../MOBIL-MAGAZA.md`](../MOBIL-MAGAZA.md).
@@ -76,7 +82,7 @@ app/                      expo-router — dosya adı = adres
   analiz/[slug].tsx       araştırma / bilanço detayı
   varlik/[kod].tsx        varlık detayı
   haberler.tsx  takvim.tsx  varliklar.tsx  ara.tsx
-  senaryo-yaz.tsx  hesap-sil.tsx
+  senaryo-yaz.tsx  hesap-sil.tsx  bildirimler.tsx
   _layout.tsx             kök yerleşim: tema + oturum sağlayıcı
 
 src/

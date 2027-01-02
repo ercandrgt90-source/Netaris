@@ -14,7 +14,8 @@ Uygulamanın gerçekten gönderdiği alanlar `mobil/src/api.ts` içinde.
 | # | İş | Kim yapabilir |
 |---|---|---|
 | 1 | Expo hesabı aç, `eas login` | **Sadece siz** |
-| 2 | `eas build:configure` ve ilk `deneme` derlemesi | Siz (hesap gerekir) |
+| 2 | `eas init` (projectId'yi `app.json`'a yazar), `eas build:configure` ve ilk `deneme` derlemesi | Siz (hesap gerekir) |
+| 2b | Android bildirimleri için FCM kimliği: `eas credentials` → Android → FCM V1 | **Sadece siz** — kimlik sohbete yazılmaz |
 | 3 | Play Console hesabı (25 USD, bir kez) | **Sadece siz** |
 | 4 | Uygulama kaydı, paket adı `net.netaris.app` | Siz |
 | 5 | Mağaza metinleri (aşağıda hazır) | Kopyala-yapıştır |
@@ -133,11 +134,17 @@ sağlanıyor — ölçülen ret oranı kayıtlı.
 | Kullanıcı içeriği (senaryo, yazı) | **Evet** | Hayır | Hayır | Yayımlanan içerik |
 | Favoriler | **Evet** | Hayır | Hayır | Uygulama işlevi |
 | IP adresi | **Evet** | Hayır | — | **Yalnızca güvenlik** (kötüye kullanım sınırlama) |
+| Cihaz veya diğer kimlikler (bildirim jetonu) | **Evet** — yalnızca okur bildirimi açarsa | Hayır* | Hayır | Uygulama işlevi (bildirim ulaştırma) |
+
+\* Jeton Expo Push, Google FCM ve Apple APNs'ye yalnızca bildirimi
+iletmek için gidiyor. Play'in tanımında bu **hizmet sağlayıcıya
+aktarım**, "paylaşım" değil. Formda "Cihaz veya diğer kimlikler" →
+toplanıyor, isteğe bağlı, amaç "Uygulama işlevi".
 
 ### Toplanmayanlar — açıkça
 
 Konum · Kişiler · Takvim · Fotoğraf galerisi · Mikrofon · Kamera ·
-Cihaz kimliği · Reklam kimliği · Kullanım analitiği · Çökme
+Donanım kimliği (IMEI, Android ID) · Reklam kimliği · Kullanım analitiği · Çökme
 günlüğü · Satın alma geçmişi · Sağlık verisi · SMS ·
 Arama geçmişi · Üçüncü taraf reklam ağı
 
@@ -154,6 +161,8 @@ Bağımlılık listesi `mobil/package.json` içinde ve doğrulanabilir.
 | Favoriler | `gecis_sayac.sql` → `begeni(yol, uye_id)` |
 | Görüntülenme sayacı kullanıcıya bağlı DEĞİL | `sayac(yol, goruntulenme)` — üye kimliği yok |
 | IP yalnızca hız sınırlama | `worker.js` → `denemeArtir("giris-ip:…")`, 900 sn pencere |
+| Bildirim jetonu, tercih, platform, dil, son görülme; oturum varsa üye | `worker.js` → `CIHAZ_SEMA`, `cihazKaydet` |
+| Bildirim kapatılınca kayıt siliniyor | `mobil/src/bildirim.ts` → `kapat` → `DELETE /api/cihaz`; `site/test_mobil_bildirim.py` |
 | Avatar EXIF'i düşürülüyor | `sema.sql` → `uye.avatar` notu (GPS koordinatı atılıyor) |
 
 ### Güvenlik uygulamaları
@@ -252,7 +261,7 @@ iOS yayını ayrı karar (99 USD/yıl).
 | **1024 px vektör ikon** | **Tamam (2026-10-20).** `mobil/magaza/netaris-marka.svg` vektör asıl dosyadır; geometrisi 512'lik rasterden ölçülerek çıkarıldı, çubuk köşe yarıçapı sekiz aday arasından piksel karşılaştırmasıyla seçildi (fark %0,5). İkonlar artık vektörden çiziliyor |
 | **Uygulama içi hesap silme** | ÇÖZÜLDÜ — Profil → Hesabımı sil |
 | **TradingView uygulama içi şartları** | **Okundu (2026-10-20) — eklenmeyecek.** Madde 3 ayrı anlaşma olmadan ticari kullanımı ve "TradingView içeriğine dayalı ürün"ü yasaklıyor; mağazada dağıtılan ticari bir uygulama bu tanıma giriyor. Uygulamada gömülü YOK ve olmayacak; sitedekiler atfıyla kalıyor |
-| **Bildirimler** | Arka uç yok; uygulamada bildirim izni İSTENMİYOR, dolayısıyla formda da beyan yok. Faz 4d |
+| **Bildirimler** | **Uygulama tarafı hazır (2027-01-02):** Profil → Bildirim ayarları; izin yalnızca okur bir türü açınca isteniyor. Jeton alabilmek için derlemenin bir EAS projesine bağlı olması (`eas init` → `app.json`'a `extra.eas.projectId`) ve Android için FCM kimliğinin EAS'a yüklenmesi (`eas credentials`) gerekiyor; ikisi de sizin hesabınızla. Gönderimi açmak: iş akışında `BILDIRIM_ETKIN: "1"`. Veri güvenliği formunda "Cihaz veya diğer kimlikler" satırı eklendi |
 | **12 test kullanıcısı** | Bireysel hesapta zorunlu, 14 gün |
 
 ### Play politikası açısından risk taraması

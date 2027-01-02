@@ -634,12 +634,26 @@ ham Markdown işareti vardı.
 
 ### Henüz yapılmayanlar
 
-* Bildirimler — arka uç hazır; `BILDIRIM_ETKIN: "1"` bayrağı ve FCM
-  kimlik bilgisi bekliyor (ikisi de depo sahibinde)
+* Bildirim GÖNDERİMİ — uygulama tarafı da artık hazır (aşağıda);
+  açılması için üç şey depo sahibinde: EAS projesinin bağlanması
+  (`app.json` → `extra.eas.projectId`), FCM kimlik bilgisinin EAS'a
+  yüklenmesi ve iş akışında `BILDIRIM_ETKIN: "1"`
 * AI araştırma deneyimi — sağlayıcı kararı bekliyor
 * Google ile giriş uygulama içinde — şimdilik sitede
 
 **Bu listeden çıkanlar:**
+
+* ~~Uygulama içi bildirim izni ve ayarları~~ — yapıldı (2027-01-02).
+  `mobil/src/bildirim.ts` + `app/bildirimler.tsx`: izin, Expo jetonu,
+  tür başına tercih, hepsi kapanınca kaydın sunucudan **silinmesi**,
+  açılışta tazeleme (hat 90 gün görülmeyen cihaza göndermiyor) ve
+  dokunulan bildirimin doğru ekranı açması. Yalnızca hattın gerçekten
+  ürettiği iki tür (bilanço, takvim) sunuluyor; worker'ın tanıdığı
+  öteki ikisi okura gösterilmiyor çünkü hiçbir şey getirmezdi. Destek
+  olmayan ortamda (web, Expo Go, emülatör, EAS'a bağlanmamış derleme)
+  anahtarlar kapalı ve sebep yazılı. `site/test_mobil_bildirim.py`
+  32 sınama, 8/8 mutasyon yakalandı. Gizlilik metnine "Mobil uygulama
+  bildirimleri" bölümü eklendi.
 
 * ~~Çevrimdışı okuma~~ — yapıldı (2026-10-19). AsyncStorage ile; gerçek
   tarayıcıda, ağ kesik olarak doğrulandı. `expo-file-system` web'de

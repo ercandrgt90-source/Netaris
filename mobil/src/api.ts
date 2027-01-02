@@ -614,6 +614,7 @@ async function gonder<T>(
   yol: string,
   govde: Record<string, unknown>,
   jeton?: string,
+  yontem: "POST" | "DELETE" = "POST",
 ): Promise<T> {
   const kontrol = new AbortController();
   const sayac = setTimeout(() => kontrol.abort(), ZAMAN_ASIMI);
@@ -625,7 +626,7 @@ async function gonder<T>(
     };
     if (jeton) basliklar.authorization = `Bearer ${jeton}`;
     const cevap = await fetch(TABAN + yol, {
-      method: "POST",
+      method: yontem,
       headers: basliklar,
       body: JSON.stringify({ ...govde, istemci: "uygulama" }),
       signal: kontrol.signal,
@@ -722,6 +723,43 @@ export async function ben(jeton?: string): Promise<Uye> {
     throw h;
   }
 }
+
+/** Bildirim turleri -- worker'daki `BILDIRIM_TURLERI` ile AYNI
+ *  liste. Tanimadigi anahtari worker yazmiyor; burada eksik bir tur
+ *  okura hic sunulmaz, fazlasi sessizce kaybolur. Ikisini
+ *  `sozlesme-sinamasi.mjs` karsilastiriyor. */
+export const BILDIRIM_TURLERI = [
+  "onemli",
+  "bilanco",
+  "takvim",
+  "senaryo",
+] as const;
+export type BildirimTuru = (typeof BILDIRIM_TURLERI)[number];
+export type BildirimTercihleri = Record<BildirimTuru, boolean>;
+
+/** Cihazi bildirim listesine yazar. Oturum VARSA jeton gonderilir
+ *  ve cihaz uyeye baglanir; yoksa misafir kaydi olur. */
+export const cihazKaydet = (
+  pushJetonu: string,
+  platform: string,
+  tercihler: BildirimTercihleri,
+  oturumJetonu?: string,
+) =>
+  gonder<{ tamam: boolean; tercihler: BildirimTercihleri; oturum: boolean }>(
+    "/api/cihaz",
+    { jeton: pushJetonu, platform, dil: "tr", tercihler },
+    oturumJetonu,
+  );
+
+/** Cihaz kaydini SILER -- tercihleri kapatmakla ayni sey degil:
+ *  okur "istemiyorum" dediginde kaydin kalmamasi gerekiyor. */
+export const cihazSil = (pushJetonu: string) =>
+  gonder<{ tamam: boolean; silindi: boolean }>(
+    "/api/cihaz",
+    { jeton: pushJetonu },
+    undefined,
+    "DELETE",
+  );
 
 /** Gorsel ve amblem yollari beslemede GORELI geliyor. */
 export const varlikAdresi = (yol: string) =>

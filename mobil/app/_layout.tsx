@@ -5,13 +5,30 @@
 // yonetiliyor -- her ekranda ayri ayri yonetmek, bir ekranda
 // unutmak demekti.
 
-import { Stack } from "expo-router";
+import { Stack, useRouter } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import React from "react";
+import React, { useEffect } from "react";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
-import { OturumSaglayici } from "../src/oturum";
+import * as bildirim from "../src/bildirim";
+import { OturumSaglayici, useOturum } from "../src/oturum";
 import { TemaSaglayici, useTema } from "../src/tema";
+
+/** Bildirim: dokunulan bildirim dogru ekrani acar; kayit varsa
+ *  acilista ve oturum degisince sunucuda tazelenir (gerekce
+ *  `bildirim.ts` basinda: 90 gun gorulmeyen cihaza gonderilmiyor). */
+function BildirimBagi() {
+  const router = useRouter();
+  const { jeton, hazirlaniyor } = useOturum();
+  useEffect(() => {
+    bildirim.isleyiciKur();
+    return bildirim.dokunmaDinle((r) => router.push(r as never));
+  }, [router]);
+  useEffect(() => {
+    if (!hazirlaniyor) void bildirim.tazele(jeton);
+  }, [jeton, hazirlaniyor]);
+  return null;
+}
 
 function Yiginlar() {
   const t = useTema();
@@ -20,6 +37,7 @@ function Yiginlar() {
       {/* Durum cubugu yazisi temaya gore: koyu zeminde acik yazi.
           Sabit birakilsa koyu temada okunmaz oluyordu. */}
       <StatusBar style={t.ad === "koyu" ? "light" : "dark"} />
+      <BildirimBagi />
       <Stack
         screenOptions={{
           headerStyle: { backgroundColor: t.renk.ustZemin },
@@ -60,6 +78,10 @@ function Yiginlar() {
         <Stack.Screen
           name="hesap-sil"
           options={{ title: "Hesabı sil", headerBackTitle: "Geri" }}
+        />
+        <Stack.Screen
+          name="bildirimler"
+          options={{ title: "Bildirimler", headerBackTitle: "Geri" }}
         />
         <Stack.Screen
           name="haberler"

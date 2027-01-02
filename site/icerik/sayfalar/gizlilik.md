@@ -4,7 +4,7 @@ baslik: Gizlilik ve Çerez Politikası
 ozet: Hangi verilerin işlendiği, çerez kullanımı ve KVKK kapsamındaki haklar.
 ---
 
-Son güncelleme: 20 Aralık 2026
+Son güncelleme: 2 Ocak 2027
 
 ## Kısaca
 
@@ -216,6 +216,34 @@ izleme bulunmamaktadır" cümlesiyle bağdaşmazdı.
 
 Canlı başlık akışı, oturum bilgisi ve üye verisi **önbelleğe alınmaz.**
 Uygulamayı silmeniz hâlinde her ikisi de cihazla birlikte gider.
+
+## Mobil uygulama bildirimleri
+
+Bildirimler **kendiliğinden açılmaz.** Profil → Bildirim ayarları
+bölümünden bir türü açtığınızda telefonunuz izin sorar; izin verirseniz
+sunucumuzda şu kayıt tutulur:
+
+| Ne | Niçin |
+|---|---|
+| Cihazın bildirim jetonu | Bildirimi bu cihaza ulaştırabilmek için |
+| Platform (iOS / Android) ve dil | Bildirimin doğru biçimde gönderilmesi için |
+| Seçtiğiniz bildirim türleri | Yalnızca istediğiniz bildirimi göndermek için |
+| Kaydın oluşturulma ve son görülme zamanı | 90 gündür açılmamış cihaza gönderim yapmamak için |
+| Giriş yaptıysanız hesabınız | Kaydın hesabınızla birlikte silinebilmesi için |
+
+Jeton bir cihaz kimliğidir; adınızı, telefon numaranızı ya da konumunuzu
+içermez. Bildirimler Expo'nun bildirim servisi aracılığıyla, oradan da
+Google (Firebase Cloud Messaging) veya Apple (APNs) üzerinden cihazınıza
+iletilir; bu servisler yalnızca jetonu ve bildirimin metnini görür.
+
+Yalnızca gerçek bir olay olduğunda (yeni bir bilanço analizi, saati
+kesinleşmiş yüksek etkili bir veri açıklaması) ve her olay için bir kez
+gönderilir. Reklam veya pazarlama bildirimi gönderilmez.
+
+**Nasıl silinir:** bildirim türlerinin hepsini kapattığınızda kayıt
+sunucudan **silinir**. Uygulamayı kaldırdığınızda jeton geçersizleşir ve
+ilk gönderim denemesinde kayıt silinir. Hesabınızı sildiğinizde hesabınıza
+bağlı kayıt da silinir.
 
 ## Reklam ve profilleme
 

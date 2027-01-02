@@ -21,6 +21,12 @@
             "backgroundColor": "#0b1018"
           }
         }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#09726d"
+        }
       ]
     ],
     "ios": {

@@ -49,12 +49,6 @@ import { useVeri } from "../../src/veri";
  *  surumde" yaziyordu, oysa ekran ayni gun eklenmisti. */
 const BEKLEYEN: { ad: string; aciklama: string }[] = [
   {
-    ad: "Bildirimler",
-    aciklama:
-      "Arka uç hazır (cihaz kaydı ve gönderim hattı); uygulama içi " +
-      "izin akışı mağaza derlemesiyle açılıyor",
-  },
-  {
     ad: "Google ile giriş (uygulama içi)",
     aciklama: "Şimdilik sitede yapılabiliyor",
   },
@@ -375,6 +369,34 @@ export default function Profil() {
               </Text>
             </View>
           ))}
+        </View>
+
+        <Baslik
+          metin="Bildirimler"
+          alt="Bilanço ve ekonomik takvim"
+        />
+        <View style={{ paddingHorizontal: 16 }}>
+          <Pressable
+            onPress={() => router.push("/bildirimler")}
+            accessibilityRole="button"
+            style={({ pressed }) => [
+              d.kart,
+              {
+                backgroundColor: t.renk.panel,
+                borderColor: t.renk.cizgi,
+                borderRadius: t.r.orta,
+                opacity: pressed ? 0.75 : 1,
+              },
+            ]}
+          >
+            <Text style={{ color: t.renk.yazi, fontWeight: "600" }}>
+              Bildirim ayarları
+            </Text>
+            <Text style={[d.ufak, { color: t.renk.yazi2 }]}>
+              Yeni bilanço analizi ve yüksek etkili veri açıklamaları
+              için; her tür ayrı açılıp kapanır.
+            </Text>
+          </Pressable>
         </View>
 
         <Baslik
