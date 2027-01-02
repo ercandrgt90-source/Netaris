@@ -5553,6 +5553,31 @@ def varlik_indeksle(haberler: list[dict]) -> dict[str, dict]:
             # ayni gun cikan iki ilgili haber birbirini gorebilir.
             for adres in harita:
                 harita[adres]["ilgili"] = _varlik.ilgili_haberler(b, adres)
+                # ARSIV ETIKETI DEPODAKI BAGDAN -- VARLIK SAYFASIYLA AYNI.
+                #
+                # `haber_varlik` tablosunu IKI yazici dolduruyor: hat
+                # (`uret_varlik`, baslik_tr + kaynak baslik) ve bu islev
+                # (yayimlanan baslik + ozet). Varlik sayfasi haberi
+                # TABLODAN listeliyor; etiket ise yalnizca buradaki
+                # `bul` sonucundan kuruluyordu. Olculdu (2026-12-31):
+                # "Brent ve WTI, ..." haberi yayimda baska baslikla
+                # cikti, `bul` WTI'yi bulmadi -- /varlik/wti/ haberi
+                # gosterdi, haber WTI'yi gostermedi. `test_yetim_sayfa`
+                # dustu ve DAGITIM 42 SAAT durdu (91 kirmizi kosu).
+                #
+                # Yalnizca ETIKET degisiyor: `varliklar` (fotograf,
+                # senaryo esigi, etki alanlari) kendi olcutunu koruyor.
+                _sira = [v["kod"] for v in harita[adres]["varliklar"]]
+                _ek = b.execute(
+                    "SELECT v.kod, v.ad, v.tur FROM haber_varlik hv"
+                    " JOIN varlik v ON v.kod = hv.varlik_kimlik"
+                    " WHERE hv.adres = ? ORDER BY v.onem DESC, v.ad",
+                    (adres,)).fetchall()
+                harita[adres]["etiket"] = (
+                    list(harita[adres]["varliklar"])
+                    + [{"kod": k, "ad": ad, "tur": tur,
+                        "yol": varlik_yolu(k)}
+                       for k, ad, tur in _ek if k not in _sira])
     except Exception as e:                       # depo kilitli / bozuk
         print(f"  varlik indeksi atlandi: {e}")
         return {}
@@ -8018,7 +8043,8 @@ def insa() -> int:
                     # vermek 404 uretir. Kural `izleme_baglantilari`
                     # ile AYNI ve ayni kumeden besleniyor.
                     varlik_etiket=[
-                        v for v in (h_varliklar or [])
+                        v for v in (varlik_haritasi.get(h["adres"], {})
+                                    .get("etiket", h_varliklar) or [])
                         if v["kod"] in varlik_sayfasi_olan],
                     # CIZELGEDE OLAN BURADA TEKRARLANMIYOR.
                     #
