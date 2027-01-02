@@ -1,7 +1,7 @@
 ---
 slug: eth-teknik-gorunum-2027-01-02
-baslik: Ethereum: fiyat üç ortalamanın da altında
-ozet: Ethereum 1519 $ seviyesinde. Değişim: günlük -%1,9, haftalık -%3,7, aylık -%5,7. RSI(14) 45,8 ile nötr bandın ortasında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
+baslik: Ethereum: 200 günlük ortalamanın %25,0 altında
+ozet: Ethereum 1523 $ seviyesinde. Değişim: günlük -%1,7, haftalık -%3,5, aylık -%5,5. RSI(14) 46,2 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
 sirket: ETH teknik görünüm
 kod: ETH
 donem: 2027-01-02
@@ -12,7 +12,7 @@ yazar:
 unvan: 
 kurgusal: hayir
 grafik_tur: cizgi
-grafik: 2709,39;2697,24;2572,75;2472,90;2485,34;2504,09;2534,19;2444,10;2495,97;2418,61;2439,39;2420,22;2399,70;2407,51;2405,43;2446,73;2471,70;2386,08;2384,52;2355,56;2326,50;2320,45;2347,34;2357,22;2249,01;2241,37;2252,50;2272,35;2249,46;2271,45;2423,16;2235,01;2235,43;2236,88;2124,05;2132,65;2051,00;2053,48;2017,15;1927,29;1768,03;1834,31;1819,59;1822,90;1774,77;1755,29;1619,32;1682,27;1721,45;1708,64;1677,69;1690,58;1687,76;1661,03;1646,06;1654,33;1663,45;1661,51;1645,02;1611,36;1411,45;1328,03;1430,68;1442,16;1428,13;1510,03;1447,88;1448,80;1457,51;1469,16;1383,54;1378,99;1358,81;1435,42;1514,60;1563,19;1540,48;1485,48;1544,50;1524,42;1560,00;1587,90;1577,99;1577,92;1573,05;1536,01;1594,31;1597,64;1548,52;1519,12
+grafik: 2709,39;2697,24;2572,75;2472,90;2485,34;2504,09;2534,19;2444,10;2495,97;2418,61;2439,39;2420,22;2399,70;2407,51;2405,43;2446,73;2471,70;2386,08;2384,52;2355,56;2326,50;2320,45;2347,34;2357,22;2249,01;2241,37;2252,50;2272,35;2249,46;2271,45;2423,16;2235,01;2235,43;2236,88;2124,05;2132,65;2051,00;2053,48;2017,15;1927,29;1768,03;1834,31;1819,59;1822,90;1774,77;1755,29;1619,32;1682,27;1721,45;1708,64;1677,69;1690,58;1687,76;1661,03;1646,06;1654,33;1663,45;1661,51;1645,02;1611,36;1411,45;1328,03;1430,68;1442,16;1428,13;1510,03;1447,88;1448,80;1457,51;1469,16;1383,54;1378,99;1358,81;1435,42;1514,60;1563,19;1540,48;1485,48;1544,50;1524,42;1560,00;1587,90;1577,99;1577,92;1573,05;1536,01;1594,31;1597,64;1548,52;1522,96
 grafik_kod: Ethereum
 grafik_birim: USD
 kaynaklar: Kraken
@@ -21,18 +21,18 @@ sayimlar: 260|günlük mum;4|fiyat seviyesi;7|hesaplanan gösterge;90|günlük p
 
 ## Özet
 
-Ethereum 1519 $ seviyesinde. Değişim: günlük -%1,9, haftalık -%3,7, aylık -%5,7. RSI(14) 45,8 ile nötr bandın ortasında. Fiyat 20, 50 ve 200 günlük ortalamaların tamamının altında.
+Ethereum 1523 $ seviyesinde. Değişim: günlük -%1,7, haftalık -%3,5, aylık -%5,5. RSI(14) 46,2 ile nötr bandın ortasında. Fiyat 20 günlük ortalamanın üzerinde, 50 günlük, 200 günlük ortalamanın altında.
 
 ## Göstergeler
 
 | Gösterge | Değer |
 |---|---|
-| Fiyat | 1519 $ |
+| Fiyat | 1523 $ |
 | 20 günlük ortalama | 1520 $ |
 | 50 günlük ortalama | 1578 $ |
 | 200 günlük ortalama | 2030 $ |
-| RSI (14) | 45,8 |
-| MACD histogram | +10,77 |
+| RSI (14) | 46,2 |
+| MACD histogram | +11,02 |
 | Günlük oynaklık (ATR/fiyat) | %4,9 |
 | Bollinger bant genişliği | %19,0 |
 | 90 günün en yüksek kapanışı | 2709 $ |
@@ -40,15 +40,15 @@ Ethereum 1519 $ seviyesinde. Değişim: günlük -%1,9, haftalık -%3,7, aylık 
 
 ## Hareketli ortalamalar
 
-Fiyat 20, 50 ve 200 günlük hareketli ortalamaların üçünün de altında. Teknik yorumda bu dizilim, kısa ve uzun vadeli ortalamaların aşağı yönlü sıralandığı bir yapı olarak tanımlanır. 50 günlük ortalama, 200 günlüğün %22,3 altında (1578 $ / 2030 $).
+Fiyat 20 günlük ortalamanın üzerinde. Fiyat 50 günlük, 200 günlük ortalamanın altında. Ortalamaların karışık dizilimi, kısa ve uzun vadeli seyrin ayrıştığı dönemlerde görülür. 50 günlük ortalama, 200 günlüğün %22,3 altında (1578 $ / 2030 $).
 
 ## Momentum
 
-RSI(14) 45,8 ile nötr bandın ortasında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -4,99, işaret çizgisi -15,77; histogram +10,77. Çizgi işaretin üzerinde. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
+RSI(14) 46,2 ile nötr bandın ortasında. RSI, son 14 dönemdeki yükseliş ve düşüşlerin göreli büyüklüğünü ölçer; 0-100 aralığında hareket eder. MACD çizgisi -4,69, işaret çizgisi -15,71; histogram +11,02. Çizgi işaretin üzerinde. MACD iki üstel ortalamanın farkını izler; histogram bu farkın kendi ortalamasından ne kadar ayrıştığını gösterir.
 
 ## Oynaklık
 
-Ortalama günlük hareket aralığı (ATR-14) 74,63 $, fiyatın %4,9'ine denk geliyor. Bollinger bantları 1376 $ — 1664 $ aralığında; fiyat bantların içinde. Bant genişliği %19,0. Fiyat, 90 günün en yüksek kapanışına göre -%43,9 konumda.
+Ortalama günlük hareket aralığı (ATR-14) 74,63 $, fiyatın %4,9'ine denk geliyor. Bollinger bantları 1376 $ — 1665 $ aralığında; fiyat bantların içinde. Bant genişliği %19,0. Fiyat, 90 günün en yüksek kapanışına göre -%43,8 konumda.
 
 ## Fiyat seviyeleri
 
