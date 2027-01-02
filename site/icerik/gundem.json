@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 30,
+  "yorumlanan": 32,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -50,6 +50,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/kripto-varliklar-8-8b36c240.jpg",
       "foto_atif": "de Vries, Alex; Stoll, Christian · PDM"
+    },
+    {
+      "baslik": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
+      "baslik_kaynak": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
+      "ozet": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelerde uygulanacak yıllık temerrüt faiz oranını yüzde 43'ten yüzde 41'e düşürdü. Alacağın tahsili masrafları için talep edilebilecek asgari giderim tutarı ise 2 bin 190 liraya yükseltildi.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
+      "kurum": "Dünya",
+      "kurum_tam": "Dünya Gazetesi",
+      "konu": "Para politikası",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "TCMB politika faizi, yurt içi fonlama maliyetinin çıpasıdır. Ticari kredi faizi, mevduat getirisi ve tahvil getiri eğrisi bu oranın etrafında yeniden fiyatlanır.",
+      "kanallar": [
+        "Kredi maliyeti: bankaların Merkez Bankası'ndan fonlanma maliyeti değiştiğinde ticari ve bireysel kredi faizleri buradan fiyatlanır.",
+        "Şirket finansman gideri: değişken faizle borçlanan ve net borç pozisyonu yüksek şirketlerde finansman gideri kalemi doğrudan etkilenir; bu kalem kâr marjına gelir tablosu üzerinden yansır.",
+        "Mevduat ve tahvil getirisi: TL mevduat ile devlet iç borçlanma senedi getirileri politika faizine göre yeniden konumlanır. Reel getiri, enflasyon beklentisiyle birlikte değerlendirilir.",
+        "Faiz farkı: yurt içi ve yurt dışı faiz arasındaki fark, TL cinsi varlıklara yönelen sermaye akımının belirleyicilerinden biridir."
+      ],
+      "kanal_basligi": "Piyasaya nasıl yansır?",
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
@@ -177,6 +203,32 @@
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
+      "baslik": "İran'dan ABD, İsrail ve müttefiklerine misilleme uyarısı: Çaresiz düşmana tarihi ve unutulmaz bir ders vereceğiz",
+      "baslik_kaynak": "İran'dan ABD, İsrail ve müttefiklerine misilleme uyarısı: Çaresiz düşmana tarihi ve unutulmaz bir ders vereceğiz",
+      "ozet": "İran Yüksek Ulusal Güvenlik Konseyi Sekreteri Muhsin Rızai, ABD ve İsrail'in ülkesine yönelik son saldırılarının karşılıksız kalmayacağını belirterek, \"İran Silahlı Kuvvetleri'nin güçlü eli, bölgede ve hatta ötesinde ABD'nin, Siyonist rejimin ve savaşa katılan tüm tarafların çıkarlarına ağır darbeler indirecek.",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "DUNYA",
+      "adres": "https://www.ekonomim.com/dunya/irandan-abd-israil-ve-muttefiklerine-misilleme-uyarisi-caresiz-dusmana-tarihi-ve-unutulmaz-bir-ders-verecegiz-haberi-941162",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "Jeopolitik",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
+      "kanallar": [
+        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
+        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
+        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
+        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/jeopolitik-40-59a567ac.jpg",
+      "foto_atif": "Peter Griffin · CC0"
+    },
+    {
       "baslik": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
       "baslik_kaynak": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
       "ozet": "Yeni yılın ilk günlerinde araç sahipleri benzin, motorin ve LPG fiyatlarındaki değişimleri yakından takip ediyor. 2 Ocak 2027 Cumartesi günü akaryakıta zam veya indirim gelip gelmediği merak edilirken İstanbul, Ankara ve İzmir'de güncel litre fiyatları araştırılıyor.",
@@ -297,25 +349,30 @@
       "foto_atif": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱 · CC BY-SA 4.0"
     },
     {
-      "baslik": "İstanbul Vakıflar 1. Bölge Müdürlüğü Vakıf Taşınmazlar Kira İhalesi Şartnamesi",
-      "baslik_kaynak": "İSTANBUL VAKIFLAR 1. BÖLGE MÜDÜRLÜĞÜ VAKIF TAŞINMAZLAR KİRA İHALESİ ŞARTNAMESİ",
-      "ozet": "İSTANBUL VAKIFLAR 1. BÖLGE MÜDÜRLÜĞÜ VAKIF TAŞINMAZLAR KİRA İHALESİ ŞARTNAMESİ (2027/01) 1. İşbu şartname eki listede bilgileri ve özellikleri belirtilen 132 adet vakıf taşınmaz,... Devamı için tıklayınız",
+      "baslik": "SON DAKİKA | Petrolde yükseliş hızlandı. Hürmüz Boğazı endişesi fiyatları tetikledi:Brent ne kadar oldu?",
+      "baslik_kaynak": "SON DAKİKA | Petrolde yükseliş hızlandı! Hürmüz Boğazı endişesi fiyatları tetikledi:Brent ne kadar oldu?",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel enerji piyasalarında arz endişelerini yeniden gündeme taşıdı. Hafta sonu işlemlerinde WTI tipi ham petrolün fiyatı yüzde 8'e yakın yükselirken, 2026... Devamı için tıklayınız",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "TR",
-      "adres": "https://www.sabah.com.tr/resmi-ilan/2027/01/02/istanbul-vakiflar-1-bolge-mudurlugu-vakif-tasinmazlar-kira-ihalesi-sartnamesi",
+      "adres": "https://www.sabah.com.tr/ekonomi/son-dakika-petrolde-yukselis-hizlandi-hurmuz-bogazi-endisesi-fiyatlari-tetikledibrent-ne-kadar-oldu-7734731",
       "kurum": "Sabah",
       "kurum_tam": "Sabah",
-      "konu": "Konut ve kira",
+      "konu": "Enerji",
       "tarih": "2027-01-02",
       "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/konut-ve-kira-8-07036aec.jpg",
-      "foto_atif": "kallerna · CC BY-SA 4.0"
+      "yorumlanir": true,
+      "neden_onemli": "Enerji fiyatı hem bir maliyet kalemi hem bir enflasyon girdisidir; arz tarafındaki değişim önce vadeli piyasada, sonra üretici fiyatlarında görünür.",
+      "kanallar": [
+        "Arz kapasitesi: OPEC+ kotası, stok seviyesi ve üretim kesintisi haberleri vadeli eğrinin şeklini değiştirir.",
+        "Talep beklentisi: büyüme verisi ve sanayi üretimi fiyatın talep bacağını belirler.",
+        "Bölgeler arası akış: doğal gaz ile LNG arasındaki fiyat farkı, kargoların hangi bölgeye gideceğini değiştirir.",
+        "Enflasyon aktarımı: enerji maliyeti ulaştırma ve gıda üzerinden manşet enflasyona geçer; merkez bankaları çekirdek enflasyona daha çok bakar."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/enerji-15-f47dcf5c.jpg",
+      "foto_atif": "Sw257 · CC BY-SA 4.0"
     },
     {
       "baslik": "Hükümetin 2027 öncelikleri belli oldu: Emekliye destek sosyal konuta hız: 4 alanda yeni düzenlemeler",
@@ -823,32 +880,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/enflasyon-12-cbdc7136.jpg",
       "foto_atif": "Gary Hoover · CC BY 4.0"
-    },
-    {
-      "baslik": "Dışişleri Bakanlığı'ndan İsrail'e sert tepki: Bu durum derhal son bulmalı",
-      "baslik_kaynak": "Dışişleri Bakanlığı'ndan İsrail'e sert tepki: Bu durum derhal son bulmalı",
-      "ozet": "Dışişleri Bakanlığı, İsrail'in Gazze'de kadın ve çocukların da aralarında bulunduğu sivillerin yaşamını yitirdiği saldırılarını kınadı. Bakanlık, İsrail'in giderek yoğunlaşan saldırılarının uluslararası barış çabalarını baltaladığını ve bölgedeki istikrarsızlığı derinleştirdiğini vurguladı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/gundem/disisleri-bakanligindan-israile-sert-tepki-bu-durum-derhal-son-bulmali-haberi-852883",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
-      "foto_atif": "United Nation · PDM"
     },
     {
       "baslik": "Trump ve Eisenkot İran'ı görüştü",
