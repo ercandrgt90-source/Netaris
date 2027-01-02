@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 36,
+  "yorumlanan": 34,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -338,57 +338,6 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/borsa-24-b47c4be0.jpg",
       "foto_atif": "User:A,Ocram · PDM"
-    },
-    {
-      "baslik": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
-      "baslik_kaynak": "Turizmin ekonomik büyüklüğü 5,1 trilyon TL'yi aştı",
-      "ozet": "Türkiye'de turizm amaçlı toplam tüketim 2025 yılında 5 trilyon 165 milyar TL'yi aştı. Yolcu taşımacılığı yaklaşık 2 trilyon TL ile en büyük hizmet kalemi olurken yeme-içme hizmetlerinde 959,3 milyar TL, konaklamada 777,1 milyar TL, seyahat acenteleri ve rezervasyon hizmetlerinde ise 222,4 milyar TL'lik tüketim…",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.dunya.com/sektorler/turizm/turizmin-ekonomik-buyuklugu-51-trilyon-tlyi-asti-haberi-852909",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Turizm",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Turizm geliri en büyük net döviz kazandırıcı kalemlerden biridir ve cari açığı doğrudan azaltır.",
-      "kanallar": [
-        "Cari denge: turizm geliri hizmet ihracatı olarak cari işlemler hesabına artı yazılır.",
-        "Sektörel istihdam: konaklama, yeme-içme ve havayolu mevsimsel istihdamın büyük bölümünü taşır.",
-        "Bölgesel yayılım: gelir kıyı illerinde yoğunlaşır; perakende ve gayrimenkul talebine yansır."
-      ],
-      "kanal_basligi": "Piyasaya nasıl yansır?",
-      "foto": "/statik/foto/turizm-9-6fde239a.jpg",
-      "foto_atif": "Dietmar Rabich · CC BY-SA 4.0"
-    },
-    {
-      "baslik": "Piyasaları kritik hafta bekliyor: İran saldırıları, enflasyon ve ABD istihdamı gündemde",
-      "baslik_kaynak": "Piyasaları kritik hafta bekliyor: İran saldırıları, enflasyon ve ABD istihdamı gündemde",
-      "ozet": "Küresel piyasalar 2027'nin ilk işlem haftasına ABD ve İsrail'in İran'a yönelik saldırılarının gölgesinde başlayacak. Yurt içinde 4 Ocak Pazartesi günü açıklanacak enflasyon, küresel piyasalarda ise ABD'nin tarım dışı istihdam verisi yatırımcıların odağında olacak.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.dunya.com/ekonomi/piyasalari-kritik-hafta-bekliyor-iran-saldirilari-enflasyon-ve-abd-istihdami-gundemde-haberi-852908",
-      "kurum": "Dünya",
-      "kurum_tam": "Dünya Gazetesi",
-      "konu": "Enflasyon",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Enflasyon verisi merkez bankası patikasına dair beklentiyi değiştirdiği ölçüde fiyatlanır; manşet ile çekirdek arasındaki fark bu yüzden önemlidir.",
-      "kanallar": [
-        "Çekirdek ayrımı: enerji ve gıda dışı kalemler kalıcı eğilimi gösterir.",
-        "Faiz beklentisi: beklentiden sapma getiri eğrisinin ön ucunu hareket ettirir.",
-        "Hizmet enflasyonu: ücretlere bağlı olduğu için en yapışkan bileşendir.",
-        "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-9-a96a4da4.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
     },
     {
       "baslik": "ABD ve İsrail, İran'a yeniden saldırdı: İran misilleme yaptı. Hamaney öldü mü? İran'dan açıklama",
@@ -1538,27 +1487,6 @@
       "foto_atif": "Syced · CC0"
     },
     {
-      "baslik": "Stifel, Epioxa panelinin ardından Glaukos hissesindeki Al tavsiyesini yineledi",
-      "baslik_kaynak": "Stifel, Epioxa panelinin ardından Glaukos hissesindeki Al tavsiyesini yineledi",
-      "ozet": "",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://tr.investing.com/news/analyst-ratings/stifel-epioxa-panelinin-ardndan-glaukos-hissesindeki-al-tavsiyesini-yineledi-93CH-4207563",
-      "kurum": "Investing",
-      "kurum_tam": "Investing.com Türkiye",
-      "konu": "Borsa",
-      "tarih": "2027-01-01",
-      "tarih_gorunur": "1 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/borsa-21-e2f22d70.jpg",
-      "foto_atif": "William Iven firmbee · CC0"
-    },
-    {
       "baslik": "Marketten restorana gıdada yeni kurallar",
       "baslik_kaynak": "Marketten restorana gıdada yeni kurallar",
       "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, market rafındaki ürünlerden restoran menülerine kadar birçok gıdaya yeni standartlar getirildiğini söyledi. Yumaklı'ya göre 2027, bu düzenlemelerle güvenilir gıda için bir dönüm noktası olacak",
@@ -2111,7 +2039,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2121,8 +2049,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-12-2ca29aaf.jpg",
-      "foto_atif": "Kidfly182 · CC BY 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "2026: Amerikan Enerji Üstünlüğünün Ortaya Çıkacağı Bir Başka Tarihî Yıl",
@@ -2305,7 +2233,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2315,8 +2243,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-15-525666c9.jpg",
-      "foto_atif": "Norbert Nagel · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "FCA, 8 tüketiciden 1'inin yapay zekâ destekli aracıların kendi adına yatırım yapmasına izin vermekten rahatsızlık duymaması nedeniyle tüketicileri kontrolü ellerinde tutmaya çağırıyor",
@@ -2368,7 +2296,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2378,8 +2306,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
-      "foto_atif": "DXR · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-683f4724.jpg",
+      "foto_atif": "Tony Webster · CC BY 2.0"
     },
     {
       "baslik": "Japonya Devlet Tahvillerinin Kesin Alımlarına İlişkin Üç Aylık Program (Rekabetçi İhale Yöntemi) (Ocak-Mart 2027)",
@@ -2389,7 +2317,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "adres": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2410,7 +2338,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "adres": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2420,8 +2348,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-14-9b1627e1.jpg",
-      "foto_atif": "Bernard Gagnon · CC BY-SA 3.0"
+      "foto": "/statik/foto/para-politikasi-7-b3f7138e.jpg",
+      "foto_atif": "Daniel Schwen · CC BY-SA 4.0"
     },
     {
       "baslik": "Isabel Schnabel: Frankfurter Allgemeine Zeitung ile Röportaj",
@@ -2452,7 +2380,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "adres": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Para politikası",
@@ -2462,8 +2390,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/para-politikasi-8-6bdac262.jpg",
-      "foto_atif": "Infrogmation of New Orleans · CC BY-SA 4.0"
+      "foto": "/statik/foto/para-politikasi-9-f9a4682a.jpg",
+      "foto_atif": "DXR · CC BY-SA 4.0"
     },
     {
       "baslik": "Hizmet Üretici Fiyat Endeksi (Kasım)",
@@ -2473,7 +2401,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "adres": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Enflasyon",
@@ -2488,8 +2416,8 @@
         "Baz etkisi: bir önceki yılın aynı ayındaki seviye yıllık oranı mekanik olarak değiştirir."
       ],
       "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/enflasyon-9-3a8b608f.jpg",
-      "foto_atif": "ArticCynda · CC BY-SA 4.0"
+      "foto": "/statik/foto/enflasyon-10-f56d310e.jpg",
+      "foto_atif": "KOMUnews · CC BY 2.0"
     },
     {
       "baslik": "Amerika Birleşik Devletleri, Jugomex'te İşçi Haklarının İhlal Edildiğine İlişkin İddiaların Meksika Tarafından İncelenmesini Talep Ediyor",
@@ -2567,7 +2495,7 @@
       "dil": "en",
       "ticari": false,
       "bolge": "DUNYA",
-      "adres": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "adres": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "kurum": "BoJ",
       "kurum_tam": "Japonya Merkez Bankası",
       "konu": "Bankacılık",
@@ -2577,8 +2505,8 @@
       "neden_onemli": "",
       "kanallar": [],
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/bankacilik-8-685abb38.jpg",
-      "foto_atif": "Myotus · CC BY 4.0"
+      "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
+      "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
       "baslik": "ESMA'nın en son Spotlight on Markets bülteni 2026'yı sonlandırıyor",
