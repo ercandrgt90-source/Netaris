@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 29,
+  "yorumlanan": 28,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -99,14 +99,14 @@
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
     },
     {
-      "baslik": "İran karşı saldırıya geçti. Bu kez İsrail'de sirenler çalıyor",
-      "baslik_kaynak": "İran karşı saldırıya geçti! Bu kez İsrail'de sirenler çalıyor",
-      "ozet": "İran'da başkent Tahran dahil 6 kentte patlama seslerinin duyulmasının ardından İran, İsrail'e karşı saldırıya geçti. Siren seslerinin duyulduğu İsrail'de halk sığınaklara yönlendirildi.",
+      "baslik": "ABD ve İsrail, İran'a yeniden saldırdı. İran karşı saldırıya geçti",
+      "baslik_kaynak": "ABD ve İsrail, İran'a yeniden saldırdı! İran karşı saldırıya geçti",
+      "ozet": "İran medyası başkent Tahran'a yönelik en az 50 hava saldırısı düzenlendiğini ve hava savunma sistemlerinin devreye girdiğini duyurdu. İran'ın başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan dahil 6 kentte patlama sesleri duyuldu.",
       "cevrildi": false,
       "dil": "tr",
       "ticari": true,
       "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/iran-karsi-saldiriya-gecti-bu-kez-israilde-sirenler-caliyor-haberi-941147",
+      "adres": "https://www.ekonomim.com/dunya/son-dakika-abd-yeniden-irana-saldirdi-tahranda-patlama-sesleri-haberi-941146",
       "kurum": "Ekonomim",
       "kurum_tam": "Ekonomim",
       "konu": "Jeopolitik",
@@ -123,32 +123,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/jeopolitik-14-4ca6b4fe.jpg",
       "foto_atif": "Bernard Gagnon · CC0"
-    },
-    {
-      "baslik": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
-      "baslik_kaynak": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
-      "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "DUNYA",
-      "adres": "https://www.ekonomim.com/dunya/irandan-yanit-geldi-abdnin-olasi-yeni-saldirilarina-karsilik-veririz-haberi-941143",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Jeopolitik",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": true,
-      "neden_onemli": "Jeopolitik gelişme fiyata olayın kendisiyle değil, arz riski ve risk iştahındaki değişimle geçer. Etkinin büyüklüğü, olayın ne kadarının önceden fiyatlandığına bağlıdır.",
-      "kanallar": [
-        "Enerji arzı: üretim ya da sevkiyat güzergâhı tehdit altındaysa ham petrol ve doğal gaz fiyatına risk primi eklenir; en çok net enerji ithalatçısı ekonomiler etkilenir.",
-        "Risk iştahı: belirsizlik arttığında sermaye gelişmiş ülke tahvillerine yönelebilir; gelişmekte olan piyasaların risk primi yeniden fiyatlanır.",
-        "Ticaret akışı: gümrük vergisi, yaptırım ve ambargo kararları ihracat bileşimini değiştirir; etki tarafların birbirine bağımlılığı kadardır.",
-        "Güvenli liman: altın, dolar ve İsviçre frangı talebi değişebilir; yönü olayın süresine ve kapsamına bağlıdır."
-      ],
-      "kanal_basligi": "Hangi piyasaları etkiler?",
-      "foto": "/statik/foto/jeopolitik-18-d6206fae.jpg",
-      "foto_atif": "United Nation · PDM"
     },
     {
       "baslik": "A101’de Bütçe Dostu Hafta: Gıdadan Deterjana Kaçırılmayacak Fırsatlar. (a101 2-8 Ocak)",
