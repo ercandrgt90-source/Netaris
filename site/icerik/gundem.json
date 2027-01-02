@@ -28,7 +28,7 @@
     "USTR"
   ],
   "ceviri_notu": "Başlıklar makine çevirisiyle Türkçeleştirilmiştir. Özgün başlık ve kaynak bağlantısı her maddede yer alır.",
-  "yorumlanan": 28,
+  "yorumlanan": 29,
   "haberler": [
     {
       "baslik": "Güney Kore'nin dönüm noktası niteliğindeki kripto yasası, iki önemli anlaşmazlık noktası nedeniyle belirsizlik içinde kaldı",
@@ -97,6 +97,32 @@
       "kanal_basligi": "Türkiye'ye nasıl yansır?",
       "foto": "/statik/foto/bankacilik-7-8f64866b.jpg",
       "foto_atif": "Artaxerxes · CC BY-SA 4.0"
+    },
+    {
+      "baslik": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
+      "baslik_kaynak": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
+      "ozet": "2027 yılının ilk maaş zamlarının netleşmesine sayılı günler kala Sosyal Güvenlik Uzmanı Özgür Erdursun, emekliler için dikkat çeken hesaplamalar yaptı. Prim gün sayısına göre örnek ödeme tutarlarını açıklayan Erdursun, bazı emeklilerin aylıklarının 30 bin TL seviyesini aşabileceğini, belirli koşullarda 33-34 bin TL'ye…",
+      "cevrildi": false,
+      "dil": "tr",
+      "ticari": true,
+      "bolge": "TR",
+      "adres": "https://www.ekonomim.com/foto-galeri/ekonomi/emekli-maas-zamminda-dikkat-ceken-hesaplama-kimi-30-bin-kimi-34-bin-tl-alabilir-galeri-941148",
+      "kurum": "Ekonomim",
+      "kurum_tam": "Ekonomim",
+      "konu": "İstihdam ve ücret",
+      "tarih": "2027-01-02",
+      "tarih_gorunur": "2 Ocak 2027",
+      "yorumlanir": true,
+      "neden_onemli": "İstihdam verisi merkez bankalarının en yakından izlediği göstergedir; ücret artışı hizmet enflasyonunun ana girdisidir.",
+      "kanallar": [
+        "Faiz beklentisi: güçlü istihdam faiz indirimi beklentisini öteler, zayıf veri öne çeker.",
+        "Ücret-fiyat ilişkisi: birim işgücü maliyeti hizmet enflasyonuna doğrudan geçer.",
+        "Tüketim: hane geliri perakende talebini ve şirket gelirlerini belirler.",
+        "Katılım oranı: işgücüne katılımdaki değişim, işsizlik oranını istihdam artışından bağımsız hareket ettirebilir."
+      ],
+      "kanal_basligi": "Hangi piyasaları etkiler?",
+      "foto": "/statik/foto/istihdam-ve-ucret-8-0b714338.jpg",
+      "foto_atif": "Unknown author Unknown author · PDM"
     },
     {
       "baslik": "ABD ve İsrail, İran'a yeniden saldırdı. İran karşı saldırıya geçti",
@@ -170,27 +196,6 @@
       "kanal_basligi": "Hangi piyasaları etkiler?",
       "foto": "/statik/foto/para-politikasi-11-fd54475f.jpg",
       "foto_atif": "Innotata · CC BY-SA 3.0"
-    },
-    {
-      "baslik": "Büyük bilanço, ucuz etiket, zorlu sınav",
-      "baslik_kaynak": "Büyük bilanço, ucuz etiket, zorlu sınav",
-      "ozet": "Paranın Yönü dergisinde yeni yılın ilk sayısında borsa uzmanlarına, aracı kurumların araştırma departmanlarına 2027’de en güvendikleri hisseleri sorduk. Öyle ya pek de yılı başında beklendiği gibi tamamlayamayan bir Borsa İstanbul ile kapattık 2026’yı.",
-      "cevrildi": false,
-      "dil": "tr",
-      "ticari": true,
-      "bolge": "TR",
-      "adres": "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132",
-      "kurum": "Ekonomim",
-      "kurum_tam": "Ekonomim",
-      "konu": "Şirket haberleri",
-      "tarih": "2027-01-02",
-      "tarih_gorunur": "2 Ocak 2027",
-      "yorumlanir": false,
-      "neden_onemli": "",
-      "kanallar": [],
-      "kanal_basligi": "Türkiye'ye nasıl yansır?",
-      "foto": "/statik/foto/sirket-haberleri-18-3ea88e13.jpg",
-      "foto_atif": "Basile Morin · CC BY-SA 4.0"
     },
     {
       "baslik": "Kripto risk sermayesi 2026'da nasıl değişti ve likit fonlar ayı piyasasında nasıl işlem gördü?",
